@@ -8,6 +8,10 @@ title_exclude_any: ["english", "cgl"]
 min_duration_min: 20
 max_duration_min: 70
 max_pending_per_book: 20
+gemini_models: ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview"]
+max_minutes_per_run: 240
+extract_until: 1500
+max_verify_batches_per_run: 40
 books:
   - key: gkgs
     name: "SSC CHSL GK GS"
@@ -25,7 +29,3 @@ books:
       - "SSC CHSL Maths previous year questions"
       - "SSC CHSL Reasoning PYQ"
       - "SSC CHSL Reasoning previous year questions"
-gemini_models: ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview"]
-max_minutes_per_run: 120
-extract_until: 1150
-max_verify_batches_per_run: 40
