@@ -113,6 +113,16 @@ def valid(it):
     )
 
 
+def interleave(pending, books):
+    queues = [[v for v in pending if v["book"] == b["key"]] for b in books]
+    out = []
+    while any(queues):
+        for q in queues:
+            if q:
+                out.append(q.pop(0))
+    return out
+
+
 def main():
     with open("config.yaml", encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
@@ -123,6 +133,7 @@ def main():
     state = load("data/state.json", {})
     state.setdefault("books", {})
 
+    pending = interleave(pending, cfg["books"])
     budget = cfg["max_minutes_per_run"]
     used = 0
     bad_streak = 0
