@@ -17,6 +17,14 @@ Return only a JSON array.
 Questions:
 """
 
+PROMPT2 = """Below are MCQs. Each has options and a short explanation written by a teacher.
+For EACH question decide which option the EXPLANATION says is correct. Ignore your own knowledge and follow the explanation only.
+Return for each: id, and answer = option number (1 to 4), or 0 if the explanation does not clearly point to exactly one option.
+Return only a JSON array.
+
+Questions:
+"""
+
 SCHEMA = {
     "type": "ARRAY",
     "items": {
@@ -32,8 +40,19 @@ SCHEMA = {
     },
 }
 
+SCHEMA2 = {
+    "type": "ARRAY",
+    "items": {
+        "type": "OBJECT",
+        "properties": {"id": {"type": "STRING"}, "answer": {"type": "INTEGER"}},
+        "required": ["id", "answer"],
+    },
+}
+
 LET = "abcd"
 PFX = re.compile(r"^\s*\(?([a-dA-D])\s*\)\s*")
+LEAD_NUM = re.compile(r"^\s*\d{1,3}\s*[\.\)]\s*")
+OPT_LINE = re.compile(r"^\s*\(?[a-dA-D]\)")
 
 
 def load(path, default):
@@ -67,6 +86,43 @@ def strip_prefix(opts):
     return out
 
 
+def clean_q(q):
+    out = []
+    for line in q.split("\n"):
+        line = line.strip()
+        if OPT_LINE.match(line):
+            break
+        if line:
+            out.append(line)
+    return LEAD_NUM.sub("", "\n".join(out)).strip()
+
+
+def glitchy(s):
+    for ch in s:
+        if ch.isalpha():
+            o = ord(ch)
+            ok = (0x0900 <= o <= 0x097F) or ch.isascii() \
+                or (0x00C0 <= o <= 0x024F) or (0x0370 <= o <= 0x03FF)
+            if not ok:
+                return True
+    for w in re.split(r"[\s/,\.\-–()]+", s):
+        if re.search(r"[\u0900-\u097F]", w) and re.search(r"[A-Za-z]", w):
+            return True
+    return False
+
+
+def rule_flag(it):
+    if len(norm(it["q"])) < 6:
+        return "sawal khali ya bahut chhota"
+    if any(not norm(o) for o in it["options"]):
+        return "option khali"
+    if len({norm(o) for o in it["options"]}) < 4:
+        return "options repeat"
+    if glitchy(it["q"]) or any(glitchy(o) for o in it["options"]):
+        return "akshar garbled"
+    return None
+
+
 def okey(it):
     k = "|".join(norm(o) for o in it["options"]) + f"#{it['answer']}"
     if all(len(norm(o)) <= 4 for o in it["options"]):
@@ -86,7 +142,7 @@ def dedupe(items):
     return [groups[k] for k in order]
 
 
-def call(prompt, models):
+def call(prompt, models, schema):
     last = ""
     for model in models:
         for attempt in range(2):
@@ -94,7 +150,7 @@ def call(prompt, models):
                 "contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {
                     "responseMimeType": "application/json",
-                    "responseSchema": SCHEMA,
+                    "responseSchema": schema,
                     "maxOutputTokens": 16000,
                     "temperature": 0,
                 },
@@ -147,12 +203,20 @@ def main():
     for book in cfg["books"]:
         key = book["key"]
         raw = load(f"data/raw_{key}.json", [])
-        for it in raw:
-            it["options"] = strip_prefix(it["options"])
-        items = dedupe(raw)
+        items = []
+        for r in raw:
+            it = dict(r)
+            it["q"] = clean_q(r["q"])
+            it["options"] = strip_prefix(r["options"])
+            exp = (r.get("explanation") or "").strip()
+            it["explanation"] = "" if glitchy(exp) else exp
+            items.append(it)
+        items = dedupe(items)
+
         ver = load(f"data/verified_{key}.json", {})
-        todo = [it for it in items if it["id"] not in ver]
-        print(f"[{key}] raw {len(raw)} -> duplicate hatane ke baad {len(items)} | jaanch baaki {len(todo)}")
+        todo = [it for it in items
+                if it["id"] not in ver and not rule_flag(it)]
+        print(f"[{key}] raw {len(raw)} -> saaf aur duplicate hatane ke baad {len(items)} | pehli jaanch baaki {len(todo)}")
 
         fails = 0
         while todo and used < max_batches and not stop:
@@ -160,7 +224,8 @@ def main():
             payload = [{"id": it["id"], "q": it["q"], "options": it["options"]}
                        for it in batch]
             try:
-                res = parse(call(PROMPT + json.dumps(payload, ensure_ascii=False), models))
+                res = parse(call(PROMPT + json.dumps(payload, ensure_ascii=False),
+                                 models, SCHEMA))
             except Exception as e:
                 fails += 1
                 print(f"[{key}] batch fail: {str(e)[:150]}")
@@ -188,17 +253,63 @@ def main():
             save(f"data/verified_{key}.json", ver)
             time.sleep(6)
 
-        clean, review = [], []
+        need = []
         for it in items:
             v = ver.get(it["id"])
-            if v and v["status"] == "ok":
+            if v and v["status"] == "mismatch" and "exp_answer" not in v \
+                    and not rule_flag(it):
+                if it["explanation"]:
+                    need.append(it)
+                else:
+                    v["exp_answer"] = 0
+        print(f"[{key}] mismatch ki doosri jaanch baaki {len(need)}")
+        fails = 0
+        while need and used < max_batches and not stop:
+            batch, need = need[:20], need[20:]
+            payload = [{"id": it["id"], "options": it["options"],
+                        "explanation": it["explanation"]} for it in batch]
+            try:
+                res = parse(call(PROMPT2 + json.dumps(payload, ensure_ascii=False),
+                                 models, SCHEMA2))
+            except Exception as e:
+                fails += 1
+                print(f"[{key}] batch2 fail: {str(e)[:150]}")
+                if fails >= 2:
+                    stop = True
+                continue
+            used += 1
+            by = {r["id"]: r for r in res if isinstance(r, dict) and "id" in r}
+            for it in batch:
+                r = by.get(it["id"])
+                if r:
+                    ver[it["id"]]["exp_answer"] = r.get("answer", 0)
+            save(f"data/verified_{key}.json", ver)
+            time.sleep(6)
+
+        clean, review, fixed, ruled = [], [], 0, 0
+        for it in items:
+            why = rule_flag(it)
+            if why:
+                review.append({**it, "why": {"status": "rule", "note": why}})
+                ruled += 1
+                continue
+            v = ver.get(it["id"])
+            if not v:
+                continue
+            ma = v.get("model_answer", 0)
+            if v["status"] == "ok":
                 clean.append(it)
-            elif v:
+            elif v["status"] == "mismatch" and ma in (1, 2, 3, 4) \
+                    and v.get("exp_answer") == ma:
+                clean.append({**it, "answer": ma, "fixed": True})
+                fixed += 1
+            else:
                 review.append({**it, "why": v})
         save(f"data/clean_{key}.json", clean)
         save(f"data/review_{key}.json", review)
-        pending = len([it for it in items if it["id"] not in ver])
-        print(f"[{key}] pass: {len(clean)} | review: {len(review)} | jaanch baaki: {pending}")
+        left = len([it for it in items
+                    if it["id"] not in ver and not rule_flag(it)])
+        print(f"[{key}] pass: {len(clean)} (answer sudhre: {fixed}) | review: {len(review)} (rule se: {ruled}) | jaanch baaki: {left}")
 
 
 if __name__ == "__main__":
