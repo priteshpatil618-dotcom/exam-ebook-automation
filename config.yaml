@@ -2,14 +2,26 @@ exam_key: chsl
 exam_name: "SSC CHSL"
 channels:
   - handle: sscadda247
-queries:
-  - "SSC CHSL previous year questions"
-  - "SSC CHSL PYQ"
-  - "CHSL PYQ maths"
-  - "CHSL PYQ reasoning"
-  - "CHSL PYQ english"
-  - "CHSL PYQ GK GS"
 title_must_contain_any: ["chsl"]
 title_hint_any: ["pyq", "previous year", "previous years", "solution", "solved"]
-min_duration_min: 10
-max_pending: 40
+title_exclude_any: ["english", "cgl"]
+min_duration_min: 20
+max_duration_min: 70
+max_pending_per_book: 20
+books:
+  - key: gkgs
+    name: "SSC CHSL GK GS"
+    title_any: ["gk", "history", "polity", "geography"]
+    queries:
+      - "SSC CHSL GK GS PYQ"
+      - "SSC CHSL GK GS previous year questions"
+      - "CHSL history previous year questions"
+      - "CHSL polity geography PYQ"
+  - key: mathreason
+    name: "SSC CHSL Maths Reasoning"
+    title_any: ["math", "reasoning"]
+    queries:
+      - "SSC CHSL Maths PYQ"
+      - "SSC CHSL Maths previous year questions"
+      - "SSC CHSL Reasoning PYQ"
+      - "SSC CHSL Reasoning previous year questions"
