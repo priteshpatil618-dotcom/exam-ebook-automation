@@ -84,21 +84,9 @@
     ]
   },
   {
-    "id": "0d789e231181",
-    "why": "sawal Devanagari me nahi",
-    "tries": 4,
-    "q": "बाज एवं युवा सरदार का चित्र किसकी कृति है?\nWhose work is the painting 'The Falcon and the Young Sardar'?",
-    "options": [
-      "सतीश गुजराल / Satish Gujarat",
-      "अमृता शेरगिल / Amrita Shergil",
-      "फारुख बेग / Farukh Begh",
-      "अवविन्द्रनाथ टैगोर / Avindranath Tagore"
-    ]
-  },
-  {
     "id": "809775c520e8",
-    "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "why": "options me English shabd",
+    "tries": 5,
     "q": "वैश्विक भूख सूचकांक कौन सी संस्था जारी करती है?\nWhich organization releases the Global Hunger Index?",
     "options": [
       "विश्व आर्थिक मंच / WEF",
@@ -108,93 +96,9 @@
     ]
   },
   {
-    "id": "6525191b9215",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "निम्न में से किसे 'व्हाइट ऑफ द अर्थ' कहा जाता है?",
-    "options": [
-      "क्रस्ट को / Crust",
-      "मेण्टल को / Mantle",
-      "कोर को / Core",
-      "इनमें से कोई नहीं / None of these"
-    ]
-  },
-  {
-    "id": "dd01286e1288",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "सूर्य तथा पृथ्वी के मध्य ग्रह हैं –",
-    "options": [
-      "मंगल एवं बुध / Mars and Mercury",
-      "मंगल एवं शुक्र / Mars and Venus",
-      "बुध एवं शुक्र / Mercury and Venus",
-      "बृहस्पति एवं शनि / Jupiter and Saturn"
-    ]
-  },
-  {
-    "id": "0347d0bf18f5",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "सौरमंडल का सबसे ठंडा ग्रह है?",
-    "options": [
-      "नेप्च्यून / Neptune",
-      "जुपिटर / Jupiter",
-      "मार्स / Mars",
-      "सेटर्र्न / Saturn"
-    ]
-  },
-  {
-    "id": "ee961d1f18ac",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "सी ऑफ ट्रैंकविलिटी कहाँ पर है?",
-    "options": [
-      "पृथ्वी / Earth",
-      "सूर्य / Sun",
-      "जुपिटर / Jupiter",
-      "चंद्रमा / Moon"
-    ]
-  },
-  {
-    "id": "3ef21c2b1c49",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "किग्री - विंग्री, नीति माना क्या है?",
-    "options": [
-      "दर्रे / Pass",
-      "नदियों / Rivers",
-      "पर्वत / Mountains",
-      "धार्मिक स्थल / Religious places"
-    ]
-  },
-  {
-    "id": "95d8e313ea81",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "भारतीय संविधान में द्विसदन प्रणाली की विशेषता ........ के संविधान से ली गई है।",
-    "options": [
-      "अमेरिका / USA",
-      "ब्रिटेन / Britain",
-      "कनाडा / Canada",
-      "ऑस्ट्रेलिया / Australia"
-    ]
-  },
-  {
-    "id": "0ce7c18e5216",
-    "why": "ajeeb akshar",
-    "tries": 4,
-    "q": "अनुच्छेद 371 (क) निम्नलिखित में से किस राज्य के संबंध में विशेष उपबंध से संबंधित है?",
-    "options": [
-      "मिजोरम / Mizoram",
-      "मणिपुर / Manipur",
-      "नागालैंड / Nagaland",
-      "सिक्किम / Sikkim"
-    ]
-  },
-  {
     "id": "5867a130df0d",
     "why": "akshar/script galat",
-    "tries": 4,
+    "tries": 5,
     "q": "कौन सी रिपोर्ट मौलिक अधिकारों से सम्बंधित नहीं है?",
     "options": [
       "सरकारियो आयोग की रिपोर्ट / Sarkaria Commission Report",
@@ -204,51 +108,15 @@
     ]
   },
   {
-    "id": "b500a777b974",
-    "why": "ajeeb akshar",
-    "tries": 4,
-    "q": "धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर विभेद का प्रतिषेध किस अनुच्छेद से संबंधित है?\nWhich Article deals with the prohibition of discrimination on grounds of religion, race, caste, sex, or place of birth?",
-    "options": [
-      "अनुच्छेद 15 / Article 15",
-      "अनुच्छेद 18 / Article 18",
-      "अनुच्छेद 19 / Article 19",
-      "अनुच्छेद 23 / Article 23"
-    ]
-  },
-  {
-    "id": "5c2aafda0c1b",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में निम्नलिखित में से कौन सा भारत का केंद्र शासित प्रदेश बन गया?",
-    "options": [
-      "Dadra and Nagar Haveli",
-      "Daman and Diu",
-      "Puducherry",
-      "Lakshadweep"
-    ]
-  },
-  {
     "id": "6451afa308d8",
     "why": "numbers badle",
-    "tries": 4,
+    "tries": 5,
     "q": "भारत में 1970 में स्थापित पहले बैंक का क्या नाम था?",
     "options": [
       "बैंक ऑफ बंगाल / Bank of Bengal",
       "बैंक ऑफ हिंदुस्तान / Bank of Hindustan",
       "पंजाब नेशनल बैंक / Punjab National Bank",
       "इलाहाबाद बैंक / Allahabad Bank"
-    ]
-  },
-  {
-    "id": "f67fdc3b1670",
-    "why": "akshar/script galat",
-    "tries": 2,
-    "q": "Krishna river does not flow into which of these states?",
-    "options": [
-      "Karnataka",
-      "West Bengal",
-      "Andhra Pradesh",
-      "Maharashtra"
     ]
   }
 ]

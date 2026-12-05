@@ -27,60 +27,16 @@
     "tries": 5,
     "why": "arth: Historical facts for Wadgaon and Bassein treaties are incorrect."
   },
-  "0d789e231181": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
   "809775c520e8": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
-  "6525191b9215": {
-    "tries": 4,
+    "tries": 5,
     "why": "options me English shabd"
-  },
-  "dd01286e1288": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "0347d0bf18f5": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "ee961d1f18ac": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "3ef21c2b1c49": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "95d8e313ea81": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "0ce7c18e5216": {
-    "tries": 4,
-    "why": "ajeeb akshar"
   },
   "5867a130df0d": {
-    "tries": 4,
+    "tries": 5,
     "why": "akshar/script galat"
-  },
-  "b500a777b974": {
-    "tries": 4,
-    "why": "ajeeb akshar"
-  },
-  "5c2aafda0c1b": {
-    "tries": 4,
-    "why": "options me English shabd"
   },
   "6451afa308d8": {
-    "tries": 4,
+    "tries": 5,
     "why": "numbers badle"
-  },
-  "f67fdc3b1670": {
-    "tries": 2,
-    "why": "akshar/script galat"
   }
 }
