@@ -2,12 +2,25 @@
   {
     "id": "3d8e35d0484b",
     "why": "sawal Devanagari me nahi",
+    "tries": 3,
     "q": "If x = 3 + 2√2, then the value of x^2 + 1/x^2 is ?",
     "options": [
       "30",
       "36",
       "32",
       "34"
+    ]
+  },
+  {
+    "id": "5b66efcdeb67",
+    "why": "options me English shabd",
+    "tries": 2,
+    "q": "X, Y और Z एक कार्य को क्रमशः 10 दिन, 20 दिन और 30 दिन में पूरा कर सकते हैं। यदि X, Y और Z की सहायता से प्रत्येक एकांतर दिन में काम करता है, तो कार्य कितने दिनों में पूरा किया जा सकता है?",
+    "options": [
+      "7 3/11 days",
+      "8 8/17 days",
+      "6 6/11 days",
+      "5 5/17 days"
     ]
   }
 ]

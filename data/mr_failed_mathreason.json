@@ -1,6 +1,10 @@
 {
   "3d8e35d0484b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
+  },
+  "5b66efcdeb67": {
+    "tries": 2,
+    "why": "options me English shabd"
   }
 }

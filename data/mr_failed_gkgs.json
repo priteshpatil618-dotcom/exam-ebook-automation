@@ -1,362 +1,338 @@
 {
-  "62af809cdf88": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
-  },
-  "d20a6877f886": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
-  },
   "ff4bb9ee302b": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
+    "tries": 3,
+    "why": "sawal me English shabd"
   },
   "b2a2849b3804": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
-  },
-  "3eaded4d4133": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
-  },
-  "c44719a9b78c": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
-  },
-  "0592264a8287": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
-  },
-  "12552069dec8": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
-  },
-  "7a82ae35611f": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
+    "tries": 3,
+    "why": "arth: Marathi uses Hindi words like kabooliyat."
   },
   "b5d80d675f05": {
-    "tries": 2,
-    "why": "arth: The question and options are in Hindi, not Marathi."
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "66cab7ff0144": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "2a5ab807c4e7": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "250be0236c10": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "b0a240005d2a": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "ec5054260539": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "c4315297a739": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
-  },
-  "22fa5097b191": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
-  },
-  "9ff4c30992da": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
-  },
-  "6810328be1c7": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
-  },
-  "d12cf8cba698": {
-    "tries": 2,
-    "why": "arth: Not translated into Marathi, written in Hindi."
-  },
-  "2f77109c6e1f": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "0eb446398248": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "9ed0351eb674": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "d08f72c341b7": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "47481e704284": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "680d7efa6734": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "497cd9f92c18": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "1a14bbfca546": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "8adeed85bbd1": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "9ef215001979": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "520ec69a0a92": {
-    "tries": 2,
-    "why": "arth: Option abbreviations like 'सेमी' and 'मिमी' differ from source full names."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "08e3430448f3": {
-    "tries": 2,
-    "why": "arth: Marathi question added unnecessary extra words changing meaning slightly."
-  },
-  "0495957b9ee8": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "tries": 3,
+    "why": "arth: Option 1 translation does not match source rotation."
   },
   "61469ea42077": {
-    "tries": 2,
-    "why": "arth: Options are not translated and scientific relation is incorrect."
+    "tries": 3,
+    "why": "arth: Source says inversely proportional to pressure but Marathi changed it."
   },
-  "306560f3b7b7": {
-    "tries": 2,
-    "why": "arth: Options are not fully translated into Marathi."
+  "dc42bde69ff1": {
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
-  "f4e96ed6541a": {
+  "45e735cb1f86": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "5c450dd63484": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "f02cad6362b0": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "f8ef43154fd9": {
+    "tries": 3,
+    "why": "sawal me English shabd"
+  },
+  "262be319ed99": {
+    "tries": 3,
+    "why": "arth: Historical fact mismatch in option 4 mapping"
+  },
+  "6dc496b2ab15": {
+    "tries": 3,
+    "why": "arth: Devprayag confluence river pair is incorrect in source and Marathi"
+  },
+  "c4db9d1d3e8b": {
+    "tries": 3,
+    "why": "arth: Historical treaty years in Marathi options do not match source."
+  },
+  "a9af7be35340": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "be1430ea0508": {
+    "tries": 3,
+    "why": "sawal me English shabd"
+  },
+  "013371aaf621": {
+    "tries": 3,
+    "why": "arth: Source asks for singular peak, Marathi asks for plural peaks."
+  },
+  "5892e08fe33e": {
+    "tries": 3,
+    "why": "numbers badle"
+  },
+  "d6f4274baab7": {
+    "tries": 3,
+    "why": "ajeeb akshar"
+  },
+  "487519b3f374": {
+    "tries": 3,
+    "why": "arth: Option 1 and 3 use untranslated or incorrect technical terms."
+  },
+  "e277ade550a2": {
+    "tries": 3,
+    "why": "sawal me English shabd"
+  },
+  "f67fdc3b1670": {
+    "tries": 3,
+    "why": "arth: Typo in the question with 'राजat'."
+  },
+  "b9137351b2a9": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "a840b618aecf": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "4d18373fca3b": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "57b58ca99fe2": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "e5267816a839": {
+    "tries": 3,
+    "why": "options me English shabd"
+  },
+  "76288084511b": {
+    "tries": 3,
+    "why": "arth: Question negation changed from negative to positive."
+  },
+  "1a8bb5b6f811": {
+    "tries": 2,
+    "why": "sawal me English shabd"
+  },
+  "0d789e231181": {
     "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
-  "a8f8b98e1301": {
+  "809775c520e8": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "sawal Devanagari me nahi"
   },
-  "3c864e94d083": {
+  "c3c574180cca": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "sawal Devanagari me nahi"
   },
-  "3bb234d984d5": {
+  "ad986eae2fe2": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "sawal Devanagari me nahi"
   },
-  "a7aa4c03dad5": {
+  "fc05e8fe2523": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "sawal Devanagari me nahi"
   },
-  "dc42bde69ff1": {
+  "1aba7299bb3c": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "sawal Devanagari me nahi"
   },
-  "43b3ce14067e": {
+  "da09b63b940e": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "sawal me English shabd"
   },
-  "45e735cb1f86": {
+  "830705034256": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "sawal Devanagari me nahi"
   },
-  "5c450dd63484": {
+  "6525191b9215": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "options me English shabd"
   },
-  "f02cad6362b0": {
+  "dd01286e1288": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "options me English shabd"
   },
-  "f8ef43154fd9": {
+  "0347d0bf18f5": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "options me English shabd"
   },
-  "262be319ed99": {
+  "ee961d1f18ac": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "ba4e9248599a": {
+  "3ef21c2b1c49": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "6dc496b2ab15": {
+  "95d8e313ea81": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "c4db9d1d3e8b": {
+  "e5de9272d818": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "a9af7be35340": {
+  "0ce7c18e5216": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "d82b137b74f4": {
+  "3723f940c52d": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "8f2dd808ba3d": {
+  "ac347597f45d": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "001b96084d13": {
+  "0360ffd65ec0": {
     "tries": 2,
-    "why": "arth: Text is in Hindi, not translated to Marathi."
+    "why": "options me English shabd"
   },
-  "be1430ea0508": {
+  "f15b9a6d72d7": {
     "tries": 2,
-    "why": "arth: Mixed English word 'from' used in Marathi translation."
+    "why": "options me English shabd"
   },
-  "013371aaf621": {
+  "5867a130df0d": {
     "tries": 2,
-    "why": "arth: Translation changed singular peak to plural peaks."
+    "why": "options me English shabd"
   },
-  "5892e08fe33e": {
+  "d2f977c13d35": {
+    "tries": 2,
+    "why": "options me English shabd"
+  },
+  "9050f855df24": {
+    "tries": 2,
+    "why": "options me English shabd"
+  },
+  "8bdd13c6f95f": {
+    "tries": 2,
+    "why": "options me English shabd"
+  },
+  "b842978c4f45": {
+    "tries": 2,
+    "why": "arth: Option 3 contains untranslated Hindi text."
+  },
+  "5c270d7e39db": {
+    "tries": 2,
+    "why": "ajeeb akshar"
+  },
+  "28c48322bdcb": {
+    "tries": 2,
+    "why": "options me English shabd"
+  },
+  "43d64a171740": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "1db08cce3930": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "5365aec7c298": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "6fed3c8351fa": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "0ca283afcb38": {
+    "tries": 2,
+    "why": "sawal me English shabd"
+  },
+  "4f3371954a79": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "b500a777b974": {
+    "tries": 2,
+    "why": "ajeeb akshar"
+  },
+  "1110f3989ab9": {
+    "tries": 2,
+    "why": "arth: Option 4 translated as सोम instead of सोन."
+  },
+  "090432301075": {
+    "tries": 2,
+    "why": "ajeeb akshar"
+  },
+  "056e054ee6e7": {
     "tries": 2,
     "why": "numbers badle"
   },
-  "6b50b8734c7d": {
+  "c9acbc9243d0": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "options me English shabd"
   },
-  "1cda3d830547": {
+  "5c2aafda0c1b": {
     "tries": 2,
-    "why": "arth: Question contains conversational confusion and options are not translated."
+    "why": "arth: Question contains untranslated Hindi text instead of Marathi."
   },
-  "71636186c0e3": {
+  "613f2e0b6723": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "sawal Hindi me hai"
   },
-  "ef038a35c354": {
+  "6451afa308d8": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
+    "why": "numbers badle"
   },
-  "27ff3d850fa2": {
+  "4d1dcf4be875": {
     "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "794f25674bcc": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "b72afbe2324b": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "d6f4274baab7": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "0e6650e23ab3": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "4489f2b906da": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "ee64f12f03e3": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "487519b3f374": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "e277ade550a2": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "233b55f479f3": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "916fa8f9daa7": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi and grammar error."
-  },
-  "03eb4867de8c": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "f67fdc3b1670": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "b2632c3bc60d": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "2c3b83b49b6a": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "4e6fb2787668": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "95fdf3b94903": {
-    "tries": 2,
-    "why": "arth: Options are not translated into Marathi."
-  },
-  "fd3029a8c248": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "3bd21d325c44": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "b9137351b2a9": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "a840b618aecf": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "4d18373fca3b": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "57b58ca99fe2": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "e5267816a839": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "cb6968863cad": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "55d8a383d844": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "ad28cb400791": {
-    "tries": 2,
-    "why": "arth: Text is in Hindi, not Marathi"
-  },
-  "f14e36bfc6ce": {
-    "tries": 2,
-    "why": "arth: Translation of the question is unnatural and grammatically incorrect."
-  },
-  "76288084511b": {
-    "tries": 2,
-    "why": "arth: Marathi asks about event that occurred instead of did not occur."
+    "why": "arth: Typo in the fourth option (आघानी instead of अफगाणी)."
   }
 }
