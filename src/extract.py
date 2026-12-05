@@ -13,7 +13,7 @@ Rules:
 5. "explanation" is a short explanation (maximum 2 sentences, in Hindi) based on what the teacher said. Use an empty string if there is none.
 6. "topic" is a short topic name such as History, Algebra, Coding-Decoding.
 7. Skip questions that depend on a figure or diagram that cannot be written as text.
-8. Do not repeat the same question twice.
+8. The video shows each question in Hindi and English together. That is ONE question. Output it once, using the Hindi text if present. Never output the English version again as a separate question.
 Return only a JSON array."""
 
 SCHEMA = {
