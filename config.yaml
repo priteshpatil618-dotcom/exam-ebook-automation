@@ -25,3 +25,6 @@ books:
       - "SSC CHSL Maths previous year questions"
       - "SSC CHSL Reasoning PYQ"
       - "SSC CHSL Reasoning previous year questions"
+gemini_models: ["gemini-3-flash-preview", "gemini-2.5-flash"]
+max_minutes_per_run: 120
+extract_until: 1150
