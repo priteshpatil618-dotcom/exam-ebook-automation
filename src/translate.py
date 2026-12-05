@@ -17,8 +17,11 @@ Rules:
 4. Translate English options too. Write names of people, places, books, schemes and organisations in Marathi (Devanagari). Do NOT leave English words in the options. Keep only well known capital-letter abbreviations such as LIC, GST, IIT, ISRO.
 5. Return exactly 4 options in the same order. Do not add (a), (b), 1., 2. in front of options.
 6. Keep list numbers and line breaks that are inside the question text (like 1. 2. 3. statements). Keep blanks as ______.
-7. Translate the explanation to Marathi in at most 2 short sentences. Return an empty string if the source explanation is empty.
+7. Translate the explanation to Marathi in at most 2 short sentences. The explanation must be Marathi only, with no Hindi words. Return an empty string if the source explanation is empty.
 8. Do not answer the question, do not add information, do not create new questions.
+9. Translate the MEANING into natural Marathi, never word by word. Do not translate a Hindi word by its look-alike Marathi word. Examples: नौका दौड़ = नौका शर्यत (दौड़ is a race, never दौरा); भारत छोड़ो आंदोलन = भारत छोडो आंदोलन (छोड़ो is never सोडा); आवर्तकाल = आवर्तकाळ (not वेळ मर्यादा); "A से अधिक" = "Aपेक्षा जास्त" (not "Aनुसार"); जगत पिता (not जगात पिता).
+10. Use Maharashtra textbook spelling: कॅनडा, फ्रान्स, बॅडमिंटन, ऑस्ट्रेलिया, अमेरिका, लिव्हरपूल, अर्थसंकल्प, कोणी (never कोनी), उंच, शिखर. Spell foreign names by their real pronunciation (for example Lake Erie = इरी सरोवर, Taungya = टांग्या शेती).
+11. Keep who/what exactly as in the source: do not swap subject and object, and keep the tense natural (past events in past tense).
 Return only a JSON array of objects with id, q, options, explanation.
 
 Items:
@@ -28,7 +31,8 @@ VF_PROMPT = """You check Marathi translations of SSC exam MCQs against the sourc
 For EACH item return ok = true if the Marathi is real Marathi (not Hindi, not English) AND:
 - the Marathi question has the same meaning as the source, including any negation (not, except, नहीं, सिवाय);
 - every Marathi option has the same meaning as the source option at the SAME position (1 to 4);
-- no number, date, name or symbol was changed, added or dropped.
+- no number, date, name or symbol was changed, added or dropped;
+- no word was wrongly translated by a look-alike word (for example race turned into tour, or leave turned into soda).
 Ignore small style differences, singular/plural, spelling variants and unit abbreviations.
 Return ok = false and issue (at most 12 words) only for real problems: untranslated text, wrong meaning, wrong or missing negation, wrong number or name, or unnatural broken Marathi.
 Return only a JSON array of objects with id, ok, issue.
@@ -71,6 +75,11 @@ ORD = re.compile(r"\b\d+\s?(st|nd|rd|th)\b", re.I)
 HINDI = {"है", "हैं", "में", "को", "और", "कौन", "किस", "किसने", "किसका",
          "किसकी", "किसके", "कौनसा", "कौनसी", "था", "थी", "थे", "नहीं",
          "केवल", "सभी", "कोई", "दोनों", "इनमें", "किया", "हुआ", "हुई"}
+HINDI_EXP = HINDI | {"कहते", "कहलाता", "कहलाती", "कहा", "जाता", "जाती", "जाते",
+                     "वाला", "वाली", "वाले", "द्वारा", "लिए", "यह", "वह", "उसे",
+                     "इसे", "तक", "सबसे", "बनाया", "करते", "करता", "लगभग",
+                     "इसका", "इसकी", "इसके", "उसका", "उसकी", "उसके", "थीं",
+                     "गया", "गई", "गए", "थे", "रहा", "रही", "रहे"}
 
 
 def load(path, default):
@@ -107,8 +116,8 @@ def dev_ratio(s):
     return sum(1 for c in letters if DEV.match(c)) / len(letters)
 
 
-def hindi_hits(text):
-    return sum(1 for w in re.findall(r"[\u0900-\u097F]+", text) if w in HINDI)
+def hindi_hits(text, words=HINDI):
+    return sum(1 for w in re.findall(r"[\u0900-\u097F]+", text) if w in words)
 
 
 def latin_words(text):
@@ -157,7 +166,8 @@ def check(it, out):
 def check_exp(src_exp, exp):
     if not exp:
         return True
-    return dev_ratio(exp) >= 0.4 and nums(src_exp) == nums(exp) and hindi_hits(exp) == 0
+    return (dev_ratio(exp) >= 0.4 and nums(src_exp) == nums(exp)
+            and hindi_hits(exp, HINDI_EXP) == 0)
 
 
 def call(prompt, models, schema):
@@ -251,6 +261,8 @@ def main():
                 mark(failed, d["id"], "purana: " + why)
                 removed += 1
             else:
+                if not check_exp(it.get("explanation", ""), d.get("explanation", "")):
+                    d["explanation"] = ""
                 done.append(d)
         have = {d["id"] for d in done}
 
