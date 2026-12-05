@@ -1,0 +1,15 @@
+exam_key: chsl
+exam_name: "SSC CHSL"
+channels:
+  - handle: sscadda247
+queries:
+  - "SSC CHSL previous year questions"
+  - "SSC CHSL PYQ"
+  - "CHSL PYQ maths"
+  - "CHSL PYQ reasoning"
+  - "CHSL PYQ english"
+  - "CHSL PYQ GK GS"
+title_must_contain_any: ["chsl"]
+title_hint_any: ["pyq", "previous year", "previous years", "solution", "solved"]
+min_duration_min: 10
+max_pending: 40
