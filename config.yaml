@@ -15,6 +15,7 @@ max_verify_batches_per_run: 40
 books:
   - key: gkgs
     name: "SSC CHSL GK GS"
+    media_resolution: "MEDIA_RESOLUTION_LOW"
     title_any: ["gk", "history", "polity", "geography"]
     queries:
       - "SSC CHSL GK GS PYQ"
@@ -23,6 +24,7 @@ books:
       - "CHSL polity geography PYQ"
   - key: mathreason
     name: "SSC CHSL Maths Reasoning"
+    media_resolution: "MEDIA_RESOLUTION_MEDIUM"
     title_any: ["math", "reasoning"]
     queries:
       - "SSC CHSL Maths PYQ"
