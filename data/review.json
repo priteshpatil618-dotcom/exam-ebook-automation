@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "item": {
+      "question": "निम्न में से किस दर्शन का मत है कि वेद शाश्वत सत्य है ?",
+      "options": [
+        "Sankhya/सांख्य",
+        "Vaisheshik/वैशेषिक",
+        "Mimaansa/मीमांसा",
+        "Justice/न्याय",
+        "Yoga/योग"
+      ],
+      "answer": 3,
+      "explanation": "मीमांसा दर्शन का मानना है कि वेद शाश्वत और अपौरुषेय हैं।",
+      "topic": "History"
+    }
+  },
+  {
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "item": {
+      "question": "Which of the following philosophy holds that Wade is eternal truth?",
+      "options": [
+        "Sankhya/सांख्य",
+        "Vaisheshik/वैशेषिक",
+        "Mimaansa/मीमांसा",
+        "Justice/न्याय",
+        "Yoga/योग"
+      ],
+      "answer": 4,
+      "explanation": "मीमांसा या न्याय दर्शन वेदों को शाश्वत सत्य मानते हैं।",
+      "topic": "History"
+    }
+  }
+]
