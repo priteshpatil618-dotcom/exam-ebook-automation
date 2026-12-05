@@ -1,338 +1,222 @@
 {
-  "ff4bb9ee302b": {
-    "tries": 3,
-    "why": "sawal me English shabd"
-  },
   "b2a2849b3804": {
-    "tries": 3,
-    "why": "arth: Marathi uses Hindi words like kabooliyat."
+    "tries": 4,
+    "why": "arth: Spelling mistake in option 4: फिराजशाह should be फिरोजशाह."
   },
   "b5d80d675f05": {
-    "tries": 3,
-    "why": "sawal Devanagari me nahi"
+    "tries": 4,
+    "why": "sawal me English shabd"
   },
   "66cab7ff0144": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "2a5ab807c4e7": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "250be0236c10": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "b0a240005d2a": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "ec5054260539": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "c4315297a739": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "0eb446398248": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "9ed0351eb674": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "47481e704284": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "680d7efa6734": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "497cd9f92c18": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "1a14bbfca546": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "8adeed85bbd1": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "9ef215001979": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "08e3430448f3": {
-    "tries": 3,
-    "why": "arth: Option 1 translation does not match source rotation."
+    "tries": 4,
+    "why": "options me English shabd"
   },
   "61469ea42077": {
-    "tries": 3,
-    "why": "arth: Source says inversely proportional to pressure but Marathi changed it."
+    "tries": 4,
+    "why": "options me English shabd"
   },
   "dc42bde69ff1": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "45e735cb1f86": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "5c450dd63484": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "f02cad6362b0": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "f8ef43154fd9": {
-    "tries": 3,
-    "why": "sawal me English shabd"
+    "tries": 4,
+    "why": "sawal Devanagari me nahi"
   },
   "262be319ed99": {
-    "tries": 3,
-    "why": "arth: Historical fact mismatch in option 4 mapping"
+    "tries": 4,
+    "why": "arth: Historical facts mismatch: Aihole/Mandsaur inscriptions are mismatched in source."
   },
   "6dc496b2ab15": {
-    "tries": 3,
-    "why": "arth: Devprayag confluence river pair is incorrect in source and Marathi"
+    "tries": 4,
+    "why": "arth: Geographical facts mismatch: Devprayag confluence is Bhagirathi and Alaknanda."
   },
   "c4db9d1d3e8b": {
-    "tries": 3,
-    "why": "arth: Historical treaty years in Marathi options do not match source."
+    "tries": 4,
+    "why": "sawal me English shabd"
   },
   "a9af7be35340": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
-  },
-  "be1430ea0508": {
-    "tries": 3,
-    "why": "sawal me English shabd"
-  },
-  "013371aaf621": {
-    "tries": 3,
-    "why": "arth: Source asks for singular peak, Marathi asks for plural peaks."
   },
   "5892e08fe33e": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
-  "d6f4274baab7": {
-    "tries": 3,
-    "why": "ajeeb akshar"
-  },
-  "487519b3f374": {
-    "tries": 3,
-    "why": "arth: Option 1 and 3 use untranslated or incorrect technical terms."
-  },
   "e277ade550a2": {
-    "tries": 3,
-    "why": "sawal me English shabd"
-  },
-  "f67fdc3b1670": {
-    "tries": 3,
-    "why": "arth: Typo in the question with 'राजat'."
-  },
-  "b9137351b2a9": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "a840b618aecf": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "4d18373fca3b": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "57b58ca99fe2": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "e5267816a839": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "76288084511b": {
-    "tries": 3,
-    "why": "arth: Question negation changed from negative to positive."
-  },
-  "1a8bb5b6f811": {
-    "tries": 2,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "0d789e231181": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "arth: Falcon translated as sasa which means rabbit."
   },
   "809775c520e8": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "c3c574180cca": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "ad986eae2fe2": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "fc05e8fe2523": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "1aba7299bb3c": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "da09b63b940e": {
-    "tries": 2,
-    "why": "sawal me English shabd"
-  },
-  "830705034256": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "6525191b9215": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "dd01286e1288": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "0347d0bf18f5": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "ee961d1f18ac": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "3ef21c2b1c49": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "95d8e313ea81": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "e5de9272d818": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "0ce7c18e5216": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "3723f940c52d": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "ac347597f45d": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "0360ffd65ec0": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "f15b9a6d72d7": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "5867a130df0d": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "d2f977c13d35": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "9050f855df24": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "8bdd13c6f95f": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "b842978c4f45": {
-    "tries": 2,
-    "why": "arth: Option 3 contains untranslated Hindi text."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "5c270d7e39db": {
-    "tries": 2,
-    "why": "ajeeb akshar"
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "28c48322bdcb": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "43d64a171740": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "1db08cce3930": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "arth: Marathi question has typo ग्रामसवेश instead of ग्रामसभेस."
   },
   "5365aec7c298": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "6fed3c8351fa": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "arth: Tocopherol deficiency causes sterility, not beriberi (thiamine deficiency)."
   },
   "0ca283afcb38": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "4f3371954a79": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "b500a777b974": {
-    "tries": 2,
-    "why": "ajeeb akshar"
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "1110f3989ab9": {
-    "tries": 2,
-    "why": "arth: Option 4 translated as सोम instead of सोन."
-  },
-  "090432301075": {
-    "tries": 2,
-    "why": "ajeeb akshar"
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "056e054ee6e7": {
-    "tries": 2,
-    "why": "numbers badle"
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "c9acbc9243d0": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "5c2aafda0c1b": {
-    "tries": 2,
-    "why": "arth: Question contains untranslated Hindi text instead of Marathi."
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "613f2e0b6723": {
-    "tries": 2,
-    "why": "sawal Hindi me hai"
+    "tries": 3,
+    "why": "options me English shabd"
   },
   "6451afa308d8": {
-    "tries": 2,
-    "why": "numbers badle"
-  },
-  "4d1dcf4be875": {
-    "tries": 2,
-    "why": "arth: Typo in the fourth option (आघानी instead of अफगाणी)."
+    "tries": 3,
+    "why": "options me English shabd"
   }
 }

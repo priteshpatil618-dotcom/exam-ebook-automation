@@ -1,20 +1,8 @@
 [
   {
-    "id": "ff4bb9ee302b",
-    "why": "sawal me English shabd",
-    "tries": 3,
-    "q": "प्राथमिक इंद्रधनुष में कौन सा रंग अंदर की तरफ होता है?\nWhich color is on the inside of a primary rainbow?",
-    "options": [
-      "लाल / Red",
-      "बैंगनी / Violet",
-      "नीला / Blue",
-      "हरा / Green"
-    ]
-  },
-  {
     "id": "b2a2849b3804",
-    "why": "arth: Marathi uses Hindi words like kabooliyat.",
-    "tries": 3,
+    "why": "arth: Spelling mistake in option 4: फिराजशाह should be फिरोजशाह.",
+    "tries": 4,
     "q": "कबूलियत और पट्टा प्रथा किसने शुरू की थी?\nWho introduced the system of Qabuliyat and Patta?",
     "options": [
       "अलाउद्दीन खिलजी / Alauddin Khilji",
@@ -25,8 +13,8 @@
   },
   {
     "id": "b5d80d675f05",
-    "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "why": "sawal me English shabd",
+    "tries": 4,
     "q": "टोडा जनजाति किस प्रदेश में निवास करती है?\nIn which state does the Toda tribe reside?",
     "options": [
       "तमिलनाडु / Tamilnadu",
@@ -38,7 +26,7 @@
   {
     "id": "66cab7ff0144",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "कोल डैम परियोजना किस नदी पर स्थित है?\nOn which river is the Kol Dam Project located?",
     "options": [
       "सतलज नदी / Satluj River",
@@ -50,7 +38,7 @@
   {
     "id": "2a5ab807c4e7",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "इनमें से कौन ऋग्वेद से संबंधित है?\nWhich of these is related to the Rigveda?",
     "options": [
       "अध्वर्यु / Addhvaryu",
@@ -62,7 +50,7 @@
   {
     "id": "250be0236c10",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "निम्न में से सर्वप्रथम कौन सी घटना घटी थी?\nWhich of the following events occurred first?",
     "options": [
       "गांधीजी - इरविन पैक्ट / Gandhiji - Irwin Pact",
@@ -74,7 +62,7 @@
   {
     "id": "b0a240005d2a",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "प्रथम विश्व युद्ध में एक ग्रुप के सदस्य कौन सा देश नहीं है?\nWhich country was not a member of a group during World War I?",
     "options": [
       "जर्मनी / Germany",
@@ -86,7 +74,7 @@
   {
     "id": "ec5054260539",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "राइज ऑफ द मराठा पावर किसने लिखा है?\nWho wrote Rise of the Maratha Power?",
     "options": [
       "संत ज्ञानेश्वर / Saint Gyaneshwar",
@@ -98,7 +86,7 @@
   {
     "id": "c4315297a739",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "मानव के दुर्व्यापार और बलात्श्रम का प्रतिषेध किस अनुच्छेद से संबंधित है?\nWhich Article deals with the prohibition of trafficking in human beings and forced labor?",
     "options": [
       "अनुच्छेद 14 / Article 14",
@@ -110,7 +98,7 @@
   {
     "id": "0eb446398248",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "उत्तरी गोलार्ध में अल्पतम दिवस लम्बाई (सबसे छोटा दिन) कब होता है?",
     "options": [
       "21 मार्च / March 21",
@@ -122,7 +110,7 @@
   {
     "id": "9ed0351eb674",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "सूर्य व पृथ्वी के बीच अधिकतम दूरी होती है?",
     "options": [
       "3 जनवरी / January 3",
@@ -132,81 +120,9 @@
     ]
   },
   {
-    "id": "47481e704284",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "भारत संविधान के भाग IV का अनुच्छेद 43 (B) किससे संबंधित है?",
-    "options": [
-      "पंचायतें / Panchayats",
-      "पर्यावरण संरक्षण / Environmental Protection",
-      "सहकारी समितियों / Cooperative Societies",
-      "ग्राम उद्योग / Village Industries"
-    ]
-  },
-  {
-    "id": "680d7efa6734",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "भारतीय संविधान के अंतर्गत धन का केन्द्रीकरण किसका उल्लंघन करता है?",
-    "options": [
-      "मौलिक अधिकार / Fundamental Rights",
-      "प्रस्तावना / Preamble",
-      "राज्य के नीति निदेशक तत्व / Directive Principles of State Policy",
-      "मौलिक कर्तव्य / Fundamental Duties"
-    ]
-  },
-  {
-    "id": "497cd9f92c18",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "निम्नलिखित में से कौन सा अनुच्छेद उपराष्ट्रपति के चुनाव से संबंधित है?",
-    "options": [
-      "अनुच्छेद 63 / Article 63",
-      "अनुच्छेद 64 / Article 64",
-      "अनुच्छेद 65 / Article 65",
-      "अनुच्छेद 66 / Article 66"
-    ]
-  },
-  {
-    "id": "1a14bbfca546",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "अगले उपराष्ट्रपति का चुनाव निवर्तमान उपराष्ट्रपति के पद की अवधि की समाप्ति के ....... के भीतर होता है?",
-    "options": [
-      "30 दिन / 30 days",
-      "45 दिन / 45 days",
-      "90 दिन / 90 days",
-      "60 दिन / 60 days"
-    ]
-  },
-  {
-    "id": "8adeed85bbd1",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "राज्यसभा के उपाध्यक्ष को किसके द्वारा चुना जाता है?",
-    "options": [
-      "राष्ट्रपति द्वारा / By the President",
-      "राज्यसभा के सदस्यों द्वारा / By the members of the Rajya Sabha",
-      "लोकसभा द्वारा / By the Lok Sabha",
-      "प्रधानमंत्री द्वारा / By the Prime Minister"
-    ]
-  },
-  {
-    "id": "9ef215001979",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "भारत का सर्वोच्च न्यायालय .......... को अस्तित्व में आया ।",
-    "options": [
-      "15 अगस्त 1947 / 15 August 1947",
-      "26 जनवरी 1950 / 26 January 1950",
-      "26 नवंबर 1949 / 26 November 1949",
-      "2 अक्टूबर 1950 / 2 October 1950"
-    ]
-  },
-  {
     "id": "08e3430448f3",
-    "why": "arth: Option 1 translation does not match source rotation.",
-    "tries": 3,
+    "why": "options me English shabd",
+    "tries": 4,
     "q": "किसी वस्तु की 'इधर-उधर' या 'आगे-पीछे' गति को क्या कहा जाता है?",
     "options": [
       "घूर्णन / Rotation",
@@ -217,8 +133,8 @@
   },
   {
     "id": "61469ea42077",
-    "why": "arth: Source says inversely proportional to pressure but Marathi changed it.",
-    "tries": 3,
+    "why": "options me English shabd",
+    "tries": 4,
     "q": "किस नियम के अनुसार स्थिर तापमान पर गैस का आयतन दाब के अनुक्रमानुपाती होता है?",
     "options": [
       "चार्ल्स का नियम / Charles's Law",
@@ -230,7 +146,7 @@
   {
     "id": "dc42bde69ff1",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "प्रथम पेपरलेस बजट किस वर्ष छपा था?\nIn which year was the first paperless budget printed?",
     "options": [
       "2017",
@@ -242,7 +158,7 @@
   {
     "id": "45e735cb1f86",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "नॉट्रे – डेम कैथेड्रल कहाँ स्थित है?",
     "options": [
       "रोम / Rome",
@@ -254,7 +170,7 @@
   {
     "id": "5c450dd63484",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "रेनमिनबी किस देश की मुद्रा है?",
     "options": [
       "जापान / Japan",
@@ -266,7 +182,7 @@
   {
     "id": "f02cad6362b0",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "निम्नलिखित में से कौन सा युग्म सही सुमेलित है?",
     "options": [
       "ओरछा – बेतवा नदी / Orchha – Betwa River",
@@ -277,8 +193,8 @@
   },
   {
     "id": "f8ef43154fd9",
-    "why": "sawal me English shabd",
-    "tries": 3,
+    "why": "sawal Devanagari me nahi",
+    "tries": 4,
     "q": "सही मिलान कीजिए -\n1. चन्द्रगुप्त मौर्य - कौटिल्य / Chandragupta Maurya - Kautilya\n2. सिकंदर महान - अरस्तू / Alexander the Great - Aristotle\n3. अरस्तू - प्लेटो / Aristotle - Plato\n4. महात्मा गांधी - गोपाल कृष्ण गोखले / Mahatma Gandhi - Gopal Krishna Gokhale\nकौन सही सुमेलित है?",
     "options": [
       "1, 2 और 3",
@@ -289,8 +205,8 @@
   },
   {
     "id": "262be319ed99",
-    "why": "arth: Historical fact mismatch in option 4 mapping",
-    "tries": 3,
+    "why": "arth: Historical facts mismatch: Aihole/Mandsaur inscriptions are mismatched in source.",
+    "tries": 4,
     "q": "सही मिलान कीजिए -\n1. हाथीगुम्फा अभिलेख - कलिंग राज खारवेल / Hathigumpha Inscription - King Kharavela of Kalinga\n2. जूनागढ़ अभिलेख - रुद्रदमन / Junagadh Inscription - Rudradaman\n3. ऐहोल अभिलेख - मालवा नरेश यशोवर्मन / Aihole Inscription - Yashovarman, King of Malwa\n4. मन्दसौर अभिलेख - पुलकेशिन II / Mandsaur Inscription - Pulakeshin II\nकौन सही सुमेलित है?",
     "options": [
       "1, 2 और 3",
@@ -301,8 +217,8 @@
   },
   {
     "id": "6dc496b2ab15",
-    "why": "arth: Devprayag confluence river pair is incorrect in source and Marathi",
-    "tries": 3,
+    "why": "arth: Geographical facts mismatch: Devprayag confluence is Bhagirathi and Alaknanda.",
+    "tries": 4,
     "q": "सही मिलान कीजिए -\n1. देवप्रयाग - भागीरथी + यमुना / Devprayag - Bhagirathi + Yamuna\n2. रुद्रप्रयाग - मन्दाकिनी + अलकनंदा / Rudraprayag - Mandakini + Alaknanda\n3. कर्णप्रयाग - पिण्डार + अलकनंदा / Karnaprayag - Pindar + Alaknanda\n4. विष्णुप्रयाग - धौलीगंगा + अलकनंदा / Dhauliganga + Alaknanda\nकौन सही सुमेलित है?",
     "options": [
       "1, 2 और 3",
@@ -313,8 +229,8 @@
   },
   {
     "id": "c4db9d1d3e8b",
-    "why": "arth: Historical treaty years in Marathi options do not match source.",
-    "tries": 3,
+    "why": "sawal me English shabd",
+    "tries": 4,
     "q": "मराठों की संधि पर विचार कीजिए -\n1. पुरंदर की संधि – 1665 / Treaty of Purandar – 1665\n2. वडगांव की संधि – 1802 / Treaty of Wadgaon – 1802\n3. सालाबाई की संधि – 1782 / Treaty of Salbai – 1782\n4. बसई की संधि – 1779 / Treaty of Bassein – 1779\nकौन से कथन सही हैं?",
     "options": [
       "1 और 3 / 1 and 3",
@@ -326,7 +242,7 @@
   {
     "id": "a9af7be35340",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "निम्नलिखित में से कौन सा पुरापाषाणकालीन (पुराने पत्थर के लोगों का मुख्य व्यवसाय था?",
     "options": [
       "कृषि (Agriculture)",
@@ -336,33 +252,9 @@
     ]
   },
   {
-    "id": "be1430ea0508",
-    "why": "sawal me English shabd",
-    "tries": 3,
-    "q": "संत कबीर ने अपना आध्यात्मिक प्रशिक्षण _________ नामक गुरु से प्राप्त किया",
-    "options": [
-      "Muktanand / मुक्तानंद",
-      "ChidaNand Swami / चिदानंद स्वामी",
-      "Saravanand / शारवानंद",
-      "Ramananda / रामानंद"
-    ]
-  },
-  {
-    "id": "013371aaf621",
-    "why": "arth: Source asks for singular peak, Marathi asks for plural peaks.",
-    "tries": 3,
-    "q": "प्रायद्वीपीय भारत की सबसे ऊँची चोटी कौन सी है?",
-    "options": [
-      "K2",
-      "Anai Mudi",
-      "Kangchenjunga",
-      "Kamet"
-    ]
-  },
-  {
     "id": "5892e08fe33e",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "______ was the capital of Magadha before the 4th century BCE.",
     "options": [
       "Rajagriha / राजगृह",
@@ -372,33 +264,9 @@
     ]
   },
   {
-    "id": "d6f4274baab7",
-    "why": "ajeeb akshar",
-    "tries": 3,
-    "q": "Which one of the following is known as the 'Pearl city'?",
-    "options": [
-      "Kandla",
-      "Tuticorin",
-      "Hyderabad",
-      "Kochi"
-    ]
-  },
-  {
-    "id": "487519b3f374",
-    "why": "arth: Option 1 and 3 use untranslated or incorrect technical terms.",
-    "tries": 3,
-    "q": "Land and sea-breezes occur due to:",
-    "options": [
-      "Conduction",
-      "Convection",
-      "Radiation",
-      "Tides"
-    ]
-  },
-  {
     "id": "e277ade550a2",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Who introduced the 'Doctrine of Lapse'?",
     "options": [
       "Lytton",
@@ -408,105 +276,9 @@
     ]
   },
   {
-    "id": "f67fdc3b1670",
-    "why": "arth: Typo in the question with 'राजat'.",
-    "tries": 3,
-    "q": "Krishna river does not flow into which of these states?",
-    "options": [
-      "Karnataka",
-      "West Bengal",
-      "Andhra Pradesh",
-      "Maharashtra"
-    ]
-  },
-  {
-    "id": "b9137351b2a9",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "मोरक्को का यात्री इब्नबतूता 14वीं सदी में किसके शासनकाल में भारत आया था?",
-    "options": [
-      "Feroz Shah Tughlaq",
-      "Jalaluddin Khalji",
-      "Alauddin Khilji",
-      "Mohammad Bin Tughlaq"
-    ]
-  },
-  {
-    "id": "a840b618aecf",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "निम्न में से कौन सी नदी मध्य प्रदेश में अमरकंटक पर्वत से निकलती है?",
-    "options": [
-      "Periyar",
-      "Ravi",
-      "Narmada",
-      "Gomati"
-    ]
-  },
-  {
-    "id": "4d18373fca3b",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "भूपेन हजारिका सेतु, जिसे ढोला-सादिया ब्रिज भी कहा जाता है जो असम और ________ को जोड़ता है।",
-    "options": [
-      "Sikkim",
-      "Meghalaya",
-      "West Bengal",
-      "Arunachal Pradesh"
-    ]
-  },
-  {
-    "id": "57b58ca99fe2",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "इल्तुतमिश के शासनकाल के दौरान, विशेष गुलामों को सैन्य सेवा के लिए खरीदा जाता था, जिन्हें के नाम से जाना जाता था।",
-    "options": [
-      "Samanta",
-      "Bandgan",
-      "Iqtadar",
-      "Muktis"
-    ]
-  },
-  {
-    "id": "e5267816a839",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "पृथ्वी अपनी धुरी से चारों ओर घूमती है",
-    "options": [
-      "North to South",
-      "East to West",
-      "South to North",
-      "West to East"
-    ]
-  },
-  {
-    "id": "76288084511b",
-    "why": "arth: Question negation changed from negative to positive.",
-    "tries": 3,
-    "q": "निम्नलिखित में से कौन सी घटना 1919 में नहीं घटी थी?",
-    "options": [
-      "Jallianwala Bagh tragedy place",
-      "Montague Chelmsford Reform",
-      "Partition of Bengal",
-      "Rowlatt Act"
-    ]
-  },
-  {
-    "id": "1a8bb5b6f811",
-    "why": "sawal me English shabd",
-    "tries": 2,
-    "q": "The original promoters of the idea of \"survival of the fittest\" –",
-    "options": [
-      "Darwin/डार्विन",
-      "Wallace/वैलैस",
-      "Spencer/स्पेंसर",
-      "Mandel/मेण्डल"
-    ]
-  },
-  {
     "id": "0d789e231181",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "arth: Falcon translated as sasa which means rabbit.",
+    "tries": 3,
     "q": "बाज एवं युवा सरदार का चित्र किसकी कृति है?\nWhose work is the painting 'The Falcon and the Young Sardar'?",
     "options": [
       "सतीश गुजराल / Satish Gujarat",
@@ -517,8 +289,8 @@
   },
   {
     "id": "809775c520e8",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "वैश्विक भूख सूचकांक कौन सी संस्था जारी करती है?\nWhich organization releases the Global Hunger Index?",
     "options": [
       "विश्व आर्थिक मंच / WEF",
@@ -528,81 +300,9 @@
     ]
   },
   {
-    "id": "c3c574180cca",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "जनरल मोटर्स किस देश की प्रसिद्ध कार कंपनी है?\nGeneral Motors is a famous car company from which country?",
-    "options": [
-      "दक्षिण कोरिया / South Korea",
-      "अमेरिका / America",
-      "जापान / Japan",
-      "जर्मनी / Germany"
-    ]
-  },
-  {
-    "id": "ad986eae2fe2",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "LIC की स्थापना कब की गयी थी?\nWhen was LIC established?",
-    "options": [
-      "1975",
-      "1956",
-      "1982",
-      "1964"
-    ]
-  },
-  {
-    "id": "fc05e8fe2523",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "संघ की राजभाषा से संबंधित कौन सा अनुच्छेद है?\nWhich article relates to the Official Language of the Union?",
-    "options": [
-      "330",
-      "343",
-      "161",
-      "226"
-    ]
-  },
-  {
-    "id": "1aba7299bb3c",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "बास्केटबॉल में कितने खिलाड़ी खेलते हैं?\nHow many players play in basketball?",
-    "options": [
-      "9",
-      "7",
-      "5",
-      "6"
-    ]
-  },
-  {
-    "id": "da09b63b940e",
-    "why": "sawal me English shabd",
-    "tries": 2,
-    "q": "पहले फुटबॉल विश्व कप का किताब किसने जीता था?\nWho won the first Football World Cup title?",
-    "options": [
-      "वेस्ट इंडीज / West Indies",
-      "भारत / India",
-      "उरुग्वे / Uruguay",
-      "पाकिस्तान / Pakistan"
-    ]
-  },
-  {
-    "id": "830705034256",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "दो बिंदुओं के बीच विभवान्तर मापने के लिए किसका प्रयोग होता है?\nWhat is used to measure the potential difference between two points?",
-    "options": [
-      "अमीटर / Ameter",
-      "वोल्टमीटर / Voltmeter",
-      "गैल्वेनोमीटर / Galvanometer",
-      "इनमें से कोई नहीं / NOT"
-    ]
-  },
-  {
     "id": "6525191b9215",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "निम्न में से किसे 'व्हाइट ऑफ द अर्थ' कहा जाता है?",
     "options": [
       "क्रस्ट को / Crust",
@@ -614,7 +314,7 @@
   {
     "id": "dd01286e1288",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "सूर्य तथा पृथ्वी के मध्य ग्रह हैं –",
     "options": [
       "मंगल एवं बुध / Mars and Mercury",
@@ -626,7 +326,7 @@
   {
     "id": "0347d0bf18f5",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "सौरमंडल का सबसे ठंडा ग्रह है?",
     "options": [
       "नेप्च्यून / Neptune",
@@ -638,7 +338,7 @@
   {
     "id": "ee961d1f18ac",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "सी ऑफ ट्रैंकविलिटी कहाँ पर है?",
     "options": [
       "पृथ्वी / Earth",
@@ -650,7 +350,7 @@
   {
     "id": "3ef21c2b1c49",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "किग्री - विंग्री, नीति माना क्या है?",
     "options": [
       "दर्रे / Pass",
@@ -662,7 +362,7 @@
   {
     "id": "95d8e313ea81",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "भारतीय संविधान में द्विसदन प्रणाली की विशेषता ........ के संविधान से ली गई है।",
     "options": [
       "अमेरिका / USA",
@@ -674,7 +374,7 @@
   {
     "id": "e5de9272d818",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "भारतीय संविधान में मौलिक कर्तव्यों की अवधारणा किस देश के संविधान से ली गई है?",
     "options": [
       "सोवियत संघ / Soviet Union",
@@ -686,7 +386,7 @@
   {
     "id": "0ce7c18e5216",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "अनुच्छेद 371 (क) निम्नलिखित में से किस राज्य के संबंध में विशेष उपबंध से संबंधित है?",
     "options": [
       "मिजोरम / Mizoram",
@@ -698,7 +398,7 @@
   {
     "id": "3723f940c52d",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "भारतीय संविधान का कौन सा अनुच्छेद राज्यसभा की संरचना से संबंधित निर्देश देता है?",
     "options": [
       "अनुच्छेद 79 / Article 79",
@@ -710,7 +410,7 @@
   {
     "id": "ac347597f45d",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "केन्द्रीय आसूचना और अन्वेषण ब्यूरो भारतीय संविधान की सातवीं अनुसूची की किस सूची के अंतर्गत आता है?",
     "options": [
       "राज्य सूची / State List",
@@ -722,7 +422,7 @@
   {
     "id": "0360ffd65ec0",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "राज्य लोक सेवा आयोग भारतीय संविधान की सातवीं अनुसूची की किस सूची के अंतर्गत आता है?",
     "options": [
       "संघ सूची / Union List",
@@ -734,7 +434,7 @@
   {
     "id": "f15b9a6d72d7",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "भारतीय संविधान के किस भाग को भारत का मैग्नाकार्टा कहा जाता है?",
     "options": [
       "भाग 4 / Part IV",
@@ -746,7 +446,7 @@
   {
     "id": "5867a130df0d",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "कौन सी रिपोर्ट मौलिक अधिकारों से सम्बंधित नहीं है?",
     "options": [
       "सरकारियो आयोग की रिपोर्ट / Sarkaria Commission Report",
@@ -758,7 +458,7 @@
   {
     "id": "d2f977c13d35",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "भारत के संविधान के किस अनुच्छेद के अंतर्गत दोहरे खतरे से किसी भी व्यक्ति को रक्षा प्रदान की जाती है?",
     "options": [
       "अनुच्छेद 21 / Article 21",
@@ -770,7 +470,7 @@
   {
     "id": "9050f855df24",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "संपत्ति के मौलिक अधिकार को कब समाप्त किया गया था?",
     "options": [
       "1982 में 46वें संशोधन द्वारा / By 46th Amendment in 1982",
@@ -782,7 +482,7 @@
   {
     "id": "8bdd13c6f95f",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "मौलिक अधिकार को लागू करने की शक्ति किसके पास है?",
     "options": [
       "संसद / Parliament",
@@ -793,8 +493,8 @@
   },
   {
     "id": "b842978c4f45",
-    "why": "arth: Option 3 contains untranslated Hindi text.",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "निम्नलिखित में से कौन सा विकल्प सुमेलित नहीं है?",
     "options": [
       "पेनिस्सिलिन – अलेक्जेंडर फ्लेमिंग / Penicillin – Alexander Fleming",
@@ -805,8 +505,8 @@
   },
   {
     "id": "5c270d7e39db",
-    "why": "ajeeb akshar",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "निम्न में से कौन सी घटना सबसे पहले हुई थी?",
     "options": [
       "भारत छोड़ो आंदोलन / Quit India Movement",
@@ -818,7 +518,7 @@
   {
     "id": "28c48322bdcb",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "नोबेल म्यूजियम कहाँ पर स्थित है?",
     "options": [
       "ओस्लो / Oslo",
@@ -829,8 +529,8 @@
   },
   {
     "id": "43d64a171740",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "arth: Marathi question has typo ग्रामसवेश instead of ग्रामसभेस.",
+    "tries": 3,
     "q": "ग्राम सभा से संबंधित अनुच्छेद है?\nWhich article relates to the Gram Sabha?",
     "options": [
       "243A",
@@ -840,21 +540,9 @@
     ]
   },
   {
-    "id": "1db08cce3930",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "ओडिशा का शोक किस नदी को कहते हैं?\nWhich river is known as the 'Sorrow of Odisha'?",
-    "options": [
-      "ब्रह्मपुत्र / Brahmaputra",
-      "कोसी / Kosi",
-      "दामोदर / Damodar",
-      "महानदी / Mahanadi"
-    ]
-  },
-  {
     "id": "5365aec7c298",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "arth: Tocopherol deficiency causes sterility, not beriberi (thiamine deficiency).",
+    "tries": 3,
     "q": "निम्न में से कौन सा युग्म सही सुमेलित नहीं है?\nWhich of the following pairs is not correctly matched?",
     "options": [
       "रेटिनॉल - जीरोफ्थैलमिया / Retinol - Xerophthalmia",
@@ -864,21 +552,9 @@
     ]
   },
   {
-    "id": "6fed3c8351fa",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "पीली क्रान्ति के जनक कौन हैं?\nWho is the father of the Yellow Revolution?",
-    "options": [
-      "सैम पित्रोदा / Sam Pitroda",
-      "हीरालाल चौधरी / Hiralal Chaudhary",
-      "विशाल तिवारी / Vishal Tiwari",
-      "दुर्गेश पटेल / Durgesh Patel"
-    ]
-  },
-  {
     "id": "0ca283afcb38",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "कौन से मौलिक अधिकार गैर नागरिकों को प्राप्त नहीं हैं?\n1. भाषण एवं अभिव्यक्ति की स्वतंत्रता / Freedom of speech and expression\n2. कानून के समक्ष समता / Equality before the law\n3. अल्पसंख्यकों के अधिकार / Rights of minorities\n4. जीवन और स्वतंत्रता का संरक्षण / Protection of life and liberty\nकूट -",
     "options": [
       "1 और 3 / 1 and 3",
@@ -890,7 +566,7 @@
   {
     "id": "4f3371954a79",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "बिम्बिसार किस राजवंश के राजा था?\nBimbisara was the king of which dynasty?",
     "options": [
       "हर्यक / Haryanka",
@@ -901,8 +577,8 @@
   },
   {
     "id": "b500a777b974",
-    "why": "ajeeb akshar",
-    "tries": 2,
+    "why": "sawal Devanagari me nahi",
+    "tries": 3,
     "q": "धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर विभेद का प्रतिषेध किस अनुच्छेद से संबंधित है?\nWhich Article deals with the prohibition of discrimination on grounds of religion, race, caste, sex, or place of birth?",
     "options": [
       "अनुच्छेद 15 / Article 15",
@@ -913,8 +589,8 @@
   },
   {
     "id": "1110f3989ab9",
-    "why": "arth: Option 4 translated as सोम instead of सोन.",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "भारत में कौन सी नदी भ्रंश घाटी से होकर बहती है?",
     "options": [
       "Periyar",
@@ -924,21 +600,9 @@
     ]
   },
   {
-    "id": "090432301075",
-    "why": "ajeeb akshar",
-    "tries": 2,
-    "q": "विश्व का सबसे बड़ा कार्यालय भवन भारत के किस राज्य में स्थित है?",
-    "options": [
-      "Maharashtra",
-      "Gujarat",
-      "Telangana",
-      "Tamil Nadu"
-    ]
-  },
-  {
     "id": "056e054ee6e7",
-    "why": "numbers badle",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "भारत ने कब 'डोमिनियन स्टेटस' प्राप्त किया?",
     "options": [
       "15th January, 1947",
@@ -950,7 +614,7 @@
   {
     "id": "c9acbc9243d0",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "प्रवासी भारतीय दिवस वर्ष के किस दिन मनाया जाता है",
     "options": [
       "10th Jan",
@@ -961,8 +625,8 @@
   },
   {
     "id": "5c2aafda0c1b",
-    "why": "arth: Question contains untranslated Hindi text instead of Marathi.",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में निम्नलिखित में से कौन सा भारत का केंद्र शासित प्रदेश बन गया?",
     "options": [
       "Dadra and Nagar Haveli",
@@ -973,8 +637,8 @@
   },
   {
     "id": "613f2e0b6723",
-    "why": "sawal Hindi me hai",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "बारदोली सत्याग्रह को किसने नेतृत्व प्रदान किया था?",
     "options": [
       "महात्मा गांधी / Mahatma Gandhi",
@@ -985,26 +649,14 @@
   },
   {
     "id": "6451afa308d8",
-    "why": "numbers badle",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "भारत में 1970 में स्थापित पहले बैंक का क्या नाम था?",
     "options": [
       "बैंक ऑफ बंगाल / Bank of Bengal",
       "बैंक ऑफ हिंदुस्तान / Bank of Hindustan",
       "पंजाब नेशनल बैंक / Punjab National Bank",
       "इलाहाबाद बैंक / Allahabad Bank"
-    ]
-  },
-  {
-    "id": "4d1dcf4be875",
-    "why": "arth: Typo in the fourth option (आघानी instead of अफगाणी).",
-    "tries": 2,
-    "q": "पानीपत का प्रथम युद्ध किसके बीच लड़ा गया था ?",
-    "options": [
-      "Babur and Lodi",
-      "Akbar and Hemu",
-      "Mughal and British",
-      "Marathas and Afghani"
     ]
   }
 ]
