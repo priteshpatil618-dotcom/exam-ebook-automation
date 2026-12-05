@@ -315,7 +315,8 @@
     "status": "mismatch",
     "model_answer": 1,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "10323ea2b47f": {
     "status": "ok",
@@ -351,7 +352,8 @@
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "0450aad4264b": {
     "status": "ok",
@@ -549,7 +551,8 @@
     "status": "mismatch",
     "model_answer": 1,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "cf263776fc65": {
     "status": "ok",
@@ -615,7 +618,8 @@
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 1
   },
   "176c55f95681": {
     "status": "ok",
@@ -723,7 +727,8 @@
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "d92458a1da3f": {
     "status": "ok",
@@ -735,7 +740,8 @@
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "60aa8d1d0c69": {
     "status": "ok",
@@ -993,7 +999,8 @@
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 1
   },
   "ec5054260539": {
     "status": "ok",
@@ -1059,7 +1066,8 @@
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "dd01286e1288": {
     "status": "ok",
@@ -1215,7 +1223,8 @@
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "f33ed71e916d": {
     "status": "ok",
@@ -1587,7 +1596,8 @@
     "status": "mismatch",
     "model_answer": 1,
     "video_answer": 4,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "f4e96ed6541a": {
     "status": "ok",
@@ -1791,7 +1801,8 @@
     "status": "mismatch",
     "model_answer": 1,
     "video_answer": 4,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "43b3ce14067e": {
     "status": "ok",
@@ -1815,7 +1826,8 @@
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 0
   },
   "1db08cce3930": {
     "status": "ok",
@@ -1857,7 +1869,8 @@
     "status": "mismatch",
     "model_answer": 1,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "4f3371954a79": {
     "status": "ok",
@@ -1887,7 +1900,8 @@
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 4,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "c4db9d1d3e8b": {
     "status": "ok",
@@ -1953,7 +1967,8 @@
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": "Options list years instead of places, but 1932 is correct for foundation year."
+    "note": "Options list years instead of places, but 1932 is correct for foundation year.",
+    "exp_answer": 3
   },
   "fddf39e76bc4": {
     "status": "ok",
@@ -2277,7 +2292,8 @@
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "4489f2b906da": {
     "status": "ok",
@@ -2289,7 +2305,8 @@
     "status": "mismatch",
     "model_answer": 1,
     "video_answer": 4,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "dfce1bee5e23": {
     "status": "ok",
@@ -2439,199 +2456,232 @@
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "4e8de5451fff": {
     "status": "mismatch",
     "model_answer": 1,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "3bd21d325c44": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "b9137351b2a9": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "a840b618aecf": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "4d18373fca3b": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "57b58ca99fe2": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "e5267816a839": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "cb6968863cad": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "55d8a383d844": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "ad28cb400791": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "7bcf8bed6fa1": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "23d4011f6209": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "8a40affcf6f1": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "8a027d8eec8f": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "92c0ebb3040a": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "486fe4763272": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "80924d031a3a": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "81d4eaccb4f0": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "7af8fdc3e87e": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "090432301075": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "8adf6d36ff34": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "f14e36bfc6ce": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "76288084511b": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "ee80be008107": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "056e054ee6e7": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "81ea19abc659": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "d79ab41e3fce": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "172f9936f26c": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "5682085f0e81": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "51574222c75c": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "c9acbc9243d0": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "08db6892cfc4": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "c78d076f507b": {
     "status": "broken",
@@ -2643,24 +2693,28 @@
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   },
   "ad2bbd1aad66": {
     "status": "mismatch",
     "model_answer": 4,
     "video_answer": 3,
-    "note": ""
+    "note": "",
+    "exp_answer": 4
   },
   "11bc94778759": {
     "status": "mismatch",
     "model_answer": 2,
     "video_answer": 1,
-    "note": ""
+    "note": "",
+    "exp_answer": 2
   },
   "5c2aafda0c1b": {
     "status": "mismatch",
     "model_answer": 3,
     "video_answer": 2,
-    "note": ""
+    "note": "",
+    "exp_answer": 3
   }
 }

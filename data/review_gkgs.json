@@ -21,6 +21,25 @@
     }
   },
   {
+    "id": "a60ec0715e76",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "कैलोमेल (रসকपूर) होता है ?",
+    "options": [
+      "Lead chloride/लेड क्लोराइड",
+      "Mercurous chloride/मर्क्युरस क्लोराइड",
+      "Mercuric chloride/मर्क्युरिक क्लोराइड",
+      "Calcium sulfate/कैल्शियम सल्फेट"
+    ],
+    "answer": 2,
+    "explanation": "कैलोमेल को मर्क्युरस क्लोराइड कहा जाता है।",
+    "topic": "Science",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
     "id": "0a393275c2e0",
     "video": "K3dqfP0BytY",
     "book": "gkgs",
@@ -147,6 +166,25 @@
     }
   },
   {
+    "id": "2617621a0620",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "किसने सहिष्णुता, उदारता और करुणो के त्रिवivid आधार पर राजधर्म की स्थापना की ?",
+    "options": [
+      "Ashok/अशोक",
+      "Akbar/अकबर",
+      "Ranjit Singh/रणजीत सिंह",
+      "Shivaji/शिवाजी"
+    ],
+    "answer": 1,
+    "explanation": "सम्राट अशोक ने बौद्ध धर्म अपनाने के बाद राजधर्म की स्थापना की थी।",
+    "topic": "History",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
     "id": "4785311a3daf",
     "video": "K3dqfP0BytY",
     "book": "gkgs",
@@ -206,7 +244,8 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 2,
-      "note": ""
+      "note": "",
+      "exp_answer": 2
     }
   },
   {
@@ -227,7 +266,8 @@
       "status": "mismatch",
       "model_answer": 2,
       "video_answer": 3,
-      "note": ""
+      "note": "",
+      "exp_answer": 3
     }
   },
   {
@@ -353,7 +393,8 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 3,
-      "note": ""
+      "note": "",
+      "exp_answer": 3
     }
   },
   {
@@ -395,7 +436,8 @@
       "status": "mismatch",
       "model_answer": 3,
       "video_answer": 1,
-      "note": ""
+      "note": "",
+      "exp_answer": 1
     }
   },
   {
@@ -497,10 +539,8 @@
     "explanation": "इंडिया बायोडायवर्सिटी अवार्ड 2021 शाजी एन.एम. को दिया गया है।",
     "topic": "Current Affairs",
     "why": {
-      "status": "time",
-      "model_answer": 1,
-      "video_answer": 1,
-      "note": ""
+      "status": "rule",
+      "note": "akshar garbled"
     }
   },
   {
@@ -521,7 +561,8 @@
       "status": "mismatch",
       "model_answer": 2,
       "video_answer": 3,
-      "note": ""
+      "note": "",
+      "exp_answer": 3
     }
   },
   {
@@ -542,7 +583,8 @@
       "status": "mismatch",
       "model_answer": 2,
       "video_answer": 3,
-      "note": ""
+      "note": "",
+      "exp_answer": 3
     }
   },
   {
@@ -644,10 +686,8 @@
     "explanation": "दिल्ली पैक्ट (गांधी-इरविन समझौता) 1931 में हुआ था।",
     "topic": "History",
     "why": {
-      "status": "broken",
-      "model_answer": 1,
-      "video_answer": 1,
-      "note": "Duplicate option 1932"
+      "status": "rule",
+      "note": "options repeat"
     }
   },
   {
@@ -689,14 +729,15 @@
       "status": "mismatch",
       "model_answer": 4,
       "video_answer": 1,
-      "note": ""
+      "note": "",
+      "exp_answer": 1
     }
   },
   {
     "id": "fba9e00c7492",
     "video": "gj7PKYE0Rec",
     "book": "gkgs",
-    "q": "9. जेट धाराएं प्रायः कहाँ पाई जाती है?",
+    "q": "जेट धाराएं प्रायः कहाँ पाई जाती है?",
     "options": [
       "ओजोनमंडल में / In the ozonosphere",
       "मध्यमंडल में / In the mesosphere",
@@ -710,14 +751,15 @@
       "status": "mismatch",
       "model_answer": 3,
       "video_answer": 2,
-      "note": ""
+      "note": "",
+      "exp_answer": 2
     }
   },
   {
     "id": "06cb7b17651f",
     "video": "gj7PKYE0Rec",
     "book": "gkgs",
-    "q": "10. निम्नलिखित में से किसे भारतीय संविधान की आत्मा के रूप में वर्णित किया गया है?",
+    "q": "निम्नलिखित में से किसे भारतीय संविधान की आत्मा के रूप में वर्णित किया गया है?",
     "options": [
       "राज्य के नीति निदेशक तत्व / Directive Principles of State Policy",
       "मौलिक अधिकार / Fundamental Rights",
@@ -731,14 +773,34 @@
       "status": "mismatch",
       "model_answer": 3,
       "video_answer": 2,
-      "note": ""
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "f33ed71e916d",
+    "video": "gj7PKYE0Rec",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा भारतीय संविधान में स्वतंत्रता के अधिकार का एक प्रकार नहीं है?",
+    "options": [
+      "अभिव्यक्ति की स्वतंत्रता / Freedom of Expression",
+      "संगठन बनाने की स्वतंत्रता / Freedom to Form Associations",
+      "सशस्त्र اسمبلی के लिए अपराध / Offence for Armed Assembly",
+      "देश में घूमने की स्वतंत्रता / Freedom of Movement"
+    ],
+    "answer": 3,
+    "explanation": "सशस्त्र असेंबली बनाने की अनुमति संविधान नहीं देता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
     }
   },
   {
     "id": "aac5a2fb54b3",
     "video": "gj7PKYE0Rec",
     "book": "gkgs",
-    "q": "23. कालक्रम की दृष्टि से निम्नलिखित घटनाओं में से कौन सी अंतिम थी?",
+    "q": "कालक्रम की दृष्टि से निम्नलिखित घटनाओं में से कौन सी अंतिम थी?",
     "options": [
       "मोपला विद्रोह / Moplah Rebellion",
       "जलियांवाला बाग हत्याकांड / Jallianwala Bagh Massacre",
@@ -752,14 +814,15 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 4,
-      "note": ""
+      "note": "",
+      "exp_answer": 4
     }
   },
   {
     "id": "fa28c5a5a89b",
     "video": "Gn3BEYdlMl8",
     "book": "gkgs",
-    "q": "निम्न फसलों पर विचार कीजिए - \n1. मूंगफली / Peanuts \n2. तिल / Sesame \n3. बाजरा / Millet \nउपरोक्त में से कौन प्रमुखतया वर्षा आधारित फसल है / हैं? \n(a) 1, 2 और 3 / 1, 2 and 3 \n(b) 2 और 3 / 2 and 3 \n(c) 1 और 2 / 1 and 2 \n(d) ये सभी / All These / All of these",
+    "q": "निम्न फसलों पर विचार कीजिए -\n1. मूंगफली / Peanuts\n2. तिल / Sesame\n3. बाजरा / Millet\nउपरोक्त में से कौन प्रमुखतया वर्षा आधारित फसल है / हैं?",
     "options": [
       "1, 2 और 3 / 1, 2 and 3",
       "2 और 3 / 2 and 3",
@@ -773,14 +836,15 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 4,
-      "note": ""
+      "note": "",
+      "exp_answer": 4
     }
   },
   {
     "id": "66767b242af6",
     "video": "Gn3BEYdlMl8",
     "book": "gkgs",
-    "q": "विचार कीजिए - \nरोग - तत्व की कमी \n1. नींबू में डाईबैक - कॉपर / Dieback in lemon - Copper \n2. नींबू में लिटिल लीफ - जस्ता / Little leaf in lemon - Zinc \n3. चुकंदर में - बोरॉन / In beetroot - Boron \n4. धान में खैरा - कॉपर / Khaira in paddy - Copper \nकूट - \n(a) केवल 1 / Only 1 \n(b) 1 और 3 / 1 and 3 \n(c) 2 और 3 / 2 and 3 \n(d) ये सभी / All These",
+    "q": "विचार कीजिए -\nरोग - तत्व की कमी\n1. नींबू में डाईबैक - कॉपर / Dieback in lemon - Copper\n2. नींबू में लिटिल लीफ - जस्ता / Little leaf in lemon - Zinc\n3. चुकंदर में - बोरॉन / In beetroot - Boron\n4. धान में खैरा - कॉपर / Khaira in paddy - Copper\nकूट -",
     "options": [
       "केवल 1 / Only 1",
       "1 और 3 / 1 and 3",
@@ -794,14 +858,34 @@
       "status": "mismatch",
       "model_answer": 4,
       "video_answer": 2,
-      "note": ""
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "71d235cc0cc5",
+    "video": "Gn3BEYdlMl8",
+    "book": "gkgs",
+    "q": "आंख का परीक्षण का यंत्र है?\nWhat is the instrument used to measure intraocular pressure?",
+    "options": [
+      "एंडोस्कोप / Endoscope",
+      "ब्रोंकोस्कोपी / Bronchoscopy",
+      "आophthalमोस्कोपी / Ophthalmoscopy",
+      "टोनोमीटर / Tonometer"
+    ],
+    "answer": 4,
+    "explanation": "टोनोमीटर से आँख के भीतर का दबाव मापा जाता है।",
+    "topic": "Science",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
     }
   },
   {
     "id": "6e332a0ce1c1",
     "video": "Gn3BEYdlMl8",
     "book": "gkgs",
-    "q": "मिलान कीजिए - \nA. संघीय सूची / Federal list \nB. राज्य सूची / State list \nC. समवर्ती सूची / Concurrent list \n1. 97 प्रविष्टियां / 97 entries \n2. 47 प्रविष्टियां / 47 entries \n3. 66 प्रविष्टियां / 66 entries",
+    "q": "मिलान कीजिए -\nA. संघीय सूची / Federal list\nB. राज्य सूची / State list\nC. समवर्ती सूची / Concurrent list\n1. 97 प्रविष्टियां / 97 entries\n2. 47 प्रविष्टियां / 47 entries\n3. 66 प्रविष्टियां / 66 entries",
     "options": [
       "",
       "",
@@ -812,17 +896,15 @@
     "explanation": "संघीय सूची में 97, राज्य सूची में 47 और समवर्ती सूची में 66 प्रविष्टियां हैं।",
     "topic": "Polity",
     "why": {
-      "status": "broken",
-      "model_answer": 0,
-      "video_answer": 1,
-      "note": "Missing options."
+      "status": "rule",
+      "note": "option khali"
     }
   },
   {
     "id": "29f1963c9970",
     "video": "Gn3BEYdlMl8",
     "book": "gkgs",
-    "q": "मनरेगा योजना कब लॉन्च की गई थी? \nWhen was the MGNREGA scheme launched? \n(a) 2005 \n(b) 1985 \n(c) 2007 \n(d) 1989",
+    "q": "मनरेगा योजना कब लॉन्च की गई थी?\nWhen was the MGNREGA scheme launched?",
     "options": [
       "2005",
       "1985",
@@ -836,14 +918,15 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 3,
-      "note": ""
+      "note": "",
+      "exp_answer": 3
     }
   },
   {
     "id": "a68a7319bf92",
     "video": "Gn3BEYdlMl8",
     "book": "gkgs",
-    "q": "विचार कीजिए - \n1. इंडियन सोशियोलॉजिस्ट – श्यामजी कृष्ण वर्मा / Indian Sociologist – Shyamji Krishna Verma \n2. वंदेमातरम – मैडम भीकाजी कामा / Vande Mataram – Madam Bhikaiji Cama \n3. गदर – लाला हरदयाल / Ghadar – Lala Hardayal \n4. फ्री हिंदुस्तान – भगत सिंह / Free Hindustan – Bhagat Singh \nकौन से कथन सही हैं? \n(a) 1 और 3 / 1 and 3 \n(b) 2 और 3 / 2 and 3 \n(c) 1, 2 और 3 / 1, 2 and 3 \n(d) 1, 2 और 3 / 1, 2 and 3",
+    "q": "विचार कीजिए -\n1. इंडियन सोशियोलॉजिस्ट – श्यामजी कृष्ण वर्मा / Indian Sociologist – Shyamji Krishna Verma\n2. वंदेमातरम – मैडम भीकाजी कामा / Vande Mataram – Madam Bhikaiji Cama\n3. गदर – लाला हरदयाल / Ghadar – Lala Hardayal\n4. फ्री हिंदुस्तान – भगत सिंह / Free Hindustan – Bhagat Singh\nकौन से कथन सही हैं?",
     "options": [
       "1 और 3 / 1 and 3",
       "2 और 3 / 2 and 3",
@@ -854,17 +937,15 @@
     "explanation": "दिए गए सभी कथन सही सुमेलित हैं।",
     "topic": "History",
     "why": {
-      "status": "mismatch",
-      "model_answer": 1,
-      "video_answer": 4,
-      "note": ""
+      "status": "rule",
+      "note": "options repeat"
     }
   },
   {
     "id": "28badb3a2fae",
     "video": "Gn3BEYdlMl8",
     "book": "gkgs",
-    "q": "पृथ्वी की दूसरी सबसे पुरानी ऑर्बिकुलर चट्टान किस राज्य में खोजी गयी है? \nIn which state has Earth's second-oldest orbicular rock been discovered? \n(a) ओडिशा / Odisha \n(b) मेघालय / Meghalaya \n(c) आंध्र प्रदेश / Andhra Pradesh \n(d) मध्य प्रदेश / Madhya Pradesh",
+    "q": "पृथ्वी की दूसरी सबसे पुरानी ऑर्बिकुलर चट्टान किस राज्य में खोजी गयी है?\nIn which state has Earth's second-oldest orbicular rock been discovered?",
     "options": [
       "ओडिशा / Odisha",
       "मेघालय / Meghalaya",
@@ -878,7 +959,8 @@
       "status": "mismatch",
       "model_answer": 3,
       "video_answer": 4,
-      "note": ""
+      "note": "",
+      "exp_answer": 4
     }
   },
   {
@@ -899,7 +981,8 @@
       "status": "mismatch",
       "model_answer": 4,
       "video_answer": 3,
-      "note": "Options list years instead of places, but 1932 is correct for foundation year."
+      "note": "Options list years instead of places, but 1932 is correct for foundation year.",
+      "exp_answer": 3
     }
   },
   {
@@ -983,7 +1066,8 @@
       "status": "mismatch",
       "model_answer": 2,
       "video_answer": 3,
-      "note": ""
+      "note": "",
+      "exp_answer": 3
     }
   },
   {
@@ -1004,28 +1088,8 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 4,
-      "note": ""
-    }
-  },
-  {
-    "id": "fd3029a8c248",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्न में से कौन भारत का तैरता हुआ राष्ट्रीय उद्यान है?",
-    "options": [
-      "Namdapha",
-      "Similipal",
-      "Eravikulam",
-      "Keibul Lamjao"
-    ],
-    "answer": 3,
-    "explanation": "केंइबुल लमजाओ राष्ट्रीय उद्यान मणिपुर की लोकटक झील पर स्थित दुनिया का एकमात्र तैरता हुआ राष्ट्रीय उद्यान है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
+      "note": "",
+      "exp_answer": 4
     }
   },
   {
@@ -1046,658 +1110,8 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "3bd21d325c44",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "पृथ्वी का अनुमानित व्यास है:",
-    "options": [
-      "4200 km",
-      "6400 km",
-      "12800 km",
-      "15600 km"
-    ],
-    "answer": 2,
-    "explanation": "पृथ्वी की त्रिज्या लगभग 6400 किलोमीटर है, इसलिए इसका व्यास लगभग 12800 किलोमीटर है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "b9137351b2a9",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "मोरक्को का यात्री इब्नबतूता 14वीं सदी में किसके शासनकाल में भारत आया था?",
-    "options": [
-      "Feroz Shah Tughlaq",
-      "Jalaluddin Khalji",
-      "Alauddin Khilji",
-      "Mohammad Bin Tughlaq"
-    ],
-    "answer": 3,
-    "explanation": "मोहम्मद बिन तुगलक के शासनकाल के दौरान मोरक्को का यात्री इब्न बतूता भारत आया था।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "a840b618aecf",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्न में से कौन सी नदी मध्य प्रदेश में अमरकंटक पर्वत से निकलती है?",
-    "options": [
-      "Periyar",
-      "Ravi",
-      "Narmada",
-      "Gomati"
-    ],
-    "answer": 2,
-    "explanation": "नर्मदा नदी मध्य प्रदेश के अमरकंटक पर्वत से निकलती है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "4d18373fca3b",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "भूपेन हजारिका सेतु, जिसे ढोला-सादिया ब्रिज भी कहा जाता है जो असम और ________ को जोड़ता है।",
-    "options": [
-      "Sikkim",
-      "Meghalaya",
-      "West Bengal",
-      "Arunachal Pradesh"
-    ],
-    "answer": 3,
-    "explanation": "भूपेन हजारिका सेतु असम को अरुणाचल प्रदेश से जोड़ता है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "57b58ca99fe2",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "इल्तुतमिश के शासनकाल के दौरान, विशेष गुलामों को सैन्य सेवा के लिए खरीदा जाता था, जिन्हें के नाम से जाना जाता था।",
-    "options": [
-      "Samanta",
-      "Bandgan",
-      "Iqtadar",
-      "Muktis"
-    ],
-    "answer": 1,
-    "explanation": "इल्तुतमिश के शासनकाल में सैन्य सेवा के लिए खरीदे गए विशेष गुलामों को बंदगान कहा जाता था।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "e5267816a839",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "पृथ्वी अपनी धुरी से चारों ओर घूमती है",
-    "options": [
-      "North to South",
-      "East to West",
-      "South to North",
-      "West to East"
-    ],
-    "answer": 3,
-    "explanation": "पृथ्वी अपने अक्ष पर पश्चिम से पूर्व की ओर घूर्णन करती है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "cb6968863cad",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "फोल्ड पहाड़ों से जुड़ी मुख्य गतिविधि है:",
-    "options": [
-      "Volcanoes",
-      "Rift valley",
-      "Earthquakes",
-      "Horst"
-    ],
-    "answer": 2,
-    "explanation": "वलित पर्वतों (Fold Mountains) के निर्माण और गतिविधि से जुड़े क्षेत्रों में भूकंप आने की संभावना अधिक होती है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "55d8a383d844",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "भारतीय संविधान में कल्याणकारी राज्य की अवधारणा सम्मिलित है",
-    "options": [
-      "Fundamental Rights",
-      "Directive Principles of State Policy",
-      "Citizenship",
-      "Provision of Election Commission"
-    ],
-    "answer": 1,
-    "explanation": "राज्य के नीति निर्देशक तत्वों (DPSP) में कल्याणकारी राज्य की अवधारणा दी गई है।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "ad28cb400791",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "सबसे गहरी महासागरीय खाई मेरियाना ________ में स्थित है",
-    "options": [
-      "Atlantic Ocean",
-      "Arctic Ocean",
-      "Pacific Ocean",
-      "Indian Ocean"
-    ],
-    "answer": 2,
-    "explanation": "विश्व की सबसे गहरी खाई मेरियाना ट्रेंच प्रशांत महासागर में स्थित है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "7bcf8bed6fa1",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "भारत के पहले मुख्य निर्वाचन आयुक्त कौन थे?",
-    "options": [
-      "Morarji Desai",
-      "Sukumar Sen",
-      "Sardar Patel",
-      "VS Ramadevi"
-    ],
-    "answer": 1,
-    "explanation": "सुकुमार सेन भारत के पहले मुख्य चुनाव आयुक्त थे।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "23d4011f6209",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "पाल राजवंश का संस्थापक कौन था?",
-    "options": [
-      "Dharampala",
-      "Mahipala",
-      "Ramapala",
-      "Gopala"
-    ],
-    "answer": 3,
-    "explanation": "गोपाल को पाल राजवंश का संस्थापक माना जाता है।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "8a40affcf6f1",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "एक वर्ष में लोकसभा के आमतौर पर कितने सत्र आयोजित किये जाते हैं ?",
-    "options": [
-      "7",
-      "5",
-      "3",
-      "2"
-    ],
-    "answer": 2,
-    "explanation": "लोकसभा के एक वर्ष में आमतौर पर 3 सत्र (बजट सत्र, मानसून सत्र, शीतकालीन सत्र) आयोजित किए जाते हैं।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "8a027d8eec8f",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्नलिखित में से कौन पाकिस्तान के पहले राष्ट्रपति थे?",
-    "options": [
-      "Zulfikar Ali Bhutto",
-      "Yahya Khan",
-      "Iskander Mirza",
-      "Ayub Khan"
-    ],
-    "answer": 2,
-    "explanation": "इस्कंदर मिर्जा पाकिस्तान के पहले राष्ट्रपति थे।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "92c0ebb3040a",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "मौर्य साम्राज्य में खान प्रमुख के विभाग का क्या नाम था?",
-    "options": [
-      "Dauvarika",
-      "Antapal",
-      "Karmantika",
-      "Paura"
-    ],
-    "answer": 2,
-    "explanation": "मौर्य प्रशासन में खानों के विभाग के प्रमुख को कर्मांतिका कहा जाता था।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "486fe4763272",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "भारत की प्रमुख अनाज की फसल है",
-    "options": [
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Sorghum"
-    ],
-    "answer": 1,
-    "explanation": "भारत में सबसे अधिक उगाई जाने वाली प्रमुख अनाज की फसल चावल (धान) है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "80924d031a3a",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्नलिखित में से कौन भारत का सबसे बड़ा नमक उत्पादक राज्य है?",
-    "options": [
-      "Rajasthan",
-      "Gujarat",
-      "Odisha",
-      "Tamil Nadu"
-    ],
-    "answer": 1,
-    "explanation": "गुजरात भारत का सबसे बड़ा नमक उत्पादक राज्य है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "81d4eaccb4f0",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "विकास की महालनोबिस योजना को किस पंचवर्षीय योजना में स्वीकार किया गया था ?",
-    "options": [
-      "Third",
-      "Fourth",
-      "First",
-      "Second"
-    ],
-    "answer": 3,
-    "explanation": "महालनोबिस मॉडल पर आधारित विकास योजना को दूसरी पंचवर्षीय योजना में अपनाया गया था।",
-    "topic": "Economics",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "7af8fdc3e87e",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्नलिखित में से कौन सी भारत की सबसे लंबी नदी है?",
-    "options": [
-      "Yamuna",
-      "Ganga",
-      "Brahmaputra",
-      "Godavari"
-    ],
-    "answer": 1,
-    "explanation": "गंगा भारत की सबसे लंबी नदी है जिसकी कुल लंबाई 2,525 किलोमीटर है।",
-    "topic": "Geography",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "090432301075",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "विश्व का सबसे बड़ा कार्यालय भवन भारत के किस राज्य में स्थित है?",
-    "options": [
-      "Maharashtra",
-      "Gujarat",
-      "Telangana",
-      "Tamil Nadu"
-    ],
-    "answer": 1,
-    "explanation": "सूरत डायमंड बोर्स, जो कि विश्व की सबसे बड़ी कार्यालय बिल्डिंग है, गुजरात के सूरत में स्थित है।",
-    "topic": "Current Affairs",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "8adf6d36ff34",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "ज्ञानवापी मस्जिद, जो खबरों में थी, किस राज्य में स्थित है?",
-    "options": [
-      "Gujarat",
-      "Uttar Pradesh",
-      "Madhya Pradesh",
-      "Maharashtra"
-    ],
-    "answer": 1,
-    "explanation": "ज्ञानवापी मस्जिद उत्तर प्रदेश के वाराणसी में स्थित है।",
-    "topic": "Current Affairs",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "f14e36bfc6ce",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "सिंधु सभ्यता के निम्नलिखित शहरों में से कौन-सा एक, जल प्रबन्धन के लिए जाना जाता था?",
-    "options": [
-      "लोथल",
-      "मोहनजोदड़ो",
-      "हड़प्पा",
-      "धोलावीरा"
-    ],
-    "answer": 3,
-    "explanation": "धोलावीरा अपनी उत्कृष्ट जल प्रबंधन प्रणालियों (Water Management) के लिए प्रसिद्ध था।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "76288084511b",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्नलिखित में से कौन सी घटना 1919 में नहीं घटी थी?",
-    "options": [
-      "Jallianwala Bagh tragedy place",
-      "Montague Chelmsford Reform",
-      "Partition of Bengal",
-      "Rowlatt Act"
-    ],
-    "answer": 2,
-    "explanation": "बंगाल का विभाजन 1905 में हुआ था, जबकि बाकी सभी घटनाएं 1919 से संबंधित हैं।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "ee80be008107",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "गांधीजी ने निम्न में से किसे 'अजातशत्रु' कहा था?",
-    "options": [
-      "Lala Lajpat Rai",
-      "Bal Gangadhar Tilak",
-      "Bhagat Singh",
-      "Dr. Rajendra Prasad"
-    ],
-    "answer": 3,
-    "explanation": "महात्मा गांधी ने डॉ. राजेंद्र प्रसाद को 'अजातशत्रु' कहा था।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "056e054ee6e7",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "भारत ने कब 'डोमिनियन स्टेटस' प्राप्त किया?",
-    "options": [
-      "15th January, 1947",
-      "15th August, 1947",
-      "15th August, 1950",
-      "15th October, 1947"
-    ],
-    "answer": 1,
-    "explanation": "भारत को 15 अगस्त 1947 को स्वतंत्रता के साथ डोमिनियन स्टेटस प्राप्त हुआ था।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "81ea19abc659",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "संविधान द्वारा मान्यता प्राप्त भाषाओं का उल्लेख किस अनुसूची में है?",
-    "options": [
-      "1st",
-      "5th",
-      "8th",
-      "9th"
-    ],
-    "answer": 2,
-    "explanation": "भारतीय संविधान की 8वीं अनुसूची में 22 मान्यता प्राप्त भाषाओं का उल्लेख है।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "d79ab41e3fce",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्नलिखित में से कौन सी भारतीय संघीय ढांचे की एक विशेषता नहीं है?",
-    "options": [
-      "Written Constitution",
-      "Independent judiciary",
-      "Single-tier government",
-      "Division of powers"
-    ],
-    "answer": 2,
-    "explanation": "भारत में एकल-स्तरीय सरकार नहीं बल्कि त्रि-स्तरीय (केंद्र, राज्य, स्थानीय) सरकार की व्यवस्था है।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "172f9936f26c",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "सर्वोच्च न्यायालय के न्यायाधीशों की नियुक्ति राष्ट्रपति के द्वारा भारतीय संविधान के ________ के तहत की जाती है।",
-    "options": [
-      "217",
-      "124",
-      "214",
-      "21"
-    ],
-    "answer": 1,
-    "explanation": "सुप्रीम कोर्ट के न्यायाधीशों की नियुक्ति अनुच्छेद 124 के तहत राष्ट्रपति द्वारा की जाती है।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "5682085f0e81",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "भारतीय संविधान के किस भाग में मौलिक अधिकार सूचीबद्ध हैं?",
-    "options": [
-      "Part - IV",
-      "Part-V",
-      "Part - III",
-      "Part - II"
-    ],
-    "answer": 2,
-    "explanation": "भारतीय संविधान के भाग III में अनुच्छेद 12 से 35 तक मौलिक अधिकारों का वर्णन है।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "51574222c75c",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "भारतीय संविधान का कौन सा अनुच्छेद लोकसभा में अनुसूचित जातियों तथा अनुसूचित जनजातियों के लिए सीटों के आरक्षण का प्रावधान करता है ?",
-    "options": [
-      "Article 324",
-      "Article 338",
-      "Article 330",
-      "Article 360"
-    ],
-    "answer": 2,
-    "explanation": "भारतीय संविधान का अनुच्छेद 330 लोकसभा में एससी और एसटी के लिए सीटों के आरक्षण का प्रावधान करता है।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "c9acbc9243d0",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "प्रवासी भारतीय दिवस वर्ष के किस दिन मनाया जाता है",
-    "options": [
-      "10th Jan",
-      "11th June",
-      "9th Jan",
-      "10th March"
-    ],
-    "answer": 2,
-    "explanation": "प्रवासी भारतीय दिवस प्रतिवर्ष 9 जनवरी को मनाया जाता है।",
-    "topic": "Static GK",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "08db6892cfc4",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "दीघा निकाय ________ प्रवचनों का संग्रह है।",
-    "options": [
-      "Sikh",
-      "Buddhist",
-      "Jain",
-      "Hindu"
-    ],
-    "answer": 1,
-    "explanation": "दीघा निकाय बौद्ध धर्म से संबंधित ग्रंथों और प्रवचनों का एक महत्वपूर्ण संग्रह है।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
+      "note": "",
+      "exp_answer": 3
     }
   },
   {
@@ -1719,90 +1133,6 @@
       "model_answer": 0,
       "video_answer": 1,
       "note": "Section 143 deals with unlawful assembly punishment."
-    }
-  },
-  {
-    "id": "b764310fed8e",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "निम्नलिखित में से कौन आर्थिक गतिविधियों के द्वितीयक क्षेत्र के अंतर्गत आता है?",
-    "options": [
-      "Warehousing",
-      "Banking",
-      "Sugar factory",
-      "Transport"
-    ],
-    "answer": 2,
-    "explanation": "विनिर्माण और कारखाने जैसे चीनी का कारखाना द्वितीयक (Secondary) क्षेत्र में आते हैं।",
-    "topic": "Economics",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
-    }
-  },
-  {
-    "id": "ad2bbd1aad66",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "अंतिम मुग़ल बादशाह कौन था ?",
-    "options": [
-      "Babur",
-      "Noorjahan",
-      "Akbar",
-      "Bahadur Shah"
-    ],
-    "answer": 3,
-    "explanation": "अंतिम मुगल बादशाह बहादुर शाह जफर द्वितीय था।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 4,
-      "video_answer": 3,
-      "note": ""
-    }
-  },
-  {
-    "id": "11bc94778759",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "पंचायती राज से संबंधित प्रावधान भारतीय संविधान की किस अनुसूची में पाए जाते हैं?",
-    "options": [
-      "10",
-      "11",
-      "7",
-      "9"
-    ],
-    "answer": 1,
-    "explanation": "पंचायती राज संस्थाओं का प्रावधान संविधान की 11वीं अनुसूची में जोड़ा गया है।",
-    "topic": "Polity",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": ""
-    }
-  },
-  {
-    "id": "5c2aafda0c1b",
-    "video": "40RG7oeOGCc",
-    "book": "gkgs",
-    "q": "लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में निम्नलिखित में से कौन सा भारत का केंद्र शासित प्रदेश बन गया?",
-    "options": [
-      "Dadra and Nagar Haveli",
-      "Daman and Diu",
-      "Puducherry",
-      "Lakshadweep"
-    ],
-    "answer": 2,
-    "explanation": "पुडुचेरी (पॉडिचेरी) लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में भारत का हिस्सा बना।",
-    "topic": "History",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 3,
-      "video_answer": 2,
-      "note": ""
     }
   }
 ]

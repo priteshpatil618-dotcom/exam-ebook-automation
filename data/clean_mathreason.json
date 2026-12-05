@@ -120,6 +120,38 @@
     "topic": "Algebra"
   },
   {
+    "id": "69c9ab4ec90a",
+    "video": "eiLzz0m368M",
+    "book": "mathreason",
+    "q": "संख्या 7_7624 के रिक्त स्थान पर सबसे छोटा अंक लिखिए, ताकि बनने वाली संख्या 3 से विभाज्य हो।",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "अंकों का योग 26 + x है। 3 से विभाजित होने के लिए x का न्यूनतम मान 1 होना चाहिए।",
+    "topic": "Number System",
+    "fixed": true
+  },
+  {
+    "id": "6f9de10f5183",
+    "video": "eiLzz0m368M",
+    "book": "mathreason",
+    "q": "यदि 7A425B, 36 से विभाज्य है, तो A - B का मान क्या है?",
+    "options": [
+      "0",
+      "1",
+      "5",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "36 के अभाज्य गुणनखंड 9 और 4 हैं। 4 के नियम से B = 2 और 9 के नियम से A = 7, इसलिए A - B = 5।",
+    "topic": "Number System",
+    "fixed": true
+  },
+  {
     "id": "031965c1fa2b",
     "video": "eiLzz0m368M",
     "book": "mathreason",
