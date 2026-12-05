@@ -48,7 +48,7 @@ def save(path, data):
 def call(video_url, models):
     last = ""
     for model in models:
-    for attempt in range(2):
+        for attempt in range(2):
             body = {
                 "contents": [{"parts": [
                     {"file_data": {"file_uri": video_url}},
@@ -69,7 +69,7 @@ def call(video_url, models):
             except requests.RequestException as e:
                 last = f"{model} network error: {e}"
                 print(last)
-                time.sleep(30)
+                time.sleep(20)
                 continue
             if r.status_code == 200:
                 try:
@@ -82,7 +82,7 @@ def call(video_url, models):
             last = f"{model} HTTP {r.status_code}: {r.text[:300]}"
             print(last)
             if r.status_code in (429, 500, 503):
-                 time.sleep(20 * (attempt + 1))
+                time.sleep(20 * (attempt + 1))
                 continue
             break
     raise RuntimeError(last)
