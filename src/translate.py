@@ -5,13 +5,16 @@ KEY = os.environ["GEMINI_API_KEY"]
 BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 DEAD = set()
 
-TR_PROMPT = """You translate SSC exam MCQs into simple, correct Marathi written in Devanagari script.
+TR_PROMPT = """You translate SSC exam MCQs into simple, correct MARATHI (मराठी) written in Devanagari script.
+IMPORTANT: the output must be Marathi, NOT Hindi and NOT English. If your output still contains Hindi words like है, हैं, में, को, और, कौन, किस, था, थी, नहीं, it is WRONG.
+Hindi to Marathi guide: कौन→कोण, कौन सा/सी→कोणता/कोणती, किस→कोणत्या, किसने→कोणी, में→मध्ये, है/हैं→आहे/आहेत, था/थी→होता/होती, और→आणि, नहीं→नाही, का/की/के→चा/ची/चे, को→ला, निम्नलिखित→खालीलपैकी, सही→बरोबर, गलत→चुकीचे, केवल→फक्त, सभी→सर्व, कोई→कोणताही, कब→केव्हा, कहाँ→कुठे, कितने→किती.
+Example: "भारत की राजधानी कौन सी है?" becomes "भारताची राजधानी कोणती आहे?".
 For each item translate the question, the 4 options and the explanation.
 Rules:
-1. Never change the meaning, numbers, dates, years, formulas, symbols, fractions, or the order of the options.
-2. Write every digit exactly as in the source, with ASCII digits 0-9. Never convert digits to Marathi numerals. Never turn a number word into a digit or a digit into a word.
+1. Never change the meaning, numbers, dates, years, formulas, symbols, fractions, or the order of the options. Keep negations (नहीं, not, except, सिवाय) exactly.
+2. Write every digit exactly as in the source, with ASCII digits 0-9. Never convert digits to Marathi numerals. Never turn a number word into a digit or a digit into a word (keep "4th" as "4 था" style, with the digit).
 3. If a text has both a Hindi part and an English part (for example "Sitar/सितार"), translate the Hindi part. Use the English part only when there is no Hindi part. If they disagree, follow the Hindi part.
-4. Write names of people, places, books, schemes and organisations in their standard Marathi (Devanagari) form. Keep common abbreviations such as LIC, GST, IIT, ISRO in capital Latin letters.
+4. Translate English options too. Write names of people, places, books, schemes and organisations in Marathi (Devanagari). Do NOT leave English words in the options. Keep only well known capital-letter abbreviations such as LIC, GST, IIT, ISRO.
 5. Return exactly 4 options in the same order. Do not add (a), (b), 1., 2. in front of options.
 6. Keep list numbers and line breaks that are inside the question text (like 1. 2. 3. statements). Keep blanks as ______.
 7. Translate the explanation to Marathi in at most 2 short sentences. Return an empty string if the source explanation is empty.
@@ -22,12 +25,12 @@ Items:
 """
 
 VF_PROMPT = """You check Marathi translations of SSC exam MCQs against the source (Hindi and/or English).
-For EACH item return ok = true only if ALL of these are true:
-- the Marathi question has exactly the same meaning as the source question;
+For EACH item return ok = true if the Marathi is real Marathi (not Hindi, not English) AND:
+- the Marathi question has the same meaning as the source, including any negation (not, except, नहीं, सिवाय);
 - every Marathi option has the same meaning as the source option at the SAME position (1 to 4);
-- no number, date, name or symbol was changed, added or dropped;
-- the Marathi is natural and understandable.
-Otherwise ok = false and issue = a reason in at most 12 words.
+- no number, date, name or symbol was changed, added or dropped.
+Ignore small style differences, singular/plural, spelling variants and unit abbreviations.
+Return ok = false and issue (at most 12 words) only for real problems: untranslated text, wrong meaning, wrong or missing negation, wrong number or name, or unnatural broken Marathi.
 Return only a JSON array of objects with id, ok, issue.
 
 Items:
@@ -64,6 +67,10 @@ DEV = re.compile(r"[\u0900-\u097F]")
 DIG = str.maketrans("०१२३४५६७८९", "0123456789")
 SYM = set("+×÷=<>^√°%π∞²³")
 ODD = re.compile(r"[^\u0000-\u024F\u0370-\u03FF\u0900-\u097F\u2000-\u206F\u2190-\u22FF\u20A0-\u20CF]")
+ORD = re.compile(r"\b\d+\s?(st|nd|rd|th)\b", re.I)
+HINDI = {"है", "हैं", "में", "को", "और", "कौन", "किस", "किसने", "किसका",
+         "किसकी", "किसके", "कौनसा", "कौनसी", "था", "थी", "थे", "नहीं",
+         "केवल", "सभी", "कोई", "दोनों", "इनमें", "किया", "हुआ", "हुई"}
 
 
 def load(path, default):
@@ -85,6 +92,7 @@ def norm(s):
 
 def nums(*texts):
     t = " ".join(texts).translate(DIG)
+    t = ORD.sub(" ", t)
     return set(re.findall(r"\d+(?:\.\d+)?", t))
 
 
@@ -97,6 +105,26 @@ def dev_ratio(s):
     if not letters:
         return 1.0
     return sum(1 for c in letters if DEV.match(c)) / len(letters)
+
+
+def hindi_hits(text):
+    return sum(1 for w in re.findall(r"[\u0900-\u097F]+", text) if w in HINDI)
+
+
+def latin_words(text):
+    return [w for w in re.findall(r"[A-Za-z]{3,}", text) if not w.isupper()]
+
+
+def lang_ok(q, opts):
+    if hindi_hits(q) >= 1:
+        return "sawal Hindi me hai"
+    if sum(hindi_hits(o) for o in opts) >= 2:
+        return "options Hindi me hain"
+    if latin_words(q):
+        return "sawal me English shabd"
+    if sum(1 for o in opts if latin_words(o)) >= 1:
+        return "options me English shabd"
+    return None
 
 
 def check(it, out):
@@ -113,6 +141,9 @@ def check(it, out):
         return "sawal Devanagari me nahi"
     if ODD.search(q + " ".join(opts)):
         return "ajeeb akshar"
+    why = lang_ok(q, opts)
+    if why:
+        return why
     s_txt = [it["q"]] + list(it["options"])
     o_txt = [q] + opts
     if nums(*s_txt) != nums(*o_txt):
@@ -126,7 +157,7 @@ def check(it, out):
 def check_exp(src_exp, exp):
     if not exp:
         return True
-    return dev_ratio(exp) >= 0.4 and nums(src_exp) == nums(exp)
+    return dev_ratio(exp) >= 0.4 and nums(src_exp) == nums(exp) and hindi_hits(exp) == 0
 
 
 def call(prompt, models, schema):
@@ -197,8 +228,9 @@ def main():
     with open("config.yaml", encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
     models = cfg["translate_models"]
-    size = cfg.get("translate_batch", 10)
+    size = cfg.get("translate_batch", 6)
     max_calls = cfg.get("max_translate_calls_per_run", 80)
+    max_tries = cfg.get("max_translate_tries", 5)
     verify = cfg.get("translate_verify", True)
     calls = 0
     stop = False
@@ -206,13 +238,28 @@ def main():
     for book in cfg["books"]:
         key = book["key"]
         clean = load(f"data/clean_{key}.json", [])
-        clean_ids = {it["id"] for it in clean}
-        done = [d for d in load(f"data/marathi_{key}.json", []) if d["id"] in clean_ids]
+        src = {it["id"]: it for it in clean}
         failed = load(f"data/mr_failed_{key}.json", {})
+
+        done, removed = [], 0
+        for d in load(f"data/marathi_{key}.json", []):
+            it = src.get(d["id"])
+            if not it:
+                continue
+            why = check(it, dict(d))
+            if why:
+                mark(failed, d["id"], "purana: " + why)
+                removed += 1
+            else:
+                done.append(d)
         have = {d["id"] for d in done}
-        todo = [it for it in clean if it["id"] not in have
-                and failed.get(it["id"], {}).get("tries", 0) < 2]
-        print(f"[{key}] clean {len(clean)} | Marathi taiyaar {len(done)} | ab karna hai {len(todo)}")
+
+        def pending():
+            return [it for it in clean if it["id"] not in have
+                    and failed.get(it["id"], {}).get("tries", 0) < max_tries]
+
+        todo = pending()
+        print(f"[{key}] clean {len(clean)} | Marathi taiyaar {len(done)} | naye check me hate {removed} | ab karna hai {len(todo)}")
 
         errs = 0
         while todo and calls < max_calls and not stop:
@@ -277,6 +324,7 @@ def main():
                         "q": out["q"], "options": out["options"],
                         "answer": it["answer"], "explanation": exp,
                     })
+                    have.add(it["id"])
                     failed.pop(it["id"], None)
 
             save(f"data/marathi_{key}.json", done)
@@ -285,14 +333,11 @@ def main():
 
         save(f"data/marathi_{key}.json", done)
         save(f"data/mr_failed_{key}.json", failed)
-        src = {it["id"]: it for it in clean}
-        rev = [{"id": i, "why": e["why"], "q": src[i]["q"], "options": src[i]["options"]}
-               for i, e in failed.items() if e["tries"] >= 2 and i in src]
+        rev = [{"id": i, "why": e["why"], "tries": e["tries"],
+                "q": src[i]["q"], "options": src[i]["options"]}
+               for i, e in failed.items() if i in src and i not in have]
         save(f"data/translate_review_{key}.json", rev)
-        have = {d["id"] for d in done}
-        left = len([it for it in clean if it["id"] not in have
-                    and failed.get(it["id"], {}).get("tries", 0) < 2])
-        print(f"[{key}] Marathi taiyaar: {len(done)} / 1000 | review: {len(rev)} | baaki: {left}")
+        print(f"[{key}] Marathi taiyaar: {len(done)} / 1000 | review: {len(rev)} | baaki: {len(pending())}")
 
 
 if __name__ == "__main__":
