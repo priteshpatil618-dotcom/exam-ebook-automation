@@ -1,1 +1,11 @@
-{"exam_key": "chsl", "books": {"gkgs": {"question_count": 0}, "mathreason": {"question_count": 0}}}
+{
+  "exam_key": "chsl",
+  "books": {
+    "gkgs": {
+      "question_count": 0
+    },
+    "mathreason": {
+      "question_count": 0
+    }
+  }
+}
