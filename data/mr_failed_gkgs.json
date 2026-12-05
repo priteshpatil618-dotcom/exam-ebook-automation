@@ -1,222 +1,86 @@
 {
   "b2a2849b3804": {
-    "tries": 4,
-    "why": "arth: Spelling mistake in option 4: फिराजशाह should be फिरोजशाह."
+    "tries": 5,
+    "why": "sawal Devanagari me nahi"
   },
   "b5d80d675f05": {
-    "tries": 4,
-    "why": "sawal me English shabd"
+    "tries": 5,
+    "why": "sawal Devanagari me nahi"
   },
   "66cab7ff0144": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "2a5ab807c4e7": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
-  },
-  "250be0236c10": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
-  "b0a240005d2a": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
-  "ec5054260539": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
-  "c4315297a739": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
-  "0eb446398248": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "9ed0351eb674": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "08e3430448f3": {
-    "tries": 4,
-    "why": "options me English shabd"
   },
   "61469ea42077": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "dc42bde69ff1": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
-  "45e735cb1f86": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "5c450dd63484": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "f02cad6362b0": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "f8ef43154fd9": {
-    "tries": 4,
-    "why": "sawal Devanagari me nahi"
-  },
-  "262be319ed99": {
-    "tries": 4,
-    "why": "arth: Historical facts mismatch: Aihole/Mandsaur inscriptions are mismatched in source."
+    "tries": 5,
+    "why": "arth: Source says अनुक्रमानुपाती (directly proportional) but Marathi says व्यस्तानुपाती (inversely proportional)."
   },
   "6dc496b2ab15": {
-    "tries": 4,
-    "why": "arth: Geographical facts mismatch: Devprayag confluence is Bhagirathi and Alaknanda."
+    "tries": 5,
+    "why": "arth: Source pair 1 Devprayag is Bhagirathi + Alaknanda, translated wrong as Yamuna."
   },
   "c4db9d1d3e8b": {
-    "tries": 4,
-    "why": "sawal me English shabd"
-  },
-  "a9af7be35340": {
-    "tries": 4,
-    "why": "options me English shabd"
-  },
-  "5892e08fe33e": {
-    "tries": 4,
-    "why": "numbers badle"
-  },
-  "e277ade550a2": {
-    "tries": 4,
-    "why": "sawal me English shabd"
+    "tries": 5,
+    "why": "arth: Historical facts for Wadgaon and Bassein treaties are incorrect."
   },
   "0d789e231181": {
-    "tries": 3,
-    "why": "arth: Falcon translated as sasa which means rabbit."
+    "tries": 4,
+    "why": "sawal Devanagari me nahi"
   },
   "809775c520e8": {
-    "tries": 3,
-    "why": "options me English shabd"
+    "tries": 4,
+    "why": "sawal Devanagari me nahi"
   },
   "6525191b9215": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "dd01286e1288": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "0347d0bf18f5": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "ee961d1f18ac": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "3ef21c2b1c49": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "95d8e313ea81": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "e5de9272d818": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "0ce7c18e5216": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "3723f940c52d": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "ac347597f45d": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "0360ffd65ec0": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "f15b9a6d72d7": {
-    "tries": 3,
-    "why": "options me English shabd"
+    "tries": 4,
+    "why": "ajeeb akshar"
   },
   "5867a130df0d": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "d2f977c13d35": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "9050f855df24": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "8bdd13c6f95f": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "b842978c4f45": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "5c270d7e39db": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "28c48322bdcb": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "43d64a171740": {
-    "tries": 3,
-    "why": "arth: Marathi question has typo ग्रामसवेश instead of ग्रामसभेस."
-  },
-  "5365aec7c298": {
-    "tries": 3,
-    "why": "arth: Tocopherol deficiency causes sterility, not beriberi (thiamine deficiency)."
-  },
-  "0ca283afcb38": {
-    "tries": 3,
-    "why": "sawal me English shabd"
-  },
-  "4f3371954a79": {
-    "tries": 3,
-    "why": "sawal Devanagari me nahi"
+    "tries": 4,
+    "why": "akshar/script galat"
   },
   "b500a777b974": {
-    "tries": 3,
-    "why": "sawal Devanagari me nahi"
-  },
-  "1110f3989ab9": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "056e054ee6e7": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "c9acbc9243d0": {
-    "tries": 3,
-    "why": "options me English shabd"
+    "tries": 4,
+    "why": "ajeeb akshar"
   },
   "5c2aafda0c1b": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
-  "613f2e0b6723": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "6451afa308d8": {
-    "tries": 3,
-    "why": "options me English shabd"
+    "tries": 4,
+    "why": "numbers badle"
+  },
+  "f67fdc3b1670": {
+    "tries": 2,
+    "why": "akshar/script galat"
   }
 }
