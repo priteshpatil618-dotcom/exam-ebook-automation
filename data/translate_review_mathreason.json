@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "3d8e35d0484b",
+    "why": "sawal Devanagari me nahi",
+    "q": "If x = 3 + 2√2, then the value of x^2 + 1/x^2 is ?",
+    "options": [
+      "30",
+      "36",
+      "32",
+      "34"
+    ]
+  }
+]
