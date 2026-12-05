@@ -12,7 +12,7 @@ Example: "भारत की राजधानी कौन सी है?" be
 For each item translate the question, the 4 options and the explanation.
 Rules:
 1. Never change the meaning, numbers, dates, years, formulas, symbols, fractions, or the order of the options. Keep negations (नहीं, not, except, सिवाय) exactly.
-2. Write every digit exactly as in the source, with ASCII digits 0-9. Never convert digits to Marathi numerals. Never turn a number word into a digit or a digit into a word (keep "4th" as "4 था" style, with the digit).
+2. Write every digit exactly as in the source, with ASCII digits 0-9. Never convert digits to Marathi numerals. Never turn a number word into a digit or a digit into a word. Write ordinals with the digit and a Marathi ending (4 था, 14 व्या, 8 वी, 86 वे) and never leave th, st, nd or rd in the text.
 3. If a text has both a Hindi part and an English part (for example "Sitar/सितार"), translate the Hindi part. Use the English part only when there is no Hindi part. If they disagree, follow the Hindi part.
 4. Translate English options too. Write names of people, places, books, schemes and organisations in Marathi (Devanagari). Do NOT leave English words in the options. Keep only well known capital-letter abbreviations such as LIC, GST, IIT, ISRO.
 5. Return exactly 4 options in the same order. Do not add (a), (b), 1., 2. in front of options.
@@ -22,6 +22,7 @@ Rules:
 9. Translate the MEANING into natural Marathi, never word by word. Do not translate a Hindi word by its look-alike Marathi word. Examples: नौका दौड़ = नौका शर्यत (दौड़ is a race, never दौरा); भारत छोड़ो आंदोलन = भारत छोडो आंदोलन (छोड़ो is never सोडा); आवर्तकाल = आवर्तकाळ (not वेळ मर्यादा); "A से अधिक" = "Aपेक्षा जास्त" (not "Aनुसार"); जगत पिता (not जगात पिता).
 10. Use Maharashtra textbook spelling: कॅनडा, फ्रान्स, बॅडमिंटन, ऑस्ट्रेलिया, अमेरिका, लिव्हरपूल, अर्थसंकल्प, कोणी (never कोनी), उंच, शिखर. Spell foreign names by their real pronunciation (for example Lake Erie = इरी सरोवर, Taungya = टांग्या शेती).
 11. Keep who/what exactly as in the source: do not swap subject and object, and keep the tense natural (past events in past tense).
+12. Say "कलम" (singular) for one article, for example "कलम 352". Never mix Latin letters inside a Marathi word.
 Return only a JSON array of objects with id, q, options, explanation.
 
 Items:
@@ -71,15 +72,21 @@ DEV = re.compile(r"[\u0900-\u097F]")
 DIG = str.maketrans("०१२३४५६७८९", "0123456789")
 SYM = set("+×÷=<>^√°%π∞²³")
 ODD = re.compile(r"[^\u0000-\u024F\u0370-\u03FF\u0900-\u097F\u2000-\u206F\u2190-\u22FF\u20A0-\u20CF]")
-ORD = re.compile(r"\b\d+\s?(st|nd|rd|th)\b", re.I)
+ORD = re.compile(r"\b(\d+)\s?(?:st|nd|rd|th)\b", re.I)
+ORDLAT = re.compile(r"\d\s?(?:st|nd|rd|th)\b", re.I)
+BAD_SEQ = re.compile(
+    r"[\u0904-\u0914][\u093E-\u0944\u0946-\u0948\u094A-\u094C]"
+    r"|[\u093E-\u094C]\u094D"
+    r"|\u094D[\u093E-\u094C]"
+    r"|[\u093E-\u0944\u0946-\u0948\u094A-\u094C]{2}"
+)
 HINDI = {"है", "हैं", "में", "को", "और", "कौन", "किस", "किसने", "किसका",
          "किसकी", "किसके", "कौनसा", "कौनसी", "था", "थी", "थे", "नहीं",
          "केवल", "सभी", "कोई", "दोनों", "इनमें", "किया", "हुआ", "हुई"}
-HINDI_EXP = HINDI | {"कहते", "कहलाता", "कहलाती", "कहा", "जाता", "जाती", "जाते",
-                     "वाला", "वाली", "वाले", "द्वारा", "लिए", "यह", "वह", "उसे",
-                     "इसे", "तक", "सबसे", "बनाया", "करते", "करता", "लगभग",
-                     "इसका", "इसकी", "इसके", "उसका", "उसकी", "उसके", "थीं",
-                     "गया", "गई", "गए", "थे", "रहा", "रही", "रहे"}
+HINDI_EXP = HINDI | {"कहते", "कहलाता", "कहलाती", "कहा", "वाला", "वाली", "वाले",
+                     "लिए", "यह", "वह", "उसे", "इसे", "तक", "सबसे", "बनाया",
+                     "लगभग", "इसका", "इसकी", "इसके", "उसका", "उसकी", "उसके",
+                     "थीं", "गई", "गए", "रहा", "रही", "रहे"}
 
 
 def load(path, default):
@@ -101,7 +108,7 @@ def norm(s):
 
 def nums(*texts):
     t = " ".join(texts).translate(DIG)
-    t = ORD.sub(" ", t)
+    t = ORD.sub(r"\1", t)
     return set(re.findall(r"\d+(?:\.\d+)?", t))
 
 
@@ -124,6 +131,15 @@ def latin_words(text):
     return [w for w in re.findall(r"[A-Za-z]{3,}", text) if not w.isupper()]
 
 
+def bad_script(text):
+    if BAD_SEQ.search(text):
+        return True
+    for tok in re.split(r"[^\w\u0900-\u097F]+", text):
+        if re.search(r"[\u0900-\u097F]", tok) and re.search(r"[A-Za-z]", tok):
+            return True
+    return False
+
+
 def lang_ok(q, opts):
     if hindi_hits(q) >= 1:
         return "sawal Hindi me hai"
@@ -137,19 +153,24 @@ def lang_ok(q, opts):
 
 
 def check(it, out):
-    q = (out.get("q") or "").strip()
+    q = (out.get("q") or "").strip().translate(DIG)
     opts = out.get("options")
     if not q or not isinstance(opts, list) or len(opts) != 4:
         return "format galat"
-    opts = [str(o).strip() for o in opts]
+    opts = [str(o).strip().translate(DIG) for o in opts]
     if any(not o for o in opts):
         return "option khali"
     if len({norm(o) for o in opts}) < 4:
         return "options repeat"
     if dev_ratio(q) < 0.4:
         return "sawal Devanagari me nahi"
-    if ODD.search(q + " ".join(opts)):
+    joined = q + " " + " ".join(opts)
+    if ODD.search(joined):
         return "ajeeb akshar"
+    if bad_script(joined):
+        return "akshar/script galat"
+    if ORDLAT.search(joined):
+        return "th/st bacha hai"
     why = lang_ok(q, opts)
     if why:
         return why
@@ -166,8 +187,15 @@ def check(it, out):
 def check_exp(src_exp, exp):
     if not exp:
         return True
+    exp = exp.translate(DIG)
     return (dev_ratio(exp) >= 0.4 and nums(src_exp) == nums(exp)
-            and hindi_hits(exp, HINDI_EXP) == 0)
+            and hindi_hits(exp, HINDI_EXP) == 0 and not bad_script(exp)
+            and not ORDLAT.search(exp))
+
+
+def norm_exp(src_exp, exp):
+    exp = (exp or "").strip().translate(DIG)
+    return exp if check_exp(src_exp, exp) else ""
 
 
 def call(prompt, models, schema):
@@ -256,13 +284,15 @@ def main():
             it = src.get(d["id"])
             if not it:
                 continue
-            why = check(it, dict(d))
+            d2 = dict(d)
+            why = check(it, d2)
             if why:
                 mark(failed, d["id"], "purana: " + why)
                 removed += 1
             else:
-                if not check_exp(it.get("explanation", ""), d.get("explanation", "")):
-                    d["explanation"] = ""
+                d["q"], d["options"] = d2["q"], d2["options"]
+                d["explanation"] = norm_exp(it.get("explanation", ""),
+                                            d.get("explanation", ""))
                 done.append(d)
         have = {d["id"] for d in done}
 
@@ -327,9 +357,7 @@ def main():
 
             for it, out in cand:
                 if it["id"] in ok_ids:
-                    exp = (out.get("explanation") or "").strip()
-                    if not check_exp(it.get("explanation", ""), exp):
-                        exp = ""
+                    exp = norm_exp(it.get("explanation", ""), out.get("explanation", ""))
                     done.append({
                         "id": it["id"], "video": it.get("video", ""),
                         "topic": it.get("topic", ""),
