@@ -4963,5 +4963,1925 @@
     "answer": 1,
     "explanation": "पुरंदर की संधि 1665 और सालाबाई की संधि 1782 में हुई थी।",
     "topic": "History"
+  },
+  {
+    "id": "65894dc757be",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी नेपाल की सबसे लंबी नदी है?",
+    "options": [
+      "Tsangpo",
+      "Ganga",
+      "Yangtze",
+      "Karnali"
+    ],
+    "answer": 4,
+    "explanation": "कर्णाली नदी नेपाल की सबसे लंबी नदी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4cdb348aae53",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "श्वेत क्रांति' शब्द किससे संबंधित है",
+    "options": [
+      "crops / फसलें",
+      "fish / मछली",
+      "milk / दूध",
+      "egg / अंडा"
+    ],
+    "answer": 3,
+    "explanation": "श्वेत क्रांति का संबंध दूध के उत्पादन से है।",
+    "topic": "Economy"
+  },
+  {
+    "id": "59d4770df651",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "भारत की सबसे बड़ी खारे पानी की झील कौन सी है?",
+    "options": [
+      "Wular Lake",
+      "Vembanand Lake",
+      "Chilika Lake",
+      "Loktak lake"
+    ],
+    "answer": 3,
+    "explanation": "चिल्का झील भारत की सबसे बड़ी खारे पानी की झील है जो ओडिशा में है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a9af7be35340",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा पुरापाषाणकालीन (पुराने पत्थर के लोगों का मुख्य व्यवसाय था?",
+    "options": [
+      "कृषि (Agriculture)",
+      "शिकार करना (Hunting)",
+      "खेती (Farming)",
+      "मछली पकड़ना (Fishing)"
+    ],
+    "answer": 2,
+    "explanation": "पुरापाषाण काल के लोगों का मुख्य व्यवसाय शिकार करना था।",
+    "topic": "History"
+  },
+  {
+    "id": "58ab0adc9848",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "अंडमान और निकोबार का न्यायक्षेत्र किस उच्च न्यायालय के अंतर्गत आता है?",
+    "options": [
+      "Andhra Pradesh / आंध्र प्रदेश",
+      "Calcutta / कलकत्ता",
+      "Madras / मद्रास",
+      "Odisha / ओडिशा"
+    ],
+    "answer": 2,
+    "explanation": "अंडमान और निकोबार द्वीप समूह का न्यायक्षेत्र कलकत्ता उच्च न्यायालय के अधीन आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "4730fc035bdb",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "नाबार्ड की स्थापना किस वर्ष की गई थी?",
+    "options": [
+      "1979",
+      "1982",
+      "1981",
+      "1978"
+    ],
+    "answer": 2,
+    "explanation": "नाबार्ड की स्थापना 1982 में हुई थी।",
+    "topic": "Economy"
+  },
+  {
+    "id": "eee03846f713",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "चिपको आंदोलन का संबंध किससे था?",
+    "options": [
+      "Transparency in public life/ सार्वजनिक जीवन मैं पारदर्शिता",
+      "Afforestation/ वनीकरण",
+      "Preventing the felling of trees/ पेड़ों की कटाई को रोकना",
+      "Sustainable development/ सतत विकास"
+    ],
+    "answer": 3,
+    "explanation": "चिपको आंदोलन का मुख्य उद्देश्य पेड़ों की कटाई को रोकना था।",
+    "topic": "Environment"
+  },
+  {
+    "id": "1110f3989ab9",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "भारत में कौन सी नदी भ्रंश घाटी से होकर बहती है?",
+    "options": [
+      "Periyar",
+      "Narmada",
+      "Penganga",
+      "Son"
+    ],
+    "answer": 2,
+    "explanation": "नर्मदा नदी विंध्या और सतपुड़ा पहाड़ियों के बीच भ्रंश घाटी से होकर बहती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "1d4340cf959d",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "चन्द्रशेखर आज़ाद की शहादत निम्नलिखित में से किस तारीख को हुई थी?",
+    "options": [
+      "February 27, 1931",
+      "February 11, 1931",
+      "April 13, 1931",
+      "August 14, 1931"
+    ],
+    "answer": 1,
+    "explanation": "चन्द्रशेखर आज़ाद की शहादत 27 फरवरी 1931 को इलाहाबाद के आज़ाद पार्क में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "3a8dbd782127",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "अखिल भारतीय हरिजन संघ की स्थापना कहाँ हुई थी?",
+    "options": [
+      "1930",
+      "1931",
+      "1932",
+      "1933"
+    ],
+    "answer": 3,
+    "explanation": "अखिल भारतीय हरिजन संघ की स्थापना 1932 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "fddf39e76bc4",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "डंकन दर्रा कहाँ स्थित है?",
+    "options": [
+      "Goa / गोवा",
+      "Telangana / तेलंगाना",
+      "Andhra Pradesh / आंध्र प्रदेश",
+      "The Andaman and Nicobar Islands/ अंडमान एवं निकोबार द्वीप"
+    ],
+    "answer": 4,
+    "explanation": "डंकन पास या डंकन दर्रा अंडमान और निकोबार द्वीप समूह में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "d82b137b74f4",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "भारत में खरीफ का मौसम काफी हद तक ____________ के साथ मेल खाता है",
+    "options": [
+      "Southwest monsoon / दक्षिण पश्चिम मानसून",
+      "southeast monsoon / दक्षिण पूर्व मानसून",
+      "Northeast monsoon / पूर्वोत्तर मानसून",
+      "Northwest monsoon / उत्तर पश्चिमी मानसून"
+    ],
+    "answer": 1,
+    "explanation": "भारत में खरीफ का मौसम दक्षिण-पश्चिम मानसून के साथ मेल खाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8f2dd808ba3d",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "भारत के कृषि क्षेत्र में किस प्रकार की बेरोजगारी आमतौर पर पाई जाती है?",
+    "options": [
+      "Voluntary unemployment/ स्वैच्छिक बेरोजगारी",
+      "Structural unemployment/ संरचनात्मक बेरोजगारी",
+      "Frictional unemployment/ प्रतिरोधात्मक बेरोजगारी",
+      "Disguised unemployment/ प्रच्छन्न बेरोजगारी"
+    ],
+    "answer": 4,
+    "explanation": "भारत के कृषि क्षेत्र में प्रच्छन्न या छिपी हुई बेरोजगारी पाई जाती है।",
+    "topic": "Economy"
+  },
+  {
+    "id": "001b96084d13",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "विजयनगर की प्राचीन राजधानी हंपी कहाँ स्थित है?",
+    "options": [
+      "Kerala / केरल",
+      "Tamil Nadu / तमिलनाड़ु",
+      "Karnataka / कर्नाटक",
+      "Telangana / तेलंगाना"
+    ],
+    "answer": 3,
+    "explanation": "हंपी कर्नाटक राज्य में तुंगभद्रा नदी के तट पर स्थित है।",
+    "topic": "History"
+  },
+  {
+    "id": "be1430ea0508",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "संत कबीर ने अपना आध्यात्मिक प्रशिक्षण _________ नामक गुरु से प्राप्त किया",
+    "options": [
+      "Muktanand / मुक्तानंद",
+      "ChidaNand Swami / चिदानंद स्वामी",
+      "Saravanand / शारवानंद",
+      "Ramananda / रामानंद"
+    ],
+    "answer": 4,
+    "explanation": "संत कबीर के गुरु का नाम रामानंद था।",
+    "topic": "History"
+  },
+  {
+    "id": "bb087f12292c",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस अधिनियम ने फोर्ड विलियम में सर्वोच्च न्यायालय का निर्माण किया?",
+    "options": [
+      "The Regulating Act 1773",
+      "Indian Councils Act 1861",
+      "Dundas Bill of 1783",
+      "Charter Act of 1833"
+    ],
+    "answer": 1,
+    "explanation": "फोर्ट विलियम, कलकत्ता में सर्वोच्च न्यायालय की स्थापना 1773 के रेगुलेटिंग एक्ट के तहत की गई थी।",
+    "topic": "Polity"
+  },
+  {
+    "id": "8dc4adbb3348",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "मंगल पान्डे कहाँ के सिपाही थे?",
+    "options": [
+      "Royal Gorkha Rifle",
+      "34th Bengal Native Infantary",
+      "Sikh Regiment",
+      "None of above"
+    ],
+    "answer": 2,
+    "explanation": "मंगल पांडे 34वीं बंगाल नेटिव इन्फैंट्री के सिपाही थे।",
+    "topic": "History"
+  },
+  {
+    "id": "09af85b77415",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "भारत में सबसे बड़ा अपलीय न्यायालय कौन सा है?",
+    "options": [
+      "High Court / उच्च न्यायालय",
+      "District Court / जिला न्यायालय",
+      "Supreme Court / उच्चतम न्यायालय",
+      "Consumer Court / उपभोक्ता न्यायालय"
+    ],
+    "answer": 3,
+    "explanation": "भारत का सर्वोच्च न्यायालय देश का सबसे बड़ा अपीलीय न्यायालय है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "4d1dcf4be875",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "पानीपत का प्रथम युद्ध किसके बीच लड़ा गया था ?",
+    "options": [
+      "Babur and Lodi",
+      "Akbar and Hemu",
+      "Mughal and British",
+      "Marathas and Afghani"
+    ],
+    "answer": 1,
+    "explanation": "पानीपत का प्रथम युद्ध 1526 में बाबर और इब्राहिम लोदी के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "a4a1c7982b3e",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन बिहार विद्यापीठ के संस्थापक थे?",
+    "options": [
+      "Abdul kalam Azad",
+      "Dr. Rajendra Prasad",
+      "Lok Manya Tilak",
+      "JB Kriplani"
+    ],
+    "answer": 2,
+    "explanation": "डॉ. राजेंद्र प्रसाद ने बिहार विद्यापीठ की पुनः स्थापना की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "70078f97ff9c",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "INC की स्थापना किस वर्ष की गई थी?",
+    "options": [
+      "1885",
+      "1887",
+      "1889",
+      "1891"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस (INC) की स्थापना 1885 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "945f62fb09d3",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "बक्सर का युद्ध लड़ा गया था?",
+    "options": [
+      "1762",
+      "1764",
+      "1768",
+      "1772"
+    ],
+    "answer": 2,
+    "explanation": "बक्सर का युद्ध 1764 में लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "af3952765df3",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसने \"ब्रदर्स ऑफ इंडिया\" समूह का गठन किया?",
+    "options": [
+      "Annie Besant",
+      "George Feuerstein",
+      "H.S. Olcott",
+      "Alan Watts"
+    ],
+    "answer": 1,
+    "explanation": "\"ब्रदर्स ऑफ इंडिया\" समूह की स्थापना एनी बेसेंट ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "9781b4a170e4",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "भारत के केंद्रीय बजट और रेलवे बजट का किस वर्ष में विलय किया गया था?",
+    "options": [
+      "2017",
+      "2016",
+      "2018",
+      "2015"
+    ],
+    "answer": 1,
+    "explanation": "केंद्रीय बजट और रेलवे बजट का विलय 2017 में किया गया था।",
+    "topic": "Economy"
+  },
+  {
+    "id": "f657049b65fd",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "1857 का महान भारतीय विद्रोह कहाँ से शुरू हुआ?",
+    "options": [
+      "Meerut",
+      "Kanpur",
+      "Delhi",
+      "Lucknow"
+    ],
+    "answer": 1,
+    "explanation": "1857 का विद्रोह मेरठ से शुरू हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "7e53fb79c6de",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "\"जातकस\" से जुड़े पवित्र पाठ हैं:",
+    "options": [
+      "Hinduism",
+      "Jainism",
+      "Buddhism",
+      "Jews"
+    ],
+    "answer": 3,
+    "explanation": "जातक कथाएँ बौद्ध धर्म से संबंधित पवित्र ग्रंथ हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "013371aaf621",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "प्रायद्वीपीय भारत की सबसे ऊँची चोटी कौन सी है?",
+    "options": [
+      "K2",
+      "Anai Mudi",
+      "Kangchenjunga",
+      "Kamet"
+    ],
+    "answer": 2,
+    "explanation": "अनाईमुडी प्रायद्वीपीय भारत की सबसे ऊंची चोटी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "983acfd92813",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "इंडियन इंडिपेंडेंस लीग (1942) की स्थापना टोक्यो में किसके द्वारा की गई थी?",
+    "options": [
+      "Taraknath Das",
+      "Raja Mahendra Pratap",
+      "Subhash Chandra Bose",
+      "Rash Bihari Bose"
+    ],
+    "answer": 4,
+    "explanation": "टोक्यो में इंडियन इंडिपेंडेंस लीग की स्थापना रास बिहारी बोस ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "49e12434d35f",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसमें संविधान का संशोधन शुरू किया जा सकता है?",
+    "options": [
+      "Lok Sabha / लोकसभा",
+      "Rajya Sabha / राज्य सभा",
+      "Legislative Assemblies / विधान सभाएं",
+      "Select the correct option from the codes given below:"
+    ],
+    "answer": 2,
+    "explanation": "संविधान संशोधन की शुरुआत संसद के किसी भी सदन (लोकसभा या राज्य सभा) में की जा सकती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "345705e212b1",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "संशोधन अधिनियम, 2002 में सभी बच्चों को मुफ्त और अनिवार्य प्रारंभिक शिक्षा प्रदान की गई।",
+    "options": [
+      "84th",
+      "85th",
+      "86th",
+      "87th"
+    ],
+    "answer": 3,
+    "explanation": "86वें संविधान संशोधन अधिनियम 2002 द्वारा शिक्षा को मौलिक अधिकार बनाया गया।",
+    "topic": "Polity"
+  },
+  {
+    "id": "becf75d2bb67",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "भारत में किस खान में सोने के भंडार पाए जाते हैं?",
+    "options": [
+      "Jaduguda / जादुगुड़ा",
+      "Noamundi / नोआमुंडी",
+      "Kolar / कोलार",
+      "Singhbhum / सिंहभूम"
+    ],
+    "answer": 3,
+    "explanation": "कर्नाटक की कोलार स्वर्ण खानों में सोने के भंडार पाए जाते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2f7d7f2daaec",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "मीथेन रंगहीन, गंधहीन, गैर विसलेली लेकिन ज्वलनशील गैस होती है। इसका सामान्य नाम क्या है?",
+    "options": [
+      "Blue Vitriol / नीला तूतिया",
+      "Laughing Gas / लाफिंग गैस",
+      "Heating Gas / ऊष्मा गैस",
+      "Marsh Gas / कीचड़ गैस"
+    ],
+    "answer": 4,
+    "explanation": "मीथेन को मार्श गैस भी कहा जाता है क्योंकि यह दलदली क्षेत्रों से निकलती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "2554e20d5136",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "वायुमंडलीय ओजोन का अधिकांश भाग वायुमंडल की किस परत में पाया जाता है?",
+    "options": [
+      "Troposphere / क्षोभ मंडल",
+      "Stratosphere / समताप मंडल",
+      "Thermosphere / बाह्य वायुमंडल",
+      "Mesosphere / मध्य मंडल"
+    ],
+    "answer": 2,
+    "explanation": "ओजोन परत समताप मंडल (Stratosphere) में पाई जाती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "78b927bd7f5b",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "किस अधिनियम ने ईस्ट इंडिया कंपनी को समाप्त कर दिया और ब्रिटिश क्राउन को शक्तियां हस्तांतरित कर दीं?",
+    "options": [
+      "Charter Act of 1853",
+      "Government of India Act, 1858",
+      "Indian Councils Act of 1861",
+      "Indian Councils Act of 1892"
+    ],
+    "answer": 2,
+    "explanation": "1858 के भारत सरकार अधिनियम द्वारा ईस्ट इंडिया कंपनी के शासन को समाप्त कर ब्रिटिश क्राउन को सौंप दिया गया।",
+    "topic": "History"
+  },
+  {
+    "id": "f007fa698a7d",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "सर थॉमस रो जहांगीर के दरबार में किस वर्ष आये थे?",
+    "options": [
+      "1601",
+      "1605",
+      "1609",
+      "1615"
+    ],
+    "answer": 4,
+    "explanation": "सर थॉमस रो 1615 में जहांगीर के दरबार में आए थे।",
+    "topic": "History"
+  },
+  {
+    "id": "5892e08fe33e",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "______ was the capital of Magadha before the 4th century BCE.",
+    "options": [
+      "Rajagriha / राजगृह",
+      "Pataliputra / पाटलिपुत्र",
+      "Varanasi / वाराणसी",
+      "Mathura / मथुरा"
+    ],
+    "answer": 1,
+    "explanation": "चौथी शताब्दी ई.पू. से पहले मगध की राजधानी राजगृह थी।",
+    "topic": "History"
+  },
+  {
+    "id": "6b50b8734c7d",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Who was the first ruler of Pala dynasty?",
+    "options": [
+      "Gopala",
+      "Dharmapala",
+      "Bhaskaravarman",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "पाल वंश के संस्थापक गोपाल थे।",
+    "topic": "History"
+  },
+  {
+    "id": "f5a70de5da57",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Under which article, every citizen of India has been given the right to health?",
+    "options": [
+      "Article 19 / अनुच्छेद 19",
+      "Article 20 / अनुच्छेद 20",
+      "Article 21-A / अनुच्छेद 21 A",
+      "Article 21 / अनुच्छेद 21"
+    ],
+    "answer": 4,
+    "explanation": "स्वास्थ्य का अधिकार अनुच्छेद 21 (राइट टू लाइफ) के अंतर्गत आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "1cda3d830547",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Through which of the following states does the Tropic of Cancer run?",
+    "options": [
+      "Assam / असम",
+      "Mizoram / मिजोरम",
+      "Nagaland / नागालैंड",
+      "Manipur / मणिपुर"
+    ],
+    "answer": 2,
+    "explanation": "कर्क रेखा मिजोरम राज्य से होकर गुजरती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "213356749f96",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "India is the largest world producer of",
+    "options": [
+      "Cotton",
+      "Milk",
+      "Wheat",
+      "Rice"
+    ],
+    "answer": 2,
+    "explanation": "भारत विश्व में दूध का सबसे बड़ा उत्पादक है।",
+    "topic": "Economy"
+  },
+  {
+    "id": "71636186c0e3",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "South-West monsoon reaches Kerala in",
+    "options": [
+      "End of May",
+      "Mid-June",
+      "Last June",
+      "First week of July"
+    ],
+    "answer": 1,
+    "explanation": "दक्षिण-पश्चिमी मानसून मई के अंत तक केरल में पहुंच जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4d35bccd0bcc",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which country was the first to implement Goods and Services Tax (GST)?",
+    "options": [
+      "France / फ्रांस",
+      "USA / यूएसए",
+      "Germany / जर्मनी",
+      "Canada / कनाडा"
+    ],
+    "answer": 1,
+    "explanation": "जीएसटी लागू करने वाला पहला देश फ्रांस था (1954 में)।",
+    "topic": "Economy"
+  },
+  {
+    "id": "8c25d21e420a",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Who was the founder of the Maurya dynasty?",
+    "options": [
+      "Chandragupta / चंद्रगुप्त",
+      "Mangalesa / मंगलेसा",
+      "Kirtivarman / कीर्तिवर्मन",
+      "Pulakesin / पुलकेशिन"
+    ],
+    "answer": 1,
+    "explanation": "मौर्य वंश की स्थापना चंद्रगुप्त मौर्य ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "9bbc5a365df4",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "______ among the following is the highest peak of Eastern Ghats.",
+    "options": [
+      "Dodabetta / डोडाबेट्टा",
+      "Mahendragiri / महेन्द्रगिरि",
+      "Kolaribetta / कोलारिबेटा",
+      "Anamudi / अनाइमुडी"
+    ],
+    "answer": 2,
+    "explanation": "विकल्पों के अनुसार पूर्वी घाट की सबसे ऊंची चोटी महेंद्रगिरि है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0569290338d2",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Under which article, every citizen of India has been given the right to education?",
+    "options": [
+      "Article 19 / अनुच्छेद 19",
+      "Article 20 / अनुच्छेद 20",
+      "Article 21-A / अनुच्छेद 21 A",
+      "Article 21 / अनुच्छेद 21"
+    ],
+    "answer": 3,
+    "explanation": "शिक्षा का अधिकार अनुच्छेद 21-A में दिया गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "ef038a35c354",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which Indian territory was formerly known as 'Black Water' before Independence?",
+    "options": [
+      "Lakshadweep Group",
+      "Andaman and Nicobar Islands",
+      "Diu",
+      "Aliabet and Khadiabet"
+    ],
+    "answer": 2,
+    "explanation": "आज़ादी से पहले अंडमान और निकोबार द्वीप समूह को 'काला पानी' के नाम से जाना जाता था।",
+    "topic": "History"
+  },
+  {
+    "id": "8bab3580018b",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "As per the Government of India Act of 1935, the residuary power was given to who of the following?",
+    "options": [
+      "Legislative Assembly",
+      "Secretary of State for India",
+      "Viceroy of India",
+      "The emperor of India"
+    ],
+    "answer": 3,
+    "explanation": "1935 के अधिनियम के तहत अवशिष्ट शक्तियां भारत के वायसराय के पास थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "ea815589a279",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which bill cannot be returned by the President for reconsideration?",
+    "options": [
+      "Ordinary Bill",
+      "Private Bill",
+      "Money Bill",
+      "None of These"
+    ],
+    "answer": 3,
+    "explanation": "धन विधेयक (Money Bill) को राष्ट्रपति पुनर्विचार के लिए वापस नहीं लौटा सकते।",
+    "topic": "Polity"
+  },
+  {
+    "id": "8f76248e6f31",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which one of the following is a Japanese word that means 'harbour wave'?",
+    "options": [
+      "Gneess / शेल",
+      "Jishin / जिंशिन",
+      "Volcano / ज्वालामुखी",
+      "Tsunami / सुनामी"
+    ],
+    "answer": 4,
+    "explanation": "'सुनामी' एक जापानी शब्द है जिसका अर्थ 'हार्बर वेव' होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "274537280b2c",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The 'Law declared by the Supreme Court is to be binding on all courts' within the territory of India?",
+    "options": [
+      "Article 112",
+      "Article 124",
+      "Article 214",
+      "Article 141"
+    ],
+    "answer": 4,
+    "explanation": "उच्चतम न्यायालय द्वारा घोषित कानून सभी न्यायालयों पर बाध्यकारी अनुच्छेद 141 के तहत होता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "3ac4e3fd4cc9",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "River Indus originates from",
+    "options": [
+      "Hindukush range (हिंदुकुश पर्वतमाला)",
+      "Himalayan range (हिमालय पर्वतमाला)",
+      "Karakoram range (काराकोरम रेंज)",
+      "Kailash range (कैलाश श्रेणी)"
+    ],
+    "answer": 4,
+    "explanation": "सिंधु नदी का उद्गम स्थल कैलाश श्रेणी (तिब्बत) है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4b51834e860a",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "When did the President of India announce the Economic Emergency?",
+    "options": [
+      "in 1962",
+      "in 1971",
+      "in 1975",
+      "Never"
+    ],
+    "answer": 4,
+    "explanation": "भारत में आज तक कभी भी आर्थिक आपातकाल (Economic Emergency) की घोषणा नहीं की गई है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "bd5790081521",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following is NOT a primary force which influences ocean currents?",
+    "options": [
+      "Magnetic fields of the earth/ पृथ्वी के चुंबकीय क्षेत्र",
+      "Heating by the sun/ सूर्य द्वारा ताप",
+      "Gravity / गुरुत्वाकर्षण",
+      "Coriolis force / कोरियोलिस बल"
+    ],
+    "answer": 1,
+    "explanation": "पृथ्वी का चुंबकीय क्षेत्र महासागरीय धाराओं को प्रभावित करने वाला प्राथमिक बल नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "27ff3d850fa2",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which is the state with the largest area:",
+    "options": [
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य राजस्थान है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8865ff2af0b5",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following peninsular rivers is westward flowing?",
+    "options": [
+      "Mahanadi",
+      "Godavari",
+      "Tapti",
+      "Cauvery"
+    ],
+    "answer": 3,
+    "explanation": "ताप्ती (Tapti) एक पश्चिम की ओर बहने वाली प्रायद्वीपीय नदी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c739b51dfdd0",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which article of the Constitution of India provisions for reservations of seats for scheduled castes and scheduled tribes in the House of People?",
+    "options": [
+      "Article 325 / अनुच्छेद 325",
+      "Article 321 / अनुच्छेद 321",
+      "Article 330 / अनुच्छेद 330",
+      "Article 335 / अनुच्छेद 335"
+    ],
+    "answer": 3,
+    "explanation": "लोकसभा में एससी और एसटी के लिए सीटों का आरक्षण अनुच्छेद 330 में दिया गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0789b68af747",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The river Cauvery flows from",
+    "options": [
+      "आंध्र प्रदेश से तमिलनाडु",
+      "कर्नाटक से तमिलनाडु",
+      "कर्नाटक से महाराष्ट्र",
+      "केरल से तमिलनाडु"
+    ],
+    "answer": 2,
+    "explanation": "कावेरी नदी कर्नाटक से निकलकर तमिलनाडु की ओर बहती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "794f25674bcc",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "According to Census 2011, which is the most populous Union Territory?",
+    "options": [
+      "Chandigarh",
+      "Puducherry",
+      "Andaman & Nicobar",
+      "Delhi"
+    ],
+    "answer": 4,
+    "explanation": "2011 की जनगणना के अनुसार सर्वाधिक जनसंख्या वाला केंद्र शासित प्रदेश दिल्ली है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b72afbe2324b",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The fertile land between two rivers is called",
+    "options": [
+      "Drainage basin (जल निकासी बेसिन)",
+      "Watershed (वाटरशेड)",
+      "Doab (दोआब)",
+      "Terrain (भू-भाग)"
+    ],
+    "answer": 3,
+    "explanation": "दो नदियों के बीच की उपजाऊ भूमि को दोआब कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "336782c010e6",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following features were borrowed by the Constitution of India from the British Constitution?",
+    "options": [
+      "1 and 2 only",
+      "2, 3 and 4",
+      "1 and 4 only",
+      "1, 2 and 4"
+    ],
+    "answer": 4,
+    "explanation": "न्यायपालिका की स्वतंत्रता संयुक्त राज्य अमेरिका (USA) से ली गई है जबकि बाकी सभी ब्रिटिश संविधान से हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f2e710518d27",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following is the World's highest Plateau?",
+    "options": [
+      "Tibet Plateau / तिब्बती पठार",
+      "Meghalaya Plateau / मेघालय पठार",
+      "Chota Nagpur Plateau / छोटा नागपुर पठार",
+      "Deccan Plateau / दक्कन पठार"
+    ],
+    "answer": 1,
+    "explanation": "तिब्बत का पठार दुनिया का सबसे ऊंचा पठार है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "d6f4274baab7",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which one of the following is known as the 'Pearl city'?",
+    "options": [
+      "Kandla",
+      "Tuticorin",
+      "Hyderabad",
+      "Kochi"
+    ],
+    "answer": 3,
+    "explanation": "हैदराबाद को 'पर्ल सिटी' (मोतियों का शहर) के नाम से जाना जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0e6650e23ab3",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "With which crop has green revolution been associated?",
+    "options": [
+      "Rice",
+      "Wheat",
+      "Pulses",
+      "Sugarcane"
+    ],
+    "answer": 2,
+    "explanation": "हरित क्रांति का सबसे अधिक सकारात्मक प्रभाव गेहूं (Wheat) की फसल पर पड़ा था।",
+    "topic": "Economy"
+  },
+  {
+    "id": "e0ef5cd6e968",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The highest coconut producing state in India is:",
+    "options": [
+      "Andhra Pradesh",
+      "Kerala",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "answer": 3,
+    "explanation": "भारत में सबसे अधिक नारियल का उत्पादन कर्नाटक में होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4489f2b906da",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "On which day is Constitution Day celebrated every year in India?",
+    "options": [
+      "2 October",
+      "30 November",
+      "15 October",
+      "26 November"
+    ],
+    "answer": 4,
+    "explanation": "भारत में हर साल 26 नवंबर को संविधान दिवस मनाया जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "e9b79561c52f",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The highest range of the Himalayan system is the",
+    "options": [
+      "Central Himalayas",
+      "Outer Himalayas",
+      "Middle Himalayas",
+      "Trans Himalayas"
+    ],
+    "answer": 4,
+    "explanation": "हिमालय प्रणाली की सबसे ऊंची श्रेणियां ट्रांस हिमालय में आती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "dfce1bee5e23",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Lines drawn parallel to the equator are called:",
+    "options": [
+      "Latitudes",
+      "Longitudes",
+      "Meridians",
+      "None of these"
+    ],
+    "answer": 1,
+    "explanation": "भूमध्य रेखा के समानांतर खींची गई रेखाओं को अक्षांश (Latitudes) कहते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "ee64f12f03e3",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which article of the Constitution of India mentions that the Lok Sabha must have a Speaker and a Deputy Speaker?",
+    "options": [
+      "Article 93",
+      "Article 85",
+      "Article 97",
+      "Article 100"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 93 में लोकसभा के अध्यक्ष और उपाध्यक्ष का उल्लेख है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "487519b3f374",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Land and sea-breezes occur due to:",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Tides"
+    ],
+    "answer": 2,
+    "explanation": "स्थल और समुद्री हवाएं संवहन (Convection) के कारण होती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9dc31f3160ed",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The Coriolis force is maximum at _______.",
+    "options": [
+      "Mountain peaks",
+      "Tropics",
+      "Equator",
+      "Poles"
+    ],
+    "answer": 4,
+    "explanation": "कोरियोलिस बल ध्रुवों (Poles) पर सबसे अधिक होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e277ade550a2",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Who introduced the 'Doctrine of Lapse'?",
+    "options": [
+      "Lytton",
+      "Dalhousie",
+      "Wellesley",
+      "Canning"
+    ],
+    "answer": 2,
+    "explanation": "व्यपगत का सिद्धांत (Doctrine of Lapse) डलहौजी द्वारा पेश किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "233b55f479f3",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Who among the following headed the Union powers Committee of the Constituent Assembly?",
+    "options": [
+      "Dr. Rajendra Prasad",
+      "H C Mookherjee",
+      "Jawahar Lal Nehru",
+      "Dr. B R Ambedkar"
+    ],
+    "answer": 3,
+    "explanation": "संघ शक्ति समिति के अध्यक्ष जवाहरलाल नेहरू थे।",
+    "topic": "History"
+  },
+  {
+    "id": "916fa8f9daa7",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which article of the Constitution of India deals with the 'Right to Constitutional Remedies'?",
+    "options": [
+      "Article 19",
+      "Article 14",
+      "Article 21",
+      "Article 32"
+    ],
+    "answer": 4,
+    "explanation": "संवैधानिक उपचारों का अधिकार अनुच्छेद 32 से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "03eb4867de8c",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which term is not used in the Preamble of the Indian Constitution?",
+    "options": [
+      "Republic",
+      "Integral",
+      "Federal",
+      "Socialist"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय संविधान की प्रस्तावना में 'फेडरल' (संघीय) शब्द का प्रयोग नहीं किया गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f67fdc3b1670",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Krishna river does not flow into which of these states?",
+    "options": [
+      "Karnataka",
+      "West Bengal",
+      "Andhra Pradesh",
+      "Maharashtra"
+    ],
+    "answer": 2,
+    "explanation": "कृष्णा नदी पश्चिम बंगाल में नहीं बहती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f30bb61e7d4d",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "In which year was the World Bank established?",
+    "options": [
+      "1945",
+      "1956",
+      "1960",
+      "1987"
+    ],
+    "answer": 1,
+    "explanation": "विश्व बैंक की स्थापना 1945 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "3cb2203694fb",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following was the capital of India before New Delhi?",
+    "options": [
+      "Himachal",
+      "Patna",
+      "Kolkata",
+      "Bhopal"
+    ],
+    "answer": 3,
+    "explanation": "नई दिल्ली से पहले भारत की राजधानी कलकत्ता थी।",
+    "topic": "History"
+  },
+  {
+    "id": "7c644e8ca854",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following personalities was not a member of the Constituent Assembly?",
+    "options": [
+      "K. M. Munshi",
+      "Dr. Rajendra Prasad",
+      "G. V. Mavalankar",
+      "Mahatma Gandhi"
+    ],
+    "answer": 4,
+    "explanation": "महात्मा गांधी संविधान सभा के सदस्य नहीं थे।",
+    "topic": "History"
+  },
+  {
+    "id": "fcef3cdcb80e",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Who is the leader of Lok Sabha?",
+    "options": [
+      "Prime Minister",
+      "President",
+      "Vice President",
+      "none of these"
+    ],
+    "answer": 1,
+    "explanation": "लोकसभा का नेता भारत का प्रधानमंत्री होता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e78359a5a6cb",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "What symbol represents nirvana of Gautama Buddha?",
+    "options": [
+      "Lotus",
+      "Wheel",
+      "Horse",
+      "Bodhi Tree"
+    ],
+    "answer": 4,
+    "explanation": "गौतम बुद्ध के निर्वाण (ज्ञान प्राप्ति) का प्रतीक बोधि वृक्ष है।",
+    "topic": "History"
+  },
+  {
+    "id": "2f2c4a03f3f9",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "To overthrow the British rule, Kuka Movement was organised in:",
+    "options": [
+      "Punjab",
+      "Uttar Pradesh",
+      "Bihar",
+      "Maharashtra"
+    ],
+    "answer": 1,
+    "explanation": "कूका आंदोलन की शुरुआत पंजाब में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "c8d4929ad92a",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "In which house the no-confidence motion is brought?",
+    "options": [
+      "In Either house",
+      "Lok Sabha",
+      "Rajya Sabha",
+      "none of these"
+    ],
+    "answer": 2,
+    "explanation": "अविश्वास प्रस्ताव केवल लोकसभा में लाया जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2a0188694132",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Primarily goals of socialism is:",
+    "options": [
+      "To earn profit",
+      "to minimize expenditures",
+      "to promote social welfare",
+      "all of these"
+    ],
+    "answer": 3,
+    "explanation": "समाजवाद का मुख्य लक्ष्य सामाजिक कल्याण (social welfare) को बढ़ावा देना है।",
+    "topic": "Economy"
+  },
+  {
+    "id": "0dffef525dd4",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which mountain range of India is the youngest?",
+    "options": [
+      "Sahyadri",
+      "Aravali",
+      "Himalayas",
+      "Satpura"
+    ],
+    "answer": 3,
+    "explanation": "हिमालय भारत की सबसे नवीन पर्वत श्रेणी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2e6cc8e22abc",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "In which of the following ways Indian citizenship can be obtained?",
+    "options": [
+      "Birth",
+      "Registration",
+      "Hereditary",
+      "All these"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय नागरिकता जन्म, पंजीकरण और वंशानुगत सभी तरीकों से प्राप्त की जा सकती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "471960e717f8",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Where did Mahatma Gandhi establish the Sabarmati Ashram?",
+    "options": [
+      "Rajkot",
+      "Porbandar",
+      "Ahmedabad",
+      "Amritsar"
+    ],
+    "answer": 3,
+    "explanation": "महात्मा गांधी ने साबरमती आश्रम की स्थापना अहमदाबाद में की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b2632c3bc60d",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Money bill is introduced in:",
+    "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Joint sitting of both the Houses",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "धन विधेयक (Money Bill) केवल लोकसभा में पेश किया जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2c3b83b49b6a",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following falls under the Tertiary sector of economic activities?",
+    "options": [
+      "Furniture Factory",
+      "Call Centre",
+      "Shipbuilding",
+      "Mining"
+    ],
+    "answer": 2,
+    "explanation": "कॉल सेंटर (Call Centre) तृतीयक (सेवा) क्षेत्र के अंतर्गत आता है।",
+    "topic": "Economy"
+  },
+  {
+    "id": "4e6fb2787668",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Where is the headquarter of UN situated?",
+    "options": [
+      "Bern",
+      "New York",
+      "London",
+      "Washington D.C"
+    ],
+    "answer": 2,
+    "explanation": "संयुक्त राष्ट्र (UN) का मुख्यालय न्यूयॉर्क में स्थित है।",
+    "topic": "History"
+  },
+  {
+    "id": "95fdf3b94903",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Kuchipudi is a folk dance of which state?",
+    "options": [
+      "Haryana",
+      "Maharashtra",
+      "Gujarat",
+      "Andhra Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "कुचिपुड़ी आंध्र प्रदेश का एक शास्त्रीय नृत्य है।",
+    "topic": "History"
+  },
+  {
+    "id": "fd3029a8c248",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्न में से कौन भारत का तैरता हुआ राष्ट्रीय उद्यान है?",
+    "options": [
+      "Namdapha",
+      "Similipal",
+      "Eravikulam",
+      "Keibul Lamjao"
+    ],
+    "answer": 3,
+    "explanation": "केंइबुल लमजाओ राष्ट्रीय उद्यान मणिपुर की लोकटक झील पर स्थित दुनिया का एकमात्र तैरता हुआ राष्ट्रीय उद्यान है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4e8de5451fff",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "लोकसभा के पहले अध्यक्ष कौन थे?",
+    "options": [
+      "GV Mavalankar",
+      "Sarvepalli Radhakrishnan",
+      "M.A. Ayyangar",
+      "Dr. P.V. Cherian"
+    ],
+    "answer": 2,
+    "explanation": "लोकसभा के पहले उपाध्यक्ष एम.ए. अय्यंगार थे, जबकि जी.वी. मावलंकर पहले अध्यक्ष थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "3bd21d325c44",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पृथ्वी का अनुमानित व्यास है:",
+    "options": [
+      "4200 km",
+      "6400 km",
+      "12800 km",
+      "15600 km"
+    ],
+    "answer": 2,
+    "explanation": "पृथ्वी की त्रिज्या लगभग 6400 किलोमीटर है, इसलिए इसका व्यास लगभग 12800 किलोमीटर है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b9137351b2a9",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "मोरक्को का यात्री इब्नबतूता 14वीं सदी में किसके शासनकाल में भारत आया था?",
+    "options": [
+      "Feroz Shah Tughlaq",
+      "Jalaluddin Khalji",
+      "Alauddin Khilji",
+      "Mohammad Bin Tughlaq"
+    ],
+    "answer": 3,
+    "explanation": "मोहम्मद बिन तुगलक के शासनकाल के दौरान मोरक्को का यात्री इब्न बतूता भारत आया था।",
+    "topic": "History"
+  },
+  {
+    "id": "a840b618aecf",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सी नदी मध्य प्रदेश में अमरकंटक पर्वत से निकलती है?",
+    "options": [
+      "Periyar",
+      "Ravi",
+      "Narmada",
+      "Gomati"
+    ],
+    "answer": 2,
+    "explanation": "नर्मदा नदी मध्य प्रदेश के अमरकंटक पर्वत से निकलती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4d18373fca3b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भूपेन हजारिका सेतु, जिसे ढोला-सादिया ब्रिज भी कहा जाता है जो असम और ________ को जोड़ता है।",
+    "options": [
+      "Sikkim",
+      "Meghalaya",
+      "West Bengal",
+      "Arunachal Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "भूपेन हजारिका सेतु असम को अरुणाचल प्रदेश से जोड़ता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "57b58ca99fe2",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "इल्तुतमिश के शासनकाल के दौरान, विशेष गुलामों को सैन्य सेवा के लिए खरीदा जाता था, जिन्हें के नाम से जाना जाता था।",
+    "options": [
+      "Samanta",
+      "Bandgan",
+      "Iqtadar",
+      "Muktis"
+    ],
+    "answer": 1,
+    "explanation": "इल्तुतमिश के शासनकाल में सैन्य सेवा के लिए खरीदे गए विशेष गुलामों को बंदगान कहा जाता था।",
+    "topic": "History"
+  },
+  {
+    "id": "e5267816a839",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पृथ्वी अपनी धुरी से चारों ओर घूमती है",
+    "options": [
+      "North to South",
+      "East to West",
+      "South to North",
+      "West to East"
+    ],
+    "answer": 3,
+    "explanation": "पृथ्वी अपने अक्ष पर पश्चिम से पूर्व की ओर घूर्णन करती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "cb6968863cad",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "फोल्ड पहाड़ों से जुड़ी मुख्य गतिविधि है:",
+    "options": [
+      "Volcanoes",
+      "Rift valley",
+      "Earthquakes",
+      "Horst"
+    ],
+    "answer": 2,
+    "explanation": "वलित पर्वतों (Fold Mountains) के निर्माण और गतिविधि से जुड़े क्षेत्रों में भूकंप आने की संभावना अधिक होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "55d8a383d844",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में कल्याणकारी राज्य की अवधारणा सम्मिलित है",
+    "options": [
+      "Fundamental Rights",
+      "Directive Principles of State Policy",
+      "Citizenship",
+      "Provision of Election Commission"
+    ],
+    "answer": 1,
+    "explanation": "राज्य के नीति निर्देशक तत्वों (DPSP) में कल्याणकारी राज्य की अवधारणा दी गई है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "ad28cb400791",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "सबसे गहरी महासागरीय खाई मेरियाना ________ में स्थित है",
+    "options": [
+      "Atlantic Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean"
+    ],
+    "answer": 2,
+    "explanation": "विश्व की सबसे गहरी खाई मेरियाना ट्रेंच प्रशांत महासागर में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7bcf8bed6fa1",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारत के पहले मुख्य निर्वाचन आयुक्त कौन थे?",
+    "options": [
+      "Morarji Desai",
+      "Sukumar Sen",
+      "Sardar Patel",
+      "VS Ramadevi"
+    ],
+    "answer": 1,
+    "explanation": "सुकुमार सेन भारत के पहले मुख्य चुनाव आयुक्त थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "23d4011f6209",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पाल राजवंश का संस्थापक कौन था?",
+    "options": [
+      "Dharampala",
+      "Mahipala",
+      "Ramapala",
+      "Gopala"
+    ],
+    "answer": 3,
+    "explanation": "गोपाल को पाल राजवंश का संस्थापक माना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "8a40affcf6f1",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "एक वर्ष में लोकसभा के आमतौर पर कितने सत्र आयोजित किये जाते हैं ?",
+    "options": [
+      "7",
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "लोकसभा के एक वर्ष में आमतौर पर 3 सत्र (बजट सत्र, मानसून सत्र, शीतकालीन सत्र) आयोजित किए जाते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "8a027d8eec8f",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन पाकिस्तान के पहले राष्ट्रपति थे?",
+    "options": [
+      "Zulfikar Ali Bhutto",
+      "Yahya Khan",
+      "Iskander Mirza",
+      "Ayub Khan"
+    ],
+    "answer": 2,
+    "explanation": "इस्कंदर मिर्जा पाकिस्तान के पहले राष्ट्रपति थे।",
+    "topic": "History"
+  },
+  {
+    "id": "92c0ebb3040a",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "मौर्य साम्राज्य में खान प्रमुख के विभाग का क्या नाम था?",
+    "options": [
+      "Dauvarika",
+      "Antapal",
+      "Karmantika",
+      "Paura"
+    ],
+    "answer": 2,
+    "explanation": "मौर्य प्रशासन में खानों के विभाग के प्रमुख को कर्मांतिका कहा जाता था।",
+    "topic": "History"
+  },
+  {
+    "id": "486fe4763272",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारत की प्रमुख अनाज की फसल है",
+    "options": [
+      "Wheat",
+      "Rice",
+      "Maize",
+      "Sorghum"
+    ],
+    "answer": 1,
+    "explanation": "भारत में सबसे अधिक उगाई जाने वाली प्रमुख अनाज की फसल चावल (धान) है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "80924d031a3a",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन भारत का सबसे बड़ा नमक उत्पादक राज्य है?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "answer": 1,
+    "explanation": "गुजरात भारत का सबसे बड़ा नमक उत्पादक राज्य है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "81d4eaccb4f0",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "विकास की महालनोबिस योजना को किस पंचवर्षीय योजना में स्वीकार किया गया था ?",
+    "options": [
+      "Third",
+      "Fourth",
+      "First",
+      "Second"
+    ],
+    "answer": 3,
+    "explanation": "महालनोबिस मॉडल पर आधारित विकास योजना को दूसरी पंचवर्षीय योजना में अपनाया गया था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "7af8fdc3e87e",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी भारत की सबसे लंबी नदी है?",
+    "options": [
+      "Yamuna",
+      "Ganga",
+      "Brahmaputra",
+      "Godavari"
+    ],
+    "answer": 1,
+    "explanation": "गंगा भारत की सबसे लंबी नदी है जिसकी कुल लंबाई 2,525 किलोमीटर है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "090432301075",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "विश्व का सबसे बड़ा कार्यालय भवन भारत के किस राज्य में स्थित है?",
+    "options": [
+      "Maharashtra",
+      "Gujarat",
+      "Telangana",
+      "Tamil Nadu"
+    ],
+    "answer": 1,
+    "explanation": "सूरत डायमंड बोर्स, जो कि विश्व की सबसे बड़ी कार्यालय बिल्डिंग है, गुजरात के सूरत में स्थित है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "8adf6d36ff34",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "ज्ञानवापी मस्जिद, जो खबरों में थी, किस राज्य में स्थित है?",
+    "options": [
+      "Gujarat",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Maharashtra"
+    ],
+    "answer": 1,
+    "explanation": "ज्ञानवापी मस्जिद उत्तर प्रदेश के वाराणसी में स्थित है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "f14e36bfc6ce",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "सिंधु सभ्यता के निम्नलिखित शहरों में से कौन-सा एक, जल प्रबन्धन के लिए जाना जाता था?",
+    "options": [
+      "लोथल",
+      "मोहनजोदड़ो",
+      "हड़प्पा",
+      "धोलावीरा"
+    ],
+    "answer": 3,
+    "explanation": "धोलावीरा अपनी उत्कृष्ट जल प्रबंधन प्रणालियों (Water Management) के लिए प्रसिद्ध था।",
+    "topic": "History"
+  },
+  {
+    "id": "76288084511b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी घटना 1919 में नहीं घटी थी?",
+    "options": [
+      "Jallianwala Bagh tragedy place",
+      "Montague Chelmsford Reform",
+      "Partition of Bengal",
+      "Rowlatt Act"
+    ],
+    "answer": 2,
+    "explanation": "बंगाल का विभाजन 1905 में हुआ था, जबकि बाकी सभी घटनाएं 1919 से संबंधित हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "ee80be008107",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "गांधीजी ने निम्न में से किसे 'अजातशत्रु' कहा था?",
+    "options": [
+      "Lala Lajpat Rai",
+      "Bal Gangadhar Tilak",
+      "Bhagat Singh",
+      "Dr. Rajendra Prasad"
+    ],
+    "answer": 3,
+    "explanation": "महात्मा गांधी ने डॉ. राजेंद्र प्रसाद को 'अजातशत्रु' कहा था।",
+    "topic": "History"
+  },
+  {
+    "id": "056e054ee6e7",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारत ने कब 'डोमिनियन स्टेटस' प्राप्त किया?",
+    "options": [
+      "15th January, 1947",
+      "15th August, 1947",
+      "15th August, 1950",
+      "15th October, 1947"
+    ],
+    "answer": 1,
+    "explanation": "भारत को 15 अगस्त 1947 को स्वतंत्रता के साथ डोमिनियन स्टेटस प्राप्त हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "81ea19abc659",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "संविधान द्वारा मान्यता प्राप्त भाषाओं का उल्लेख किस अनुसूची में है?",
+    "options": [
+      "1st",
+      "5th",
+      "8th",
+      "9th"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान की 8वीं अनुसूची में 22 मान्यता प्राप्त भाषाओं का उल्लेख है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d79ab41e3fce",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी भारतीय संघीय ढांचे की एक विशेषता नहीं है?",
+    "options": [
+      "Written Constitution",
+      "Independent judiciary",
+      "Single-tier government",
+      "Division of powers"
+    ],
+    "answer": 2,
+    "explanation": "भारत में एकल-स्तरीय सरकार नहीं बल्कि त्रि-स्तरीय (केंद्र, राज्य, स्थानीय) सरकार की व्यवस्था है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "172f9936f26c",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "सर्वोच्च न्यायालय के न्यायाधीशों की नियुक्ति राष्ट्रपति के द्वारा भारतीय संविधान के ________ के तहत की जाती है।",
+    "options": [
+      "217",
+      "124",
+      "214",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "सुप्रीम कोर्ट के न्यायाधीशों की नियुक्ति अनुच्छेद 124 के तहत राष्ट्रपति द्वारा की जाती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5682085f0e81",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के किस भाग में मौलिक अधिकार सूचीबद्ध हैं?",
+    "options": [
+      "Part - IV",
+      "Part-V",
+      "Part - III",
+      "Part - II"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान के भाग III में अनुच्छेद 12 से 35 तक मौलिक अधिकारों का वर्णन है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "51574222c75c",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय संविधान का कौन सा अनुच्छेद लोकसभा में अनुसूचित जातियों तथा अनुसूचित जनजातियों के लिए सीटों के आरक्षण का प्रावधान करता है ?",
+    "options": [
+      "Article 324",
+      "Article 338",
+      "Article 330",
+      "Article 360"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान का अनुच्छेद 330 लोकसभा में एससी और एसटी के लिए सीटों के आरक्षण का प्रावधान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "c9acbc9243d0",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "प्रवासी भारतीय दिवस वर्ष के किस दिन मनाया जाता है",
+    "options": [
+      "10th Jan",
+      "11th June",
+      "9th Jan",
+      "10th March"
+    ],
+    "answer": 2,
+    "explanation": "प्रवासी भारतीय दिवस प्रतिवर्ष 9 जनवरी को मनाया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "08db6892cfc4",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "दीघा निकाय ________ प्रवचनों का संग्रह है।",
+    "options": [
+      "Sikh",
+      "Buddhist",
+      "Jain",
+      "Hindu"
+    ],
+    "answer": 1,
+    "explanation": "दीघा निकाय बौद्ध धर्म से संबंधित ग्रंथों और प्रवचनों का एक महत्वपूर्ण संग्रह है।",
+    "topic": "History"
+  },
+  {
+    "id": "c78d076f507b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय दंड संहिता की धारा ________ गैरकानूनी असेंबली के लिए सजा से संबंधित है।",
+    "options": [
+      "159",
+      "144",
+      "166",
+      "135"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय दंड संहिता की धारा 144 गैरकानूनी सभा और शांति भंग से संबंधित है।",
+    "topic": "Law"
+  },
+  {
+    "id": "b764310fed8e",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन आर्थिक गतिविधियों के द्वितीयक क्षेत्र के अंतर्गत आता है?",
+    "options": [
+      "Warehousing",
+      "Banking",
+      "Sugar factory",
+      "Transport"
+    ],
+    "answer": 2,
+    "explanation": "विनिर्माण और कारखाने जैसे चीनी का कारखाना द्वितीयक (Secondary) क्षेत्र में आते हैं।",
+    "topic": "Economics"
+  },
+  {
+    "id": "ad2bbd1aad66",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "अंतिम मुग़ल बादशाह कौन था ?",
+    "options": [
+      "Babur",
+      "Noorjahan",
+      "Akbar",
+      "Bahadur Shah"
+    ],
+    "answer": 3,
+    "explanation": "अंतिम मुगल बादशाह बहादुर शाह जफर द्वितीय था।",
+    "topic": "History"
+  },
+  {
+    "id": "11bc94778759",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पंचायती राज से संबंधित प्रावधान भारतीय संविधान की किस अनुसूची में पाए जाते हैं?",
+    "options": [
+      "10",
+      "11",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "पंचायती राज संस्थाओं का प्रावधान संविधान की 11वीं अनुसूची में जोड़ा गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5c2aafda0c1b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में निम्नलिखित में से कौन सा भारत का केंद्र शासित प्रदेश बन गया?",
+    "options": [
+      "Dadra and Nagar Haveli",
+      "Daman and Diu",
+      "Puducherry",
+      "Lakshadweep"
+    ],
+    "answer": 2,
+    "explanation": "पुडुचेरी (पॉडिचेरी) लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में भारत का हिस्सा बना।",
+    "topic": "History"
   }
 ]
