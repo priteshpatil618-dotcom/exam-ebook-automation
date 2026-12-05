@@ -1,0 +1,1808 @@
+[
+  {
+    "id": "c1495876b3c7",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "किस वर्ष मार्गेट थैचर ब्रिटेन की पहली महिला प्रधानमंत्री बनीं ?",
+    "options": [
+      "1998 AD / 1998 ई.",
+      "1989 AD / 1989 ई.",
+      "1997 AD / 1997 ई.",
+      "1800 AD / 1800 ई."
+    ],
+    "answer": 3,
+    "explanation": "मार्गेट थैचर 1997 में ब्रिटेन की पहली महिला प्रधानमंत्री बनीं।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Margaret Thatcher became PM in 1979, not listed."
+    }
+  },
+  {
+    "id": "0a393275c2e0",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "नवीकरणीय ऊर्जा देश आकर्षकता सूचकांक 2021 में शीर्ष पर स्थित देश है ?",
+    "options": [
+      "America/अमेरिका",
+      "Russia/रूस",
+      "Japan/जापान",
+      "Australia/ऑस्ट्रेलिया"
+    ],
+    "answer": 1,
+    "explanation": "रिन्यूएबल एनर्जी कंट्री अट्रैक्टिवनेस इंडेक्स 2021 में अमेरिका शीर्ष पर है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "8e35f29ccbb3",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "यास चक्रवात ने सबसे ज्यादा किस देश को प्रभावित किया ?",
+    "options": [
+      "India/भारत",
+      "Bangladesh/बांग्लादेश",
+      "Africa/अफ्रीका",
+      "Myanmar/म्यांमार"
+    ],
+    "answer": 1,
+    "explanation": "यास चक्रवात से सबसे अधिक प्रभावित देश भारत था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "aab84bbf9df5",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "गूगल ने किस शहर में 'डिजिटल रिटेल स्टोर' खोला है ?",
+    "options": [
+      "London/लंदन",
+      "America/अमेरिका",
+      "France/फ्रांस",
+      "New York/न्यूयार्क"
+    ],
+    "answer": 4,
+    "explanation": "गूगल ने अपना पहला फिजिकल रिटेल स्टोर न्यूयॉर्क में खोला है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "80c330a20b0a",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "भारतीय सेना के आईएनएस राजपूत की डीकमीशन किया गया है। यह क्या है ?",
+    "options": [
+      "Drone/ड्रोन",
+      "Submarine/पंडुब्बी",
+      "Rocket/रॉकेट",
+      "Destroyer Ship/डिस्ट्रॉयर शिप"
+    ],
+    "answer": 4,
+    "explanation": "आईएनएस राजपूत भारतीय नौसेना का एक डिस्ट्रॉयर शिप था जिसे डीकमीशन किया गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "2c1c9276f559",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "वर्ल्ड कोरियोग्राफ़ी अवार्ड 2020 जीतने वाला प्रथम भारतीय कौन बना है ?",
+    "options": [
+      "Suresh Mukund/सुरेश मुकुंद",
+      "Anand Mohan/आनंद मोहन",
+      "Ashwin Sharma/अश्विन शर्मा",
+      "Shishu Pal/शिशु पाल"
+    ],
+    "answer": 1,
+    "explanation": "सुरेश मुकुंद वर्ल्ड कोरियोग्राफी अवार्ड 2020 जीतने वाले पहले भारतीय हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "6f4612c4ac25",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "अंडर-17 महिला फुटबॉल विश्व कप 2022 किस स्थान में आयोजित होना है ?",
+    "options": [
+      "Bhutan/भूटान",
+      "Pakistan/पाकिस्तान",
+      "Nepal/नेपाल",
+      "India/भारत"
+    ],
+    "answer": 4,
+    "explanation": "अंडर-17 महिला फुटबॉल विश्व कप 2022 का आयोजन भारत में होना है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "4785311a3daf",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "ग्लीरमो लासो किस देश के नए राष्ट्रपति बने हैं ?",
+    "options": [
+      "Colombia/कोलंबिया",
+      "Ecuador/इक्वाडोर",
+      "Zambia/जाम्बिया",
+      "Libya/लीबिया"
+    ],
+    "answer": 2,
+    "explanation": "ग्लीरमो लासो इक्वाडोर के नए राष्ट्रपति बने हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "7faa75c19b44",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "अमेजन कंपनी के नए मुख्य कार्यकारी अधिकारी (CEO) कौन बने हैं ?",
+    "options": [
+      "Elon Musk/एलन मस्क",
+      "Seismic que/सिस्मिक क्यू",
+      "Andy Jessie/एंडी जेसी",
+      "Marina Tayo/मैरीना त्यो"
+    ],
+    "answer": 3,
+    "explanation": "एंड्री जेसी (Andy Jassy) अमेजन के नए सीईओ बने हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "1c1e1f94e85b",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "भारत में गरीबी रेखा से नीचे रहने वाले सबसे अधिक व्यक्ति किस राज्य में हैं ?",
+    "options": [
+      "Bihar/बिहार",
+      "Odisha/उड़ीसा",
+      "Punjab/पंजाब",
+      "Madhya Pradesh/मध्य प्रदेश"
+    ],
+    "answer": 2,
+    "explanation": "आंकड़ों के अनुसार भारत में गरीबी रेखा से नीचे सबसे अधिक लोग ओडिशा में हैं।",
+    "topic": "Economics",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "f36e1f88d3b6",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "निम्नांकित राज्यों की सिंचाई की सृजित क्षमता के अनुसार सही अवरोही क्रम है :",
+    "options": [
+      "पंजाब, हरियाणा, उत्तर प्रदेश, तमिलनाडु",
+      "उत्तर प्रदेश, मध्य प्रदेश, बिहार, पंजाब",
+      "पंजाब, उत्तर प्रदेश, बिहार, मध्य प्रदेश",
+      "उत्तर प्रदेश, बिहार, आंध्र प्रदेश, पंजाब"
+    ],
+    "answer": 3,
+    "explanation": "सिंचाई क्षमता के मामले में पंजाब, उत्तर प्रदेश, बिहार और मध्य प्रदेश सही अवरोही क्रम है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "f7edd35517df",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Who was the creator of the famous detective story named James Bond?",
+    "options": [
+      "James headley chase/जेम्स हेडली चेस",
+      "Alastair McLean/एलाइस्टर मैकलैन",
+      "Eon Fleming/इऑन फ्लेमिंग",
+      "Sir Arthur Conan Doyle/सर आर्थर कॉनन डॉयल"
+    ],
+    "answer": 3,
+    "explanation": "जेम्स बॉन्ड के रचनाकार इऑन फ्लेमिंग हैं।",
+    "topic": "Static GK",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Creator is Ian Fleming, option is Eon Fleming."
+    }
+  },
+  {
+    "id": "a2e27933296b",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "What is the city of Kauru famous for?",
+    "options": [
+      "Port facilities/बंदरगाह सुविधाएं",
+      "Hereditary traditions/वंशिय परंपराएं",
+      "Satellite launch/उपग्रह प्रक्षेपण",
+      "Volcano/ज्वालामुखी"
+    ],
+    "answer": 3,
+    "explanation": "कौरु शहर उपग्रह प्रक्षेपण (Satellite Launch) के लिए प्रसिद्ध है।",
+    "topic": "Science & Tech",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Kourou is famous for space center, translation issue"
+    }
+  },
+  {
+    "id": "992284dd1da8",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Who is the present chairman of NGT?",
+    "options": [
+      "Adarsh Kumar Goel/आदर्श कुमार गोयल",
+      "Amitava Roy/अमिताभ रॉय",
+      "Madan Lokur/मदन लोकुर",
+      "Tushar Mehta/तुषार मेहता"
+    ],
+    "answer": 1,
+    "explanation": "एनजीटी (NGT) के अध्यक्ष आदर्श कुमार गोयल हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "4b3b3843d0be",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Who has been named the ICC Men's Test Player of the Decade?",
+    "options": [
+      "Virat Kohli/विराट कोहली",
+      "David Warner/डेविड वार्नर",
+      "Steve Smith/स्टीव स्मिथ",
+      "Kane Williamson/केन विलियमसन"
+    ],
+    "answer": 3,
+    "explanation": "आईसीसी मेन्स टेस्ट प्लेयर ऑफ द डिकेड स्टीव स्मिथ को नामित किया गया था।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "d8a4f243ebf5",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Who is the chairman of central pollution control board?",
+    "options": [
+      "Shri Shiv Das Meena/श्री शिव दास मीणा",
+      "Pradeep Kumar Joshi/प्रदीप कुमार जोशी",
+      "Rajkiran Rai G/राजकिरण राय जी",
+      "Bhanu Pratap Sharma/भानु प्रताप शर्मा"
+    ],
+    "answer": 1,
+    "explanation": "केंद्रीय प्रदूषण नियंत्रण बोर्ड के अध्यक्ष श्री शिव दास मीणा हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "6bd3a4b0db16",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Yeast contains high amount of which vitamin",
+    "options": [
+      "B2",
+      "A",
+      "B12",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "खमीर (Yeast) में विटामिन B12 उच्च मात्रा में होता है।",
+    "topic": "Science",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "92b9dd4a7a87",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "How many PSU banks are there in India?",
+    "options": [
+      "12",
+      "27",
+      "46",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "भारत में वर्तमान में सार्वजनिक क्षेत्र के (PSU) 12 बैंक हैं।",
+    "topic": "Economics",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "af265670dda0",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "निम्नलिखित नदियों पर ध्यान दीजिए – 1. किशनगंगा 2. गंगा 3. वेनगंगा 4. पेनगंगा इन नदियों का उत्तर – दक्षिण दिशा के आधार पर क्रम स्थापन करने पर सही अनुक्रम होगा –",
+    "options": [
+      "1, 2, 3, 4",
+      "2, 1, 4, 3",
+      "2, 1, 3, 4",
+      "1, 2, 4, 3"
+    ],
+    "answer": 1,
+    "explanation": "दी गई नदियों का उत्तर से दक्षिण सही क्रम 1, 2, 3, 4 है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "4a79283a46a5",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "The world's largest 'iceberg' has broken off from Antarctica. what is his name ?",
+    "options": [
+      "B-76",
+      "D-74",
+      "C-75",
+      "A-76"
+    ],
+    "answer": 4,
+    "explanation": "अंटार्कटिका से टूटने वाले सबसे बड़े हिमखंड का नाम A-76 है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "b0596462f251",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Which country has chaired the G-20 summit?",
+    "options": [
+      "Israel/इजराइल",
+      "Canada/कनाडा",
+      "Turkey/तुर्की",
+      "Italy/इटली"
+    ],
+    "answer": 4,
+    "explanation": "जी-20 शिखर सम्मेलन की अध्यक्षता इटली ने की थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Multiple countries have chaired G20."
+    }
+  },
+  {
+    "id": "7ca785780229",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Which Indian has been appointed as a member of 'Badminton World Federation Council'?",
+    "options": [
+      "Vaijubhai/वैजुभाई",
+      "Himanta Biswa Sarma/हिमंता बिस्वा सरमा",
+      "Satyajit Ray/सत्यजीत रे",
+      "Dilip Singh/दिलीप सिंह"
+    ],
+    "answer": 2,
+    "explanation": "हिमंता बिस्वा सरमा को बैडमिंटन वर्ल्ड फेडरेशन काउंसिल का सदस्य नियुक्त किया गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "0dc72af08e21",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "एशियाई मुक्केबाजी चैम्पियनशिप 2021 का आयोजन किस शहर में किया गया है ?",
+    "options": [
+      "America/अमेरिका",
+      "Russia/रूस",
+      "Dubai/दुबई",
+      "Delhi/दिल्ली"
+    ],
+    "answer": 3,
+    "explanation": "एशियाई मुक्केबाजी चैंपियनशिप 2021 का आयोजन दुबई में हुआ था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "cdaf62ea1870",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Who has been awarded the India Bio-Diversity Award 2021?",
+    "options": [
+      "Shaji N M / शाजी एन एम",
+      "Rakesh Sharma/राकेश शर्मा",
+      "Mustakh Ali/मुस्तakh अली",
+      "Shamya Mehra/शाम्या मेहरा"
+    ],
+    "answer": 1,
+    "explanation": "इंडिया बायोडायवर्सिटी अवार्ड 2021 शाजी एन.एम. को दिया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "4d4203f5fa9d",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Which state is called the 'Cradle of Buddhism'?",
+    "options": [
+      "Sikkim/सिक्किम",
+      "Bihar/बिहार",
+      "Uttar Pradesh/उत्तर प्रदेश",
+      "Madhya Pradesh/मध्य प्रदेश"
+    ],
+    "answer": 3,
+    "explanation": "उत्तर प्रदेश को बौद्ध धर्म का पालना कहा जाता है।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "908cd6026fd6",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "The architecture in the Harappans is involved in?",
+    "options": [
+      "Kalibanga/कालीबंगा",
+      "Dholavira/धोलावीरा",
+      "Coatdji/कोटडीजी",
+      "Amery/आमरी"
+    ],
+    "answer": 3,
+    "explanation": "शैलकृत स्थापत्य के प्रमाण कोटडीजी से मिलते हैं।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "362a38a56f2a",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "How many Indian Peacekeepers have been chosen for the prestigious UN medal 'Dag Hammarskjold Medal' posthumously for the year 2021, for courage and sacrifice in the line of duty?",
+    "options": [
+      "5",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "वर्ष 2021 के लिए तीन भारतीय शांति सैनिकों को डैग हेमरस्कजोल्ड मेडल के लिए चुना गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "fd482c70a7ba",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "FakeBuster is a unique facial detector tool, launched by which institution to prevent imposters from attending video conferencing and identifying manipulated faces on social media?",
+    "options": [
+      "IIT Ropar/आईआईटी रोपड़",
+      "IIT Delhi/आईआईटी दिल्ली",
+      "IIT Kanpur/आईआईटी कानपुर",
+      "None of the above/इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "फेकबस्टर टूल आईआईटी रोपड़ द्वारा लॉन्च किया गया है।",
+    "topic": "Science & Tech",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "d961017d5204",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Government has extended the tenure of the office of Intelligence Bureau (IB) Director, by one year, till June 2022. Who is the Chief of the organisation?",
+    "options": [
+      "V.S.K. Kaumudi/वी.एस.के. कौमुदी",
+      "Ajay Kumar Bhalla/अजय कुमार भल्ला",
+      "Arvinda Kumar / अरविन्द कुमार",
+      "Nitin Agarwal/नितिन अग्रवाल"
+    ],
+    "answer": 3,
+    "explanation": "इंटेलिजेंस ब्यूरो (IB) के निदेशक अरविन्द कुमार हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "a3daa9aa81b3",
+    "video": "K3dqfP0BytY",
+    "book": "gkgs",
+    "q": "Name the new Prime Minister's scheme launched by the government for mentoring Young Authors?",
+    "options": [
+      "YUVA/युवा",
+      "LAKSHYA/लक्ष्य",
+      "GURU/गुरु",
+      "UNNATI/उन्नति"
+    ],
+    "answer": 1,
+    "explanation": "युवा लेखकों को सलाह देने के लिए शुरू की गई योजना का नाम 'युवा' है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "e0eab60cb4df",
+    "video": "TokDhXCLdiI",
+    "book": "gkgs",
+    "q": "दिल्ली पैक्ट किस वर्ष हुआ था?\nIn which year was the Delhi Pact signed?",
+    "options": [
+      "1932",
+      "1924",
+      "1932",
+      "1919"
+    ],
+    "answer": 1,
+    "explanation": "दिल्ली पैक्ट (गांधी-इरविन समझौता) 1931 में हुआ था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": "Duplicate option 1932"
+    }
+  },
+  {
+    "id": "fd6ffd2279c8",
+    "video": "TokDhXCLdiI",
+    "book": "gkgs",
+    "q": "भारत की पहली स्पेस टेक यूनिकॉर्न कंपनी कौन बन गयी है?\nWhich company has become India's first space tech unicorn?",
+    "options": [
+      "दिगंतारा / Digantara",
+      "स्काईरूट एयरोस्पेस / Skyroot Aerospace",
+      "अग्निकुल कॉसमॉस / Agnikul Cosmos",
+      "ध्रुव स्पेस / Dhruva Space"
+    ],
+    "answer": 2,
+    "explanation": "स्काईरूट एयरोस्पेस भारत की पहली स्पेस टेक यूनिकॉर्न कंपनी बन गई है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "c8561dba8e61",
+    "video": "TokDhXCLdiI",
+    "book": "gkgs",
+    "q": "भविष्य का अग्रदूत किस गवर्नर को कहा गया था?\nWhich Governor was referred to as the 'Harbinger of the Future'?",
+    "options": [
+      "राबर्ट क्लाइव / Robert Clive",
+      "हेक्टर मुनरो / Hacter Munro",
+      "राजा राम मोहन रॉय / Raja Ram Mohan Roy",
+      "वारेन हेस्टिंग्स / Warrent Hastings"
+    ],
+    "answer": 1,
+    "explanation": "राबर्ट क्लाइव को भविष्य का अग्रदूत कहा गया था।",
+    "topic": "Modern History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "fba9e00c7492",
+    "video": "gj7PKYE0Rec",
+    "book": "gkgs",
+    "q": "9. जेट धाराएं प्रायः कहाँ पाई जाती है?",
+    "options": [
+      "ओजोनमंडल में / In the ozonosphere",
+      "मध्यमंडल में / In the mesosphere",
+      "क्षोभसीमा में / In the troposphere",
+      "आयनमंडल में / In the ionosphere"
+    ],
+    "answer": 2,
+    "explanation": "जेट धाराएं मध्यमंडल में पाई जाती हैं।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "06cb7b17651f",
+    "video": "gj7PKYE0Rec",
+    "book": "gkgs",
+    "q": "10. निम्नलिखित में से किसे भारतीय संविधान की आत्मा के रूप में वर्णित किया गया है?",
+    "options": [
+      "राज्य के नीति निदेशक तत्व / Directive Principles of State Policy",
+      "मौलिक अधिकार / Fundamental Rights",
+      "प्रस्तावना / Preamble",
+      "मौलिक कर्तव्य / Fundamental Duties"
+    ],
+    "answer": 2,
+    "explanation": "मौलिक अधिकारों को (विशेषकर अनुच्छेद 32 को) संविधान की आत्मा कहा गया है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "aac5a2fb54b3",
+    "video": "gj7PKYE0Rec",
+    "book": "gkgs",
+    "q": "23. कालक्रम की दृष्टि से निम्नलिखित घटनाओं में से कौन सी अंतिम थी?",
+    "options": [
+      "मोपला विद्रोह / Moplah Rebellion",
+      "जलियांवाला बाग हत्याकांड / Jallianwala Bagh Massacre",
+      "होमगुल विद्रोह / Home Rule Movement",
+      "खिलाफत विद्रोह / Khilafat Movement"
+    ],
+    "answer": 4,
+    "explanation": "खिलाफत आंदोलन का मुख्य दौर आगे तक चला था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "fa28c5a5a89b",
+    "video": "Gn3BEYdlMl8",
+    "book": "gkgs",
+    "q": "निम्न फसलों पर विचार कीजिए - \n1. मूंगफली / Peanuts \n2. तिल / Sesame \n3. बाजरा / Millet \nउपरोक्त में से कौन प्रमुखतया वर्षा आधारित फसल है / हैं? \n(a) 1, 2 और 3 / 1, 2 and 3 \n(b) 2 और 3 / 2 and 3 \n(c) 1 और 2 / 1 and 2 \n(d) ये सभी / All These / All of these",
+    "options": [
+      "1, 2 और 3 / 1, 2 and 3",
+      "2 और 3 / 2 and 3",
+      "1 और 2 / 1 and 2",
+      "ये सभी / All These / All of these"
+    ],
+    "answer": 4,
+    "explanation": "दी गई तीनों फसलें प्रमुख रूप से वर्षा पर आधारित हैं।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "66767b242af6",
+    "video": "Gn3BEYdlMl8",
+    "book": "gkgs",
+    "q": "विचार कीजिए - \nरोग - तत्व की कमी \n1. नींबू में डाईबैक - कॉपर / Dieback in lemon - Copper \n2. नींबू में लिटिल लीफ - जस्ता / Little leaf in lemon - Zinc \n3. चुकंदर में - बोरॉन / In beetroot - Boron \n4. धान में खैरा - कॉपर / Khaira in paddy - Copper \nकूट - \n(a) केवल 1 / Only 1 \n(b) 1 और 3 / 1 and 3 \n(c) 2 और 3 / 2 and 3 \n(d) ये सभी / All These",
+    "options": [
+      "केवल 1 / Only 1",
+      "1 और 3 / 1 and 3",
+      "2 और 3 / 2 and 3",
+      "ये सभी / All These"
+    ],
+    "answer": 2,
+    "explanation": "धान में खैरा रोग जस्ता की कमी से होता है जबकि नींबू में लिटिल लीफ कॉपर की कमी से।",
+    "topic": "Biology",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "6e332a0ce1c1",
+    "video": "Gn3BEYdlMl8",
+    "book": "gkgs",
+    "q": "मिलान कीजिए - \nA. संघीय सूची / Federal list \nB. राज्य सूची / State list \nC. समवर्ती सूची / Concurrent list \n1. 97 प्रविष्टियां / 97 entries \n2. 47 प्रविष्टियां / 47 entries \n3. 66 प्रविष्टियां / 66 entries",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "संघीय सूची में 97, राज्य सूची में 47 और समवर्ती सूची में 66 प्रविष्टियां हैं।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing options."
+    }
+  },
+  {
+    "id": "29f1963c9970",
+    "video": "Gn3BEYdlMl8",
+    "book": "gkgs",
+    "q": "मनरेगा योजना कब लॉन्च की गई थी? \nWhen was the MGNREGA scheme launched? \n(a) 2005 \n(b) 1985 \n(c) 2007 \n(d) 1989",
+    "options": [
+      "2005",
+      "1985",
+      "2007",
+      "1989"
+    ],
+    "answer": 3,
+    "explanation": "मनरेगा योजना 2007 में लॉन्च की गई थी।",
+    "topic": "Economy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "a68a7319bf92",
+    "video": "Gn3BEYdlMl8",
+    "book": "gkgs",
+    "q": "विचार कीजिए - \n1. इंडियन सोशियोलॉजिस्ट – श्यामजी कृष्ण वर्मा / Indian Sociologist – Shyamji Krishna Verma \n2. वंदेमातरम – मैडम भीकाजी कामा / Vande Mataram – Madam Bhikaiji Cama \n3. गदर – लाला हरदयाल / Ghadar – Lala Hardayal \n4. फ्री हिंदुस्तान – भगत सिंह / Free Hindustan – Bhagat Singh \nकौन से कथन सही हैं? \n(a) 1 और 3 / 1 and 3 \n(b) 2 और 3 / 2 and 3 \n(c) 1, 2 और 3 / 1, 2 and 3 \n(d) 1, 2 और 3 / 1, 2 and 3",
+    "options": [
+      "1 और 3 / 1 and 3",
+      "2 और 3 / 2 and 3",
+      "1, 2 और 3 / 1, 2 and 3",
+      "1, 2 और 3 / 1, 2 and 3"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए सभी कथन सही सुमेलित हैं।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "28badb3a2fae",
+    "video": "Gn3BEYdlMl8",
+    "book": "gkgs",
+    "q": "पृथ्वी की दूसरी सबसे पुरानी ऑर्बिकुलर चट्टान किस राज्य में खोजी गयी है? \nIn which state has Earth's second-oldest orbicular rock been discovered? \n(a) ओडिशा / Odisha \n(b) मेघालय / Meghalaya \n(c) आंध्र प्रदेश / Andhra Pradesh \n(d) मध्य प्रदेश / Madhya Pradesh",
+    "options": [
+      "ओडिशा / Odisha",
+      "मेघालय / Meghalaya",
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "मध्य प्रदेश / Madhya Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "यह चट्टान मध्य प्रदेश में खोजी गई है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "3a8dbd782127",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "अखिल भारतीय हरिजन संघ की स्थापना कहाँ हुई थी?",
+    "options": [
+      "1930",
+      "1931",
+      "1932",
+      "1933"
+    ],
+    "answer": 3,
+    "explanation": "अखिल भारतीय हरिजन संघ की स्थापना 1932 में हुई थी।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "Options list years instead of places, but 1932 is correct for foundation year."
+    }
+  },
+  {
+    "id": "49e12434d35f",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसमें संविधान का संशोधन शुरू किया जा सकता है?",
+    "options": [
+      "Lok Sabha / लोकसभा",
+      "Rajya Sabha / राज्य सभा",
+      "Legislative Assemblies / विधान सभाएं",
+      "Select the correct option from the codes given below:"
+    ],
+    "answer": 2,
+    "explanation": "संविधान संशोधन की शुरुआत संसद के किसी भी सदन (लोकसभा या राज्य सभा) में की जा सकती है।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "Options list is broken or incomplete codes."
+    }
+  },
+  {
+    "id": "213356749f96",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "India is the largest world producer of",
+    "options": [
+      "Cotton",
+      "Milk",
+      "Wheat",
+      "Rice"
+    ],
+    "answer": 2,
+    "explanation": "भारत विश्व में दूध का सबसे बड़ा उत्पादक है।",
+    "topic": "Economy",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "336782c010e6",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "Which of the following features were borrowed by the Constitution of India from the British Constitution?",
+    "options": [
+      "1 and 2 only",
+      "2, 3 and 4",
+      "1 and 4 only",
+      "1, 2 and 4"
+    ],
+    "answer": 4,
+    "explanation": "न्यायपालिका की स्वतंत्रता संयुक्त राज्य अमेरिका (USA) से ली गई है जबकि बाकी सभी ब्रिटिश संविधान से हैं।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Question refers to missing numbered statements."
+    }
+  },
+  {
+    "id": "e0ef5cd6e968",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The highest coconut producing state in India is:",
+    "options": [
+      "Andhra Pradesh",
+      "Kerala",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "answer": 3,
+    "explanation": "भारत में सबसे अधिक नारियल का उत्पादन कर्नाटक में होता है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "e9b79561c52f",
+    "video": "DCAsHoD0jhg",
+    "book": "gkgs",
+    "q": "The highest range of the Himalayan system is the",
+    "options": [
+      "Central Himalayas",
+      "Outer Himalayas",
+      "Middle Himalayas",
+      "Trans Himalayas"
+    ],
+    "answer": 4,
+    "explanation": "हिमालय प्रणाली की सबसे ऊंची श्रेणियां ट्रांस हिमालय में आती हैं।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "fd3029a8c248",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्न में से कौन भारत का तैरता हुआ राष्ट्रीय उद्यान है?",
+    "options": [
+      "Namdapha",
+      "Similipal",
+      "Eravikulam",
+      "Keibul Lamjao"
+    ],
+    "answer": 3,
+    "explanation": "केंइबुल लमजाओ राष्ट्रीय उद्यान मणिपुर की लोकटक झील पर स्थित दुनिया का एकमात्र तैरता हुआ राष्ट्रीय उद्यान है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "4e8de5451fff",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "लोकसभा के पहले अध्यक्ष कौन थे?",
+    "options": [
+      "GV Mavalankar",
+      "Sarvepalli Radhakrishnan",
+      "M.A. Ayyangar",
+      "Dr. P.V. Cherian"
+    ],
+    "answer": 2,
+    "explanation": "लोकसभा के पहले उपाध्यक्ष एम.ए. अय्यंगार थे, जबकि जी.वी. मावलंकर पहले अध्यक्ष थे।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "3bd21d325c44",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पृथ्वी का अनुमानित व्यास है:",
+    "options": [
+      "4200 km",
+      "6400 km",
+      "12800 km",
+      "15600 km"
+    ],
+    "answer": 2,
+    "explanation": "पृथ्वी की त्रिज्या लगभग 6400 किलोमीटर है, इसलिए इसका व्यास लगभग 12800 किलोमीटर है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "b9137351b2a9",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "मोरक्को का यात्री इब्नबतूता 14वीं सदी में किसके शासनकाल में भारत आया था?",
+    "options": [
+      "Feroz Shah Tughlaq",
+      "Jalaluddin Khalji",
+      "Alauddin Khilji",
+      "Mohammad Bin Tughlaq"
+    ],
+    "answer": 3,
+    "explanation": "मोहम्मद बिन तुगलक के शासनकाल के दौरान मोरक्को का यात्री इब्न बतूता भारत आया था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "a840b618aecf",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सी नदी मध्य प्रदेश में अमरकंटक पर्वत से निकलती है?",
+    "options": [
+      "Periyar",
+      "Ravi",
+      "Narmada",
+      "Gomati"
+    ],
+    "answer": 2,
+    "explanation": "नर्मदा नदी मध्य प्रदेश के अमरकंटक पर्वत से निकलती है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "4d18373fca3b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भूपेन हजारिका सेतु, जिसे ढोला-सादिया ब्रिज भी कहा जाता है जो असम और ________ को जोड़ता है।",
+    "options": [
+      "Sikkim",
+      "Meghalaya",
+      "West Bengal",
+      "Arunachal Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "भूपेन हजारिका सेतु असम को अरुणाचल प्रदेश से जोड़ता है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "57b58ca99fe2",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "इल्तुतमिश के शासनकाल के दौरान, विशेष गुलामों को सैन्य सेवा के लिए खरीदा जाता था, जिन्हें के नाम से जाना जाता था।",
+    "options": [
+      "Samanta",
+      "Bandgan",
+      "Iqtadar",
+      "Muktis"
+    ],
+    "answer": 1,
+    "explanation": "इल्तुतमिश के शासनकाल में सैन्य सेवा के लिए खरीदे गए विशेष गुलामों को बंदगान कहा जाता था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "e5267816a839",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पृथ्वी अपनी धुरी से चारों ओर घूमती है",
+    "options": [
+      "North to South",
+      "East to West",
+      "South to North",
+      "West to East"
+    ],
+    "answer": 3,
+    "explanation": "पृथ्वी अपने अक्ष पर पश्चिम से पूर्व की ओर घूर्णन करती है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "cb6968863cad",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "फोल्ड पहाड़ों से जुड़ी मुख्य गतिविधि है:",
+    "options": [
+      "Volcanoes",
+      "Rift valley",
+      "Earthquakes",
+      "Horst"
+    ],
+    "answer": 2,
+    "explanation": "वलित पर्वतों (Fold Mountains) के निर्माण और गतिविधि से जुड़े क्षेत्रों में भूकंप आने की संभावना अधिक होती है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "55d8a383d844",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में कल्याणकारी राज्य की अवधारणा सम्मिलित है",
+    "options": [
+      "Fundamental Rights",
+      "Directive Principles of State Policy",
+      "Citizenship",
+      "Provision of Election Commission"
+    ],
+    "answer": 1,
+    "explanation": "राज्य के नीति निर्देशक तत्वों (DPSP) में कल्याणकारी राज्य की अवधारणा दी गई है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "ad28cb400791",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "सबसे गहरी महासागरीय खाई मेरियाना ________ में स्थित है",
+    "options": [
+      "Atlantic Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean"
+    ],
+    "answer": 2,
+    "explanation": "विश्व की सबसे गहरी खाई मेरियाना ट्रेंच प्रशांत महासागर में स्थित है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "7bcf8bed6fa1",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारत के पहले मुख्य निर्वाचन आयुक्त कौन थे?",
+    "options": [
+      "Morarji Desai",
+      "Sukumar Sen",
+      "Sardar Patel",
+      "VS Ramadevi"
+    ],
+    "answer": 1,
+    "explanation": "सुकुमार सेन भारत के पहले मुख्य चुनाव आयुक्त थे।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "23d4011f6209",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पाल राजवंश का संस्थापक कौन था?",
+    "options": [
+      "Dharampala",
+      "Mahipala",
+      "Ramapala",
+      "Gopala"
+    ],
+    "answer": 3,
+    "explanation": "गोपाल को पाल राजवंश का संस्थापक माना जाता है।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "8a40affcf6f1",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "एक वर्ष में लोकसभा के आमतौर पर कितने सत्र आयोजित किये जाते हैं ?",
+    "options": [
+      "7",
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "लोकसभा के एक वर्ष में आमतौर पर 3 सत्र (बजट सत्र, मानसून सत्र, शीतकालीन सत्र) आयोजित किए जाते हैं।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "8a027d8eec8f",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन पाकिस्तान के पहले राष्ट्रपति थे?",
+    "options": [
+      "Zulfikar Ali Bhutto",
+      "Yahya Khan",
+      "Iskander Mirza",
+      "Ayub Khan"
+    ],
+    "answer": 2,
+    "explanation": "इस्कंदर मिर्जा पाकिस्तान के पहले राष्ट्रपति थे।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "92c0ebb3040a",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "मौर्य साम्राज्य में खान प्रमुख के विभाग का क्या नाम था?",
+    "options": [
+      "Dauvarika",
+      "Antapal",
+      "Karmantika",
+      "Paura"
+    ],
+    "answer": 2,
+    "explanation": "मौर्य प्रशासन में खानों के विभाग के प्रमुख को कर्मांतिका कहा जाता था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "486fe4763272",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारत की प्रमुख अनाज की फसल है",
+    "options": [
+      "Wheat",
+      "Rice",
+      "Maize",
+      "Sorghum"
+    ],
+    "answer": 1,
+    "explanation": "भारत में सबसे अधिक उगाई जाने वाली प्रमुख अनाज की फसल चावल (धान) है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "80924d031a3a",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन भारत का सबसे बड़ा नमक उत्पादक राज्य है?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "answer": 1,
+    "explanation": "गुजरात भारत का सबसे बड़ा नमक उत्पादक राज्य है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "81d4eaccb4f0",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "विकास की महालनोबिस योजना को किस पंचवर्षीय योजना में स्वीकार किया गया था ?",
+    "options": [
+      "Third",
+      "Fourth",
+      "First",
+      "Second"
+    ],
+    "answer": 3,
+    "explanation": "महालनोबिस मॉडल पर आधारित विकास योजना को दूसरी पंचवर्षीय योजना में अपनाया गया था।",
+    "topic": "Economics",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "7af8fdc3e87e",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी भारत की सबसे लंबी नदी है?",
+    "options": [
+      "Yamuna",
+      "Ganga",
+      "Brahmaputra",
+      "Godavari"
+    ],
+    "answer": 1,
+    "explanation": "गंगा भारत की सबसे लंबी नदी है जिसकी कुल लंबाई 2,525 किलोमीटर है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "090432301075",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "विश्व का सबसे बड़ा कार्यालय भवन भारत के किस राज्य में स्थित है?",
+    "options": [
+      "Maharashtra",
+      "Gujarat",
+      "Telangana",
+      "Tamil Nadu"
+    ],
+    "answer": 1,
+    "explanation": "सूरत डायमंड बोर्स, जो कि विश्व की सबसे बड़ी कार्यालय बिल्डिंग है, गुजरात के सूरत में स्थित है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "8adf6d36ff34",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "ज्ञानवापी मस्जिद, जो खबरों में थी, किस राज्य में स्थित है?",
+    "options": [
+      "Gujarat",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Maharashtra"
+    ],
+    "answer": 1,
+    "explanation": "ज्ञानवापी मस्जिद उत्तर प्रदेश के वाराणसी में स्थित है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "f14e36bfc6ce",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "सिंधु सभ्यता के निम्नलिखित शहरों में से कौन-सा एक, जल प्रबन्धन के लिए जाना जाता था?",
+    "options": [
+      "लोथल",
+      "मोहनजोदड़ो",
+      "हड़प्पा",
+      "धोलावीरा"
+    ],
+    "answer": 3,
+    "explanation": "धोलावीरा अपनी उत्कृष्ट जल प्रबंधन प्रणालियों (Water Management) के लिए प्रसिद्ध था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "76288084511b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी घटना 1919 में नहीं घटी थी?",
+    "options": [
+      "Jallianwala Bagh tragedy place",
+      "Montague Chelmsford Reform",
+      "Partition of Bengal",
+      "Rowlatt Act"
+    ],
+    "answer": 2,
+    "explanation": "बंगाल का विभाजन 1905 में हुआ था, जबकि बाकी सभी घटनाएं 1919 से संबंधित हैं।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "ee80be008107",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "गांधीजी ने निम्न में से किसे 'अजातशत्रु' कहा था?",
+    "options": [
+      "Lala Lajpat Rai",
+      "Bal Gangadhar Tilak",
+      "Bhagat Singh",
+      "Dr. Rajendra Prasad"
+    ],
+    "answer": 3,
+    "explanation": "महात्मा गांधी ने डॉ. राजेंद्र प्रसाद को 'अजातशत्रु' कहा था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "056e054ee6e7",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारत ने कब 'डोमिनियन स्टेटस' प्राप्त किया?",
+    "options": [
+      "15th January, 1947",
+      "15th August, 1947",
+      "15th August, 1950",
+      "15th October, 1947"
+    ],
+    "answer": 1,
+    "explanation": "भारत को 15 अगस्त 1947 को स्वतंत्रता के साथ डोमिनियन स्टेटस प्राप्त हुआ था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "81ea19abc659",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "संविधान द्वारा मान्यता प्राप्त भाषाओं का उल्लेख किस अनुसूची में है?",
+    "options": [
+      "1st",
+      "5th",
+      "8th",
+      "9th"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान की 8वीं अनुसूची में 22 मान्यता प्राप्त भाषाओं का उल्लेख है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "d79ab41e3fce",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी भारतीय संघीय ढांचे की एक विशेषता नहीं है?",
+    "options": [
+      "Written Constitution",
+      "Independent judiciary",
+      "Single-tier government",
+      "Division of powers"
+    ],
+    "answer": 2,
+    "explanation": "भारत में एकल-स्तरीय सरकार नहीं बल्कि त्रि-स्तरीय (केंद्र, राज्य, स्थानीय) सरकार की व्यवस्था है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "172f9936f26c",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "सर्वोच्च न्यायालय के न्यायाधीशों की नियुक्ति राष्ट्रपति के द्वारा भारतीय संविधान के ________ के तहत की जाती है।",
+    "options": [
+      "217",
+      "124",
+      "214",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "सुप्रीम कोर्ट के न्यायाधीशों की नियुक्ति अनुच्छेद 124 के तहत राष्ट्रपति द्वारा की जाती है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "5682085f0e81",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के किस भाग में मौलिक अधिकार सूचीबद्ध हैं?",
+    "options": [
+      "Part - IV",
+      "Part-V",
+      "Part - III",
+      "Part - II"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान के भाग III में अनुच्छेद 12 से 35 तक मौलिक अधिकारों का वर्णन है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "51574222c75c",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय संविधान का कौन सा अनुच्छेद लोकसभा में अनुसूचित जातियों तथा अनुसूचित जनजातियों के लिए सीटों के आरक्षण का प्रावधान करता है ?",
+    "options": [
+      "Article 324",
+      "Article 338",
+      "Article 330",
+      "Article 360"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान का अनुच्छेद 330 लोकसभा में एससी और एसटी के लिए सीटों के आरक्षण का प्रावधान करता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "c9acbc9243d0",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "प्रवासी भारतीय दिवस वर्ष के किस दिन मनाया जाता है",
+    "options": [
+      "10th Jan",
+      "11th June",
+      "9th Jan",
+      "10th March"
+    ],
+    "answer": 2,
+    "explanation": "प्रवासी भारतीय दिवस प्रतिवर्ष 9 जनवरी को मनाया जाता है।",
+    "topic": "Static GK",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "08db6892cfc4",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "दीघा निकाय ________ प्रवचनों का संग्रह है।",
+    "options": [
+      "Sikh",
+      "Buddhist",
+      "Jain",
+      "Hindu"
+    ],
+    "answer": 1,
+    "explanation": "दीघा निकाय बौद्ध धर्म से संबंधित ग्रंथों और प्रवचनों का एक महत्वपूर्ण संग्रह है।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "c78d076f507b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "भारतीय दंड संहिता की धारा ________ गैरकानूनी असेंबली के लिए सजा से संबंधित है।",
+    "options": [
+      "159",
+      "144",
+      "166",
+      "135"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय दंड संहिता की धारा 144 गैरकानूनी सभा और शांति भंग से संबंधित है।",
+    "topic": "Law",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Section 143 deals with unlawful assembly punishment."
+    }
+  },
+  {
+    "id": "b764310fed8e",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन आर्थिक गतिविधियों के द्वितीयक क्षेत्र के अंतर्गत आता है?",
+    "options": [
+      "Warehousing",
+      "Banking",
+      "Sugar factory",
+      "Transport"
+    ],
+    "answer": 2,
+    "explanation": "विनिर्माण और कारखाने जैसे चीनी का कारखाना द्वितीयक (Secondary) क्षेत्र में आते हैं।",
+    "topic": "Economics",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "ad2bbd1aad66",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "अंतिम मुग़ल बादशाह कौन था ?",
+    "options": [
+      "Babur",
+      "Noorjahan",
+      "Akbar",
+      "Bahadur Shah"
+    ],
+    "answer": 3,
+    "explanation": "अंतिम मुगल बादशाह बहादुर शाह जफर द्वितीय था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "11bc94778759",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "पंचायती राज से संबंधित प्रावधान भारतीय संविधान की किस अनुसूची में पाए जाते हैं?",
+    "options": [
+      "10",
+      "11",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "पंचायती राज संस्थाओं का प्रावधान संविधान की 11वीं अनुसूची में जोड़ा गया है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "5c2aafda0c1b",
+    "video": "40RG7oeOGCc",
+    "book": "gkgs",
+    "q": "लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में निम्नलिखित में से कौन सा भारत का केंद्र शासित प्रदेश बन गया?",
+    "options": [
+      "Dadra and Nagar Haveli",
+      "Daman and Diu",
+      "Puducherry",
+      "Lakshadweep"
+    ],
+    "answer": 2,
+    "explanation": "पुडुचेरी (पॉडिचेरी) लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में भारत का हिस्सा बना।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  }
+]
