@@ -1,4 +1,8 @@
 exam_key: chsl
+translate_models: ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+translate_batch: 10
+max_translate_calls_per_run: 80
+translate_verify: true
 exam_name: "SSC CHSL"
 channels:
   - handle: sscadda247
