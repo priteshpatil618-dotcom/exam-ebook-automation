@@ -14,6 +14,7 @@ Rules:
 6. "topic" is a short topic name such as History, Algebra, Coding-Decoding.
 7. Skip questions that depend on a figure or diagram that cannot be written as text.
 8. The video shows each question in Hindi and English together. That is ONE question. Output it once, using the Hindi text if present. Never output the English version again as a separate question.
+9. Extract EVERY question that is clearly visible on screen at any moment, even if the teacher only reads it quickly or solves it on the board. Do not stop early. Cover the video from the first minute to the last.
 Return only a JSON array."""
 
 SCHEMA = {
@@ -45,7 +46,7 @@ def save(path, data):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-def call(video_url, models):
+def call(video_url, models, resolution):
     last = ""
     for model in models:
         for attempt in range(2):
@@ -59,7 +60,7 @@ def call(video_url, models):
                     "responseSchema": SCHEMA,
                     "maxOutputTokens": 32000,
                     "temperature": 0.1,
-                    "mediaResolution": "MEDIA_RESOLUTION_LOW",
+                    "mediaResolution": resolution,
                 },
             }
             try:
@@ -126,6 +127,7 @@ def interleave(pending, books):
 def main():
     with open("config.yaml", encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
+    book_cfg = {b["key"]: b for b in cfg["books"]}
     pending = load("data/pending_videos.json", [])
     processed = load("data/processed_videos.json", [])
     failed = load("data/failed_videos.json", {})
@@ -144,6 +146,7 @@ def main():
         raw_path = f"data/raw_{book}.json"
         raw = load(raw_path, [])
         mins = v.get("minutes", 60)
+        res = book_cfg[book].get("media_resolution", "MEDIA_RESOLUTION_LOW")
 
         if bad_streak >= 2 or (used > 0 and used + mins > budget) \
                 or len(raw) >= cfg["extract_until"]:
@@ -154,9 +157,9 @@ def main():
             print(f"[{book}] 3 baar fail, chhod diya: {v['title']}")
             continue
 
-        print(f"[{book}] shuru: {v['title']} ({mins} min)")
+        print(f"[{book}] shuru: {v['title']} ({mins} min, {res})")
         try:
-            items = parse(call(v["url"], cfg["gemini_models"]))
+            items = parse(call(v["url"], cfg["gemini_models"], res))
         except Exception as e:
             failed[v["id"]] = failed.get(v["id"], 0) + 1
             bad_streak += 1
