@@ -28,3 +28,4 @@ books:
 gemini_models: ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview"]
 max_minutes_per_run: 120
 extract_until: 1150
+max_verify_batches_per_run: 40
