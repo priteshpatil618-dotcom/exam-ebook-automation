@@ -6883,5 +6883,2600 @@
     "answer": 2,
     "explanation": "पुडुचेरी (पॉडिचेरी) लगभग 280 वर्षों के फ्रांसीसी शासन के बाद 1954 में भारत का हिस्सा बना।",
     "topic": "History"
+  },
+  {
+    "id": "6f426f018cc7",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "The Bomdila Pass is located in which state? / बोमडिला दर्रा किस राज्य में स्थित है?",
+    "options": [
+      "Nagaland / नागालैंड",
+      "Arunachal Pradesh / अरुणाचल प्रदेश",
+      "Sikkim / सिक्किम",
+      "Himachal Pradesh / हिमाचल प्रदेश"
+    ],
+    "answer": 2,
+    "explanation": "बोमडिला दर्रा अरुणाचल प्रदेश को तिब्बत (ल्हासा) से जोड़ता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "06783b1f7b0e",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Which among the following is a western coast island? / निम्नलिखित में से कौन एक पश्चिमी तट द्वीप है?",
+    "options": [
+      "Pamban / पंबन",
+      "Elephanta / एलीफेंटा",
+      "Parikud / परीकुद",
+      "Sriharikota / श्रीहरिकोटा"
+    ],
+    "answer": 2,
+    "explanation": "एलीफेंटा द्वीप महाराष्ट्र के नवी मुंबई में स्थित है, जो भारत के पश्चिमी तट पर है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5c3464764d83",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Which is the second most abundant gas in Earth's atmosphere? / पृथ्वी के वायुमंडल में दूसरी सबसे प्रचुर मात्रा में पाई जाने वाली गैस कौन सी है?",
+    "options": [
+      "Oxygen / ऑक्सीजन",
+      "Nitrogen / नाइट्रोजन",
+      "Hydrogen / हाइड्रोजन",
+      "Carbon dioxide / कार्बन डाइऑक्साइड"
+    ],
+    "answer": 1,
+    "explanation": "वायुमंडल में नाइट्रोजन 78% और ऑक्सीजन 21% पाई जाती है, जो दूसरी सबसे प्रचुर गैस है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "249bdbfd4fa8",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Batholith is a type of : / बैथोलिथ एक प्रकार का है :",
+    "options": [
+      "secondary pollutant / द्वितीयक प्रदूषक",
+      "valley / घाटी",
+      "ocean current / सागरीय धारा",
+      "igneous rock / आग्नेय चट्टान"
+    ],
+    "answer": 4,
+    "explanation": "बैथोलिथ एक प्रकार की आग्नेय चट्टान है जो मैग्मा के जमीन के अंदर जमने से बनती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "562c02a9272f",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "A force due to which moving objects (wind and water current) tend to deflect to the right in Northern hemisphere and left in Southern hemisphere is known as: / किस बल के कारण गतिशील पिंड (वायु तथा जल धाराएं) उत्तरी गोलार्ध में दाहिनी तरफ और दक्षिणी गोलार्ध में बाईं तरफ विक्षेपित हो जाती हैं?",
+    "options": [
+      "Coriolis force / कोरिओलिस बल",
+      "Endogenic force / अंतर्जात बल",
+      "Magnetic force / चुंबकीय बल",
+      "Applied force / प्रयुक्त बल"
+    ],
+    "answer": 1,
+    "explanation": "पृथ्वी के घूर्णन के कारण कोरिओलिस बल उत्पन्न होता है, जो हवाओं को विक्षेपित करता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "20e7393ea639",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "In which part of India are the Patkai Bum hills located? / भारत के किस भाग में पटकाई बम पहाड़ियाँ स्थित हैं?",
+    "options": [
+      "Southern part of India / भारत का दक्षिणी भाग",
+      "Eastern part of India / भारत का पूर्वी भाग",
+      "Northern part of India / भारत का उत्तरी भाग",
+      "Western part of India / भारत का पश्चिमी भाग"
+    ],
+    "answer": 2,
+    "explanation": "पटकाई बम पहाड़ियाँ अरुणाचल प्रदेश और नागालैंड में स्थित हैं, जो भारत का पूर्वी भाग है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a8555f0c5dc8",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "The Kumaon Himalayas lie between which two rivers? / कुमाऊं हिमालय किन दो नदियों के बीच स्थित है?",
+    "options": [
+      "Kali-Tista / काली-तिस्ता",
+      "Satluj-Kali / सतलुज-काली",
+      "Tista-Dihang / तिस्ता-दिहांग",
+      "Indus-Sutlej / सिंधु-सतलज"
+    ],
+    "answer": 2,
+    "explanation": "कुमाऊं हिमालय सतलुज और काली नदियों के बीच स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4cb64847de0e",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Which among the following is the oldest mountain/hill range in India? / निम्नलिखित में से भारत की सबसे पुरानी पर्वत/पहाड़ी श्रृंखला कौन सी है?",
+    "options": [
+      "Himalayas / हिमालय",
+      "Aravalli Hills / अरावली पर्वत",
+      "Eastern Ghats / पूर्वी घाट",
+      "Western Ghats / पश्चिमी घाट"
+    ],
+    "answer": 2,
+    "explanation": "अरावली भारत की सबसे पुरानी पर्वत श्रृंखला है, जबकि हिमालय सबसे युवा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "22b59ef7f28b",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Who among the following was associated with Vaisheshika School of Philosophy? / निम्नलिखित में से कौन दर्शन शास्त्र के वैशेषिका सम्प्रदाय से जुड़े हुए थे?",
+    "options": [
+      "Maharishi Kanad / महर्षि कणाद",
+      "Patanjali / पतंजलि",
+      "Gautama / गौतम",
+      "Jamini / जामिनी"
+    ],
+    "answer": 1,
+    "explanation": "महर्षि कणाद वैशेषिक दर्शन के प्रणेता माने जाते हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "25930a07e287",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Burzahom, the neolithic site, is located in / बुर्जहोम, नवपाषाण स्थल, ______ में स्थित है।",
+    "options": [
+      "Karnataka / कर्नाटक",
+      "Goa / गोवा",
+      "Mizoram / मिजोरम",
+      "Jammu and Kashmir / जम्मू और कश्मीर"
+    ],
+    "answer": 4,
+    "explanation": "बुर्जहोम एक प्रसिद्ध नवपाषाण स्थल है जो जम्मू और कश्मीर में स्थित है।",
+    "topic": "History"
+  },
+  {
+    "id": "080806c3e24d",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "In which province of Pakistan is the site of the ancient civilisation of Mohenjo Daro located? / पाकिस्तान के किस प्रांत में स्थित मोहनजोदड़ो की प्राचीन सभ्यता का स्थल है?",
+    "options": [
+      "Balochistan / बलूचिस्तान",
+      "Sindh / सिंध",
+      "Khyber Pakhtunkhwa / खैबर पख्तूनख्वा",
+      "Punjab / पंजाब"
+    ],
+    "answer": 2,
+    "explanation": "मोहनजोदड़ो सिंधु घाटी सभ्यता का एक प्रमुख स्थल है जो पाकिस्तान के सिंध प्रांत में स्थित है।",
+    "topic": "History"
+  },
+  {
+    "id": "7edd3d6df0fe",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Distant objects can be seen with the help of - / दूर की वस्तुओं को इसकी मदद से देखा जा सकता है -",
+    "options": [
+      "Chronometer / क्रोनोमीटर",
+      "Telescope / दूरबीन",
+      "Microscope / माइक्रोस्कोप",
+      "Telephone / टेलीफोन"
+    ],
+    "answer": 2,
+    "explanation": "दूरबीन (Telescope) का उपयोग दूर स्थित वस्तुओं को स्पष्ट रूप से देखने के लिए किया जाता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "ee370f648e93",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Among the following who wrote 'tabaqat - i - Akbari'? / निम्नलिखित में से किसने तबकात-ए-अकबरी लिखा है?",
+    "options": [
+      "Badauni / बदायूँनी",
+      "Abbas Khan Sarwani / अब्बास खान सरवानी",
+      "Nizamuddin Ahmad / निजामुद्दीन अहमद",
+      "Abul Fazl / अबुल फजल"
+    ],
+    "answer": 3,
+    "explanation": "तबकात-ए-अकबरी की रचना निजामुद्दीन अहमद ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "5149a0c95d97",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "The Barabar Caves, the oldest surviving rock-cut caves in India, mostly belong to which of the following periods? / बराबर की गुफाएं, जो वर्तमान में भारत में मौजूद चट्टान काटकर बनाई गयी सबसे प्राचीन गुफाएं हैं, अधिकतर निम्न में से किस काल से संबंधित हैं?",
+    "options": [
+      "Chola Dynasty / चोल वंश",
+      "Gupta Empire / गुप्त साम्राज्य",
+      "Mauryan Empire / मौर्य साम्राज्य",
+      "Chera Dynasty / चेरा वंश"
+    ],
+    "answer": 3,
+    "explanation": "बराबर की गुफाएं मौर्य काल (तीसरी शताब्दी ईसा पूर्व) के दौरान बनाई गई थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "af19eb1e97a6",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Who among the following was the greatest ruler of the Pratihara Dynasty? / निम्न में से कौन प्रतिहार वंश का महानतम शासक था?",
+    "options": [
+      "Nagabhata / नागभट्ट",
+      "Ramabhadra / रामभद्र",
+      "Mihir Bhoja / मिहिर भोज",
+      "Samantha Sena / सामंत सेन"
+    ],
+    "answer": 3,
+    "explanation": "मिहिर भोज प्रतिहार वंश के सबसे महान और शक्तिशाली शासक माने जाते हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "823d737d07e6",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Which of the following is associated the to Sanskrit Mahabharata? / निम्न में से किसका संबंध संस्कृत महाभारत से है?",
+    "options": [
+      "Gitagovinda / गीतगोविन्द",
+      "Yuddha Kanda / युद्ध कांड",
+      "Shanti Parva / शांति पर्व",
+      "Kathasaritasagar / कथासरित्सागर"
+    ],
+    "answer": 3,
+    "explanation": "शांति पर्व महाभारत का 12वां अध्याय है, जो युद्ध के बाद की शांति पर आधारित है।",
+    "topic": "History"
+  },
+  {
+    "id": "19f872459fbf",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "The archaeological site Koldihwa is located at: / पुरातात्विक स्थल कोल्डिहवा कहाँ स्थित है?",
+    "options": [
+      "Maharashtra / महाराष्ट्र",
+      "Bihar / बिहार",
+      "Uttar Pradesh / उत्तर प्रदेश",
+      "Madhya Pradesh / मध्य प्रदेश"
+    ],
+    "answer": 3,
+    "explanation": "कोल्डिहवा उत्तर प्रदेश में स्थित है, जहाँ से चावल की खेती के प्राचीनतम साक्ष्य मिले हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "56823db91679",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Which was the first Muslim dynasty that ruled India? / भारत पर शासन करने वाला पहला मुस्लिम वंश कौन-सा था?",
+    "options": [
+      "Slave dynasty / गुलाम वंश",
+      "Tughlaq dynasty / तुगलक वंश",
+      "Lodhi dynasty / लोधी वंश",
+      "Khilji dynasty / खिलजी वंश"
+    ],
+    "answer": 1,
+    "explanation": "गुलाम वंश (ममलुक वंश) भारत पर शासन करने वाला पहला मुस्लिम वंश था, जिसकी स्थापना कुतुबुद्दीन ऐबक ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "a49a32b6c264",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "______ was the first and only Muslim woman to ever sit on the throne of Delhi. / दिल्ली के सिंहासन पर बैठने वाली पहली और एकमात्र मुस्लिम महिला थी।",
+    "options": [
+      "Fatima Ali Fihri / फातिमा अली फ़िहरी",
+      "Gevher Sultan / गेहर सुल्तान",
+      "Shajarat Al Durr / शजरत अल दुर्र",
+      "Razia Begum / रजिया बेगम"
+    ],
+    "answer": 4,
+    "explanation": "रजिया सुल्तान दिल्ली सल्तनत की पहली और एकमात्र महिला शासिका थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "49ab1dbd119c",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Who among the following constructed the Charminar? / निम्नलिखित में से किसने चार मीनार बनवायी थी?",
+    "options": [
+      "Kuli Qutub Shah / कुली कुतुब शाह",
+      "Iltutmish / इल्तुतमिश",
+      "Qutubuddin Aibak / कुतुबद्दीन ऐबक",
+      "Alauddin Khilji / अलाउद्दीन खिलजी"
+    ],
+    "answer": 1,
+    "explanation": "हैदराबाद में स्थित चारमीनार का निर्माण कुली कुतुब शाह ने करवाया था।",
+    "topic": "History"
+  },
+  {
+    "id": "91843ed1afe0",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Which among the following amendment acts is also called as a Mini constitution? / निम्नलिखित में से किस संशोधन अधिनियम को मिनी संविधान भी कहा जाता है?",
+    "options": [
+      "52nd Amendment Act 1985",
+      "42nd Amendment Act 1976",
+      "1st Amendment Act 1951",
+      "44th Amendment Act 1978"
+    ],
+    "answer": 2,
+    "explanation": "42वें संविधान संशोधन (1976) द्वारा संविधान में व्यापक बदलाव किए गए थे, इसलिए इसे 'मिनी संविधान' कहा जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "368294dac9c2",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "To whom should the President tender his resignation if he wants to resign from his office? / यदि राष्ट्रपति अपने पद से त्याग देना चाहता है तो उसे अपना त्यागपत्र किसे देना होगा?",
+    "options": [
+      "The Speaker",
+      "The Chief Justice of India",
+      "The Prime Minister",
+      "The Vice-President"
+    ],
+    "answer": 4,
+    "explanation": "भारत के राष्ट्रपति अपना त्यागपत्र उपराष्ट्रपति को सौंपते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "801788f59b2a",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "What is the full form of IFFCO? / IFFCO की फुल फॉर्म क्या है?",
+    "options": [
+      "International Farmers Fertiliser Cooperative Limited",
+      "Indian Farmers Fertiliser Cooperative Limited",
+      "Indian Farmers Food Cooperative Limited",
+      "International Farmers Food Cooperative Limited"
+    ],
+    "answer": 2,
+    "explanation": "IFFCO का पूर्ण रूप 'Indian Farmers Fertiliser Cooperative Limited' है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "55a17a61cb96",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "The famous battle of Plassey in 1757 was fought in which region of India? / 1757 का विख्यात प्लासी का युद्ध वर्तमान भारत के किस क्षेत्र में लड़ी गयी थी?",
+    "options": [
+      "Rajasthan / राजस्थान",
+      "Punjab / पंजाब",
+      "Ladakh / लद्दाख",
+      "West Bengal / पश्चिम बंगाल"
+    ],
+    "answer": 4,
+    "explanation": "प्लासी का युद्ध 1757 में बंगाल के नवाब सिराजुद्दौला और अंग्रेजों (रॉबर्ट क्लाइव) के बीच पश्चिम बंगाल में लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "cd6294684c93",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Who decides the salaries and allowances of ministers? / मंत्रियों के वेतन और भत्ते कौन तय करता है?",
+    "options": [
+      "The Prime Minister",
+      "The Lok Sabha",
+      "The Rajya Sabha",
+      "The Parliament"
+    ],
+    "answer": 4,
+    "explanation": "मंत्रियों के वेतन और भत्ते संसद (Parliament) द्वारा समय-समय पर निर्धारित किए जाते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b7f31f2cb31e",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Where is 'Mount Everest'? / 'माउंट एवरेस्ट' कहाँ है?",
+    "options": [
+      "Pakistan / पाकिस्तान",
+      "India / भारत",
+      "Tibet / तिब्बत",
+      "Nepal / नेपाल"
+    ],
+    "answer": 4,
+    "explanation": "माउंट एवरेस्ट दुनिया की सबसे ऊंची चोटी है जो नेपाल में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "af400f9b94df",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "The highest mountain peak of India is- / भारत का सबसे ऊंचा पर्वत शिखर है-",
+    "options": [
+      "Kangchenjunga / कंचनजंगा",
+      "Makalu / मकालू",
+      "Karakoram / काराकोरम",
+      "Mount Everest / माउंट एवरेस्ट"
+    ],
+    "answer": 1,
+    "explanation": "कंचनजंगा भारत की सबसे ऊंची पर्वत चोटी है, जो सिक्किम में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "22be99003f75",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "Nanda Devi Peak- / नंदा देवी चोटी-",
+    "options": [
+      "Assam is a part of the Himalayas. / असम हिमालय का भाग है।",
+      "Garhwal is a part of the Himalayas. / गढ़वाल हिमालय का भाग है।",
+      "Nepal is a part of the Himalayas. / नेपाल हिमालय का भाग है।",
+      "Punjab is a part of the Himalayas. / पंजाब हिमालय का भाग है।"
+    ],
+    "answer": 2,
+    "explanation": "नंदा देवी चोटी उत्तराखंड के गढ़वाल हिमालय का हिस्सा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3ecfa5a236fa",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "National Institute of Disaster Management is located at: / राष्ट्रीय आपदा प्रबंधन संस्थान कहाँ स्थित है?",
+    "options": [
+      "Lucknow",
+      "New Delhi",
+      "Mysore",
+      "Kolkata"
+    ],
+    "answer": 2,
+    "explanation": "राष्ट्रीय आपदा प्रबंधन संस्थान (NIDM) नई दिल्ली में स्थित है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "c849e65da4c6",
+    "video": "Sc9EKI03maU",
+    "book": "gkgs",
+    "q": "In which state is the Guru Shikhar mountain peak located? / गुरु शिखर पर्वत चोटी कौन-से राज्य में अवस्थित है?",
+    "options": [
+      "Rajasthan / राजस्थान",
+      "Gujarat / गुजरात",
+      "Madhya Pradesh / मध्य प्रदेश",
+      "Maharashtra / महाराष्ट्र"
+    ],
+    "answer": 1,
+    "explanation": "गुरु शिखर अरावली पर्वतमाला की सबसे ऊंची चोटी है, जो राजस्थान में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5cf92854b1f3",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से ब्रह्मांड के लिए दूसरा शब्द कौन सा है?",
+    "options": [
+      "बिग क्रंच",
+      "खगोल-विज्ञान",
+      "कॉसमॉस",
+      "सुपरनोवा"
+    ],
+    "answer": 3,
+    "explanation": "ब्रह्मांड के लिए कॉसमॉस शब्द का प्रयोग किया जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "405db5b30115",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा जोड़ा मराठों की कराधान प्रणाली से जुड़ा है?",
+    "options": [
+      "चौथ और सरदेशमुखी",
+      "जात और सवार",
+      "इकता और जागीर",
+      "पोलाज और परुति"
+    ],
+    "answer": 1,
+    "explanation": "छत्रपति शिवाजी महाराज ने चौथ और सरदेशमुखी नामक दो करों की शुरुआत की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "4e5307dba36a",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा भूकंप का प्रभाव नहीं है?",
+    "options": [
+      "मृदा द्रवीकरण",
+      "सुनामी",
+      "हिमस्खलन",
+      "भारी वर्षा"
+    ],
+    "answer": 4,
+    "explanation": "भारी वर्षा भूकंप का प्रभाव नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2e9334a1e306",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "टूटी हड्डियों को जोड़ने के लिए निम्नलिखित में से किसका प्रयोग किया जाता है?",
+    "options": [
+      "सफेद सीमेंट",
+      "सफेद लेड",
+      "जिंक ऑक्साइड",
+      "प्लास्टर ऑफ पेरिस"
+    ],
+    "answer": 4,
+    "explanation": "टूटी हड्डियों को जोड़ने के लिए प्लास्टर ऑफ पेरिस का उपयोग किया जाता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "46ce44446099",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "लोकसभा के लिए सबसे पहले आम चुनाव कब आयोजित हुए थे?",
+    "options": [
+      "1950-51",
+      "1951-52",
+      "1952-53",
+      "1956-57"
+    ],
+    "answer": 2,
+    "explanation": "लोकसभा के लिए पहले आम चुनाव 1951-52 में आयोजित हुए थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "83ccc3e73454",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "हजामत का शीशा कौन सा है?",
+    "options": [
+      "उत्तल",
+      "अवतल",
+      "समतल",
+      "परवलयी"
+    ],
+    "answer": 2,
+    "explanation": "हजामत बनाने के लिए अवतल दर्पण का उपयोग किया जाता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "79c1cf15420e",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सी सदिश राशि है?",
+    "options": [
+      "विद्युत धारा",
+      "विद्युत फ्लक्स",
+      "विद्युत आवेश",
+      "विद्युत क्षेत्र"
+    ],
+    "answer": 4,
+    "explanation": "विद्युत क्षेत्र एक सदिश राशि है।",
+    "topic": "Science"
+  },
+  {
+    "id": "97ff9a14042b",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "एक धूमकेतु की पूंछ किस दिशा में होती है?",
+    "options": [
+      "सूर्य से दूर",
+      "सूर्य की ओर",
+      "पृथ्वी से दूर",
+      "पृथ्वी की ओर"
+    ],
+    "answer": 1,
+    "explanation": "धूमकेतु की पूंछ हमेशा सूर्य से दूर की दिशा में होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e554964d72ef",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "बहमनी साम्राज्य की स्थापना के समय इसकी राजधानी क्या थी?",
+    "options": [
+      "अहमदनगर",
+      "बीदर",
+      "कोलार",
+      "गुलबर्गा"
+    ],
+    "answer": 4,
+    "explanation": "बहमनी साम्राज्य की स्थापना के समय इसकी राजधानी गुलबर्गा थी।",
+    "topic": "History"
+  },
+  {
+    "id": "f257cd96fc7e",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "जब हम भूमध्य रेखा से उत्तर ध्रुव की ओर जाते हैं, 'g' (गुरुत्वाकर्षण का त्वरण) कैसा हो जाता है?",
+    "options": [
+      "यथावत रहता है",
+      "घटता है",
+      "बढ़ता है",
+      "उपर्युक्त में से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "भूमध्य रेखा से ध्रुवों की ओर जाने पर 'g' का मान बढ़ता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "d580c8c554b7",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "दक्कन में मराठों द्वारा वसूले जाने वाले भू राजस्व के 25% को ________ कहा जाता था।",
+    "options": [
+      "भोग",
+      "सरदेशमुखी",
+      "चौथ",
+      "भाग"
+    ],
+    "answer": 3,
+    "explanation": "मराठों द्वारा वसूले जाने वाले 25% भू राजस्व को चौथ कहा जाता था।",
+    "topic": "History"
+  },
+  {
+    "id": "21e604fba5c6",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "मनुष्य में पुनः स्थापित होने वाले दांतों की संख्या कितनी होती है?",
+    "options": [
+      "12",
+      "20",
+      "32",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "मनुष्य में पुनः स्थापित होने वाले दांतों की संख्या 12 होती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "45747f8bc1f6",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "अंतर्राष्ट्रीय बाजार में किस चीज की आपूर्ति में भारत का एकाधिकार है?",
+    "options": [
+      "लोहा",
+      "अभ्रक",
+      "बॉक्साइट",
+      "तांबा"
+    ],
+    "answer": 2,
+    "explanation": "अंतर्राष्ट्रीय बाजार में अभ्रक की आपूर्ति में भारत का एकाधिकार है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "996dc5d33ebf",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "________ एल्युमीनियम की एक मोटी ऑक्साइड परत बनाने की प्रक्रिया है।",
+    "options": [
+      "गैल्वेनीकरण",
+      "प्रतन्यता",
+      "संक्षारण",
+      "एनोडाइजिंग"
+    ],
+    "answer": 4,
+    "explanation": "एल्युमीनियम पर मोटी ऑक्साइड परत बनाने की प्रक्रिया को एनोडाइजिंग कहते हैं।",
+    "topic": "Science"
+  },
+  {
+    "id": "8a0d9fd10c9a",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "हिमालय के स्थान पर कौन सा सागर विद्यमान था?",
+    "options": [
+      "लाल सागर",
+      "अरब सागर",
+      "टेथिस सागर",
+      "मृत सागर"
+    ],
+    "answer": 3,
+    "explanation": "हिमालय के स्थान पर टेथिस सागर विद्यमान था।",
+    "topic": "Geography"
+  },
+  {
+    "id": "21c0b37a17dd",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "संविधान की मसौदा समिति के समक्ष प्रस्तावना किसके द्वारा प्रस्तुत की गई थी?",
+    "options": [
+      "जवाहरलाल नेहरू",
+      "बी. आर. अंबेडकर",
+      "बी. एन. राव",
+      "महात्मा गांधी"
+    ],
+    "answer": 1,
+    "explanation": "संविधान की मसौदा समिति के समक्ष प्रस्तावना जवाहरलाल नेहरू द्वारा प्रस्तुत की गई थी।",
+    "topic": "Polity"
+  },
+  {
+    "id": "a41f4dd5dc8e",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "'सरकारी संपत्ति को नष्ट न करना' क्या है?",
+    "options": [
+      "सकारात्मक कर्तव्य",
+      "कानूनी कर्तव्य",
+      "नागरिक कर्तव्य",
+      "निषेधात्मक कर्तव्य"
+    ],
+    "answer": 3,
+    "explanation": "सरकारी संपत्ति को नष्ट न करना एक नागरिक कर्तव्य है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "4d9d32b5de71",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "चुंबकीय तीव्रता का मात्रक ________ है।",
+    "options": [
+      "गॉस",
+      "कैंडेला",
+      "वेबर",
+      "ओरस्टेड"
+    ],
+    "answer": 4,
+    "explanation": "चुंबकीय तीव्रता का मात्रक ओरस्टेड है।",
+    "topic": "Science"
+  },
+  {
+    "id": "e3d5eb75c058",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "बिग बैंग सिद्धांत ________ का वर्णन करती है।",
+    "options": [
+      "ब्रह्मांड की उत्पत्ति",
+      "सितारों की उत्पत्ति",
+      "आकाशगंगाओं की उत्पत्ति",
+      "सौरमंडल की उत्पत्ति"
+    ],
+    "answer": 4,
+    "explanation": "बिग बैंग सिद्धांत सौरमंडल की उत्पत्ति का वर्णन करती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "82a4fc7ac7cd",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "किस बहमनी शासक को दक्कन का हीरो कहा जाता है?",
+    "options": [
+      "अलाउद्दीन हुमायूं",
+      "हसन गंगू",
+      "अलाउद्दीन अहमद द्वितीय",
+      "मुहम्मद द्वितीय"
+    ],
+    "answer": 1,
+    "explanation": "अलाउद्दीन हुमायूं को दक्कन का हीरो कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "e0592283ea7d",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में समवर्ती सूची किसके संविधान से ली गई है?",
+    "options": [
+      "संयुक्त राज्य अमेरिका",
+      "कनाडा",
+      "जर्मनी",
+      "ऑस्ट्रेलिया"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय संविधान में समवर्ती सूची ऑस्ट्रेलिया के संविधान से ली गई है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "6870f4cc699e",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "मंगल ग्रह अपने अक्ष पर एक चक्कर लगभग कितने समय में पूरा करता है?",
+    "options": [
+      "16 घंटे",
+      "8 घंटे",
+      "1 दिन 18 घंटे",
+      "1 दिन"
+    ],
+    "answer": 3,
+    "explanation": "मंगल ग्रह अपने अक्ष पर एक चक्कर लगभग 1 दिन 18 घंटे में पूरा करता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e92fa844391a",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भारत के समुद्री मार्ग की पहली बार खोज ________ की थी।",
+    "options": [
+      "पुर्तगाली",
+      "फ्रांसीसी",
+      "अंग्रेजों",
+      "डचों"
+    ],
+    "answer": 1,
+    "explanation": "भारत के समुद्री मार्ग की पहली बार खोज पुर्तगालियों ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "ad1f1f3f6046",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "मेनिनजाइटिस रोग किसको प्रभावित करता है?",
+    "options": [
+      "वृक्क",
+      "यकृत",
+      "हृदय",
+      "मस्तिष्क"
+    ],
+    "answer": 4,
+    "explanation": "मेनिनजाइटिस रोग मस्तिष्क को प्रभावित करता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "b241bd4a21a6",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भूकंप को यह भी कहा जाता है?",
+    "options": [
+      "टीचर",
+      "कम्पन",
+      "टेम्पर",
+      "उपरोक्त में से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "भूकंप को कम्पन भी कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a30bdb745660",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी भूकंप तरंगें अनुदैर्ध्य तरंगें हैं?",
+    "options": [
+      "L तरंगें",
+      "P तरंगें",
+      "N तरंगें",
+      "S तरंगें"
+    ],
+    "answer": 2,
+    "explanation": "P तरंगें अनुदैर्ध्य तरंगें होती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "04e10095878b",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भारतीय नौसेना के अध्यक्ष के पद को क्या कहते हैं?",
+    "options": [
+      "भारतीय नौसेना का जनरल",
+      "भारतीय नौसेना अध्यक्ष",
+      "नौसेना प्रमुख",
+      "एडमिरल"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय नौसेना के अध्यक्ष के पद को एडमिरल कहा जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "48435976524d",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "सौर प्रणाली का आविष्कार किसने किया था?",
+    "options": [
+      "न्यूटन",
+      "जॉन हैडली",
+      "कॉपरनिकस",
+      "गैलीलियो"
+    ],
+    "answer": 3,
+    "explanation": "सौर प्रणाली का आविष्कार कॉपरनिकस ने किया था।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3d7616b16413",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "लोहे को जंग से बचाने के लिए इस पर एक सुरक्षात्मक जस्ता का लेप किस अभिक्रिया में लगाया जाता है?",
+    "options": [
+      "गैल्वेनाइजेशन",
+      "अनीलिंग",
+      "वेल्डिंग",
+      "गलाना"
+    ],
+    "answer": 1,
+    "explanation": "लोहे को जंग से बचाने के लिए गैल्वेनाइजेशन प्रक्रिया का उपयोग किया जाता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "40fc517bb355",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "IC1101 एक ________ है।",
+    "options": [
+      "क्षुद्रग्रह",
+      "आकाशगंगा",
+      "सुपरनोवा",
+      "उपग्रह"
+    ],
+    "answer": 2,
+    "explanation": "IC1101 एक आकाशगंगा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "99ccec516eff",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "बिंबिसार किस राजवंश के राजा था?",
+    "options": [
+      "हर्यंक",
+      "मौर्य",
+      "शुंग",
+      "नंदा"
+    ],
+    "answer": 1,
+    "explanation": "बिंबिसार हर्यंक राजवंश का राजा था।",
+    "topic": "History"
+  },
+  {
+    "id": "b2de62ccca8a",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "श्रीनगर किस नदी के किनारे बसा है?",
+    "options": [
+      "सिंधु",
+      "झेलम",
+      "चिनाब",
+      "रावी"
+    ],
+    "answer": 2,
+    "explanation": "श्रीनगर झेलम नदी के किनारे बसा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "99a2865facbe",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "कथकली नृत्य किस राज्य से संबंधित है?",
+    "options": [
+      "आंध्र प्रदेश",
+      "केरल",
+      "तमिलनाडु",
+      "उड़ीसा"
+    ],
+    "answer": 2,
+    "explanation": "कथकली नृत्य केरल से संबंधित है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "8429c41d1aee",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा एक असंपर्क बल नहीं है?",
+    "options": [
+      "गुरुत्वाकर्षण",
+      "स्थिर वैद्युत",
+      "घर्षण",
+      "चुंबकीय"
+    ],
+    "answer": 3,
+    "explanation": "घर्षण एक संपर्क बल है, असंपर्क बल नहीं।",
+    "topic": "Science"
+  },
+  {
+    "id": "ae1a4ba284b4",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "कौन सा ग्रह सल्फ्यूरिक अम्ल की सफेद बर्फीले बादलों की मोटी परत से बना हुआ है?",
+    "options": [
+      "मंगल",
+      "यूरेनस",
+      "नेपच्यून",
+      "शुक्र"
+    ],
+    "answer": 4,
+    "explanation": "शुक्र ग्रह सल्फ्यूरिक अम्ल की मोटी परत से बना हुआ है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9f850333b42c",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "'आत्म निर्भरता' किसका मुख्य उद्देश्य था?",
+    "options": [
+      "चौथी योजना",
+      "सातवीं योजना",
+      "तीसरी योजना",
+      "छठी योजना"
+    ],
+    "answer": 4,
+    "explanation": "आत्म निर्भरता छठी पंचवर्षीय योजना का मुख्य उद्देश्य था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "61971e7a7100",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "केप ऑफ गुड होप कहां स्थित है?",
+    "options": [
+      "रूस",
+      "दक्षिण अफ्रीका",
+      "अर्जेंटीना",
+      "जर्मनी"
+    ],
+    "answer": 2,
+    "explanation": "केप ऑफ गुड होप दक्षिण अफ्रीका में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "70ffcaac4adc",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "सौर सेल को बनाने में किस तत्व का प्रयोग होता है?",
+    "options": [
+      "मैग्नीशियम",
+      "सोडियम",
+      "कैल्शियम",
+      "सिलिकॉन"
+    ],
+    "answer": 4,
+    "explanation": "सौर सेल को बनाने में सिलिकॉन का प्रयोग होता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "29a1461c7aa4",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "बेरीबेरी किसकी कमी से होता है?",
+    "options": [
+      "विटामिन B1",
+      "विटामिन C",
+      "विटामिन A",
+      "विटामिन K"
+    ],
+    "answer": 1,
+    "explanation": "बेरीबेरी विटामिन B1 की कमी से होता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "7e10e3f8cd5b",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "कार्ल मार्क्स द्वारा लिखित है-",
+    "options": [
+      "एशियन ड्रामा",
+      "एम्मा",
+      "दास कैपिटल",
+      "गुड अर्थ"
+    ],
+    "answer": 3,
+    "explanation": "दास कैपिटल कार्ल मार्क्स द्वारा लिखित पुस्तक है।",
+    "topic": "History"
+  },
+  {
+    "id": "8362320481d6",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "पूर्व में भारत की सीमा किस देश से लगती है?",
+    "options": [
+      "पाकिस्तान और अफगानिस्तान",
+      "म्यांमार और बांग्लादेश",
+      "भूटान और अफगानिस्तान",
+      "चीन, नेपाल और भूटान"
+    ],
+    "answer": 2,
+    "explanation": "पूर्व में भारत की सीमा म्यांमार और बांग्लादेश से लगती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "addd4ba37057",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "जैन धर्म में तीर्थंकरों की संख्या कितनी है?",
+    "options": [
+      "10",
+      "12",
+      "24",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "जैन धर्म में कुल 24 तीर्थंकर हुए हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "663d2cedd998",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "वर्ष के किस दिन पृथ्वी सूर्य से सबसे अधिक दूरी जिसे अपसौर भी कहा जाता है, पर होती है?",
+    "options": [
+      "19 अगस्त",
+      "23 अक्टूबर",
+      "12 मई",
+      "4 जुलाई"
+    ],
+    "answer": 4,
+    "explanation": "4 जुलाई को पृथ्वी सूर्य से सबसे अधिक दूरी पर होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0b952705bc2c",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "ग्रैमी पुरस्कार किस क्षेत्र में दिया जाता है?",
+    "options": [
+      "अभिनय",
+      "संगीत",
+      "गायन",
+      "बॉक्सिंग"
+    ],
+    "answer": 2,
+    "explanation": "ग्रैमी पुरस्कार संगीत के क्षेत्र में दिया जाता है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "5e9c225f222f",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित विकल्पों में से किस खाद्य पदार्थ को प्राकृतिक खाद्य परिरक्षकों के रूप में उपयोग किया जा सकता है?",
+    "options": [
+      "सिरका, अदरक, सेब और केला",
+      "लहसुन, नींबू, शर्करा और सिरका",
+      "लहसुन, सेब, नमी और इमली",
+      "अदरक, लहसुन, केला और इमली"
+    ],
+    "answer": 2,
+    "explanation": "लहसुन, नींबू, शर्करा और सिरका का उपयोग प्राकृतिक खाद्य परिरक्षकों के रूप में किया जा सकता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "fed54f0ad12f",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "'स्टेप' शब्द किस जैवक्षेत्र से सम्बद्ध है?",
+    "options": [
+      "घास स्थल",
+      "उष्णकटिबंधीय वन",
+      "सवाना",
+      "शंकुवृक्षी वन"
+    ],
+    "answer": 1,
+    "explanation": "स्टेप शब्द घास स्थल जैवक्षेत्र से सम्बद्ध है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2f7836b4d961",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "किसने 26 बार ऑस्कर पुरस्कार जीता?",
+    "options": [
+      "चार्ली चैपलिन",
+      "अल्फ्रेड हिचकॉक",
+      "वाल्ट डिज्नी",
+      "आकिरो कुरोसावा"
+    ],
+    "answer": 3,
+    "explanation": "वाल्ट डिज्नी ने 26 बार ऑस्कर पुरस्कार जीता है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "b3cc8343cc10",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "पृथ्वी की त्रिज्या कितनी है?",
+    "options": [
+      "7456 किमी",
+      "6371 किमी",
+      "5619 किमी",
+      "4728 किमी"
+    ],
+    "answer": 2,
+    "explanation": "पृथ्वी की त्रिज्या लगभग 6371 किमी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "d8072e3724c9",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "दाब मापने के लिए SI इकाई क्या है?",
+    "options": [
+      "एम्पियर",
+      "कैंडेला",
+      "केल्विन",
+      "पास्कल"
+    ],
+    "answer": 4,
+    "explanation": "दाब मापने के लिए SI इकाई पास्कल है।",
+    "topic": "Science"
+  },
+  {
+    "id": "d4af1e028de6",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "हैदराबाद शहर के संस्थापक कौन थे?",
+    "options": [
+      "नासिर जंग",
+      "निजाम उल मुल्क",
+      "सलाबत जंग",
+      "सेखावत जंग"
+    ],
+    "answer": 2,
+    "explanation": "हैदराबाद शहर के संस्थापक निजाम उल मुल्क थे।",
+    "topic": "History"
+  },
+  {
+    "id": "ab2c76a8b223",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन - सा बौद्ध पवित्र स्थल निरंजना नदी पर स्थित था?",
+    "options": [
+      "बोधगया",
+      "कुशीनगर",
+      "लुंबिनी",
+      "ऋषिपत्तन"
+    ],
+    "answer": 1,
+    "explanation": "बोधगया निरंजना नदी के तट पर स्थित था।",
+    "topic": "History"
+  },
+  {
+    "id": "e1783dd822a4",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस राज्य की सीमा भूटान के साथ नहीं लगती है?",
+    "options": [
+      "अरुणाचल प्रदेश",
+      "पश्चिम बंगाल",
+      "मेघालय",
+      "सिक्किम"
+    ],
+    "answer": 3,
+    "explanation": "मेघालय की सीमा भूटान के साथ नहीं लगती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "00282c468621",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "सबसे प्राचीन वेद कौन सा है?",
+    "options": [
+      "सामवेद",
+      "ऋग्वेद",
+      "यजुर्वेद",
+      "अथर्ववेद"
+    ],
+    "answer": 2,
+    "explanation": "ऋग्वेद सबसे प्राचीन वेद है।",
+    "topic": "History"
+  },
+  {
+    "id": "59e806c2c159",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "महारानी लक्ष्मीबाई की समाधि कहां स्थित है?",
+    "options": [
+      "मंडला",
+      "मांडू",
+      "जबलपुर",
+      "ग्वालियर"
+    ],
+    "answer": 4,
+    "explanation": "महारानी लक्ष्मीबाई की समाधि ग्वालियर में स्थित है।",
+    "topic": "History"
+  },
+  {
+    "id": "2ac9edf5b44a",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "एक सामान्य केंद्र से बराबर यात्रा समय पर स्थित रेखाओं के सम्मिलन को क्या कहा जाता है?",
+    "options": [
+      "समलवण रेखा",
+      "समकालिक रेखा",
+      "समभार रेखा",
+      "समतडि़ंझा रेखा"
+    ],
+    "answer": 2,
+    "explanation": "समान यात्रा समय वाली रेखाओं को समकालिक रेखा कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6633175d024f",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "ऋग्वेद में उल्लिखित प्रसिद्ध 'दस-राजाओं का युद्ध' किस नदी के किनारे लड़ा गया था?",
+    "options": [
+      "परुष्णी",
+      "सरस्वती",
+      "विपाशा",
+      "अश्किनी"
+    ],
+    "answer": 1,
+    "explanation": "दस-राजाओं का युद्ध परुष्णी नदी के किनारे लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "0f1359bf54ce",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "मोजरेला, चेडर और कैमेम्बर्ट ________ की किस्में हैं।",
+    "options": [
+      "दही",
+      "सिरके",
+      "ब्रेड",
+      "पनीर"
+    ],
+    "answer": 4,
+    "explanation": "मोजरेला, चेडर और कैमेम्बर्ट पनीर की किस्में हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "3376d3c5562f",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "पृथ्वी के चुंबकीय क्षेत्र के लिए जिम्मेदार है:",
+    "options": [
+      "आंतरिक कोर",
+      "आवरण",
+      "बाह्य कोर",
+      "भूपर्पटी"
+    ],
+    "answer": 3,
+    "explanation": "पृथ्वी के चुंबकीय क्षेत्र के लिए बाह्य कोर जिम्मेदार है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f351c9773d0c",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भारत के किस भाग में आसफजाही राजवंश के निजामों ने शासन किया?",
+    "options": [
+      "पूर्वी साम्राज्य",
+      "दक्कन प्रांत",
+      "उत्तरी भारत",
+      "पश्चिमी साम्राज्य"
+    ],
+    "answer": 2,
+    "explanation": "आसफजाही राजवंश के निजामों ने दक्कन प्रांत में शासन किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "4f1ea3d60171",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "बोमडिला दर्रा किस राज्य में स्थित है?",
+    "options": [
+      "नागालैंड",
+      "अरुणाचल प्रदेश",
+      "सिक्किम",
+      "हिमाचल प्रदेश"
+    ],
+    "answer": 2,
+    "explanation": "बोमडिला दर्रा अरुणाचल प्रदेश में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "212397f7df37",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन विजयनगर साम्राज्य का अंतिम राजवंश था?",
+    "options": [
+      "अरविदु राजवंश",
+      "संगम राजवंश",
+      "सलुवा राजवंश",
+      "तुलुवा राजवंश"
+    ],
+    "answer": 1,
+    "explanation": "अरविदु राजवंश विजयनगर साम्राज्य का अंतिम राजवंश था।",
+    "topic": "History"
+  },
+  {
+    "id": "750b146c4280",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "चांदी का आपेक्षिक घनत्व कितना होता है?",
+    "options": [
+      "9.5",
+      "7.2",
+      "10.4",
+      "10.8"
+    ],
+    "answer": 4,
+    "explanation": "चांदी का आपेक्षिक घनत्व 10.8 होता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "9f5c77d3b386",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "कौन सा मकबरा द्वितीय ताजमहल कहलाता है?",
+    "options": [
+      "अनारकली का मकबरा",
+      "एतमाद-उद-दौला का मकबरा",
+      "राबिया-उद-दौरानी का मकबरा",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "राबिया-उद-दौरानी का मकबरा द्वितीय ताजमहल कहलाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "8b1163f74a65",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "'तुजुक-ए-बाबरी' किस भाषा में लिखा गया था?",
+    "options": [
+      "फारसी",
+      "अरबी",
+      "तुर्की",
+      "उर्दू"
+    ],
+    "answer": 3,
+    "explanation": "'तुजुक-ए-बाबरी' तुर्की भाषा में लिखा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "c9a9cda4d8e5",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "स्यादवाद सिद्धांत है -",
+    "options": [
+      "लोकायत धर्म का",
+      "शैव धर्म का",
+      "जैन धर्म का",
+      "वैष्णव धर्म का"
+    ],
+    "answer": 3,
+    "explanation": "स्यादवाद जैन धर्म का सिद्धांत है।",
+    "topic": "History"
+  },
+  {
+    "id": "da3e518dea16",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "किस चीनी जनरल ने कनिष्क को हराया था?",
+    "options": [
+      "पान चाऊ",
+      "पान यांग",
+      "शी हुआंग टी",
+      "हो टी"
+    ],
+    "answer": 1,
+    "explanation": "चीनी जनरल पान चाऊ ने कनिष्क को हराया था।",
+    "topic": "History"
+  },
+  {
+    "id": "f3865c8714d6",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "अपसौर की परिघटना के दौरान पृथ्वी और सूर्य के बीच की अनुमानित दूरी कितनी होती है?",
+    "options": [
+      "147 मिलियन किमी",
+      "152 मिलियन किमी",
+      "137 मिलियन किमी",
+      "142 मिलियन किमी"
+    ],
+    "answer": 2,
+    "explanation": "अपसौर के दौरान पृथ्वी और सूर्य के बीच की दूरी 152 मिलियन किमी होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0f7636c4b7b9",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "सतलुज नदी भारत में किस दर्रे से प्रवेश करती है?",
+    "options": [
+      "शिपकिला",
+      "लिपुलेख",
+      "जोजिला",
+      "नाथुला"
+    ],
+    "answer": 1,
+    "explanation": "सतलुज नदी भारत में शिपकिला दर्रे से प्रवेश करती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "912ace5e78d5",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "सामवेद मुख्य रूप से किससे संबंधित है?",
+    "options": [
+      "मंत्र",
+      "संगीत",
+      "चिकित्सा",
+      "युद्ध"
+    ],
+    "answer": 2,
+    "explanation": "सामवेद मुख्य रूप से संगीत से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "8b8948becc3a",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "यूजेनॉल निम्न में से ________ का एक प्रमुख घटक है।",
+    "options": [
+      "हल्दी",
+      "अदरक",
+      "लौंग सुगंध तेल",
+      "इमली"
+    ],
+    "answer": 3,
+    "explanation": "यूजेनॉल लौंग सुगंध तेल का एक प्रमुख घटक है।",
+    "topic": "Science"
+  },
+  {
+    "id": "ef3345ed9e45",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "'आयुर्वेद' अर्थात 'जीवन का विज्ञान' का उल्लेख सर्वप्रथम मिलता है -",
+    "options": [
+      "आरण्यक में",
+      "सामवेद में",
+      "यजुर्वेद में",
+      "अथर्ववेद में"
+    ],
+    "answer": 4,
+    "explanation": "'आयुर्वेद' का उल्लेख सर्वप्रथम अथर्ववेद में मिलता है।",
+    "topic": "History"
+  },
+  {
+    "id": "3193fa32ea8e",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "असहयोग और खिलाफत आंदोलन का शुरू किये गए थे?",
+    "options": [
+      "1928",
+      "1931",
+      "1920",
+      "1946"
+    ],
+    "answer": 3,
+    "explanation": "असहयोग और खिलाफत आंदोलन 1920 में शुरू किए गए थे।",
+    "topic": "History"
+  },
+  {
+    "id": "724146a18dad",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस पदार्थ में ध्वनि की गति सबसे अधिक होती है?",
+    "options": [
+      "निकल",
+      "इस्पात",
+      "लोहा",
+      "एल्युमीनियम"
+    ],
+    "answer": 4,
+    "explanation": "एल्युमीनियम में ध्वनि की गति सबसे अधिक होती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "c07c2006e136",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "मानव मस्तिष्क का कौन सा भाग सीधी रेखा में चलने के लिए उत्तरदायी है?",
+    "options": [
+      "मेडुला",
+      "सेरेब्रम",
+      "पॉन्स",
+      "सेरेबेलम"
+    ],
+    "answer": 4,
+    "explanation": "सेरेबेलम सीधी रेखा में चलने के लिए उत्तरदायी है।",
+    "topic": "Science"
+  },
+  {
+    "id": "626af6a8effe",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "'हक्क-ए-शर्ब' अथवा सिंचाई कर लगाने वाला दिल्ली का प्रथम सुल्तान कौन था?",
+    "options": [
+      "अलाउद्दीन खिलजी",
+      "गयासुद्दीन तुगलक",
+      "मोहम्मद बिन तुगलक",
+      "फिरोज तुगलक"
+    ],
+    "answer": 4,
+    "explanation": "फिरोज तुगलक ने सिंचाई कर 'हक्क-ए-शर्ब' लगाया था।",
+    "topic": "History"
+  },
+  {
+    "id": "0608d5f8cba0",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "स्वराज को बतौर राष्ट्रीय मांग के रूप में सर्वप्रथम रखा था।",
+    "options": [
+      "बी.जी. तिलक ने",
+      "सी.आर. दास ने",
+      "दादाभाई नौरोजी ने",
+      "महात्मा गांधी ने"
+    ],
+    "answer": 3,
+    "explanation": "स्वराज की मांग सर्वप्रथम दादाभाई नौरोजी ने रखी थी।",
+    "topic": "History"
+  },
+  {
+    "id": "f4d287fce26f",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "प्लासी के युद्ध (1757) में अंग्रेजी सेना का नेतृत्व किसने किया था?",
+    "options": [
+      "रॉबर्ट क्लाइव",
+      "हेक्टर मुनरो",
+      "वारेन हेस्टिंग्स",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "प्लासी के युद्ध में अंग्रेजी सेना का नेतृत्व रॉबर्ट क्लाइव ने किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "3551a25633b2",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "यजुर्वेद किससे संबंधित है?",
+    "options": [
+      "यज्ञ",
+      "नृत्य",
+      "चित्रकला",
+      "व्यापार"
+    ],
+    "answer": 1,
+    "explanation": "यजुर्वेद यज्ञ से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "5a6387b90f91",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "जो संयुक्त राज्य अमेरिका का राष्ट्रीय खेल है",
+    "options": [
+      "वॉलीबॉल",
+      "बेसबॉल",
+      "हैंडबॉल",
+      "कार्फबॉल"
+    ],
+    "answer": 2,
+    "explanation": "बेसबॉल संयुक्त राज्य अमेरिका का राष्ट्रीय खेल है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "066a444248da",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान की कौन सी विशेषता आयरिश संविधान से प्रेरित नहीं है?",
+    "options": [
+      "निदेशक सिद्धांत",
+      "राज्यसभा में सदस्यों का नामांकन",
+      "राष्ट्रपति के चुनाव की प्रक्रिया",
+      "मौलिक कर्तव्य"
+    ],
+    "answer": 4,
+    "explanation": "मौलिक कर्तव्य आयरिश संविधान से प्रेरित नहीं है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e7c3a4f5bc28",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "गंगा का मैदान किन दो नदियों के बीच फैला हुआ है?",
+    "options": [
+      "गंगा और तीस्ता",
+      "घग्घर और भागीरथी",
+      "यमुना और तीस्ता",
+      "घग्घर और तीस्ता"
+    ],
+    "answer": 4,
+    "explanation": "गंगा का मैदान घग्घर और तीस्ता नदियों के बीच फैला हुआ है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9ec3a6818001",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "सूर्य या अन्य तारों की ऊर्जा का स्रोत क्या है?",
+    "options": [
+      "हीलियम गैस का दहन",
+      "नाभिकीय संतुलन",
+      "नाभिकीय विखंडन",
+      "हाइड्रोजन गैस का दहन"
+    ],
+    "answer": 2,
+    "explanation": "सूर्य या अन्य तारों की ऊर्जा का स्रोत नाभिकीय संलयन (संतुलन) है।",
+    "topic": "Science"
+  },
+  {
+    "id": "c844810bffc5",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "हड़प नीति के तहत किन भारतीय राज्यों पर कब्जा कर लिया गया था?",
+    "options": [
+      "झांसी, नागपुर और त्रावणकोर",
+      "झांसी, नागपुर और सतारा",
+      "झांसी, सतारा और मैसूर",
+      "मैसूर, सतारा और भावनगर"
+    ],
+    "answer": 2,
+    "explanation": "हड़प नीति के तहत झांसी, नागपुर और सतारा पर कब्जा किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "ad12ba4c3c54",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "बिजली के बल्ब का आविष्कार किसने किया?",
+    "options": [
+      "थॉमस एडिसन",
+      "निकोला टेस्ला",
+      "बेंजामिन फ्रैंकलिन",
+      "जेम्स वाट"
+    ],
+    "answer": 1,
+    "explanation": "बिजली के बल्ब का आविष्कार थॉमस एडिसन ने किया था।",
+    "topic": "Science"
+  },
+  {
+    "id": "eacb80557275",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्न में से किसने असहयोग आंदोलन विरोधी सभा की स्थापना की?",
+    "options": [
+      "जमनादास ठाकुरदास",
+      "जयरामदास",
+      "दौलतराम",
+      "मणिलाल वर्मा"
+    ],
+    "answer": 1,
+    "explanation": "जमनादास ठाकुरदास ने असहयोग आंदोलन विरोधी सभा की स्थापना की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "a83700b98f24",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "किस कोशिका सिद्धांत ने सिद्ध किया कि लिपिड की अर्ध द्रव प्रकृति समग्र द्विपरत के भीतर प्रोटीन के पार्श्व संचलन को सक्षम बनाती है?",
+    "options": [
+      "कोशिका सिद्धांत",
+      "तरल मोजेक मॉडल",
+      "गॉल्जीकाय का मॉडल",
+      "रिक्तिका सिद्धांत"
+    ],
+    "answer": 2,
+    "explanation": "तरल मोजेक मॉडल ने यह सिद्ध किया था।",
+    "topic": "Science"
+  },
+  {
+    "id": "251a292fa078",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "ध्वनि किस माध्यम में तेज यात्रा करती है?",
+    "options": [
+      "गैस",
+      "तरल",
+      "ठोस",
+      "निर्वात"
+    ],
+    "answer": 3,
+    "explanation": "ध्वनि ठोस माध्यम में सबसे तेज यात्रा करती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "de758c6b9c81",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भूमध्यरेखा से ध्रुवों तक सभी समानांतर वृत्त को ________ के रूप में जाना जाता है।",
+    "options": [
+      "अक्षांश के समानांतर",
+      "आर्कटिक वृत्त",
+      "कर्क रेखा",
+      "अंटार्कटिक वृत्त"
+    ],
+    "answer": 1,
+    "explanation": "भूमध्यरेखा से ध्रुवों तक के समानांतर वृत्तों को अक्षांश के समानांतर कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4b6c744d204f",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "प्रसिद्ध उपन्यास 'वॉर एंड पीस' किसने लिखा है?",
+    "options": [
+      "फ्योदोर दोस्तोवस्की",
+      "लियो टॉलस्टॉय",
+      "गुस्ताव फ्लैबर्ट",
+      "विक्टर ह्यूगो"
+    ],
+    "answer": 2,
+    "explanation": "'वॉर एंड पीस' लियो टॉलस्टॉय ने लिखा है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "3206bb680d62",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "पेनिसिलिन की खोज किसने की?",
+    "options": [
+      "अलेक्जेंडर फ्लेमिंग",
+      "लुई पाश्चर",
+      "रॉबर्ट कोच",
+      "जोसेफ लिस्टर"
+    ],
+    "answer": 1,
+    "explanation": "पेनिसिलिन की खोज अलेक्जेंडर फ्लेमिंग ने की थी।",
+    "topic": "Science"
+  },
+  {
+    "id": "93362de67b36",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "भारत का कौन सा राज्य साझा, दोआब और मालवा क्षेत्रों के बीच विभाजित है?",
+    "options": [
+      "असम",
+      "कर्नाटक",
+      "पंजाब",
+      "मध्य प्रदेश"
+    ],
+    "answer": 3,
+    "explanation": "पंजाब राज्य साझा, दोआब और मालवा क्षेत्रों के बीच विभाजित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8322be8cce43",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "सूर्य के प्रकाश को पृथ्वी तक पहुंचने में कितना समय लगता है?",
+    "options": [
+      "7 मिनट 32 सेकंड",
+      "9 मिनट 32 सेकंड",
+      "7 मिनट 56 सेकंड",
+      "8 मिनट 16.6 सेकंड"
+    ],
+    "answer": 4,
+    "explanation": "सूर्य के प्रकाश को पृथ्वी तक पहुंचने में लगभग 8 मिनट 16.6 सेकंड लगते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "45ffd7bee92c",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "प्रथम भारतीय स्वतंत्रता संग्राम (सिपाही विद्रोह) कब शुरू हुआ?",
+    "options": [
+      "1819",
+      "1887",
+      "1857",
+      "1839"
+    ],
+    "answer": 3,
+    "explanation": "प्रथम भारतीय स्वतंत्रता संग्राम 1857 में शुरू हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "f236e9c86914",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस काल में भारत में शुतुरमुर्ग पाए जाते थे?",
+    "options": [
+      "पुरापाषाण काल",
+      "नवपाषाण काल",
+      "मध्यपाषाण काल",
+      "महापाषाण काल"
+    ],
+    "answer": 1,
+    "explanation": "पुरापाषाण काल में भारत में शुतुरमुर्ग पाए जाते थे।",
+    "topic": "History"
+  },
+  {
+    "id": "a2e14f13bb99",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "किस संवैधानिक संशोधन अधिनियम ने संविधान में दलबदल विरोधी प्रावधान पेश किए?",
+    "options": [
+      "52वां संवैधानिक संशोधन अधिनियम",
+      "44वां संवैधानिक संशोधन अधिनियम",
+      "86वां संवैधानिक संशोधन अधिनियम",
+      "43वां संवैधानिक संशोधन अधिनियम"
+    ],
+    "answer": 1,
+    "explanation": "52वां संवैधानिक संशोधन अधिनियम दलबदल विरोधी प्रावधान से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "524352f34750",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "भारतीय समाज पार्टी की स्थापना किसने की थी?",
+    "options": [
+      "महात्मा गांधी / Mahatma Gandhi",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "लाला हरदयाल / Lala Hardayal",
+      "सुभाष चंद्र बोस / Subhash Chandra Bose"
+    ],
+    "answer": 3,
+    "explanation": "लाला हरदयाल जी ने भारतीय समाज पार्टी और गदर पार्टी की स्थापना की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "7c015eb888bd",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "नारंदा विश्वविद्यालय की स्थापना किसके द्वारा की गई?",
+    "options": [
+      "हर्षवर्धन / Harshvardhan",
+      "कुमार गुप्त / Kumar Gupta",
+      "समुद्रगुप्त / Samudragupta",
+      "चन्द्र गुप्त / Chandragupta"
+    ],
+    "answer": 2,
+    "explanation": "नालंदा विश्वविद्यालय की स्थापना गुप्त वंश के कुमार गुप्त ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "0f343b5d7f94",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "अकबर का पूर्ववर्ती किसे कहा जाता है?",
+    "options": [
+      "शाहजहाँ / Shahjahan",
+      "शेरशाह सूरी / Shershah Suri",
+      "जहाँगीर / Jahangir",
+      "हुमायूँ / Humayun"
+    ],
+    "answer": 2,
+    "explanation": "शेरशाह सूरी को अकबर का पूर्ववर्ती कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "c612936c52d8",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा अधिकार अनुच्छेद 21 में वर्णित नहीं है?",
+    "options": [
+      "धूम्रपान निषेध / No smoking",
+      "विदेशी जाने का अधिकार / Right to travel abroad",
+      "प्रदूषण मुक्त जल और वायु का उपयोग / Use of pollution free water and air",
+      "सभी वर्णित है / All mentioned"
+    ],
+    "answer": 4,
+    "explanation": "धूम्रपान निषेध, विदेश जाने का अधिकार और प्रदूषण मुक्त जल और वायु का उपयोग सभी अनुच्छेद 21 के अंतर्गत आते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "7fdad76bf462",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "संघ एवं राज्य के अधीन सेवाएं किस भाग में वर्णित है?",
+    "options": [
+      "भाग 17 / Part 17",
+      "भाग 14 / Part 14",
+      "भाग 18 / Part 18",
+      "भाग 8 / Part 8"
+    ],
+    "answer": 2,
+    "explanation": "संघ एवं राज्य के अधीन सेवाएं भाग 14 में वर्णित हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0400ed648ad4",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "उच्च न्यायालय की स्थापना और गठन किस अनुच्छेद में है?",
+    "options": [
+      "127",
+      "153",
+      "131",
+      "124"
+    ],
+    "answer": 4,
+    "explanation": "सर्वोच्च न्यायालय की स्थापना और गठन अनुच्छेद 124 में वर्णित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2e1732a8869c",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा पौधों से संबंधित हार्मोन है?",
+    "options": [
+      "ऑक्सिन / Auxin",
+      "टेस्टोस्टेरोन / Testosterone",
+      "प्रोजेस्टेरोन / Progesterone",
+      "इनमें से कोई नहीं / NOT"
+    ],
+    "answer": 1,
+    "explanation": "ऑक्सिन एक पादप हार्मोन है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "91a2b10ffe7a",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "क्लोरोफॉर्म की खोज किसने की थी?",
+    "options": [
+      "जेम्स हैरिसन / James Harrison",
+      "फिनले / Finlay",
+      "हाफमैन / Hoffman",
+      "पाल मुलर / Paul Muller"
+    ],
+    "answer": 1,
+    "explanation": "क्लोरोफॉर्म की खोज जेम्स हैरिसन ने की थी।",
+    "topic": "Science"
+  },
+  {
+    "id": "4cc6ea86deb0",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "किस विटामिन को एंटी कैंसर कहा जाता है?",
+    "options": [
+      "B17",
+      "B1",
+      "E",
+      "B2"
+    ],
+    "answer": 1,
+    "explanation": "विटामिन B17 को एंटी कैंसर कहा जाता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "4e3c20d1fec7",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "भारत के सबसे भारी कम्युनिकेशन सैटेलाइट का क्या नाम है जिसे श्रीहरिकोटा से लॉन्च किया जाएगा?",
+    "options": [
+      "CMS-03",
+      "TMS-05",
+      "IND-11",
+      "DNT-10"
+    ],
+    "answer": 1,
+    "explanation": "भारत की सबसे भारी कम्युनिकेशन सैटेलाइट का नाम CMS-03 है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "c410d8cb7231",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "बालम खीरा किस राज्य से संबंधित है जिसे हाल ही में जीआई टैग दिया गया?",
+    "options": [
+      "ओडिशा / Odisha",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "तेलंगाना / Telangana",
+      "राजस्थान / Rajasthan"
+    ],
+    "answer": 2,
+    "explanation": "बालम खीरा मध्य प्रदेश के रतलाम जिले से संबंधित है जिसे जीआई टैग मिला है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "b3c2c3d0d990",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "प्रधानमंत्री आवास योजना कब शुरू की गई थी?",
+    "options": [
+      "2014",
+      "2017",
+      "2015",
+      "1989"
+    ],
+    "answer": 3,
+    "explanation": "प्रधानमंत्री आवास योजना की शुरुआत 2015 में की गई थी।",
+    "topic": "Schemes"
+  },
+  {
+    "id": "5092c15542f3",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "कोल्ड डेजर्ट जैव मंडल क्षेत्र किस राज्य में स्थित है?",
+    "options": [
+      "असम / Assam",
+      "ओडिशा / Odisha",
+      "हिमाचल प्रदेश / Himachal Pradesh",
+      "मेघालय / Meghalaya"
+    ],
+    "answer": 3,
+    "explanation": "कोल्ड डेजर्ट जैव मंडल रिजर्व हिमाचल प्रदेश में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "815ca00b8593",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "पणिहारी किस राज्य का लोक नृत्य है?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "महाराष्ट्र / Maharashtra",
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "मणिपुर / Manipur"
+    ],
+    "answer": 1,
+    "explanation": "पणिहारी राजस्थान राज्य का प्रसिद्ध लोक नृत्य है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "ede3c50b3d6c",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "Truth is God किसकी रचना है?",
+    "options": [
+      "महात्मा गांधी / Mahatma Gandhi",
+      "आर. के. नारायण / RK Narayan",
+      "रस्किन बॉन्ड / Ruskin Bond",
+      "सलमान रुश्दी / Salman Rushdi"
+    ],
+    "answer": 1,
+    "explanation": "Truth is God महात्मा गांधी की रचना है।",
+    "topic": "Books & Authors"
+  },
+  {
+    "id": "6fb5e8af37ff",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "किस मंदिर को जगत मंदिर के रूप में जाना जाता है?",
+    "options": [
+      "लक्ष्मण मंदिर / Lakshmana Temple",
+      "करणी माता मंदिर / Karni Mata Temple",
+      "तिरुपति मंदिर / Tirupati Temple",
+      "द्वारकाधीश मंदिर / Dwarkadhish Temple"
+    ],
+    "answer": 4,
+    "explanation": "द्वारकाधीश मंदिर को जगत मंदिर के रूप में जाना जाता है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "e0733e17cea1",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "दुनिया का सबसे बड़ा ARCH Dam कौन सा है?",
+    "options": [
+      "पोचमपाद बांध / Pochampad Dam",
+      "इडुक्की बांध / Idukki Dam",
+      "रिहंद बांध / Rihand Dam",
+      "रानी लक्ष्मीबाई बांध / Rani Laxmibai Dam"
+    ],
+    "answer": 2,
+    "explanation": "दुनिया का सबसे बड़ा आर्क डैम इडुक्की बांध है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "bf2fb1b797e2",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "भारतीय उपमहाद्वीप में कौन सा देश नहीं आता है?",
+    "options": [
+      "चीन / China",
+      "बांग्लादेश / Bangladesh",
+      "मालदीव / Maldives",
+      "भारत / India"
+    ],
+    "answer": 1,
+    "explanation": "चीन भारतीय उपमहाद्वीप का हिस्सा नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a6e80f5f7430",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "क्रॉस द्वीप किस राज्य में स्थित है?",
+    "options": [
+      "महाराष्ट्र / Maharashtra",
+      "पश्चिम बंगाल / West Bengal",
+      "असम / Assam",
+      "गोवा / Goa"
+    ],
+    "answer": 1,
+    "explanation": "क्रॉस द्वीप महाराष्ट्र राज्य के मुंबई में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c7d13ce6b7b7",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "इतिहास की प्रथम पुस्तक' किसके द्वारा लिखी गई थी ?\nBy whom was the 'first book of history' written?",
+    "options": [
+      "यूक्लिड / Euclid",
+      "हेरोडोटस. / Herodotus.",
+      "अरिस्टोटल / Aristotle",
+      "जूलियस सीजर / Julius Caesar"
+    ],
+    "answer": 2,
+    "explanation": "हेरोडोटस को इतिहास का जनक कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "4b73fd1775eb",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "What can be the maximum strength of Rajya Sabha?\nराज्यसभा की अधिकतम सदस्य संख्या कितनी हो सकती है?",
+    "options": [
+      "245",
+      "250",
+      "255",
+      "260"
+    ],
+    "answer": 2,
+    "explanation": "राज्यसभा में अधिकतम सीटें 250 हो सकती हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "71175aef51ed",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "आर्थिक नियोजन किस अर्थव्यवस्था की एक अनिवार्य विशेषता है ?\nEconomic planning is an essential feature of which economy?",
+    "options": [
+      "समाजवादी अर्थव्यवस्था\nSocialist economy",
+      "पूंजीवादी अर्थव्यवस्था\nCapitalist economy",
+      "दोहरी अर्थव्यवस्था\nDual economy",
+      "मिश्रित अर्थव्यवस्था\nMixed economy"
+    ],
+    "answer": 1,
+    "explanation": "आर्थिक नियोजन समाजवादी अर्थव्यवस्था की एक अनिवार्य विशेषता है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "cdb98d821301",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "Which among the following is an incorrect statement regarding Money Bill?\nधन विधेयक के संबंध में निम्नलिखित में से कौन सा गलत कथन है?",
+    "options": [
+      "It can be introduced only in Lok Sabha",
+      "It can be introduced only on the recommendation of the President",
+      "The Rajya Sabha is given 1 months time period to make recommendation on a Money Bill",
+      "All are correct"
+    ],
+    "answer": 3,
+    "explanation": "राज्यसभा के पास धन विधेयक पर विचार करने के लिए केवल 14 दिन होते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "625e041ef7b9",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "स्वतन्त्रता से पूर्व कौन-सा भारतीय क्षेत्र 'काला पानी' के नाम से जाना जाता था ?\nWhich Indian region was known as 'Kala Pani' before independence?",
+    "options": [
+      "लक्षद्वीप समूह / Lakshadweep group",
+      "अंडमान-निकोबार द्वीप समूह / Andaman-Nicobar Islands",
+      "दीव / Diu",
+      "आलियाबेट और खडियाबेट / Aliabet and Khadiyabet"
+    ],
+    "answer": 2,
+    "explanation": "अंडमान और निकोबार द्वीप समूह को 'काला पानी' के नाम से जाना जाता था।",
+    "topic": "History"
+  },
+  {
+    "id": "4ead4d18c0a8",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन यह निर्णय लेता है कि राज्य में विधान परिषद होनी चाहिए या नहीं?\nWhich among the following decides that there should be a Legislative Council in the state or not?",
+    "options": [
+      "President",
+      "Governor",
+      "Legislative Assembly",
+      "Chief Minister"
+    ],
+    "answer": 3,
+    "explanation": "राज्य में विधान परिषद के गठन या समाप्ति का निर्णय वहां की विधानसभा विशेष बहुमत से बिल पास करके लेती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "6dccb90ef8cd",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन-सा कार्य कर्जन के समयकाल में नहीं हुआ ?\nWhich of the following was not done during the time of Curzon?",
+    "options": [
+      "Partition of Bengal",
+      "Formation of Indian Public Service Board",
+      "Formation of Famine Commission",
+      "Constitution of Hunter Commission"
+    ],
+    "answer": 4,
+    "explanation": "हंटर कमीशन का गठन जलियांवाला बाग हत्याकांड के बाद 1919 में हुआ था, जो कर्जन के समय की घटना नहीं है।",
+    "topic": "History"
+  },
+  {
+    "id": "54d391785169",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन मुक्त व्यापार को सबसे अच्छे से परिभाषित करता है?\nWhich of the following best defines free trade?",
+    "options": [
+      "Imports are discouraged",
+      "There is no restriction on export and import",
+      "No duty on exports",
+      "Imported goods are made duty free"
+    ],
+    "answer": 2,
+    "explanation": "मुक्त व्यापार समझौते का अर्थ दो या दो से अधिक देशों के बीच आयात और निर्यात की बाधाओं को कम करना है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "caf427b1047e",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "किस देश का संविधान विश्व में सबसे लम्बा है ?\nWhich country's constitution is the longest in the world?",
+    "options": [
+      "युनाइटेड स्टेट्स ऑफ़ अमेरिका / United States of America",
+      "चीन / China",
+      "भारत / India",
+      "ग्रेट ब्रिटेन / Great Britain"
+    ],
+    "answer": 3,
+    "explanation": "भारत का संविधान विश्व का सबसे लंबा लिखित संविधान है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b6d0efd421e2",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "भारत में न्यायिक समीक्षा की अवधारणा किस देश के संविधान से ली गई है?\nThe concept of Judicial Review in India is adopted from the Constitution of which country?",
+    "options": [
+      "USA",
+      "Germany",
+      "USSR",
+      "Australia"
+    ],
+    "answer": 1,
+    "explanation": "भारत में न्यायिक समीक्षा (Judicial Review) और मौलिक अधिकार यूएसए (USA) के संविधान से लिए गए हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "107fccc7c427",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन-सा संगठन विश्व बैंक के रूप में जाना जाता है?\nWhich of the following organization is known as World Bank?",
+    "options": [
+      "आई एम एफ / IMF",
+      "एडीबी / ADB",
+      "आईबीार्ड / IBRD",
+      "युनेस्को / UNESCO"
+    ],
+    "answer": 3,
+    "explanation": "विश्व बैंक का पुराना नाम इंटरनेशनल बैंक फॉर रिकंस्ट्रक्शन एंड डेवलपमेंट (IBRD) है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "a9d759168338",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "अन्तिम मुगल बादशाह कौन था ?\nWho was the last Mughal emperor?",
+    "options": [
+      "बाबर / Babur",
+      "नूरजहाँ / Noorjahan",
+      "अकबर / Akbar",
+      "बहादुर शाह / Bahadur Shah"
+    ],
+    "answer": 4,
+    "explanation": "अंतिम मुगल बादशाह बहादुर शाह जफर (द्वितीय) थे।",
+    "topic": "History"
+  },
+  {
+    "id": "ab5ef502edf6",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "यह कर पूरी तरह से लगाई गई इकाई द्वारा वहन किया जाता है और इसे पारित नहीं किया जा सकता।\nThis (tax) is borne entirely by the levied unit and cannot be passed on.",
+    "options": [
+      "प्रत्यक्ष कर / Direct Tax",
+      "अप्रत्यक्ष कर / Indirect tax",
+      "सीधा कर / Right tax",
+      "अग्रिम कर / advance tax"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्यक्ष कर (Direct Tax) पूरी तरह से उस व्यक्ति द्वारा वहन किया जाता है जिस पर वह लगाया जाता है, इसे दूसरों पर नहीं डाला जा सकता।",
+    "topic": "Economics"
+  },
+  {
+    "id": "3d33f79f42cc",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "लोकसभा की अधिकतम सदस्य संख्या कितनी हो सकती है?\nWhat is the maximum number of members of Lok Sabha?",
+    "options": [
+      "510",
+      "550",
+      "552",
+      "570"
+    ],
+    "answer": 2,
+    "explanation": "लोकसभा की वर्तमान में अधिकतम सदस्य संख्या 550 है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "20f0be755677",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "भारत के उपराष्ट्रपति की स्थिति की तुलना किस देश के उपराष्ट्रपति से की जा सकती है?\nThe position of the Vice President of India can be compared with the Vice President of which country?",
+    "options": [
+      "फ्रांस / फ्रांस",
+      "संयुक्त राज्य अमेरिका / संयुक्त राज्य अमेरिका",
+      "न्यूजीलैंड / न्यूजीलैंड",
+      "रूस / रूस"
+    ],
+    "answer": 2,
+    "explanation": "भारत के उपराष्ट्रपति और अमेरिका के उपराष्ट्रपति दोनों ही अपने देश की उच्च सदन (राज्यसभा/ सीनेट) के सभापति के रूप में कार्य करते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f6724e71d6f5",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "उपराष्ट्रपति को पद की अवधि कितने वर्ष की होती है?\nHow many years is the term office of the Vice President?",
+    "options": [
+      "5 वर्ष / 5 years",
+      "6 वर्ष / 6 years",
+      "7 वर्ष / 7 years",
+      "8 वर्ष / 8 years"
+    ],
+    "answer": 1,
+    "explanation": "भारत के उपराष्ट्रपति के पद की अवधि 5 वर्ष होती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "26d7a583e11d",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "मानव विकास सूचकांक किस अर्थशास्त्री की देन है?\nHuman Development Index is the contribution of which economist?",
+    "options": [
+      "महबूब-उल-हक / महबूब-उल-हक",
+      "अमर्त्य सेन / अमर्त्य सेन",
+      "जॉन्सन / जॉन्सन",
+      "इनमें से कोई नहीं / None of the above"
+    ],
+    "answer": 1,
+    "explanation": "मानव विकास सूचकांक (HDI) की अवधारणा पाकिस्तानी अर्थशास्त्री महबूब-उल-हक की देन है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "63ce9bdf68f3",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "भारतीय राष्ट्रीय कांग्रेस में नरमपंथी और गरम दल 1907 में ______ पर विभाजित हो गए?\nModerates and the Extremists in the Indian National Congress split in 1907 at ______?",
+    "options": [
+      "सूरत / Surat",
+      "कलकत्ता / Calcutta",
+      "नागपुर / Nagpur",
+      "मद्रास / Madras"
+    ],
+    "answer": 1,
+    "explanation": "1907 के सूरत अधिवेशन में कांग्रेस नरम दल और गरम दल में विभाजित हो गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b9435c6d34d6",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "आरबीआई गवर्नर का कार्यकाल कितना होता है?\nWhat is the term of office of an RBI governor?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
+    "answer": 3,
+    "explanation": "आरबीआई गवर्नर का कार्यकाल 3 वर्ष का होता है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "bff798bec170",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "राजा राममोहन राय जुड़े हुए थे\nRaja Rammohan Roy was associated",
+    "options": [
+      "ब्रह्म समाज से / Brahmo Samaj",
+      "प्रार्थना समाज से / Prayer from society",
+      "आर्य समाज से / Arya Samaj",
+      "रामकृष्ण मिशन से / Ramakrishna Mission"
+    ],
+    "answer": 1,
+    "explanation": "राजा राममोहन राय ने 1828 में ब्रह्म समाज की स्थापना की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b40fbabd5c17",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन “महात्मा गांधी और उनके मिथक” के लेखक हैं?\nWho among the following is the author of \"Mahatma Gandhi and His Myths\"?",
+    "options": [
+      "Dominique Lapierre",
+      "Mark Shepard",
+      "Minoo Masani",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "\"Mahatma Gandhi and His Myths\" पुस्तक के लेखक मार्क शेफर्ड हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "9ebe4f5e6561",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "किस देश में गंगा नदी ब्रह्मपुत्र नदी से मिलती है?\nIn which country the river Ganges meets the river Brahmaputra?",
+    "options": [
+      "नेपाल / Nepal",
+      "चीन / China",
+      "बांग्लादेश / Bangladesh",
+      "म्यांमार / Myanmar"
+    ],
+    "answer": 3,
+    "explanation": "गंगा और ब्रह्मपुत्र नदियाँ बांग्लादेश में आपस में मिलती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "985d07c0766f",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "गारो और खासी जनजातियाँ मुख्य रूप से पाए जाते हैं :\nThe Garo and Khasi tribes are mainly found in:",
+    "options": [
+      "मणिपुर / Manipur",
+      "मेघालय / Meghalaya",
+      "मिजोरम / Mizoram",
+      "छोटानागपुर / Chhotanagpur"
+    ],
+    "answer": 2,
+    "explanation": "गारो और खासी जनजातियाँ मुख्य रूप से मेघालय में पाई जाती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0504bb203f3c",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "गीत गोविंद' प्रसिद्ध कविता किसके द्वारा लिखी गयी थी?\nBy whom was the famous poem 'Geet Govind' written?",
+    "options": [
+      "जयचंद / Jaichand",
+      "जयदेव / Jayadeva",
+      "जयसिम्हा / Jayasimha",
+      "जयंत / Jayant"
+    ],
+    "answer": 2,
+    "explanation": "'गीत गोविंद' की रचना जयदेव द्वारा की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "7106ca7eb2e4",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "कौन-से पूर्व राष्ट्रपति को दो लगातार कार्यकाल का अद्वितीय गौरव प्राप्त है?\nWhich former President has the unique distinction of serving two consecutive terms?",
+    "options": [
+      "डॉ. राजेन्द्र प्रसाद / Dr. Rajendra Prasad",
+      "डॉ. फखरूद्दीन अली अहमद / Dr. Fakhruddin Ali Ahmed",
+      "सुब्रमण्यम भारती / Subramania Bharati",
+      "ज्ञानी जैल सिंह / Gani Zail Singh"
+    ],
+    "answer": 1,
+    "explanation": "डॉ. राजेंद्र प्रसाद भारत के एकमात्र ऐसे राष्ट्रपति हैं जिन्होंने लगातार दो कार्यकाल पूरे किए।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e190d7aac705",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "महात्मा गांधी ने साबरमती आश्रम की स्थापना कहाँ की?\nWhere did Mahatma Gandhi establish the Sabarmati Ashram?",
+    "options": [
+      "राजकोट / Rajkot",
+      "पोरबंदर / Porbandar",
+      "अहमदाबाद / Ahmedabad",
+      "अमृतसर / Amritsar"
+    ],
+    "answer": 3,
+    "explanation": "महात्मा गांधी ने 1915 में साबरमती आश्रम की स्थापना अहमदाबाद में की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "fd25cec07e2a",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "हिन्दू पौराणिक कथाओं में कौन मृत्यु के देवता है?\nWho is the god of death in Hindu mythology?",
+    "options": [
+      "इंद्र / Indra",
+      "सरस्वती / Saraswati",
+      "यमराज / Yamaraj",
+      "ब्रह्मा / Brahma"
+    ],
+    "answer": 3,
+    "explanation": "हिन्दू पौराणिक कथाओं के अनुसार यमराज को मृत्यु का देवता माना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "179acd6eade6",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "'श्रवणबेलगोला' साथ जुड़ा हुआ है\n'Shravanbelgola' is associated with",
+    "options": [
+      "बौद्ध धर्म / Buddhism",
+      "जैन धर्म / Jainism",
+      "अशोक धम्म / Ashoka Dhamma",
+      "नागार्जुन / Nagarjuna"
+    ],
+    "answer": 2,
+    "explanation": "श्रवणबेलगोला कर्नाटक में स्थित है और यह जैन धर्म से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "9a437ba4081a",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "1. किसी भी व्यक्ति के पंचायत का सदस्य बनने के लिए निर्धारित न्यूनतम आयु 25 वर्ष है।\n2. संविधान का भाग IX भारत में पंचायत राज व्यवस्था से संबंधित है।\nWhich of the statements given above is/are correct?",
+    "options": [
+      "(a) 1 only",
+      "(b) 2 only",
+      "(c) Both 1 and 2",
+      "(d) Neither 1 nor 2"
+    ],
+    "answer": 2,
+    "explanation": "पंचायत का सदस्य बनने के लिए न्यूनतम आयु 21 वर्ष होनी चाहिए, इसलिए पहला कथन गलत है और दूसरा सही है।",
+    "topic": "Polity"
   }
 ]
