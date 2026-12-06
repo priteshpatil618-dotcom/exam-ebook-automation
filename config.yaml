@@ -1,4 +1,4 @@
-exam_key: chsl
+Exam_key: chsl
 exam_name: "SSC CHSL"
 translate_models: ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview"]
 translate_batch: 6
@@ -29,12 +29,3 @@ books:
       - "SSC CHSL GK GS previous year questions"
       - "CHSL history previous year questions"
       - "CHSL polity geography PYQ"
-  - key: mathreason
-    name: "SSC CHSL Maths Reasoning"
-    media_resolution: "MEDIA_RESOLUTION_MEDIUM"
-    title_any: ["math", "reasoning"]
-    queries:
-      - "SSC CHSL Maths PYQ"
-      - "SSC CHSL Maths previous year questions"
-      - "SSC CHSL Reasoning PYQ"
-      - "SSC CHSL Reasoning previous year questions"
