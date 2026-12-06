@@ -9478,5 +9478,1940 @@
     "answer": 2,
     "explanation": "पंचायत का सदस्य बनने के लिए न्यूनतम आयु 21 वर्ष होनी चाहिए, इसलिए पहला कथन गलत है और दूसरा सही है।",
     "topic": "Polity"
+  },
+  {
+    "id": "9d0b2479fa77",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "1. इंदिरा गांधी अवार्ड की शुरुआत किस वर्ष की गई थी?",
+    "options": [
+      "(a) 2016-17",
+      "(b) 1983",
+      "(c) 1985",
+      "(d) 1950"
+    ],
+    "answer": 2,
+    "explanation": "इंदिरा गांधी अवार्ड की शुरुआत वर्ष 1985 में की गई थी।",
+    "topic": "Awards"
+  },
+  {
+    "id": "6e569bac2909",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "3. भारत की प्रथम बैटरी से चलने वाली कार है?",
+    "options": [
+      "(a) री एजेंट / Reagent",
+      "(b) सागा 220 / Saga 220",
+      "(c) रेवा / Reva",
+      "(d) नैवरीपीन / Nevirapine"
+    ],
+    "answer": 2,
+    "explanation": "भारत की पहली बैटरी से चलने वाली कार रेवा है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "1a36ccb3ecf2",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "4. प्राथमिक सेल का उदाहरण नहीं है?",
+    "options": [
+      "(a) वोल्टिय सेल / Voltaic cell",
+      "(b) लेख्लांसे सेल / Leclanché cell",
+      "(c) डेनियल सेल / Daniell cell",
+      "(d) सभी उदाहरण है / All are examples."
+    ],
+    "answer": 3,
+    "explanation": "वोल्टिय, लेख्लांसे और डेनियल सभी प्राथमिक सेल के उदाहरण हैं।",
+    "topic": "Science"
+  },
+  {
+    "id": "2ebb57693f5b",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "9. लगान का सिद्धांत किसने दिया था?",
+    "options": [
+      "(a) जेबी / JB",
+      "(b) कीन्स / Kynes",
+      "(c) ग्रेशम / Gresham",
+      "(d) रिकार्डो / Ricardo"
+    ],
+    "answer": 3,
+    "explanation": "लगान का सिद्धांत रिकार्डो द्वारा दिया गया था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "79546d6219ca",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "10. विटामिन K का रासायनिक सूत्र क्या है?",
+    "options": [
+      "(a) C6H8O6",
+      "(b) C28H44O",
+      "(c) C29H50O2",
+      "(d) C31H46O2"
+    ],
+    "answer": 3,
+    "explanation": "विटामिन K का रासायनिक सूत्र C31H46O2 है।",
+    "topic": "Science"
+  },
+  {
+    "id": "e3724f1a6f13",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "12. किस बैंक को केन्द्रीय बैंक की मां कहा जाता है?",
+    "options": [
+      "(a) इम्पीरियल बैंक ऑफ इंडिया / Imperial Bank of India",
+      "(b) बैंक ऑफ इंग्लैंड / Bank of England",
+      "(c) रिजर्व बैंक ऑफ इंडिया / Reserve Bank of India",
+      "(d) बैंक ऑफ बंगाल / Bank of Bengal"
+    ],
+    "answer": 1,
+    "explanation": "बैंक ऑफ इंग्लैंड को केंद्रीय बैंकों की मां कहा जाता है।",
+    "topic": "Banking"
+  },
+  {
+    "id": "2fcdf025e20b",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "13. निम्न में से भक्तिकाल का कवि है?",
+    "options": [
+      "(a) सुधाकर द्विवेदी / Sudhakar Dwivedi",
+      "(b) निमाजी / Nimaji",
+      "(c) कबीर / Kabir",
+      "(d) केशवदास / Keshavdas"
+    ],
+    "answer": 2,
+    "explanation": "कबीर दास जी भक्तिकाल के प्रमुख कवि हैं।",
+    "topic": "Hindi Literature"
+  },
+  {
+    "id": "514eec865862",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "14. दोहरे गुम्बद का प्रयोग वाला पहला मकबरा है?",
+    "options": [
+      "(a) इल्तुतमिश का मकबरा / Ilutmish's Tomb",
+      "(b) हुमायूं का मकबरा / Humayun's Tomb",
+      "(c) कुतुबुद्दीन ऐबक का मकबरा / Qutbuddin Aibak's Tomb",
+      "(d) सिकंदर लोदी का मकबरा / Sikandar Lodi's Tomb"
+    ],
+    "answer": 3,
+    "explanation": "सिकंदर लोदी का मकबरा दोहरे गुम्बद का प्रयोग वाला पहला मकबरा है।",
+    "topic": "History"
+  },
+  {
+    "id": "1f0e56a70da0",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "15. एनी बेसेंट की रचना है?",
+    "options": [
+      "(a) अल हिलाल / Al Hilal",
+      "(b) बॉम्बे क्रॉनिकल / Bombay Chronicle",
+      "(c) कामरेड / Comrade",
+      "(d) न्यू इंडिया / New India"
+    ],
+    "answer": 3,
+    "explanation": "न्यू इंडिया एनी बेसेंट की प्रसिद्ध रचना है।",
+    "topic": "History"
+  },
+  {
+    "id": "8f9e9c5fa300",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "16. झंडा समिति के अध्यक्ष कौन थे?",
+    "options": [
+      "(a) के एम मुंशी / KM Munshi",
+      "(b) पी सीतारमैया / P Sitaramaiya",
+      "(c) राजेन्द्र प्रसाद / Rajendra Prasad",
+      "(d) सरदार वल्लभभाई पटेल / Sardar Vallabh Bhai Patel"
+    ],
+    "answer": 2,
+    "explanation": "डॉ. राजेंद्र प्रसाद झंडा समिति के अध्यक्ष थे।",
+    "topic": "History"
+  },
+  {
+    "id": "b52845fcef5d",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "17. कौन सा प्रोटोकॉल ओजोन परत संरक्षण से संबंधित है?",
+    "options": [
+      "(a) क्योटो प्रोटोकॉल / Kyoto Protocol",
+      "(b) मॉट्रियल प्रोटोकॉल / Montreal Protocol",
+      "(c) कार्टेजेना प्रोटोकॉल / Cartagena Protocol",
+      "(d) स्टॉकहोम प्रोटोकॉल / Stockholm Protocol"
+    ],
+    "answer": 1,
+    "explanation": "मॉन्ट्रियल प्रोटोकॉल ओजोन परत संरक्षण से संबंधित है।",
+    "topic": "Environment"
+  },
+  {
+    "id": "1b28056962c1",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "18. किस अवसादी चट्टान के रूपांतरण से स्लेट शैल का निर्माण होता है?",
+    "options": [
+      "(a) डोलोमाइट / Dolomite",
+      "(b) कांग्लोमेरेटे / Conglomerate",
+      "(c) चूना पत्थर / Limestone",
+      "(d) क्ले / Clay"
+    ],
+    "answer": 3,
+    "explanation": "क्ले (Clay) अवसादी चट्टान के रूपांतरण से स्लेट का निर्माण होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "ea0ac4933615",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "19. किस चक्र में सर्वाधिक ऊर्जा की आवश्यकता होती है?",
+    "options": [
+      "(a) नाइट्रोजन चक्र / Nitrogen Cycle",
+      "(b) हाइड्रोजन चक्र / Hydrogen Cycle",
+      "(c) फास्फोरस चक्र / Phosphorus Cycle",
+      "(d) कार्बन चक्र / Carbon Cycle"
+    ],
+    "answer": 1,
+    "explanation": "हाइड्रोजन चक्र में सर्वाधिक ऊर्जा की आवश्यकता होती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "8b3adc49040a",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "20. भारत का पहला पेपरलेस न्यायपालिका राज्य किसे घोषित किया गया था?",
+    "options": [
+      "(a) गोवा / Goa",
+      "(b) केरलम / Keralam",
+      "(c) सिक्किम / Sikkim",
+      "(d) बिहार / Bihar"
+    ],
+    "answer": 2,
+    "explanation": "सिक्किम को भारत का पहला पेपरलेस न्यायपालिका राज्य घोषित किया गया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "4625bc66870b",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "21. अहरौरा लघु शिलालेख कहां से प्राप्त हुआ है?",
+    "options": [
+      "(a) कुर्नूल / Kurnul",
+      "(b) जयपुर / Jaipur",
+      "(c) मिर्जापुर / Mirzapur",
+      "(d) रायचूर / Raichur"
+    ],
+    "answer": 2,
+    "explanation": "अहरौरा लघु शिलालेख उत्तर प्रदेश के मिर्जापुर से प्राप्त हुआ है।",
+    "topic": "History"
+  },
+  {
+    "id": "60b7838c8008",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "22. राज्य निर्वाचन आयोग किस अनुच्छेद में आता है?",
+    "options": [
+      "(a) 243 T",
+      "(b) 243 I",
+      "(c) 243 D",
+      "(d) 243 K"
+    ],
+    "answer": 3,
+    "explanation": "राज्य निर्वाचन आयोग का उल्लेख अनुच्छेद 243 K में है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "e469c2176c9f",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "23. उत्तर भारत से ICS परीक्षा पास करने वाले प्रथम भारतीय कौन थे?",
+    "options": [
+      "(a) सत्येन्द्रनाथ टैगोर / Satyendranath Tagore",
+      "(b) शादी लाल अग्रवाल / Shadi Lal Aggarwal",
+      "(c) सुभाष चंद्र बोस / Subhash Chandra Bose",
+      "(d) सुरेन्द्रनाथ बनर्जी / Surendranath Banarjee"
+    ],
+    "answer": 1,
+    "explanation": "उत्तर भारत से पहले व्यक्ति जिन्होंने ICS पास की वे शादी लाल अग्रवाल थे।",
+    "topic": "History"
+  },
+  {
+    "id": "af6509ee30c2",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "24. सत्रावसान किसका कार्य है?",
+    "options": [
+      "(a) लोकसभा अध्यक्ष / Lok Sabha Speaker",
+      "(b) राज्यसभा सभापति / Rajya Sabha Chairman",
+      "(c) राष्ट्रपति / President",
+      "(d) इनमें से कोई नहीं / NOT"
+    ],
+    "answer": 2,
+    "explanation": "सत्रावसान (Prorogation) और विघटन राष्ट्रपति द्वारा किए जाते हैं।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "4e62c3b933ff",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "25. निम्न में से कौन अस्थि चेहरे पर पायी जाती है?",
+    "options": [
+      "(a) टेम्पोरल / Temporal",
+      "(b) लेक्राइमल / Lacrimal",
+      "(c) इनकस / Incus",
+      "(d) ऑक्सीपिटल / Occipital"
+    ],
+    "answer": 1,
+    "explanation": "लेक्राइमल अस्थि चेहरे पर पाई जाती है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "a4c69a344094",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "निम्न में से किसमें जनगणना का वर्णन है?",
+    "options": [
+      "ऋग्वेद / Rigveda",
+      "आइन - ए - अकबरी / Ain - E - Akbari",
+      "अर्थशास्त्र / Economics",
+      "सभी में वर्णन है / All"
+    ],
+    "answer": 4,
+    "explanation": "जनगणना का वर्णन अर्थशास्त्र, आइन-ए-अकबरी और ऋग्वेद तीनों में मिलता है।",
+    "topic": "History"
+  },
+  {
+    "id": "0e3cb9d2c2fe",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "उत्तर भारत में खरीफ तो दक्षिण भारत में रबी की फसल कौन है?",
+    "options": [
+      "मूंगफली / Peanuts",
+      "सोयाबीन / Soyabean",
+      "तिल / Sesame",
+      "मक्का / Maize"
+    ],
+    "answer": 3,
+    "explanation": "तिल उत्तर भारत में खरीफ और दक्षिण भारत में रबी की फसल मानी जाती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5fa8bacb1ef1",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "विद्युत शक्ति का मात्रक है -",
+    "options": [
+      "एम्पियर / Ampere",
+      "किलोवाट / Kilowatt",
+      "ओम / Ohm",
+      "वाट / Watt"
+    ],
+    "answer": 2,
+    "explanation": "किलोवाट घंटा विद्युत शक्ति का मात्रक है।",
+    "topic": "Physics"
+  },
+  {
+    "id": "668f617adc7c",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "नेहरू रिपोर्ट कब प्रकाशित हुई थी?",
+    "options": [
+      "1927",
+      "1928",
+      "1944",
+      "1930"
+    ],
+    "answer": 2,
+    "explanation": "मोतीलाल नेहरू द्वारा तैयार नेहरू रिपोर्ट 1928 ईस्वी में आई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "cc3bb63f15a0",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "माउंट कोसिअस्को किस महाद्वीप का सर्वोच्च शिखर है?",
+    "options": [
+      "उत्तर अमेरिका / North America",
+      "दक्षिण अमेरिका / South America",
+      "रोप / Europe",
+      "ऑस्ट्रेलिया / Australia"
+    ],
+    "answer": 4,
+    "explanation": "माउंट कोसिअस्को ऑस्ट्रेलिया महाद्वीप का सर्वोच्च शिखर है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a1dc17a142d2",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "झीरी मेला / किसान मेला किस जगह आयोजित किया जाता है?",
+    "options": [
+      "जम्मू कश्मीर / Jammu Kashmir",
+      "पश्चिम बंगाल / West Bengal",
+      "त्रिपुरा / Tripura",
+      "तमिलनाडु / Tamilnadu"
+    ],
+    "answer": 1,
+    "explanation": "झीरी मेला या किसान मेला जम्मू कश्मीर में आयोजित किया जाता है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "830bbe3dbc22",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "कर्नाटक में प्रसिद्ध बौद्ध मठ है -",
+    "options": [
+      "नामग्याल मठ / Namgyal Monastery",
+      "नामड्रोलिंग मठ / Namdroling Monastery",
+      "कारदांग मठ / Kardang Monastery",
+      "माइड्रोलिंग मठ / Midroling Monastery"
+    ],
+    "answer": 2,
+    "explanation": "नामड्रोलिंग मठ कर्नाटक में स्थित प्रसिद्ध बौद्ध मठ है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "6d6c3b59cff2",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "राष्ट्रपति पर महाभियोग की प्रक्रिया का वर्णन किस आर्टिकल में किया गया है?",
+    "options": [
+      "अनुच्छेद 59 / Article 59",
+      "अनुच्छेद 61 / Article 61",
+      "अनुच्छेद 60 / Article 60",
+      "अनुच्छेद 72 / Article 72"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान के अनुच्छेद 61 में राष्ट्रपति पर महाभियोग की प्रक्रिया का वर्णन है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "23aff7bcd62e",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "हरिके बांध किस नदी पर स्थित है?",
+    "options": [
+      "झेलम / Jhelum",
+      "चिनाब / Chenab",
+      "व्यास / Beas",
+      "रावी / Ravi"
+    ],
+    "answer": 3,
+    "explanation": "हरिके बांध व्यास नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3e1489e6ae6b",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा रोग केवल जुगाली करने वाले पशुओं में होता है?",
+    "options": [
+      "फिन रोट / Fin rot",
+      "गिल राट / Gill rot",
+      "वेलवेट / Velvet",
+      "अफारा रोग / Fafar disease"
+    ],
+    "answer": 4,
+    "explanation": "जुगाली करने वाले पशुओं में अफारा रोग (Tympany) होता है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "dbca4e29cc82",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "वनों की कटाई पर प्रतिबंध लगाने वाला प्रथम देश है?",
+    "options": [
+      "नॉर्वे / Norway",
+      "चीन / China",
+      "अल सल्वाडोर / Al Salvador",
+      "आयरलैंड / Ireland"
+    ],
+    "answer": 1,
+    "explanation": "वनों की कटाई पर प्रतिबंध लगाने वाला पहला देश नॉर्वे है।",
+    "topic": "Environment"
+  },
+  {
+    "id": "d3b046fe9704",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "निम्नलिखित राज्यों में से कौन सा क्षेत्र में सबसे छोटा है?",
+    "options": [
+      "Andhra Pradesh / आंध्र प्रदेश",
+      "Gujarat / गुजरात",
+      "Karnataka / कर्नाटक",
+      "Tamil Nadu / तमिलनाडु"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए विकल्पों में क्षेत्रफल के मामले में तमिलनाडु सबसे छोटा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9d9164cbf2c1",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "शाही शहर किसे कहते हैं?",
+    "options": [
+      "पटियाला / Patiala",
+      "बारडोली / Bardoli",
+      "मल्लपुरम / Mallpuram",
+      "त्रिवेंद्रम / Trivendram"
+    ],
+    "answer": 1,
+    "explanation": "पटियाला को शाही शहर कहा जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "4f5f4514f1b4",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "सर्वप्रथम पंचवर्षीय योजना लागू करने वाला देश है -",
+    "options": [
+      "स्वीडन / Sweden",
+      "यूएसएसआर / USSR",
+      "इंग्लैंड / England",
+      "अमेरिका / America"
+    ],
+    "answer": 2,
+    "explanation": "सबसे पहले पंचवर्षीय योजना यू.एस.एस.आर. (USSR) ने लागू की थी।",
+    "topic": "Economics"
+  },
+  {
+    "id": "25793612457c",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "कौन सा फसल रबी एवं खरीफ दोनों के रूप में उगाया जाता है?",
+    "options": [
+      "अरंडी की बीज / Castor seed",
+      "मसूर / Lentil",
+      "उड़द / Urad",
+      "भिंडी / Okra"
+    ],
+    "answer": 1,
+    "explanation": "अरंडी का बीज (Castor seed) रबी और खरीफ दोनों ऋतुओं में उगाया जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "55f813de64e0",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "जलियाँवाला बाग हत्याकांड के लिए कौन सा जनरल उत्तरदायी था?",
+    "options": [
+      "जनरल विलियम बैंटिक / General William Bentinck",
+      "जनरल माउंटबेटेन / General Mountbatten",
+      "जनरल डायर / General Dyer",
+      "जनरल डलहौजी / General Dalhousie"
+    ],
+    "answer": 3,
+    "explanation": "जलियांवाला बाग हत्याकांड के लिए जनरल डायर उत्तरदायी था।",
+    "topic": "History"
+  },
+  {
+    "id": "9498fd589165",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "G7 की स्थापना किस वर्ष हुई थी?",
+    "options": [
+      "1967",
+      "2009",
+      "1975",
+      "1999"
+    ],
+    "answer": 3,
+    "explanation": "G7 की स्थापना 1975 में हुई थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "cba1db0c675e",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "बड़े गुलाम अली खान साहब का संबंध किस घराना से है?",
+    "options": [
+      "ग्वालियर घराना / Gwalior Gharana",
+      "बनारस घराना / Banaras Gharana",
+      "किराना घराना / Kirana Gharana",
+      "पटियाला घराना / Patiala Gharana"
+    ],
+    "answer": 4,
+    "explanation": "बड़े गुलाम अली खान साहब का संबंध पटियाला घराना से है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "91e2074d2dea",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "किंग लवर किसकी रचना है?",
+    "options": [
+      "मैक्सिम गोर्की / Maxim Gorky",
+      "शेक्सपीयर / Shakespeare",
+      "मैकियावली / Machialvey",
+      "अरस्तु / Aristotle"
+    ],
+    "answer": 2,
+    "explanation": "किंग लवर शेक्सपीयर की रचना है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "8356deb48a4f",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "संसद का वर्णन किस आर्टिकल में किया गया है?",
+    "options": [
+      "अनुच्छेद 18 / Article 18",
+      "अनुच्छेद 79 / Article 79",
+      "अनुच्छेद 100 / Article 100",
+      "अनुच्छेद 129 / Article 129"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान के अनुच्छेद 79 में संसद के गठन का वर्णन है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "249056146521",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "राष्ट्रीय मतदाता दिवस कब मनाया जाता है?",
+    "options": [
+      "25 जनवरी / 25 January",
+      "29 जून / 29 June",
+      "24 जुलाई / 24 July",
+      "12 जनवरी / 12 January"
+    ],
+    "answer": 1,
+    "explanation": "राष्ट्रीय मतदाता दिवस प्रत्येक वर्ष 25 जनवरी को मनाया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "9e598a4609ef",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "किस जीव में तीन हृदय होते हैं?",
+    "options": [
+      "स्क्विड / Squid",
+      "ऑक्टोपस / Octopus",
+      "हगमछली / Fish",
+      "केंचुआ / Earthworm"
+    ],
+    "answer": 2,
+    "explanation": "ऑक्टोपस के तीन हृदय होते हैं।",
+    "topic": "Biology"
+  },
+  {
+    "id": "509a53ef5591",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से 'विक्रमशिला विश्वविद्यालय' के संस्थापक कौन थे?",
+    "options": [
+      "धर्मपाल / Dharmapala",
+      "महिपाला I / Mahipala I",
+      "गोविंदपाल / Govindapala",
+      "रामपाल / Rampala"
+    ],
+    "answer": 1,
+    "explanation": "विक्रमशिला विश्वविद्यालय की स्थापना पाल वंश के शासक धर्मपाल ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "ad1f7a12a28b",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "कौन सा अनुच्छेद उच्च न्यायालय की कुछ रिट जारी करने की शक्ति से संबंधित है?",
+    "options": [
+      "अनुच्छेद 226 / Article 226",
+      "अनुच्छेद 32 / Article 32",
+      "अनुच्छेद 123 / Article 123",
+      "अनुच्छेद 222 / Article 222"
+    ],
+    "answer": 1,
+    "explanation": "उच्च न्यायालय को रिट जारी करने की शक्ति अनुच्छेद 226 के तहत प्राप्त है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e9e70c180746",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "भारत का पहला 3D-प्रिंटेड आर्टिफिशियल रीफ मॉड्यूल किस राज्य में लगाया जाएगा?",
+    "options": [
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "महाराष्ट्र / Maharashtra",
+      "केरलम / Keralam",
+      "तमिलनाडु / Tamil Nadu"
+    ],
+    "answer": 4,
+    "explanation": "भारत का पहला 3D-प्रिंटेड आर्टिफिशियल रीफ मॉड्यूल तमिलनाडु में लगाया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "318857d7be13",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "पुष्कर मेला किस राज्य का लोकप्रिय सांस्कृतिक उत्सव है?",
+    "options": [
+      "Assam",
+      "Bihar",
+      "Rajasthan",
+      "Sikkim"
+    ],
+    "answer": 3,
+    "explanation": "पुष्कर मेला राजस्थान के पुष्कर में आयोजित किया जाता है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "65d2d9bfefd2",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "राजस्व घाटे को कम करने के लिए सरकार द्वारा निम्नलिखित में से कौन से उपाय अपनाए जा सकते हैं?",
+    "options": [
+      "Offering freebies मुफ्त उपहार देना",
+      "Increasing subsidies सब्सिडी बढ़ाना",
+      "Increasing money supply मुद्रा आपूर्ति में वृद्धि",
+      "Tax reforms कर सुधार"
+    ],
+    "answer": 4,
+    "explanation": "राजस्व घाटे को कम करने के लिए कर सुधार एक प्रभावी उपाय है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "b658cde77e67",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "हर साल फरवरी के महीने में, यह ऊंट महोत्सव राजस्थान पर्यटन विकास निगम द्वारा ________ में आयोजित किया जाता है।",
+    "options": [
+      "Barmer बाड़मेर",
+      "Bikaner बीकानेर",
+      "Jaisalmer जैसलमेर",
+      "Jodhpur जोधपुर"
+    ],
+    "answer": 2,
+    "explanation": "ऊंट महोत्सव हर साल बीकानेर में आयोजित किया जाता है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "a8287a3d6dae",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "औसत फंक्शन निम्न में से किस टूल के ड्रॉप-डाउन मेनू में सूचीबद्ध है?",
+    "options": [
+      "Financial function",
+      "Auto Sum function",
+      "Move function",
+      "Insert function"
+    ],
+    "answer": 2,
+    "explanation": "एक्सेल में औसत फंक्शन ऑटो सम फंक्शन के ड्रॉप-डाउन मेनू में मिलता है।",
+    "topic": "Computer"
+  },
+  {
+    "id": "86a68a22c8ff",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भारत में नागरिकता के अधिकार को विनियमित करने की शक्ति किसके पास है?",
+    "options": [
+      "Supreme Court",
+      "President",
+      "Governor",
+      "Parliament"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय संविधान के अनुच्छेद 11 के अनुसार नागरिकता के कानूनों में बदलाव करने की शक्ति संसद के पास है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d4e23a1e1bd3",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भारत ने पहली बार एशियाई खेलों की मेजबानी किस वर्ष की थी?",
+    "options": [
+      "1948",
+      "1951",
+      "1950",
+      "1949"
+    ],
+    "answer": 2,
+    "explanation": "भारत ने 1951 में पहली बार एशियाई खेलों की मेजबानी की थी।",
+    "topic": "Sports"
+  },
+  {
+    "id": "eb99496917c8",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन 'बृहत कथा कोश' के लेखक थे?",
+    "options": [
+      "Dandin डंडिन",
+      "Kshemendra क्षेमेन्द्र",
+      "Harisena हरिसैना",
+      "Bhavabhuti भवभूति"
+    ],
+    "answer": 3,
+    "explanation": "बृहत कथा कोश के लेखक हरिसैना हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "10ac4d1e1ecd",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "लंगवीर नृत्य ________ राज्य का एक लोक नृत्य है।",
+    "options": [
+      "Haryana",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Uttarakhand"
+    ],
+    "answer": 4,
+    "explanation": "लंगवीर नृत्य उत्तराखंड का एक लोक नृत्य है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "a4fee24267cc",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भू-आकृति पृथ्वी का ________ है।",
+    "options": [
+      "shape",
+      "axis",
+      "colour",
+      "orbit"
+    ],
+    "answer": 1,
+    "explanation": "जियोइड पृथ्वी का आकार है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "865fbac92985",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भटियाली लोक संगीत, जो ज्यादातर मछुआरों द्वारा गाया जाता है, निम्नलिखित में से किस राज्य से संबंधित है?",
+    "options": [
+      "West Bengal",
+      "Odisha",
+      "Andhra Pradesh",
+      "Kerala"
+    ],
+    "answer": 1,
+    "explanation": "भटियाली लोक संगीत पश्चिम बंगाल से संबंधित है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "3a9acf192628",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "आर्य समाज के संस्थापक कौन थे?",
+    "options": [
+      "Rabindranath Tagore रवीन्द्रनाथ टैगोर",
+      "Dayanand Saraswati दयानंद सरस्वती",
+      "Keshub Chandra Sen केशव चंद्र सेन",
+      "Swami Vivekananda स्वामी विवेकानंद"
+    ],
+    "answer": 2,
+    "explanation": "आर्य समाज की स्थापना 1875 में दयानंद सरस्वती ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "143aaa64fb69",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "दलेर मेहंदी मुख्य रूप से किस भारतीय भाषा के पॉप गानों के प्रसिद्ध गायक हैं?",
+    "options": [
+      "English",
+      "Bengali",
+      "Hindi",
+      "Punjabi"
+    ],
+    "answer": 4,
+    "explanation": "दलेर मेहंदी पंजाबी पॉप गानों के प्रसिद्ध गायक हैं।",
+    "topic": "Culture"
+  },
+  {
+    "id": "079c2269be28",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भारत के लिए पंचवर्षीय योजनाओं की सूची उनकी अवधि के साथ नीचे दी गई है। निम्नलिखित में से कौन सा सही ढंग से मेल खाता है?",
+    "options": [
+      "Both a and c",
+      "Both b and c",
+      "Only a",
+      "Both a and b"
+    ],
+    "answer": 4,
+    "explanation": "दूसरी और तीसरी पंचवर्षीय योजनाएं सही अवधि में दी गई हैं।",
+    "topic": "Economics"
+  },
+  {
+    "id": "be2633d8f438",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस राज्य/केंद्र शासित प्रदेश में भारत की पहली 100% पूर्ण डिजिटल साक्षर पंचायत है?",
+    "options": [
+      "Delhi",
+      "Puducherry",
+      "Maharashtra",
+      "Kerala"
+    ],
+    "answer": 4,
+    "explanation": "केरल की पुल्लमपारा पंचायत भारत की पहली 100% डिजिटल साक्षर पंचायत है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "56c66df19e37",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "साकेवा ________ के किरात खंबू राय समुदाय द्वारा मनाया जाने वाला एक धार्मिक त्योहार है।",
+    "options": [
+      "Arunachal Pradesh",
+      "Sikkim",
+      "Himachal Pradesh",
+      "Goa"
+    ],
+    "answer": 2,
+    "explanation": "साकेवा सिक्किम का एक धार्मिक त्योहार है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "3ef4f4d48d8d",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "तराइन का प्रथम युद्ध कब हुआ था?",
+    "options": [
+      "1192",
+      "1193",
+      "1191",
+      "1190"
+    ],
+    "answer": 3,
+    "explanation": "तराइन का प्रथम युद्ध 1191 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "b4c7fe342ed8",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "तराइन का द्वितीय युद्ध कब हुआ था?",
+    "options": [
+      "1192",
+      "1193",
+      "1191",
+      "1190"
+    ],
+    "answer": 1,
+    "explanation": "तराइन का द्वितीय युद्ध 1192 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "6bc5eb31ce2b",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "मुगल साम्राज्य की स्थापना कब हुई थी?",
+    "options": [
+      "1528",
+      "1521",
+      "1530",
+      "1526"
+    ],
+    "answer": 4,
+    "explanation": "मुगल साम्राज्य की स्थापना 1526 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "368675945483",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "पानीपत का प्रथम युद्ध कब हुआ था?",
+    "options": [
+      "23 June 1527",
+      "21 April 1526",
+      "5 December 1528",
+      "9 October 1530"
+    ],
+    "answer": 2,
+    "explanation": "पानीपत का प्रथम युद्ध 21 अप्रैल 1526 को हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "6232b84e108c",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "खानवा का युद्ध कब हुआ?",
+    "options": [
+      "1526",
+      "1528",
+      "1529",
+      "1527"
+    ],
+    "answer": 4,
+    "explanation": "खानवा का युद्ध 1527 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "26b3c720c3b4",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "चंदेरी का युद्ध कब हुआ था?",
+    "options": [
+      "1528",
+      "1527",
+      "1526",
+      "1529"
+    ],
+    "answer": 1,
+    "explanation": "चंदेरी का युद्ध 1528 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "4b3cb954be8d",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "चौसा का युद्ध कब हुआ था?",
+    "options": [
+      "1539",
+      "1530",
+      "1535",
+      "1538"
+    ],
+    "answer": 1,
+    "explanation": "चौसा का युद्ध 1539 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "f4072fb778e4",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "कन्नौज का युद्ध शेरशाह सूरी और हुमायूँ के बीच लड़ा गया था:",
+    "options": [
+      "1534",
+      "1536",
+      "1538",
+      "1540"
+    ],
+    "answer": 4,
+    "explanation": "कन्नौज का युद्ध 1540 में लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "a9f503f52671",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "हल्दीघाटी का युद्ध कब हुआ था?",
+    "options": [
+      "15 September 1582",
+      "14 August 1565",
+      "18 June 1576",
+      "25 May 1586"
+    ],
+    "answer": 3,
+    "explanation": "हल्दीघाटी का युद्ध 18 जून 1576 को हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "72d2c89f9d3f",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "प्लासी का युद्ध कब हुआ था?",
+    "options": [
+      "25 December 1763",
+      "21 April 1776",
+      "23 June 1757",
+      "21 November 1725"
+    ],
+    "answer": 3,
+    "explanation": "प्लासी का युद्ध 23 जून 1757 को हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "64406f9b71b9",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "प्लासी का युद्ध किसके बीच लड़ा गया था?",
+    "options": [
+      "Between Prithviraj Chauhan and Ibrahim Lodi",
+      "Between Akbar and Babur",
+      "Between Rana Sanga and Sher Shah Suri",
+      "between Siraj-ud-daulah and the British"
+    ],
+    "answer": 4,
+    "explanation": "प्लासी का युद्ध सिराजुद्दौला और अंग्रेजों के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "9498383c9bab",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "पानीपत की दूसरी लड़ाई कब हुई थी?",
+    "options": [
+      "21 April 1526",
+      "5 November 1556",
+      "21 May 1576",
+      "16 March 1527"
+    ],
+    "answer": 2,
+    "explanation": "पानीपत की दूसरी लड़ाई 5 नवंबर 1556 को हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "ddf130894036",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "पानीपत की तीसरी लड़ाई किसके बीच लड़ी गई थी?",
+    "options": [
+      "Between Ahmad Shah Abdali and the Marathas",
+      "between Rana Sanga and Sher Shah Suri",
+      "between Babur and Ibrahim Lodi",
+      "between Babur and the Afghans"
+    ],
+    "answer": 1,
+    "explanation": "पानीपत की तीसरी लड़ाई अहमद शाह अब्दाली और मराठों के बीच लड़ी गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "6a5d8120d846",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "बक्सर का युद्ध कब हुआ था?",
+    "options": [
+      "22 October 1764",
+      "21 June 1776",
+      "12 May 1781",
+      "26 April 1756"
+    ],
+    "answer": 1,
+    "explanation": "बक्सर का युद्ध 22 अक्टूबर 1764 को हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "23e9d041f1d2",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भारत का प्रथम स्वतंत्रता संग्राम का विद्रोह कब हुआ?",
+    "options": [
+      "1857",
+      "1876",
+      "1865",
+      "1849"
+    ],
+    "answer": 1,
+    "explanation": "भारत का प्रथम स्वतंत्रता संग्राम 1857 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "20977f833b02",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "NISAR एक संयुक्त पृथ्वी अवलोकन उपग्रह मिशन है जिसे किन दो अंतरिक्ष एजेंसियों द्वारा विकसित किया गया है?",
+    "options": [
+      "NASA and ISRO",
+      "ESA and JAXA",
+      "ISRO and CNSA",
+      "ESA and CNSA"
+    ],
+    "answer": 1,
+    "explanation": "NISAR नासा और इसरो का एक संयुक्त मिशन है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "da2b8d0f1d80",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "किस देश ने दुनिया का सबसे ऊंचा पुल, जिसे हुआजियांग ग्रैंड कैन्यन ब्रिज कहा जाता है, पेश किया है?",
+    "options": [
+      "Japan",
+      "South Korea",
+      "China",
+      "Thailand"
+    ],
+    "answer": 3,
+    "explanation": "हुआजियांग ग्रैंड कैन्यन ब्रिज चीन द्वारा बनाया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "3025a587ae6a",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "6वीं एशियाई अंडर-18 (U18) एथलेटिक्स चैंपियनशिप 2025 कहाँ आयोजित की गई?",
+    "options": [
+      "Indonesia",
+      "Saudi Arabia",
+      "India",
+      "Thailand"
+    ],
+    "answer": 2,
+    "explanation": "6वीं एशियाई अंडर-18 एथलेटिक्स चैंपियनशिप 2025 सऊदी अरब में आयोजित की गई थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "2bcf9fab238e",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भूमि क्षरण और मृदा उर्वरता हानि से निपटने के लिए हाल ही में ब्रिक्स देशों द्वारा शुरू की गई पहल का नाम क्या है?",
+    "options": [
+      "BRICS Land Restoration Partnership",
+      "BRICS Green Deal",
+      "BRICS Sustainable Farming Alliance",
+      "BRICS Soil Health Mission"
+    ],
+    "answer": 1,
+    "explanation": "ब्रिक्स देशों ने भूमि क्षरण और मृदा उर्वरता हानि से निपटने के लिए ब्रिक्स लैंड रेस्टोरेशन पार्टनरशिप शुरू की है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "5d25dbdd4164",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "अभ्यास डेजर्ट फ्लैग-10 का मेजबान कौन सा देश है?",
+    "options": [
+      "Japan",
+      "United States",
+      "India",
+      "United Arab Emirates (UAE)"
+    ],
+    "answer": 4,
+    "explanation": "अभ्यास डेजर्ट फ्लैग-10 का मेजबान संयुक्त अरब अमीरात है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "bda5782858ac",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "भारत का काण्ट किसे कहा जाता है?",
+    "options": [
+      "(a) तात्या टोपे / Tatya Tope",
+      "(b) चाणक्य / Chanakya",
+      "(c) धर्मकीर्ति / Dharmakirti",
+      "(d) नागार्जुन / Nagarjuna"
+    ],
+    "answer": 3,
+    "explanation": "धर्मकीर्ति को भारत का काण्ट कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "ed11de46ff65",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "महाभाष्य किसकी रचना है?",
+    "options": [
+      "(a) अश्वघोष / Ashvaghosh",
+      "(b) भास / Bhasa",
+      "(c) पंतजलि / Patanjali",
+      "(d) हाल / Hal"
+    ],
+    "answer": 3,
+    "explanation": "महाभाष्य पंतजलि की रचना है।",
+    "topic": "History"
+  },
+  {
+    "id": "056fbe54f758",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "किस रोग में BCG का टीका लगाया जाता है?",
+    "options": [
+      "(a) टीवी / TB",
+      "(b) पोलियो / Polio",
+      "(c) काली खांसी / Whooping Cough",
+      "(d) टाइफाइड / Typhoid"
+    ],
+    "answer": 1,
+    "explanation": "बीसीजी का टीका टीवी रोग के बचाव के लिए लगाया जाता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "6b4956061054",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "अलमाटी परियोजना किस नदी पर स्थित है?",
+    "options": [
+      "(a) सतलज / Satluj",
+      "(b) चिनाव / Chenab",
+      "(c) कृष्णा / Krishna",
+      "(d) झेलम / Jhelum"
+    ],
+    "answer": 3,
+    "explanation": "अलमाटी परियोजना कृष्णा नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "29cc84500b35",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "विरुपाक्ष मंदिर कहां स्थित है?",
+    "options": [
+      "(a) हम्पी / Hampi",
+      "(b) भुज / Bhuj",
+      "(c) वाराणसी / Varanasi",
+      "(d) गुवाहाटी / Guwahati"
+    ],
+    "answer": 1,
+    "explanation": "विरुपाक्ष मंदिर हम्पी में स्थित है।",
+    "topic": "History"
+  },
+  {
+    "id": "f981dc23eed2",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "निम्न में से कौन विश्व के सात आश्चर्य में शामिल नहीं है?",
+    "options": [
+      "(a) चिचेन इत्ज़ा / Chichen Itza",
+      "(b) क्राइस्ट दी रिडीमर / Christ the Redeemer",
+      "(c) रोमन कोलोसियम / Roman Colosseum",
+      "(d) पिसा की झुकी मीनार / Leaning Tower of Pisa"
+    ],
+    "answer": 4,
+    "explanation": "पिसा की झुकी मीनार विश्व के सात आश्चर्यों में शामिल नहीं है।",
+    "topic": "GK"
+  },
+  {
+    "id": "2007734bbd36",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "रविशंकर कौन सा वाद्ययंत्र बजाते हैं?",
+    "options": [
+      "(a) वायलिन / Violin",
+      "(b) सिमझिनी / Simjhini",
+      "(c) सितार / Sitar",
+      "(d) संतूर / Santoor"
+    ],
+    "answer": 3,
+    "explanation": "रविशंकर सितार वाद्ययंत्र बजाते हैं।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "23177d1baaa0",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "लेजर की खोज किसने की थी?",
+    "options": [
+      "(a) हेनर्रिक हर्ट्ज / Henrich Hertz",
+      "(b) जे जे टॉमसन / JJ Tomson",
+      "(c) थियोडोर मैमैन / Theoder Mamain",
+      "(d) विलहम रोटेजान / Wilham Rotejan"
+    ],
+    "answer": 3,
+    "explanation": "लेजर की खोज थियोडोर मैमैन ने की थी।",
+    "topic": "Science"
+  },
+  {
+    "id": "f748066127a8",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "भारतनाट्यम से संबंधित नहीं है?",
+    "options": [
+      "(a) सोनल मानसिंह / Sonal Mansingh",
+      "(b) वैजयंती माला / Vaijyanti Mala",
+      "(c) स्वप्न सुंदरी / Swapan Sundari",
+      "(d) यामिनी कृष्णमूर्ति / Yamini Krishnamurty"
+    ],
+    "answer": 3,
+    "explanation": "स्वप्न सुंदरी कुचिपुड़ी नृत्य से संबंधित हैं।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "4587a9dea6c2",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "परमभट्टारक किस शासक की उपाधि थी?",
+    "options": [
+      "(a) इन्द्र III / Indra III",
+      "(b) दांतिदुर्ग / Dantidurga",
+      "(c) ध्रुव / Dhruva",
+      "(d) कृष्ण III / Krishna III"
+    ],
+    "answer": 2,
+    "explanation": "परमभट्टारक की उपाधि दांतिदुर्ग की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "971e78c42eb4",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "धनुर्वेद किस वेद का उपवेद है?",
+    "options": [
+      "(a) सामवेद / Samveda",
+      "(b) यजुर्वेद / Yajurveda",
+      "(c) ऋग्वेद / Rigveda",
+      "(d) अथर्ववेद / Atharvaveda"
+    ],
+    "answer": 2,
+    "explanation": "धनुर्वेद यजुर्वेद का उपवेद है।",
+    "topic": "History"
+  },
+  {
+    "id": "aff293112173",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "प्रिसिपिया किसकी रचना है?",
+    "options": [
+      "(a) न्यूटन / Newton",
+      "(b) एच जी वेल्स / HG Wells",
+      "(c) जॉन मिल्टन / John Milton",
+      "(d) अलेक्जेंडर ड्रग्स / Alexander Drugs"
+    ],
+    "answer": 1,
+    "explanation": "प्रिसिपिया न्यूटन की प्रसिद्ध रचना है।",
+    "topic": "History"
+  },
+  {
+    "id": "2db36ff3425d",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "म्यामार् किस भारतीय राज्य से सीमा साझा नहीं करता है?",
+    "options": [
+      "(a) मणिपुर / Manipur",
+      "(b) सिक्किम / Sikkim",
+      "(c) नागालैंड / Nagaland",
+      "(d) अरुणाचल प्रदेश / Arunachal Pradesh"
+    ],
+    "answer": 2,
+    "explanation": "सिक्किम म्यांमार के साथ सीमा साझा नहीं करता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e0f5f6c18f04",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "कौन सा अध्ययन कवकविज्ञान से संबंधित है?",
+    "options": [
+      "(a) एग्रोस्टोलॉजी / Agrostology",
+      "(b) टोपोलॉजी / Topology",
+      "(c) पोटोमोलॉजी / Pomology",
+      "(d) माइकोलॉजी / Mycology"
+    ],
+    "answer": 4,
+    "explanation": "माइकोलॉजी कवकविज्ञान के अध्ययन से संबंधित है।",
+    "topic": "Science"
+  },
+  {
+    "id": "7e8405bdf060",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "शाकाहारी महोत्सव कहां मनाया जाता है?",
+    "options": [
+      "(a) थाईलैंड / Thailand",
+      "(b) स्वीडन / Sweden",
+      "(c) स्पेन / Spain",
+      "(d) लंडन / London"
+    ],
+    "answer": 1,
+    "explanation": "शाकाहारी महोत्सव थाईलैंड में मनाया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "10cda79a92af",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "वित्त आयोग किस अनुच्छेद में आता है?",
+    "options": [
+      "(a) अनुच्छेद 338 / Article 338",
+      "(b) अनुच्छेद 344 / Article 344",
+      "(c) अनुच्छेद 280 / Article 280",
+      "(d) अनुच्छेद 338A / Article 338A"
+    ],
+    "answer": 3,
+    "explanation": "वित्त आयोग अनुच्छेद 280 के अंतर्गत आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "87230729beba",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "ट्रायोड वाल्व का आविष्कार किसने किया था?",
+    "options": [
+      "(a) ली डी फॉरेस्ट / Lydie Forest",
+      "(b) प्रो. फर्मी / Prof. Fermi",
+      "(c) जान ए फ्लेमिंग / John A. Fleming",
+      "(d) जान बार्डिन / John Bardeen"
+    ],
+    "answer": 1,
+    "explanation": "ट्रायोड वाल्व का आविष्कार ली डी फॉरेस्ट ने किया था।",
+    "topic": "Science"
+  },
+  {
+    "id": "31db2101d811",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "प्रच्छन्न बेरोजगारी किस क्षेत्र में पायी जाती है?",
+    "options": [
+      "(a) उद्योग क्षेत्र / Industry Sector",
+      "(b) कृषि क्षेत्र / Agriculture Sector",
+      "(c) सेवा क्षेत्र / Service Sector",
+      "(d) ये सभी क्षेत्र / All These Sector"
+    ],
+    "answer": 2,
+    "explanation": "प्रच्छन्न बेरोजगारी मुख्य रूप से कृषि क्षेत्र में पाई जाती है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "5f84f8e7a4b9",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "निम्न में से कौन दिगंबर से संबंधित नहीं है?",
+    "options": [
+      "(a) बीसपंथी / Bispanthi",
+      "(b) तेरहपंथी / Terapanthi",
+      "(c) बाईसपंथी / Baispanthi",
+      "(d) तोपापंथी / Topapanthi"
+    ],
+    "answer": 3,
+    "explanation": "बाईसपंथी दिगंबर से संबंधित नहीं है।",
+    "topic": "History"
+  },
+  {
+    "id": "958811755a03",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "दीफू दर्रा कहां स्थित है?",
+    "options": [
+      "(a) अरुणाचल - भूटान / Arunachal - Bhutan",
+      "(b) चीन - अरुणाचल / China - Arunachal",
+      "(c) म्यांमार - अरुणाचल / Myanmar - Arunachal",
+      "(d) नेपाल - तिब्बत - भारत / Nepal - Tibet - India"
+    ],
+    "answer": 3,
+    "explanation": "दीफू दर्रा म्यांमार और अरुणाचल प्रदेश के बीच स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "1aefb309ded4",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "प्रथम जैन सभा की अध्यक्षता किसने की थी?",
+    "options": [
+      "(a) स्थूलभद्र / Sthulbhadra",
+      "(b) देवर्धिगणा / Devardhigana",
+      "(c) इंद्रभूति गौतम / Indrabhuti Gautama",
+      "(d) सुधर्मन / Sudharman"
+    ],
+    "answer": 1,
+    "explanation": "प्रथम जैन सभा की अध्यक्षता स्थूलभद्र ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "01621bcd7d13",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "द्रविड़ शैली मंदिर से संबंधित नहीं है?",
+    "options": [
+      "(a) गोपुरम / Gopuram",
+      "(b) विमान / Viman",
+      "(c) पंचायतन शैली / Panchayatana Style",
+      "(d) आमलक / Amalaka"
+    ],
+    "answer": 4,
+    "explanation": "आमलक नागर शैली की विशेषता है, द्रविड़ शैली की नहीं।",
+    "topic": "History"
+  },
+  {
+    "id": "dfa8a3151a0e",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "रविर्कीति, जो एक जैन थे और जिन्होंने ऐहोल प्रशस्ति की रचना की थी, को किसका संरक्षण प्राप्त था?",
+    "options": [
+      "(a) पुलकेशिन प्रथम / Pulakeshin I",
+      "(b) हर्ष / Harsha",
+      "(c) पुलकेशिन द्वितीय / Pulakeshin II",
+      "(d) खारवेल / Kharavela"
+    ],
+    "answer": 3,
+    "explanation": "रविर्कीति को पुलकेशिन द्वितीय का संरक्षण प्राप्त था।",
+    "topic": "History"
+  },
+  {
+    "id": "318ada6b3deb",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "वेंगी के चालुक्य वंश का संस्थापक कौन था?",
+    "options": [
+      "(a) भानुवर्द्धन / Bhanuvardhana",
+      "(b) विष्णुवर्द्धन / Vishnuvardhana",
+      "(c) विजयादित्य प्रथम / Vijayaditya I",
+      "(d) पुलकेशिन चतुर्थ / Pulakeshin IV"
+    ],
+    "answer": 2,
+    "explanation": "वेंगी के चालुक्य वंश के संस्थापक विष्णुवर्द्धन थे।",
+    "topic": "History"
+  },
+  {
+    "id": "c2a822203bcf",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "दिद्दा नाम की रानी ने भारत के किस भाग पर 980 - 1003 ई. तक शासन किया?",
+    "options": [
+      "(a) अवध / Awadh",
+      "(b) कश्मीर / Kashmir",
+      "(c) सिंध / Sindh",
+      "(d) बंगाल / Bengal"
+    ],
+    "answer": 2,
+    "explanation": "रानी दिद्दा ने कश्मीर पर शासन किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "c17bbe259ff1",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "जॉनबील मेला कहाँ आयोजित होता है?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "कर्नाटक / Karnataka",
+      "गुजरात / Gujarat",
+      "असम / Assam"
+    ],
+    "answer": 4,
+    "explanation": "जॉनबील मेला असम में आयोजित होता है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "241fb8255d0d",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "फ्यूरी किस लेखक की रचना है?",
+    "options": [
+      "सलमान रश्दी / Salman Rushdie",
+      "वी एस नायपाल / VS Naipaul",
+      "आर्थर हैली / Arther Hally",
+      "तस्लीमा नसरीन / Taslima Nasreen"
+    ],
+    "answer": 1,
+    "explanation": "फ्यूरी उपन्यास सलमान रश्दी की रचना है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "51c59dbe011f",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "विश्व मलेरिया दिवस कब मनाया जाता है?",
+    "options": [
+      "14 जून / 14 June",
+      "25 अप्रैल / 25 April",
+      "24 मार्च / 24 March",
+      "4 फरवरी / 4 February"
+    ],
+    "answer": 2,
+    "explanation": "विश्व मलेरिया दिवस 25 अप्रैल को मनाया जाता है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "fe9f5d818631",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "कंधमाल हल्दी का GI टैग किस राज्य को प्राप्त है?",
+    "options": [
+      "कर्नाटक / Karnataka",
+      "मेघालय / Meghalaya",
+      "ओडिशा / Odisha",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 3,
+    "explanation": "कंधमाल हल्दी का जीआई टैग ओडिशा राज्य के पास है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "d23f4c98b82d",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "भारत की 2011 की जनगणना के अनुसार हिन्दू वृद्धि दर (जनसंख्या) है?",
+    "options": [
+      "16.8 %",
+      "17.5 %",
+      "79.8 %",
+      "17.7 %"
+    ],
+    "answer": 1,
+    "explanation": "भारत की 2011 की जनगणना के अनुसार हिन्दू वृद्धि दर 16.8 प्रतिशत है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "5e3508a06cce",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "मुजफ्फरपुर में किंग्सफोर्ड की हत्या का प्रयास कब किया गया था?",
+    "options": [
+      "1908",
+      "1909",
+      "1907",
+      "1911"
+    ],
+    "answer": 1,
+    "explanation": "मुजफ्फरपुर में किंग्सफोर्ड की हत्या का प्रयास 1908 ईस्वी में प्रफुल्ल चाकी और खुददीराम बोस द्वारा किया गया था।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "8cce449837e3",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "पर्यावरण (संरक्षण) अधिनियम किस वर्ष आया था?",
+    "options": [
+      "1974",
+      "1981",
+      "1986",
+      "1927"
+    ],
+    "answer": 3,
+    "explanation": "पर्यावरण संरक्षण अधिनियम 1986 में आया था।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "fc27e8e75721",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "द्रव की श्यानता ज्ञात करने में प्रयुक्त यंत्र है?",
+    "options": [
+      "Wavemeter",
+      "Wind vane",
+      "Viscometer",
+      "Yameter"
+    ],
+    "answer": 3,
+    "explanation": "द्रव की श्यानता मापने के लिए विस्कोमीटर का उपयोग किया जाता है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "5030b5a76dcf",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "प्राचीन संसार का नए संसार को उपहार किस फसल को कहते हैं?",
+    "options": [
+      "मक्का / Maize",
+      "गेहूं / Wheat",
+      "जौ-धान / Barley-Rice",
+      "ज्वार-बाजरा / Jowar-Millet"
+    ],
+    "answer": 2,
+    "explanation": "प्राचीन संसार का नए संसार को उपहार गेहूं को कहा जाता है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "a894bc2230c6",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "किस अनुच्छेद के अनुसार राज्यसभा में धन विधेयक पेश नहीं किया जा सकता?",
+    "options": [
+      "आर्टिकल 85 / Article 85",
+      "आर्टिकल 109 / Article 109",
+      "आर्टिकल 87 / Article 87",
+      "आर्टिकल 98 / Article 98"
+    ],
+    "answer": 2,
+    "explanation": "आर्टिकल 109 के अनुसार राज्यसभा में धन विधेयक पेश नहीं किया जा सकता।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "9e7747474b76",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "प्रथम आंग्ल-मैसूर युद्ध कब लड़ा गया था?",
+    "options": [
+      "1767-69",
+      "1775-82",
+      "1845-46",
+      "इनमें से कोई नहीं / NOT"
+    ],
+    "answer": 1,
+    "explanation": "प्रथम आंग्ल-मैसूर युद्ध 1767 से 1769 के बीच लड़ा गया था।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "4935891b22a0",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "दोनों सदनों की संयुक्त बैठक का प्रावधान किस आर्टिकल में किया गया है?",
+    "options": [
+      "अनुच्छेद 137 / Article 137",
+      "अनुच्छेद 123 / Article 123",
+      "अनुच्छेद 280 / Article 280",
+      "अनुच्छेद 108 / Article 108"
+    ],
+    "answer": 4,
+    "explanation": "दोनों सदनों की संयुक्त बैठक का प्रावधान अनुच्छेद 108 में है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "f32fe37c11c0",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "स्टैचू ऑफ़ सोशल जस्टिस कहाँ स्थित है?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "अयोध्या / Ayodhya",
+      "तेलंगाना / Telangana"
+    ],
+    "answer": 2,
+    "explanation": "स्टैचू ऑफ़ सोशल जस्टिस आंध्र प्रदेश में स्थित है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "be49ff1036b2",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "लैंथेनाइड तत्व पाए जाते हैं?",
+    "options": [
+      "58-71",
+      "90-103",
+      "शून्य वर्ग में / in zero group",
+      "तीसरी आवर्त में / in 3rd period"
+    ],
+    "answer": 1,
+    "explanation": "लैंथेनाइड तत्व 58 से 71 परमाणु क्रमांक वाले होते हैं।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "00376c48c0fa",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "मिर्च किस कुल का पौधा है?",
+    "options": [
+      "सोलेनेसी / Solanaceae",
+      "कुकुर बिटेसी / Cucur Bitesi",
+      "रोजेसी / Rosaceae",
+      "मिटेरेसी / Miteraceae"
+    ],
+    "answer": 1,
+    "explanation": "मिर्च सोलेनेसी कुल का पौधा है जिसमें टमाटर, आलू और बैंगन भी आते हैं।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "b10b974e2aba",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "रम्पा विद्रोह किस वर्ष हुआ था?",
+    "options": [
+      "1914-15",
+      "1818",
+      "1768",
+      "1879"
+    ],
+    "answer": 4,
+    "explanation": "रम्पा विद्रोह 1879 में अल्लूरी सीताराम राजू के नेतृत्व में आंध्र प्रदेश में हुआ था।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "ec10507e12f3",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "कौन सा राज्य भूटान, चीन और म्यांमार की सीमा से जुड़ा है?",
+    "options": [
+      "सिक्किम / Sikkim",
+      "अरुणाचल प्रदेश / Arunachal Pradesh",
+      "त्रिपुरा / Tripura",
+      "कोई नहीं / NOT"
+    ],
+    "answer": 2,
+    "explanation": "अरुणाचल प्रदेश भूटान, चीन और म्यांमार की सीमाओं से जुड़ा हुआ है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "3df15b601569",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "निम्नलिखित भारतीय राज्यों में से कहाँ न्यूनतम कुल वन क्षेत्र है?",
+    "options": [
+      "सिक्किम / Sikkim",
+      "गोत्वा / Goa",
+      "हरियाणा / Haryana",
+      "केरल / Kerala"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए राज्यों में हरियाणा में न्यूनतम कुल वन क्षेत्र है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "3945fa159415",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "थीन बांध किस नदी पर स्थित है?",
+    "options": [
+      "कृष्णा नदी / Krishna River",
+      "पेरियार नदी / Periyar River",
+      "रावी नदी / Ravi River",
+      "चंबल नदी / Chambal River"
+    ],
+    "answer": 3,
+    "explanation": "थीन बांध रावी नदी पर स्थित है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "4ddbbaddb373",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "अपकेन्द्रीय बल का उदाहरण नहीं है?",
+    "options": [
+      "दूध से मक्खन निकालना / Extracting butter from milk",
+      "वाशिंग मशीन / Washing machine",
+      "चक्रीय झूला / Cycling swing",
+      "सड़क और वाहन के बीच लगने वाला घर्षण बल / Frictional force between road and vehicle"
+    ],
+    "answer": 4,
+    "explanation": "सड़क और वाहन के बीच लगने वाला घर्षण बल अभिकेंद्रीय (या घर्षण) बल का उदाहरण है, अपकेंद्रीय का नहीं।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "9a2a55d6ee19",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "वर्ल्ड वाइड वेब किस वर्ष स्थापित हुआ?",
+    "options": [
+      "2004",
+      "2001",
+      "1998",
+      "1989"
+    ],
+    "answer": 4,
+    "explanation": "वर्ल्ड वाइड वेब की स्थापना टिम बर्नर्स-ली द्वारा 1989 में की गई थी।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "0c3bd5ce02c7",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सी ब्रिज असम में स्थित है?",
+    "options": [
+      "बोगीबील ब्रिज / Bogibeel Bridge",
+      "दिबांग ब्रिज / Dibang Bridge",
+      "वेम्बनाड ब्रिज / Vembanad Bridge",
+      "विक्रमशिला ब्रिज / Vikramshila Bridge"
+    ],
+    "answer": 1,
+    "explanation": "बोगीबील ब्रिज असम में स्थित है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "1d47372ec80a",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "एसेज ऑन गीता किसकी रचना है?",
+    "options": [
+      "अरविन्द घोष / Arvind Ghosh",
+      "अबुल कलाम आजाद / Abul Kalam Azad",
+      "सुरेन्द्रनाथ बनर्जी / Surendranath Banarjee",
+      "राधाकृष्णन / Radhakrishnan"
+    ],
+    "answer": 1,
+    "explanation": "एसेज ऑन गीता अरविंद घोष की प्रसिद्ध रचना है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "635e661fa087",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "मिस्ट्रल किस देश की स्थानीय पवन का नाम है?",
+    "options": [
+      "स्पेन / Spain",
+      "अर्जेंटीना / Arjentina",
+      "लीबिया / Libya",
+      "ऑस्ट्रेलिया / Australia"
+    ],
+    "answer": 1,
+    "explanation": "मिस्ट्रल स्पेन (या दक्षिणी यूरोप) से संबंधित स्थानीय पवन है।",
+    "topic": "GK GS"
+  },
+  {
+    "id": "56a3575588d1",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "अंतर्राष्ट्रीय ओलम्पिक समिति की पहली महिला अध्यक्ष किसे नियुक्त किया गया है?",
+    "options": [
+      "किर्स्टी कोवेंट्री / Kirsty Coventry",
+      "मिशेल बाचेलेट / Michelle Bachelet",
+      "पेट्रीसिया एस्पिनोसा / Patricia Espinosa",
+      "अला मुराबित / Alaa Murabit"
+    ],
+    "answer": 1,
+    "explanation": "अंतरराष्ट्रीय ओलंपिक समिति की पहली महिला अध्यक्ष किर्स्टी कोवेंट्री को नियुक्त किया गया है।",
+    "topic": "GK GS"
   }
 ]

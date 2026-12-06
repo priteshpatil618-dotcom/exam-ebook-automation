@@ -241,5 +241,101 @@
       "explanation": "खाद्य श्रृंखला में तृतीयक उपभोक्ता चौथे पोषी स्तर का निर्माण करते हैं।",
       "topic": "Environment"
     }
+  },
+  {
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "item": {
+      "question": "2. तेलंगाना में मनाया जाने वाला उत्सव है?",
+      "options": [
+        "(a) नागोबा जात्रा / Nagoba Jatra",
+        "(b) होला मोहल्ला / Hola Mohalla",
+        "(c) नीरमहल / Nirmahal",
+        "(d) चिथिराई / Chithirai"
+      ],
+      "answer": 0,
+      "explanation": "नागोबा जात्रा उत्सव तेलंगाना में मनाया जाता है।",
+      "topic": "Festivals"
+    }
+  },
+  {
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "item": {
+      "question": "5. प्रकाश के अपवर्तन के कारण होने वाली घटना है?",
+      "options": [
+        "(a) तारा का टिमटिमाना / The twinkling of a star",
+        "(b) हीरे का चमकना / The sparkle of a diamond",
+        "(c) कांच में आई दरार का चमकना / The glint of a crack in glass",
+        "(d) रेगिस्तान में मरीचिका / A mirage in the desert"
+      ],
+      "answer": 0,
+      "explanation": "तारे का टिमटिमाना प्रकाश के अपवर्तन के कारण होता है।",
+      "topic": "Physics"
+    }
+  },
+  {
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "item": {
+      "question": "6. किस अनुच्छेद में राजभाषा का जिक्र है?",
+      "options": [
+        "(a) 343 - 351",
+        "(b) 239 - 242",
+        "(c) 245 - 263",
+        "(d) 308 - 323"
+      ],
+      "answer": 0,
+      "explanation": "अनुच्छेद 343 से 351 में राजभाषा का जिक्र है।",
+      "topic": "Indian Polity"
+    }
+  },
+  {
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "item": {
+      "question": "7. ओरांव जनजाति किस राज्य में पायी जाती है?",
+      "options": [
+        "(a) झारखंड / Jharkhand",
+        "(b) तमिलनाडु / Tamilnadu",
+        "(c) मिजोरम / Mizoram",
+        "(d) मणिपुर / Manipur"
+      ],
+      "answer": 0,
+      "explanation": "ओरांव जनजाति झारखंड राज्य में पायी जाती है।",
+      "topic": "Geography"
+    }
+  },
+  {
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "item": {
+      "question": "8. राष्ट्रपति का पद खाली होने पर, उपराष्ट्रपति, राष्ट्रपति के रूप में कार्य करेगा?",
+      "options": [
+        "(a) अनुच्छेद 65 / Article 65",
+        "(b) अनुच्छेद 88 / Article 88",
+        "(c) अनुच्छेद 79 / Article 79",
+        "(d) अनुच्छेद 31 / Article 31"
+      ],
+      "answer": 0,
+      "explanation": "अनुच्छेद 65 के अनुसार राष्ट्रपति का पद खाली होने पर उपराष्ट्रपति कार्य करेगा।",
+      "topic": "Indian Polity"
+    }
+  },
+  {
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "item": {
+      "question": "11. थॉमस कप 2026 का खिताब किसने जीता है?",
+      "options": [
+        "(a) चीन / China",
+        "(b) इंडोनेशिया / Indonesia",
+        "(c) दक्षिण कोरिया / South Korea",
+        "(d) फ्रांस / France"
+      ],
+      "answer": 0,
+      "explanation": "थॉमस कप का खिताब चीन ने जीता है।",
+      "topic": "Current Affairs"
+    }
   }
 ]
