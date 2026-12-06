@@ -1134,5 +1134,559 @@
       "video_answer": 1,
       "note": "Section 143 deals with unlawful assembly punishment."
     }
+  },
+  {
+    "id": "21e604fba5c6",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "मनुष्य में पुनः स्थापित होने वाले दांतों की संख्या कितनी होती है?",
+    "options": [
+      "12",
+      "20",
+      "32",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "मनुष्य में पुनः स्थापित होने वाले दांतों की संख्या 12 होती है।",
+    "topic": "Science",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "e3d5eb75c058",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "बिग बैंग सिद्धांत ________ का वर्णन करती है।",
+    "options": [
+      "ब्रह्मांड की उत्पत्ति",
+      "सितारों की उत्पत्ति",
+      "आकाशगंगाओं की उत्पत्ति",
+      "सौरमंडल की उत्पत्ति"
+    ],
+    "answer": 4,
+    "explanation": "बिग बैंग सिद्धांत सौरमंडल की उत्पत्ति का वर्णन करती है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "9f850333b42c",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "'आत्म निर्भरता' किसका मुख्य उद्देश्य था?",
+    "options": [
+      "चौथी योजना",
+      "सातवीं योजना",
+      "तीसरी योजना",
+      "छठी योजना"
+    ],
+    "answer": 4,
+    "explanation": "आत्म निर्भरता छठी पंचवर्षीय योजना का मुख्य उद्देश्य था।",
+    "topic": "Economics",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "750b146c4280",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "चांदी का आपेक्षिक घनत्व कितना होता है?",
+    "options": [
+      "9.5",
+      "7.2",
+      "10.4",
+      "10.8"
+    ],
+    "answer": 4,
+    "explanation": "चांदी का आपेक्षिक घनत्व 10.8 होता है।",
+    "topic": "Science",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "e7c3a4f5bc28",
+    "video": "Cxg6S8bXEr4",
+    "book": "gkgs",
+    "q": "गंगा का मैदान किन दो नदियों के बीच फैला हुआ है?",
+    "options": [
+      "गंगा और तीस्ता",
+      "घग्घर और भागीरथी",
+      "यमुना और तीस्ता",
+      "घग्घर और तीस्ता"
+    ],
+    "answer": 4,
+    "explanation": "गंगा का मैदान घग्घर और तीस्ता नदियों के बीच फैला हुआ है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "524352f34750",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "भारतीय समाज पार्टी की स्थापना किसने की थी?",
+    "options": [
+      "महात्मा गांधी / Mahatma Gandhi",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "लाला हरदयाल / Lala Hardayal",
+      "सुभाष चंद्र बोस / Subhash Chandra Bose"
+    ],
+    "answer": 3,
+    "explanation": "लाला हरदयाल जी ने भारतीय समाज पार्टी और गदर पार्टी की स्थापना की थी।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Bharatiya Samaj Party founders are incorrect in options."
+    }
+  },
+  {
+    "id": "0400ed648ad4",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "उच्च न्यायालय की स्थापना और गठन किस अनुच्छेद में है?",
+    "options": [
+      "127",
+      "153",
+      "131",
+      "124"
+    ],
+    "answer": 4,
+    "explanation": "सर्वोच्च न्यायालय की स्थापना और गठन अनुच्छेद 124 में वर्णित है।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Article for High Court setup is 214, not listed."
+    }
+  },
+  {
+    "id": "91a2b10ffe7a",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "क्लोरोफॉर्म की खोज किसने की थी?",
+    "options": [
+      "जेम्स हैरिसन / James Harrison",
+      "फिनले / Finlay",
+      "हाफमैन / Hoffman",
+      "पाल मुलर / Paul Muller"
+    ],
+    "answer": 1,
+    "explanation": "क्लोरोफॉर्म की खोज जेम्स हैरिसन ने की थी।",
+    "topic": "Science",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Chloroform discovered by Guthrie, Liebig and Soubeiran."
+    }
+  },
+  {
+    "id": "4e3c20d1fec7",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "भारत के सबसे भारी कम्युनिकेशन सैटेलाइट का क्या नाम है जिसे श्रीहरिकोटा से लॉन्च किया जाएगा?",
+    "options": [
+      "CMS-03",
+      "TMS-05",
+      "IND-11",
+      "DNT-10"
+    ],
+    "answer": 1,
+    "explanation": "भारत की सबसे भारी कम्युनिकेशन सैटेलाइट का नाम CMS-03 है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Hypothetical or outdated satellite name options."
+    }
+  },
+  {
+    "id": "c410d8cb7231",
+    "video": "bHwCWwI6VaQ",
+    "book": "gkgs",
+    "q": "बालम खीरा किस राज्य से संबंधित है जिसे हाल ही में जीआई टैग दिया गया?",
+    "options": [
+      "ओडिशा / Odisha",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "तेलंगाना / Telangana",
+      "राजस्थान / Rajasthan"
+    ],
+    "answer": 2,
+    "explanation": "बालम खीरा मध्य प्रदेश के रतलाम जिले से संबंधित है जिसे जीआई टैग मिला है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "b9435c6d34d6",
+    "video": "N4531W76EbQ",
+    "book": "gkgs",
+    "q": "आरबीआई गवर्नर का कार्यकाल कितना होता है?\nWhat is the term of office of an RBI governor?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
+    "answer": 3,
+    "explanation": "आरबीआई गवर्नर का कार्यकाल 3 वर्ष का होता है।",
+    "topic": "Economics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Standard term is not fixed to these choices."
+    }
+  },
+  {
+    "id": "8b3adc49040a",
+    "video": "2vkEw9o0Ffw",
+    "book": "gkgs",
+    "q": "भारत का पहला पेपरलेस न्यायपालिका राज्य किसे घोषित किया गया था?",
+    "options": [
+      "गोवा / Goa",
+      "केरलम / Keralam",
+      "सिक्किम / Sikkim",
+      "बिहार / Bihar"
+    ],
+    "answer": 2,
+    "explanation": "सिक्किम को भारत का पहला पेपरलेस न्यायपालिका राज्य घोषित किया गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "0e3cb9d2c2fe",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "उत्तर भारत में खरीफ तो दक्षिण भारत में रबी की फसल कौन है?",
+    "options": [
+      "मूंगफली / Peanuts",
+      "सोयाबीन / Soyabean",
+      "तिल / Sesame",
+      "मक्का / Maize"
+    ],
+    "answer": 3,
+    "explanation": "तिल उत्तर भारत में खरीफ और दक्षिण भारत में रबी की फसल मानी जाती है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "5fa8bacb1ef1",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "विद्युत शक्ति का मात्रक है -",
+    "options": [
+      "एम्पियर / Ampere",
+      "किलोवाट / Kilowatt",
+      "ओम / Ohm",
+      "वाट / Watt"
+    ],
+    "answer": 2,
+    "explanation": "किलोवाट घंटा विद्युत शक्ति का मात्रक है।",
+    "topic": "Physics",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "91e2074d2dea",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "किंग लवर किसकी रचना है?",
+    "options": [
+      "मैक्सिम गोर्की / Maxim Gorky",
+      "शेक्सपीयर / Shakespeare",
+      "मैकियावली / Machialvey",
+      "अरस्तु / Aristotle"
+    ],
+    "answer": 2,
+    "explanation": "किंग लवर शेक्सपीयर की रचना है।",
+    "topic": "Static GK",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "King Lover is not written by any of these."
+    }
+  },
+  {
+    "id": "e9e70c180746",
+    "video": "kx7yckB3Ugg",
+    "book": "gkgs",
+    "q": "भारत का पहला 3D-प्रिंटेड आर्टिफिशियल रीफ मॉड्यूल किस राज्य में लगाया जाएगा?",
+    "options": [
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "महाराष्ट्र / Maharashtra",
+      "केरलम / Keralam",
+      "तमिलनाडु / Tamil Nadu"
+    ],
+    "answer": 4,
+    "explanation": "भारत का पहला 3D-प्रिंटेड आर्टिफिशियल रीफ मॉड्यूल तमिलनाडु में लगाया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "079c2269be28",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भारत के लिए पंचवर्षीय योजनाओं की सूची उनकी अवधि के साथ नीचे दी गई है। निम्नलिखित में से कौन सा सही ढंग से मेल खाता है?",
+    "options": [
+      "Both a and c",
+      "Both b and c",
+      "Only a",
+      "Both a and b"
+    ],
+    "answer": 4,
+    "explanation": "दूसरी और तीसरी पंचवर्षीय योजनाएं सही अवधि में दी गई हैं।",
+    "topic": "Economics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Question text missing list items a, b, and c"
+    }
+  },
+  {
+    "id": "20977f833b02",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "NISAR एक संयुक्त पृथ्वी अवलोकन उपग्रह मिशन है जिसे किन दो अंतरिक्ष एजेंसियों द्वारा विकसित किया गया है?",
+    "options": [
+      "NASA and ISRO",
+      "ESA and JAXA",
+      "ISRO and CNSA",
+      "ESA and CNSA"
+    ],
+    "answer": 1,
+    "explanation": "NISAR नासा और इसरो का एक संयुक्त मिशन है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "da2b8d0f1d80",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "किस देश ने दुनिया का सबसे ऊंचा पुल, जिसे हुआजियांग ग्रैंड कैन्यन ब्रिज कहा जाता है, पेश किया है?",
+    "options": [
+      "Japan",
+      "South Korea",
+      "China",
+      "Thailand"
+    ],
+    "answer": 3,
+    "explanation": "हुआजियांग ग्रैंड कैन्यन ब्रिज चीन द्वारा बनाया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "3025a587ae6a",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "6वीं एशियाई अंडर-18 (U18) एथलेटिक्स चैंपियनशिप 2025 कहाँ आयोजित की गई?",
+    "options": [
+      "Indonesia",
+      "Saudi Arabia",
+      "India",
+      "Thailand"
+    ],
+    "answer": 2,
+    "explanation": "6वीं एशियाई अंडर-18 एथलेटिक्स चैंपियनशिप 2025 सऊदी अरब में आयोजित की गई थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "2bcf9fab238e",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "भूमि क्षरण और मृदा उर्वरता हानि से निपटने के लिए हाल ही में ब्रिक्स देशों द्वारा शुरू की गई पहल का नाम क्या है?",
+    "options": [
+      "BRICS Land Restoration Partnership",
+      "BRICS Green Deal",
+      "BRICS Sustainable Farming Alliance",
+      "BRICS Soil Health Mission"
+    ],
+    "answer": 1,
+    "explanation": "ब्रिक्स देशों ने भूमि क्षरण और मृदा उर्वरता हानि से निपटने के लिए ब्रिक्स लैंड रेस्टोरेशन पार्टनरशिप शुरू की है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "5d25dbdd4164",
+    "video": "1U_tYz_9wbo",
+    "book": "gkgs",
+    "q": "अभ्यास डेजर्ट फ्लैग-10 का मेजबान कौन सा देश है?",
+    "options": [
+      "Japan",
+      "United States",
+      "India",
+      "United Arab Emirates (UAE)"
+    ],
+    "answer": 4,
+    "explanation": "अभ्यास डेजर्ट फ्लैग-10 का मेजबान संयुक्त अरब अमीरात है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "4587a9dea6c2",
+    "video": "tjDdOYQ4xnc",
+    "book": "gkgs",
+    "q": "परमभट्टारक किस शासक की उपाधि थी?",
+    "options": [
+      "इन्द्र III / Indra III",
+      "दांतिदुर्ग / Dantidurga",
+      "ध्रुव / Dhruva",
+      "कृष्ण III / Krishna III"
+    ],
+    "answer": 2,
+    "explanation": "परमभट्टारक की उपाधि दांतिदुर्ग की थी।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Multiple Rashtrakuta rulers held this title, making the question ambiguous."
+    }
+  },
+  {
+    "id": "5030b5a76dcf",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "प्राचीन संसार का नए संसार को उपहार किस फसल को कहते हैं?",
+    "options": [
+      "मक्का / Maize",
+      "गेहूं / Wheat",
+      "जौ-धान / Barley-Rice",
+      "ज्वार-बाजरा / Jowar-Millet"
+    ],
+    "answer": 2,
+    "explanation": "प्राचीन संसार का नए संसार को उपहार गेहूं को कहा जाता है।",
+    "topic": "GK GS",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "635e661fa087",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "मिस्ट्रल किस देश की स्थानीय पवन का नाम है?",
+    "options": [
+      "स्पेन / Spain",
+      "अर्जेंटीना / Arjentina",
+      "लीबिया / Libya",
+      "ऑस्ट्रेलिया / Australia"
+    ],
+    "answer": 1,
+    "explanation": "मिस्ट्रल स्पेन (या दक्षिणी यूरोप) से संबंधित स्थानीय पवन है।",
+    "topic": "GK GS",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Mistral is a local wind of France/Mediterranean, not listed."
+    }
+  },
+  {
+    "id": "56a3575588d1",
+    "video": "6BLw5ZO8tVo",
+    "book": "gkgs",
+    "q": "अंतर्राष्ट्रीय ओलम्पिक समिति की पहली महिला अध्यक्ष किसे नियुक्त किया गया है?",
+    "options": [
+      "किर्स्टी कोवेंट्री / Kirsty Coventry",
+      "मिशेल बाचेलेट / Michelle Bachelet",
+      "पेट्रीसिया एस्पिनोसा / Patricia Espinosa",
+      "अला मुराबित / Alaa Murabit"
+    ],
+    "answer": 1,
+    "explanation": "अंतरराष्ट्रीय ओलंपिक समिति की पहली महिला अध्यक्ष किर्स्टी कोवेंट्री को नियुक्त किया गया है।",
+    "topic": "GK GS",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "IOC has never had a female president as of now."
+    }
   }
 ]
