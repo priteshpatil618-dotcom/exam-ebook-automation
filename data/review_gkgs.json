@@ -2977,5 +2977,597 @@
       "note": "",
       "exp_answer": 0
     }
+  },
+  {
+    "id": "d0581d8974c5",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "What were the Ahdis of Akbar's time?",
+    "options": [
+      "Village level money-lenders",
+      "Village guards",
+      "Cashiers working in Diwani",
+      "Foot-soldiers in the army"
+    ],
+    "answer": 4,
+    "explanation": "अकबर के समय में अहदी (Ahdis) सम्राट के व्यक्तिगत सैनिक या बॉडीगार्ड होते थे।",
+    "topic": "Indian History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Ahdis were elite cavalry, not foot-soldiers."
+    }
+  },
+  {
+    "id": "f060a0fe1690",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who has won the Player of the Match award in the ICC T20 Cricket World Cup Final 2026?",
+    "options": [
+      "Sanju Samson",
+      "Akshar Patel",
+      "Jasprit Bumrah",
+      "James Neesham"
+    ],
+    "answer": 3,
+    "explanation": "2026 T20 विश्व कप फाइनल में जसप्रीत बुमराह (Jasprit Bumrah) मैन ऑफ द मैच बने थे।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "dc0636bb881f",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who has won the Player of the Tournament award in the ICC T20 Cricket World Cup 2026?",
+    "options": [
+      "Sanju Samson",
+      "Finn Allen",
+      "Sahibjada Farhan",
+      "Varun Chakravarty"
+    ],
+    "answer": 1,
+    "explanation": "2026 T20 विश्व कप में प्लेयर ऑफ द टूर्नामेंट संजू सैमसन (Sanju Samson) बने।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "92485d4a80c0",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who has scored the most runs in the ICC T20 Cricket World Cup 2026?",
+    "options": [
+      "Sanju Samson",
+      "Finn Allen",
+      "Brian Benett",
+      "Sahibjada Farhan"
+    ],
+    "answer": 4,
+    "explanation": "2026 टी20 विश्व कप में सबसे ज्यादा रन साहिबजादा फरहान ने बनाए।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "dc1c0c30a7af",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Jasprit Bumrah and which other player have jointly taken the most wickets in the ICC T20 Cricket World Cup 2026?",
+    "options": [
+      "Varun Chakravarty",
+      "Shadley van Schalkwyk",
+      "Blessing Muzarabani",
+      "Adil Rashid"
+    ],
+    "answer": 1,
+    "explanation": "जसप्रीत बुमराह के साथ संयुक्त रूप से सबसे ज्यादा विकेट वरुण चक्रवर्ती ने लिए।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "9e1e9d774cf1",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "How many times has India won the ICC T20 Cricket World Cup title?",
+    "options": [
+      "Second Time",
+      "Third Time",
+      "Fourth Time",
+      "Fifth Time"
+    ],
+    "answer": 2,
+    "explanation": "भारत ने आईसीसी टी20 विश्व कप का खिताब तीसरी बार जीता है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "2566987a3811",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Where was the ICC Men's T20 World Cup 2026 inaugurated?",
+    "options": [
+      "Mumbai",
+      "Colombo",
+      "Delhi",
+      "Jaffna"
+    ],
+    "answer": 2,
+    "explanation": "2026 टी20 विश्व कप का उद्घाटन कोलंबो में किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "596730765744",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Where was the final of ICC Men's T20 World Cup 2026 held?",
+    "options": [
+      "Chennai",
+      "Kolkata",
+      "Ahmedabad",
+      "Hyderabad"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप का फाइनल मुकाबला अहमदाबाद के नरेंद्र मोदी स्टेडियम में खेला गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "cc7356b256a3",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which teams played the first match of ICC Men's T20 World Cup 2026?",
+    "options": [
+      "India - Sri Lanka",
+      "Pakistan - Netherlands",
+      "England - Australia",
+      "New Zealand - South Africa"
+    ],
+    "answer": 2,
+    "explanation": "2026 टी20 विश्व कप का पहला मैच पाकिस्तान और नीदरलैंड के बीच खेला गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "e14a38c62b77",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "The ICC Men's T20 World Cup 2026 was hosted by India and which country?",
+    "options": [
+      "Bangladesh",
+      "Nepal",
+      "Sri Lanka",
+      "UAE"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप की मेजबानी संयुक्त रूप से भारत और श्रीलंका ने की थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "f684b0973ba7",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "What was the theme of ICC Men's T20 World Cup 2026?",
+    "options": [
+      "Cricket Fever",
+      "Feel The Thrill",
+      "Game of Glory",
+      "Power of Cricket"
+    ],
+    "answer": 2,
+    "explanation": "2026 टी20 विश्व कप की थीम 'Feel The Thrill' (फील द थ्रिल) थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "e2d80f8a6704",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who scored the fastest century in ICC Men's T20 World Cup history?",
+    "options": [
+      "Finn Allen",
+      "Sanju Samson",
+      "Abhishek Sharma",
+      "Jacob Bethell"
+    ],
+    "answer": 1,
+    "explanation": "टी20 विश्व कप इतिहास में सबसे तेज शतक फिन एलन (Finn Allen) ने लगाया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "5add68763431",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "How many teams participated in ICC Men's T20 World Cup 2026?",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप में कुल 20 टीमों ने भाग लिया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "fe1af02b9233",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which team has qualified for the T20 World Cup in 2026 for the first time in its history?",
+    "options": [
+      "Nepal",
+      "America",
+      "Scotland",
+      "Italy"
+    ],
+    "answer": 4,
+    "explanation": "2026 टी20 विश्व कप के लिए इटली (Italy) की टीम ने पहली बार क्वालीफाई किया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "36b5f2398fa1",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "At how many venues was ICC Men's T20 World Cup 2026 played?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप कुल 8 स्थानों (venues) पर खेला गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "f75827d9b7f4",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who was the brand ambassador of ICC Men's T20 World Cup 2026?",
+    "options": [
+      "Rohit Sharma",
+      "Chris Gayle",
+      "MS Dhoni",
+      "David Warner"
+    ],
+    "answer": 1,
+    "explanation": "2026 टी20 विश्व कप के ब्रांड एंबेसडर रोहित शर्मा को बनाया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "4ed4d035636f",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Production Linked Incentive scheme (PLI) Scheme - 2.0 For IT Hardware is related to which Union Ministry?\nआई टी हार्डवेयर के लिए उत्पादन से जुड़ी प्रोत्साहन योजना (पी.एल.आई) योजना - 2.0 किस केंद्रीय मंत्रालय से संबंधित है?",
+    "options": [
+      "Ministry of Science and Technology / विज्ञान और प्रौद्योगिकी मंत्रालय",
+      "Ministry of Finance / वित्त मंत्रालय",
+      "Ministry of MSME / एम.एस.एम.ई मंत्रालय",
+      "Ministry of Electronics and IT / इलेक्ट्रॉनिक्स और आईटी मंत्रालय"
+    ],
+    "answer": 4,
+    "explanation": "यह योजना इलेक्ट्रॉनिक्स और आईटी मंत्रालय द्वारा शुरू की गई है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "b8f9c50828f4",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which state/UT launched the 'Water Smart Kids' Campaign?\nकिस राज्य/केंद्र शासित प्रदेश ने 'वाटर स्मार्ट किड्स' अभियान शुरू किया?",
+    "options": [
+      "Assam",
+      "Meghalaya",
+      "Sikkim",
+      "West Bengal"
+    ],
+    "answer": 2,
+    "explanation": "यह अभियान मेघालय के मुख्यमंत्री द्वारा जल जीवन मिशन के अंतर्गत शुरू किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "8189ca662e41",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Where was the Vietnam-India Bilateral Army Exercise (VINBAX) 2024 conducted?\nवियतनाम-भारत द्विपक्षीय सेना अभ्यास (VINBAX) 2024 कहाँ आयोजित किया गया?",
+    "options": [
+      "Ambala, Haryana",
+      "Jaisalmer, Rajasthan",
+      "Bhopal, Madhya Pradesh",
+      "Varanasi, Uttar Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "यह अभ्यास अम्बाला, हरियाणा में आयोजित किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "0a603654f222",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which is India's largest fresh water lake?\nभारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+    "options": [
+      "Pulicat Lake",
+      "Harike",
+      "Chilika Lake",
+      "Loktak lake"
+    ],
+    "answer": 2,
+    "explanation": "भारत की सबसे बड़ी मीठे पानी की झील वुलर झील है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Wular Lake is the largest freshwater lake, not listed."
+    }
+  },
+  {
+    "id": "f224c87078ec",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "In which year, Liaquat–Nehru Pact was signed?\nलियाकत–नेहरू समझौते पर किस वर्ष हस्ताक्षर किए गए थे?",
+    "options": [
+      "1947",
+      "1949",
+      "1950",
+      "1955"
+    ],
+    "answer": 3,
+    "explanation": "यह समझौता 8 अप्रैल 1950 को नई दिल्ली में हस्ताक्षरित हुआ था।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "6e38fd7c2295",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Gobind Sagar Lake, which was seen in the news, is located in which state?\nगोबिंद सागर झील, जो समाचारों में देखी गई, किस राज्य में स्थित है?",
+    "options": [
+      "Gujarat",
+      "Punjab",
+      "Himachal Pradesh",
+      "Haryana"
+    ],
+    "answer": 3,
+    "explanation": "गोबिंद सागर झील हिमाचल प्रदेश के बिलासपुर में स्थित है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "7c69de284302",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which city is the host of World Travel Market (WTM) 2024 event?\nविश्व यात्रा बाजार (WTM) 2024 कार्यक्रम का मेजबान कौन सा शहर है?",
+    "options": [
+      "Paris",
+      "New Delhi",
+      "Dubai",
+      "London"
+    ],
+    "answer": 4,
+    "explanation": "इस कार्यक्रम की मेजबानी लंदन शहर ने की थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "01f84d5b8610",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which of the following animals was not known to the Indus Valley Civilization?\nनिम्नलिखित में से कौन सा जानवर सिंधु घाटी सभ्यता में ज्ञात नहीं था?",
+    "options": [
+      "Bull / बैल",
+      "Horse / घोड़ा",
+      "Elephant / हाथी",
+      "Giraffe / जिराफ़"
+    ],
+    "answer": 2,
+    "explanation": "एनसीईआरटी के अनुसार सिंधु घाटी के लोगों को घोड़े (horse) के बारे में जानकारी नहीं थी।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "5fe81e2fe99a",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "One of the following sites from where the famous Bull-seal of Indus Valley Civilization was found-\nनिम्नलिखित में से एक स्थल जहाँ से सिंधु घाटी सभ्यता की प्रसिद्ध बैल-सील मिली थी-",
+    "options": [
+      "Harappa",
+      "Chanhudaro",
+      "Lothal",
+      "Mohenjodaro"
+    ],
+    "answer": 1,
+    "explanation": "हड़प्पा से प्रसिद्ध बैल की मुहर (Bull-seal) प्राप्त हुई थी।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "dc1594597a3e",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The Harappans also made seals out of stone. These are generally_____\nहड़प्पावासी पत्थर की मुहरें भी बनाते थे। ये सामान्यतः:",
+    "options": [
+      "Square / (वर्ग)",
+      "Triangular / (त्रिकोणीय)",
+      "Circular / (परिपत्र)",
+      "Rectangular / (आयताकार)"
+    ],
+    "answer": 4,
+    "explanation": "हड़प्पा काल की अधिकांश पत्थर की मुहरें आयताकार (rectangular) आकार की होती थीं।",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "88a44c28c452",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which of the following Indus Valley sites is presently in Pakistan?\nनिम्नलिखित में से कौन सा सिंधु घाटी स्थल वर्तमान में पाकिस्तान में है?",
+    "options": [
+      "Kalibangan",
+      "Harappa",
+      "Alamgirpur",
+      "Lothal"
+    ],
+    "answer": 2,
+    "explanation": "हड़प्पा और मोहनजोदड़ो दोनों वर्तमान पाकिस्तान में स्थित हैं।",
+    "topic": "History",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "c88efd6b5d3a",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "'संगाई' उत्सव निम्नलिखित में से किस वर्ष मनाया जाता है?",
+    "options": [
+      "अरुणाचल प्रदेश",
+      "मणिपुर",
+      "नागालैंड",
+      "लद्दाख"
+    ],
+    "answer": 2,
+    "explanation": "संगाई महोत्सव एक सांस्कृतिक उत्सव है जो मणिपुर में मनाया जाता है।",
+    "topic": "Culture & Festivals",
+    "why": {
+      "status": "broken",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": "Question asks for year but options list states."
+    }
   }
 ]
