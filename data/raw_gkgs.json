@@ -17098,5 +17098,2150 @@
     "answer": 1,
     "explanation": "92वें संविधान संशोधन अधिनियम 2003 द्वारा इन चार भाषाओं को जोड़ा गया था।",
     "topic": "Polity"
+  },
+  {
+    "id": "6d6f52aa2b3a",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which of these is NOT included as a Fundamental Right in the Indian Constitution?",
+    "options": [
+      "Right to freedom to speech",
+      "Right to equality before Law",
+      "Right to constitutional remedies",
+      "Right to equal wages for equal work"
+    ],
+    "answer": 3,
+    "explanation": "समान कार्य के लिए समान वेतन अनुच्छेद 39(d) के तहत नीति निर्देशक तत्व (DPSP) में शामिल है, मौलिक अधिकार में नहीं।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "ff4668927423",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which of the following can a court issue for enforcement of Fundamental Rights?",
+    "options": [
+      "A Decree",
+      "An Ordinance",
+      "A Writ",
+      "A Notification"
+    ],
+    "answer": 3,
+    "explanation": "मौलिक अधिकारों के उल्लंघन पर सुप्रीम कोर्ट और हाईकोर्ट अनुच्छेद 32 और 226 के तहत रिट (Writ) जारी करते हैं।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "a2ecd22ba883",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Civil equality implies-",
+    "options": [
+      "Equality before law",
+      "Equality of opportunity",
+      "Equal distribution of wealth",
+      "Equal right to participate in the affairs of the State"
+    ],
+    "answer": 1,
+    "explanation": "नागरिक समानता का तात्पर्य कानून के समक्ष समानता (Equality before law) से है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "5910553dcdd7",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who considered the Right to Constitutional Remedies as very 'heart and soul' of the Indian Constitution?",
+    "options": [
+      "M. K. Gandhi",
+      "B. R. Ambedkar",
+      "J. L. Nehru",
+      "Dr. Rajendra Prasad"
+    ],
+    "answer": 2,
+    "explanation": "डॉ. बी.आर. अम्बेडकर ने संवैधानिक उपचारों के अधिकार को संविधान की हृदय और आत्मा कहा था।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "e62e74f88622",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Right to property was removed from the list of Fundamental Rights during the rule of;",
+    "options": [
+      "Indira Gandhi Government",
+      "Morarji Desai Government",
+      "Narasimha Rao Government",
+      "Vajpayee Government"
+    ],
+    "answer": 2,
+    "explanation": "संपत्ति के अधिकार को 44वें संशोधन (1978) द्वारा मोरारजी देसाई सरकार के कार्यकाल में मौलिक अधिकारों से हटाया गया था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "cdc4e570fc22",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Political right does NOT include which of the following?",
+    "options": [
+      "Right to vote",
+      "Right to life",
+      "Right to contest in election",
+      "Right to lodge complaint"
+    ],
+    "answer": 2,
+    "explanation": "जीवन का अधिकार (Right to life) अनुच्छेद 21 के तहत एक मौलिक अधिकार है, राजनीतिक अधिकार नहीं।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "3e221337a9cc",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who is the guardian of Fundamental Rights enumerated in Indian Constitution?",
+    "options": [
+      "Supreme Court",
+      "Parliament",
+      "Constitution",
+      "President"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय संविधान में वर्णित मौलिक अधिकारों का संरक्षक सर्वोच्च न्यायालय (Supreme Court) है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "a86f8a9c4616",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which part of the Indian Constitution deals with 'Fundamental Rights'?",
+    "options": [
+      "Part I",
+      "Part II",
+      "Part III",
+      "Part IV"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय संविधान का भाग III मौलिक अधिकारों से संबंधित है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "666ff5a514f7",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "The Right to Life and Personal Liberty is guaranteed by which article of the Indian Constitution?",
+    "options": [
+      "Article 14",
+      "Article 19",
+      "Article 21",
+      "Article 22"
+    ],
+    "answer": 3,
+    "explanation": "जीवन और व्यक्तिगत स्वतंत्रता का अधिकार अनुच्छेद 21 के अंतर्गत आता है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "1f5d6b43c71f",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which fundamental rights cannot be suspended even during an emergency?",
+    "options": [
+      "Right to Speech",
+      "Right to Religion",
+      "Right to Equality",
+      "Right to Life"
+    ],
+    "answer": 4,
+    "explanation": "राष्ट्रीय आपातकाल (अनुच्छेद 352) के दौरान भी अनुच्छेद 20 और 21 (जीवन का अधिकार) को निलंबित नहीं किया जा सकता।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "62f3d4fd1985",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which of the following Articles of the Indian Constitution contain the Right to Religious Freedom?",
+    "options": [
+      "Articles 25-28",
+      "Articles 29-30",
+      "Articles 32-35",
+      "Articles 23-24"
+    ],
+    "answer": 1,
+    "explanation": "धार्मिक स्वतंत्रता का अधिकार अनुच्छेद 25 से 28 में दिया गया है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "bc2b03b2684f",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which of the following Article of the Indian Constitution guarantees 'Equality Before the Law and Equal Protection of Law within the Territory of India'?",
+    "options": [
+      "15",
+      "14",
+      "17",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "कानून के समक्ष समानता और कानून के समान संरक्षण की गारंटी अनुच्छेद 14 देता है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "6771b4d9c33e",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which one of the following is Human Right as well as a Fundamental Right under the Constitution of India?",
+    "options": [
+      "Right to information",
+      "Right to education",
+      "Right to work",
+      "Right to housing"
+    ],
+    "answer": 2,
+    "explanation": "शिक्षा का अधिकार (Article 21-A) मानव अधिकार और मौलिक अधिकार दोनों है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "0509da7dc2a0",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which Article of the Indian Constitution abolishes Untouchability?",
+    "options": [
+      "Article 18",
+      "Article 15",
+      "Article 14",
+      "Article 17"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय संविधान का अनुच्छेद 17 अस्पृश्यता (Untouchability) को समाप्त करता है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "0a2fd1509e52",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which of the following is given the power to implement the Fundamental Rights by the Constitution?",
+    "options": [
+      "All courts in India",
+      "The Parliament",
+      "The President",
+      "The Supreme Court and High Courts"
+    ],
+    "answer": 4,
+    "explanation": "मौलिक अधिकारों को लागू करने की शक्ति सर्वोच्च न्यायालय और उच्च न्यायालय के पास है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "dab53773aeaa",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Article 19-22 of the Indian Constitution deals with which of the following fundamental rights?",
+    "options": [
+      "Right to Freedom of Religion",
+      "Right to Freedom",
+      "Right against Exploitation",
+      "More than one of the above"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 19 से 22 स्वतंत्रता के अधिकार (Right to Freedom) से संबंधित हैं।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "114c80fa9f9f",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "A writ issued by the judiciary enquiring upon the executive to do what it should have done within its stipulated powers is called:",
+    "options": [
+      "Habeas Corpus",
+      "Mandamus",
+      "Prohibition",
+      "Quo Warranto"
+    ],
+    "answer": 2,
+    "explanation": "जब न्यायपालिका किसी प्राधिकारी को उसका कर्तव्य पूरा करने का आदेश देती है, तो उसे परमादेश (Mandamus) कहते हैं।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "9fecdae9f8ba",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which of the following Articles of Indian Constitution guarantees freedom to press?",
+    "options": [
+      "Article 16",
+      "Article 19",
+      "Article 22",
+      "Article 31"
+    ],
+    "answer": 2,
+    "explanation": "प्रेस की स्वतंत्रता की गारंटी अनुच्छेद 19 के अंतर्गत दी गई है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "1f903dfbc504",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which one of the following rights is available under Article 19(1) d read with Article 21?",
+    "options": [
+      "Right to travel abroad",
+      "Right to shelter",
+      "Right to privacy",
+      "Right to information"
+    ],
+    "answer": 3,
+    "explanation": "निजता का अधिकार (Right to privacy) अनुच्छेद 19(1)d और अनुच्छेद 21 के तहत उपलब्ध है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "4003a3941111",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Tulsidas composed his 'Ramcharitamanasa' in the reign of-",
+    "options": [
+      "Babur",
+      "Akbar",
+      "Aurangzeb",
+      "Bahadur Shah 'Zafar'"
+    ],
+    "answer": 2,
+    "explanation": "तुलसीदास ने 'रामचरितमानस' की रचना मुगल सम्राट अकबर के शासनकाल में की थी।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "b968d9a1a479",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "At the time when Nadir Shah attacked Delhi, the Mughal emperor was-",
+    "options": [
+      "Ahmad Shah",
+      "Bahadur Shah",
+      "Muhammad Shah",
+      "Shah Alam II"
+    ],
+    "answer": 3,
+    "explanation": "नादिर शाह के आक्रमण के समय दिल्ली का मुगल सम्राट मुहम्मद शाह 'रंगीला' था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "5e0a9918a490",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Mughal dynasty was to Bahadur Shah 'Zafar' as Lodi dynasty was to-",
+    "options": [
+      "Bahlol Lodi",
+      "Daulat Khan Lodi",
+      "Ibrahim Lodi",
+      "Sikandar Lodi"
+    ],
+    "answer": 3,
+    "explanation": "बहादुर शाह जफर अंतिम मुगल शासक थे, और इब्राहिम लोदी अंतिम लोदी शासक था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "5499e498ff0c",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "The Battle of Khanwa in 1527 was fought between-",
+    "options": [
+      "Babur and Rana Sanga",
+      "Ibrahim Lodi and Rana Sanga",
+      "Humayun and Sher Shah",
+      "Humayun and Nusrat Shah"
+    ],
+    "answer": 1,
+    "explanation": "1527 का खानवा का युद्ध बाबर और राणा सांगा के बीच लड़ा गया था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "bb9e449dd28e",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which one of the following structures was constructed by Emperor Akbar in Fatehpur Sikri?",
+    "options": [
+      "Moti Mahal",
+      "Rang Mahal",
+      "Panch Mahal",
+      "Hira Mahal"
+    ],
+    "answer": 3,
+    "explanation": "सम्राट अकबर द्वारा फतेहपुर सीकरी में पंचमहल का निर्माण करवाया गया था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "bc4de1c2ee0f",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who among the following Mughal Emperors had the longest reign?",
+    "options": [
+      "Bahadur Shah",
+      "Jahandar Shah",
+      "Farrukhsiyar",
+      "Muhammad Shah"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए विकल्पों में से मुहम्मद शाह का शासनकाल (1719 से 1748) सबसे लंबा था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "dbaa7ee5d242",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "The Mughal Empire extended upto Tamil territory in the South under the reign of-",
+    "options": [
+      "Akbar",
+      "Aurangzeb",
+      "Jahangir",
+      "Shahjahan"
+    ],
+    "answer": 2,
+    "explanation": "औरंगजेब के शासनकाल में मुगल साम्राज्य दक्षिण में तमिल क्षेत्र तक फैल गया था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "0495baf28a71",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "During Mughal Empire, which of the provinces was lost in 1622, recovered in 1638 and finally lost in 1649?",
+    "options": [
+      "Ajmer",
+      "Kashmir",
+      "Bengal",
+      "Kandahar"
+    ],
+    "answer": 4,
+    "explanation": "कंधार को 1622 में खोया गया, 1638 में पुनः प्राप्त किया गया और अंततः 1649 में हमेशा के लिए खो दिया गया।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "95d5d9f7e464",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who is the author of the book 'The Last Mughal: The Fall of a Dynasty, Delhi, 1857'?",
+    "options": [
+      "John Kirkland",
+      "William Dalrymple",
+      "Thomas Wilson",
+      "Simon Digby"
+    ],
+    "answer": 2,
+    "explanation": "'द लास्ट मुगल' पुस्तक के लेखक विलियम डार्रिम्पल (William Dalrymple) हैं।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "a6d3c28b84a7",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who built the Ibadatkhana at Fatehpur Sikri?",
+    "options": [
+      "Akbar",
+      "Jahangir",
+      "Sahjahan",
+      "Aurangzeb"
+    ],
+    "answer": 1,
+    "explanation": "फतेहपुर सीकरी में इबादतखाना की स्थापना मुगल सम्राट अकबर ने 1575 में की थी।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "d0581d8974c5",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "What were the Ahdis of Akbar's time?",
+    "options": [
+      "Village level money-lenders",
+      "Village guards",
+      "Cashiers working in Diwani",
+      "Foot-soldiers in the army"
+    ],
+    "answer": 4,
+    "explanation": "अकबर के समय में अहदी (Ahdis) सम्राट के व्यक्तिगत सैनिक या बॉडीगार्ड होते थे।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "31651431ba41",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who among the following has issued the coin rupee for the first time?",
+    "options": [
+      "Mohammad-bin-Tughlaq",
+      "Alauddin Khalji",
+      "Sher Shah Suri",
+      "Akbar"
+    ],
+    "answer": 3,
+    "explanation": "मध्यकाल में पहली बार 'रुपया' सिक्का शेरशाह सूरी ने जारी किया था।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "cb986ab6924a",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which one of the following rulers at first assumed the title of 'Hazrat-i-Ala' and afterwards 'Sultan'?",
+    "options": [
+      "Bahlol Lodi",
+      "Sikandar Lodi",
+      "Sher Shah Suri",
+      "Islam Shah Suri"
+    ],
+    "answer": 3,
+    "explanation": "शेर शाह सूरी ने पहले 'हजरत-ए-आला' और बाद में 'सुल्तान' की उपाधि धारण की थी।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "0c7bfc1d9400",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "What was the main reason for Babar's victory in the battle of Panipat?",
+    "options": [
+      "His cavalry",
+      "Tulugama system",
+      "Military skills",
+      "Disunity Among Afghans"
+    ],
+    "answer": 2,
+    "explanation": "पानीपत के युद्ध में बाबर की जीत का मुख्य कारण उसकी तुलुगामा प्रणाली (Tulugama system) थी।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "e9ac21e60a38",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who among the following is the only female historian to write the historical account of Mughal period during the Mughal Empire?",
+    "options": [
+      "Gulbadan Begum",
+      "Noorjahan Begum",
+      "Jahanara Begum",
+      "None of these"
+    ],
+    "answer": 1,
+    "explanation": "गुलबदन बेगम मुगल काल के दौरान हुमायूंनामा लिखने वाली एकमात्र महिला इतिहासकार थीं।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "b474d9450d75",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which edition of the ICC Men's T20 Cricket World Cup was played in 2026?",
+    "options": [
+      "8th",
+      "9th",
+      "10th",
+      "11th"
+    ],
+    "answer": 3,
+    "explanation": "2026 में ICC Men's T20 Cricket World Cup का 10वां संस्करण खेला गया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "283fd5a50e64",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who won the ICC Men's T20 Cricket World Cup 2026?",
+    "options": [
+      "India",
+      "England",
+      "South Africa",
+      "New Zealand"
+    ],
+    "answer": 1,
+    "explanation": "ICC Men's T20 Cricket World Cup 2026 का खिताब भारत (India) ने जीता।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "1d25863b203a",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which team did India defeat to win the ICC T20 Cricket World Cup 2026 title?",
+    "options": [
+      "Pakistan",
+      "England",
+      "South Africa",
+      "New Zealand"
+    ],
+    "answer": 4,
+    "explanation": "भारत ने 2026 T20 विश्व कप के फाइनल में न्यूजीलैंड को हराया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "f060a0fe1690",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who has won the Player of the Match award in the ICC T20 Cricket World Cup Final 2026?",
+    "options": [
+      "Sanju Samson",
+      "Akshar Patel",
+      "Jasprit Bumrah",
+      "James Neesham"
+    ],
+    "answer": 3,
+    "explanation": "2026 T20 विश्व कप फाइनल में जसप्रीत बुमराह (Jasprit Bumrah) मैन ऑफ द मैच बने थे।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "dc0636bb881f",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who has won the Player of the Tournament award in the ICC T20 Cricket World Cup 2026?",
+    "options": [
+      "Sanju Samson",
+      "Finn Allen",
+      "Sahibjada Farhan",
+      "Varun Chakravarty"
+    ],
+    "answer": 1,
+    "explanation": "2026 T20 विश्व कप में प्लेयर ऑफ द टूर्नामेंट संजू सैमसन (Sanju Samson) बने।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "92485d4a80c0",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who has scored the most runs in the ICC T20 Cricket World Cup 2026?",
+    "options": [
+      "Sanju Samson",
+      "Finn Allen",
+      "Brian Benett",
+      "Sahibjada Farhan"
+    ],
+    "answer": 4,
+    "explanation": "2026 टी20 विश्व कप में सबसे ज्यादा रन साहिबजादा फरहान ने बनाए।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "dc1c0c30a7af",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Jasprit Bumrah and which other player have jointly taken the most wickets in the ICC T20 Cricket World Cup 2026?",
+    "options": [
+      "Varun Chakravarty",
+      "Shadley van Schalkwyk",
+      "Blessing Muzarabani",
+      "Adil Rashid"
+    ],
+    "answer": 1,
+    "explanation": "जसप्रीत बुमराह के साथ संयुक्त रूप से सबसे ज्यादा विकेट वरुण चक्रवर्ती ने लिए।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "9e1e9d774cf1",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "How many times has India won the ICC T20 Cricket World Cup title?",
+    "options": [
+      "Second Time",
+      "Third Time",
+      "Fourth Time",
+      "Fifth Time"
+    ],
+    "answer": 2,
+    "explanation": "भारत ने आईसीसी टी20 विश्व कप का खिताब तीसरी बार जीता है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "2566987a3811",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Where was the ICC Men's T20 World Cup 2026 inaugurated?",
+    "options": [
+      "Mumbai",
+      "Colombo",
+      "Delhi",
+      "Jaffna"
+    ],
+    "answer": 2,
+    "explanation": "2026 टी20 विश्व कप का उद्घाटन कोलंबो में किया गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "596730765744",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Where was the final of ICC Men's T20 World Cup 2026 held?",
+    "options": [
+      "Chennai",
+      "Kolkata",
+      "Ahmedabad",
+      "Hyderabad"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप का फाइनल मुकाबला अहमदाबाद के नरेंद्र मोदी स्टेडियम में खेला गया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "cc7356b256a3",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which teams played the first match of ICC Men's T20 World Cup 2026?",
+    "options": [
+      "India - Sri Lanka",
+      "Pakistan - Netherlands",
+      "England - Australia",
+      "New Zealand - South Africa"
+    ],
+    "answer": 2,
+    "explanation": "2026 टी20 विश्व कप का पहला मैच पाकिस्तान और नीदरलैंड के बीच खेला गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "e14a38c62b77",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "The ICC Men's T20 World Cup 2026 was hosted by India and which country?",
+    "options": [
+      "Bangladesh",
+      "Nepal",
+      "Sri Lanka",
+      "UAE"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप की मेजबानी संयुक्त रूप से भारत और श्रीलंका ने की थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "f684b0973ba7",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "What was the theme of ICC Men's T20 World Cup 2026?",
+    "options": [
+      "Cricket Fever",
+      "Feel The Thrill",
+      "Game of Glory",
+      "Power of Cricket"
+    ],
+    "answer": 2,
+    "explanation": "2026 टी20 विश्व कप की थीम 'Feel The Thrill' (फील द थ्रिल) थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "e2d80f8a6704",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who scored the fastest century in ICC Men's T20 World Cup history?",
+    "options": [
+      "Finn Allen",
+      "Sanju Samson",
+      "Abhishek Sharma",
+      "Jacob Bethell"
+    ],
+    "answer": 1,
+    "explanation": "टी20 विश्व कप इतिहास में सबसे तेज शतक फिन एलन (Finn Allen) ने लगाया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "5add68763431",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "How many teams participated in ICC Men's T20 World Cup 2026?",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप में कुल 20 टीमों ने भाग लिया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "fe1af02b9233",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which team has qualified for the T20 World Cup in 2026 for the first time in its history?",
+    "options": [
+      "Nepal",
+      "America",
+      "Scotland",
+      "Italy"
+    ],
+    "answer": 4,
+    "explanation": "2026 टी20 विश्व कप के लिए इटली (Italy) की टीम ने पहली बार क्वालीफाई किया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "36b5f2398fa1",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "At how many venues was ICC Men's T20 World Cup 2026 played?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "2026 टी20 विश्व कप कुल 8 स्थानों (venues) पर खेला गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "f75827d9b7f4",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who was the brand ambassador of ICC Men's T20 World Cup 2026?",
+    "options": [
+      "Rohit Sharma",
+      "Chris Gayle",
+      "MS Dhoni",
+      "David Warner"
+    ],
+    "answer": 1,
+    "explanation": "2026 टी20 विश्व कप के ब्रांड एंबेसडर रोहित शर्मा को बनाया गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "1aa384a727ab",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "After how many years is the ICC Men's T20 World Cup held?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
+    "answer": 2,
+    "explanation": "आईसीसी पुरुष टी20 विश्व कप हर 2 साल के अंतराल पर आयोजित किया जाता है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "0ce38703a531",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who scored the fastest fifty in ICC Men's T20 World Cup history?",
+    "options": [
+      "Yuvraj Singh",
+      "David Warner",
+      "Jos Buttler",
+      "AB de Villiers"
+    ],
+    "answer": 1,
+    "explanation": "टी20 विश्व कप इतिहास में सबसे तेज अर्धशतक युवराज सिंह ने लगाया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "4ed4d035636f",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Production Linked Incentive scheme (PLI) Scheme - 2.0 For IT Hardware is related to which Union Ministry? \n\nआई टी हार्डवेयर के लिए उत्पादन से जुड़ी प्रोत्साहन योजना (पी.एल.आई) योजना - 2.0 किस केंद्रीय मंत्रालय से संबंधित है?",
+    "options": [
+      "Ministry of Science and Technology / विज्ञान और प्रौद्योगिकी मंत्रालय",
+      "Ministry of Finance / वित्त मंत्रालय",
+      "Ministry of MSME / एम.एस.एम.ई मंत्रालय",
+      "Ministry of Electronics and IT / इलेक्ट्रॉनिक्स और आईटी मंत्रालय"
+    ],
+    "answer": 4,
+    "explanation": "यह योजना इलेक्ट्रॉनिक्स और आईटी मंत्रालय द्वारा शुरू की गई है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "fd7aaab71baf",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Who was the first ruler of Pala dynasty?\nपाल वंश का प्रथम शासक कौन था?",
+    "options": [
+      "Gopala",
+      "Dharmapala",
+      "Bhaskaravarman",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "पाल साम्राज्य की स्थापना गोपाल ने 750 ई. में की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b8f9c50828f4",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which state/UT launched the 'Water Smart Kids' Campaign?\nकिस राज्य/केंद्र शासित प्रदेश ने 'वाटर स्मार्ट किड्स' अभियान शुरू किया?",
+    "options": [
+      "Assam",
+      "Meghalaya",
+      "Sikkim",
+      "West Bengal"
+    ],
+    "answer": 2,
+    "explanation": "यह अभियान मेघालय के मुख्यमंत्री द्वारा जल जीवन मिशन के अंतर्गत शुरू किया गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "f6cdf886da45",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "With reference to Bahadur Shah Zafar, which among the following statements is not true?\nबहादुर शाह जफर के संदर्भ में निम्नलिखित में से कौन सा कथन सत्य नहीं है?",
+    "options": [
+      "He was an emperor without empire",
+      "He was a warrior without any war experience",
+      "Hassan Askari was his spiritual guide",
+      "He succeeded to the throne in 1845 A.D."
+    ],
+    "answer": 4,
+    "explanation": "बहादुर शाह जफर 1837 में अपनी 62 वर्ष की आयु में गद्दी पर बैठे थे, 1845 में नहीं।",
+    "topic": "History"
+  },
+  {
+    "id": "3372527fd52a",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "In which year, Partition of Bengal was annulled?\nबंगाल का विभाजन किस वर्ष रद्द किया गया था?",
+    "options": [
+      "1909",
+      "1910",
+      "1911",
+      "1912"
+    ],
+    "answer": 3,
+    "explanation": "1911 के दिल्ली दरबार में बंगाल के विभाजन को रद्द किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "de22679ab68b",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which of the following was not done during the time of Curzon?\nकर्जन के समय निम्न में से क्या नहीं किया गया था?",
+    "options": [
+      "Partition of Bengal",
+      "Formation of Bhartiya Lok Sevv Mandal",
+      "Establishment of the Famine Commission",
+      "Formation of Hunter Commission"
+    ],
+    "answer": 4,
+    "explanation": "हंटर कमीशन का गठन लॉर्ड रिपन और चेम्सफोर्ड के समय हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "8189ca662e41",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Where was the Vietnam-India Bilateral Army Exercise (VINBAX) 2024 conducted?\nवियतनाम-भारत द्विपक्षीय सेना अभ्यास (VINBAX) 2024 कहाँ आयोजित किया गया?",
+    "options": [
+      "Ambala, Haryana",
+      "Jaisalmer, Rajasthan",
+      "Bhopal, Madhya Pradesh",
+      "Varanasi, Uttar Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "यह अभ्यास अम्बाला, हरियाणा में आयोजित किया गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "a549b7496afe",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Who was the founder of the Chalukya dynasty?\nचालुक्य वंश का संस्थापक कौन था?",
+    "options": [
+      "Narasimhavarman / नरसिंहवर्मन",
+      "Mangalesa / मंगलेसा",
+      "Kirtivarman / कीर्तिवर्मन",
+      "Pulakesin I / पुलकेशिन"
+    ],
+    "answer": 4,
+    "explanation": "पुलकेशिन I को चालुक्य वंश का संस्थापक माना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "0a603654f222",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which is India's largest fresh water lake?\nभारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+    "options": [
+      "Pulicat Lake",
+      "Harike",
+      "Chilika Lake",
+      "Loktak lake"
+    ],
+    "answer": 2,
+    "explanation": "भारत की सबसे बड़ी मीठे पानी की झील वुलर झील है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4d143f0701db",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "In 1613, at which among the following places, the British established their first factory in India ?\n1613 में, निम्नलिखित में से किस स्थान पर अंग्रेजों ने भारत में अपना पहला कारखाना स्थापित किया?",
+    "options": [
+      "कोचीन",
+      "सूरत",
+      "कासिम बाजार",
+      "हुगली"
+    ],
+    "answer": 2,
+    "explanation": "अंग्रेजों ने अपनी पहली स्थायी फैक्ट्री 1613 में सूरत में स्थापित की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b611d4f28eeb",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Who among the following are known to colonize an island first of all?\nनिम्नलिखित में से कौन सबसे पहले किसी द्वीप पर उपनिवेश स्थापित करने के लिए जाने जाते हैं?",
+    "options": [
+      "Britishers",
+      "French",
+      "Portuguese",
+      "Dutch"
+    ],
+    "answer": 3,
+    "explanation": "पुर्तगाली भारत में आने वाले और उपनिवेश स्थापित करने वाले पहले यूरोपीय थे।",
+    "topic": "History"
+  },
+  {
+    "id": "f224c87078ec",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "In which year, Liaquat–Nehru Pact was signed?\nलियाकत–नेहरू समझौते पर किस वर्ष हस्ताक्षर किए गए थे?",
+    "options": [
+      "1947",
+      "1949",
+      "1950",
+      "1955"
+    ],
+    "answer": 3,
+    "explanation": "यह समझौता 8 अप्रैल 1950 को नई दिल्ली में हस्ताक्षरित हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "77e520ea3759",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which city was captured from the British by local ruler Siraj-ud-Daula in 1756?\n1756 में स्थानीय शासक सिराजुद्दौला ने अंग्रेजों से किस शहर पर कब्जा किया था?",
+    "options": [
+      "Bombay",
+      "Madras",
+      "Delhi",
+      "Calcutta"
+    ],
+    "answer": 4,
+    "explanation": "सिराजुद्दौला ने 1756 में कलकत्ता पर कब्जा कर लिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "6e38fd7c2295",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Gobind Sagar Lake, which was seen in the news, is located in which state?\nगोबिंद सागर झील, जो समाचारों में देखी गई, किस राज्य में स्थित है?",
+    "options": [
+      "Gujarat",
+      "Punjab",
+      "Himachal Pradesh",
+      "Haryana"
+    ],
+    "answer": 3,
+    "explanation": "गोबिंद सागर झील हिमाचल प्रदेश के बिलासपुर में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2765e9923b68",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which among the following is the final authority to interpret the Constitution of India?\nनिम्नलिखित में से कौन भारत के संविधान की व्याख्या करने वाला अंतिम प्राधिकारी है?",
+    "options": [
+      "राष्ट्रपतियों / President",
+      "सुप्रीम कोर्ट / Supreme Court",
+      "मंत्रिपरिषद / Council of Minister",
+      "संसद / Parliament"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान की अंतिम व्याख्या करने का अधिकार सुप्रीम कोर्ट के पास है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "072d3009bc63",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which is the largest pyramid of Egypt?\nमिस्र का सबसे बड़ा पिरामिड कौन सा है ?",
+    "options": [
+      "कफ्री पिरामिड / Kufri Pyramid",
+      "कुफू पिरामिड / Khufu Pyramid",
+      "मेनकोर पिरामिड / Menkaur Pyramid",
+      "जेद्रेप्रे पिरामिड / Zedfrey Pyramid"
+    ],
+    "answer": 2,
+    "explanation": "मिस्र का सबसे बड़ा पिरामिड गीज़ा का खुफू पिरामिड है।",
+    "topic": "History"
+  },
+  {
+    "id": "08b2e9f46e13",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "When did the President of India announce the Economic Emergency?\nभारत के राष्ट्रपति ने आर्थिक संकट की घोषणा कब की थी ?",
+    "options": [
+      "in 1962",
+      "in 1971",
+      "in 1975",
+      "Never"
+    ],
+    "answer": 4,
+    "explanation": "भारत में आज तक कभी भी वित्तीय (आर्थिक) आपातकाल घोषित नहीं किया गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "6bb94356db92",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Kalka-Shimla Railway, which was seen in the news, connects which two states?\nखबरों में रहा कालका-शिमला रेलवे किन दो राज्यों को जोड़ता है?",
+    "options": [
+      "Uttar Pradesh and Uttarakhand",
+      "Haryana and Himachal Pradesh",
+      "Uttar Pradesh and Rajasthan",
+      "Punjab and Uttarakhand"
+    ],
+    "answer": 2,
+    "explanation": "कालका हरियाणा में और शिमला हिमाचल प्रदेश में स्थित है, इन्हें यह रेलवे जोड़ती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3297be901d07",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which is the state with the largest area:\nसबसे अधिक क्षेत्रफल वाला राज्य कौन है ?",
+    "options": [
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "क्षेत्रफल के हिसाब से भारत का सबसे बड़ा राज्य राजस्थान है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6e5414c02ca8",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which individual is commonly referred to as the 'Saint of the Gutters'?\nकिस व्यक्ति को आम तौर पर 'गटर का संत' कहा जाता है?",
+    "options": [
+      "Mother Teresa / मदर टेरेसा",
+      "Vinoba Bhave / विनोबा भावे",
+      "Bindeshwar Pathak / बिंदेश्वर पाठक",
+      "Kailash Satyarthi / कैलाश सत्यार्थी"
+    ],
+    "answer": 1,
+    "explanation": "मदर टेरेसा को 'सेंट ऑफ द गटर्स' कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "ca32acff580a",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which article of the Constitution of India provisions for reservations of seats for scheduled castes and scheduled tribes in the House of People?\nभारतीय संविधान का कौन सा अनुच्छेद लोकसभा में अनुसूचित जातियों तथा अनुसूचित जनजातियों के लिए सीटों के आरक्षण का प्रावधान करता है?",
+    "options": [
+      "Article 324 / अनुच्छेद 324",
+      "Article 315 / अनुच्छेद 315",
+      "Article 330 / अनुच्छेद 330",
+      "Article 338 / अनुच्छेद 338"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 330 लोकसभा में SC और ST के लिए सीटों के आरक्षण का प्रावधान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "c20d75cb6896",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which day is celebrated as National Sports Day in India?\nकिस दिन भारत में राष्ट्रीय खेल दिवस के रूप में मनाया जाता है ?",
+    "options": [
+      "15th July",
+      "29 August",
+      "2 September",
+      "26th June"
+    ],
+    "answer": 2,
+    "explanation": "भारत में 29 अगस्त को राष्ट्रीय खेल दिवस मनाया जाता है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "1589a3f6ed0c",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "According to Census 2011, which is the most populous Union Territory?\nजनगणना 2011 के अनुसार सर्वाधिक जनसंख्या वाला केंद्रशासित प्रदेश कौन है ?",
+    "options": [
+      "Chandigarh",
+      "Puducherry",
+      "Andaman and Nicobar Islands",
+      "Delhi"
+    ],
+    "answer": 4,
+    "explanation": "2011 की जनगणना के अनुसार सबसे अधिक जनसंख्या वाला केंद्रशासित प्रदेश दिल्ली है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7c69de284302",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which city is the host of World Travel Market (WTM) 2024 event?\nविश्व यात्रा बाजार (WTM) 2024 कार्यक्रम का मेजबान कौन सा शहर है?",
+    "options": [
+      "Paris",
+      "New Delhi",
+      "Dubai",
+      "London"
+    ],
+    "answer": 4,
+    "explanation": "इस कार्यक्रम की मेजबानी लंदन शहर ने की थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "d1bafb8ba7ab",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Who among the following was the First Deputy Chairman of Planning Commission?\nनिम्नलिखित में से कौन योजना आयोग के प्रथम उपाध्यक्ष थे?",
+    "options": [
+      "Gulzari Lal Nanda",
+      "V.T. Krishnamachari",
+      "C.M. Trivedi",
+      "Ashok Mehta"
+    ],
+    "answer": 1,
+    "explanation": "योजना आयोग के पहले उपाध्यक्ष गुलजारी लाल नंदा थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "c0e9e6606a3e",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The Harappan Civilization was discovered in the year :\nहड़प्पा सभ्यता की खोज किस वर्ष हुई थी:",
+    "options": [
+      "1901",
+      "1921",
+      "1935",
+      "1942"
+    ],
+    "answer": 2,
+    "explanation": "हड़प्पा सभ्यता की खोज दयाराम साहनी द्वारा 1921 में की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "e4dddf3561d5",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Lothal is a site where dockyard of which of the following civilization were found?\nलोथल एक ऐसा स्थल है जहाँ निम्नलिखित में से किस सभ्यता के गोदी-घर पाए गए?",
+    "options": [
+      "Indus Valley / सिंधु घाटी",
+      "Mesopotamian / मेसोपोटामिया",
+      "Egyptian / मिस्र",
+      "Persian / फ़ारसी"
+    ],
+    "answer": 1,
+    "explanation": "लोथल सिंधु घाटी सभ्यता का एक प्रमुख बंदरगाह (गोदी-घर) था।",
+    "topic": "History"
+  },
+  {
+    "id": "28ff626c320d",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The people of the Indus Valley Civilization usually built their houses of-\nसिंधु घाटी सभ्यता के लोग आमतौर पर अपने घर बनाते थे-",
+    "options": [
+      "pucca bricks / पक्की ईंटें",
+      "stone / पत्थर",
+      "wood / लकड़ी",
+      "all of these / ये सभी"
+    ],
+    "answer": 1,
+    "explanation": "सिंधु घाटी सभ्यता के लोग अपने घर पक्की ईंटों (burnt bricks) से बनाते थे।",
+    "topic": "History"
+  },
+  {
+    "id": "af8d8a083cfd",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The Indus Valley people traded with the-\nसिंधु घाटी के लोग किसके साथ व्यापार करते थे-",
+    "options": [
+      "Chinese / चीनी",
+      "Mesopotamians / मेसोपोटामिया",
+      "Parthians / पार्थियन",
+      "Romans / रोमन"
+    ],
+    "answer": 2,
+    "explanation": "सिंधु घाटी सभ्यता के लोग मेसोपोटामिया के साथ व्यापार करते थे।",
+    "topic": "History"
+  },
+  {
+    "id": "cfbb429a4be4",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Where was the Indus Valley Civilization primarily located?\nसिंधु घाटी सभ्यता मुख्य रूप से कहां स्थित थी?",
+    "options": [
+      "Present-day Iran / वर्तमान ईरान",
+      "Present-day Pakistan and northwest India / वर्तमान पाकिस्तान और उत्तर-पश्चिम भारत",
+      "Present-day Iraq / वर्तमान इराक",
+      "Present-day Afghanistan / वर्तमान अफगानिस्तान"
+    ],
+    "answer": 2,
+    "explanation": "सिंधु घाटी सभ्यता मुख्य रूप से वर्तमान पाकिस्तान और उत्तर-पश्चिम भारत में स्थित थी।",
+    "topic": "History"
+  },
+  {
+    "id": "f0b56382143d",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The local name Mohenjodaro is-\nमोहनजोदड़ो का स्थानीय नाम है-",
+    "options": [
+      "Mound of the Living / जीवितों का टीला",
+      "Mound of the Great / महान का टीला",
+      "Mound of the Dead / मृतकों का टीला",
+      "Mound of the Survivor / उत्तरजीवी का टीला"
+    ],
+    "answer": 3,
+    "explanation": "मोहनजोदड़ो का शाब्दिक अर्थ सिंधी भाषा में 'मृतकों का टीला' होता है।",
+    "topic": "History"
+  },
+  {
+    "id": "175e52d85845",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The Indus Valley Civilization specialised in-\nसिंधु घाटी सभ्यता में विशेषज्ञता थी-",
+    "options": [
+      "town planning / नगर नियोजन",
+      "architecture / वास्तुकला",
+      "craftsmanship / शिल्प कौशल",
+      "all of these / ये सभी"
+    ],
+    "answer": 1,
+    "explanation": "सिंधु घाटी सभ्यता की सबसे बड़ी विशेषता उनकी नगर नियोजन (town planning) व्यवस्था थी।",
+    "topic": "History"
+  },
+  {
+    "id": "6e013418915a",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The famous figure of a dancing girl found in the excavation of Mohenjodaro was made up of:\nमोहनजोदड़ो की खुदाई में मिली एक नृत्यांगना की प्रसिद्ध आकृति किससे बनी थी",
+    "options": [
+      "terracotta / टेराकोटा",
+      "bronze / कांस्य",
+      "steatite / स्टीटाइट",
+      "red limestone / लाल चूना पत्थर"
+    ],
+    "answer": 2,
+    "explanation": "मोहनजोदड़ो से मिली नृत्यांगना की प्रसिद्ध मूर्ति कांस्य (bronze) की बनी है।",
+    "topic": "History"
+  },
+  {
+    "id": "01f84d5b8610",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which of the following animals was not known to the Indus Valley Civilization?\nनिम्नलिखित में से कौन सा जानवर सिंधु घाटी सभ्यता में ज्ञात नहीं था?",
+    "options": [
+      "Bull / बैल",
+      "Horse / घोड़ा",
+      "Elephant / हाथी",
+      "Giraffe / जिराफ़"
+    ],
+    "answer": 2,
+    "explanation": "एनसीईआरटी के अनुसार सिंधु घाटी के लोगों को घोड़े (horse) के बारे में जानकारी नहीं थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b113ab6802f1",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Out of the following remains excavated in Indus Valley, which one indicates the commercial and economic development?\nसिंधु घाटी से प्राप्त निम्नलिखित अवशेषों में से कौन सा वाणिज्यिक और आर्थिक विकास का संकेत देता है?",
+    "options": [
+      "Pottery / मिट्टी के बर्तन",
+      "Seals / मुहरें",
+      "Boats / नावें",
+      "Houses / मकान"
+    ],
+    "answer": 2,
+    "explanation": "व्यापार और आर्थिक गतिविधियों में मुहरों (seals) का उपयोग वाणिज्यिक विकास का संकेत देता है।",
+    "topic": "History"
+  },
+  {
+    "id": "3fe47c436d39",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Who discovered the cities of Mohenjo Daro?\nमोहनजोदड़ो के शहरों की खोज किसने की थी?",
+    "options": [
+      "K.B.Daya Ram",
+      "S.B.Daya Ram",
+      "T.B.Daya Ram",
+      "R. D. Banerji"
+    ],
+    "answer": 4,
+    "explanation": "मोहनजोदड़ो की खोज 1922 में आर. डी. बनर्जी द्वारा की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "64d243f8b464",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which one of the following Indus Civilization site gives evidence of a dockyard?\nनिम्नलिखित में से कौन सा सिंधु सभ्यता स्थल गोदी का साक्ष्य देता है?",
+    "options": [
+      "Harappa / हड़प्पा",
+      "Lothal / लोथल",
+      "Mohenjodaro / मोहनजोदड़ो",
+      "Rakhigarhi / राखीगढ़ी"
+    ],
+    "answer": 2,
+    "explanation": "लोथल से सिंधु घाटी सभ्यता के गोदी (dockyard) और बंदरगाह के साक्ष्य मिलते हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "a8d8cdc11e09",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The archaeological finds from Alamgirpur in Ghaziabad district reflected the-\nगाजियाबाद जिले के आलगमगीरपुर से प्राप्त पुरातात्विक खोजों से पता चलता है कि-",
+    "options": [
+      "Harappa Culture",
+      "Vedic Culture",
+      "Mauryan Culture",
+      "Gupta Period Culture"
+    ],
+    "answer": 1,
+    "explanation": "गाजियाबाद के आलमगीरपुर से प्राप्त अवशेष हड़प्पा संस्कृति से संबंधित हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "5dfdab6d1885",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which of the following was NOT a prominent city of the Indus Valley Civilization?\nनिम्नलिखित में से कौन सा सिंधु घाटी सभ्यता का एक प्रमुख शहर नहीं था?",
+    "options": [
+      "Harappa / हड़प्पा",
+      "Mohenjo-Daro / मोहनजो-दारो",
+      "Kalibangan / कालीबंगन",
+      "Pataliputra / पाटलिपुत्र"
+    ],
+    "answer": 4,
+    "explanation": "पाटलिपुत्र सिंधु घाटी सभ्यता का शहर नहीं बल्कि प्राचीन मौर्य साम्राज्य की राजधानी था।",
+    "topic": "History"
+  },
+  {
+    "id": "76b8438f9034",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Rock cut architecture in Harappan culture context has been found at-\nहड़प्पा संस्कृति के संदर्भ में रॉक कट वास्तुकला कहाँ पाई गई है-",
+    "options": [
+      "Kalibangan / कालीबंगन",
+      "Dholavira / धोलावीरा",
+      "Kotdiji / कोटदीजी",
+      "Amri / अमरी"
+    ],
+    "answer": 2,
+    "explanation": "धोलावीरा में उन्नत जल प्रबंधन और रॉक-कट वास्तुकला के साक्ष्य मिले हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "8edb12c31228",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which one of the following was not known to the Harappans?\nनिम्नलिखित में से कौन-सा हड़प्पावासियों को ज्ञात नहीं था?",
+    "options": [
+      "Construction of Wells / वेल्स कुओं का निर्माण",
+      "Construction of Pillars / स्तंभों का निर्माण",
+      "Construction of Drains / नालियों का निर्माण",
+      "Construction of Arches / मेहराब का निर्माण"
+    ],
+    "answer": 4,
+    "explanation": "हड़प्पा के लोगों को मेहराब (arches) बनाने की तकनीक ज्ञात नहीं थी।",
+    "topic": "History"
+  },
+  {
+    "id": "00fb7946c44c",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Sites in Sindh and west Punjab are in present-day____\nसिंध और पश्चिम पंजाब में स्थल वर्तमान समय में हैं-",
+    "options": [
+      "भारत",
+      "चीन",
+      "पाकिस्तान",
+      "नेपाल"
+    ],
+    "answer": 3,
+    "explanation": "सिंध और पश्चिम पंजाब के क्षेत्र वर्तमान में पाकिस्तान में स्थित हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "5fe81e2fe99a",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "One of the following sites from where the famous Bull-seal of Indus Valley Civilization was found-\nनिम्नलिखित में से एक स्थल जहाँ से सिंधु घाटी सभ्यता की प्रसिद्ध बैल-सील मिली थी-",
+    "options": [
+      "Harappa",
+      "Chanhudaro",
+      "Lothal",
+      "Mohenjodaro"
+    ],
+    "answer": 1,
+    "explanation": "हड़प्पा से प्रसिद्ध बैल की मुहर (Bull-seal) प्राप्त हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "dc1594597a3e",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The Harappans also made seals out of stone. These are generally_____\nहड़प्पावासी पत्थर की मुहरें भी बनाते थे। ये सामान्यतः:",
+    "options": [
+      "Square / (वर्ग)",
+      "Triangular / (त्रिकोणीय)",
+      "Circular / (परिपत्र)",
+      "Rectangular / (आयताकार)"
+    ],
+    "answer": 4,
+    "explanation": "हड़प्पा काल की अधिकांश पत्थर की मुहरें आयताकार (rectangular) आकार की होती थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "1ef6a54dd47b",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "In the Grid system the intersection of road at which angle?\nग्रिड प्रणाली में सड़क का चौराहा किस कोण पर बनता है",
+    "options": [
+      "Straight",
+      "Obtuse",
+      "Acute",
+      "Right"
+    ],
+    "answer": 4,
+    "explanation": "सिंधु घाटी सभ्यता की ग्रिड प्रणाली में सड़कें एक दूसरे को समकोण यानी 90 डिग्री (Right angle) पर काटती थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "1cebcfa8a964",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Cities which had elaborates store houses or Granaries:\nवे शहर जिनके पास विस्तृत भंडारगृह या अन्न भंडार थे:",
+    "options": [
+      "Harappa, Kalibangan / हड़प्पा, कालीबंगन",
+      "Mohenjo-Daro, Harappa / मोहेंजो-दारो, हड़प्पा",
+      "Surkotada, Harappa / सुरकोटडा, हड़प्पा",
+      "Harappa and Kalibangan / हड़प्पा और कालीबंगन"
+    ],
+    "answer": 2,
+    "explanation": "मोहनजोदड़ो और हड़प्पा में बड़े-बड़े अन्नागार (granaries) पाए गए हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "88a44c28c452",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which of the following Indus Valley sites is presently in Pakistan?\nनिम्नलिखित में से कौन सा सिंधु घाटी स्थल वर्तमान में पाकिस्तान में है?",
+    "options": [
+      "Kalibangan",
+      "Harappa",
+      "Alamgirpur",
+      "Lothal"
+    ],
+    "answer": 2,
+    "explanation": "हड़प्पा और मोहनजोदड़ो दोनों वर्तमान पाकिस्तान में स्थित हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "a2bb50f529d8",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The Great Bath of Indus Valley civilisation is found at:\nसिंधु घाटी सभ्यता का विशाल स्नानघर कहाँ पाया जाता है?",
+    "options": [
+      "Harappa",
+      "Mohenjo-Daro",
+      "Ropar",
+      "Kalibangan"
+    ],
+    "answer": 2,
+    "explanation": "विशाल स्नानघर (Great Bath) मोहनजोदड़ो से प्राप्त हुआ है।",
+    "topic": "History"
+  },
+  {
+    "id": "28b30e659116",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The script of Indus Valley Civilization is/was ________.\nसिंधु घाटी सभ्यता की लिपि ________ है/थी।",
+    "options": [
+      "Brahmi / (ब्राह्मी)",
+      "Pali / (पाली)",
+      "Dravidian / (ड्रविडियन)",
+      "It is still unclear / (अस्पष्ट)"
+    ],
+    "answer": 4,
+    "explanation": "सिंधु घाटी सभ्यता की लिपि को अभी तक पढ़ा नहीं जा सका है, इसलिए यह अस्पष्ट (unclear) है।",
+    "topic": "History"
+  },
+  {
+    "id": "bad8f7c7ddfb",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Couple burial was found in which of the following Harappan sites?\nनिम्नलिखित में से किस हड़प्पा स्थल में युगल दफ़नाना पाया गया था?",
+    "options": [
+      "Mohenjodaro",
+      "Harappa",
+      "Chanhudaro",
+      "Lothal"
+    ],
+    "answer": 4,
+    "explanation": "लोथल से युगल शवाधान (couple burial) के साक्ष्य मिले हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "b4298908606a",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "On the bank of which river was Harappa situated?\nहड़प्पा किस नदी के तट पर स्थित था?",
+    "options": [
+      "Luni",
+      "Bhogava",
+      "Indus",
+      "Ravi"
+    ],
+    "answer": 4,
+    "explanation": "हड़प्पा शहर रावी नदी के तट पर बसा हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "a3f77d4b0ec5",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The main occupation of the people of the Indus Valley Civilization was _________.\nसिंधु घाटी सभ्यता के लोगों का मुख्य व्यवसाय _________ था।",
+    "options": [
+      "Agriculture",
+      "Warfare",
+      "Hunting",
+      "Fishing"
+    ],
+    "answer": 1,
+    "explanation": "सिंधु घाटी सभ्यता के लोगों का मुख्य व्यवसाय कृषि (Agriculture) था।",
+    "topic": "History"
+  },
+  {
+    "id": "70813d5af262",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "The social system of the Harappan people was...?\nहड़प्पा के लोगों की सामाजिक पद्धति... थी?",
+    "options": [
+      "fair egalitarian / उचित समतावादी",
+      "Slave-labour based / दास-श्रमिक आधारित",
+      "Varna-based / वर्ण-आधारित",
+      "Caste based / जाति आधारित"
+    ],
+    "answer": 1,
+    "explanation": "हड़प्पा समाज में स्पष्ट सामाजिक भेदभाव नहीं था, इसे उचित समतावादी माना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "8a69af706c06",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "Which statement is correct about the Harappan civilization?\nहड़प्पा की सभ्यता के बारे में कौन-सी उक्ति सही है ?",
+    "options": [
+      "They had knowledge of 'Ashwamedha' / उन्हें 'अश्वमेध' की जानकारी थी",
+      "Cow was sacred to them / गाय उनके लिए पवित्र थी",
+      "He started respecting 'Pashupati' / उन्होंने 'पशुपति' का सम्मान करना आरंभ किया",
+      "their culture was generally not stable / उनकी संस्कृति सामान्यतः स्थिर नहीं थी"
+    ],
+    "answer": 3,
+    "explanation": "हड़प्पा सभ्यता के लोग पशुपति और मातृदेवी की पूजा करते थे।",
+    "topic": "History"
+  },
+  {
+    "id": "94d7227fd5ca",
+    "video": "9qpgrFZuL1U",
+    "book": "gkgs",
+    "q": "To which era did the Harappan civilization belong?\nहड़प्पा की सभ्यता किस युग की थी?",
+    "options": [
+      "Bronze Age / कांस्य युग",
+      "Neolithic Age / नवपाषाण युग",
+      "Palaeolithic Age / पुरापाषाण युग",
+      "Iron Age / लौह युग"
+    ],
+    "answer": 1,
+    "explanation": "हड़प्पा सभ्यता को कांस्य युग (Bronze Age) की सभ्यता माना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "a660c1ce2a04",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "कन्नौज का युद्ध शेरशाह सूरी और हुमायूं के बीच लड़ा गया था:",
+    "options": [
+      "1534",
+      "1536",
+      "1538",
+      "1540"
+    ],
+    "answer": 4,
+    "explanation": "कन्नौज या बिलग्राम का युद्ध 1540 में शेर शाह सूरी और हुमायूं के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "14a02b52dc03",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "प्लासी का युद्ध किसके बीच लड़ा गया था?",
+    "options": [
+      "between Prithviraj Chauhan and Ibrahim Lodi",
+      "between Akbar and Babur",
+      "between Rana Sanga and Sher Shah Suri",
+      "between Siraj-ud-daulah and the British"
+    ],
+    "answer": 4,
+    "explanation": "प्लासी का युद्ध सिराज-उद्-दौला और ब्रिटिश ईस्ट इंडिया कंपनी (रॉबर्ट क्लाइव) के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "2ae6f47588a1",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "पानीपत की दूसरी लड़ाई कब हुई थी?",
+    "options": [
+      "21 April 1526",
+      "5 November 1556",
+      "21 May 1576",
+      "16 March 1527"
+    ],
+    "answer": 2,
+    "explanation": "पानीपत की दूसरी लड़ाई 5 नवंबर 1556 को अकबर और राजा हेमु के बीच हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "283e5d6f54f7",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "पानीपत की तीसरी लड़ाई किसके बीच लड़ी गई थी?",
+    "options": [
+      "Between Ahmad Shah Abdali and the Marathas",
+      "Between Rana Sanga and Sher Shah Suri",
+      "between Babur and Ibrahim Lodi",
+      "between Babur and the Afghans"
+    ],
+    "answer": 1,
+    "explanation": "पानीपत की तीसरी लड़ाई अहमद शाह अब्दाली और मराठा सेना के बीच लड़ी गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "d551f4d4a0b2",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "घाघरा का युद्ध कब हुआ था?",
+    "options": [
+      "6 May 1549",
+      "18 May 1519",
+      "6 May 1529",
+      "17 May 1539"
+    ],
+    "answer": 3,
+    "explanation": "घाघरा का युद्ध 6 मई 1529 को लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "3797c395cf84",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "तालीकोटा का युद्ध कब हुआ था?",
+    "options": [
+      "1555",
+      "1565",
+      "1545",
+      "1665"
+    ],
+    "answer": 2,
+    "explanation": "तालीकोटा का युद्ध 26 जनवरी 1565 को डेक्कन सल्तनत और विजयनगर साम्राज्य के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "089ed7cb7389",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "वांडीवाश का युद्ध कब हुआ था?",
+    "options": [
+      "1758",
+      "1760",
+      "1729",
+      "1739"
+    ],
+    "answer": 2,
+    "explanation": "वांडीवाश का युद्ध 1760 में ब्रिटिश और फ्रांसीसी सेना के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "a75c09bc1c8f",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "कर्नाल का युद्ध कब हुआ था?",
+    "options": [
+      "1778",
+      "1768",
+      "1729",
+      "1739"
+    ],
+    "answer": 4,
+    "explanation": "कर्नाल का युद्ध 24 फरवरी 1739 को नादिर शाह और मुगल सम्राट मुहम्मद शाह रंगीला के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "dd324a64bcab",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "प्रथम आंग्ल-सिख युद्ध कब हुआ था?",
+    "options": [
+      "1845-46",
+      "1857-58",
+      "1842-43",
+      "1890-91"
+    ],
+    "answer": 1,
+    "explanation": "प्रथम आंग्ल-सिख युद्ध 1845 से 1846 के बीच ईस्ट इंडिया कंपनी और सिख साम्राज्य के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "82830a33b815",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "प्राचीन पौराणिक एवं विश्व प्रसिद्ध हरिहरक्षेत्र मेला (सोनपुर मेला) कहाँ लगता है?",
+    "options": [
+      "बिहार",
+      "उत्तर प्रदेश",
+      "मध्य प्रदेश",
+      "गुजरात"
+    ],
+    "answer": 1,
+    "explanation": "सोनपुर मेला या हरिहरक्षेत्र मेला बिहार में आयोजित किया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "0fe24a108a97",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत में निम्नलिखित में से कौन-सा धार्मिक समुदाय मुख्य रूप से पतेती उत्सव मनाता है?",
+    "options": [
+      "हिन्दू",
+      "मुसलमान",
+      "सिख",
+      "पारसी"
+    ],
+    "answer": 4,
+    "explanation": "पतेती उत्सव मुख्य रूप से महाराष्ट्र, गोवा और गुजरात के पारसी समुदाय द्वारा मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "e991722ecf7a",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन-सा त्योहार त्रिपुरा से संबंधित है?",
+    "options": [
+      "बांग्ला",
+      "कांग चिंगबा",
+      "बिहू",
+      "खर्ची पूजा"
+    ],
+    "answer": 4,
+    "explanation": "खर्ची पूजा त्रिपुरा का प्रसिद्ध त्योहार है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "2e9fcb87a58b",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "बग्वाल मेला कहाँ आयोजित किया जाता है?",
+    "options": [
+      "अजमेर",
+      "उन्नाव",
+      "देवीधुरा",
+      "हरिद्वार"
+    ],
+    "answer": 3,
+    "explanation": "बग्वाल मेला देवीधुरा में आयोजित किया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "5b4d27941f40",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा महोत्सव गुवाहाटी के कामाख्या मंदिर से जुड़ा है?",
+    "options": [
+      "अम्बुबाची महोत्सव",
+      "मंडो महोत्सव",
+      "माजुली महोत्सव",
+      "सनबर्न फेस्टिवल"
+    ],
+    "answer": 1,
+    "explanation": "गुवाहाटी के कामाख्या मंदिर में प्रसिद्ध अम्बुबाची मेला आयोजित किया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "27d780e2bb3b",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत के किस राज्य में बंगला उत्सव मनाया जाता है?",
+    "options": [
+      "मेघालय",
+      "केरल",
+      "गोवा",
+      "झारखंड"
+    ],
+    "answer": 1,
+    "explanation": "बंगला उत्सव मेघालय राज्य में मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "2f0b7563a3c6",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "याओसांग उत्सव भारत के किस राज्य में मनाया जाता है?",
+    "options": [
+      "उत्तर प्रदेश",
+      "मणिपुर",
+      "राजस्थान",
+      "तमिलनाडु"
+    ],
+    "answer": 2,
+    "explanation": "याओसांग उत्सव पूर्वोत्तर राज्य मणिपुर में मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "d1050cd97f23",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "चापचार कुट उत्सव भारत के किस राज्य में मनाया जाता है?",
+    "options": [
+      "झारखंड",
+      "गोवा",
+      "मिजोरम",
+      "केरल"
+    ],
+    "answer": 3,
+    "explanation": "चापचार कुट महोत्सव मिजोरम में मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "fc5320716918",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "एशिया का पहला 'फ्लोटिंग फेस्टिवल' का आयोजन किस शहर में शुरू हुआ है?",
+    "options": [
+      "इम्फाल",
+      "कोयंबटूर",
+      "शिलांग",
+      "मंदसौर"
+    ],
+    "answer": 4,
+    "explanation": "गांधीसागर फ्लोटिंग फेस्टिवल एशिया का पहला फ्लोटिंग फेस्टिवल है जो मंदसौर, मध्य प्रदेश में शुरू हुआ।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "ee25dcde50b5",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस भारतीय राज्य में पाल्की त्योहार मनाया जाता है?",
+    "options": [
+      "गोवा",
+      "तमिलनाडु",
+      "महाराष्ट्र",
+      "आंध्र प्रदेश"
+    ],
+    "answer": 3,
+    "explanation": "पाल्की त्योहार महाराष्ट्र राज्य में मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "35286ff6aa85",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "सूरजकुंड अंतर्राष्ट्रीय शिल्प मेला का उद्घाटन किस राज्य में किया गया है?",
+    "options": [
+      "ओडिशा",
+      "तमिलनाडु",
+      "असम",
+      "हरियाणा"
+    ],
+    "answer": 4,
+    "explanation": "प्रसिद्ध सूरजकुंड अंतर्राष्ट्रीय शिल्प मेला फरीदाबाद, हरियाणा में आयोजित होता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "c88efd6b5d3a",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "'संगाई' उत्सव निम्नलिखित में से किस वर्ष मनाया जाता है?",
+    "options": [
+      "अरुणाचल प्रदेश",
+      "मणिपुर",
+      "नागालैंड",
+      "लद्दाख"
+    ],
+    "answer": 2,
+    "explanation": "संगाई महोत्सव एक सांस्कृतिक उत्सव है जो मणिपुर में मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "997239fa2e05",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "गंगासागर मेला निम्नलिखित में से किस राज्य में शुरू हुआ है?",
+    "options": [
+      "पश्चिम बंगाल",
+      "गुजरात",
+      "असम",
+      "तमिलनाडु"
+    ],
+    "answer": 1,
+    "explanation": "गंगासागर मेला पश्चिम बंगाल में आयोजित किया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "1d03039f6119",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत के किस राज्य में प्रत्येक वर्ष मोत्सु उत्सव मनाया जाता है?",
+    "options": [
+      "तमिलनाडु",
+      "कर्नाटक",
+      "नागालैंड",
+      "झारखंड"
+    ],
+    "answer": 3,
+    "explanation": "नागालैंड को 'लैंड ऑफ फेस्टिवल्स' कहा जाता है और मोत्सु उत्सव वहीं मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "848575f8ddc3",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत की पंचवर्षीय योजनाओं को अंतिम स्वीकृति कौन देता है?",
+    "options": [
+      "National Development Council / राष्ट्रीय विकास परिषद",
+      "Ministry of Finance / वित्त मंत्रालय",
+      "Planning Commission / योजना आयोग",
+      "President of India / भारत के राष्ट्रपति"
+    ],
+    "answer": 1,
+    "explanation": "भारत में पंचवर्षीय योजनाओं को अंतिम स्वीकृति राष्ट्रीय विकास परिषद (NDC) देती थी।",
+    "topic": "Economy"
+  },
+  {
+    "id": "06cdff4f1628",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत की पहली पंचवर्षीय योजना कब शुरू हुई थी?",
+    "options": [
+      "1949",
+      "1950",
+      "1952",
+      "1951"
+    ],
+    "answer": 4,
+    "explanation": "भारत की पहली पंचवर्षीय योजना 1951 से 1956 के बीच चलाई गई थी।",
+    "topic": "Economy"
+  },
+  {
+    "id": "bdf5a15fa0a6",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत की सबसे पहली पंचवर्षीय योजना किस मॉडल पर आधारित थी:",
+    "options": [
+      "Mahalanobis model / महालनोबिस मॉडल",
+      "Harrod Domar Model / हैरोड डोमर मॉडल",
+      "Bombay Plan / बॉम्बे योजना",
+      "None of these / इनमें से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "पहली पंचवर्षीय योजना हैरोड डोमर मॉडल पर आधारित थी जिसका मुख्य उद्देश्य कृषि का विकास था।",
+    "topic": "Economy"
+  },
+  {
+    "id": "91e4269c33de",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "नीति आयोग या नेशनल इंस्टीट्यूशन फॉर ट्रांसफॉर्मिंग इंडिया ने निम्नलिखित में से किस आयोग का स्थान लिया है?",
+    "options": [
+      "Public Service Commission / लोक सेवा आयोग",
+      "Civil Service Commission / सिविल सेवा आयोग",
+      "The Election Commission / चुनाव आयोग",
+      "The Planning Commission / योजना आयोग"
+    ],
+    "answer": 4,
+    "explanation": "1 जनवरी 2015 को योजना आयोग के स्थान पर नीति आयोग की स्थापना की गई थी।",
+    "topic": "Economy"
+  },
+  {
+    "id": "be6981a2dc1f",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "गरीबी हटाओ का नारा किस कार्यक्रम में दिया गया?",
+    "options": [
+      "7th five-year plan",
+      "3rd five year plan",
+      "6th five year plan",
+      "5th five year plan"
+    ],
+    "answer": 4,
+    "explanation": "पाँचवीं पंचवर्षीय योजना (1974-78) के दौरान 'गरीबी हटाओ' का नारा और 20 सूत्रीय कार्यक्रम शुरू किया गया था।",
+    "topic": "Economy"
+  },
+  {
+    "id": "ed6faaf5567d",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत ने किस पंचवर्षीय योजना में मिश्रित अर्थव्यवस्था का विकल्प चुना?",
+    "options": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+    ],
+    "answer": 2,
+    "explanation": "भारत ने दूसरी पंचवर्षीय योजना में मिश्रित अर्थव्यवस्था को अपनाया था।",
+    "topic": "Economy"
+  },
+  {
+    "id": "9c958bc48a00",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "योजना अवकाश कब घोषित किया गया?",
+    "options": [
+      "तीसरी योजना के बाद",
+      "चौथी योजना के बाद",
+      "पाँचवीं योजना के बाद",
+      "छठी योजना के बाद"
+    ],
+    "answer": 1,
+    "explanation": "तीसरी पंचवर्षीय योजना के बाद 1966 से 1969 तक योजना अवकाश (Plan Holiday) घोषित किया गया था।",
+    "topic": "Economy"
+  },
+  {
+    "id": "a88b45410d76",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "नीति आयोग के अध्यक्ष कौन हैं?",
+    "options": [
+      "Prime Minister",
+      "Home Minister",
+      "President of India",
+      "Finance Minister"
+    ],
+    "answer": 1,
+    "explanation": "भारत के प्रधानमंत्री नीति आयोग के अध्यक्ष होते हैं।",
+    "topic": "Economy"
+  },
+  {
+    "id": "dddee26a4617",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "जवाहर रोजगार योजना कब शुरू की गई थी:",
+    "options": [
+      "5th five year plan",
+      "6th five year plan",
+      "8th five year plan",
+      "7th five year plan"
+    ],
+    "answer": 4,
+    "explanation": "राजीव गांधी के प्रधानमंत्री कार्यकाल के दौरान 7वीं पंचवर्षीय योजना (1985-90) में जवाहर रोजगार योजना शुरू की गई थी।",
+    "topic": "Economy"
+  },
+  {
+    "id": "1e43f010d9b8",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "तीन वार्षिक योजनाएं निम्नलिखित अवधि के बीच शुरू की गई:",
+    "options": [
+      "1969 to 1972",
+      "1966 to 1969",
+      "1986 to 1989",
+      "1988 to 1991"
+    ],
+    "answer": 2,
+    "explanation": "1966 से 1969 की अवधि के दौरान तीन वार्षिक योजनाएं (योजना अवकाश) लागू की गई थीं।",
+    "topic": "Economy"
+  },
+  {
+    "id": "b4ae39bf334c",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "The main aim of the Eleventh Five Year Plan was",
+    "options": [
+      "Eradication of regional imbalances",
+      "Food, Work and Productivity",
+      "Inclusive Growth in all sectors",
+      "Eradication of Poverty"
+    ],
+    "answer": 3,
+    "explanation": "ग्यारहवीं पंचवर्षीय योजना का मुख्य उद्देश्य सभी क्षेत्रों में समावेशी विकास (Inclusive Growth) था।",
+    "topic": "Economy"
   }
 ]
