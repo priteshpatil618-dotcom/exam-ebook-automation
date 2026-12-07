@@ -15309,6 +15309,36 @@
     "topic": "Indian History"
   },
   {
+    "id": "0c7bfc1d9400",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "What was the main reason for Babar's victory in the battle of Panipat?",
+    "options": [
+      "His cavalry",
+      "Tulugama system",
+      "Military skills",
+      "Disunity Among Afghans"
+    ],
+    "answer": 2,
+    "explanation": "पानीपत के युद्ध में बाबर की जीत का मुख्य कारण उसकी तुलुगामा प्रणाली (Tulugama system) थी।",
+    "topic": "Indian History"
+  },
+  {
+    "id": "e9ac21e60a38",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who among the following is the only female historian to write the historical account of Mughal period during the Mughal Empire?",
+    "options": [
+      "Gulbadan Begum",
+      "Noorjahan Begum",
+      "Jahanara Begum",
+      "None of these"
+    ],
+    "answer": 1,
+    "explanation": "गुलबदन बेगम मुगल काल के दौरान हुमायूंनामा लिखने वाली एकमात्र महिला इतिहासकार थीं।",
+    "topic": "Indian History"
+  },
+  {
     "id": "1aa384a727ab",
     "video": "bo_IYsLdVyM",
     "book": "gkgs",
@@ -16056,6 +16086,66 @@
     ],
     "answer": 1,
     "explanation": "सोनपुर मेला या हरिहरक्षेत्र मेला बिहार में आयोजित किया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "0fe24a108a97",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "भारत में निम्नलिखित में से कौन-सा धार्मिक समुदाय मुख्य रूप से पतेती उत्सव मनाता है?",
+    "options": [
+      "हिन्दू",
+      "मुसलमान",
+      "सिख",
+      "पारसी"
+    ],
+    "answer": 4,
+    "explanation": "पतेती उत्सव मुख्य रूप से महाराष्ट्र, गोवा और गुजरात के पारसी समुदाय द्वारा मनाया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "e991722ecf7a",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन-सा त्योहार त्रिपुरा से संबंधित है?",
+    "options": [
+      "बांग्ला",
+      "कांग चिंगबा",
+      "बिहू",
+      "खर्ची पूजा"
+    ],
+    "answer": 4,
+    "explanation": "खर्ची पूजा त्रिपुरा का प्रसिद्ध त्योहार है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "2e9fcb87a58b",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "बग्वाल मेला कहाँ आयोजित किया जाता है?",
+    "options": [
+      "अजमेर",
+      "उन्नाव",
+      "देवीधुरा",
+      "हरिद्वार"
+    ],
+    "answer": 3,
+    "explanation": "बग्वाल मेला देवीधुरा में आयोजित किया जाता है।",
+    "topic": "Culture & Festivals"
+  },
+  {
+    "id": "5b4d27941f40",
+    "video": "Qgr2FdWv2lo",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा महोत्सव गुवाहाटी के कामाख्या मंदिर से जुड़ा है?",
+    "options": [
+      "अम्बुबाची महोत्सव",
+      "मंडो महोत्सव",
+      "माजुली महोत्सव",
+      "सनबर्न फेस्टिवल"
+    ],
+    "answer": 1,
+    "explanation": "गुवाहाटी के कामाख्या मंदिर में प्रसिद्ध अम्बुबाची मेला आयोजित किया जाता है।",
     "topic": "Culture & Festivals"
   },
   {

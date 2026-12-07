@@ -3000,6 +3000,69 @@
     }
   },
   {
+    "id": "b474d9450d75",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which edition of the ICC Men's T20 Cricket World Cup was played in 2026?",
+    "options": [
+      "8th",
+      "9th",
+      "10th",
+      "11th"
+    ],
+    "answer": 3,
+    "explanation": "2026 में ICC Men's T20 Cricket World Cup का 10वां संस्करण खेला गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "283fd5a50e64",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Who won the ICC Men's T20 Cricket World Cup 2026?",
+    "options": [
+      "India",
+      "England",
+      "South Africa",
+      "New Zealand"
+    ],
+    "answer": 1,
+    "explanation": "ICC Men's T20 Cricket World Cup 2026 का खिताब भारत (India) ने जीता।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "1d25863b203a",
+    "video": "bo_IYsLdVyM",
+    "book": "gkgs",
+    "q": "Which team did India defeat to win the ICC T20 Cricket World Cup 2026 title?",
+    "options": [
+      "Pakistan",
+      "England",
+      "South Africa",
+      "New Zealand"
+    ],
+    "answer": 4,
+    "explanation": "भारत ने 2026 T20 विश्व कप के फाइनल में न्यूजीलैंड को हराया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
     "id": "f060a0fe1690",
     "video": "bo_IYsLdVyM",
     "book": "gkgs",
