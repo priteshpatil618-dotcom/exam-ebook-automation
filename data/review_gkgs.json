@@ -1688,5 +1688,1294 @@
       "video_answer": 1,
       "note": "IOC has never had a female president as of now."
     }
+  },
+  {
+    "id": "bbc9566cce23",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में द्वisदन प्रणाली की विशेषता ...... के संविधान से ली गई है?",
+    "options": [
+      "फ्रांस",
+      "जर्मनी",
+      "दक्षिण अफ्रीका",
+      "ब्रिटेन"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय संविधान में द्विसदन प्रणाली की विशेषता ब्रिटेन के संविधान से ली गई है।",
+    "topic": "Indian Polity",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "d7cbac88e5d6",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "........ है का सर्वोच्च विधायी निकाय है।",
+    "options": [
+      "सर्वोच्च न्यायालय",
+      "राज्यसभा",
+      "लोकसभा",
+      "संसद"
+    ],
+    "answer": 3,
+    "explanation": "भारत की सर्वोच्च विधायी निकाय संसद है।",
+    "topic": "Indian Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "Question text contains garbled translation text."
+    }
+  },
+  {
+    "id": "fdeb6d3883c0",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारत में .......... स्तरों में अदालतें होती हैं।",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "भारत में न्यायपालिका तीन स्तरों (केंद्र, राज्य, जिला) पर कार्य करती है।",
+    "topic": "Indian Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "e835e4298f8e",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "विधानपरिषद के एक तिहाई सदस्य प्रत्येक ........ वर्ष में सेवानिवृत्त होते हैं।",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "विधानपरिषद के 1/3 सदस्य प्रत्येक 2 वर्ष पर सेवानिवृत्त होते हैं।",
+    "topic": "Indian Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "3c98877ee6f2",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के किस अनुच्छेद में राज्य में विधानसभा के गठन का प्रावधान है?",
+    "options": [
+      "165",
+      "168",
+      "163",
+      "167"
+    ],
+    "answer": 1,
+    "explanation": "राज्य में विधानसभा के गठन का प्रावधान अनुच्छेद 168 में है।",
+    "topic": "Indian Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Article 170 deals with the composition of legislative assemblies, 168 is for legislature constitution."
+    }
+  },
+  {
+    "id": "503a05773389",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा अनुच्छेद केवल गांधीवादी अनुच्छेद नहीं है?",
+    "options": [
+      "40",
+      "43",
+      "47",
+      "47"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 47 समाजवादी और गांधीवादी दोनों श्रेणियों में आता है।",
+    "topic": "GK GS",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "2ce54a6456f7",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "निम्नलिखित युग्मों में से कौन सा / से युग्म सुमेलित नहीं है?\nWhich of the following pairs is/are not correctly matched?",
+    "options": [
+      "और (b)",
+      "केवल (a)",
+      "केवल (c)",
+      "(c) और (d)"
+    ],
+    "answer": 2,
+    "explanation": "नाथु ला दर्रा सिक्किम में स्थित है, अरुणाचल प्रदेश में नहीं।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question refers to missing pairs (a), (b), (c)."
+    }
+  },
+  {
+    "id": "f4b1bb0f4b3f",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "निम्न में से कोन ठंडी स्थानीय पवन नहीं है?",
+    "options": [
+      "बिल्जार्ड / Blizard",
+      "पुर्गा / Purga",
+      "लेवेंटर / Leventar",
+      "योमा / Yoma"
+    ],
+    "answer": 4,
+    "explanation": "योमा जापान में बहने वाली गर्म स्थानीय हवा है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "4b7218653497",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "दुग्ध में कितना ऊर्जा अंश रहता है?",
+    "options": [
+      "3.6 x 10^6 जूल / किग्रा",
+      "3.2 x 10^6 जूल / किग्रा",
+      "3.7 x 10^6 जूल / किग्रा",
+      "5.3 x 10^6 जूल / किग्रा"
+    ],
+    "answer": 1,
+    "explanation": "दूध में ऊर्जा अंश 3.0 x 10^6 जूल प्रति किग्रा होता है।",
+    "topic": "Science",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b33aaf0601e5",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "निम्न में से कौन उपराष्ट्रपति सबसे पहले बने थे?",
+    "options": [
+      "जाकिर हुसैन / Zakir Hussain",
+      "वीवी गिरी / VV Giri",
+      "आर वेंकटraman / R Venkatraman",
+      "बीडी जत्ती / BD Jatti"
+    ],
+    "answer": 1,
+    "explanation": "एस राधाकृष्णन के बाद जाकिर हुसैन सबसे पहले उपराष्ट्रपति बने थे।",
+    "topic": "Polity",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "023d87441e13",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किन व्यक्तियों ने द्वितीय गोलमेज सम्मेलन में भाग लिया?",
+    "options": [
+      "1 और 2",
+      "1 और 3",
+      "1, 2 और 3",
+      "1, 3 और 4"
+    ],
+    "answer": 3,
+    "explanation": "महात्मा गांधी, सरोजिनी नायडू और मदन मोहन मालवीय ने द्वितीय गोलमेज सम्मेलन में भाग लिया था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Question text lacks the options list referred to by numbers."
+    }
+  },
+  {
+    "id": "304578304839",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "प्रारूप समिति में DP खेतान की जगह किसे नियुक्त किया गया था?\nWho was appointed to the Drafting Committee in place of D.P. Khaitan?",
+    "options": [
+      "बी एल मित्तल / BL Mittal",
+      "एन माधवराव / N Madhav Rao",
+      "टी कृष्णमाचारी / T Krishanamachari",
+      "डॉ. अम्बेडकर / Dr. Ambedkar"
+    ],
+    "answer": 3,
+    "explanation": "प्रारूप समिति में डी.पी. खेतान की मृत्यु के बाद उनकी जगह टी. कृष्णमाचारी को नियुक्त किया गया था।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "89a6eeb00497",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा महाद्वीप मकर पर स्थित है?\nWhich of the following continents lies on the Tropic of Capricorn?",
+    "options": [
+      "दक्षिण अमेरिका / South America",
+      "एशिया / Asia",
+      "अफ्रीका / Africa",
+      "ऑस्ट्रेलिया / Australia"
+    ],
+    "answer": 4,
+    "explanation": "ऑस्ट्रेलिया महाद्वीप मकर रेखा पर स्थित है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Multiple continents (South America, Africa, Australia) lie on the Tropic."
+    }
+  },
+  {
+    "id": "b9c6d65bf255",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "भारत के अटॉर्नी जनरल से کون सा आर्टिकल संबंधित है?",
+    "options": [
+      "अनुच्छेद 76 / Article 76",
+      "अनुच्छेद 79 / Article 79",
+      "अनुच्छेद 80 / Article 80",
+      "अनुच्छेद 81 / Article 81"
+    ],
+    "answer": 1,
+    "explanation": "भारत के अटॉर्नी जनरल से संबंधित अनुच्छेद 76 है।",
+    "topic": "Polity",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "5ff7beb6a979",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "सोर ऊर्जा से पूर्णतः विद्युतीकृत भारत का प्रथम गाँव है?",
+    "options": [
+      "साजिलीपल्ली / Sajilipalli",
+      "ग्वालपहाड़ी / Gwalpahari",
+      "कोचीन अंतर्राष्ट्रीय एयरपोर्ट / Kochin International Airport",
+      "सोलेक्सा / Soleksa"
+    ],
+    "answer": 1,
+    "explanation": "साजिलीपल्ली सौर ऊर्जा से पूर्णतः विद्युतीकृत भारत का पहला गाँव है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Modhera is usually the answer, options do not match"
+    }
+  },
+  {
+    "id": "08fe52f111db",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "निम्न लोक सेवाओं में से किनका उल्लेख संविधान में है? 1. भारतीय प्रशासनिक सेवा / Indian Administrative Service 2. भारतीय वन सेवा / Indian Forest Service 3. भारतीय पुलिस सेवा / Indian Police Service 4. अखिल भारतीय न्यायिक सेवा / All India Judicial Service 5. भारतीय विदेश सेवा / Indian Foreign Service",
+    "options": [
+      "1 और 3",
+      "1, 2 और 3",
+      "1, 3 और 5",
+      "1, 3, 4"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय संविधान में प्रशासनिक, पुलिस और न्यायिक सेवाओं का उल्लेख मिलता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1836de4783a2",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "निम्न में से कहां 2 स्तरीय पंचायती राज है?",
+    "options": [
+      "पश्चिम बंगाल / West Bengal",
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "केरल / Kerala"
+    ],
+    "answer": 3,
+    "explanation": "मध्य प्रदेश आदि राज्यों में द्वि-स्तरीय पंचायती राज व्यवस्था है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "01f3a4abbf73",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सुमेलित नहीं है? कृषि उत्पाद - राज्य (a) कॉफ़ी का सबसे बड़ा उत्पादक - कर्नाटक (b) आलू का सबसे बड़ा उत्पादक - मध्य प्रदेश (c) कपास का सबसे बड़ा उत्पादक - गुजरात (d) गेहूं का सबसे बड़ा उत्पादक - उत्तर प्रदेश",
+    "options": [
+      "Largest producer of coffee - Karnataka",
+      "Largest producer of potato - Madhya Pradesh",
+      "Largest producer of cotton - Gujarat",
+      "Largest producer of wheat - Uttar Pradesh"
+    ],
+    "answer": 2,
+    "explanation": "आलू का सबसे बड़ा उत्पादक राज्य उत्तर प्रदेश है, मध्य प्रदेश नहीं।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "6f8a7f457e26",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "सूची I को सूची II से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए - सूची I (बहुउद्देशीय परियोजनाएं) A. इडुक्की / Idukkki B. माताटीला / Matatila C. नागार्जुन सागर / Nagarjun Sagar D. पोचमपाद / Pochapad सूची II (नदियां) 1. बेतवा / Betva 2. गोदावरी / Godavari 3. कृष्णा / Krishna 4. पेरियार / Periyar",
+    "options": [
+      "4 1 3 2",
+      "2 1 4 3",
+      "4 1 2 3",
+      "1 3 4 2"
+    ],
+    "answer": 3,
+    "explanation": "इडुक्की पेरियार नदी पर, माताटीला बेतवा नदी पर, नागार्जुन सागर कृष्णा नदी पर स्थित है।",
+    "topic": "Geography",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "15ef8c48ae34",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "मच्छर क्वाइल में क्या प्रयुक्त होता है?",
+    "options": [
+      "कार्बन टेट्राक्लोराइड / Carbon tetrachloride",
+      "एथिल मार्केप्टन / Ethyl mercaptan",
+      "एलिथ्रिन / Allethrin",
+      "पाइरेथ्रीन / Pyrethrin"
+    ],
+    "answer": 4,
+    "explanation": "मच्छर क्वाइल में पाइरेथ्रीन का प्रयोग किया जाता है।",
+    "topic": "Science",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "565bd5f1a6b4",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "नियो नामक दुनिया की पहली व्यावसायिक ब्रेन-चिप को मंजूरी किस देश ने दी है?",
+    "options": [
+      "भारत / India",
+      "अमेरिका / America",
+      "फ्रांस / France",
+      "चीन / China"
+    ],
+    "answer": 2,
+    "explanation": "अमेरिका ने नियो नामक पहली व्यावसायिक ब्रेन-चिप को मंजूरी दी है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "d2ad1ac9d82a",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "नॉर्वे शतरंज 2026 का किताब जीतने वाले पहले भारतीय कौन बन गए हैं?",
+    "options": [
+      "डी. गुकेश / D. Gukesh",
+      "आर. प्रज्ञानंद / R. Praggnanandhaa",
+      "मयंक चक्रवर्ती / Mayank Chakraborty",
+      "अर्जुन एरीगैसी / Arjun Erigaisi"
+    ],
+    "answer": 2,
+    "explanation": "आर. प्रज्ञानंद नॉर्वे शतरंज का खिताब जीतने वाले पहले भारतीय बने हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "bb6b827135d4",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "फ्रांस में बिल ऑफ़ राइट्स कब जोड़ा गया?\nWhen was the Bill of Rights added in France?",
+    "options": [
+      "1215",
+      "1791",
+      "1789",
+      "1950"
+    ],
+    "answer": 3,
+    "explanation": "फ्रांस ने 1789 में बिल ऑफ़ राइट्स को अपने संविधान में जोड़ा था।",
+    "topic": "World History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "8c3f6f8792b6",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "संविधान का 73 वां संशोधन अधिनियम निम्नलिखित में से किन राज्यों पर लागू नहीं होता है?\n1. नागालैंड / Nagaland\n2. मिजोरम / Mizoram\n3. जम्मू और कश्मीर / Jammu Kashmir\n4. मेघालय / Meghalaya\nउपरोक्त कथनों में से कौन सा / से कथन सही नहीं है / हैं?\nWhich of the following states does the 73rd Amendment Act of the Constitution not apply to?\n1. Nagaland\n2. Mizoram\n3. Jammu and Kashmir\n4. Meghalaya\nWhich of the above statement(s) is/are not correct?",
+    "options": [
+      "1 और 2 / 1 and 2",
+      "1, 2 और 4 / 1, 2 and 4",
+      "1, 2, 3 और 4 / 1, 2, 3 and 4",
+      "2 और 3 / 2 and 3"
+    ],
+    "answer": 3,
+    "explanation": "संविधान का 73वां संशोधन अधिनियम नागालैंड, मिजोरम, जम्मू और कश्मीर, और मेघालय में लागू नहीं होता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "361c7a4ccf3c",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "निम्नलिखित कथनों पर विचार कीजिए -\n1. हाथी परियोजना 1 वर्ष 1992 में प्रारंभ हुई।\n2. बाघ परियोजना की शुरुआत 1 वर्ष 1975 में हुई।\n3. मणिपुर थामिन परियोजना वर्ष 1977 में प्रारंभ की गयी।\nउपरोक्त कथनों में से कौन सा / से कथन सही है / हैं?\nConsider the following statements -\n1. Elephant project was started in the year 1992.\n2. Tiger project was started in the year 1975.\n3. Manipur Thamin project was started in the year 1977.\nWhich of the above statement(s) is/are correct?",
+    "options": [
+      "1, 2 और 3 / 1, 2 and 3",
+      "1 और 3 / 1 and 3",
+      "2 और 3 / 2 and 3",
+      "केवल 1 / Only 1"
+    ],
+    "answer": 2,
+    "explanation": "हाथी परियोजना 1992 में और मणिपुर थामिन परियोजना 1977 में शुरू हुई थी।",
+    "topic": "Environment",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "da97fd041ad6",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "उम्दत उल निस्सा किसकी उपाधि थी?\nWhose title was Umdat-ul-Nisa?",
+    "options": [
+      "कुतुबुद्दीन ऐबक / Kutubuddin Aibak",
+      "इल्तुतमिश / Iltutmish",
+      "रजिया सुल्तान / Razia Sultan",
+      "अलाउद्दीन खिलजी / Alauddin Khilji"
+    ],
+    "answer": 3,
+    "explanation": "उम्दत उल निस्सा रजिया सुल्तान की उपाधि थी।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Umdat-ul-Nisa was a title of Jahanara or a Mughal princess, not listed options."
+    }
+  },
+  {
+    "id": "956f074ee3e5",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "लोकसभा की कार्यवाही में भाग लेने का अधिकारी कौन नहीं होता है?",
+    "options": [
+      "भारत का महालेखा परीक्षक एवं नियंत्रक / Comptroller and Auditor General of India",
+      "भारत का एटॉर्नी जनरल (महानायवादी) / Attorney General of India",
+      "सॉलिसिटर जनरल (महान्यायधिक्कर्ता) / Solicitor General of India",
+      "भारत के राष्ट्रपति का सचिव / Secretary to the President of India"
+    ],
+    "answer": 4,
+    "explanation": "भारत के राष्ट्रपति का सचिव लोकसभा की कार्यवाही में भाग नहीं ले सकता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "f231dccd639c",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "सही मिलान कीजिए -\nA. कशेरुक् / Vertebra\nB. फीमर / Femur\nC. क्रेनियम / Cranium\nD. ह्यूमरस / Humerus bones",
+    "options": [
+      "1. हाथ / Hand\n2. 33 कशेरुकाएं / 33 vertebrae\n3. पैर / Leg\n4. 8 हड्डियों का बना / Made of 8",
+      "2 3 4 1",
+      "3 4 1 2",
+      "4 1 2 3"
+    ],
+    "answer": 2,
+    "explanation": "कशेरुकाएं 33, फीमर पैर में, क्रेनियम कपाल में 8 तथा ह्यूमरस हाथ में होती है।",
+    "topic": "Biology",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "25b1989af505",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "किसके जन्मदिवस को 28 जून को गरीब दिवस मनाते है?",
+    "options": [
+      "पीवी नरसिम्हाराव / PV Narsimha Rao",
+      "मोरारजी देसाई / Morarji Desai",
+      "नेताजी सुभाष चंद्र बोस / Netaji Subhash Chandra Bose",
+      "चौधरी चरण सिंह / Chaudhary Charan Singh"
+    ],
+    "answer": 1,
+    "explanation": "पीवी नरसिम्हाराव के जन्मदिवस को 28 जून को गरीब दिवस के रूप में मनाया जाता है।",
+    "topic": "GK",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "46b2e661d36c",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "द्वितीय परिसीमन आयोग का गठन किस वर्ष हुआ था?",
+    "options": [
+      "1952",
+      "1963",
+      "1973",
+      "2002"
+    ],
+    "answer": 2,
+    "explanation": "प्रथम परिसीमन आयोग 1952 में, द्वितीय 1963 में, तृतीय 1973 में और चतुर्थ 2002 में गठित हुआ था।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fd41f5c31732",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "बैंगन में नीला रंग का क्या कारण है?",
+    "options": [
+      "कवरेस्टिटिन / Quercetin",
+      "सोलोनिन / Solanine",
+      "कुरुकुमीन / Curcumin",
+      "बीटानीन / Betanin"
+    ],
+    "answer": 4,
+    "explanation": "बैंगन और सलजम का नीला रंग बीटानीन के कारण होता है।",
+    "topic": "Biology",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "cfb0ec868ced",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "सबसे प्राचीन कार्यक्रम / योजना कौन सा है?",
+    "options": [
+      "14 बैंकों का राष्ट्रीयकरण / Nationalisation of 14 banks",
+      "हरित क्रांति / Green Revolution",
+      "सामुदायिक विकास परिषद / Community Development Council",
+      "बीस सूत्री कार्यक्रम / Twenty-Point Programme"
+    ],
+    "answer": 3,
+    "explanation": "सामुदायिक विकास कार्यक्रम 1952 में शुरू हुआ था जो सबसे प्राचीन है।",
+    "topic": "Economy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "3dd5b538bdea",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "भारत के 27वें नौसेना प्रमुख के रूप में किसे नियुक्त किया गया है? / Who has been appointed as India's 27th Chief of Naval Staff?",
+    "options": [
+      "संजय भल्ला / Sanjay Bhalla",
+      "कृष्णा स्वामीनाथन / Krishna Swaminathan",
+      "समीर सक्सैना / Sameer Saxena",
+      "एन एस राजा सुब्रमणि / N S Raja Subramani"
+    ],
+    "answer": 2,
+    "explanation": "भारत के 27वें नौसेना प्रमुख कृष्णा स्वामीनाथन को नियुक्त किया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Verify 27th naval chief appointment"
+    }
+  },
+  {
+    "id": "200b601ca731",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "दक्षिण भारत की उच्चतम चोटी कौन सी है? / Which is the highest peak in South India?",
+    "options": [
+      "महेन्द्रगिरी / Mahendragiri",
+      "डोडਾਬेटा / Dodabeta",
+      "अनाईमुडी / Anaimudi",
+      "कालुसबाइ / Kalusbai"
+    ],
+    "answer": 3,
+    "explanation": "दक्षिण भारत की सबसे ऊंची चोटी अनाईमुडी है।",
+    "topic": "Geography",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "79f83b6c11b3",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "इंडियन प्रीमियर लीग 2021 का खिताब किस टीम ने जीता है-",
+    "options": [
+      "मुंबई इंडियंस",
+      "कोलकाता नाइट राइडर्स",
+      "राजस्थान रॉयल्स",
+      "चेन्नई सुपर किंग्स"
+    ],
+    "answer": 4,
+    "explanation": "आईपीएल 2021 का खिताब चेन्नई सुपर किंग्स ने जीता था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "70f1affd25af",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "In which battle did Chandragupta Maurya defeat Alexander's successor, Seleucus Nicator?\nचंद्रगुप्त मौर्य ने सिकंदर के उत्तराधिकारी सेल्युकस निकेटर को किस युद्ध में हराया था?",
+    "options": [
+      "Battle of Kalinga",
+      "Battle of Pataliputra",
+      "Battle of the Indus",
+      "Battle of Magadha"
+    ],
+    "answer": 3,
+    "explanation": "चंद्रगुप्त मौर्य ने सेल्युकस निकेटर को सिंधु नदी के पास 305-303 ईसा पूर्व में हराया था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Correct option (Seleucid-Mauryan War) is missing from the options"
+    }
+  },
+  {
+    "id": "3c7cc6caadd6",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the 62nd edition of the 'Munich Security Conference' (MSC) held in February 2026?\n'म्यूनिख सुरक्षा सम्मेलन (MSC) 2026' का 62वां संस्करण कहाँ संपन्न हुआ है ?",
+    "options": [
+      "Germany",
+      "France",
+      "New York",
+      "Geneva"
+    ],
+    "answer": 1,
+    "explanation": "म्यूनिख सुरक्षा सम्मेलन 2026 का आयोजन जर्मनी में किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "0c7efab3a517",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the 'World Government Summit 2026' held in February 2026?\nफरवरी 2026 में, 'विश्व सरकार शिखर सम्मेलन 2026!' कहाँ आयोजित हुआ है?",
+    "options": [
+      "New Delhi, India",
+      "Riyadh, Saudi Arabia",
+      "Dubai, UAE",
+      "Geneva, Switzerland"
+    ],
+    "answer": 3,
+    "explanation": "विश्व सरकार शिखर सम्मेलन 2026 दुबई, यूएई में आयोजित किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "d94e2c13c80b",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the world's largest telecom conference 'Mobile World Congress 2026' held in March 2026?\nमार्च 2026 में दुनिया का सबसे बड़ा दूरसंचार सम्मेलन मोबाइल वर्ल्ड कांग्रेस 2026' कहाँ आयोजित हुआ है?",
+    "options": [
+      "New Delhi, India",
+      "Paris, France",
+      "Dubai, UAE",
+      "Barcelona, Spain"
+    ],
+    "answer": 4,
+    "explanation": "मोबाइल वर्ल्ड कांग्रेस 2026 बार्सीलोना, स्पेन में आयोजित की गई थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "23d0fa0dfa36",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the 29th meeting of the 'National Tiger Conservation Authority (NTCA)' held in July 2026, during which the Centre of Excellence on Human-Wildlife Conflict was inaugurated?\nजुलाई 2026 में 'राष्ट्रीय बाघ संरक्षण प्राधिकरण (NTCA)' की 29वीं बैठक कहाँ आयोजित हुई है, जिसमें मानव-वन्यजीव संघर्ष उत्कृष्टता केंद्र का उद्घाटन किया गया?",
+    "options": [
+      "Chennai, Tamil Nadu",
+      "Dehradun, Uttarakhand",
+      "Mysore, Karnataka",
+      "Coimbatore, Tamil Nadu"
+    ],
+    "answer": 4,
+    "explanation": "एनटीसीए की 29वीं बैठक कोयंबटूर, तमिलनाडु में आयोजित की गई थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "ee6436d535ac",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the second edition of the India Green Hydrogen Summit held in July 2026?\nजुलाई 2026 में 'भारत ग्रीन हाइड्रोजन शिखर सम्मेलन' का दूसरा संस्करण कहाँ आयोजित हुआ है?",
+    "options": [
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru",
+      "Gandhinagar"
+    ],
+    "answer": 1,
+    "explanation": "भारत ग्रीन हाइड्रोजन शिखर सम्मेलन का दूसरा संस्करण नई दिल्ली में आयोजित हुआ।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "45d567164675",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where is the Asia-Pacific Economic Cooperation (APEC) Summit 2025 held?\n'एशिया-प्रशांत आर्थिक सहयोग (APEC)' शिखर सम्मेलन 2025 कहाँ आयोजित हुआ है?",
+    "options": [
+      "Gyeongju, South Korea",
+      "Tokyo, Japan",
+      "Sydney, Australia",
+      "Wellington, New Zealand"
+    ],
+    "answer": 1,
+    "explanation": "APEC शिखर सम्मेलन 2025 ग्योंगजू, दक्षिण कोरिया में आयोजित हुआ।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "187c9abdd243",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the 49th session of the Codex Alimentarius Commission (CAC-49) held in July 2026?\nजुलाई 2026 में 'कोडेक्स एलimentेरियस आयोग (CAC-49) का 49वां सत्र' कहाँ आयोजित किया गया है?",
+    "options": [
+      "Geneva, Switzerland",
+      "Rome, Italy",
+      "Paris, France",
+      "Vienna, Austria"
+    ],
+    "answer": 1,
+    "explanation": "CAC-49 का सत्र जनेवा, स्विट्जरलैंड में आयोजित किया गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "f96372b7d093",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Who inaugurated the first 'India-AI Impact Summit' held in New Delhi in February 2026?\nफरवरी 2026 में नई दिल्ली में आयोजित पहले 'इंडिया-एआई इम्पैक्ट समिट' का उद्घाटन किसने किया?",
+    "options": [
+      "Ashwini Vaishnaw",
+      "Narendra Modi",
+      "Droupadi Murmu",
+      "S. Jaishankar"
+    ],
+    "answer": 2,
+    "explanation": "इंडिया-एआई इम्पैक्ट समिट का उद्घाटन प्रधानमंत्री नरेंद्र मोदी ने किया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "185df500a0b7",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which city will host the 'India Steel Summit 2026'?\n'भारत स्टील सम्मेलन 2026' की मेजबानी कौन सा शहर करेगा?",
+    "options": [
+      "Hyderabad",
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "answer": 2,
+    "explanation": "भारत स्टील सम्मेलन 2026 की मेजबानी नई दिल्ली करेगा।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "4e3905c9685e",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "In which Indian city will the '5th Coast Guard Global Summit (CGGS)' be held in the year 2027?\nवर्ष 2027 में '5वें तटरक्षक ग्लोबल समिट (CGGS)' का आयोजन किस भारतीय शहर में किया जाएगा?",
+    "options": [
+      "Mumbai",
+      "Kochi",
+      "New Delhi",
+      "Surat"
+    ],
+    "answer": 3,
+    "explanation": "5वां तटरक्षक ग्लोबल समिट 2027 नई दिल्ली में आयोजित किया जाएगा।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "c0235305de8a",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the 'Third India-Australia Annual Summit' held in July 2026?\nजुलाई 2026 में 'तीसरे भारत-ऑस्ट्रेलिया वार्षिक शिखर सम्मेलन' का आयोजन कहाँ हुआ है?",
+    "options": [
+      "Melbourne, Australia",
+      "New Delhi, India",
+      "Tokyo, Japan",
+      "Brisbane, Australia"
+    ],
+    "answer": 1,
+    "explanation": "तीसरा भारत-ऑस्ट्रेलिया वार्षिक शिखर सम्मेलन मेलबर्न, ऑस्ट्रेलिया में आयोजित हुआ।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "10b8003c2597",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "In which city was the '12th BRICS Labour and Employment Ministers (LEMM)' meeting held under India's BRICS presidency in July 2026?\nभारत ने ब्रिक्स की अध्यक्षता के तहत '12वीं ब्रिक्स श्रम एवं रोजगार मंत्रियों (LEMM)' की बैठक किस शहर में आयोजित की है?",
+    "options": [
+      "Hyderabad, Telangana",
+      "Bhubaneswar, Odisha",
+      "Kurukshetra, Haryana",
+      "Jamshedpur, Jharkhand"
+    ],
+    "answer": 1,
+    "explanation": "12वीं BRICS लेबर एंड एंप्लॉयमेंट मंत्रियों की बैठक हैदराबाद, तेलंगाना में आयोजित हुई।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "60237c72b53c",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where has the '14th Ministerial Conference (MC14) of the World Trade Organization (WTO)' been held in March 2026?\nमार्च 2026 में 'विश्व व्यापार संगठन (WTO) का 14वां मंत्रीस्तरीय सम्मेलन (MC14)' कहाँ आयोजित किया गया है?",
+    "options": [
+      "Abu Dhabi, UAE",
+      "Yaoundé, Cameroon",
+      "Nairobi, Kenya",
+      "Geneva, Switzerland"
+    ],
+    "answer": 2,
+    "explanation": "डब्ल्यूटीओ का 14वां मंत्रीस्तरीय सम्मेलन याउंडे, कैमरून में आयोजित किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "6b538087ae50",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which country is hosting the '52nd G7 Summit' in June 2026, which PM Narendra Modi has gone to attend?\nजून 2026 में कौन सा देश '52वें G7 शिखर सम्मेलन' की मेजबानी कर रहा है, जिसमें पीएम नरेंद्र मोदी हिस्सा लेने गए हैं?",
+    "options": [
+      "Canada",
+      "Italy",
+      "France",
+      "Germany"
+    ],
+    "answer": 3,
+    "explanation": "52वां G7 शिखर सम्मेलन फ्रांस द्वारा आयोजित किया जा रहा है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "da503157b954",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the ASSOCHAM national conference on the theme \"Electric Mobility: Making India an Electric Mobility Hub for a Developed India\" organized in July 2026?\n\"इलेक्ट्रिक मोबिलिटी: विकसित भारत के लिए भारत को इलेक्ट्रिक मोबिलिटी हब बनाना\" विषय पर ASSOCHAM राष्ट्रीय सम्मेलन का आयोजन कहाँ किया गया था?",
+    "options": [
+      "Bengaluru",
+      "Mumbai",
+      "New Delhi",
+      "Chennai"
+    ],
+    "answer": 3,
+    "explanation": "ASSOCHAM का यह राष्ट्रीय सम्मेलन नई दिल्ली में आयोजित किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "f6a46fc986c1",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where was the '36th NATO Summit' held in July 2026?\n36वें नाटो शिखर सम्मेलन' कहाँ आयोजित हुआ है?",
+    "options": [
+      "Istanbul, Türkiye",
+      "Ankara, Türkiye",
+      "The Hague, Netherlands",
+      "Washington, USA"
+    ],
+    "answer": 2,
+    "explanation": "36वां नाटो शिखर सम्मेलन अंकारा, तुर्की में आयोजित हुआ।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "8a4c6cfbca30",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where did the Competition Commission of India (CCI) host the meeting of the heads of BRICS competition authorities under India's BRICS presidency in August 2026?\nभारतीय प्रतिस्पर्धा आयोग (CCI) ने भारत की ब्रिक्स अध्यक्षता के तहत 'ब्रिक्स प्रतिस्पर्धा प्राधिकरणों' के प्रमुखों की बैठक की मेजबानी कहाँ की है?",
+    "options": [
+      "Jaipur, Rajasthan",
+      "New Delhi, India",
+      "Bengaluru, Karnataka",
+      "Udaipur, Rajasthan"
+    ],
+    "answer": 4,
+    "explanation": "ब्रिक्स प्रतिस्पर्धा प्राधिकरणों के प्रमुखों की यह बैठक उदयपुर, राजस्थान में हुई।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "7211f0f50c16",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which Indian city hosted the meetings of the 'BRICS Environment Working Group' and the '12th Environment Ministers' on August 17-18, 2026?\n17-18 अगस्त 2026 को 'ब्रिक्स (BRICS) पर्यावरण कार्य समूह और 12वें पर्यावरण मंत्रियों की बैठकों की मेजबानी किस भारतीय शहर ने की है?",
+    "options": [
+      "New Delhi",
+      "Jaipur",
+      "Lucknow",
+      "Hyderabad"
+    ],
+    "answer": 1,
+    "explanation": "ब्रिक्स पर्यावरण कार्य समूह और पर्यावरण मंत्रियों की इस बैठक की मेजबानी नई दिल्ली ने की।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "7d8e081638af",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which country hosted the '8th BRICS Youth Energy Summit 2026', held virtually in August 2026?\nअगस्त 2026 में वर्चुअल माध्यम से आयोजित '8वें ब्रिक्स युवा ऊर्जा शिखर सम्मेलन 2026' की मेजबानी किस देश ने की है?",
+    "options": [
+      "India",
+      "Russia",
+      "China",
+      "Brazil"
+    ],
+    "answer": 1,
+    "explanation": "8वें ब्रिक्स यूथ एनर्जी समिट 2026 की मेजबानी भारत ने की थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "9f4ba149c232",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Where did President Droupadi Murmu inaugurate the three-day international seminar 'Saushrutam 2026' in July 2026?\nराष्ट्रपति द्रौपदी मुर्मू ने तीन दिवसीय अंतरराष्ट्रीय सेमिनार 'सौश्रुतम् 2026' का उद्घाटन कहाँ किया है?",
+    "options": [
+      "Varanasi",
+      "Bengaluru",
+      "Jaipur",
+      "New Delhi"
+    ],
+    "answer": 4,
+    "explanation": "अंतरराष्ट्रीय सेमिनार 'सौश्रुतम् 2026' का उद्घाटन नई दिल्ली में किया गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Future event details unverified."
+    }
+  },
+  {
+    "id": "1e0a3d94d423",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "निम्नलिखित न्यायिक घटनाओं को कालानुक्रमिक क्रम में व्यवस्थित कीजिए:",
+    "options": [
+      "1-2-3",
+      "3-2-1",
+      "2-1-3",
+      "3-1-2"
+    ],
+    "answer": 1,
+    "explanation": "बेरूबारी यूनियन केस 1960 में, केशवानंद भारती केस 1973 में और एस.आर. बोम्हाई केस 1994 में आया था।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Judicial events list missing from the question text."
+    }
+  },
+  {
+    "id": "cd109456226e",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "पुराना किला के निर्माण में मुख्य रूप से निम्नलिखित में से किस निर्माण सामग्री का उपयोग किया गया था?",
+    "options": [
+      "Granite and lime plaster",
+      "Concrete and red bricks",
+      "Sandstone and marble",
+      "Wood and terracotta"
+    ],
+    "answer": 3,
+    "explanation": "पुराना किला के निर्माण में मुख्य रूप से बलुआ पत्थर (Sandstone) और संगमरमर का उपयोग किया गया था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Correct building material (rubble masonry/quartzite) missing from options."
+    }
+  },
+  {
+    "id": "4a1ef7802331",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "किस राज्य ने र्यंडिया रेशम के लिए भौगोलिक संकेत (जीआई) टैग हासिल किया है?",
+    "options": [
+      "Assam",
+      "Mizoram",
+      "Meghalaya",
+      "Sikkim"
+    ],
+    "answer": 2,
+    "explanation": "मेघालय राज्य ने र्यंडिया रेशम के लिए जीआई टैग हासिल किया है।",
+    "topic": "GK-GS",
+    "why": {
+      "status": "broken",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "Typo in question: r्यंडिया"
+    }
+  },
+  {
+    "id": "0ce547fbb2ce",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी कथन सही हैं?\nI. In federal government, power is distributed among the legislature, executive and judiciary.\nII. Due to political competition in a democracy, social divisions get reflected in politics.\nIII. Communal politics is based on the belief that one religion is superior to that of others.",
+    "options": [
+      "I and II",
+      "I, II and III",
+      "I and III",
+      "II and III"
+    ],
+    "answer": 1,
+    "explanation": "फेडरल सरकार में शक्तियों का विभाजन होता है, और राजनीति में सामाजिक विभाजन और सांप्रदायिक राजनीति के बारे में तीनों कथन सही हैं।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "896301863671",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "अनुष्ठानों से संबंधित वेद को क्या कहते हैं?",
+    "options": [
+      "Rigveda ऋग्वेद",
+      "Yajurveda यजुर्वेद",
+      "Samaveda सामवेद",
+      "Atharvaveda अथर्ववेद"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "topic": "History",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
   }
 ]

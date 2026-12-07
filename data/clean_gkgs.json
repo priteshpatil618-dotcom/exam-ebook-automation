@@ -10039,5 +10039,4807 @@
     "answer": 1,
     "explanation": "एसेज ऑन गीता अरविंद घोष की प्रसिद्ध रचना है।",
     "topic": "GK GS"
+  },
+  {
+    "id": "772c0a074ea3",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान का निम्नलिखित में से कौन सा उपबंध कनाडा के संविधान से लिया गया है?",
+    "options": [
+      "न्यायपालिका की स्वतंत्रता",
+      "गणराज्य की संकल्पना",
+      "उच्चतम न्यायालय का परामर्शदायी क्षेत्राधिकार",
+      "समवर्ती सूची की संकल्पना"
+    ],
+    "answer": 3,
+    "explanation": "उच्चतम न्यायालय का परामर्शदायी क्षेत्राधिकार कनाडा के संविधान से लिया गया है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "d11d725a744a",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में मौलिक कर्तव्यों की अवधारणा किस देश के संविधान से ली गई है?",
+    "options": [
+      "इंग्लैंड",
+      "जर्मनी",
+      "अमेरिका",
+      "सोवियत संघ"
+    ],
+    "answer": 4,
+    "explanation": "मौलिक कर्तव्यों की अवधारणा सोवियत संघ (USSR) से ली गई है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "a2a84baefaaa",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में विधि द्वारा स्थापित प्रक्रिया की अवधारणा निम्नलिखित में से किस देश से ली गई है?",
+    "options": [
+      "ब्रिटेन",
+      "फ्रांस",
+      "जापान",
+      "अमेरिका"
+    ],
+    "answer": 3,
+    "explanation": "विधि द्वारा स्थापित प्रक्रिया जापान के संविधान से ली गई है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "413726e18cc5",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के भाग VII का लोप किया गया है। यह निम्नलिखित में से किससे संबंधित है?",
+    "options": [
+      "संपत्ति से संबंधित उपबंध",
+      "पहली अनुसूची के भाग 'ख' में आने वाले राज्य",
+      "दूसरी अनुसूची के भाग 'क' में आने वाले राज्यों में सशस्त्र बल",
+      "संसद में आंग्ल भारतीय समुदायों के लिए आरक्षण"
+    ],
+    "answer": 2,
+    "explanation": "भाग VII पहली अनुसूची के भाग 'ख' में आने वाले राज्यों से संबंधित था जिसे हटा दिया गया है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "2c2729fe2123",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के किस अध्याय में जनता को गारंटी मूल अधिकार दिए गए हैं?",
+    "options": [
+      "भाग II",
+      "भाग I",
+      "भाग IV",
+      "भाग III"
+    ],
+    "answer": 4,
+    "explanation": "मूल अधिकार भारतीय संविधान के भाग III में दिए गए हैं।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "3c13bb074b52",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के निम्नलिखित में से किस अनुच्छेद में भारत के राष्ट्रपति पर महाभियोग की प्रक्रिया का उल्लेख है?",
+    "options": [
+      "60",
+      "59",
+      "62",
+      "61"
+    ],
+    "answer": 4,
+    "explanation": "राष्ट्रपति पर महाभियोग का उल्लेख अनुच्छेद 61 में है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "f143a1a24595",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के किस अनुच्छेद का सम्बन्ध भारत के नियंत्रक - महालेखापरीक्षक की सम्परीक्षा प्रतिवेदन से है?",
+    "options": [
+      "148",
+      "150",
+      "151",
+      "149"
+    ],
+    "answer": 3,
+    "explanation": "CAG की रिपोर्ट से संबंधित अनुच्छेद 151 है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "26b85b211872",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान का अनुच्छेद 76 निम्नलिखित में से किसके कार्यालय से संबंधित है?",
+    "options": [
+      "प्रधानमंत्री",
+      "राष्ट्रपति",
+      "उपराष्ट्रपति",
+      "महान्यायवादी"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 76 महान्यायवादी (Attorney General) से संबंधित है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "f5fc877986be",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान का अनुच्छेद 243K निम्नलिखित में से किससे संबंधित है?",
+    "options": [
+      "पंचायत की अवधि",
+      "पंचायत की सदस्यता के लिए निरर्हताओं के आधार",
+      "पंचायत में पदों का आरक्षण",
+      "पंचायत के लिए निर्वाचन"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 243K पंचायतों के लिए निर्वाचन से संबंधित है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "c8f5a1d425e1",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के कौनसे अनुच्छेद में कहा गया है कि 'विधानमंडल के विश्रान्तिकाल के दौरान अध्यादेश प्रख्यापित करने की राज्यपाल के पास शक्ति है?",
+    "options": [
+      "212",
+      "214",
+      "213",
+      "210"
+    ],
+    "answer": 3,
+    "explanation": "राज्यपाल की अध्यादेश जारी करने की शक्ति अनुच्छेद 213 में है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "2d391ce9fb1f",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान की सातवीं अनुसूची की राज्य सूची में निम्नलिखित में से किसका उल्लेख है?",
+    "options": [
+      "रेलवे",
+      "दांव और स्यूत",
+      "अंतर्राज्यीय व्यापार और वाणिज्य",
+      "डाकघर बचत बैंक"
+    ],
+    "answer": 2,
+    "explanation": "दांव और स्यूत (Betting and gambling) राज्य सूची का विषय है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "0478b2559d8e",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन भारतीय संविधान की 7वीं अनुसूची की संघ सूची के अंतर्गत आता है?",
+    "options": [
+      "लोक स्वास्थ्य और स्वच्छता",
+      "लोक व्यवस्था",
+      "अस्पताल और शौचालय",
+      "बाट तथा माप के मानक संस्थापित करना"
+    ],
+    "answer": 4,
+    "explanation": "बाट तथा माप के मानक संघ सूची के अंतर्गत आते हैं।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "7db6e0fb1db8",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "सातवीं अनुसूची की समवर्ती सूची में ...... से संबंधित उपबन्ध नहीं है?",
+    "options": [
+      "आर्थिक और सामाजिक योजना",
+      "वन",
+      "भूमि और भवनों पर कर",
+      "औद्योगिक और श्रम विवाद"
+    ],
+    "answer": 3,
+    "explanation": "भूमि और भवनों पर कर राज्य सूची का विषय है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "1b4fe3e35102",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "1963 में निम्नलिखित में से कौन सा राज्य एक अलग राज्य बनकर उभरा था?",
+    "options": [
+      "त्रिपुरा",
+      "नागालैंड",
+      "अरुणाचल प्रदेश",
+      "मिजोरम"
+    ],
+    "answer": 2,
+    "explanation": "1963 में नागालैंड एक अलग राज्य के रूप में उभरा था।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "09e6297fc66d",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के अनुच्छेद 5 में किसका उल्लेख है?",
+    "options": [
+      "संविधान के अंत पर नागरिकता के संबंध में",
+      "संविधान के बारे में",
+      "नागरिकों के मूल कर्तव्य के बारे में",
+      "संविधान के प्रारंभ पर नागरिकता के सम्बन्ध में"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 5 संविधान के प्रारंभ पर नागरिकता के संबंध में है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "ea987279e881",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा भारतीय संविधान के स्वतंत्रता के अधिकार का एक प्रकार नहीं है?",
+    "options": [
+      "भाषण की स्वतंत्रता आदि के सम्बन्ध में कुछ अधिकारों का संरक्षण",
+      "जीवन और व्यक्तिगत स्वतंत्रता का संरक्षण",
+      "सशस्त्र असेंबली के लिए अपराध",
+      "अपराधों के लिए सजा के सम्बन्ध में संरक्षण"
+    ],
+    "answer": 3,
+    "explanation": "सशस्त्र असेंबली की स्वतंत्रता मौलिक अधिकारों में शामिल नहीं है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "a9b07b12cd5c",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के अनुच्छेद 21 में जीवन का अधिकार के अलावा ....... भी सम्मिलित है?",
+    "options": [
+      "स्वास्थ्य का अधिकार",
+      "भोजन का अधिकार",
+      "पानी का अधिकार",
+      "सभी विकल्प सही हैं"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 21 के दायरे में स्वास्थ्य, भोजन और पानी सभी के अधिकार शामिल हैं।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "1ddeb42e2289",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "सर्वोच्च न्यायालय का न्यायाधीश अपना त्यागपत्र किसे संबोधित करता है?",
+    "options": [
+      "प्रधानमंत्री",
+      "राष्ट्रपति",
+      "मुख्य न्यायाधीश",
+      "कानून मंत्री को"
+    ],
+    "answer": 2,
+    "explanation": "सर्वोच्च न्यायालय का न्यायाधीश अपना त्यागपत्र राष्ट्रपति को देता है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "0c7e8e543a80",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन भारत के तीसरे उपराष्ट्रपति थे?",
+    "options": [
+      "बीडी जत्ती",
+      "जाकिर हुसैन",
+      "गोपाल स्वरूप पाठक",
+      "वीवी गिरी"
+    ],
+    "answer": 3,
+    "explanation": "भारत के तीसरे उपराष्ट्रपति वीवी गिरी थे।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "7bace48c5fd8",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "अगले उपराष्ट्रपति का चुनाव निवर्तमान उपराष्ट्रपति के पद की अवधि की समाप्ति के ......... के भीतर होता है?",
+    "options": [
+      "90 दिन",
+      "60 दिन",
+      "120 दिन",
+      "75 दिन"
+    ],
+    "answer": 1,
+    "explanation": "उपराष्ट्रपति का चुनाव कार्यकाल समाप्त होने से पहले या 60 दिन के भीतर होता है।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "3ae214b1905a",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारत के संविधान के किस अनुच्छेद के अंतर्गत प्रधानमंत्री मंत्रिपरिषद का प्रमुख होता है?",
+    "options": [
+      "52",
+      "377",
+      "60",
+      "74"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 74 मंत्रिपरिषद और प्रधानमंत्री के गठन से संबंधित है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "b90e8c8210c5",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "स्वतंत्र भारत की प्रथम निर्वाचित संसद कब से अस्तित्व में आई?",
+    "options": [
+      "1947",
+      "1949",
+      "1951",
+      "1952"
+    ],
+    "answer": 4,
+    "explanation": "स्वतंत्र भारत की पहली निर्वाचित संसद 1952 में अस्तित्व में आई।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "b8a797eb48ce",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के किस अनुच्छेद में यह उल्लेख किया गया है कि लोकसभा में एक अध्यक्ष और एक उपाध्यक्ष आवश्यक रूप से होना चाहिए?",
+    "options": [
+      "85",
+      "100",
+      "97",
+      "93"
+    ],
+    "answer": 4,
+    "explanation": "लोकसभा अध्यक्ष और उपाध्यक्ष का उल्लेख अनुच्छेद 93 में है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "0aefb1f14716",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा संघ की कार्यपालिका का हिस्सा नहीं है?",
+    "options": [
+      "प्रधानमंत्री",
+      "राष्ट्रपति",
+      "सर्वोच्च न्यायालय",
+      "मंत्रिपरिषद"
+    ],
+    "answer": 3,
+    "explanation": "सर्वोच्च न्यायालय न्यायपालिका का हिस्सा है, कार्यपालिका का नहीं।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "4422ea784202",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस देश में न्यायिक समीक्षा प्रणाली का उद्भव हुआ था?",
+    "options": [
+      "फ्रांस",
+      "जर्मनी",
+      "अमेरिका",
+      "ब्रिटेन"
+    ],
+    "answer": 3,
+    "explanation": "न्यायिक समीक्षा प्रणाली का उद्भव अमेरिका में हुआ था।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "3680179a7f73",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारत में विधानसभा या विधानपरिषद के अधिवेशन के दौरान, यदि गणपूर्ति नहीं है तो सदन या अधिवेशन को स्थगित करना............ का कर्तव्य होगा।",
+    "options": [
+      "सभापति/राज्यपाल",
+      "अध्यक्ष/सभापति",
+      "राज्यपाल/मुख्यमंत्री",
+      "अध्यक्ष/मुख्यमंत्री"
+    ],
+    "answer": 2,
+    "explanation": "कोरम पूरा न होने पर सदन स्थगित करने का कार्य अध्यक्ष या सभापति का होता है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "4d4b8bf1b229",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "सरकारिया आयोग ने अपनी रिपोर्ट कब प्रस्तुत की थी?",
+    "options": [
+      "1985",
+      "1986",
+      "1988",
+      "1984"
+    ],
+    "answer": 2,
+    "explanation": "सरकारिया आयोग ने अपनी रिपोर्ट 1988 में प्रस्तुत की थी।",
+    "topic": "Indian Polity"
+  },
+  {
+    "id": "d709f7447e94",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारत के मुख्य चुनाव आयुक्त का कार्यकाल कितना होता है?",
+    "options": [
+      "5 वर्ष या 65 वर्ष की आयु जो भी पहले हो",
+      "6 वर्ष या 70 वर्ष की आयु जो भी पहले हो",
+      "6 वर्ष या 65 वर्ष की आयु जो भी पहले हो",
+      "4 वर्ष या 60 वर्ष की आयु जो भी पहले हो"
+    ],
+    "answer": 3,
+    "explanation": "मुख्य चुनाव आयुक्त का कार्यकाल 6 वर्ष या 65 वर्ष की आयु तक होता है।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "47c7526ad0ae",
+    "video": "MxyZ7SL4AJ4",
+    "book": "gkgs",
+    "q": "भारत के प्रथम मुख्य चुनाव आयुक्त कौन थे?",
+    "options": [
+      "एस पी सेन वर्मा",
+      "सुकुमार सेन",
+      "आर. के. त्रिवेदी",
+      "टी एन शेषन"
+    ],
+    "answer": 2,
+    "explanation": "भारत के पहले मुख्य चुनाव आयुक्त सुकुमार सेन थे।",
+    "topic": "Indian Polity",
+    "fixed": true
+  },
+  {
+    "id": "05882a951941",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "शेर मोर नृत्य किस राज्य में होता है?",
+    "options": [
+      "(अ) असम / Assam",
+      "(ब) गोवा / Goa",
+      "(स) अरुणाचल प्रदेश / Arunachal Pradesh",
+      "(द) आंध्र प्रदेश / Andhra Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "शेर मोर नृत्य अरुणाचल प्रदेश में किया जाता है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "0f9809c123bd",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "नीली क्रान्ति सर्वाधिक किस राज्य में सफल रही?",
+    "options": [
+      "पश्चिम बंगाल / West Bengal",
+      "गुजरात / Gujarat",
+      "पंजाब / Punjab",
+      "आंध्र प्रदेश / Andhra Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "नीली क्रांति मछली उत्पादन से संबंधित है और आंध्र प्रदेश के नेल्लोर में सर्वाधिक सफल रही।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "a4dc0430922c",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "बेसबॉल में एक पक्ष में कितने खिलाड़ी होते हैं?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "बेसबॉल के प्रत्येक पक्ष में 9 खिलाड़ी होते हैं।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "b2f7ad23cf18",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "सतह से सतह में मार करने वाली मिसाइल नहीं है?",
+    "options": [
+      "पृथ्वी / Prithvi",
+      "अग्नि / Agni",
+      "त्रिशूल / Trishul",
+      "शौर्य / Shaurya"
+    ],
+    "answer": 3,
+    "explanation": "त्रिशूल मिसाइल सतह से हवा (Surface-to-Air) में मार करती है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "3b1adc5475c2",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "निम्न में से कौन तेलशोधन स्थान तमिलनाडु में है?",
+    "options": [
+      "कोयली / Koyli",
+      "नागपट्टिनम / Nagpattinam",
+      "तातीपाका / Tatipaka",
+      "नुमालीगढ़ / Numaligarh"
+    ],
+    "answer": 2,
+    "explanation": "नागपट्टिनम तेलशोधन कारखाना तमिलनाडु में स्थित है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "10b8f3b7beec",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "विद्युत धारा की दिशा बदलने वाला यंत्र कौन है?",
+    "options": [
+      "साइटोट्रॉन / Cyclotron",
+      "साइक्लोट्रॉन / Synchrotron",
+      "कम्यूटर / Commutator",
+      "कैलोरीमीटर / Calorimeter"
+    ],
+    "answer": 3,
+    "explanation": "कम्यूटर विद्युत धारा की दिशा बदलने का कार्य करता है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "be77341c8bd7",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "सरहुल महोत्सव किस राज्य में मनाया जाता है?",
+    "options": [
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "उत्तराखंड / Uttrakhand",
+      "झारखंड / Jharkhand",
+      "अरुणाचल प्रदेश / Arunachal Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "सरहुल महोत्सव झारखंड का प्रमुख प्रसिद्ध त्योहार है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "c6f17420cf36",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "राउरकेला किस नदी के किनारे स्थित है?",
+    "options": [
+      "साबरमती / Sabarmati",
+      "वैगै / Vaigei",
+      "विश्वामित्र / Vishwamitra",
+      "ब्रह्मणी / Brahmani"
+    ],
+    "answer": 4,
+    "explanation": "राउरकेला शहर ब्रह्मणी नदी के किनारे बसा हुआ है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "d817101ca094",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "किस पंचवर्षीय योजना में 14 बैंकों का राष्ट्रीयकरण किया गया था?",
+    "options": [
+      "छठी / Sixth",
+      "चौथी / Fourth",
+      "पांचवीं / Fifth",
+      "तीसरी / Third"
+    ],
+    "answer": 2,
+    "explanation": "14 बैंकों का राष्ट्रीयकरण चौथी पंचवर्षीय योजना में किया गया था।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "8a7405883db1",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "जेट स्ट्रीम धाराएं किस मंडल में प्रवाहित होती है?",
+    "options": [
+      "आयनमंडल / Ionosphere",
+      "तापमंडल / Thermosphere",
+      "समताप मंडल / Stratosphere",
+      "क्षोभमंडल / Troposphere"
+    ],
+    "answer": 4,
+    "explanation": "जेट स्ट्रीम धाराएं क्षोभमंडल (Troposphere) में प्रवाहित होती हैं।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "3d8aaa362ac1",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "सापेक्षता का सिद्धांत किसने दिया था?",
+    "options": [
+      "मैक्सवेल / Maxwell",
+      "मैक्सप्लांक / Max Planck",
+      "आइंस्टीन / Einstein",
+      "फैराडे / Farade"
+    ],
+    "answer": 3,
+    "explanation": "सापेक्षता का सिद्धांत अल्बर्ट आइंस्टीन द्वारा प्रतिपादित किया गया था।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "c795120a5579",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा पठार स्पेन में है?",
+    "options": [
+      "ग्रेट बेसिन पठार / Great Basin Plateau",
+      "मेसेटा पठार / Meseta Plateau",
+      "कोलंबिया पठार / Columbia Plateau",
+      "कोलेराडो पठार / Colorado Plateau"
+    ],
+    "answer": 2,
+    "explanation": "मेसेटा का पठार स्पेन में स्थित है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "7e7b7f510835",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "उधवा वेटलैंड रामसर स्थल कहां स्थित है?",
+    "options": [
+      "सिक्किम / Sikkim",
+      "झारखंड / Jharkhand",
+      "तमिलनाडु / Tamilnadu",
+      "राजस्थान / Rajasthan"
+    ],
+    "answer": 2,
+    "explanation": "उधवा वेटलैंड रामसर स्थल झारखंड में स्थित है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "0a305c9f7fe0",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "पौधों के विकास में प्राथमिक पोषण तत्व नहीं है?",
+    "options": [
+      "फास्फोरस / Phosphorus",
+      "नाइट्रोजन / Nitrogen",
+      "पोटैश / Potash",
+      "सल्फर / Sulfur"
+    ],
+    "answer": 4,
+    "explanation": "सल्फर, मैग्नीशियम और कैल्शियम पौधों के विकास के लिए द्वितीयक पोषक तत्व हैं।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "02155aa342f1",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "युनेस्को की स्थापना व मुख्यालय है?",
+    "options": [
+      "स्विट्जरलैंड, 1971 / Switzerland, 1971",
+      "पेरिस, 1945 / Paris, 1945",
+      "वाशिंगटन, 1958 / Washington, 1958",
+      "जिनेवा, 1948 / Geneva, 1948"
+    ],
+    "answer": 2,
+    "explanation": "युनेस्को का मुख्यालय पेरिस में है और इसकी स्थापना 1945 में हुई थी।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "fc1e5bc1b284",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "तुलबुल परियोजना किस नदी पर स्थित है?",
+    "options": [
+      "गोदावरी / Godavari",
+      "चेनाब / Chenab",
+      "कृष्णा / Krishna",
+      "झेलम / Jhelum"
+    ],
+    "answer": 4,
+    "explanation": "तुलबुल परियोजना झेलम नदी पर स्थित है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "10b6b65a8c96",
+    "video": "-pqOaVp7kjo",
+    "book": "gkgs",
+    "q": "किसी राज्य में राज्यपाल की नियुक्ति संविधान के अनुच्छेद / The appointment of the Governor of a state is made under Article",
+    "options": [
+      "153 के तहत होती है। / under Article 153.",
+      "154 के तहत होती है। / under Article 154.",
+      "155 के तहत होती है। / under Article 155.",
+      "156 के तहत होती है। / under Article 156."
+    ],
+    "answer": 3,
+    "explanation": "राज्यपाल की नियुक्ति राष्ट्रपति द्वारा संविधान के अनुच्छेद 155 के तहत की जाती है।",
+    "topic": "GK GS",
+    "fixed": true
+  },
+  {
+    "id": "f9224b231c8f",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "रेडियो अलना नामक अस्थि कहाँ पायी जाती है?",
+    "options": [
+      "हाथ / Hand",
+      "कान / Ear",
+      "चेहरा / Face",
+      "पैर / Legs"
+    ],
+    "answer": 1,
+    "explanation": "रेडियो और अलना हाथ के रिस्ट में पायी जाने वाली हड्डियाँ हैं।",
+    "topic": "Biology"
+  },
+  {
+    "id": "c01e30f13b5c",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के भाग IV में दिए निर्देशित सिद्धांतों में निम्न में से कौन सा / से सूचीबद्ध है / हैं?\nI. समान कार्य के लिए समान वेतन\nII. समान नागरिक संहिता\nIII. छोटे परिवार का मानदण्ड\nIV. प्राथमिक स्तर पर मातृभाषा में शिक्षा",
+    "options": [
+      "I, II और III",
+      "I और II",
+      "I और III",
+      "I, II और IV"
+    ],
+    "answer": 2,
+    "explanation": "समान कार्य के लिए समान वेतन आर्टिकल 39 में और समान नागरिक संहिता आर्टिकल 44 में डीपीएसपी के अंतर्गत हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "cf2899a6d47d",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "राज्य वित्त आयोग किस अनुच्छेद में है?",
+    "options": [
+      "165",
+      "243 (I)",
+      "227",
+      "344"
+    ],
+    "answer": 2,
+    "explanation": "राज्य वित्त आयोग का वर्णन अनुच्छेद 243 (I) में किया गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "abd7d8332465",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "दौड़ने में कितने जूल प्रति मिनट ऊर्जा व्यय होती है?",
+    "options": [
+      "3.2",
+      "10.9",
+      "22.7",
+      "25.6"
+    ],
+    "answer": 3,
+    "explanation": "दौड़ने में 22.7 जूल प्रति मिनट ऊर्जा व्यय होती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "4a5d64775150",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "निम्न में से कौन वित्तीय संस्था विश्व बैंक समूह से संबंधित नहीं है?",
+    "options": [
+      "IMF",
+      "IBRD",
+      "ADB",
+      "IDA"
+    ],
+    "answer": 3,
+    "explanation": "एशियन डेवलपमेंट बैंक (ADB) विश्व बैंक समूह का हिस्सा नहीं है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "2de53eedc6ca",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "कपूर प्राप्त किया जाता है?",
+    "options": [
+      "पुष्प कलिका / Flower bud",
+      "काष्ठ / Wood",
+      "जड़ / Root",
+      "पुष्प / Flower"
+    ],
+    "answer": 2,
+    "explanation": "कपूर पौधों की काष्ठ (Wood) से प्राप्त किया जाता है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "067cbefd09c0",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "सर्वाधिक लंबा कार्यकाल किस वायसराय का रहा?",
+    "options": [
+      "डफरिन / Dufrin",
+      "कर्जन / Curzon",
+      "मेयो / Mayo",
+      "हार्डिंग / Harding"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए विकल्पों में लॉर्ड कर्जन का कार्यकाल सबसे लंबा लगभग 7 साल रहा था।",
+    "topic": "History"
+  },
+  {
+    "id": "bf2fa329cb56",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस दिन को विश्व उपभोक्ता अधिकार दिवस के रूप में प्रतिवर्ष मनाया जाता है?",
+    "options": [
+      "15 जनवरी / 15 January",
+      "13 फरवरी / 13 February",
+      "15 मार्च / 15 March",
+      "7 अप्रैल / 7 April"
+    ],
+    "answer": 3,
+    "explanation": "विश्व उपभोक्ता अधिकार दिवस प्रतिवर्ष 15 मार्च को मनाया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "868834a970d2",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "किन किन परिस्थितियों में राष्ट्रपति संसद का संयुक्त अधिवेशन आहुत कर सकते हैं?",
+    "options": [
+      "एक सदन द्वारा पारित विधेयक को दूसरे सदन द्वारा रद्द कर देना",
+      "एक सदन द्वारा विधेयक में प्रस्तावित संशोधन दूसरे सदन द्वारा स्वीकार न किया जाना",
+      "एक सदन द्वारा विधेयक की प्राप्ति के 6 माह तक कोई कार्यवाही न करना",
+      "उपर्युक्त सभी परिस्थितियों में"
+    ],
+    "answer": 4,
+    "explanation": "राष्ट्रपति अनुच्छेद 108 के तहत इन सभी परिस्थितियों में संयुक्त अधिवेशन बुला सकते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b4d241d3e5bd",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी नदियाँ बंगाल की खाड़ी में गिरती हैं?",
+    "options": [
+      "गंगा, ब्रह्मपुत्र और गोदावरी / Ganga, Brahmaputra, and Godavari",
+      "महानदी, कृष्णा और कावेरी / Mahanadi, Krishna, and Kaveri",
+      "लूनी, नर्मदा और ताप्ती / Luni, Narmada, and Tapti",
+      "(अ) और (b) / (a) and (b)"
+    ],
+    "answer": 4,
+    "explanation": "गंगा, ब्रह्मपुत्र, गोदावरी, महानदी, कृष्णा और कावेरी सभी बंगाल की खाड़ी में गिरती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "548276003afa",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "सोन, नर्मदा और महानदी कहाँ से निकलती हैं?",
+    "options": [
+      "पलामू पहाड़ से / From the Palamu Hills",
+      "अमरकंटक से / From Amarkantak",
+      "पूर्वी घाट से / From the Eastern Ghats",
+      "अरावली से / From the Aravallis"
+    ],
+    "answer": 2,
+    "explanation": "सोन, नर्मदा और महानदी नदियाँ अमरकंटक से निकलती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f14529880b27",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "अशोक ने तृतीय बौद्ध परिषद् कहाँ बुलाई थी?",
+    "options": [
+      "पाटलिपुत्र / Patna",
+      "मगध / Magadh",
+      "कॉलिंग / Kalinga",
+      "सारनाथ / Sarnath"
+    ],
+    "answer": 1,
+    "explanation": "अशोक के समय तृतीय बौद्ध संगीति पाटलिपुत्र में आयोजित की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "94d8b7e16d58",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "राष्ट्रपति की अध्यादेश शक्ति का वर्णन किस आर्टिकल में किया गया है?",
+    "options": [
+      "अनुच्छेद 123 / Article 123",
+      "अनुच्छेद 129 / Article 129",
+      "अनुच्छेद 143 / Article 143",
+      "अनुच्छेद 108 / Article 108"
+    ],
+    "answer": 1,
+    "explanation": "राष्ट्रपति की अध्यादेश जारी करने की शक्ति अनुच्छेद 123 में दी गई है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5ee704d11238",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "सुनहरी क्रान्ति का संबंध किस क्षेत्र से है?",
+    "options": [
+      "आलू / Potato",
+      "उर्वरक / Fertilizer",
+      "पेट्रोलियम / Petroleum",
+      "बागवानी / Horticulture"
+    ],
+    "answer": 4,
+    "explanation": "सुनहरी क्रान्ति (Golden Revolution) का संबंध बागवानी (Horticulture) से है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "ac7d9c2f9b98",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "गद्दी, भोटिया, किन्नौर किस राज्य की जनजातियाँ हैं?",
+    "options": [
+      "उत्तराखंड / Uttrakhand",
+      "सिक्किम / Sikkim",
+      "झारखंड / Jharkhand",
+      "हिमाचल प्रदेश / Himachal Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "गद्दी, भोटिया और किन्नौर हिमाचल प्रदेश की प्रमुख जनजातियाँ हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "912c572b5320",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "दिल्ली सल्तनत का पहला राजवंश कौन सा था?",
+    "options": [
+      "तुगलक वंश / Tuqhlaq Dynasty",
+      "खिलजी वंश / Khilji Dynasty",
+      "मामलूक वंश / Mamluk Dynasty",
+      "लोदी वंश / Lodi Dynasty"
+    ],
+    "answer": 3,
+    "explanation": "दिल्ली सल्तनत का संस्थापक राजवंश मामलूक (गुलाम) वंश था।",
+    "topic": "History"
+  },
+  {
+    "id": "713d171f4a1c",
+    "video": "RzN8yI9c8qE",
+    "book": "gkgs",
+    "q": "वित्त आयोग का वर्णन किस आर्टिकल में किया गया है?",
+    "options": [
+      "अनुच्छेद 222 / Article 222",
+      "अनुच्छेद 280 / Article 280",
+      "अनुच्छेद 214 / Article 214",
+      "अनुच्छेद 368 / Article 368"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान के अनुच्छेद 280 में वित्त आयोग का प्रावधान है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2c67d76cb97d",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "द सर्वेंट्स ऑफ़ इंडिया सोसाइटी किसने स्थापित की?\nWho founded the Servants of India Society?",
+    "options": [
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "महात्मा गांधी / Mahatma Gandhi",
+      "सुभाष चंद्र बोस / Subhash Chandra Bose",
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak"
+    ],
+    "answer": 1,
+    "explanation": "गोपाल कृष्ण गोखले ने विदेश में द सर्वेंट्स ऑफ़ इंडिया सोसाइटी की स्थापना की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "33996e49a420",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "OBC आयोग किस अनुच्छेद के अंतर्गत आता है?\nUnder which article does the OBC Commission fall?",
+    "options": [
+      "330",
+      "338 B",
+      "338",
+      "338 A"
+    ],
+    "answer": 2,
+    "explanation": "OBC आयोग अनुच्छेद 338 B के अंतर्गत आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "55a69c8499b4",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "पंचायतों का गठन किस अनुच्छेद में आता है?\nUnder which article are panchayats constituted?",
+    "options": [
+      "243 D",
+      "243 T",
+      "243 K",
+      "243 B"
+    ],
+    "answer": 4,
+    "explanation": "ग्राम पंचायतों का गठन अनुच्छेद 243 B में दिया गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2a8c812bcc13",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "सर्वाधिक लोकसभा सीट किस राज्य में हैं?\nWhich state has the highest number of Lok Sabha seats?",
+    "options": [
+      "बिहार / Bihar",
+      "तमिलनाडु / Tamilnadu",
+      "महाराष्ट्र / Maharashtra",
+      "उत्तर प्रदेश / Uttar Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "उत्तर प्रदेश में लोकसभा और राज्यसभा की सीटें सबसे अधिक हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "03107066e76e",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "संविधान सभा में देशी रियासतों के कितने सदस्य थे?\nHow many members from the princely states were there in the Constituent Assembly?",
+    "options": [
+      "93",
+      "26",
+      "33",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "संविधान सभा में देशी रियासतों के 93 सदस्य थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "030a26cee043",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सी योजना 2016 में शुरू हुई थी?\nWhich of the following schemes was launched in 2016?",
+    "options": [
+      "मेक इन इंडिया / Make in India",
+      "श्रमएव जयते योजना / Shramev Jayate Yojana",
+      "स्टार्ट अप इंडिया / Startup India",
+      "सतत योजना / SATAT Yojana"
+    ],
+    "answer": 3,
+    "explanation": "स्टार्टअप इंडिया योजना की शुरुआत 2016 में हुई थी।",
+    "topic": "Economy"
+  },
+  {
+    "id": "459f6678f2c4",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "सबरीमाला मंदिर कहाँ स्थित है?\nWhere is the Sabarimala Temple located?",
+    "options": [
+      "केरल / Kerala",
+      "तमिलनाडु / Tamilnadu",
+      "कर्नाटक / Karnataka",
+      "पश्चिम बंगाल / West Bengal"
+    ],
+    "answer": 1,
+    "explanation": "सबरीमाला मंदिर केरल में स्थित है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "e677fa0db233",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "बिरजू महाराज का संबंध किस शास्त्रीय नृत्य से है?\nWith which classical dance form is Birju Maharaj associated?",
+    "options": [
+      "सत्रिया / Sattriya",
+      "कथकली / Kathkali",
+      "ओडिसी / Odissi",
+      "कथक / Kathak"
+    ],
+    "answer": 4,
+    "explanation": "बिरजू महाराज का संबंध कथक शास्त्रीय नृत्य से है।",
+    "topic": "Art & Culture"
+  },
+  {
+    "id": "dbcd949a24ec",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "तमस किसकी रचना है?\nWhose work is 'Tamas'?",
+    "options": [
+      "अमृता प्रीतम / Amrita Pritam",
+      "माइकेल जैक्सन / Michael Jackson",
+      "भीष्म साहनी / Bhishma Sahani",
+      "झुम्पा लाहिड़ी / Jhumpa Lahiri"
+    ],
+    "answer": 3,
+    "explanation": "तमस उपन्यास के रचयिता भीष्म साहनी हैं।",
+    "topic": "Literature"
+  },
+  {
+    "id": "5d814e6fc3f6",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "मोरारजी देसाई का समाधि स्थल क्या है?\nWhat is the name of Morarji Desai's memorial?",
+    "options": [
+      "नारायण घाट / Narayana Ghat",
+      "अभय घाट / Abhaya Ghat",
+      "समता स्थल / Samta Sthal",
+      "उदय भूमि / Udai Bhumi"
+    ],
+    "answer": 2,
+    "explanation": "मोरारजी देसाई का समाधि स्थल अभय घाट है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "23cc5c85b943",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "शिमला समझौता किस वर्ष हुआ था?\nIn which year did the Shimla Agreement take place?",
+    "options": [
+      "1950",
+      "1966",
+      "1972",
+      "1960"
+    ],
+    "answer": 3,
+    "explanation": "शिमला समझौता 1972 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "70b5e7a237cb",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "किस हत्याकांड का संबंध उधम सिंह से है?\nWhich assassination case is associated with Udham Singh?",
+    "options": [
+      "आयरस्ट एवं कमिश्नर रैंड हत्याकांड / Assassination of Commissioner Rand",
+      "डायर हत्याकांड / Assassination of Dyer",
+      "जैक्सन हत्याकांड / Assassination of Jackson",
+      "कर्र्जन वायली हत्याकांड / Assassination of Curzon Wyllie"
+    ],
+    "answer": 2,
+    "explanation": "उधम सिंह का संबंध जनरल डायर की हत्या से है।",
+    "topic": "History"
+  },
+  {
+    "id": "3a066a6ff08c",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "पल्लव वंश का संस्थापक कौन है?\nWho is the founder of the Pallava dynasty?",
+    "options": [
+      "राजेंद्र तृतीय / Rajendra III",
+      "विजयालाल / Vijayalal",
+      "सिंहवर्मन / Singh Varman",
+      "वज्रहस्त पंचम / Vajrahast Pancham"
+    ],
+    "answer": 3,
+    "explanation": "पल्लव वंश के संस्थापक सिंहवर्मन थे।",
+    "topic": "History"
+  },
+  {
+    "id": "30a096b44fd9",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "सबसे कम घनत्व वाला धातु कौन है?\nWhich is the metal with the lowest density?",
+    "options": [
+      "लिथियम / Lithium",
+      "ऑस्मियम / Osmium",
+      "फ्लोरीन / Fluorine",
+      "सिजियम / Cesium"
+    ],
+    "answer": 1,
+    "explanation": "सबसे कम घनत्व वाली धातु लिथियम है जबकि सबसे अधिक घनत्व ऑस्मियम का होता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "14d6e91f1074",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "बैक्टीरिया द्वारा जनित रोग कौन सा है?\nWhich disease is caused by bacteria?",
+    "options": [
+      "चेचक / Smallpox",
+      "पोलियो / Polio",
+      "गलसुवा / Mumps",
+      "एंथ्रेक्स / Anthrax"
+    ],
+    "answer": 4,
+    "explanation": "एंथ्रेक्स बैक्टीरिया द्वारा होने वाला रोग है।",
+    "topic": "Science"
+  },
+  {
+    "id": "582d84524092",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "रूट्रेसी कुल का पौधा है?\nWhich plant belongs to the Rutaceae family?",
+    "options": [
+      "कत्था / Catechu",
+      "कपास / Cotton",
+      "सरसों / Mustard",
+      "नींबू / Lemon"
+    ],
+    "answer": 4,
+    "explanation": "नींबू रूट्रेसी कुल का पौधा है।",
+    "topic": "Science"
+  },
+  {
+    "id": "55afde45dd4e",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "रिहंद बांध किस राज्य में स्थित है?\nIn which state is the Rihand Dam located?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "तेलंगाना / Telangana",
+      "ओडिशा / Odisha",
+      "झारखंड / Jharkhand"
+    ],
+    "answer": 1,
+    "explanation": "रिहंद बांध उत्तर प्रदेश राज्य में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7903eaa663a2",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "सिक्किम किस देश के साथ सीमा साझा नहीं करता है?\nWith which country does Sikkim not share a border?",
+    "options": [
+      "नेपाल / Nepal",
+      "भूटान / Bhutan",
+      "बांग्लादेश / Bangladesh",
+      "चीन / China"
+    ],
+    "answer": 3,
+    "explanation": "सिक्किम नेपाल, भूटान और चीन के साथ सीमा साझा करता है लेकिन बांग्लादेश के साथ नहीं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "79462c2c872f",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "गिब्ली कहाँ की स्थानीय हवा है?\nWhere is the Ghibli a local wind of?",
+    "options": [
+      "पश्चिमी सहारा / West Sahara",
+      "अर्जेंटीना / Argentina",
+      "मिस्र / Egypt",
+      "लीबिया / Libya"
+    ],
+    "answer": 4,
+    "explanation": "गिब्ली लीबिया की स्थानीय हवा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6ef9486ffcaa",
+    "video": "RrPiuEAhd-A",
+    "book": "gkgs",
+    "q": "ईरान का पर्वत शिखर निम्न में से कौन है?\nWhich of the following is a mountain peak in Iran?",
+    "options": [
+      "एटलस / Atlas",
+      "किलिमंजारो / Kilimanjaro",
+      "एल्बुर्ज / Elburz",
+      "माउंट ब्लैंक / Mount Blanc"
+    ],
+    "answer": 3,
+    "explanation": "एल्बुर्ज ईरान का प्रमुख पर्वत शिखर है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "017e3639e070",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "मखाना का वैज्ञानिक नाम क्या है?",
+    "options": [
+      "एवेमा सटाइवा / Avena sativa",
+      "हार्डम वलगार / Hordeum vulgare",
+      "यूरीएल फेराक्स / Euryale ferox",
+      "पाइसम सटाइंवम / Pisum sativum"
+    ],
+    "answer": 3,
+    "explanation": "मखाना का वैज्ञानिक नाम यूरीएल फेराक्स है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "8fd78f6c68bd",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "आउटपुट डिवाइस कौन नहीं है?",
+    "options": [
+      "ब्रेल रीडर / Braile Reader",
+      "बारकोड रीडर / Barcode Reader",
+      "मॉनिटर / Monitor",
+      "प्लॉटर / Plotter"
+    ],
+    "answer": 2,
+    "explanation": "बारकोड रीडर एक इनपुट डिवाइस है।",
+    "topic": "Computer"
+  },
+  {
+    "id": "f9f480ec49da",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "विद्युत क्षेत्र का मात्रक क्या है?",
+    "options": [
+      "एम्पियर / Ampere",
+      "मीटर^3 / Metre^3",
+      "मीटर / सेकण्ड / Meter / Second",
+      "न्यूटन / कूलॉम / Newton / Coulomb"
+    ],
+    "answer": 4,
+    "explanation": "विद्युत क्षेत्र का मात्रक न्यूटन / कूलॉम होता है।",
+    "topic": "Physics"
+  },
+  {
+    "id": "252f5980dc3e",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "पाल साम्राज्य का संस्थापक कौन था? / Who was the founder of the Pala Empire?",
+    "options": [
+      "रायाला / Rayla",
+      "गोपाल / Gopala",
+      "देवपाल / Devapala",
+      "धर्मपाल / Dharmapala"
+    ],
+    "answer": 2,
+    "explanation": "पाल साम्राज्य के संस्थापक गोपाल थे।",
+    "topic": "History"
+  },
+  {
+    "id": "80c2741bce3e",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "ग्रेट सैंडी डेजर्ट किस देश में स्थित है?",
+    "options": [
+      "चीन / China",
+      "ऑस्ट्रेलिया / Australia",
+      "चिली / Chile",
+      "तुर्कमेनिस्तान / Turkmenistan"
+    ],
+    "answer": 2,
+    "explanation": "ग्रेट सैंडी डेजर्ट ऑस्ट्रेलिया में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "74024424aba7",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "राज्यों के लिए उच्च न्यायालय किस अनुच्छेद में वर्णित है?",
+    "options": [
+      "231",
+      "214",
+      "216",
+      "222"
+    ],
+    "answer": 2,
+    "explanation": "राज्यों के लिए उच्च न्यायालय अनुच्छेद 214 में वर्णित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "ad1bf1dba034",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "बीस सूत्रीय कार्यक्रम किस पंचवर्षीय योजना की देन है?",
+    "options": [
+      "पांचवीं / Fifth",
+      "द्वितीय / Second",
+      "छठी / Sixth",
+      "दसवीं / Tenth"
+    ],
+    "answer": 1,
+    "explanation": "बीस सूत्रीय कार्यक्रम पांचवीं पंचवर्षीय योजना में आया था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "2a0d02490260",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "जननांकीय संक्रमण सिद्धांत किसने प्रतिपादित किया था?",
+    "options": [
+      "लिंडेमान / Lindeman",
+      "ग्रेषम / Gresham",
+      "माल्थस / Malthas",
+      "डब्ल्यू एम थामसन / WM Thomson"
+    ],
+    "answer": 4,
+    "explanation": "जननांकीय संक्रमण सिद्धांत डब्ल्यू एम थामसन ने दिया था।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e72964fde72f",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "संस्कृति केंद्र संग्रहालय कहाँ स्थित है?",
+    "options": [
+      "कर्नाटक / Karnataka",
+      "केरल / Kerala",
+      "गुजरात / Gujarat",
+      "नई दिल्ली / New Delhi"
+    ],
+    "answer": 4,
+    "explanation": "संस्कृति केंद्र संग्रहालय नई दिल्ली में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "8dfb1031c738",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "निम्न में से कौन शहर गंगा के किनारे स्थित नहीं है?",
+    "options": [
+      "कन्नौज / Kannauj",
+      "मिर्जापुर / Mirjapur",
+      "बद्रीनाथ / Badrinath",
+      "फर्रुखाबाद / Farrukhabad"
+    ],
+    "answer": 3,
+    "explanation": "बद्रीनाथ गंगा के किनारे स्थित नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "41ce7cd98158",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "सिन्धु घाटी सभ्यता का पतननगर (बंदरगाह) कौन सा है?",
+    "options": [
+      "कालीबंगां / Kalibangan",
+      "लोथल / Lothal",
+      "रोपण / Ropar",
+      "मोहनजोदड़ो / mohenjodaro"
+    ],
+    "answer": 2,
+    "explanation": "लोथल सिंधु घाटी सभ्यता का प्रमुख बंदरगाह था।",
+    "topic": "History"
+  },
+  {
+    "id": "34d75f3d2ccf",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "रेडिफमेल का संस्थापक कौन है?",
+    "options": [
+      "डेविड फिलो / David Filo",
+      "अजीत बालकृष्णन / Ajit Balkrishnan",
+      "सबीर भाटिया / Sabir Bhatia",
+      "शिवा अय्यादुरै / Shiva Ayyadurai"
+    ],
+    "answer": 2,
+    "explanation": "रेडिफमेल के संस्थापक अजीत बालकृष्णन हैं।",
+    "topic": "Computer"
+  },
+  {
+    "id": "6a5e2c2fa33c",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "विश्व हीमोफिलिया दिवस कब मनाया जाता है?",
+    "options": [
+      "27 जून / 27 June",
+      "29 सितंबर / 29 September",
+      "13 अक्टूबर / 13 October",
+      "17 अप्रैल / 17 April"
+    ],
+    "answer": 4,
+    "explanation": "विश्व हीमोफिलिया दिवस 17 अप्रैल को मनाया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "4b3a12f21742",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "वाष्पीकरण मापक यंत्र कौन सा है?",
+    "options": [
+      "एनीमोमीटर / Anemometer",
+      "एटमोमीटर / Atmometer",
+      "एंटिनोमीटर / Actinometer",
+      "ऑडियोमीटर / Audiometer"
+    ],
+    "answer": 2,
+    "explanation": "वाष्पीकरण मापने के लिए एटमोमीटर का उपयोग होता है।",
+    "topic": "Physics"
+  },
+  {
+    "id": "95f8959e57a7",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "बहमनी सल्तनत का संस्थापक कौन था?",
+    "options": [
+      "अलाउद्दीन हसन बहमन शाह / Alauddin Hasan Bahman Shah",
+      "मुहम्मद शाह / Muhammad Shah",
+      "फिरोज शाह बहमनी / Firoz Shah Bahmani",
+      "मुहम्मद बिन तुगलक / Muhammad bin Tughlaq"
+    ],
+    "answer": 1,
+    "explanation": "बहमनी सल्तनत की स्थापना अलाउद्दीन हसन बहमन शाह ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "521e84abb0bd",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "कोस्पी किस देश का स्टॉक एक्सचेंज है?",
+    "options": [
+      "दक्षिण कोरिया / South Korea",
+      "इटली / Italy",
+      "कनाडा / Canada",
+      "थाईलैंड / Thailand"
+    ],
+    "answer": 1,
+    "explanation": "कोस्पी दक्षिण कोरिया का स्टॉक एक्सचेंज है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "5b89f9f43c36",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "दक्षिण तटीय रेलवे का मुख्यालय कहाँ स्थित है?",
+    "options": [
+      "भुवनेश्वर / Bhubaneswar",
+      "कोलकाता / Kolkata",
+      "बिलासपुर / Bilaspur",
+      "विशाखापट्टनम / Vishakhapatnam"
+    ],
+    "answer": 4,
+    "explanation": "दक्षिण तटीय रेलवे का मुख्यालय विशाखापट्टनम में है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "bd35fd8ee88d",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "खाद्यतेल का अपवर्तनांक कितना होता है?",
+    "options": [
+      "1.44",
+      "1.52",
+      "1.47",
+      "2.42"
+    ],
+    "answer": 3,
+    "explanation": "खाद्यतेल का अपवर्तनांक 1.47 होता है।",
+    "topic": "Physics"
+  },
+  {
+    "id": "80599b8cc9ef",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "पर्यावरण का संरक्षण, संवर्धन किस अनुच्छेद में वर्णित है?",
+    "options": [
+      "39 (A)",
+      "48 (A)",
+      "43 (B)",
+      "43 (A)"
+    ],
+    "answer": 2,
+    "explanation": "पर्यावरण संरक्षण और संवर्धन अनुच्छेद 48 (A) में वर्णित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "98c9b8acc588",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "द इनसाइडेर किसकी रचना है?",
+    "options": [
+      "पीवी नरसिंहराव / PV Narsingh Rao",
+      "बिमल जालान / Bimal Jalan",
+      "सोनिया गांधी / Sonia Gandhi",
+      "नरेन्द्र मोदी / Narendra Modi"
+    ],
+    "answer": 1,
+    "explanation": "द इनसाइडर पीवी नरसिंह राव की रचना है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "b88d53b4e69b",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "NAVIC प्रणाली किस देश की नौवहन प्रणाली से संबंधित है?",
+    "options": [
+      "रूस / Russia",
+      "चीन / China",
+      "भारत / India",
+      "अमेरिका / America"
+    ],
+    "answer": 3,
+    "explanation": "NAVIC भारत की नौवहन प्रणाली है।",
+    "topic": "Science & Tech"
+  },
+  {
+    "id": "d35bd377da6b",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "किस आर्टिकल के तहत राष्ट्रपति को क्षमादान की शक्ति प्राप्त होती है?",
+    "options": [
+      "अनुच्छेद 70 / Article 70",
+      "अनुच्छेद 72 / Article 72",
+      "अनुच्छेद 74 / Article 74",
+      "अनुच्छेद 76 / Article 76"
+    ],
+    "answer": 2,
+    "explanation": "राष्ट्रपति को क्षमादान की शक्ति अनुच्छेद 72 के तहत मिलती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "239dae0ec318",
+    "video": "lM04nXeu6NI",
+    "book": "gkgs",
+    "q": "चित्रकूट जलप्रपात किस नदी पर स्थित है?",
+    "options": [
+      "हंसदेव नदी / Hasdev River",
+      "इन्द्रावती नदी / Indravati River",
+      "नर्मदा नदी / Narmada River",
+      "मछकुंड नदी / Machkud River"
+    ],
+    "answer": 2,
+    "explanation": "चित्रकूट जलप्रपात इन्द्रावती नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b420a5e4d8e6",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "पणजी किस नदी के किनारे स्थित है?",
+    "options": [
+      "कावेरी / Kaveri",
+      "लूनी / Luni",
+      "भीमा / Bhima",
+      "मांडवी / Mandavi"
+    ],
+    "answer": 4,
+    "explanation": "पणजी मांडवी नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "346a51acd999",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "तोडा किस राज्य की जनजाति है?",
+    "options": [
+      "ओडिशा / Odisha",
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "उत्तराखंड / Uttrakhand",
+      "तमिलनाडु / Tamilnadu"
+    ],
+    "answer": 4,
+    "explanation": "तोडा तमिलनाडु राज्य की प्रमुख जनजाति है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "486ac3912908",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "झरिया कोयला उत्पादक क्षेत्र कहाँ स्थित है?",
+    "options": [
+      "तमिलनाडु / Tamilnadu",
+      "जम्मू कश्मीर / Jammu Kashmir",
+      "झारखंड / Jharkhand",
+      "अरुणाचल प्रदेश / Arunachal Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "झरिया कोयला उत्पादक क्षेत्र झारखंड में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "69ad528f4601",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "निम्न में से कौन चिनाव नदी पर स्थित नहीं है?",
+    "options": [
+      "बगलीहार बांध / Baglihar Dam",
+      "दुलहस्ती बांध / Dulhasti Dam",
+      "सलालाल बांध / Salal Dam",
+      "किशन गंगा बांध / Kishan Ganga Dam"
+    ],
+    "answer": 4,
+    "explanation": "किशन गंगा बांध किशन गंगा नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2e24dce5cc2e",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "RASUKA किस वर्ष भारत सरकार द्वारा लाया गया था?",
+    "options": [
+      "1985",
+      "2002",
+      "1980",
+      "1974"
+    ],
+    "answer": 3,
+    "explanation": "रासुका (RASUKA) 1980 में भारत सरकार द्वारा लाया गया था।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2f7e5bfc3e73",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "प्रधानमंत्री और राष्ट्रपति के बीच के संबंध को मोटे तौर पर संविधान के निम्न में से कौन से अनुच्छेद निर्धारित करते हैं? 1. अनुच्छेद 75 / Article 75 2. अनुच्छेद 73 / Article 73 3. अनुच्छेद 78 / Article 78 4. अनुच्छेद 76 / Article 76 5. अनुच्छेद 74 / Article 74",
+    "options": [
+      "1, 2, 3 और 5",
+      "1, 3 और 5",
+      "1, 3, 4 और 5",
+      "1, 2, 3, 4 और 5"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 75, 78 और 74 प्रधानमंत्री और राष्ट्रपति के संबंधों को निर्धारित करते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "52cec7a5292d",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "कार्रपालिका का न्यायपालिका से पृथक्करण किस अनुच्छेद में है?",
+    "options": [
+      "44",
+      "50",
+      "48",
+      "39"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 50 में कार्यपालिका का न्यायपालिका से पृथक्करण का प्रावधान है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "4652ac2b4ff0",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "भारत के प्रथम राज्यपाल जिन्हें बर्खास्त किया गया था?",
+    "options": [
+      "रघुकुल तिलक / Raghukul Tilak",
+      "सरोजिनी नायडू / Sarojini Naidu",
+      "लाल बहादुर शास्त्री / Lal Bahadur Shastri",
+      "प्रभुदास पटवारी / Prabhudas Patwari"
+    ],
+    "answer": 4,
+    "explanation": "प्रभुदास पटवारी भारत के पहले राज्यपाल थे जिन्हें बर्खास्त किया गया था।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b9f9c5dcdc7e",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "प्राकलन समिति में कितने सदस्य होते हैं?",
+    "options": [
+      "15",
+      "30",
+      "22",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "प्राकलन समिति में कुल 30 सदस्य होते हैं और सभी लोकसभा से होते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "63d279f8c791",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "करमा नृत्य कहाँ से संबंधित है?",
+    "options": [
+      "सिक्किम / Sikkim",
+      "झारखंड / Jharkhand",
+      "पंजाब / Punjab",
+      "हिमाचल प्रदेश / Himachal Pradesh"
+    ],
+    "answer": 2,
+    "explanation": "करमा नृत्य झारखंड से संबंधित है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "606899e6e20b",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "तवांग उत्सव का आयोजन कहाँ होता है?",
+    "options": [
+      "गुजरात / Gujarat",
+      "केरल / Kerala",
+      "अरुणाचल प्रदेश / Arunachal Pradesh",
+      "मणिपुर / Manipur"
+    ],
+    "answer": 3,
+    "explanation": "तवांग उत्सव अरुणाचल प्रदेश में आयोजित किया जाता है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "0e50375cbb8d",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "विश्व रंगमंच दिवस कब मनाया जाता है?",
+    "options": [
+      "27 मार्च / 27 March",
+      "21 मार्च / 21 March",
+      "30 अप्रैल / 30 April",
+      "27 जून / 27 June"
+    ],
+    "answer": 1,
+    "explanation": "विश्व रंगमंच दिवस 27 मार्च को मनाया जाता है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "b28f7717c94f",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "गीतगोविंद किसकी रचना है?",
+    "options": [
+      "भरतमुनी / Bharatmuni",
+      "सोमदेव / Somdev",
+      "भास्कर II / Bhaskar II",
+      "जयदेव / Jaidev"
+    ],
+    "answer": 4,
+    "explanation": "गीतगोविंद जयदेव की प्रसिद्ध रचना है।",
+    "topic": "History"
+  },
+  {
+    "id": "2e6c91fdbb5e",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "बाग गुफा कहाँ स्थित है?",
+    "options": [
+      "मेघालय / Meghalaya",
+      "महाराष्ट्र / Maharashtra",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "उत्तराखंड / Uttrakhand"
+    ],
+    "answer": 3,
+    "explanation": "बाग की गुफाएं मध्य प्रदेश में स्थित हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "6e2856e171f5",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "सूची I को सूची II से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए - सूची I (स्थान) A. बेंगलूरु / Bengaluru B. कोरबा / Korba C. जमशेदपुर / Jamshedpur D. मलाजखंड / Malajkhand सूची II (उद्योग) 1. लोहा इस्पात / Iron and Steel 2. तांबा / Copper 3. वायुयान / Aircraft 4. एल्यूमीनियम / Aluminium",
+    "options": [
+      "1 4 2 3",
+      "3 4 1 2",
+      "4 3 2 1",
+      "3 4 2 1"
+    ],
+    "answer": 2,
+    "explanation": "बेंगलूरु वायुयान के लिए, कोरबा एल्यूमीनियम के लिए और जमशेदपुर लोहा इस्पात के लिए प्रसिद्ध है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6b33196fe330",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "फोटॉन की खोज किस वैज्ञानिक ने की थी?",
+    "options": [
+      "जॉन डाल्टन / John Daltan",
+      "आइंस्टीन / Einstein",
+      "एच युकावा / H Yukawa",
+      "एंडर्सन / Anderson"
+    ],
+    "answer": 2,
+    "explanation": "फोटॉन की खोज अल्बर्ट आइंस्टीन ने की थी।",
+    "topic": "Science"
+  },
+  {
+    "id": "2d49f85ccf41",
+    "video": "A5eUT86e5vU",
+    "book": "gkgs",
+    "q": "पदार्थ की मात्रा का मात्रक क्या है?",
+    "options": [
+      "स्टेरेडियन / Steredian",
+      "रेडियन / Radian",
+      "मोल / Mole",
+      "कैण्डेला / Candela"
+    ],
+    "answer": 3,
+    "explanation": "पदार्थ की मात्रा का एसआई मात्रक मोल है।",
+    "topic": "Science"
+  },
+  {
+    "id": "b1846df4d722",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "निर्विरोध चुने वाले भारत के पहले राष्ट्रपति कौन थे?\nWho was the first President of India to be elected unopposed?",
+    "options": [
+      "डॉ. जाकिर हुसैन / Dr. Jakir Hussain",
+      "वीवी गिरी / VV Giri",
+      "नीलम संजीव रेड्डी / Neelam Sanjeev Reddy",
+      "ज्ञानी जैल सिंह / Gyani Jail Singh"
+    ],
+    "answer": 3,
+    "explanation": "नीलम संजीव रेड्डी भारत के ऐसे राष्ट्रपति थे जो निर्विरोध चुने गए थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d110a09c93b5",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "पुनर्गठन आयोग के सदस्य कौन नहीं हैं?\nWho is not a member of the Reorganization Commission?",
+    "options": [
+      "के एम पणिकर / KM Panikkar",
+      "फजल अली / Fajal Ali",
+      "हृदय नाथ कुंजरू / Hriday Nath Kunjru",
+      "बी एन राव / BN Rao"
+    ],
+    "answer": 4,
+    "explanation": "बी एन राव पुनर्गठन आयोग के सदस्य नहीं थे, बल्कि वे संविधान सभा के सलाहकार समिति के अध्यक्ष थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "8f4ebaec2fb2",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "किसी राज्य में राष्ट्रपति शासन निम्नलिखित में से किस प्रावधान के अनुसार लगाया जा सकता है?\n1. अनुच्छेद 356 / Article 356\n2. अनुच्छेद 360 / Article 360\n3. अनुच्छेद 352 / Article 352\n4. अनुच्छेद 365 / Article 365\nउपरोक्त कथनों में से कौन सा / से कथन सही है / हैं?\nWhich of the following provisions can President's Rule be imposed in a state according to?\n1. Article 356\n2. Article 360\n3. Article 352\n4. Article 365\nWhich of the above statement(s) is/are correct?",
+    "options": [
+      "केवल 1 / Only 1",
+      "1 और 3 / 1 and 3",
+      "1 और 4 / 1 and 4",
+      "2 और 1 / 2 and 1"
+    ],
+    "answer": 3,
+    "explanation": "राष्ट्रपति शासन अनुच्छेद 356 और 365 के प्रावधानों के अनुसार लगाया जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "16014d1a1574",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "42 वें संविधान संशोधन द्वारा क्या जोड़ा गया था?\nWhat was added by the 42nd Constitutional Amendment?",
+    "options": [
+      "भाग 14 A / Part 14 A",
+      "भाग 15 / Part 15",
+      "भाग 9 A / Part 9 A",
+      "इनमें से कोई नहीं / NOT"
+    ],
+    "answer": 1,
+    "explanation": "42वें संविधान संशोधन द्वारा भाग 14 A को जोड़ा गया था।",
+    "topic": "Polity"
+  },
+  {
+    "id": "540799415f25",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "दुर्व्यापार और बलाश्रम किस अनुच्छेद में है?\nUnder which article are trafficking and forced labour covered?",
+    "options": [
+      "अनुच्छेद 48 / Article 48",
+      "अनुच्छेद 51 / Article 51",
+      "अनुच्छेद 23 / Article 23",
+      "अनुच्छेद 31 / Article 31"
+    ],
+    "answer": 3,
+    "explanation": "दुर्व्यापार और बलाश्रम के विरुद्ध अधिकार अनुच्छेद 23 में दिए गए हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "a66a73d6ed0b",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "किस जनजाति में बहुपति विवाह प्रसिद्ध है?\nIn which tribe is polyandry prevalent?",
+    "options": [
+      "डोडा / Doda",
+      "मिसमी / Mishmi",
+      "भील / Bhil",
+      "गोंड / Gond"
+    ],
+    "answer": 1,
+    "explanation": "डोडा जनजाति में बहुपति विवाह की प्रथा प्रसिद्ध है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "938f0f169522",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "सबसे लंबा बांध कौन सा है?\nWhich is the longest dam?",
+    "options": [
+      "हीराकुंड बांध / Hirakund Dam",
+      "सरदार सरोवर बांध / Sardar Sarovar Dam",
+      "रिहंद बांध / Rihand Dam",
+      "दामोदर बांध / Damodar Dam"
+    ],
+    "answer": 1,
+    "explanation": "भारत का सबसे लम्बा बांध हीराकुंड बांध है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "32eb78b1d671",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "गंगा की आखिरी सहायक नदी कौन है?\nWhich is the last tributary of the Ganges?",
+    "options": [
+      "हुगली / Hugli",
+      "पद्मा / Padma",
+      "मेघना / Meghna",
+      "महानंदा / Mahananda"
+    ],
+    "answer": 4,
+    "explanation": "गंगा की आखिरी सहायक नदी महानंदा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a4426f95d9bf",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "कौन सी खदान यूरेनियम के लिए प्रसिद्ध है?\nWhich mine is famous for uranium?",
+    "options": [
+      "हजारीबाग / Hazaribagh",
+      "जादूगोड़ा / Jadugauda",
+      "पलामु / Palamu",
+      "दामोदर / Damodar"
+    ],
+    "answer": 2,
+    "explanation": "जादूगोड़ा की खदान यूरेनियम के उत्पादन के लिए प्रसिद्ध है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "00b7d25b2aea",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "निम्न में से किन राज्यों की जनसंख्या घनत्व राष्ट्रीय औसत से कम है?\n1. हिमाचल प्रदेश / Himachal Pradesh\n2. त्रिपुरा / Tripura\n3. महाराष्ट्र / Maharashtra\n4. गोवा / Goa\nउपरोक्त कथनों में से कौन सा / से कथन सही है / हैं?\nWhich of the following states has a population density lower than the national average?\n1. Himachal Pradesh\n2. Tripura\n3. Maharashtra\n4. Goa\nWhich of the above statement(s) is/are correct?",
+    "options": [
+      "1, 2 और 3 / 1, 2 and 3",
+      "2, 3 और 4 / 2, 3 and 4",
+      "1, 3 और 4 / 1, 3 and 4",
+      "ये सभी / All These"
+    ],
+    "answer": 1,
+    "explanation": "हिमाचल प्रदेश, त्रिपुरा और महाराष्ट्र का जनसंख्या घनत्व राष्ट्रीय औसत से कम है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0102fbd9ceb9",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "निम्न में से कौन कर्क रेखा पर स्थित नहीं है?\nWhich of the following is not located on the Tropic of Cancer?",
+    "options": [
+      "ओडिशा / Odisha",
+      "पश्चिम बंगाल / West Bengal",
+      "त्रिपुरा / Tripura",
+      "मिजोरम / Mizoram"
+    ],
+    "answer": 1,
+    "explanation": "ओडिशा कर्क रेखा पर स्थित नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "78defc740018",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "प्रसिद्ध क्रांतिकारी भगत सिंह जी का संबंध किस घटना से है?\nWith which incident is the famous revolutionary Bhagat Singh associated?",
+    "options": [
+      "जैक्सन हत्याकांड / Jackson assassination case",
+      "सांडर्स हत्याकांड / Saunders assassination case",
+      "कर्नल वायली हत्याकांड / Colonel Wyllie assassination case",
+      "एमहस्ट व रेड हत्याकांड / Amherst and Read assassination case"
+    ],
+    "answer": 2,
+    "explanation": "भगत सिंह का संबंध सांडर्स हत्याकांड से था।",
+    "topic": "History"
+  },
+  {
+    "id": "33cf5784d643",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "1857 ई. क्रान्ति का दमन दिल्ली में किस अंग्रेज ने किया था?\nWhich British official suppressed the 1857 revolt in Delhi?",
+    "options": [
+      "कैम्पबेल / Campbell",
+      "हडसन / Hudson",
+      "ह्यूरोज / Hugh Rose",
+      "कर्नल नील / Colonel Neill"
+    ],
+    "answer": 2,
+    "explanation": "दिल्ली में 1857 की क्रांति का दमन हडसन ने किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "190bfd1e5772",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "पुष्यभूति वंश की राजधानी कहाँ थी?\nWhere was the capital of the Pushyabhuti dynasty?",
+    "options": [
+      "थानेश्वर / Thaneshwar",
+      "कांचीपुरम / Kanchipuram",
+      "मान्यखेत / Manyakhet",
+      "प्रतिष्ठान / Pratisthan"
+    ],
+    "answer": 1,
+    "explanation": "पुष्यभूति वंश की राजधानी थानेश्वर थी।",
+    "topic": "History"
+  },
+  {
+    "id": "d91715a7264a",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "व्याकरण की रचना किसने की थी?\nWho composed the grammar?",
+    "options": [
+      "हरिषेण / Harishen",
+      "शंकु / Shanku",
+      "बेतालभट्ट / Betal Bhatt",
+      "वरुचि / Varuchi"
+    ],
+    "answer": 4,
+    "explanation": "वरुचि ने व्याकरण (मंत्रशास्त्र) की रचना की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "64eb69eb791c",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "सूची 1 को सूची 2 से सुमेलित कीजिए -\nसूची 1 (लेखक)\nA. बंकिम चंद्र चटर्जी\nB. माइकल मधुसूदन दत्त\nC. रविन्द्रनाथ टैगोर\nD. सरोजिनी नायडू\nसूची 2 (कृतियाँ)\n1. आनंदमठ\n2. कैप्टिव लेडी\n3. गोरा\n4. द ब्रोकेन विंग\nकूट - A B C D\nMatch list 1 with list 2 -\nList 1 (Author)\nA. Bankim Chandra Chatterjee\nB. Michael Madhusudan Dutt\nC. Rabindranath Tagore\nD. Sarojini Naidu\nList 2 (Works)\n1. Anandmath\n2. Captive Lady\n3. Gora\n4. The Broken Wing\nCode - A B C D",
+    "options": [
+      "1, 2, 3, 4",
+      "2, 3, 4, 1",
+      "1, 4, 2, 3",
+      "4, 1, 3, 2"
+    ],
+    "answer": 1,
+    "explanation": "बंकिम चंद्र चटर्जी ने आनंदमठ, सरोजिनी नायडू ने द ब्रोकेन विंग और रविन्द्रनाथ टैगोर ने गोरा लिखी थी।",
+    "topic": "Literature"
+  },
+  {
+    "id": "62e5913a8939",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "गांधी और स्टालिन किसकी रचना है?\nWho authored 'Gandhi and Stalin'?",
+    "options": [
+      "मैकियावेली / Machiavelli",
+      "कार्ल मार्क्स / Karl Marx",
+      "लियो टालस्टाय / Leo Tolstoy",
+      "लुईस फिशर / Louis Fischer"
+    ],
+    "answer": 4,
+    "explanation": "'गांधी और स्टालिन' पुस्तक के लेखक लुईस फिशर हैं।",
+    "topic": "Literature"
+  },
+  {
+    "id": "075d7fbb7bd9",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "ऐरावतेश्वर मंदिर किस राज्य में स्थित है?\nIn which state is the Airavatesvara Temple located?",
+    "options": [
+      "नई दिल्ली / New Delhi",
+      "कर्नाटक / Karnataka",
+      "राजस्थान / Rajasthan",
+      "तमिलनाडु / Tamilnadu"
+    ],
+    "answer": 4,
+    "explanation": "ऐरावतेश्वर मंदिर तमिलनाडु राज्य में स्थित है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "1ef910069e98",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "पहला स्वदेशी परमाणु संयत्र कौन है?\nWhich is the first indigenous nuclear power plant?",
+    "options": [
+      "कैगा / Kaiga",
+      "कुडनकुलम / Kudankulam",
+      "अप्सरा / Apsara",
+      "कलपक्कम / Kalpakkam"
+    ],
+    "answer": 4,
+    "explanation": "भारत का पहला स्वदेशी परमाणु संयंत्र कलपक्कम है।",
+    "topic": "Science"
+  },
+  {
+    "id": "78f97393ccec",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "सूची 1 को सूची 2 से सुमेलित कीजिए -\nसूची 1\nA. बार्दोली सत्याग्रह\nB. भारतीय किसान विद्यालय\nC. बंगाल प्रजा पार्टी\nD. बकाश्त संघर्ष\nसूची 2\n1. स्वामी श्रद्धानंद\n2. सरदार वल्लभभाई पटेल\n3. फजलुल हक\n4. एन जी रंगा\nकूट - A B C D\nMatch list 1 with list 2 -\nList 1\nA. Bardoli Satyagraha\nB. Bharatiya Kisan Vidyalaya\nC. Bengal Praja Party\nD. Bakasht Struggle\nList 2\n1. Swami Shraddhanand\n2. Sardar Vallabhbhai Patel\n3. Fazlul Haq\n4. N G Ranga\nCode - A B C D",
+    "options": [
+      "2, 3, 4, 1",
+      "2, 4, 3, 1",
+      "1, 4, 2, 3",
+      "4, 1, 3, 2"
+    ],
+    "answer": 2,
+    "explanation": "बार्दोली सत्याग्रह सरदार वल्लभभाई पटेल से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "7b9c885ba05b",
+    "video": "si-AaD06YNA",
+    "book": "gkgs",
+    "q": "खाद्य प्रसंस्करण से संबंधित योजना है -\nThe scheme related to food processing is -",
+    "options": [
+      "HRIDAY योजना / HRIDAY Scheme",
+      "SAMPADA योजना / SAMPADA Scheme",
+      "NAVYAA योजना / NAVYAA Scheme",
+      "PMDDK योजना / PMDDK Scheme"
+    ],
+    "answer": 2,
+    "explanation": "संपदा योजना खाद्य प्रसंस्करण से संबंधित है।",
+    "topic": "Schemes"
+  },
+  {
+    "id": "fb0c191d7283",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "सही मिलान कीजिए -\nA. प्रतिरोध\nB. विद्युत प्रवाह\nC. बल\nD. पावर",
+    "options": [
+      "1. ऐम्पियर\n2. न्यूटन\n3. वाट\n4. ओम",
+      "4 1 2 3",
+      "1 2 4 3",
+      "4 3 2 1"
+    ],
+    "answer": 2,
+    "explanation": "प्रतिरोध का मात्रक ओम, विद्युत प्रवाह का ऐम्पियर, बल का न्यूटन तथा पावर का वाट होता है।",
+    "topic": "Physics"
+  },
+  {
+    "id": "6213cd2567a4",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "भारत की कम्युनिस्ट पार्टी और राष्ट्रीय स्वयंसेवक संघ की स्थापना के क्रमशः सबसे करीबी वर्ष पहचानिए?",
+    "options": [
+      "1915, 1914",
+      "1925, 1925",
+      "1928, 1925",
+      "1925, 1929"
+    ],
+    "answer": 2,
+    "explanation": "कम्युनिस्ट पार्टी और राष्ट्रीय स्वयंसेवक संघ दोनों की स्थापना 1925 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "61a68b9df423",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "किस सदन में अध्यक्षता करने वाला अधिकारी उस सदन का सदस्य नहीं होते हैं?",
+    "options": [
+      "लोकसभा / Lok Sabha",
+      "राज्यसभा / Rajya Sabha",
+      "विधानसभा / Legislative Assembly",
+      "विधान परिषद / Legislative Council"
+    ],
+    "answer": 2,
+    "explanation": "राज्यसभा का सभापति देश का उपराष्ट्रपति होता है जो उस सदन का सदस्य नहीं होता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "3f8a39b5d902",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "सही मिलान कीजिए -\nA. हीरा / Diamond\nB. संगमरमर / Marble\nC. बालू / Sand\nAluminium\nD. माणिक्य / Ruby",
+    "options": [
+      "1. कैल्शियम / Calcium\n2. सिलिकॉन / Silicon\n    अल्युमिनियम\n4. कार्बन / Carbon",
+      "4 2 1 3",
+      "2 3 1 4",
+      "4 1 2 3"
+    ],
+    "answer": 4,
+    "explanation": "हीरा कार्बन का अपररूप है, संगमरमर कैल्शियम से तथा बालू सिलिकॉन से संबंधित है।",
+    "topic": "Chemistry"
+  },
+  {
+    "id": "63e288ae09ab",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "शुंग वंश के बाद किस वंश ने भारत पर राज किया?",
+    "options": [
+      "सातवाहन / Satvahana",
+      "कुषाण / Kushan",
+      "कण्व / Kanva",
+      "गुप्त / Gupta"
+    ],
+    "answer": 3,
+    "explanation": "हसीन माशूक सा कोड के अनुसार शुंग वंश के बाद कण्व वंश ने राज किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "f770df722c1a",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "निम्नलिखित कथनों पर विचार कीजिए -\n1. असम, भूटान तथा बांग्लादेश की सीमाओं से लगा हुआ है।\n2. पश्चिम बंगाल, भूटान तथा नेपाल की सीमाओं से लगा हुआ है।\n3. मिजोरम, बांग्लादेश तथा म्यांमार की सीमाओं से लगा हुआ है।\nउपरोक्त कथनों में से कौन से कथन सही हैं?",
+    "options": [
+      "1, 2 और 3",
+      "1 और 2",
+      "2 और 3",
+      "1 और 3"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए तीनों कथन भौगोलिक सीमाओं के आधार पर सही हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0421d2c49550",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "सही मिलान कीजिए -\nA. सिलिकॉन कार्बाइड\nB. कार्बन तन्तु\nC. कार्बन डाइऑक्साइड\nD. डाईक्लोरो डाईफ्लोरोमेथेन",
+    "options": [
+      "1. प्रकाश संश्लेषण\n2. प्रशीतक\n3. कृत्रिम हीरा\n4. वायुयान",
+      "3 4 1 2",
+      "2 3 1 4",
+      "3 2 1 4"
+    ],
+    "answer": 1,
+    "explanation": "सिलिकॉन कार्बाइड कृत्रिम हीरा, कार्बन तन्तु वायुयान, कार्बन डाइऑक्साइड प्रकाश संश्लेषण तथा डाईफ्लोरोमेथेन प्रशीतक से संबंधित है।",
+    "topic": "Chemistry"
+  },
+  {
+    "id": "a36a214e0001",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "अनासक्ति आश्रम कहाँ स्थित है?",
+    "options": [
+      "डरबन / Darban",
+      "कोचरब / Kochrab",
+      "वर्धा / Verdha",
+      "उत्तराखंड / Uttrakhand"
+    ],
+    "answer": 4,
+    "explanation": "गांधी जी द्वारा कौसानी, उत्तराखंड में अनासक्ति आश्रम की स्थापना की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "0c5d7e9adcd4",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "सही मिलान कीजिए -\nA. अत्यधिक गरम / Extreme heat\nB. अत्यधिक ठंडा / Extreme cold\nC. अत्यधिक वर्षा / Excessive rainfall\nD. अत्यधिक सूखा / Excessive drought",
+    "options": [
+      "1. चिली / Chile\n2. चेरापूंजी / Cherapunji\n3. अंटार्कटिका / Antarctica\n4. सहारा / Sahara",
+      "4 3 2 1",
+      "3 2 1 4",
+      "4 1 3 2"
+    ],
+    "answer": 1,
+    "explanation": "अत्यधिक गरम सहारा, अत्यधिक ठंडा अंटार्कटिका, अत्यधिक वर्षा चेरापूंजी तथा अत्यधिक सूखा चिली से संबंधित है।",
+    "topic": "Geography",
+    "fixed": true
+  },
+  {
+    "id": "92f0ae5c0995",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "ग्रैंड ओल्ड लेडी किसे कहा जाता है?",
+    "options": [
+      "आनंदी बाई जोशी / Anandi Bai Joshi",
+      "अरुणा आसफ अली / Aruna Asaf Ali",
+      "भगिनी निवेदिता / Bhagini Nivedita",
+      "सरोजिनी नायडू / Sarojii Naidu"
+    ],
+    "answer": 2,
+    "explanation": "अरुणा आसफ अली को 'ग्रैंड ओल्ड लेडी' कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "81c2ea9b05a0",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "निम्न में से किनमें प्रवाल भित्तियां हैं?\n1. अंडमान निकोबार द्वीपसमूह / Andaman Nicobar Islands\n2. कच्छ की खाड़ी / Bay of Cutch\n3. मन्नार की खाड़ी / Bay of Mannar\n4. सुन्दरवन / Sundarban\nकूट / Codes -",
+    "options": [
+      "1, 2 और 3/1, 2 and 3",
+      "2 और 4/2 and 4",
+      "1 और 3/1 and 3",
+      "ये सभी / All These"
+    ],
+    "answer": 1,
+    "explanation": "सुन्दरवन को छोड़कर अन्य तीनों जगहों पर प्रवाल भित्तियां पाई जाती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e377c3f11fc7",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "बाग की गुफाएं संख्या में कितनी हैं?",
+    "options": [
+      "29",
+      "9",
+      "33",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "मध्य प्रदेश के धार जिले में बाघ की कुल 9 गुफाएं हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "aa6b635aba3e",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "हाथीगुम्फा अभिलेख किससे संबंधित हैं?",
+    "options": [
+      "पुलकेशिन I / Pulkeshin I",
+      "स्कंदगुप्त / Skandgupta",
+      "खारवेल / Kharvela",
+      "रुद्रदामन / Rudradaman"
+    ],
+    "answer": 3,
+    "explanation": "हाथीगुम्फा अभिलेख खारवेल नरेश से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "699f64fe017e",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "बाबर का मूल नाम क्या था?",
+    "options": [
+      "जलालुद्दीन मोहम्मद / Jalaluddin Mohammad",
+      "जहीरुद्दीन मोहम्मद / Jahiruddin Mohammad",
+      "नुरुद्दीन मोहम्मद / Nuruddin Mohammad",
+      "नासीरुद्दीन मोहम्मद / Nasiruddin Mohammad"
+    ],
+    "answer": 2,
+    "explanation": "बाबर का मूल नाम जहीरुद्दीन मोहम्मद था।",
+    "topic": "History"
+  },
+  {
+    "id": "2a63c5b675ff",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "लक्षद्वीप किस उच्च न्यायालय के अधीन आता है?",
+    "options": [
+      "कोलकाता / Kolkata",
+      "मुंबई / Mumbai",
+      "केरल / Kerala",
+      "मद्रास / Madras"
+    ],
+    "answer": 3,
+    "explanation": "लक्षद्वीप केरल उच्च न्यायालय के अधिकार क्षेत्र के अधीन आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "260d4c42db10",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "पसलियों में कितनी अस्थियां पाई जाती हैं?",
+    "options": [
+      "1",
+      "29",
+      "26",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "मानव शरीर की पसलियों में कुल 24 हड्डियां पाई जाती हैं।",
+    "topic": "Biology"
+  },
+  {
+    "id": "6e2c1be5d90e",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "भारतीय देशभक्ति गीत 'सारे जहाँ से अच्छा, हिन्दोस्ताँ हमारा' किसने लिखा है?",
+    "options": [
+      "रवीन्द्रनाथ टैगोर / Rabindranath Tagore",
+      "ईश्वर चंद्र विद्यासागर / Ishwar Chandra Vidyasagar",
+      "मोहम्मद इकबाल / Muhammad Iqbal",
+      "महात्मा गांधी / Mahatma Gandhi"
+    ],
+    "answer": 3,
+    "explanation": "यह प्रसिद्ध गीत मोहम्मद इकबाल द्वारा लिखा गया है।",
+    "topic": "History"
+  },
+  {
+    "id": "31d6203dc9bd",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा अनुच्छेद लोकसभा में अध्यक्ष और उपाध्यक्ष से संबंधित है?",
+    "options": [
+      "अनुच्छेद 148 / Article 148",
+      "अनुच्छेद 76 / Article 76",
+      "अनुच्छेद 93 / Article 93",
+      "इनमें से कोई नहीं / None of these"
+    ],
+    "answer": 3,
+    "explanation": "संविधान का अनुच्छेद 93 लोकसभा अध्यक्ष और उपाध्यक्ष के पद से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0a881e520fc8",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सी ठंडी जलधारा है?",
+    "options": [
+      "अगुलहास / Agulhas",
+      "फ्लोरिडा / Florida",
+      "गल्फस्ट्रीम / Gulfstream",
+      "लैब्राडोर / Labrador"
+    ],
+    "answer": 4,
+    "explanation": "लैब्राडोर जलधारा एक ठंडी महासागरीय जलधारा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "822a34bd9c69",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "किस आयोग ने भारत और पाकिस्तान के बीच सीमा रेखा खींची थी?",
+    "options": [
+      "रैडक्लिफ सीमा आयोग / Radcliffe Boundary Commission",
+      "गांधी इरविन समझौता / Gandhi-Irwin Pact",
+      "हिल्टन यंग आयोग / Hilton Young Commission",
+      "ब्रिटेन वुड्स आयोग / Bretton Woods Commission"
+    ],
+    "answer": 1,
+    "explanation": "भारत और पाकिस्तान के बीच सीमा रेखा रैडक्लिफ आयोग द्वारा खींची गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "6675b2e094aa",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "संविधान के किस अनुच्छेद के तहत भारत में किसी राज्य पर राष्ट्रपति शासन लागू किया जाता है?",
+    "options": [
+      "अनुच्छेद 356 / Article 356",
+      "अनुच्छेद 352 / Article 352",
+      "अनुच्छेद 360 / Article 360",
+      "अनुच्छेद 370 / Article 370"
+    ],
+    "answer": 1,
+    "explanation": "राज्यों में संवैधानिक तंत्र विफल होने पर अनुच्छेद 356 के तहत राष्ट्रपति शासन लगाया जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d9195de3bbde",
+    "video": "_dXKWSSEHMY",
+    "book": "gkgs",
+    "q": "थारु जनजाति किस प्रदेश में निवास करती है?",
+    "options": [
+      "तमिलनाडु / Tamilnadu",
+      "नागालैंड / Nagaland",
+      "अरुणाचल प्रदेश / Arunachal Pradesh",
+      "उत्तराखंड / Uttarakhand"
+    ],
+    "answer": 4,
+    "explanation": "थारु जनजाति मुख्य रूप से उत्तराखंड और उत्तर प्रदेश के तराई क्षेत्रों में निवास करती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "179c8a9c1342",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "शरद कमल का संबंध किसे खेल से है?",
+    "options": [
+      "टेबल टेनिस / Table Tennis",
+      "पैराटेबल टेनिस / Para Table Tennis",
+      "कुश्ती / Wrestling",
+      "बैडमिंटन / Badminton"
+    ],
+    "answer": 1,
+    "explanation": "शरद कमल का संबंध टेबल टेनिस खेल से है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "fed6b3f74d04",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "राजभाषा का उल्लेख किस भाग में है?",
+    "options": [
+      "भाग 15 / Part 15",
+      "भाग 20 / Part 20",
+      "भाग 17 / Part 17",
+      "भाग 9A / Part 9A"
+    ],
+    "answer": 3,
+    "explanation": "संविधान के भाग 17 में राजभाषा का उल्लेख मिलता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "85a32a0129bf",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "किस आर्टिकल की मदद से राष्ट्रपति को उच्चतम न्यायालय से परामर्श करने की शक्ति प्राप्त होती है?",
+    "options": [
+      "अनुच्छेद 143 / Article 143",
+      "अनुच्छेद 148 / Article 148",
+      "अनुच्छेद 24 / Article 24",
+      "अनुच्छेद 23 / Article 23"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 143 के तहत राष्ट्रपति उच्चतम न्यायालय से परामर्श ले सकते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e90177390ac0",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "बिम्बिसार किस राजवंश के राजा था?",
+    "options": [
+      "हर्र्यक / Haryanka",
+      "मौर्य / Maurya",
+      "शुंग / Shunga",
+      "नंदा / Nanda"
+    ],
+    "answer": 1,
+    "explanation": "बिम्बिसार हर्र्यक वंश के संस्थापक थे, जिसे पितृहंता वंश भी कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "998d4bf28f5b",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "विश्व बैंक की स्थापना कब हुई थी?",
+    "options": [
+      "1923",
+      "1919",
+      "1945",
+      "1961"
+    ],
+    "answer": 3,
+    "explanation": "विश्व बैंक की स्थापना 1945 में हुई थी।",
+    "topic": "Economy"
+  },
+  {
+    "id": "fa409cbea049",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "मधुमेह में उत्तम किस अनाज की संज्ञा है?",
+    "options": [
+      "रागी / Ragi",
+      "ज्वार / Jowar",
+      "कांगनी / Kangni",
+      "मक्का / Maize"
+    ],
+    "answer": 1,
+    "explanation": "मधुमेह (डायबीटीज) के रोगियों के लिए रागी को उत्तम अनाज माना जाता है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "4ae7497496d7",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "विटामिन G किस विटामिन का अन्य नाम है?",
+    "options": [
+      "राइबोफ्लेविन / Riboflavin",
+      "निकोटिनिक अम्ल / Nicotinic acid",
+      "बायोटिन / Biotin",
+      "फोलिक अम्ल / Folic acid"
+    ],
+    "answer": 1,
+    "explanation": "राइबोफ्लेविन को विटामिन G भी कहा जाता है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "e36c511baec3",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "राष्ट्रीय टीकाकरण दिवस कब मनाया जाता है?",
+    "options": [
+      "16 जनवरी / 16 January",
+      "14 अगस्त / 14 August",
+      "16 मार्च / 16 March",
+      "11 फरवरी / 11 February"
+    ],
+    "answer": 3,
+    "explanation": "राष्ट्रीय टीकाकरण दिवस 16 मार्च को मनाया जाता है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "78a5a20e83ca",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "टारपीडो के नाम से कौन खिलाड़ी प्रसिद्ध है?",
+    "options": [
+      "राज्यवर्धन सिंह राठौड़ / Rajyavardhan Singh Rathore",
+      "इयान थोर्पे / Ian Thorpe",
+      "क्रिस्टियानो रोनाल्डो / Cristiano Ronaldo",
+      "विश्वनाथन आनंद / Vishwanathan Anand"
+    ],
+    "answer": 2,
+    "explanation": "इयान थोर्पे को टारपीडो के नाम से जाना जाता है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "66696bb6f898",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "कौन सा ज्योतिर्लिंग गुजरात में स्थित है?",
+    "options": [
+      "त्रयंबकेश्वर ज्योतिर्लिंग / Trimbakeshwar Jyotirlinga",
+      "भीमाशंकर ज्योतिर्लिंग / Bhimashankar Jyotirlinga",
+      "घृष्णेश्वर ज्योतिर्लिंग / Grishneshwar Jyotirlinga",
+      "नागेश्वर ज्योतिर्लिंग / Nageshwar Jyotirlinga"
+    ],
+    "answer": 4,
+    "explanation": "नागेश्वर ज्योतिर्लिंग गुजरात में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2d2a8d327452",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "लाल रंग का वस्तु सफेद प्रकाश में किस रंग का दिखेगा?",
+    "options": [
+      "लाल / Red",
+      "काला / Black",
+      "सफेद / White",
+      "इनमें से कोई नहीं / NOT"
+    ],
+    "answer": 1,
+    "explanation": "लाल वस्तु सफेद प्रकाश में लाल रंग की ही दिखाई देती है।",
+    "topic": "Physics"
+  },
+  {
+    "id": "7aa41bda4ebe",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "चौरी-चौरा कांड किससे सम्बन्धित है?",
+    "options": [
+      "असहयोग आन्दोलन / Non-cooperation movement",
+      "सविनय अवज्ञा / Civil disobedience",
+      "स्वदेशी / Swadeshi",
+      "जलियांवाला बाग / Jallianwala Bagh"
+    ],
+    "answer": 1,
+    "explanation": "चौरी-चौरा कांड असहयोग आंदोलन से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "88a3d9cc27d7",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "हाइड्रोजन बम की खोज किसने की थी?",
+    "options": [
+      "अलेक्जेंडर पार्कर्स / Alexander Parkes",
+      "डनलप / Dunlop",
+      "जोसेफ स्वान / Joseph Swan",
+      "एडवर्ड टेलर / Edward Teller"
+    ],
+    "answer": 4,
+    "explanation": "हाइड्रोजन बम की खोज एडवर्ड टेलर ने की थी।",
+    "topic": "Science"
+  },
+  {
+    "id": "e852a494f306",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "निम्न में से कौन विश्व बैंक की रिपोर्ट नहीं है?",
+    "options": [
+      "विश्व विकास रिपोर्ट / World Development Report",
+      "भारत विकास अद्यतन / India Development Update",
+      "ईफ ऑफ लिविंग इंडेक्स / Ease of Living Index",
+      "विश्व निवेश रिपोर्ट / World Investment Report"
+    ],
+    "answer": 4,
+    "explanation": "विश्व निवेश रिपोर्ट अंकटाड (UNCTAD) द्वारा जारी की जाती है।",
+    "topic": "Economy"
+  },
+  {
+    "id": "b1baabccfca4",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "भारत का स्पाइस गार्डन किसे कहा जाता है?",
+    "options": [
+      "अरुणाचल प्रदेश / Arunachal Pradesh",
+      "सिक्किम / Sikkim",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "केरल / Kerala"
+    ],
+    "answer": 4,
+    "explanation": "केरल को भारत का स्पाइस गार्डन (मसालों का बगीचा) कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2c6a25b57db6",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "राष्ट्रीय महत्व के संस्मारकों, स्थानों और वस्तुओं का संरक्षण किस अनुच्छेद से संबंधित है?",
+    "options": [
+      "अनुच्छेद 49 / Article 49",
+      "अनुच्छेद 53 / Article 53",
+      "अनुच्छेद 56 / Article 56",
+      "अनुच्छेद 57 / Article 57"
+    ],
+    "answer": 1,
+    "explanation": "स्मारकों का संरक्षण अनुच्छेद 49 (DPSP) के अंतर्गत आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0dc3d071a821",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "सर्वाधिक राज्यसभा वाला राज्य कौन है?",
+    "options": [
+      "बिहार / Bihar",
+      "तमिलनाडु / Tamilnadu",
+      "महाराष्ट्र / Maharashtra",
+      "पश्चिम बंगाल / West Bengal"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए विकल्पों में महाराष्ट्र में राज्यसभा की सीटें सबसे अधिक (19) हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "a4ac5627540c",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "नाइट्रिक एसिड का रासायनिक सूत्र क्या है?",
+    "options": [
+      "NH2CONH2",
+      "C12H22O11",
+      "CH3COOH",
+      "HNO3"
+    ],
+    "answer": 4,
+    "explanation": "नाइट्रिक एसिड का रासायनिक सूत्र HNO3 है।",
+    "topic": "Chemistry"
+  },
+  {
+    "id": "df0d636ede1c",
+    "video": "hL8a9EQxJVk",
+    "book": "gkgs",
+    "q": "प्रशांत महासागर की धारा कौन है?",
+    "options": [
+      "इरमिंगर / Irminger",
+      "गल्फस्ट्रीम / Gulf Stream",
+      "फ्लोरिडा / Florida",
+      "क्युराइल / Kurile"
+    ],
+    "answer": 4,
+    "explanation": "क्युराइल प्रशांत महासागर की ठंडी धारा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "13991676b594",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "महेंद्रदित्य की उपाधि किस शासक ने धारण की थी? / Which ruler assumed the title of Mahendraditya?",
+    "options": [
+      "चन्द्रगुप्त प्रथम / Chandragupta I",
+      "समुद्रगुप्त / Samudragupta",
+      "कुमारगुप्त प्रथम / Kumargupta I",
+      "चन्द्रगुप्त द्वितीय / Chandragupta II"
+    ],
+    "answer": 3,
+    "explanation": "कुमारगुप्त प्रथम को महेंद्रदित्य की उपाधि दी गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "af5b648c7c52",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "खादी को किस अधिवेशन में अनिवार्य किया गया था? / In which session was Khadi made mandatory?",
+    "options": [
+      "1912, बांकीपुर / 1912, Bankipur",
+      "1926, गुवाहाटी / 1926, Guwahati",
+      "1948, जयपुर / 1948, Jaipur",
+      "1931, कराची / 1931, Karachi"
+    ],
+    "answer": 2,
+    "explanation": "कांग्रेस के 1926 के गुवाहाटी अधिवेशन में पहली बार खादी को अनिवार्य किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "677915527e2d",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "तृतीय आंग्ल मराठा युद्ध के समय गवर्नर जनरल कौन था? / Who was the Governor-General during the Third Anglo-Maratha War?",
+    "options": [
+      "वारेन हेस्टिंग्स / Warren Hastings",
+      "वेलेजली / Velessely",
+      "हेस्टिंग्स / Hastings",
+      "इनमें से कोई नहीं / NOT"
+    ],
+    "answer": 3,
+    "explanation": "तृतीय आंग्ल मराठा युद्ध 1817-1818 के दौरान हेस्टिंग्स गवर्नर जनरल थे।",
+    "topic": "History"
+  },
+  {
+    "id": "60478796f5da",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "नाइट्रोजन की खोज किसने की थी? / Who discovered nitrogen?",
+    "options": [
+      "सी डब्लू शिले / CW Shile",
+      "क्लैप्रोथ / Klaproth",
+      "रदरफोर्ड / Rutherford",
+      "लोकेयर / Lockyer"
+    ],
+    "answer": 3,
+    "explanation": "नाइट्रोजन की खोज रदरफोर्ड ने की थी।",
+    "topic": "Science"
+  },
+  {
+    "id": "7fe7ea4a7976",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "वयस्क का हृदय प्रति मिनट कितनी बार धड़कता है? / How many times does an adult's heart beat per minute?",
+    "options": [
+      "72 बार / 72 Times",
+      "150 बार / 150 Times",
+      "60 बार / 60 Times",
+      "120 बार / 120 Times"
+    ],
+    "answer": 1,
+    "explanation": "एक स्वस्थ वयस्क का हृदय सामान्यतः प्रति मिनट 72 बार धड़कता है।",
+    "topic": "Biology"
+  },
+  {
+    "id": "7bb006f8ebcd",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "निम्न में से तने का प्रकार कौन नहीं है? / Which of the following is not a type of stem?",
+    "options": [
+      "कन्द / Tuber",
+      "शल्ककंद / Bulb",
+      "प्रकन्द / Rhizome",
+      "सभी हैं / All These"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए सभी विकल्प तने के प्रकार हैं।",
+    "topic": "Biology"
+  },
+  {
+    "id": "6f21f87c0272",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "सोन नदी का उद्गम स्थल क्या है? / What is the source of the Son River?",
+    "options": [
+      "छोटा नागपुर / Chota Nagpur",
+      "मपसाततुग हिमानी / Mapsatug Glacier",
+      "विंध्य पर्वत / Vindhya Mountains",
+      "अमरकंटक पर्वत / Amarkantak Mountain"
+    ],
+    "answer": 4,
+    "explanation": "सोन नदी का उद्गम अमरकंटक पर्वत से होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "fce3f3d02ac4",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सी अयस्क खान कर्नाटक में स्थित है? / Which of the following ore mines is located in Karnataka?",
+    "options": [
+      "गुरुमहिंसानी / Gurumhisani",
+      "बैलाडिला / Baladila",
+      "कुद्रेमुख / Kudremukh",
+      "सलेम / Salem"
+    ],
+    "answer": 3,
+    "explanation": "कुद्रेमुख लोह अयस्क खान कर्नाटक में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a8e5d958e441",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "निम्न में से कौन सा समझौता पाकिस्तान के साथ है? / Which of the following agreements is with Pakistan?",
+    "options": [
+      "शारदा / Sharada",
+      "सिंधु / Sindhu",
+      "कोसी / Kosi",
+      "गंगा / Ganga"
+    ],
+    "answer": 2,
+    "explanation": "1960 का सिंधु जल समझौता भारत और पाकिस्तान के बीच हुआ था।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d0c98620068f",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "स्वतंत्र भारत के प्रथम मंत्रिमंडल में रक्षा मंत्री कौन थे? / Who was the Defence Minister in the first cabinet of independent India?",
+    "options": [
+      "डॉ. राजेन्द्र प्रसाद / Dr Rajendra Prasad",
+      "आर. के. षणमुखम चेट्टी / R. K. Shanmukham Chetty",
+      "सरदार बलदेव सिंह जी / Sardar Baldev Singh",
+      "रफ़ी अहमद किदवई / Rafi Ahmed Kidwai"
+    ],
+    "answer": 3,
+    "explanation": "स्वतंत्र भारत के पहले रक्षा मंत्री सरदार बलदेव सिंह थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "aa44ec9d4191",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "भारत के प्रथम बंगाली राष्ट्रपति कौन थे? / Who was India's first Bengali President?",
+    "options": [
+      "के आर नारायण / KR Narayana",
+      "आर वेंकटरमन / R Venkatraman",
+      "प्रणब मुखर्जी / Pranab Mukherjee",
+      "नीलम संजीव रेड्डी / Neelam Sanjeev Reddy"
+    ],
+    "answer": 3,
+    "explanation": "प्रणब मुखर्जी भारत के पहले बंगाली मूल के राष्ट्रपति थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "930c7aa04410",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "राजभाषा किस भाग में वर्णित है? / In which part is the official language described?",
+    "options": [
+      "भाग 20 / Part 20",
+      "भाग 17 / Part 17",
+      "भाग 14 / Part 14",
+      "भाग 11 / Part 11"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय संविधान का भाग 17 राजभाषा से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b494d84dcc0a",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "विषु महोत्सव किस राज्य में मनाया जाता है? / In which state is the Vishu festival celebrated?",
+    "options": [
+      "असम / Assam",
+      "तमिलनाडु / Tamilnadu",
+      "नागालैंड / Nagaland",
+      "केरल / Kerala"
+    ],
+    "answer": 4,
+    "explanation": "विषु त्योहार मुख्य रूप से केरल में मनाया जाता है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "c10cf86f26bf",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "मंजुनाथ मंदिर किस राज्य में स्थित है? / In which state is the Manjunatha Temple located?",
+    "options": [
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "तमिलनाडु / Tamilnadu",
+      "कर्नाटक / Karnataka",
+      "केरल / Kerala"
+    ],
+    "answer": 3,
+    "explanation": "मंजुनाथ मंदिर कर्नाटक राज्य में स्थित है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "12669fd7038d",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "उस्ताद अल्ला रक्खा का संबंध किस वाद्ययंत्र से है? / With which musical instrument is Ustad Alla Rakha associated?",
+    "options": [
+      "तबला / Tabala",
+      "पखावज / Pakhavaj",
+      "सरोद / Sarod",
+      "बांसुरी / Flute"
+    ],
+    "answer": 1,
+    "explanation": "उस्ताद अल्ला रक्खा खां का संबंध तबला बादन से है।",
+    "topic": "Culture"
+  },
+  {
+    "id": "d89d2f852b84",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "पुलित्जर पुरस्कार कब शुरू किया गया था? / When was the Pulitzer Prize established?",
+    "options": [
+      "1957",
+      "2005",
+      "1969",
+      "1917"
+    ],
+    "answer": 4,
+    "explanation": "पुलित्जर पुरस्कार की शुरुआत 1917 में हुई थी।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "8d1d6d024167",
+    "video": "Bmt15dSv9iI",
+    "book": "gkgs",
+    "q": "चिकित्सक दिवस कब मनाया जाता है? / When is Doctors' Day celebrated?",
+    "options": [
+      "29 जून / 29 June",
+      "15 अक्टूबर / 15 October",
+      "5 सितंबर / 5 September",
+      "1 जुलाई / 1 July"
+    ],
+    "answer": 4,
+    "explanation": "राष्ट्रीय चिकित्सक दिवस प्रतिवर्ष 1 जुलाई को मनाया जाता है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "507cbf6e7c03",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "सत्यमेव जयते शब्द कहाँ से लिया गया है?",
+    "options": [
+      "मनुस्मृति",
+      "भगवदगीता",
+      "ऋग्वेद",
+      "मुंडकोपनिषद"
+    ],
+    "answer": 4,
+    "explanation": "सत्यमेव जयते शब्द मुंडकोपनिषद से लिया गया है। कुल उपनिषदों की संख्या 108 है।",
+    "topic": "History"
+  },
+  {
+    "id": "4bf9a624489f",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "गोत्र शब्द का प्रयोग सर्वप्रथम कहाँ किया गया है?",
+    "options": [
+      "अथर्ववेद में",
+      "ऋग्वेद में",
+      "सामवेद में",
+      "यजुर्वेद में"
+    ],
+    "answer": 2,
+    "explanation": "गोत्र शब्द का उल्लेख ऋग्वेद के दसवें मंडल में पुरुष सूक्त में मिलता है।",
+    "topic": "History"
+  },
+  {
+    "id": "468f097d24e5",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "सिंधु सभ्यता का महान स्नानागार कहाँ से प्राप्त हुआ है?",
+    "options": [
+      "मोहनजोदड़ो",
+      "हड़प्पा",
+      "लोथल",
+      "कालीबंगा"
+    ],
+    "answer": 1,
+    "explanation": "मोहनजोदड़ो से विशाल स्नानागार प्राप्त हुआ है, जिसका अर्थ मृतकों का टीला होता है।",
+    "topic": "History"
+  },
+  {
+    "id": "92b828790182",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "सिंधु सभ्यता किससे संबंधित है?",
+    "options": [
+      "प्रागैतिहासिक युग से",
+      "अद्ध्य - ऐतिहासिक युग से",
+      "ऐतिहासिक युग से",
+      "उत्तर-ऐतिहासिक युग से"
+    ],
+    "answer": 2,
+    "explanation": "सिंधु सभ्यता आद्य-ऐतिहासिक (proto-historic) काल से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "0c6bc387c1fc",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "कौन सुमेलित नहीं है - Who is not matched-",
+    "options": [
+      "हड़प्पा Harappa : दयाराम साहनी Dairam Sawhney",
+      "लोथल Lothal : एस. आर. राव S. R. Rao",
+      "सुरकोटडा surkotada : जे. वी. जोशी J. V. Joshi",
+      "धोलावीरा dholavira : वी. के. थापर V K Thapar"
+    ],
+    "answer": 4,
+    "explanation": "धोलावीरा की खोज जे. पी. जोशी या आर. एस. बिष्ट ने की थी, न कि वी. के. थापर ने।",
+    "topic": "History"
+  },
+  {
+    "id": "c66ab0beb01d",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "महावीर स्वामी का जन्म किस कुल में हुआ था?",
+    "options": [
+      "शाक्य",
+      "ज्ञातृक",
+      "मल्ल",
+      "लिच्छवी"
+    ],
+    "answer": 2,
+    "explanation": "महावीर स्वामी का जन्म ज्ञातृक कुल में हुआ था, जबकि महात्मा बुद्ध शाक्य कुल से थे।",
+    "topic": "History"
+  },
+  {
+    "id": "6964a17cb194",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "निम्न में से किस बौद्ध ग्रंथ में सोलह महाजनपदों का उल्लेख है?",
+    "options": [
+      "अगुत्तर निकाय",
+      "मज्झिम निकाय",
+      "खुद्दक निकाय",
+      "दीर्घ निकाय"
+    ],
+    "answer": 1,
+    "explanation": "बौद्ध ग्रंथ अगुत्तर निकाय में सोलह महाजनपदों का वर्णन मिलता है।",
+    "topic": "History"
+  },
+  {
+    "id": "2d55826afdf6",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "गुप्त साम्राज्य का वास्तविक संस्थापक कौन था?",
+    "options": [
+      "चन्द्रगुप्त प्रथम",
+      "समुद्रगुप्त",
+      "श्रीगुप्त",
+      "घटोत्कच"
+    ],
+    "answer": 1,
+    "explanation": "गुप्त वंश के संस्थापक श्रीगुप्त थे, लेकिन वास्तविक संस्थापक चन्द्रगुप्त प्रथम थे।",
+    "topic": "History"
+  },
+  {
+    "id": "036b79bb882f",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "कवि कालिदास किसके दरबार में रहते थे?",
+    "options": [
+      "चन्द्रगुप्त मौर्य",
+      "समुद्रगुप्त मौर्य",
+      "हर्ष",
+      "चन्द्रगुप्त द्वितीय विक्रमादित्य"
+    ],
+    "answer": 4,
+    "explanation": "कवि कालिदास चन्द्रगुप्त द्वितीय (विक्रमादित्य) के दरबार में रहते थे।",
+    "topic": "History"
+  },
+  {
+    "id": "f1efea153535",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "प्रसिद्ध दिलवाड़ा मंदिर कहाँ स्थित है?",
+    "options": [
+      "राजस्थान में",
+      "उत्तर प्रदेश में",
+      "मध्य प्रदेश में",
+      "महाराष्ट्र में"
+    ],
+    "answer": 1,
+    "explanation": "प्रसिद्ध दिलवाड़ा के जैन मंदिर राजस्थान में स्थित हैं, जिन्हें विमल शाह ने बनवाया था।",
+    "topic": "History"
+  },
+  {
+    "id": "18853bdb788c",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "गीत गोविन्द के रचयिता कौन थे?",
+    "options": [
+      "धोई",
+      "गोवर्धनचार्य",
+      "जयदेव",
+      "लक्ष्मण सेन"
+    ],
+    "answer": 3,
+    "explanation": "गीत गोविंद के रचयिता प्रसिद्ध कवि जयदेव थे।",
+    "topic": "History"
+  },
+  {
+    "id": "ce204e2d5826",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "विक्रमशिला नामक प्राचीन विश्वविद्यालय की स्थापना बंगाल के किस शासक ने की थी?",
+    "options": [
+      "धर्मपाल",
+      "गोपाल",
+      "देवपाल",
+      "महिपाल"
+    ],
+    "answer": 1,
+    "explanation": "विक्रमशिला विश्वविद्यालय की स्थापना पाल वंश के शासक धर्मपाल ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "87fdc0f58017",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "चटगांव शस्त्रागार पर धावा किसके नेतृत्व में बोला गया ?",
+    "options": [
+      "भगत सिंह Bhagat Singh",
+      "राज गुरु Raj Guru",
+      "सुखदेव Sukhdev",
+      "सूर्यसेन Suryasen"
+    ],
+    "answer": 4,
+    "explanation": "चटगांव शस्त्रागार पर छापा मास्टर सूर्यसेन के नेतृत्व में बोला गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "cfd75f332c0a",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "गांधी इरविन समझौते पर हस्ताक्षर कब हुये थे ?",
+    "options": [
+      "10 मार्च, 1930",
+      "20 मार्च, 1931",
+      "12 मार्च, 1930",
+      "5 मार्च, 1931"
+    ],
+    "answer": 4,
+    "explanation": "गांधी-इरविन समझौता 5 मार्च 1931 को हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "3360daa0e868",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "कौन से गोलमेज सम्मेलन में महात्मा गांधी जी ने भाग लिया था ?",
+    "options": [
+      "प्रथम गोलमेज सम्मेलन, 1930 First Round Table Conference, 1930",
+      "द्वितीय गोलमेज सम्मेलन, 1931 Second Round Table Conference, 1931",
+      "तृतीय गोलमेज सम्मेलन, 1932 Third Round Table Conference, 1932",
+      "उपर्युक्त सभी में in all of the above"
+    ],
+    "answer": 2,
+    "explanation": "महात्मा गांधी ने केवल द्वितीय गोलमेज सम्मेलन (1931) में कांग्रेस की ओर से भाग लिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "58e82bc30002",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "दिल्ली के खिलजी सुल्तान थे ?",
+    "options": [
+      "मंगोल Mongol",
+      "अफगान Afghan",
+      "तुर्क Turk",
+      "एक जाट कबीला a Jat tribe"
+    ],
+    "answer": 3,
+    "explanation": "दिल्ली सल्तनत में शासन करने वाले खिलजी वंश के शासक मूल रूप से तुर्क थे।",
+    "topic": "History"
+  },
+  {
+    "id": "ac30c3a616f2",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "भारत की प्रथम महिला शासक कौन थी ?",
+    "options": [
+      "नूरजहां noorjahan",
+      "रजिया सुल्तान Razia Sultan",
+      "रानी रूद्रमा queen rudrama",
+      "रानी दिद्दा queen didda"
+    ],
+    "answer": 2,
+    "explanation": "दिल्ली सल्तनत की पहली महिला शासक रजिया सुल्तान थीं, जिन्होंने 1236 से 1240 तक शासन किया।",
+    "topic": "History"
+  },
+  {
+    "id": "2b01aa72f211",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "स्वयं को दूसरा सिकंदर ( सिकंदर - ए - सानी ) कहने वाला सुल्तान था ?",
+    "options": [
+      "बल्बबन balban",
+      "अलाउद्दीन खिलजी Alauddin Khilji",
+      "मुहम्मद - बिन - तुगलक Muhmmah - Bin - Tughlaq",
+      "सिकंदर लोदी Sikandar Lodi"
+    ],
+    "answer": 2,
+    "explanation": "अलाउद्दीन खिलजी ने स्वयं को सिकंदर-ए-सानी (दूसरा सिकंदर) की उपाधि दी थी।",
+    "topic": "History"
+  },
+  {
+    "id": "9e4a183344f2",
+    "video": "JQulZAzKYMg",
+    "book": "gkgs",
+    "q": "स्वामी दयानंद सरस्वती ने प्रथम आर्य समाज 1875 ई. में कहाँ स्थापित किया था ?",
+    "options": [
+      "बंबई Bombay",
+      "लाहौर Lahore",
+      "नागपुर Nagpur",
+      "अहमदनगर Ahmednagar"
+    ],
+    "answer": 1,
+    "explanation": "स्वामी दयानंद सरस्वती ने 1875 में आर्य समाज की स्थापना बंबई में की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "8591ee960a93",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "When was the \"Battle of Vasai\" fought?",
+    "options": [
+      "1583",
+      "1592",
+      "1739",
+      "1572"
+    ],
+    "answer": 3,
+    "explanation": "वसई की लड़ाई 1739 में मराठों और पुर्तगालियों के बीच लड़ी गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "67dbf250056a",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "First battle of Tarain was held in\nतराइन का पहला युद्ध लड़ा गया था",
+    "options": [
+      "1191 AD / 1191 ई",
+      "1190 AD / 1190 ई",
+      "1192 AD / 1192 ई",
+      "1193 AD / 1193 ई"
+    ],
+    "answer": 1,
+    "explanation": "तराइन का पहला युद्ध 1191 में मोहम्मद गोरी और पृथ्वीराज चौहान के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "87de6e640867",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "In which year did the Third Anglo-Afghan war take place?\nतीसरा आंग्ल – अफगान युद्ध किस वर्ष हुआ था?",
+    "options": [
+      "1913",
+      "1919",
+      "1917",
+      "1915"
+    ],
+    "answer": 2,
+    "explanation": "तीसरा आंग्ल-अफगान युद्ध 1919 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "40184e236208",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Battle of Chandawar occurred in\nचंदावर की लड़ाई किस वर्ष में हुई थी?",
+    "options": [
+      "1192 AD / 1192 ई",
+      "1193 AD / 1193 ई",
+      "1194 AD / 1194 ई",
+      "1195 AD / 1195 ई"
+    ],
+    "answer": 3,
+    "explanation": "चंदावर का युद्ध 1194 में मोहम्मद गोरी और जयचंद के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "a19202741a84",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "First battle of Panipat was occurred in\nपानीपत की पहली लड़ाई हुई थी?",
+    "options": [
+      "1526 AD / 1526 ई",
+      "1524 AD / 1524 ई",
+      "1525 AD / 1525 ई",
+      "1527 AD / 1527 ई"
+    ],
+    "answer": 1,
+    "explanation": "पानीपत की पहली लड़ाई 21 अप्रैल 1526 को बाबर और इब्राहिम लोदी के बीच हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "5cdace1626f5",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Who was the commander of the Maratha forces in the Battle of Panipat (1761)?\nपानीपत की लड़ाई (1761) में मराठा सेना का सेनापति कौन था?",
+    "options": [
+      "Shivaji Maharaj / शिवाजी महाराज",
+      "Sadashiv Ballal / सदाशिव बल्लाल",
+      "Baji Rao I / बाजीराव प्रथम",
+      "Malhar Rao Holkar / मल्हार राव होलकर"
+    ],
+    "answer": 2,
+    "explanation": "पानीपत के तीसरे युद्ध में मराठा सेना का नेतृत्व सदाशिव बल्लाल ने किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "1bdeea032aeb",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "The Battle of the Hydaspes River (326 BCE) was fought between which two rulers?\nहाइडस्पेस नदी का युद्ध (326 ईसा पूर्व) किन दो शासकों के बीच लड़ा गया था?",
+    "options": [
+      "Chandragupta Maurya and Alexander the Great",
+      "Porus and Alexander the Great",
+      "Ashoka the Great and Seleucus Nicator",
+      "Bindusara and Alexander the Great"
+    ],
+    "answer": 2,
+    "explanation": "हाइडस्पेस (झेलम) का युद्ध पोरस और सिकंदर महान के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "2317f922382e",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "The famous battle of Bilgram was held in\nबिलग्राम का प्रसिद्ध युद्ध लड़ा गया था?",
+    "options": [
+      "1541 AD / 1541 ई",
+      "1542 AD / 1542 ई",
+      "1539 AD / 1539 ई",
+      "1540 AD / 1540 ई"
+    ],
+    "answer": 4,
+    "explanation": "बिलग्राम (कन्नौज) का युद्ध 1540 में हुमायूं और शेरशाह सूरी के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "00c7007a5cee",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "When was the \"Battle of Srirangapatnam\" fought?\n'श्रीरंगपट्टनम का युद्ध' कब लड़ा गया?",
+    "options": [
+      "1799",
+      "1739",
+      "1738",
+      "1638"
+    ],
+    "answer": 1,
+    "explanation": "श्रीरंगपट्टनम का युद्ध 4 मई 1799 को लड़ा गया था जिसमें टीपू सुल्तान की मृत्यु हो गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "93ab07069475",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Battle of Talikota was occurred in\nतालीकोटा का युद्ध हुआ था?",
+    "options": [
+      "1562 AD / 1562 ई",
+      "1563 AD / 1563 ई",
+      "1565 AD / 1565 ई",
+      "1567 AD / 1567 ई"
+    ],
+    "answer": 3,
+    "explanation": "तालीकोटा का युद्ध 23 जनवरी 1565 को विजयनगर साम्राज्य और दक्कन सल्तनत के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "00bbf023d548",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Battle of Haldighati was occurred in which year?\nहल्दीघाटी का युद्ध किस वर्ष में हुआ था?",
+    "options": [
+      "1576 AD / 1576 ई",
+      "1577 AD / 1577 ई",
+      "1578 AD / 1578 ई",
+      "1579 AD / 1579 ई"
+    ],
+    "answer": 1,
+    "explanation": "हल्दीघाटी का युद्ध 18 जून 1576 को अकबर और महाराणा प्रताप के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "003878f803ab",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "When was the \"Battle of Chausa\" fought?\n'चौसा का युद्ध' कब लड़ा गया?",
+    "options": [
+      "26 जून 1539",
+      "26 जून 1549",
+      "26 जून 1534",
+      "26 जून 1593"
+    ],
+    "answer": 1,
+    "explanation": "चौसा का युद्ध 26 जून 1539 को हुमायूं और शेरशाह सूरी के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "04c6a0c4b8ce",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "When was the 'Kargil War' fought?\nकारगिल युद्ध कब लड़ा गया?",
+    "options": [
+      "1996",
+      "1997",
+      "1999",
+      "2000"
+    ],
+    "answer": 3,
+    "explanation": "कारगिल युद्ध 1999 में भारत और पाकिस्तान के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "b173020a668f",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Battle of Plassey was held in which year?\nप्लासी की लड़ाई किस वर्ष लड़ी गई थी?",
+    "options": [
+      "1757 AD / 1757 ई",
+      "1756 AD / 1756 ई",
+      "1755 AD / 1755 ई",
+      "1759 AD / 1759 ई"
+    ],
+    "answer": 1,
+    "explanation": "प्लासी की लड़ाई 23 जून 1757 को रॉबर्ट क्लाइव और सिराजुद्दौला के बीच हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "20d5683d530f",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "The Battle of Kalinga, which led to Emperor Ashoka's conversion to Buddhism, took place in which year?\nकलिंग का युद्ध, जिसके कारण सम्राट अशोक ने बौद्ध धर्म अपना लिया, किस वर्ष हुआ था?",
+    "options": [
+      "270 BCE",
+      "261 BCE",
+      "250 BCE",
+      "241 BCE"
+    ],
+    "answer": 2,
+    "explanation": "कलिंग का युद्ध 261 ईसा पूर्व में सम्राट अशोक और राजा अनंत पद्मनाभ के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "4e941cbb5c11",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "When was the 'Indo-Pak war' fought?\n'भारत-पाक युद्ध' कब लड़ा गया?",
+    "options": [
+      "1955",
+      "1965",
+      "1966",
+      "1967"
+    ],
+    "answer": 2,
+    "explanation": "भारत-पाक युद्ध 1965 में लड़ा गया था जिसमें भारत की जीत हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "cc9be3466ec2",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Second Sikh war was held in\nदूसरा सिख युद्ध किस वर्ष में हुआ?",
+    "options": [
+      "1847-1848 AD / 1847-1848 ई",
+      "1848-1849 AD / 1848-1849 ई",
+      "1849-1850 AD / 1849-1850 ई",
+      "1850-1851 AD / 1850-1851 ई"
+    ],
+    "answer": 2,
+    "explanation": "द्वितीय आंग्ल-सिख युद्ध 1848 से 1849 के बीच हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "1725a8448cf9",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "The Battle of Kurukshetra was fought between which two groups?\nकुरुक्षेत्र का युद्ध किन दो समूहों के बीच लड़ा गया था?",
+    "options": [
+      "Mauryas and Guptas / मौर्य और गुप्त",
+      "Kauravas and Pandavas / कौरव और पांडव",
+      "Shakas and Kushanas / शक और कुषाण",
+      "Nandas and Mauryas / नंद और मौर्य"
+    ],
+    "answer": 2,
+    "explanation": "कुरुक्षेत्र का युद्ध कौरवों और पांडवों के बीच लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "026f234bd25f",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "When was the 'Battle of Talikota' fought?\n'तालीकोटा का युद्ध' कब लड़ा गया?",
+    "options": [
+      "23 जनवरी 1565",
+      "23 जनवरी 1555",
+      "23 जनवरी 1545",
+      "23 जनवरी 1575"
+    ],
+    "answer": 1,
+    "explanation": "तालीकोटा का युद्ध 23 जनवरी 1565 को लड़ा गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "5d14a1a880bc",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "The right to vote comes under which article of the Indian Constitution?\nमत (Vote) देने का अधिकार भारतीय संविधान के किस अनुच्छेद में आता है?",
+    "options": [
+      "Article 312",
+      "Article 324",
+      "Article 326",
+      "Article 330"
+    ],
+    "answer": 3,
+    "explanation": "संविधान के अनुच्छेद 326 के तहत मताधिकार एक संवैधानिक अधिकार है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0bcfde6d1bf0",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article of the Indian Constitution deals with the oath or affirmation by the President?\nभारतीय संविधान का कौन-सा अनुच्छेद राष्ट्रपति द्वारा शपथ या प्रतिज्ञान से संबंधित है?",
+    "options": [
+      "Article 60",
+      "Article 61",
+      "Article 72",
+      "Article 75"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 60 राष्ट्रपति की शपथ से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5d49eab067e3",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which of the following articles of the Constitution of India abolishes untouchability?\nभारत के संविधान के निम्नलिखित में से कौन सा अनुच्छेद अस्पृश्यता को समाप्त करता है?",
+    "options": [
+      "Article 17",
+      "Article 18",
+      "Article 19",
+      "Article 20"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 17 अस्पृश्यता (छुआछूत) के अंत की बात करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "97f850c76e93",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "In which article of the Indian Constitution the fundamental right against exploitation comes?\nभारतीय संविधान के किस अनुच्छेद में शोषण के खिलाफ मौलिक अधिकार आता है?",
+    "options": [
+      "Article 14-18",
+      "Article 23-24",
+      "Article 19-22",
+      "Article 29-30"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 23 और 24 शोषण के विरुद्ध अधिकार प्रदान करते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5cfbb3372ab3",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article deals with 'freedom to manage religious affairs'?\nकौन सा अनुच्छेद 'धार्मिक मामलों के प्रबंधन की स्वतंत्रता' से संबंधित है?",
+    "options": [
+      "Article 18",
+      "Article 23",
+      "Article 26",
+      "Article 29"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 26 धार्मिक मामलों के प्रबंधन की स्वतंत्रता प्रदान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "532c49b49d74",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Special provisions in Article 371G of the Constitution of India relate to the status of which state?\nभारत के संविधान के अनुच्छेद 371 G में विशेष प्रावधान किस राज्य की स्थिति से संबंधित हैं?",
+    "options": [
+      "Assam",
+      "Manipur",
+      "Mizoram",
+      "Sikkim"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 371G मिजोरम राज्य के लिए विशेष प्रावधान प्रदान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "69c9885489ed",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Article 32 is related to which part of the Indian Constitution?\nअनुच्छेद 32 भारतीय संविधान के किस भाग से संबंधित है?",
+    "options": [
+      "Part I",
+      "Part III",
+      "Part II",
+      "Part IV"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 32 भाग III (मौलिक अधिकार) के अंतर्गत आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5932ec8d071b",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article says that there should be one President of India?\nकौन सा अनुच्छेद कहता है कि भारत का एक राष्ट्रपति होना चाहिए?",
+    "options": [
+      "Article 51",
+      "Article 40",
+      "Article 52",
+      "Article 78"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 52 के अनुसार भारत का एक राष्ट्रपति होगा।",
+    "topic": "Polity"
+  },
+  {
+    "id": "587eb66a6e6f",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "In which article it is mentioned that the Chief Minister will be appointed by the Governor?\nकिस अनुच्छेद में यह उल्लेख है कि मुख्यमंत्री राज्यपाल द्वारा नियुक्त किया जाएगा?",
+    "options": [
+      "Article 156",
+      "Article 164",
+      "Article 162",
+      "Article 145"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 164 के तहत मुख्यमंत्री की नियुक्ति राज्यपाल द्वारा की जाती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "075495e10a12",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article of the Constitution of India is related to the Union Public Service Commission?\nभारत के संविधान का कौन - सा अनुच्छेद संघ लोक सेवा आयोग से सम्बन्धित है?",
+    "options": [
+      "Article 310",
+      "Article 315",
+      "Article 115",
+      "Article 226"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 315 संघ और राज्यों के लिए लोक सेवा आयोग से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "488116808642",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article defines the term of office and appointment of members of UPSC?\nकौन सा अनुच्छेद यूपीएससी के सदस्यों की पदावधि और नियुक्ति को परिभाषित करता है?",
+    "options": [
+      "Article 312",
+      "Article 315",
+      "Article 316",
+      "Article 326"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 316 यूपीएससी के सदस्यों की नियुक्ति और कार्यकाल को परिभाषित करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "50fe60fee4c5",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article in the Constitution of India provides for the creation of the GST Council?\nभारत के संविधान में कौन सा अनुच्छेद जीएसटी परिषद के निर्माण का प्रावधान करता है?",
+    "options": [
+      "Article 323",
+      "Article 279A",
+      "Article 269A",
+      "Article 246"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 279A जीएसटी परिषद के गठन का प्रावधान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b9f3abe33a0f",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "The fundamental rights of Indian citizens are described?\nभारतीय नागरिकों के मौलिक अधिकारों का वर्णन है?",
+    "options": [
+      "Article 12-35",
+      "Article 14-22",
+      "Article 15-35",
+      "Article 19-40"
+    ],
+    "answer": 1,
+    "explanation": "मौलिक अधिकार भारतीय संविधान के अनुच्छेद 12 से 35 तक वर्णित हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f0421cce7cef",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Ordinance Power of Governor is mentioned in Article _______ of the Constitution of India.\nराज्यपाल की अध्यादेश शक्ति का उल्लेख भारत के संविधान के अनुच्छेद _______ में किया गया था।",
+    "options": [
+      "Article 123",
+      "Article 72",
+      "Article 213",
+      "Article 161"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 213 राज्यपाल की अध्यादेश जारी करने की शक्ति से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "748b1f90a39a",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article of the Indian Constitution deals with 'Protection of life and personal liberty'?\nभारतीय संविधान का कौन-सा अनुच्छेद 'जीवन और व्यक्तिगत स्वतंत्रता के संरक्षण' से संबंधित है?",
+    "options": [
+      "Article 19",
+      "Article 20",
+      "Article 15",
+      "Article 21"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 21 प्राण और दैहिक स्वतंत्रता (जीवन और व्यक्तिगत स्वतंत्रता) की सुरक्षा प्रदान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0c807c4e6c37",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article of the Indian Constitution guarantees 'equality of opportunity in respect of public employment'?\nभारतीय संविधान का कौन-सा अनुच्छेद 'लोक नियोजन के संबंध में अवसरों की समता 'की गारंटी देता है?",
+    "options": [
+      "Article 16",
+      "Article 12",
+      "Article 30",
+      "Article 32"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 16 लोक नियोजन के विषयों में अवसर की समानता प्रदान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "70732f0a574e",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Under which article of the Indian Constitution does the President of India have the right to \"proclaim emergency\"?\nभारतीय संविधान के किस अनुच्छेद के तहत भारत के राष्ट्रपति को \"आपातकाल की घोषणा\" करने का अधिकार है?",
+    "options": [
+      "Article 356",
+      "Article 352",
+      "Article 320",
+      "Article 315"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 352 राष्ट्रपति को राष्ट्रीय आपातकाल घोषित करने की शक्ति देता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "643086571307",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article is related to 'Prohibition of human trafficking and forced labour'?\nकौन सा अनुच्छेद 'मानव तस्करी और जबरन श्रम निषेध' से सम्बन्धित है?",
+    "options": [
+      "Article 35",
+      "Article 29",
+      "Article 23",
+      "Article 24"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 23 मानव तस्करी और बलात्श्रम (forced labour) पर रोक लगाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "23fd12e3ee8a",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Which article of the Constitution of India deals with the right to education?\nभारत के संविधान का कौन सा अनुच्छेद शिक्षा के अधिकार से संबंधित है?",
+    "options": [
+      "Article 43B",
+      "Article 29",
+      "Article 19",
+      "Article 21A"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 21A शिक्षा के अधिकार (Right to Education) से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d6d16dfc9ba0",
+    "video": "hDfq9YVDmPs",
+    "book": "gkgs",
+    "q": "Who appoints the Attorney General of India?\nभारत के अटॉर्नी जनरल की नियुक्ति कौन करता है?",
+    "options": [
+      "भारत के मुख्य न्यायाधीश",
+      "भारत के राष्ट्रपति",
+      "प्रधानमंत्री",
+      "लोकसभा अध्यक्ष"
+    ],
+    "answer": 2,
+    "explanation": "भारत के अटॉर्नी जनरल की नियुक्ति राष्ट्रपति द्वारा की जाती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "8cc4c2c293cb",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "किस संवैधानिक प्रावधान के तहत भारत का राष्ट्रपति किसी राज्य के लिए विधायी शक्तियां ग्रहण कर सकता है?",
+    "options": [
+      "When Article 356 is invoked due to constitutional breakdown in the state",
+      "When the Lok Sabha is dissolved",
+      "On recommendation of the Prime Minister",
+      "When directed by the Supreme Court"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 356 के तहत राज्य में संवैधानिक संकट आने पर राष्ट्रपति शासन लागू किया जाता है और राष्ट्रपति विधायी शक्तियां ग्रहण करते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "9cff52dac54f",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "अनुच्छेद 50 संविधान के किस भाग का हिस्सा है?",
+    "options": [
+      "Fundamental Duties",
+      "Directive Principles of State Policy",
+      "Fundamental Rights",
+      "Preamble"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 50 राज्य नीति के निदेशक सिद्धांत (DPSP) के अंतर्गत आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0c3883d72425",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "भारतीय नागरिक सुरक्षा संहिंता (बीएनएससीएस) किस पोर्टल के माध्यम से एफआईआर तक पहुँच सुनिश्चित करती है?",
+    "options": [
+      "National Crime Portal",
+      "CCTNS",
+      "BHAVISHYA",
+      "DIGI-FIR"
+    ],
+    "answer": 2,
+    "explanation": "बीएनएससीएस CCTNS प्लेटफॉर्म के जरिए डिजिटल रूप से एफआईआर तक पहुँच सुनिश्चित करती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "4e19876fbfb0",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "मौलिक अधिकारों और DPSP के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options": [
+      "Both are justiciable and enforceable by courts",
+      "DPSPs override Fundamental Rights when in conflict",
+      "Fundamental Rights are justiciable, but DPSPs are not",
+      "DPSPs are guaranteed by the Constitution; Fundamental Rights are optional"
+    ],
+    "answer": 3,
+    "explanation": "मौलिक अधिकार न्यायोचित हैं, लेकिन DPSP न्यायोचित नहीं हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "6ae64a114b5f",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "समानता के अधिकार (अनुच्छेद 14) पर एक सीमा के रूप में 'उचित वर्गीकरण' की अवधारणा किस मामले में स्थापित की गई थी?",
+    "options": [
+      "Kesavananda Bharati v. State of Kerala",
+      "State of West Bengal v. Anwar Ali Sarkar",
+      "Maneka Gandhi v. Union of India",
+      "Golaknath Case v. State of Punjab & Anrs."
+    ],
+    "answer": 2,
+    "explanation": "उचित वर्गीकरण का सिद्धांत 'वेस्ट बंगाल राज्य बनाम अनवर अली सरकार' मामले में स्थापित किया गया था।",
+    "topic": "Polity"
+  },
+  {
+    "id": "6b01bf5e8b0f",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "रिक्त स्थान भरें: अनुच्छेद 249 के तहत राज्य सभा की विशेष शक्ति उसे संसद को ___ सूची के विषय पर कानून बनाने के लिए अधिकृत करती है।",
+    "options": [
+      "State",
+      "Union",
+      "Concurrent",
+      "Residuary"
+    ],
+    "answer": 1,
+    "explanation": "राज्य सभा संकल्प पास करके संसद को राज्य सूची के विषयों पर कानून बनाने के लिए अधिकृत कर सकती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "36a28570e8ae",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "समान नागरिक संहिता मुख्य रूप से भारत में व्यक्तिगत मामलों को नियंत्रित करने वाले किस प्रकार के कानूनों को प्रतिस्थापित करना चाहती है?",
+    "options": [
+      "Criminal laws",
+      "Property laws",
+      "Religious personal laws",
+      "Environmental laws"
+    ],
+    "answer": 3,
+    "explanation": "समान नागरिक संहिता धार्मिक व्यक्तिगत कानूनों को प्रतिस्थापित करना चाहती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "1e4e91675d93",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "अनुच्छेद 352 के अंतर्गात भारत में राष्ट्रीय आपातकाल की घोषणा के बाद क्या विधायी परिणाम होता है?",
+    "options": [
+      "States retain exclusive control over the State List",
+      "Parliament can legislate on any matter in the State List",
+      "Rajya Sabha's approval is required for all State Bills",
+      "President dissolves all State Legislative Assemblies"
+    ],
+    "answer": 2,
+    "explanation": "राष्ट्रीय आपातकाल के दौरान संसद राज्य सूची के किसी भी विषय पर कानून बना सकती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "50a46e0d92a2",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "लॉजिस्टिक्स परफॉर्मेंस इंडेक्स (LPI) किस अंतरराष्ट्रीय संगठन द्वारा प्रकाशित किया जाता है?",
+    "options": [
+      "World Bank",
+      "IMF",
+      "WTO",
+      "UNCTAD"
+    ],
+    "answer": 1,
+    "explanation": "लॉजिस्टिक्स परफॉर्मेंस इंडेक्स विश्व बैंक द्वारा प्रकाशित किया जाता है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "81a7c664737e",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "रिक्त स्थान भरें: राज्यों को सहायता अनुदान अनुच्छेद ___ के अंतर्गत प्रदान किया जाता है।",
+    "options": [
+      "275",
+      "280",
+      "265",
+      "110"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 275 संसद को राज्यों को सहायता अनुदान (Grants-in-Aid) देने का अधिकार देता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "a9b0a41a3288",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "वित्त आयोग की स्थापना भारतीय संविधान के किस अनुच्छेद के तहत् की जाती है?",
+    "options": [
+      "280",
+      "268",
+      "246",
+      "365"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय संविधान के अनुच्छेद 280 के तहत वित्त आयोग की स्थापना की जाती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "67d95e5f24e4",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "रिक्त स्थान भरें: Doctrine of Severability allows the ___ part of a law to be retained.",
+    "options": [
+      "Repealed",
+      "Inconsistent",
+      "Valid",
+      "Unconstitutional"
+    ],
+    "answer": 3,
+    "explanation": "पृथक्करण्यता का सिद्धांत एक कानून के वैध (Valid) भाग को बनाए रखने की अनुमति देता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "53fd8bb07fb4",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में 42वें संशोधन के बाद शिक्षा को अब किस सूची में रखा गया है?",
+    "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "None of these"
+    ],
+    "answer": 3,
+    "explanation": "42वें संविधान संशोधन 1976 द्वारा शिक्षा को समवर्ती सूची (Concurrent List) में डाल दिया गया।",
+    "topic": "Polity"
+  },
+  {
+    "id": "749b81ec5f46",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस राजवंश ने दिल्ली में \"देहलीवाल\" सिक्के ढाले?",
+    "options": [
+      "The Gahadavalas",
+      "The Tomaras",
+      "The Khaljis",
+      "The Lodis"
+    ],
+    "answer": 2,
+    "explanation": "तोमर राजवंश ने दिल्ली में 'देहलीवाल' सिक्के ढाले थे।",
+    "topic": "History"
+  },
+  {
+    "id": "02fa10fbe037",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "स्वतन्त्रता के बाद लागू किए गए भूमि सुधारों का प्रमुख समता-आधारित लक्ष्य क्या था?",
+    "options": [
+      "Import substitution",
+      "Expansion of credit to industries",
+      "Abolition of intermediaries and land ceiling laws",
+      "Encouragement to zamindars"
+    ],
+    "answer": 3,
+    "explanation": "भूमि सुधारों का मुख्य लक्ष्य बिचौलियों (Intermediaries) और भूमि हदबंदी कानूनों का उन्मूलन करना था।",
+    "topic": "History"
+  },
+  {
+    "id": "c893f3f15ffc",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "कौन से संरचनात्मक तत्व कांगड़ा किले की दृश्य भव्यता को बढ़ाते हैं?",
+    "options": [
+      "Wooden sculptures",
+      "Colorful glass windows",
+      "Arches, domes, and rock carvings",
+      "Painted ceilings and tiled floors"
+    ],
+    "answer": 3,
+    "explanation": "कांगड़ा किले में मेहराब, गुंबद और चट्टान पर नक्काशी इसकी भव्यता को बढ़ाते हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "414c50715e06",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन-सा राज्य 15वीं शताब्दी के दौरान सिसोदिया राजवंश के शासन के अधीन था?",
+    "options": [
+      "Gujarat",
+      "Malwa",
+      "Mewar",
+      "Bengal"
+    ],
+    "answer": 3,
+    "explanation": "15वीं शताब्दी के दौरान मेवाड़ पर सिसोदिया राजवंश का शासन था।",
+    "topic": "History"
+  },
+  {
+    "id": "1cf8351cd597",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "रानी गाइदिनल्यू को जाना जाता था 'नगा आध्यात्मिक और राजनीतिक नेता' के रूप में, जिन्होंने पूर्वोत्तर भारत के किस क्षेत्र में अंग्रेजों के खिलाफ एक भयंकर सशस्त्र विद्रोह का नेतृत्व किया था?",
+    "options": [
+      "Arunachal Pradesh",
+      "Meghalaya",
+      "Manipur",
+      "Mizoram"
+    ],
+    "answer": 3,
+    "explanation": "रानी गाइदिनल्यू ने मणिपुर क्षेत्र में अंग्रेजों के खिलाफ हरक्का आंदोलन का नेतृत्व किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "b3eda02959ad",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "मथुरा किस राजवंश की दूसरी राजधानी थी?",
+    "options": [
+      "Gupta",
+      "Maurya",
+      "Kushana",
+      "Maukhri"
+    ],
+    "answer": 3,
+    "explanation": "मथुरा कुषाण राजवंश की दूसरी राजधानी थी (पहली गांधार थी)।",
+    "topic": "History"
+  },
+  {
+    "id": "0ed752cbba66",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "छठी-चौथी शताब्दी ईसा पूर्व के बीच कौन सा महाजनपद सबसे प्रमुख राजनीतिक शक्ति के रूप में उभरा?",
+    "options": [
+      "Gandhāra",
+      "Avanti",
+      "Magadha",
+      "Kuru"
+    ],
+    "answer": 3,
+    "explanation": "छठी-चौथी शताब्दी ईसा पूर्व में मगध साम्राज्य सबसे शक्तिशाली महाजनपद के रूप में उभरा था।",
+    "topic": "History"
+  },
+  {
+    "id": "598346e23f09",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "लोकप्रिय गोपीनाथ बोरदोलोई के किस महत्वपूर्ण राजनीतिक कदम ने यह सुनिश्चित किया कि 1946 में कैबिनेट मिशन योजना के प्रस्ताव के दौरान असम भारत का हिस्सा बना रहे, न कि पूर्वी पाकिस्तान?",
+    "options": [
+      "Opposing the grouping of Assam with Bengal",
+      "Launching the Quit India Movement in Assam",
+      "Signing the Assam Accord",
+      "Rejecting the Instrument of Accession"
+    ],
+    "answer": 1,
+    "explanation": "गोपीनाथ बोरदोलोई ने असम को बंगाल के साथ समूहीकृत करने का कड़ा विरोध किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "6c3b386aa1b9",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "ठक्कर बापा एक समर्पित सामाजिक कार्यकर्ता और स्वतंत्रता सेनानी थे, जिन्हें मुख्य रूप से भारतीय समाज के किस वर्ग के उत्थान और कल्याण के लिए उनके आजीवन प्रयासों के लिए जाना जाता था?",
+    "options": [
+      "Women",
+      "Children",
+      "Tribal communities",
+      "Industrial workers"
+    ],
+    "answer": 3,
+    "explanation": "ठक्कर बापा ने अपना जीवन आदिवासी (Tribal) समुदायों के उत्थान और कल्याण के लिए समर्पित कर दिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "1826935715df",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "विश्व धरोहर दिवस किस तारीख को मनाया जाता है?",
+    "options": [
+      "18 अप्रैल",
+      "8 सितंबर",
+      "21 जून",
+      "15 मार्च"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक वर्ष 18 अप्रैल को विश्व धरोहर दिवस (World Heritage Day) मनाया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "c59285dd67bb",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "भारत का पहला विश्व विरासत शहर का दर्जा यूनेस्को द्वारा निम्नलिखित में से किस शहर को दिया गया था?",
+    "options": [
+      "Hyderabad",
+      "Hampi",
+      "Jaipur",
+      "Ahmedabad"
+    ],
+    "answer": 4,
+    "explanation": "भारत में सबसे पहले 2017 में अहमदाबाद शहर को यूनेस्को द्वारा विश्व विरासत शहर का दर्जा मिला था।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "72e8994c537a",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "हम्पी को निम्नलिखित में से किस वर्ष यूनेस्को द्वारा विश्व धरोहर स्थल घोषित किया गया था?",
+    "options": [
+      "1999",
+      "1980",
+      "1990",
+      "1986"
+    ],
+    "answer": 4,
+    "explanation": "हम्पी को 1986 में यूनेस्को की विश्व धरोहर स्थल घोषित किया गया था।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "1d5f3f5cd0d3",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसने स्वयं को 'हिंदुस्तान का तोता' कहा?",
+    "options": [
+      "Malik Muhammad Jayasi",
+      "Raskhan",
+      "Amir Khusro",
+      "Amir Hassan"
+    ],
+    "answer": 3,
+    "explanation": "अमीर खुसरो ने खुद को 'हिंदुस्तान का तोता' (तूती-ए-हिंद) कहा था।",
+    "topic": "History"
+  },
+  {
+    "id": "5d3a556dd828",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "'भारत रत्न' की पहली भारतीय महिला पुरस्कार विजेता कौन थीं?",
+    "options": [
+      "Sushma Swaraj",
+      "Indira Gandhi",
+      "Sarojini Naidu",
+      "Pratima Puri"
+    ],
+    "answer": 2,
+    "explanation": "इंदिरा गांधी भारत रत्न पाने वाली पहली भारतीय महिला थीं, जिन्हें 1971 में यह पुरस्कार मिला।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "b93872851d41",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "यूनेस्को विश्व धरोहर स्थल, रानी की वाव पर _________ स्थित है।",
+    "options": [
+      "Shimla, Himachal Pradesh",
+      "Patan, Gujarat",
+      "Konark, Odisha",
+      "Jodhpur, Rajasthan"
+    ],
+    "answer": 2,
+    "explanation": "रानी की वाव गुजरात के पाटन शहर में स्थित है और यह 100 रुपये के नोट पर भी छपी है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "6ff11715a66d",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "बोर्लोग पुरस्कार' निम्नलिखित में से किस क्षेत्र में दिया जाता है?",
+    "options": [
+      "Literature",
+      "Music",
+      "Science",
+      "Agriculture"
+    ],
+    "answer": 4,
+    "explanation": "बोर्लोग पुरस्कार कृषि (Agriculture) के क्षेत्र में दिया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "40767e83e8ae",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "कौन सा पुरस्कार आदिवासी/लोक तथा पारंपरिक कलाओं के सम्मान के लिए प्रदान किया जाता है?",
+    "options": [
+      "Tulsi Award",
+      "Tansen Award",
+      "Kalidas Award",
+      "Shikhar Award"
+    ],
+    "answer": 1,
+    "explanation": "तुलसी सम्मान मध्य प्रदेश सरकार द्वारा आदिवासी और पारंपरिक कलाओं के क्षेत्र में दिया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "ace44ce1fd8c",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "शान्ति पुरस्कार को छोड़कर सभी नोबेल पुरस्कार कहाँ प्रदान किये जाते हैं?",
+    "options": [
+      "Oslo",
+      "Stockholm",
+      "London",
+      "Zurich"
+    ],
+    "answer": 2,
+    "explanation": "शांति पुरस्कार को छोड़कर सभी नोबेल पुरस्कार स्टॉकहोम (स्वीडन) में दिए जाते हैं, जबकि शांति पुरस्कार ओस्लो (नॉर्वे) में दिया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "e4b7c1b56636",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "चेराव नृत्य किस राज्य का पारंपरिक नृत्य है?",
+    "options": [
+      "Assam",
+      "Mizoram",
+      "Sikkim",
+      "Arunachal Pradesh"
+    ],
+    "answer": 2,
+    "explanation": "चेराव नृत्य मिजोरम राज्य का पारंपरिक नृत्य है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "7b034ec2264a",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा मार्शल नृत्य उत्तराखंड से संबंधित है?",
+    "options": [
+      "Thang-Ta",
+      "Kalari Paattu",
+      "Gatka",
+      "Chholia"
+    ],
+    "answer": 4,
+    "explanation": "छोलिया (Chholia) नृत्य उत्तराखंड का एक प्रसिद्ध मार्शल डांस है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "5cc8d6b086e9",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "भारत में सूफी सम्प्रदाय का संस्थापक किसे माना जाता है?",
+    "options": [
+      "Qutubuddin Bakhtiyar Kaki",
+      "Nizamuddin Auliya",
+      "Moinuddin Chishti",
+      "Naseeruddin Mahmud"
+    ],
+    "answer": 3,
+    "explanation": "भारत में सूफी संप्रदाय (चिश्ती सिलसिले) के संस्थापक ख्वाजा मोइनुद्दीन चिश्ती को माना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "34737fd4857a",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस क्षेत्र में 'बुकर पुरस्कार' प्रदान किया जाता है?",
+    "options": [
+      "Literature",
+      "Science",
+      "Music",
+      "Journalism"
+    ],
+    "answer": 1,
+    "explanation": "बुकर पुरस्कार साहित्य (Literature) के क्षेत्र में दिया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "73bcf9b50794",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी यूनेस्को अमूर्त सांस्कृतिक विरासत सूची में शामिल परंपराओं में से नहीं है?",
+    "options": [
+      "Chhau Dance",
+      "Yakshagana",
+      "Tradition of Vedic Hymns",
+      "Buddhist Hymns of Ladakh"
+    ],
+    "answer": 2,
+    "explanation": "यक्षगान (Yakshagana) यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में शामिल नहीं है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "a8724cada1d1",
+    "video": "upsuOo-kUvs",
+    "book": "gkgs",
+    "q": "गुरु नानक देव का जन्म कब हुआ था?",
+    "options": [
+      "1449 AD",
+      "1453 AD",
+      "1469 AD",
+      "1499 AD"
+    ],
+    "answer": 3,
+    "explanation": "गुरु नानक देव का जन्म 1469 AD में तलवंडी (नन्काना साहिब, पाकिस्तान) में हुआ था।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "4cc91f1bb7e6",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "भारतीय मौसम विभाग (IMD) के अनुसार, अक्टूबर से दिसंबर तक कौन सा मौसम देखा जा सकता है?",
+    "options": [
+      "Pre-monsoon",
+      "Post-monsoon",
+      "Winter",
+      "Monsoon"
+    ],
+    "answer": 2,
+    "explanation": "अक्टूबर से दिसंबर के समय को पोस्ट-मानसून मौसम कहा जाता है।",
+    "topic": "Geography",
+    "fixed": true
+  },
+  {
+    "id": "ab0c1b6ffc97",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "1857 का विद्रोह 10 मई को निम्नलिखित में से किस स्थान पर शुरू हुआ, जब सिपाहियों ने विद्रोह कर दिया और बहादुर शाह द्वितीय को दही पर पुनः बिठाने के लिए दिल्ली की ओर कूच किया था?",
+    "options": [
+      "Mysore / मैसूर",
+      "Meerut / मेरठ",
+      "Oudh / अवध",
+      "Kanpur / कानपुर"
+    ],
+    "answer": 2,
+    "explanation": "1857 की क्रांति की शुरुआत 10 मई को मेरठ से हुई थी।",
+    "topic": "History",
+    "fixed": true
+  },
+  {
+    "id": "757e43c24f5b",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "पॉकेट वीटो में भारत का राष्ट्रपति किसी विधेयक को कितनी अवधि तक रोक सकता है?",
+    "options": [
+      "1 month / 1 महीना",
+      "6 months / 6 महीने",
+      "12 months / 12 महीने",
+      "Indefinite period / अनिश्चित अवधि"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय संविधान में पॉकेट वीटो की कोई समय सीमा नहीं दी गई है, अतः यह अनिश्चित अवधि तक हो सकता है।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "a5da613eaeea",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "भारत के संविधान के तहत अल्पसंख्यकों के हितों की सुरक्षा ______ के अंतर्गत आती है।",
+    "options": [
+      "Article 20",
+      "Article 16",
+      "Article 15",
+      "Article 29"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 29 और 30 अल्पसंख्यकों के हितों की सुरक्षा से संबंधित हैं।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "858fef64937f",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "तख्त-ए-बही (Takht-i-Bahi) शिलालेख किस क्षेत्र से संबंधित है?",
+    "options": [
+      "Gujarat / गुजरात",
+      "Kannauj / कन्नौज",
+      "Agra / आगरा",
+      "Gandhara / गांधार"
+    ],
+    "answer": 4,
+    "explanation": "तख्त-ए-बही शिलालेख प्राचीन गांधार क्षेत्र से संबंधित है।",
+    "topic": "History",
+    "fixed": true
+  },
+  {
+    "id": "023a46d3091d",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "किस अनुच्छेद के तहत भारत का राष्ट्रपति संवैधानिक आपातकाल की घोषणा कर सकता है?",
+    "options": [
+      "Article 32 / अनुच्छेद 32",
+      "Article 368 / अनुच्छेद 368",
+      "Article 356 / अनुच्छेद 356",
+      "Article 360 / अनुच्छेद 360"
+    ],
+    "answer": 3,
+    "explanation": "राष्ट्रपति शासन यानी स्टेट इमरजेंसी अनुच्छेद 356 के तहत लगाई जाती है।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "ed31b3256358",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "ईस्ट इंडिया कंपनी के 1773 के रेग्युलेटिंग एक्ट के अनुसार, मद्रास और बॉम्बे के गवर्नर नियमित रूप से किसे रिपोर्ट करते थे?",
+    "options": [
+      "ब्रिटिश क्राउन (The British Crown)",
+      "कोर्ट ऑफ़ डायरेक्टर्स (Court of Directors)",
+      "बंगाल के गवर्नर जनरल (The Governor General of Bengal)",
+      "ब्रिटिश संसद (The British Parliament)"
+    ],
+    "answer": 3,
+    "explanation": "1773 के रेग्युलेटिंग एक्ट के तहत मद्रास और बॉम्बे के गवर्नर बंगाल के गवर्नर जनरल को रिपोर्ट करते थे।",
+    "topic": "History",
+    "fixed": true
+  },
+  {
+    "id": "bc49d0ca38fa",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "सिंधु घाटी सभ्यता के लोगों की एक महत्वपूर्ण रचना किसकी मूर्ति थी?",
+    "options": [
+      "Natraj नटराज",
+      "Dancing Girl डांसिंग गर्ल",
+      "Buddha बुद्ध",
+      "Narasimha नरसिंह"
+    ],
+    "answer": 2,
+    "explanation": "सिंधु घाटी सभ्यता में 'डांसिंग गर्ल' (नर्तकी) की कांस्य मूर्ति मिली है।",
+    "topic": "History",
+    "fixed": true
+  },
+  {
+    "id": "965b3d267256",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस प्रकार के वनों में चित्तीदार हिरण पाए जाते हैं?",
+    "options": [
+      "Mangrove Forests",
+      "Montane Forests",
+      "Deciduous Forests",
+      "Thorn Forests"
+    ],
+    "answer": 3,
+    "explanation": "चित्तीदार हिरण (Chital) पर्णपाती (Deciduous) वनों में पाए जाते हैं।",
+    "topic": "Geography",
+    "fixed": true
+  },
+  {
+    "id": "70760836a0cd",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "बुद्ध ने किस भाषा में उपदेश दिया?",
+    "options": [
+      "Hindi हिंदी",
+      "Urdu उर्दू",
+      "Pali पाली",
+      "Hebrew हिब्रू"
+    ],
+    "answer": 3,
+    "explanation": "महात्मा बुद्ध ने अपने उपदेश साधारण लोगों की भाषा पाली में दिए थे।",
+    "topic": "History",
+    "fixed": true
+  },
+  {
+    "id": "fb9de08e77bf",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "भारतीय संविधान में 'राष्ट्रपति पर महाभियोग' का प्रावधान ______ के संविधान से लिया गया है।",
+    "options": [
+      "Canada",
+      "Britain",
+      "France",
+      "USA"
+    ],
+    "answer": 4,
+    "explanation": "राष्ट्रपति पर महाभियोग (Impeachment) का प्रावधान संयुक्त राज्य अमेरिका (USA) के संविधान से लिया गया है।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "cf88d3958ca3",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा संविधान संशोधन राज्यों से निर्वाचित होने वाले लोकसभा के सदस्यों की संख्या बढ़ाने से संबंधित है?",
+    "options": [
+      "6th and 22nd",
+      "13th and 38th",
+      "7th and 31st",
+      "11th and 42nd"
+    ],
+    "answer": 3,
+    "explanation": "सातवें और इकतीसवें संविधान संशोधन के द्वारा लोकसभा के सदस्यों की संख्या बढ़ाई गई थी।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "291961439a01",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "संविधान का कौन सा भाग संविधान में संशोधन से संबंधित है?",
+    "options": [
+      "Part XV / भाग XV",
+      "Part X / भाग X",
+      "Part VIII / भाग VIII",
+      "Part XX / भाग XX"
+    ],
+    "answer": 4,
+    "explanation": "संविधान का भाग XX (20) और अनुच्छेद 368 संविधान संशोधन से संबंधित है।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "f301ac484d31",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस संविधान संशोधन अधिनियम के तहत भारत के संविधान की आठवीं अनुसूची के अंतर्गत चार भाषाओं को शामिल किया गया, जिससे उनकी संख्या बढ़कर 22 हो गई?",
+    "options": [
+      "Constitution (90th Amendment) Act",
+      "Constitution (91st Amendment) Act",
+      "Constitution (92nd Amendment) Act",
+      "Constitution (93rd Amendment) Act"
+    ],
+    "answer": 3,
+    "explanation": "92वें संविधान संशोधन 2003 के तहत बोडो, डोगरी, मैथिली और संथाली भाषाओं को जोड़ा गया था।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "fa6296915064",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "भारतीय संविधान का अनुच्छेद 368 संविधान में कितने प्रकार के संशोधनों का प्रावधान करता है?",
+    "options": [
+      "One",
+      "Five",
+      "Two",
+      "Three"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 368 के तहत संविधान में दो प्रकार के संशोधनों का प्रावधान मुख्य रूप से दिया गया है।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "b8a9014d8235",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "किस संविधान संशोधन द्वारा दिल्ली को विधान सभा प्रदान की गई?",
+    "options": [
+      "65th Amendment",
+      "69th Amendment",
+      "72nd Amendment",
+      "More than one of the above"
+    ],
+    "answer": 2,
+    "explanation": "1991 के 69वें संविधान संशोधन अधिनियम द्वारा दिल्ली के लिए विधानसभा की स्थापना की गई थी।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "1e3346291350",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "किस संवैधानिक संशोधन ने सामाजिक और शैक्षणिक रूप से पिछड़े वर्गों (SEBCs) को मान्यता देने के लिए राज्यों के अधिकार को बहाल किया?",
+    "options": [
+      "106",
+      "105",
+      "101",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "105वें संविधान संशोधन के द्वारा राज्यों को SEBCs की सूची बनाने का अधिकार बहाल किया गया।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b0aa1ca1c36b",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "GST was introduced as the ______ amendment act.",
+    "options": [
+      "100",
+      "101",
+      "102",
+      "103"
+    ],
+    "answer": 2,
+    "explanation": "GST को 101वें संविधान संशोधन अधिनियम के रूप में पेश किया गया था।",
+    "topic": "Polity",
+    "fixed": true
+  },
+  {
+    "id": "25f931ac1235",
+    "video": "-kjkDiA3jqI",
+    "book": "gkgs",
+    "q": "संविधान के किस संशोधन में बोडो, डोगरी, संथाली और मैथिली को मान्यता प्राप्त भाषाओं की सूची में जोड़ा गया?",
+    "options": [
+      "73rd Constitution Amendment Act of 1992",
+      "92nd Constitution Amendment Act of 2003",
+      "103rd Constitution Amendment Act, 2018",
+      "101st Constitution Amendment Act, 2016"
+    ],
+    "answer": 2,
+    "explanation": "92वें संविधान संशोधन अधिनियम 2003 द्वारा इन चार भाषाओं को जोड़ा गया था।",
+    "topic": "Polity",
+    "fixed": true
   }
 ]
