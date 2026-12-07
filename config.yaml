@@ -9,9 +9,10 @@ max_fix_calls: 30
 max_gloss_calls: 40
 channels:
   - handle: sscadda247
+  - handle: SSCTestbook
 title_must_contain_any: ["chsl"]
-title_hint_any: ["pyq", "previous year", "previous years", "solution", "solved"]
-title_exclude_any: ["english", "cgl"]
+title_hint_any: ["pyq", "previous year", "previous years", "solution", "solved", "expected", "mock", "practice"]
+title_exclude_any: ["english"]
 min_duration_min: 20
 max_duration_min: 70
 max_pending_per_book: 20
