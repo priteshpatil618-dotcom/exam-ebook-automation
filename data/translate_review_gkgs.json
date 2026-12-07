@@ -118,5 +118,77 @@
       "पंजाब नेशनल बैंक / Punjab National Bank",
       "इलाहाबाद बैंक / Allahabad Bank"
     ]
+  },
+  {
+    "id": "91843ed1afe0",
+    "why": "th/st bacha hai",
+    "tries": 1,
+    "q": "Which among the following amendment acts is also called as a Mini constitution? / निम्नलिखित में से किस संशोधन अधिनियम को मिनी संविधान भी कहा जाता है?",
+    "options": [
+      "52nd Amendment Act 1985",
+      "42nd Amendment Act 1976",
+      "1st Amendment Act 1951",
+      "44th Amendment Act 1978"
+    ]
+  },
+  {
+    "id": "97ff9a14042b",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "एक धूमकेतु की पूंछ किस दिशा में होती है?",
+    "options": [
+      "सूर्य से दूर",
+      "सूर्य की ओर",
+      "पृथ्वी से दूर",
+      "पृथ्वी की ओर"
+    ]
+  },
+  {
+    "id": "83ccc3e73454",
+    "why": "arth: Unnatural and grammatically incorrect Marathi phrasing in the question.",
+    "tries": 1,
+    "q": "हजामत का शीशा कौन सा है?",
+    "options": [
+      "उत्तल",
+      "अवतल",
+      "समतल",
+      "परवलयी"
+    ]
+  },
+  {
+    "id": "3d7616b16413",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "लोहे को जंग से बचाने के लिए इस पर एक सुरक्षात्मक जस्ता का लेप किस अभिक्रिया में लगाया जाता है?",
+    "options": [
+      "गैल्वेनाइजेशन",
+      "अनीलिंग",
+      "वेल्डिंग",
+      "गलाना"
+    ]
+  },
+  {
+    "id": "ad1f1f3f6046",
+    "why": "arth: Question is in Hindi, not Marathi.",
+    "tries": 1,
+    "q": "मेनिनजाइटिस रोग किसको प्रभावित करता है?",
+    "options": [
+      "वृक्क",
+      "यकृत",
+      "हृदय",
+      "मस्तिष्क"
+    ]
+  },
+  {
+    "id": "b241bd4a21a6",
+    "why": "arth: Question is in Hindi, not Marathi.",
+    "tries": 1,
+    "q": "भूकंप को यह भी कहा जाता है?",
+    "options": [
+      "टीचर",
+      "कम्पन",
+      "टेम्पर",
+      "उपरोक्त में से कोई नहीं"
+    ]
   }
 ]

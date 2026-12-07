@@ -38,5 +38,29 @@
   "6451afa308d8": {
     "tries": 5,
     "why": "numbers badle"
+  },
+  "91843ed1afe0": {
+    "tries": 1,
+    "why": "th/st bacha hai"
+  },
+  "97ff9a14042b": {
+    "tries": 1,
+    "why": "akshar/script galat"
+  },
+  "83ccc3e73454": {
+    "tries": 1,
+    "why": "arth: Unnatural and grammatically incorrect Marathi phrasing in the question."
+  },
+  "3d7616b16413": {
+    "tries": 1,
+    "why": "akshar/script galat"
+  },
+  "ad1f1f3f6046": {
+    "tries": 1,
+    "why": "arth: Question is in Hindi, not Marathi."
+  },
+  "b241bd4a21a6": {
+    "tries": 1,
+    "why": "arth: Question is in Hindi, not Marathi."
   }
 }
