@@ -3432,5 +3432,256 @@
         "simple": "पार"
       }
     ]
+  },
+  "9ff4c30992da": {
+    "sig": "cd60ccf74b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उष्णकटिबंधीय",
+        "simple": "गरम हवामानाचे"
+      },
+      {
+        "where": "q",
+        "hard": "गवताळ प्रदेश",
+        "simple": "गवताचे मैदान"
+      }
+    ]
+  },
+  "6810328be1c7": {
+    "sig": "226e371fb7",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विशाल",
+        "simple": "मोठ्या"
+      },
+      {
+        "where": "e",
+        "hard": "बागांना",
+        "simple": "शेतांना"
+      }
+    ]
+  },
+  "d12cf8cba698": {
+    "sig": "bfcabf2572",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "केली जाते",
+        "simple": "होते"
+      }
+    ]
+  },
+  "980d82d250a5": {
+    "sig": "73ea98c2da",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "खालीलपैकी",
+        "simple": "दिलेल्या पर्यायांपैकी"
+      }
+    ]
+  },
+  "2e2ef04b8bda": {
+    "sig": "fe6b74657d",
+    "pairs": []
+  },
+  "b4b3d8d511df": {
+    "sig": "6ae998f406",
+    "pairs": []
+  },
+  "168e6096d621": {
+    "sig": "9ecf1ad672",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "खंडातील",
+        "simple": "भागातील"
+      }
+    ]
+  },
+  "486fe4763272": {
+    "sig": "747b56db87",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अन्नधान्य",
+        "simple": "खाद्य"
+      },
+      {
+        "where": "e",
+        "hard": "सर्वाधिक",
+        "simple": "जास्त"
+      }
+    ]
+  },
+  "7af8fdc3e87e": {
+    "sig": "15cfa9e29c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "खालीलपैकी",
+        "simple": "दिलेल्या पर्यायांपैकी"
+      }
+    ]
+  },
+  "ee80be008107": {
+    "sig": "fe9db38f53",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अजातशत्रु",
+        "simple": "ज्याला शत्रू नाही असा"
+      }
+    ]
+  },
+  "8bdd13c6f95f": {
+    "sig": "025ff045cb",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "अमलात",
+        "simple": "लागू"
+      }
+    ]
+  },
+  "f02cad6362b0": {
+    "sig": "6434802c27",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "वसलेले",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "262be319ed99": {
+    "sig": "56c5fbb414",
+    "pairs": []
+  },
+  "43d64a171740": {
+    "sig": "c43cefb580",
+    "pairs": []
+  },
+  "4f3371954a79": {
+    "sig": "921f4657e0",
+    "pairs": []
+  },
+  "59d4770df651": {
+    "sig": "4cc6d2c557",
+    "pairs": []
+  },
+  "79c1cf15420e": {
+    "sig": "9a27358792",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सदिश",
+        "simple": "दिशा असलेली"
+      }
+    ]
+  },
+  "e554964d72ef": {
+    "sig": "aaf36dcae6",
+    "pairs": []
+  },
+  "a41f4dd5dc8e": {
+    "sig": "ed65ea0f29",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "मालमत्तेचा",
+        "simple": "संपत्तीचा"
+      }
+    ]
+  },
+  "4d9d32b5de71": {
+    "sig": "16b089fda8",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "तीव्रतेचे",
+        "simple": "शक्तीचे"
+      }
+    ]
+  },
+  "82a4fc7ac7cd": {
+    "sig": "dcd0f8895a",
+    "pairs": []
+  },
+  "e0592283ea7d": {
+    "sig": "ad3ec1bd6c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संविधानात",
+        "simple": "घटनेत"
+      }
+    ]
+  },
+  "6870f4cc699e": {
+    "sig": "6f896ce558",
+    "pairs": []
+  },
+  "e92fa844391a": {
+    "sig": "04fd56181a",
+    "pairs": []
+  },
+  "a30bdb745660": {
+    "sig": "944ffd7bf3",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अनुदैर्ध्य",
+        "simple": "समान"
+      }
+    ]
+  },
+  "04e10095878b": {
+    "sig": "38569ff411",
+    "pairs": []
+  },
+  "48435976524d": {
+    "sig": "ea94e3dd3b",
+    "pairs": []
+  },
+  "91843ed1afe0": {
+    "sig": "6942d083ca",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "व्यापक",
+        "simple": "मोठे"
+      }
+    ]
+  },
+  "22be99003f75": {
+    "sig": "87441bc279",
+    "pairs": []
+  },
+  "3ecfa5a236fa": {
+    "sig": "967a44f04d",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थित",
+        "simple": "असलेली"
+      }
+    ]
+  },
+  "c849e65da4c6": {
+    "sig": "00dd2819b8",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "5cf92854b1f3": {
+    "sig": "6e4dc04f4c",
+    "pairs": []
   }
 }
