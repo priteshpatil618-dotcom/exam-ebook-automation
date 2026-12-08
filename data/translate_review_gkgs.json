@@ -121,8 +121,8 @@
   },
   {
     "id": "97ff9a14042b",
-    "why": "akshar/script galat",
-    "tries": 2,
+    "why": "ajeeb akshar",
+    "tries": 3,
     "q": "एक धूमकेतु की पूंछ किस दिशा में होती है?",
     "options": [
       "सूर्य से दूर",
@@ -132,33 +132,9 @@
     ]
   },
   {
-    "id": "3d7616b16413",
+    "id": "21c0b37a17dd",
     "why": "akshar/script galat",
     "tries": 2,
-    "q": "लोहे को जंग से बचाने के लिए इस पर एक सुरक्षात्मक जस्ता का लेप किस अभिक्रिया में लगाया जाता है?",
-    "options": [
-      "गैल्वेनाइजेशन",
-      "अनीलिंग",
-      "वेल्डिंग",
-      "गलाना"
-    ]
-  },
-  {
-    "id": "f257cd96fc7e",
-    "why": "arth: Typo in Marathi option: 'गत होतो' instead of 'घटतो'.",
-    "tries": 1,
-    "q": "जब हम भूमध्य रेखा से उत्तर ध्रुव की ओर जाते हैं, 'g' (गुरुत्वाकर्षण का त्वरण) कैसा हो जाता है?",
-    "options": [
-      "यथावत रहता है",
-      "घटता है",
-      "बढ़ता है",
-      "उपर्युक्त में से कोई नहीं"
-    ]
-  },
-  {
-    "id": "21c0b37a17dd",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
     "q": "संविधान की मसौदा समिति के समक्ष प्रस्तावना किसके द्वारा प्रस्तुत की गई थी?",
     "options": [
       "जवाहरलाल नेहरू",
@@ -168,21 +144,9 @@
     ]
   },
   {
-    "id": "8a0d9fd10c9a",
-    "why": "arth: Himalaya was translated as Malaya dropping the H sound",
-    "tries": 1,
-    "q": "हिमालय के स्थान पर कौन सा सागर विद्यमान था?",
-    "options": [
-      "लाल सागर",
-      "अरब सागर",
-      "टेथिस सागर",
-      "मृत सागर"
-    ]
-  },
-  {
     "id": "ae1a4ba284b4",
     "why": "akshar/script galat",
-    "tries": 1,
+    "tries": 2,
     "q": "कौन सा ग्रह सल्फ्यूरिक अम्ल की सफेद बर्फीले बादलों की मोटी परत से बना हुआ है?",
     "options": [
       "मंगल",
@@ -193,8 +157,8 @@
   },
   {
     "id": "5e9c225f222f",
-    "why": "arth: Option 1 and 3 contain wrong fruits compared to source.",
-    "tries": 1,
+    "why": "arth: Option 1 and 3 changed 'apple' to 'orange'.",
+    "tries": 2,
     "q": "निम्नलिखित विकल्पों में से किस खाद्य पदार्थ को प्राकृतिक खाद्य परिरक्षकों के रूप में उपयोग किया जा सकता है?",
     "options": [
       "सिरका, अदरक, सेब और केला",
@@ -204,33 +168,9 @@
     ]
   },
   {
-    "id": "4f1ea3d60171",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "बोमडिला दर्रा किस राज्य में स्थित है?",
-    "options": [
-      "नागालैंड",
-      "अरुणाचल प्रदेश",
-      "सिक्किम",
-      "हिमाचल प्रदेश"
-    ]
-  },
-  {
-    "id": "f3865c8714d6",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "अपसौर की परिघटना के दौरान पृथ्वी और सूर्य के बीच की अनुमानित दूरी कितनी होती है?",
-    "options": [
-      "147 मिलियन किमी",
-      "152 मिलियन किमी",
-      "137 मिलियन किमी",
-      "142 मिलियन किमी"
-    ]
-  },
-  {
     "id": "ede3c50b3d6c",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Truth is God किसकी रचना है?",
     "options": [
       "महात्मा गांधी / Mahatma Gandhi",
@@ -240,21 +180,9 @@
     ]
   },
   {
-    "id": "c7d13ce6b7b7",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "इतिहास की प्रथम पुस्तक' किसके द्वारा लिखी गई थी ?\nBy whom was the 'first book of history' written?",
-    "options": [
-      "यूक्लिड / Euclid",
-      "हेरोडोटस. / Herodotus.",
-      "अरिस्टोटल / Aristotle",
-      "जूलियस सीजर / Julius Caesar"
-    ]
-  },
-  {
     "id": "cdb98d821301",
-    "why": "arth: Money bill time period is 14 days, not 1 month.",
-    "tries": 1,
+    "why": "arth: Option 3 says 1 month instead of 14 days.",
+    "tries": 2,
     "q": "Which among the following is an incorrect statement regarding Money Bill?\nधन विधेयक के संबंध में निम्नलिखित में से कौन सा गलत कथन है?",
     "options": [
       "It can be introduced only in Lok Sabha",
@@ -264,21 +192,9 @@
     ]
   },
   {
-    "id": "b40fbabd5c17",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "निम्नलिखित में से कौन “महात्मा गांधी और उनके मिथक” के लेखक हैं?\nWho among the following is the author of \"Mahatma Gandhi and His Myths\"?",
-    "options": [
-      "Dominique Lapierre",
-      "Mark Shepard",
-      "Minoo Masani",
-      "None of the above"
-    ]
-  },
-  {
     "id": "2ebb57693f5b",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "लगान का सिद्धांत किसने दिया था?",
     "options": [
       "जेबी / JB",
@@ -290,7 +206,7 @@
   {
     "id": "e3724f1a6f13",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "किस बैंक को केन्द्रीय बैंक की मां कहा जाता है?",
     "options": [
       "इम्पीरियल बैंक ऑफ इंडिया / Imperial Bank of India",
@@ -302,7 +218,7 @@
   {
     "id": "2fcdf025e20b",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "निम्न में से भक्तिकाल का कवि है?",
     "options": [
       "सुधाकर द्विवेदी / Sudhakar Dwivedi",
@@ -314,7 +230,7 @@
   {
     "id": "514eec865862",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "दोहरे गुम्बद का प्रयोग वाला पहला मकबरा है?",
     "options": [
       "इल्तुतमिश का मकबरा / Ilutmish's Tomb",
@@ -326,7 +242,7 @@
   {
     "id": "1f0e56a70da0",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "एनी बेसेंट की रचना है?",
     "options": [
       "अल हिलाल / Al Hilal",
@@ -336,69 +252,9 @@
     ]
   },
   {
-    "id": "af6509ee30c2",
-    "why": "arth: Question is in Hindi, not Marathi.",
-    "tries": 1,
-    "q": "सत्रावसान किसका कार्य है?",
-    "options": [
-      "लोकसभा अध्यक्ष / Lok Sabha Speaker",
-      "राज्यसभा सभापति / Rajya Sabha Chairman",
-      "राष्ट्रपति / President",
-      "इनमें से कोई नहीं / NOT"
-    ]
-  },
-  {
-    "id": "4e62c3b933ff",
-    "why": "arth: Lacrimal is facial bone, others are cranial/ear bones. Wait, Lacrimal is correct, but question is valid.",
-    "tries": 1,
-    "q": "निम्न में से कौन अस्थि चेहरे पर पायी जाती है?",
-    "options": [
-      "टेम्पोरल / Temporal",
-      "लेक्राइमल / Lacrimal",
-      "इनकस / Incus",
-      "ऑक्सीपिटल / Occipital"
-    ]
-  },
-  {
-    "id": "668f617adc7c",
-    "why": "arth: Question uses Hindi word 'केव्हा' which should be 'कधी'.",
-    "tries": 1,
-    "q": "नेहरू रिपोर्ट कब प्रकाशित हुई थी?",
-    "options": [
-      "1927",
-      "1928",
-      "1944",
-      "1930"
-    ]
-  },
-  {
-    "id": "23aff7bcd62e",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "हरिके बांध किस नदी पर स्थित है?",
-    "options": [
-      "झेलम / Jhelum",
-      "चिनाब / Chenab",
-      "व्यास / Beas",
-      "रावी / Ravi"
-    ]
-  },
-  {
-    "id": "9d9164cbf2c1",
-    "why": "arth: Question uses Hindi word 'कोणाला' instead of proper Marathi structure.",
-    "tries": 1,
-    "q": "शाही शहर किसे कहते हैं?",
-    "options": [
-      "पटियाला / Patiala",
-      "बारडोली / Bardoli",
-      "मल्लपुरम / Mallpuram",
-      "त्रिवेंद्रम / Trivendram"
-    ]
-  },
-  {
     "id": "9e598a4609ef",
-    "why": "arth: Hagfish translated incorrectly as bugfish instead of hagfish.",
-    "tries": 1,
+    "why": "arth: Option 3 contains untranslated Hindi word hagmachali.",
+    "tries": 2,
     "q": "किस जीव में तीन हृदय होते हैं?",
     "options": [
       "स्क्विड / Squid",
@@ -408,21 +264,9 @@
     ]
   },
   {
-    "id": "3a9acf192628",
-    "why": "arth: First option name is in Hindi, not translated to Marathi.",
-    "tries": 1,
-    "q": "आर्य समाज के संस्थापक कौन थे?",
-    "options": [
-      "Rabindranath Tagore रवीन्द्रनाथ टैगोर",
-      "Dayanand Saraswati दयानंद सरस्वती",
-      "Keshub Chandra Sen केशव चंद्र सेन",
-      "Swami Vivekananda स्वामी विवेकानंद"
-    ]
-  },
-  {
     "id": "368675945483",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "पानीपत का प्रथम युद्ध कब हुआ था?",
     "options": [
       "23 June 1527",
@@ -434,7 +278,7 @@
   {
     "id": "a9f503f52671",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "हल्दीघाटी का युद्ध कब हुआ था?",
     "options": [
       "15 September 1582",
@@ -446,7 +290,7 @@
   {
     "id": "72d2c89f9d3f",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "प्लासी का युद्ध कब हुआ था?",
     "options": [
       "25 December 1763",
@@ -456,21 +300,9 @@
     ]
   },
   {
-    "id": "e0f5f6c18f04",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "कौन सा अध्ययन कवकविज्ञान से संबंधित है?",
-    "options": [
-      "एग्रोस्टोलॉजी / Agrostology",
-      "टोपोलॉजी / Topology",
-      "पोटोमोलॉजी / Pomology",
-      "माइकोलॉजी / Mycology"
-    ]
-  },
-  {
     "id": "be49ff1036b2",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "लैंथेनाइड तत्व पाए जाते हैं?",
     "options": [
       "58-71",
@@ -480,63 +312,459 @@
     ]
   },
   {
-    "id": "00376c48c0fa",
-    "why": "options me English shabd",
+    "id": "2d391ce9fb1f",
+    "why": "arth: Option 2 'दांव और स्यूत' mistranslated as 'शंभर आणि स्युत'.",
     "tries": 1,
-    "q": "मिर्च किस कुल का पौधा है?",
+    "q": "भारतीय संविधान की सातवीं अनुसूची की राज्य सूची में निम्नलिखित में से किसका उल्लेख है?",
     "options": [
-      "सोलेनेसी / Solanaceae",
-      "कुकुर बिटेसी / Cucur Bitesi",
-      "रोजेसी / Rosaceae",
-      "मिटेरेसी / Miteraceae"
+      "रेलवे",
+      "दांव और स्यूत",
+      "अंतर्राज्यीय व्यापार और वाणिज्य",
+      "डाकघर बचत बैंक"
     ]
   },
   {
-    "id": "ec10507e12f3",
-    "why": "options me English shabd",
+    "id": "a9b07b12cd5c",
+    "why": "arth: Added question mark changing a fill-in statement into a question",
     "tries": 1,
-    "q": "कौन सा राज्य भूटान, चीन और म्यांमार की सीमा से जुड़ा है?",
+    "q": "भारतीय संविधान के अनुच्छेद 21 में जीवन का अधिकार के अलावा ....... भी सम्मिलित है?",
     "options": [
-      "सिक्किम / Sikkim",
-      "अरुणाचल प्रदेश / Arunachal Pradesh",
-      "त्रिपुरा / Tripura",
-      "कोई नहीं / NOT"
+      "स्वास्थ्य का अधिकार",
+      "भोजन का अधिकार",
+      "पानी का अधिकार",
+      "सभी विकल्प सही हैं"
     ]
   },
   {
-    "id": "3df15b601569",
+    "id": "05882a951941",
     "why": "options me English shabd",
     "tries": 1,
-    "q": "निम्नलिखित भारतीय राज्यों में से कहाँ न्यूनतम कुल वन क्षेत्र है?",
+    "q": "शेर मोर नृत्य किस राज्य में होता है?",
     "options": [
-      "सिक्किम / Sikkim",
-      "गोत्वा / Goa",
-      "हरियाणा / Haryana",
-      "केरल / Kerala"
+      "(अ) असम / Assam",
+      "(ब) गोवा / Goa",
+      "(स) अरुणाचल प्रदेश / Arunachal Pradesh",
+      "(द) आंध्र प्रदेश / Andhra Pradesh"
     ]
   },
   {
-    "id": "3945fa159415",
+    "id": "0f9809c123bd",
     "why": "options me English shabd",
     "tries": 1,
-    "q": "थीन बांध किस नदी पर स्थित है?",
+    "q": "नीली क्रान्ति सर्वाधिक किस राज्य में सफल रही?",
     "options": [
-      "कृष्णा नदी / Krishna River",
-      "पेरियार नदी / Periyar River",
-      "रावी नदी / Ravi River",
-      "चंबल नदी / Chambal River"
+      "पश्चिम बंगाल / West Bengal",
+      "गुजरात / Gujarat",
+      "पंजाब / Punjab",
+      "आंध्र प्रदेश / Andhra Pradesh"
     ]
   },
   {
-    "id": "4ddbbaddb373",
+    "id": "b2f7ad23cf18",
     "why": "options me English shabd",
     "tries": 1,
-    "q": "अपकेन्द्रीय बल का उदाहरण नहीं है?",
+    "q": "सतह से सतह में मार करने वाली मिसाइल नहीं है?",
     "options": [
-      "दूध से मक्खन निकालना / Extracting butter from milk",
-      "वाशिंग मशीन / Washing machine",
-      "चक्रीय झूला / Cycling swing",
-      "सड़क और वाहन के बीच लगने वाला घर्षण बल / Frictional force between road and vehicle"
+      "पृथ्वी / Prithvi",
+      "अग्नि / Agni",
+      "त्रिशूल / Trishul",
+      "शौर्य / Shaurya"
+    ]
+  },
+  {
+    "id": "3b1adc5475c2",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्न में से कौन तेलशोधन स्थान तमिलनाडु में है?",
+    "options": [
+      "कोयली / Koyli",
+      "नागपट्टिनम / Nagpattinam",
+      "तातीपाका / Tatipaka",
+      "नुमालीगढ़ / Numaligarh"
+    ]
+  },
+  {
+    "id": "10b8f3b7beec",
+    "why": "arth: First option in Marathi does not match the source option.",
+    "tries": 1,
+    "q": "विद्युत धारा की दिशा बदलने वाला यंत्र कौन है?",
+    "options": [
+      "साइटोट्रॉन / Cyclotron",
+      "साइक्लोट्रॉन / Synchrotron",
+      "कम्यूटर / Commutator",
+      "कैलोरीमीटर / Calorimeter"
+    ]
+  },
+  {
+    "id": "d817101ca094",
+    "why": "arth: First option fourth five-year plan mismatch (Sixth vs Fourth).",
+    "tries": 1,
+    "q": "किस पंचवर्षीय योजना में 14 बैंकों का राष्ट्रीयकरण किया गया था?",
+    "options": [
+      "छठी / Sixth",
+      "चौथी / Fourth",
+      "पांचवीं / Fifth",
+      "तीसरी / Third"
+    ]
+  },
+  {
+    "id": "10b6b65a8c96",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "किसी राज्य में राज्यपाल की नियुक्ति संविधान के अनुच्छेद / The appointment of the Governor of a state is made under Article",
+    "options": [
+      "153 के तहत होती है। / under Article 153.",
+      "154 के तहत होती है। / under Article 154.",
+      "155 के तहत होती है। / under Article 155.",
+      "156 के तहत होती है। / under Article 156."
+    ]
+  },
+  {
+    "id": "2de53eedc6ca",
+    "why": "arth: Options do not match source options directly in meaning form",
+    "tries": 1,
+    "q": "कपूर प्राप्त किया जाता है?",
+    "options": [
+      "पुष्प कलिका / Flower bud",
+      "काष्ठ / Wood",
+      "जड़ / Root",
+      "पुष्प / Flower"
+    ]
+  },
+  {
+    "id": "868834a970d2",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "किन किन परिस्थितियों में राष्ट्रपति संसद का संयुक्त अधिवेशन आहुत कर सकते हैं?",
+    "options": [
+      "एक सदन द्वारा पारित विधेयक को दूसरे सदन द्वारा रद्द कर देना",
+      "एक सदन द्वारा विधेयक में प्रस्तावित संशोधन दूसरे सदन द्वारा स्वीकार न किया जाना",
+      "एक सदन द्वारा विधेयक की प्राप्ति के 6 माह तक कोई कार्यवाही न करना",
+      "उपर्युक्त सभी परिस्थितियों में"
+    ]
+  },
+  {
+    "id": "2c67d76cb97d",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "द सर्वेंट्स ऑफ़ इंडिया सोसाइटी किसने स्थापित की?\nWho founded the Servants of India Society?",
+    "options": [
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "महात्मा गांधी / Mahatma Gandhi",
+      "सुभाष चंद्र बोस / Subhash Chandra Bose",
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak"
+    ]
+  },
+  {
+    "id": "2a8c812bcc13",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सर्वाधिक लोकसभा सीट किस राज्य में हैं?\nWhich state has the highest number of Lok Sabha seats?",
+    "options": [
+      "बिहार / Bihar",
+      "तमिलनाडु / Tamilnadu",
+      "महाराष्ट्र / Maharashtra",
+      "उत्तर प्रदेश / Uttar Pradesh"
+    ]
+  },
+  {
+    "id": "030a26cee043",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्न में से कौन सी योजना 2016 में शुरू हुई थी?\nWhich of the following schemes was launched in 2016?",
+    "options": [
+      "मेक इन इंडिया / Make in India",
+      "श्रमएव जयते योजना / Shramev Jayate Yojana",
+      "स्टार्ट अप इंडिया / Startup India",
+      "सतत योजना / SATAT Yojana"
+    ]
+  },
+  {
+    "id": "459f6678f2c4",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सबरीमाला मंदिर कहाँ स्थित है?\nWhere is the Sabarimala Temple located?",
+    "options": [
+      "केरल / Kerala",
+      "तमिलनाडु / Tamilnadu",
+      "कर्नाटक / Karnataka",
+      "पश्चिम बंगाल / West Bengal"
+    ]
+  },
+  {
+    "id": "3a066a6ff08c",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "पल्लव वंश का संस्थापक कौन है?\nWho is the founder of the Pallava dynasty?",
+    "options": [
+      "राजेंद्र तृतीय / Rajendra III",
+      "विजयालाल / Vijayalal",
+      "सिंहवर्मन / Singh Varman",
+      "वज्रहस्त पंचम / Vajrahast Pancham"
+    ]
+  },
+  {
+    "id": "ad1bf1dba034",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "बीस सूत्रीय कार्यक्रम किस पंचवर्षीय योजना की देन है?",
+    "options": [
+      "पांचवीं / Fifth",
+      "द्वितीय / Second",
+      "छठी / Sixth",
+      "दसवीं / Tenth"
+    ]
+  },
+  {
+    "id": "2a0d02490260",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "जननांकीय संक्रमण सिद्धांत किसने प्रतिपादित किया था?",
+    "options": [
+      "लिंडेमान / Lindeman",
+      "ग्रेषम / Gresham",
+      "माल्थस / Malthas",
+      "डब्ल्यू एम थामसन / WM Thomson"
+    ]
+  },
+  {
+    "id": "e72964fde72f",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "संस्कृति केंद्र संग्रहालय कहाँ स्थित है?",
+    "options": [
+      "कर्नाटक / Karnataka",
+      "केरल / Kerala",
+      "गुजरात / Gujarat",
+      "नई दिल्ली / New Delhi"
+    ]
+  },
+  {
+    "id": "8dfb1031c738",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्न में से कौन शहर गंगा के किनारे स्थित नहीं है?",
+    "options": [
+      "कन्नौज / Kannauj",
+      "मिर्जापुर / Mirjapur",
+      "बद्रीनाथ / Badrinath",
+      "फर्रुखाबाद / Farrukhabad"
+    ]
+  },
+  {
+    "id": "41ce7cd98158",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सिन्धु घाटी सभ्यता का पतननगर (बंदरगाह) कौन सा है?",
+    "options": [
+      "कालीबंगां / Kalibangan",
+      "लोथल / Lothal",
+      "रोपण / Ropar",
+      "मोहनजोदड़ो / mohenjodaro"
+    ]
+  },
+  {
+    "id": "98c9b8acc588",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "द इनसाइडेर किसकी रचना है?",
+    "options": [
+      "पीवी नरसिंहराव / PV Narsingh Rao",
+      "बिमल जालान / Bimal Jalan",
+      "सोनिया गांधी / Sonia Gandhi",
+      "नरेन्द्र मोदी / Narendra Modi"
+    ]
+  },
+  {
+    "id": "b88d53b4e69b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "NAVIC प्रणाली किस देश की नौवहन प्रणाली से संबंधित है?",
+    "options": [
+      "रूस / Russia",
+      "चीन / China",
+      "भारत / India",
+      "अमेरिका / America"
+    ]
+  },
+  {
+    "id": "d35bd377da6b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "किस आर्टिकल के तहत राष्ट्रपति को क्षमादान की शक्ति प्राप्त होती है?",
+    "options": [
+      "अनुच्छेद 70 / Article 70",
+      "अनुच्छेद 72 / Article 72",
+      "अनुच्छेद 74 / Article 74",
+      "अनुच्छेद 76 / Article 76"
+    ]
+  },
+  {
+    "id": "239dae0ec318",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "चित्रकूट जलप्रपात किस नदी पर स्थित है?",
+    "options": [
+      "हंसदेव नदी / Hasdev River",
+      "इन्द्रावती नदी / Indravati River",
+      "नर्मदा नदी / Narmada River",
+      "मछकुंड नदी / Machkud River"
+    ]
+  },
+  {
+    "id": "52cec7a5292d",
+    "why": "arth: Typo in Marathi word karshripalika instead of karyapalika.",
+    "tries": 1,
+    "q": "कार्रपालिका का न्यायपालिका से पृथक्करण किस अनुच्छेद में है?",
+    "options": [
+      "44",
+      "50",
+      "48",
+      "39"
+    ]
+  },
+  {
+    "id": "6e2856e171f5",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "सूची I को सूची II से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए - सूची I (स्थान) A. बेंगलूरु / Bengaluru B. कोरबा / Korba C. जमशेदपुर / Jamshedpur D. मलाजखंड / Malajkhand सूची II (उद्योग) 1. लोहा इस्पात / Iron and Steel 2. तांबा / Copper 3. वायुयान / Aircraft 4. एल्यूमीनियम / Aluminium",
+    "options": [
+      "1 4 2 3",
+      "3 4 1 2",
+      "4 3 2 1",
+      "3 4 2 1"
+    ]
+  },
+  {
+    "id": "b1846df4d722",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "निर्विरोध चुने वाले भारत के पहले राष्ट्रपति कौन थे?\nWho was the first President of India to be elected unopposed?",
+    "options": [
+      "डॉ. जाकिर हुसैन / Dr. Jakir Hussain",
+      "वीवी गिरी / VV Giri",
+      "नीलम संजीव रेड्डी / Neelam Sanjeev Reddy",
+      "ज्ञानी जैल सिंह / Gyani Jail Singh"
+    ]
+  },
+  {
+    "id": "2d49f85ccf41",
+    "why": "arth: पदार्थसाठा used instead of standard translation पदार्थ की मात्रा",
+    "tries": 1,
+    "q": "पदार्थ की मात्रा का मात्रक क्या है?",
+    "options": [
+      "स्टेरेडियन / Steredian",
+      "रेडियन / Radian",
+      "मोल / Mole",
+      "कैण्डेला / Candela"
+    ]
+  },
+  {
+    "id": "3f8a39b5d902",
+    "why": "translation nahi mili",
+    "tries": 1,
+    "q": "सही मिलान कीजिए -\nA. हीरा / Diamond\nB. संगमरमर / Marble\nC. बालू / Sand\nAluminium\nD. माणिक्य / Ruby",
+    "options": [
+      "1. कैल्शियम / Calcium\n2. सिलिकॉन / Silicon\n    अल्युमिनियम\n4. कार्बन / Carbon",
+      "4 2 1 3",
+      "2 3 1 4",
+      "4 1 2 3"
+    ]
+  },
+  {
+    "id": "4ae7497496d7",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन G किस विटामिन का अन्य नाम है?",
+    "options": [
+      "राइबोफ्लेविन / Riboflavin",
+      "निकोटिनिक अम्ल / Nicotinic acid",
+      "बायोटिन / Biotin",
+      "फोलिक अम्ल / Folic acid"
+    ]
+  },
+  {
+    "id": "e36c511baec3",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "राष्ट्रीय टीकाकरण दिवस कब मनाया जाता है?",
+    "options": [
+      "16 जनवरी / 16 January",
+      "14 अगस्त / 14 August",
+      "16 मार्च / 16 March",
+      "11 फरवरी / 11 February"
+    ]
+  },
+  {
+    "id": "78a5a20e83ca",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "टारपीडो के नाम से कौन खिलाड़ी प्रसिद्ध है?",
+    "options": [
+      "राज्यवर्धन सिंह राठौड़ / Rajyavardhan Singh Rathore",
+      "इयान थोर्पे / Ian Thorpe",
+      "क्रिस्टियानो रोनाल्डो / Cristiano Ronaldo",
+      "विश्वनाथन आनंद / Vishwanathan Anand"
+    ]
+  },
+  {
+    "id": "66696bb6f898",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "कौन सा ज्योतिर्लिंग गुजरात में स्थित है?",
+    "options": [
+      "त्रयंबकेश्वर ज्योतिर्लिंग / Trimbakeshwar Jyotirlinga",
+      "भीमाशंकर ज्योतिर्लिंग / Bhimashankar Jyotirlinga",
+      "घृष्णेश्वर ज्योतिर्लिंग / Grishneshwar Jyotirlinga",
+      "नागेश्वर ज्योतिर्लिंग / Nageshwar Jyotirlinga"
+    ]
+  },
+  {
+    "id": "2d2a8d327452",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "लाल रंग का वस्तु सफेद प्रकाश में किस रंग का दिखेगा?",
+    "options": [
+      "लाल / Red",
+      "काला / Black",
+      "सफेद / White",
+      "इनमें से कोई नहीं / NOT"
+    ]
+  },
+  {
+    "id": "7aa41bda4ebe",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "चौरी-चौरा कांड किससे सम्बन्धित है?",
+    "options": [
+      "असहयोग आन्दोलन / Non-cooperation movement",
+      "सविनय अवज्ञा / Civil disobedience",
+      "स्वदेशी / Swadeshi",
+      "जलियांवाला बाग / Jallianwala Bagh"
+    ]
+  },
+  {
+    "id": "fce3f3d02ac4",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "निम्न में से कौन सी अयस्क खान कर्नाटक में स्थित है? / Which of the following ore mines is located in Karnataka?",
+    "options": [
+      "गुरुमहिंसानी / Gurumhisani",
+      "बैलाडिला / Baladila",
+      "कुद्रेमुख / Kudremukh",
+      "सलेम / Salem"
+    ]
+  },
+  {
+    "id": "0c6bc387c1fc",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "कौन सुमेलित नहीं है - Who is not matched-",
+    "options": [
+      "हड़प्पा Harappa : दयाराम साहनी Dairam Sawhney",
+      "लोथल Lothal : एस. आर. राव S. R. Rao",
+      "सुरकोटडा surkotada : जे. वी. जोशी J. V. Joshi",
+      "धोलावीरा dholavira : वी. के. थापर V K Thapar"
     ]
   }
 ]

@@ -40,143 +40,219 @@
     "why": "numbers badle"
   },
   "97ff9a14042b": {
-    "tries": 2,
-    "why": "akshar/script galat"
-  },
-  "3d7616b16413": {
-    "tries": 2,
-    "why": "akshar/script galat"
-  },
-  "f257cd96fc7e": {
-    "tries": 1,
-    "why": "arth: Typo in Marathi option: 'गत होतो' instead of 'घटतो'."
+    "tries": 3,
+    "why": "ajeeb akshar"
   },
   "21c0b37a17dd": {
-    "tries": 1,
-    "why": "sawal Hindi me hai"
-  },
-  "8a0d9fd10c9a": {
-    "tries": 1,
-    "why": "arth: Himalaya was translated as Malaya dropping the H sound"
+    "tries": 2,
+    "why": "akshar/script galat"
   },
   "ae1a4ba284b4": {
-    "tries": 1,
+    "tries": 2,
     "why": "akshar/script galat"
   },
   "5e9c225f222f": {
-    "tries": 1,
-    "why": "arth: Option 1 and 3 contain wrong fruits compared to source."
-  },
-  "4f1ea3d60171": {
-    "tries": 1,
-    "why": "ajeeb akshar"
-  },
-  "f3865c8714d6": {
-    "tries": 1,
-    "why": "sawal me English shabd"
+    "tries": 2,
+    "why": "arth: Option 1 and 3 changed 'apple' to 'orange'."
   },
   "ede3c50b3d6c": {
-    "tries": 1,
-    "why": "sawal me English shabd"
-  },
-  "c7d13ce6b7b7": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "cdb98d821301": {
-    "tries": 1,
-    "why": "arth: Money bill time period is 14 days, not 1 month."
-  },
-  "b40fbabd5c17": {
-    "tries": 1,
-    "why": "sawal me English shabd"
+    "tries": 2,
+    "why": "arth: Option 3 says 1 month instead of 14 days."
   },
   "2ebb57693f5b": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "e3724f1a6f13": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "2fcdf025e20b": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "514eec865862": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "1f0e56a70da0": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
-  "af6509ee30c2": {
-    "tries": 1,
-    "why": "arth: Question is in Hindi, not Marathi."
-  },
-  "4e62c3b933ff": {
-    "tries": 1,
-    "why": "arth: Lacrimal is facial bone, others are cranial/ear bones. Wait, Lacrimal is correct, but question is valid."
-  },
-  "668f617adc7c": {
-    "tries": 1,
-    "why": "arth: Question uses Hindi word 'केव्हा' which should be 'कधी'."
-  },
-  "23aff7bcd62e": {
-    "tries": 1,
-    "why": "ajeeb akshar"
-  },
-  "9d9164cbf2c1": {
-    "tries": 1,
-    "why": "arth: Question uses Hindi word 'कोणाला' instead of proper Marathi structure."
-  },
   "9e598a4609ef": {
-    "tries": 1,
-    "why": "arth: Hagfish translated incorrectly as bugfish instead of hagfish."
-  },
-  "3a9acf192628": {
-    "tries": 1,
-    "why": "arth: First option name is in Hindi, not translated to Marathi."
+    "tries": 2,
+    "why": "arth: Option 3 contains untranslated Hindi word hagmachali."
   },
   "368675945483": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "a9f503f52671": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "72d2c89f9d3f": {
+    "tries": 2,
+    "why": "options me English shabd"
+  },
+  "be49ff1036b2": {
+    "tries": 2,
+    "why": "numbers badle"
+  },
+  "2d391ce9fb1f": {
+    "tries": 1,
+    "why": "arth: Option 2 'दांव और स्यूत' mistranslated as 'शंभर आणि स्युत'."
+  },
+  "a9b07b12cd5c": {
+    "tries": 1,
+    "why": "arth: Added question mark changing a fill-in statement into a question"
+  },
+  "05882a951941": {
     "tries": 1,
     "why": "options me English shabd"
   },
-  "e0f5f6c18f04": {
+  "0f9809c123bd": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "b2f7ad23cf18": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3b1adc5475c2": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "10b8f3b7beec": {
+    "tries": 1,
+    "why": "arth: First option in Marathi does not match the source option."
+  },
+  "d817101ca094": {
+    "tries": 1,
+    "why": "arth: First option fourth five-year plan mismatch (Sixth vs Fourth)."
+  },
+  "10b6b65a8c96": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "2de53eedc6ca": {
+    "tries": 1,
+    "why": "arth: Options do not match source options directly in meaning form"
+  },
+  "868834a970d2": {
+    "tries": 1,
+    "why": "akshar/script galat"
+  },
+  "2c67d76cb97d": {
     "tries": 1,
     "why": "sawal me English shabd"
   },
-  "be49ff1036b2": {
+  "2a8c812bcc13": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "030a26cee043": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "459f6678f2c4": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3a066a6ff08c": {
     "tries": 1,
     "why": "numbers badle"
   },
-  "00376c48c0fa": {
+  "ad1bf1dba034": {
     "tries": 1,
     "why": "options me English shabd"
   },
-  "ec10507e12f3": {
+  "2a0d02490260": {
+    "tries": 1,
+    "why": "akshar/script galat"
+  },
+  "e72964fde72f": {
     "tries": 1,
     "why": "options me English shabd"
   },
-  "3df15b601569": {
+  "8dfb1031c738": {
     "tries": 1,
     "why": "options me English shabd"
   },
-  "3945fa159415": {
+  "41ce7cd98158": {
     "tries": 1,
     "why": "options me English shabd"
   },
-  "4ddbbaddb373": {
+  "98c9b8acc588": {
     "tries": 1,
     "why": "options me English shabd"
+  },
+  "b88d53b4e69b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "d35bd377da6b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "239dae0ec318": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "52cec7a5292d": {
+    "tries": 1,
+    "why": "arth: Typo in Marathi word karshripalika instead of karyapalika."
+  },
+  "6e2856e171f5": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "b1846df4d722": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "2d49f85ccf41": {
+    "tries": 1,
+    "why": "arth: पदार्थसाठा used instead of standard translation पदार्थ की मात्रा"
+  },
+  "3f8a39b5d902": {
+    "tries": 1,
+    "why": "translation nahi mili"
+  },
+  "4ae7497496d7": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "e36c511baec3": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "78a5a20e83ca": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "66696bb6f898": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "2d2a8d327452": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "7aa41bda4ebe": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "fce3f3d02ac4": {
+    "tries": 1,
+    "why": "ajeeb akshar"
+  },
+  "0c6bc387c1fc": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
   }
 }
