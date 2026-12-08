@@ -120,21 +120,9 @@
     ]
   },
   {
-    "id": "91843ed1afe0",
-    "why": "th/st bacha hai",
-    "tries": 1,
-    "q": "Which among the following amendment acts is also called as a Mini constitution? / निम्नलिखित में से किस संशोधन अधिनियम को मिनी संविधान भी कहा जाता है?",
-    "options": [
-      "52nd Amendment Act 1985",
-      "42nd Amendment Act 1976",
-      "1st Amendment Act 1951",
-      "44th Amendment Act 1978"
-    ]
-  },
-  {
     "id": "97ff9a14042b",
     "why": "akshar/script galat",
-    "tries": 1,
+    "tries": 2,
     "q": "एक धूमकेतु की पूंछ किस दिशा में होती है?",
     "options": [
       "सूर्य से दूर",
@@ -144,21 +132,9 @@
     ]
   },
   {
-    "id": "83ccc3e73454",
-    "why": "arth: Unnatural and grammatically incorrect Marathi phrasing in the question.",
-    "tries": 1,
-    "q": "हजामत का शीशा कौन सा है?",
-    "options": [
-      "उत्तल",
-      "अवतल",
-      "समतल",
-      "परवलयी"
-    ]
-  },
-  {
     "id": "3d7616b16413",
     "why": "akshar/script galat",
-    "tries": 1,
+    "tries": 2,
     "q": "लोहे को जंग से बचाने के लिए इस पर एक सुरक्षात्मक जस्ता का लेप किस अभिक्रिया में लगाया जाता है?",
     "options": [
       "गैल्वेनाइजेशन",
@@ -168,27 +144,399 @@
     ]
   },
   {
-    "id": "ad1f1f3f6046",
-    "why": "arth: Question is in Hindi, not Marathi.",
+    "id": "f257cd96fc7e",
+    "why": "arth: Typo in Marathi option: 'गत होतो' instead of 'घटतो'.",
     "tries": 1,
-    "q": "मेनिनजाइटिस रोग किसको प्रभावित करता है?",
+    "q": "जब हम भूमध्य रेखा से उत्तर ध्रुव की ओर जाते हैं, 'g' (गुरुत्वाकर्षण का त्वरण) कैसा हो जाता है?",
     "options": [
-      "वृक्क",
-      "यकृत",
-      "हृदय",
-      "मस्तिष्क"
+      "यथावत रहता है",
+      "घटता है",
+      "बढ़ता है",
+      "उपर्युक्त में से कोई नहीं"
     ]
   },
   {
-    "id": "b241bd4a21a6",
+    "id": "21c0b37a17dd",
+    "why": "sawal Hindi me hai",
+    "tries": 1,
+    "q": "संविधान की मसौदा समिति के समक्ष प्रस्तावना किसके द्वारा प्रस्तुत की गई थी?",
+    "options": [
+      "जवाहरलाल नेहरू",
+      "बी. आर. अंबेडकर",
+      "बी. एन. राव",
+      "महात्मा गांधी"
+    ]
+  },
+  {
+    "id": "8a0d9fd10c9a",
+    "why": "arth: Himalaya was translated as Malaya dropping the H sound",
+    "tries": 1,
+    "q": "हिमालय के स्थान पर कौन सा सागर विद्यमान था?",
+    "options": [
+      "लाल सागर",
+      "अरब सागर",
+      "टेथिस सागर",
+      "मृत सागर"
+    ]
+  },
+  {
+    "id": "ae1a4ba284b4",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "कौन सा ग्रह सल्फ्यूरिक अम्ल की सफेद बर्फीले बादलों की मोटी परत से बना हुआ है?",
+    "options": [
+      "मंगल",
+      "यूरेनस",
+      "नेपच्यून",
+      "शुक्र"
+    ]
+  },
+  {
+    "id": "5e9c225f222f",
+    "why": "arth: Option 1 and 3 contain wrong fruits compared to source.",
+    "tries": 1,
+    "q": "निम्नलिखित विकल्पों में से किस खाद्य पदार्थ को प्राकृतिक खाद्य परिरक्षकों के रूप में उपयोग किया जा सकता है?",
+    "options": [
+      "सिरका, अदरक, सेब और केला",
+      "लहसुन, नींबू, शर्करा और सिरका",
+      "लहसुन, सेब, नमी और इमली",
+      "अदरक, लहसुन, केला और इमली"
+    ]
+  },
+  {
+    "id": "4f1ea3d60171",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "बोमडिला दर्रा किस राज्य में स्थित है?",
+    "options": [
+      "नागालैंड",
+      "अरुणाचल प्रदेश",
+      "सिक्किम",
+      "हिमाचल प्रदेश"
+    ]
+  },
+  {
+    "id": "f3865c8714d6",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "अपसौर की परिघटना के दौरान पृथ्वी और सूर्य के बीच की अनुमानित दूरी कितनी होती है?",
+    "options": [
+      "147 मिलियन किमी",
+      "152 मिलियन किमी",
+      "137 मिलियन किमी",
+      "142 मिलियन किमी"
+    ]
+  },
+  {
+    "id": "ede3c50b3d6c",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Truth is God किसकी रचना है?",
+    "options": [
+      "महात्मा गांधी / Mahatma Gandhi",
+      "आर. के. नारायण / RK Narayan",
+      "रस्किन बॉन्ड / Ruskin Bond",
+      "सलमान रुश्दी / Salman Rushdi"
+    ]
+  },
+  {
+    "id": "c7d13ce6b7b7",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "इतिहास की प्रथम पुस्तक' किसके द्वारा लिखी गई थी ?\nBy whom was the 'first book of history' written?",
+    "options": [
+      "यूक्लिड / Euclid",
+      "हेरोडोटस. / Herodotus.",
+      "अरिस्टोटल / Aristotle",
+      "जूलियस सीजर / Julius Caesar"
+    ]
+  },
+  {
+    "id": "cdb98d821301",
+    "why": "arth: Money bill time period is 14 days, not 1 month.",
+    "tries": 1,
+    "q": "Which among the following is an incorrect statement regarding Money Bill?\nधन विधेयक के संबंध में निम्नलिखित में से कौन सा गलत कथन है?",
+    "options": [
+      "It can be introduced only in Lok Sabha",
+      "It can be introduced only on the recommendation of the President",
+      "The Rajya Sabha is given 1 months time period to make recommendation on a Money Bill",
+      "All are correct"
+    ]
+  },
+  {
+    "id": "b40fbabd5c17",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से कौन “महात्मा गांधी और उनके मिथक” के लेखक हैं?\nWho among the following is the author of \"Mahatma Gandhi and His Myths\"?",
+    "options": [
+      "Dominique Lapierre",
+      "Mark Shepard",
+      "Minoo Masani",
+      "None of the above"
+    ]
+  },
+  {
+    "id": "2ebb57693f5b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "लगान का सिद्धांत किसने दिया था?",
+    "options": [
+      "जेबी / JB",
+      "कीन्स / Kynes",
+      "ग्रेशम / Gresham",
+      "रिकार्डो / Ricardo"
+    ]
+  },
+  {
+    "id": "e3724f1a6f13",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "किस बैंक को केन्द्रीय बैंक की मां कहा जाता है?",
+    "options": [
+      "इम्पीरियल बैंक ऑफ इंडिया / Imperial Bank of India",
+      "बैंक ऑफ इंग्लैंड / Bank of England",
+      "रिजर्व बैंक ऑफ इंडिया / Reserve Bank of India",
+      "बैंक ऑफ बंगाल / Bank of Bengal"
+    ]
+  },
+  {
+    "id": "2fcdf025e20b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्न में से भक्तिकाल का कवि है?",
+    "options": [
+      "सुधाकर द्विवेदी / Sudhakar Dwivedi",
+      "निमाजी / Nimaji",
+      "कबीर / Kabir",
+      "केशवदास / Keshavdas"
+    ]
+  },
+  {
+    "id": "514eec865862",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "दोहरे गुम्बद का प्रयोग वाला पहला मकबरा है?",
+    "options": [
+      "इल्तुतमिश का मकबरा / Ilutmish's Tomb",
+      "हुमायूं का मकबरा / Humayun's Tomb",
+      "कुतुबुद्दीन ऐबक का मकबरा / Qutbuddin Aibak's Tomb",
+      "सिकंदर लोदी का मकबरा / Sikandar Lodi's Tomb"
+    ]
+  },
+  {
+    "id": "1f0e56a70da0",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "एनी बेसेंट की रचना है?",
+    "options": [
+      "अल हिलाल / Al Hilal",
+      "बॉम्बे क्रॉनिकल / Bombay Chronicle",
+      "कामरेड / Comrade",
+      "न्यू इंडिया / New India"
+    ]
+  },
+  {
+    "id": "af6509ee30c2",
     "why": "arth: Question is in Hindi, not Marathi.",
     "tries": 1,
-    "q": "भूकंप को यह भी कहा जाता है?",
+    "q": "सत्रावसान किसका कार्य है?",
     "options": [
-      "टीचर",
-      "कम्पन",
-      "टेम्पर",
-      "उपरोक्त में से कोई नहीं"
+      "लोकसभा अध्यक्ष / Lok Sabha Speaker",
+      "राज्यसभा सभापति / Rajya Sabha Chairman",
+      "राष्ट्रपति / President",
+      "इनमें से कोई नहीं / NOT"
+    ]
+  },
+  {
+    "id": "4e62c3b933ff",
+    "why": "arth: Lacrimal is facial bone, others are cranial/ear bones. Wait, Lacrimal is correct, but question is valid.",
+    "tries": 1,
+    "q": "निम्न में से कौन अस्थि चेहरे पर पायी जाती है?",
+    "options": [
+      "टेम्पोरल / Temporal",
+      "लेक्राइमल / Lacrimal",
+      "इनकस / Incus",
+      "ऑक्सीपिटल / Occipital"
+    ]
+  },
+  {
+    "id": "668f617adc7c",
+    "why": "arth: Question uses Hindi word 'केव्हा' which should be 'कधी'.",
+    "tries": 1,
+    "q": "नेहरू रिपोर्ट कब प्रकाशित हुई थी?",
+    "options": [
+      "1927",
+      "1928",
+      "1944",
+      "1930"
+    ]
+  },
+  {
+    "id": "23aff7bcd62e",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "हरिके बांध किस नदी पर स्थित है?",
+    "options": [
+      "झेलम / Jhelum",
+      "चिनाब / Chenab",
+      "व्यास / Beas",
+      "रावी / Ravi"
+    ]
+  },
+  {
+    "id": "9d9164cbf2c1",
+    "why": "arth: Question uses Hindi word 'कोणाला' instead of proper Marathi structure.",
+    "tries": 1,
+    "q": "शाही शहर किसे कहते हैं?",
+    "options": [
+      "पटियाला / Patiala",
+      "बारडोली / Bardoli",
+      "मल्लपुरम / Mallpuram",
+      "त्रिवेंद्रम / Trivendram"
+    ]
+  },
+  {
+    "id": "9e598a4609ef",
+    "why": "arth: Hagfish translated incorrectly as bugfish instead of hagfish.",
+    "tries": 1,
+    "q": "किस जीव में तीन हृदय होते हैं?",
+    "options": [
+      "स्क्विड / Squid",
+      "ऑक्टोपस / Octopus",
+      "हगमछली / Fish",
+      "केंचुआ / Earthworm"
+    ]
+  },
+  {
+    "id": "3a9acf192628",
+    "why": "arth: First option name is in Hindi, not translated to Marathi.",
+    "tries": 1,
+    "q": "आर्य समाज के संस्थापक कौन थे?",
+    "options": [
+      "Rabindranath Tagore रवीन्द्रनाथ टैगोर",
+      "Dayanand Saraswati दयानंद सरस्वती",
+      "Keshub Chandra Sen केशव चंद्र सेन",
+      "Swami Vivekananda स्वामी विवेकानंद"
+    ]
+  },
+  {
+    "id": "368675945483",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "पानीपत का प्रथम युद्ध कब हुआ था?",
+    "options": [
+      "23 June 1527",
+      "21 April 1526",
+      "5 December 1528",
+      "9 October 1530"
+    ]
+  },
+  {
+    "id": "a9f503f52671",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "हल्दीघाटी का युद्ध कब हुआ था?",
+    "options": [
+      "15 September 1582",
+      "14 August 1565",
+      "18 June 1576",
+      "25 May 1586"
+    ]
+  },
+  {
+    "id": "72d2c89f9d3f",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "प्लासी का युद्ध कब हुआ था?",
+    "options": [
+      "25 December 1763",
+      "21 April 1776",
+      "23 June 1757",
+      "21 November 1725"
+    ]
+  },
+  {
+    "id": "e0f5f6c18f04",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "कौन सा अध्ययन कवकविज्ञान से संबंधित है?",
+    "options": [
+      "एग्रोस्टोलॉजी / Agrostology",
+      "टोपोलॉजी / Topology",
+      "पोटोमोलॉजी / Pomology",
+      "माइकोलॉजी / Mycology"
+    ]
+  },
+  {
+    "id": "be49ff1036b2",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "लैंथेनाइड तत्व पाए जाते हैं?",
+    "options": [
+      "58-71",
+      "90-103",
+      "शून्य वर्ग में / in zero group",
+      "तीसरी आवर्त में / in 3rd period"
+    ]
+  },
+  {
+    "id": "00376c48c0fa",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "मिर्च किस कुल का पौधा है?",
+    "options": [
+      "सोलेनेसी / Solanaceae",
+      "कुकुर बिटेसी / Cucur Bitesi",
+      "रोजेसी / Rosaceae",
+      "मिटेरेसी / Miteraceae"
+    ]
+  },
+  {
+    "id": "ec10507e12f3",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "कौन सा राज्य भूटान, चीन और म्यांमार की सीमा से जुड़ा है?",
+    "options": [
+      "सिक्किम / Sikkim",
+      "अरुणाचल प्रदेश / Arunachal Pradesh",
+      "त्रिपुरा / Tripura",
+      "कोई नहीं / NOT"
+    ]
+  },
+  {
+    "id": "3df15b601569",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित भारतीय राज्यों में से कहाँ न्यूनतम कुल वन क्षेत्र है?",
+    "options": [
+      "सिक्किम / Sikkim",
+      "गोत्वा / Goa",
+      "हरियाणा / Haryana",
+      "केरल / Kerala"
+    ]
+  },
+  {
+    "id": "3945fa159415",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "थीन बांध किस नदी पर स्थित है?",
+    "options": [
+      "कृष्णा नदी / Krishna River",
+      "पेरियार नदी / Periyar River",
+      "रावी नदी / Ravi River",
+      "चंबल नदी / Chambal River"
+    ]
+  },
+  {
+    "id": "4ddbbaddb373",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "अपकेन्द्रीय बल का उदाहरण नहीं है?",
+    "options": [
+      "दूध से मक्खन निकालना / Extracting butter from milk",
+      "वाशिंग मशीन / Washing machine",
+      "चक्रीय झूला / Cycling swing",
+      "सड़क और वाहन के बीच लगने वाला घर्षण बल / Frictional force between road and vehicle"
     ]
   }
 ]

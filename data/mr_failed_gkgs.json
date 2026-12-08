@@ -39,28 +39,144 @@
     "tries": 5,
     "why": "numbers badle"
   },
-  "91843ed1afe0": {
-    "tries": 1,
-    "why": "th/st bacha hai"
-  },
   "97ff9a14042b": {
-    "tries": 1,
+    "tries": 2,
     "why": "akshar/script galat"
-  },
-  "83ccc3e73454": {
-    "tries": 1,
-    "why": "arth: Unnatural and grammatically incorrect Marathi phrasing in the question."
   },
   "3d7616b16413": {
+    "tries": 2,
+    "why": "akshar/script galat"
+  },
+  "f257cd96fc7e": {
+    "tries": 1,
+    "why": "arth: Typo in Marathi option: 'गत होतो' instead of 'घटतो'."
+  },
+  "21c0b37a17dd": {
+    "tries": 1,
+    "why": "sawal Hindi me hai"
+  },
+  "8a0d9fd10c9a": {
+    "tries": 1,
+    "why": "arth: Himalaya was translated as Malaya dropping the H sound"
+  },
+  "ae1a4ba284b4": {
     "tries": 1,
     "why": "akshar/script galat"
   },
-  "ad1f1f3f6046": {
+  "5e9c225f222f": {
+    "tries": 1,
+    "why": "arth: Option 1 and 3 contain wrong fruits compared to source."
+  },
+  "4f1ea3d60171": {
+    "tries": 1,
+    "why": "ajeeb akshar"
+  },
+  "f3865c8714d6": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "ede3c50b3d6c": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "c7d13ce6b7b7": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "cdb98d821301": {
+    "tries": 1,
+    "why": "arth: Money bill time period is 14 days, not 1 month."
+  },
+  "b40fbabd5c17": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "2ebb57693f5b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "e3724f1a6f13": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "2fcdf025e20b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "514eec865862": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "1f0e56a70da0": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "af6509ee30c2": {
     "tries": 1,
     "why": "arth: Question is in Hindi, not Marathi."
   },
-  "b241bd4a21a6": {
+  "4e62c3b933ff": {
     "tries": 1,
-    "why": "arth: Question is in Hindi, not Marathi."
+    "why": "arth: Lacrimal is facial bone, others are cranial/ear bones. Wait, Lacrimal is correct, but question is valid."
+  },
+  "668f617adc7c": {
+    "tries": 1,
+    "why": "arth: Question uses Hindi word 'केव्हा' which should be 'कधी'."
+  },
+  "23aff7bcd62e": {
+    "tries": 1,
+    "why": "ajeeb akshar"
+  },
+  "9d9164cbf2c1": {
+    "tries": 1,
+    "why": "arth: Question uses Hindi word 'कोणाला' instead of proper Marathi structure."
+  },
+  "9e598a4609ef": {
+    "tries": 1,
+    "why": "arth: Hagfish translated incorrectly as bugfish instead of hagfish."
+  },
+  "3a9acf192628": {
+    "tries": 1,
+    "why": "arth: First option name is in Hindi, not translated to Marathi."
+  },
+  "368675945483": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "a9f503f52671": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "72d2c89f9d3f": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "e0f5f6c18f04": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "be49ff1036b2": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "00376c48c0fa": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ec10507e12f3": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3df15b601569": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3945fa159415": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "4ddbbaddb373": {
+    "tries": 1,
+    "why": "options me English shabd"
   }
 }
