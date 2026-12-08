@@ -40,123 +40,55 @@
     "why": "numbers badle"
   },
   "ede3c50b3d6c": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "cdb98d821301": {
-    "tries": 3,
-    "why": "arth: Rajya Sabha time period for Money Bill is 14 days, not 1 month"
-  },
-  "368675945483": {
-    "tries": 3,
-    "why": "numbers badle"
-  },
-  "2d391ce9fb1f": {
-    "tries": 2,
-    "why": "numbers badle"
+    "tries": 4,
+    "why": "arth: Rajya Sabha time period for Money Bill is 14 days, not 1 month."
   },
   "030a26cee043": {
-    "tries": 2,
-    "why": "arth: Make in India started in 2014, wrong option translation."
+    "tries": 3,
+    "why": "arth: Startup India was launched in 2016, but options might have mismatched dates."
   },
   "6e2856e171f5": {
-    "tries": 2,
-    "why": "sawal me English shabd"
-  },
-  "b1846df4d722": {
-    "tries": 2,
-    "why": "options me English shabd"
-  },
-  "2d49f85ccf41": {
-    "tries": 2,
-    "why": "options me English shabd"
-  },
-  "3f8a39b5d902": {
-    "tries": 2,
-    "why": "sawal me English shabd"
-  },
-  "4ae7497496d7": {
-    "tries": 2,
-    "why": "options me English shabd"
-  },
-  "e36c511baec3": {
-    "tries": 2,
-    "why": "options me English shabd"
+    "tries": 3,
+    "why": "translation nahi mili"
   },
   "58e82bc30002": {
-    "tries": 1,
-    "why": "arth: Spelling mistake in option 2: अघान instead of अफगान"
-  },
-  "23fd12e3ee8a": {
-    "tries": 1,
-    "why": "arth: शिक्षेच्या हक्काशी should be शिक्षणाच्या हक्काशी"
+    "tries": 2,
+    "why": "arth: Turk translated incorrectly as 'तर्क' instead of 'तुर्क'."
   },
   "50a46e0d92a2": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "67d95e5f24e4": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
-  "53fd8bb07fb4": {
-    "tries": 1,
-    "why": "options me English shabd"
-  },
-  "749b81ec5f46": {
-    "tries": 1,
-    "why": "options me English shabd"
-  },
-  "0ed752cbba66": {
-    "tries": 1,
-    "why": "numbers badle"
-  },
   "858fef64937f": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
-  },
-  "ed31b3256358": {
-    "tries": 1,
-    "why": "translation nahi mili"
   },
   "6d6f52aa2b3a": {
-    "tries": 1,
-    "why": "arth: Option 2 wrongly translated 'law' into 'kapas' (cotton)."
+    "tries": 2,
+    "why": "arth: Typo in option 2: कापद्यासमोर instead of कायद्यासमोर."
   },
   "a2ecd22ba883": {
-    "tries": 1,
-    "why": "arth: Option 1 wrongly translated 'law' into 'kapas' (cotton)."
-  },
-  "cdc4e570fc22": {
-    "tries": 1,
-    "why": "arth: Option 1 has untranslated English word 'music'."
-  },
-  "114c80fa9f9f": {
-    "tries": 1,
-    "why": "akshar/script galat"
-  },
-  "a549b7496afe": {
-    "tries": 1,
-    "why": "arth: Chalukya dynasty translated as Chanakya gharane instead of Chalukya."
-  },
-  "64d243f8b464": {
-    "tries": 1,
-    "why": "ajeeb akshar"
-  },
-  "76b8438f9034": {
-    "tries": 1,
-    "why": "akshar/script galat"
-  },
-  "1cebcfa8a964": {
-    "tries": 1,
-    "why": "sawal me English shabd"
+    "tries": 2,
+    "why": "arth: Typo in option 1: कापद्यासमोर instead of कायद्यासमोर."
   },
   "1ef6a54dd47b": {
-    "tries": 1,
-    "why": "arth: Option 3 'लघुकूट' is a typo or wrong translation for acute angle."
+    "tries": 2,
+    "why": "arth: Option 4 translated incorrectly as unnatural broken Marathi."
   },
   "d551f4d4a0b2": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
+  },
+  "dddee26a4617": {
+    "tries": 1,
+    "why": "arth: Question uses Hindi words instead of proper Marathi."
   }
 }

@@ -122,7 +122,7 @@
   {
     "id": "ede3c50b3d6c",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Truth is God किसकी रचना है?",
     "options": [
       "महात्मा गांधी / Mahatma Gandhi",
@@ -133,8 +133,8 @@
   },
   {
     "id": "cdb98d821301",
-    "why": "arth: Rajya Sabha time period for Money Bill is 14 days, not 1 month",
-    "tries": 3,
+    "why": "arth: Rajya Sabha time period for Money Bill is 14 days, not 1 month.",
+    "tries": 4,
     "q": "Which among the following is an incorrect statement regarding Money Bill?\nधन विधेयक के संबंध में निम्नलिखित में से कौन सा गलत कथन है?",
     "options": [
       "It can be introduced only in Lok Sabha",
@@ -144,33 +144,9 @@
     ]
   },
   {
-    "id": "368675945483",
-    "why": "numbers badle",
-    "tries": 3,
-    "q": "पानीपत का प्रथम युद्ध कब हुआ था?",
-    "options": [
-      "23 June 1527",
-      "21 April 1526",
-      "5 December 1528",
-      "9 October 1530"
-    ]
-  },
-  {
-    "id": "2d391ce9fb1f",
-    "why": "numbers badle",
-    "tries": 2,
-    "q": "भारतीय संविधान की सातवीं अनुसूची की राज्य सूची में निम्नलिखित में से किसका उल्लेख है?",
-    "options": [
-      "रेलवे",
-      "दांव और स्यूत",
-      "अंतर्राज्यीय व्यापार और वाणिज्य",
-      "डाकघर बचत बैंक"
-    ]
-  },
-  {
     "id": "030a26cee043",
-    "why": "arth: Make in India started in 2014, wrong option translation.",
-    "tries": 2,
+    "why": "arth: Startup India was launched in 2016, but options might have mismatched dates.",
+    "tries": 3,
     "q": "निम्न में से कौन सी योजना 2016 में शुरू हुई थी?\nWhich of the following schemes was launched in 2016?",
     "options": [
       "मेक इन इंडिया / Make in India",
@@ -181,8 +157,8 @@
   },
   {
     "id": "6e2856e171f5",
-    "why": "sawal me English shabd",
-    "tries": 2,
+    "why": "translation nahi mili",
+    "tries": 3,
     "q": "सूची I को सूची II से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए - सूची I (स्थान) A. बेंगलूरु / Bengaluru B. कोरबा / Korba C. जमशेदपुर / Jamshedpur D. मलाजखंड / Malajkhand सूची II (उद्योग) 1. लोहा इस्पात / Iron and Steel 2. तांबा / Copper 3. वायुयान / Aircraft 4. एल्यूमीनियम / Aluminium",
     "options": [
       "1 4 2 3",
@@ -192,69 +168,9 @@
     ]
   },
   {
-    "id": "b1846df4d722",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "निर्विरोध चुने वाले भारत के पहले राष्ट्रपति कौन थे?\nWho was the first President of India to be elected unopposed?",
-    "options": [
-      "डॉ. जाकिर हुसैन / Dr. Jakir Hussain",
-      "वीवी गिरी / VV Giri",
-      "नीलम संजीव रेड्डी / Neelam Sanjeev Reddy",
-      "ज्ञानी जैल सिंह / Gyani Jail Singh"
-    ]
-  },
-  {
-    "id": "2d49f85ccf41",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "पदार्थ की मात्रा का मात्रक क्या है?",
-    "options": [
-      "स्टेरेडियन / Steredian",
-      "रेडियन / Radian",
-      "मोल / Mole",
-      "कैण्डेला / Candela"
-    ]
-  },
-  {
-    "id": "3f8a39b5d902",
-    "why": "sawal me English shabd",
-    "tries": 2,
-    "q": "सही मिलान कीजिए -\nA. हीरा / Diamond\nB. संगमरमर / Marble\nC. बालू / Sand\nAluminium\nD. माणिक्य / Ruby",
-    "options": [
-      "1. कैल्शियम / Calcium\n2. सिलिकॉन / Silicon\n    अल्युमिनियम\n4. कार्बन / Carbon",
-      "4 2 1 3",
-      "2 3 1 4",
-      "4 1 2 3"
-    ]
-  },
-  {
-    "id": "4ae7497496d7",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "विटामिन G किस विटामिन का अन्य नाम है?",
-    "options": [
-      "राइबोफ्लेविन / Riboflavin",
-      "निकोटिनिक अम्ल / Nicotinic acid",
-      "बायोटिन / Biotin",
-      "फोलिक अम्ल / Folic acid"
-    ]
-  },
-  {
-    "id": "e36c511baec3",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "राष्ट्रीय टीकाकरण दिवस कब मनाया जाता है?",
-    "options": [
-      "16 जनवरी / 16 January",
-      "14 अगस्त / 14 August",
-      "16 मार्च / 16 March",
-      "11 फरवरी / 11 February"
-    ]
-  },
-  {
     "id": "58e82bc30002",
-    "why": "arth: Spelling mistake in option 2: अघान instead of अफगान",
-    "tries": 1,
+    "why": "arth: Turk translated incorrectly as 'तर्क' instead of 'तुर्क'.",
+    "tries": 2,
     "q": "दिल्ली के खिलजी सुल्तान थे ?",
     "options": [
       "मंगोल Mongol",
@@ -264,21 +180,9 @@
     ]
   },
   {
-    "id": "23fd12e3ee8a",
-    "why": "arth: शिक्षेच्या हक्काशी should be शिक्षणाच्या हक्काशी",
-    "tries": 1,
-    "q": "Which article of the Constitution of India deals with the right to education?\nभारत के संविधान का कौन सा अनुच्छेद शिक्षा के अधिकार से संबंधित है?",
-    "options": [
-      "Article 43B",
-      "Article 29",
-      "Article 19",
-      "Article 21A"
-    ]
-  },
-  {
     "id": "50a46e0d92a2",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "लॉजिस्टिक्स परफॉर्मेंस इंडेक्स (LPI) किस अंतरराष्ट्रीय संगठन द्वारा प्रकाशित किया जाता है?",
     "options": [
       "World Bank",
@@ -290,7 +194,7 @@
   {
     "id": "67d95e5f24e4",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "रिक्त स्थान भरें: Doctrine of Severability allows the ___ part of a law to be retained.",
     "options": [
       "Repealed",
@@ -300,45 +204,9 @@
     ]
   },
   {
-    "id": "53fd8bb07fb4",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "भारतीय संविधान में 42वें संशोधन के बाद शिक्षा को अब किस सूची में रखा गया है?",
-    "options": [
-      "Union List",
-      "State List",
-      "Concurrent List",
-      "None of these"
-    ]
-  },
-  {
-    "id": "749b81ec5f46",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "निम्नलिखित में से किस राजवंश ने दिल्ली में \"देहलीवाल\" सिक्के ढाले?",
-    "options": [
-      "The Gahadavalas",
-      "The Tomaras",
-      "The Khaljis",
-      "The Lodis"
-    ]
-  },
-  {
-    "id": "0ed752cbba66",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "छठी-चौथी शताब्दी ईसा पूर्व के बीच कौन सा महाजनपद सबसे प्रमुख राजनीतिक शक्ति के रूप में उभरा?",
-    "options": [
-      "Gandhāra",
-      "Avanti",
-      "Magadha",
-      "Kuru"
-    ]
-  },
-  {
     "id": "858fef64937f",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "तख्त-ए-बही (Takht-i-Bahi) शिलालेख किस क्षेत्र से संबंधित है?",
     "options": [
       "Gujarat / गुजरात",
@@ -348,21 +216,9 @@
     ]
   },
   {
-    "id": "ed31b3256358",
-    "why": "translation nahi mili",
-    "tries": 1,
-    "q": "ईस्ट इंडिया कंपनी के 1773 के रेग्युलेटिंग एक्ट के अनुसार, मद्रास और बॉम्बे के गवर्नर नियमित रूप से किसे रिपोर्ट करते थे?",
-    "options": [
-      "ब्रिटिश क्राउन (The British Crown)",
-      "कोर्ट ऑफ़ डायरेक्टर्स (Court of Directors)",
-      "बंगाल के गवर्नर जनरल (The Governor General of Bengal)",
-      "ब्रिटिश संसद (The British Parliament)"
-    ]
-  },
-  {
     "id": "6d6f52aa2b3a",
-    "why": "arth: Option 2 wrongly translated 'law' into 'kapas' (cotton).",
-    "tries": 1,
+    "why": "arth: Typo in option 2: कापद्यासमोर instead of कायद्यासमोर.",
+    "tries": 2,
     "q": "Which of these is NOT included as a Fundamental Right in the Indian Constitution?",
     "options": [
       "Right to freedom to speech",
@@ -373,8 +229,8 @@
   },
   {
     "id": "a2ecd22ba883",
-    "why": "arth: Option 1 wrongly translated 'law' into 'kapas' (cotton).",
-    "tries": 1,
+    "why": "arth: Typo in option 1: कापद्यासमोर instead of कायद्यासमोर.",
+    "tries": 2,
     "q": "Civil equality implies-",
     "options": [
       "Equality before law",
@@ -384,81 +240,9 @@
     ]
   },
   {
-    "id": "cdc4e570fc22",
-    "why": "arth: Option 1 has untranslated English word 'music'.",
-    "tries": 1,
-    "q": "Political right does NOT include which of the following?",
-    "options": [
-      "Right to vote",
-      "Right to life",
-      "Right to contest in election",
-      "Right to lodge complaint"
-    ]
-  },
-  {
-    "id": "114c80fa9f9f",
-    "why": "akshar/script galat",
-    "tries": 1,
-    "q": "A writ issued by the judiciary enquiring upon the executive to do what it should have done within its stipulated powers is called:",
-    "options": [
-      "Habeas Corpus",
-      "Mandamus",
-      "Prohibition",
-      "Quo Warranto"
-    ]
-  },
-  {
-    "id": "a549b7496afe",
-    "why": "arth: Chalukya dynasty translated as Chanakya gharane instead of Chalukya.",
-    "tries": 1,
-    "q": "Who was the founder of the Chalukya dynasty?\nचालुक्य वंश का संस्थापक कौन था?",
-    "options": [
-      "Narasimhavarman / नरसिंहवर्मन",
-      "Mangalesa / मंगलेसा",
-      "Kirtivarman / कीर्तिवर्मन",
-      "Pulakesin I / पुलकेशिन"
-    ]
-  },
-  {
-    "id": "64d243f8b464",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "Which one of the following Indus Civilization site gives evidence of a dockyard?\nनिम्नलिखित में से कौन सा सिंधु सभ्यता स्थल गोदी का साक्ष्य देता है?",
-    "options": [
-      "Harappa / हड़प्पा",
-      "Lothal / लोथल",
-      "Mohenjodaro / मोहनजोदड़ो",
-      "Rakhigarhi / राखीगढ़ी"
-    ]
-  },
-  {
-    "id": "76b8438f9034",
-    "why": "akshar/script galat",
-    "tries": 1,
-    "q": "Rock cut architecture in Harappan culture context has been found at-\nहड़प्पा संस्कृति के संदर्भ में रॉक कट वास्तुकला कहाँ पाई गई है-",
-    "options": [
-      "Kalibangan / कालीबंगन",
-      "Dholavira / धोलावीरा",
-      "Kotdiji / कोटदीजी",
-      "Amri / अमरी"
-    ]
-  },
-  {
-    "id": "1cebcfa8a964",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "Cities which had elaborates store houses or Granaries:\nवे शहर जिनके पास विस्तृत भंडारगृह या अन्न भंडार थे:",
-    "options": [
-      "Harappa, Kalibangan / हड़प्पा, कालीबंगन",
-      "Mohenjo-Daro, Harappa / मोहेंजो-दारो, हड़प्पा",
-      "Surkotada, Harappa / सुरकोटडा, हड़प्पा",
-      "Harappa and Kalibangan / हड़प्पा और कालीबंगन"
-    ]
-  },
-  {
     "id": "1ef6a54dd47b",
-    "why": "arth: Option 3 'लघुकूट' is a typo or wrong translation for acute angle.",
-    "tries": 1,
+    "why": "arth: Option 4 translated incorrectly as unnatural broken Marathi.",
+    "tries": 2,
     "q": "In the Grid system the intersection of road at which angle?\nग्रिड प्रणाली में सड़क का चौराहा किस कोण पर बनता है",
     "options": [
       "Straight",
@@ -470,13 +254,25 @@
   {
     "id": "d551f4d4a0b2",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "घाघरा का युद्ध कब हुआ था?",
     "options": [
       "6 May 1549",
       "18 May 1519",
       "6 May 1529",
       "17 May 1539"
+    ]
+  },
+  {
+    "id": "dddee26a4617",
+    "why": "arth: Question uses Hindi words instead of proper Marathi.",
+    "tries": 1,
+    "q": "जवाहर रोजगार योजना कब शुरू की गई थी:",
+    "options": [
+      "5th five year plan",
+      "6th five year plan",
+      "8th five year plan",
+      "7th five year plan"
     ]
   }
 ]
