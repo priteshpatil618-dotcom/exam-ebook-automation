@@ -120,57 +120,9 @@
     ]
   },
   {
-    "id": "97ff9a14042b",
-    "why": "ajeeb akshar",
-    "tries": 3,
-    "q": "एक धूमकेतु की पूंछ किस दिशा में होती है?",
-    "options": [
-      "सूर्य से दूर",
-      "सूर्य की ओर",
-      "पृथ्वी से दूर",
-      "पृथ्वी की ओर"
-    ]
-  },
-  {
-    "id": "21c0b37a17dd",
-    "why": "akshar/script galat",
-    "tries": 2,
-    "q": "संविधान की मसौदा समिति के समक्ष प्रस्तावना किसके द्वारा प्रस्तुत की गई थी?",
-    "options": [
-      "जवाहरलाल नेहरू",
-      "बी. आर. अंबेडकर",
-      "बी. एन. राव",
-      "महात्मा गांधी"
-    ]
-  },
-  {
-    "id": "ae1a4ba284b4",
-    "why": "akshar/script galat",
-    "tries": 2,
-    "q": "कौन सा ग्रह सल्फ्यूरिक अम्ल की सफेद बर्फीले बादलों की मोटी परत से बना हुआ है?",
-    "options": [
-      "मंगल",
-      "यूरेनस",
-      "नेपच्यून",
-      "शुक्र"
-    ]
-  },
-  {
-    "id": "5e9c225f222f",
-    "why": "arth: Option 1 and 3 changed 'apple' to 'orange'.",
-    "tries": 2,
-    "q": "निम्नलिखित विकल्पों में से किस खाद्य पदार्थ को प्राकृतिक खाद्य परिरक्षकों के रूप में उपयोग किया जा सकता है?",
-    "options": [
-      "सिरका, अदरक, सेब और केला",
-      "लहसुन, नींबू, शर्करा और सिरका",
-      "लहसुन, सेब, नमी और इमली",
-      "अदरक, लहसुन, केला और इमली"
-    ]
-  },
-  {
     "id": "ede3c50b3d6c",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Truth is God किसकी रचना है?",
     "options": [
       "महात्मा गांधी / Mahatma Gandhi",
@@ -181,8 +133,8 @@
   },
   {
     "id": "cdb98d821301",
-    "why": "arth: Option 3 says 1 month instead of 14 days.",
-    "tries": 2,
+    "why": "arth: Rajya Sabha time period for Money Bill is 14 days, not 1 month",
+    "tries": 3,
     "q": "Which among the following is an incorrect statement regarding Money Bill?\nधन विधेयक के संबंध में निम्नलिखित में से कौन सा गलत कथन है?",
     "options": [
       "It can be introduced only in Lok Sabha",
@@ -192,81 +144,9 @@
     ]
   },
   {
-    "id": "2ebb57693f5b",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "लगान का सिद्धांत किसने दिया था?",
-    "options": [
-      "जेबी / JB",
-      "कीन्स / Kynes",
-      "ग्रेशम / Gresham",
-      "रिकार्डो / Ricardo"
-    ]
-  },
-  {
-    "id": "e3724f1a6f13",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "किस बैंक को केन्द्रीय बैंक की मां कहा जाता है?",
-    "options": [
-      "इम्पीरियल बैंक ऑफ इंडिया / Imperial Bank of India",
-      "बैंक ऑफ इंग्लैंड / Bank of England",
-      "रिजर्व बैंक ऑफ इंडिया / Reserve Bank of India",
-      "बैंक ऑफ बंगाल / Bank of Bengal"
-    ]
-  },
-  {
-    "id": "2fcdf025e20b",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "निम्न में से भक्तिकाल का कवि है?",
-    "options": [
-      "सुधाकर द्विवेदी / Sudhakar Dwivedi",
-      "निमाजी / Nimaji",
-      "कबीर / Kabir",
-      "केशवदास / Keshavdas"
-    ]
-  },
-  {
-    "id": "514eec865862",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "दोहरे गुम्बद का प्रयोग वाला पहला मकबरा है?",
-    "options": [
-      "इल्तुतमिश का मकबरा / Ilutmish's Tomb",
-      "हुमायूं का मकबरा / Humayun's Tomb",
-      "कुतुबुद्दीन ऐबक का मकबरा / Qutbuddin Aibak's Tomb",
-      "सिकंदर लोदी का मकबरा / Sikandar Lodi's Tomb"
-    ]
-  },
-  {
-    "id": "1f0e56a70da0",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "एनी बेसेंट की रचना है?",
-    "options": [
-      "अल हिलाल / Al Hilal",
-      "बॉम्बे क्रॉनिकल / Bombay Chronicle",
-      "कामरेड / Comrade",
-      "न्यू इंडिया / New India"
-    ]
-  },
-  {
-    "id": "9e598a4609ef",
-    "why": "arth: Option 3 contains untranslated Hindi word hagmachali.",
-    "tries": 2,
-    "q": "किस जीव में तीन हृदय होते हैं?",
-    "options": [
-      "स्क्विड / Squid",
-      "ऑक्टोपस / Octopus",
-      "हगमछली / Fish",
-      "केंचुआ / Earthworm"
-    ]
-  },
-  {
     "id": "368675945483",
-    "why": "options me English shabd",
-    "tries": 2,
+    "why": "numbers badle",
+    "tries": 3,
     "q": "पानीपत का प्रथम युद्ध कब हुआ था?",
     "options": [
       "23 June 1527",
@@ -276,45 +156,9 @@
     ]
   },
   {
-    "id": "a9f503f52671",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "हल्दीघाटी का युद्ध कब हुआ था?",
-    "options": [
-      "15 September 1582",
-      "14 August 1565",
-      "18 June 1576",
-      "25 May 1586"
-    ]
-  },
-  {
-    "id": "72d2c89f9d3f",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "प्लासी का युद्ध कब हुआ था?",
-    "options": [
-      "25 December 1763",
-      "21 April 1776",
-      "23 June 1757",
-      "21 November 1725"
-    ]
-  },
-  {
-    "id": "be49ff1036b2",
+    "id": "2d391ce9fb1f",
     "why": "numbers badle",
     "tries": 2,
-    "q": "लैंथेनाइड तत्व पाए जाते हैं?",
-    "options": [
-      "58-71",
-      "90-103",
-      "शून्य वर्ग में / in zero group",
-      "तीसरी आवर्त में / in 3rd period"
-    ]
-  },
-  {
-    "id": "2d391ce9fb1f",
-    "why": "arth: Option 2 'दांव और स्यूत' mistranslated as 'शंभर आणि स्युत'.",
-    "tries": 1,
     "q": "भारतीय संविधान की सातवीं अनुसूची की राज्य सूची में निम्नलिखित में से किसका उल्लेख है?",
     "options": [
       "रेलवे",
@@ -324,153 +168,9 @@
     ]
   },
   {
-    "id": "a9b07b12cd5c",
-    "why": "arth: Added question mark changing a fill-in statement into a question",
-    "tries": 1,
-    "q": "भारतीय संविधान के अनुच्छेद 21 में जीवन का अधिकार के अलावा ....... भी सम्मिलित है?",
-    "options": [
-      "स्वास्थ्य का अधिकार",
-      "भोजन का अधिकार",
-      "पानी का अधिकार",
-      "सभी विकल्प सही हैं"
-    ]
-  },
-  {
-    "id": "05882a951941",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "शेर मोर नृत्य किस राज्य में होता है?",
-    "options": [
-      "(अ) असम / Assam",
-      "(ब) गोवा / Goa",
-      "(स) अरुणाचल प्रदेश / Arunachal Pradesh",
-      "(द) आंध्र प्रदेश / Andhra Pradesh"
-    ]
-  },
-  {
-    "id": "0f9809c123bd",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "नीली क्रान्ति सर्वाधिक किस राज्य में सफल रही?",
-    "options": [
-      "पश्चिम बंगाल / West Bengal",
-      "गुजरात / Gujarat",
-      "पंजाब / Punjab",
-      "आंध्र प्रदेश / Andhra Pradesh"
-    ]
-  },
-  {
-    "id": "b2f7ad23cf18",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "सतह से सतह में मार करने वाली मिसाइल नहीं है?",
-    "options": [
-      "पृथ्वी / Prithvi",
-      "अग्नि / Agni",
-      "त्रिशूल / Trishul",
-      "शौर्य / Shaurya"
-    ]
-  },
-  {
-    "id": "3b1adc5475c2",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "निम्न में से कौन तेलशोधन स्थान तमिलनाडु में है?",
-    "options": [
-      "कोयली / Koyli",
-      "नागपट्टिनम / Nagpattinam",
-      "तातीपाका / Tatipaka",
-      "नुमालीगढ़ / Numaligarh"
-    ]
-  },
-  {
-    "id": "10b8f3b7beec",
-    "why": "arth: First option in Marathi does not match the source option.",
-    "tries": 1,
-    "q": "विद्युत धारा की दिशा बदलने वाला यंत्र कौन है?",
-    "options": [
-      "साइटोट्रॉन / Cyclotron",
-      "साइक्लोट्रॉन / Synchrotron",
-      "कम्यूटर / Commutator",
-      "कैलोरीमीटर / Calorimeter"
-    ]
-  },
-  {
-    "id": "d817101ca094",
-    "why": "arth: First option fourth five-year plan mismatch (Sixth vs Fourth).",
-    "tries": 1,
-    "q": "किस पंचवर्षीय योजना में 14 बैंकों का राष्ट्रीयकरण किया गया था?",
-    "options": [
-      "छठी / Sixth",
-      "चौथी / Fourth",
-      "पांचवीं / Fifth",
-      "तीसरी / Third"
-    ]
-  },
-  {
-    "id": "10b6b65a8c96",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "किसी राज्य में राज्यपाल की नियुक्ति संविधान के अनुच्छेद / The appointment of the Governor of a state is made under Article",
-    "options": [
-      "153 के तहत होती है। / under Article 153.",
-      "154 के तहत होती है। / under Article 154.",
-      "155 के तहत होती है। / under Article 155.",
-      "156 के तहत होती है। / under Article 156."
-    ]
-  },
-  {
-    "id": "2de53eedc6ca",
-    "why": "arth: Options do not match source options directly in meaning form",
-    "tries": 1,
-    "q": "कपूर प्राप्त किया जाता है?",
-    "options": [
-      "पुष्प कलिका / Flower bud",
-      "काष्ठ / Wood",
-      "जड़ / Root",
-      "पुष्प / Flower"
-    ]
-  },
-  {
-    "id": "868834a970d2",
-    "why": "akshar/script galat",
-    "tries": 1,
-    "q": "किन किन परिस्थितियों में राष्ट्रपति संसद का संयुक्त अधिवेशन आहुत कर सकते हैं?",
-    "options": [
-      "एक सदन द्वारा पारित विधेयक को दूसरे सदन द्वारा रद्द कर देना",
-      "एक सदन द्वारा विधेयक में प्रस्तावित संशोधन दूसरे सदन द्वारा स्वीकार न किया जाना",
-      "एक सदन द्वारा विधेयक की प्राप्ति के 6 माह तक कोई कार्यवाही न करना",
-      "उपर्युक्त सभी परिस्थितियों में"
-    ]
-  },
-  {
-    "id": "2c67d76cb97d",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "द सर्वेंट्स ऑफ़ इंडिया सोसाइटी किसने स्थापित की?\nWho founded the Servants of India Society?",
-    "options": [
-      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
-      "महात्मा गांधी / Mahatma Gandhi",
-      "सुभाष चंद्र बोस / Subhash Chandra Bose",
-      "बाल गंगाधर तिलक / Bal Gangadhar Tilak"
-    ]
-  },
-  {
-    "id": "2a8c812bcc13",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "सर्वाधिक लोकसभा सीट किस राज्य में हैं?\nWhich state has the highest number of Lok Sabha seats?",
-    "options": [
-      "बिहार / Bihar",
-      "तमिलनाडु / Tamilnadu",
-      "महाराष्ट्र / Maharashtra",
-      "उत्तर प्रदेश / Uttar Pradesh"
-    ]
-  },
-  {
     "id": "030a26cee043",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "arth: Make in India started in 2014, wrong option translation.",
+    "tries": 2,
     "q": "निम्न में से कौन सी योजना 2016 में शुरू हुई थी?\nWhich of the following schemes was launched in 2016?",
     "options": [
       "मेक इन इंडिया / Make in India",
@@ -480,153 +180,9 @@
     ]
   },
   {
-    "id": "459f6678f2c4",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "सबरीमाला मंदिर कहाँ स्थित है?\nWhere is the Sabarimala Temple located?",
-    "options": [
-      "केरल / Kerala",
-      "तमिलनाडु / Tamilnadu",
-      "कर्नाटक / Karnataka",
-      "पश्चिम बंगाल / West Bengal"
-    ]
-  },
-  {
-    "id": "3a066a6ff08c",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "पल्लव वंश का संस्थापक कौन है?\nWho is the founder of the Pallava dynasty?",
-    "options": [
-      "राजेंद्र तृतीय / Rajendra III",
-      "विजयालाल / Vijayalal",
-      "सिंहवर्मन / Singh Varman",
-      "वज्रहस्त पंचम / Vajrahast Pancham"
-    ]
-  },
-  {
-    "id": "ad1bf1dba034",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "बीस सूत्रीय कार्यक्रम किस पंचवर्षीय योजना की देन है?",
-    "options": [
-      "पांचवीं / Fifth",
-      "द्वितीय / Second",
-      "छठी / Sixth",
-      "दसवीं / Tenth"
-    ]
-  },
-  {
-    "id": "2a0d02490260",
-    "why": "akshar/script galat",
-    "tries": 1,
-    "q": "जननांकीय संक्रमण सिद्धांत किसने प्रतिपादित किया था?",
-    "options": [
-      "लिंडेमान / Lindeman",
-      "ग्रेषम / Gresham",
-      "माल्थस / Malthas",
-      "डब्ल्यू एम थामसन / WM Thomson"
-    ]
-  },
-  {
-    "id": "e72964fde72f",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "संस्कृति केंद्र संग्रहालय कहाँ स्थित है?",
-    "options": [
-      "कर्नाटक / Karnataka",
-      "केरल / Kerala",
-      "गुजरात / Gujarat",
-      "नई दिल्ली / New Delhi"
-    ]
-  },
-  {
-    "id": "8dfb1031c738",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "निम्न में से कौन शहर गंगा के किनारे स्थित नहीं है?",
-    "options": [
-      "कन्नौज / Kannauj",
-      "मिर्जापुर / Mirjapur",
-      "बद्रीनाथ / Badrinath",
-      "फर्रुखाबाद / Farrukhabad"
-    ]
-  },
-  {
-    "id": "41ce7cd98158",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "सिन्धु घाटी सभ्यता का पतननगर (बंदरगाह) कौन सा है?",
-    "options": [
-      "कालीबंगां / Kalibangan",
-      "लोथल / Lothal",
-      "रोपण / Ropar",
-      "मोहनजोदड़ो / mohenjodaro"
-    ]
-  },
-  {
-    "id": "98c9b8acc588",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "द इनसाइडेर किसकी रचना है?",
-    "options": [
-      "पीवी नरसिंहराव / PV Narsingh Rao",
-      "बिमल जालान / Bimal Jalan",
-      "सोनिया गांधी / Sonia Gandhi",
-      "नरेन्द्र मोदी / Narendra Modi"
-    ]
-  },
-  {
-    "id": "b88d53b4e69b",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "NAVIC प्रणाली किस देश की नौवहन प्रणाली से संबंधित है?",
-    "options": [
-      "रूस / Russia",
-      "चीन / China",
-      "भारत / India",
-      "अमेरिका / America"
-    ]
-  },
-  {
-    "id": "d35bd377da6b",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "किस आर्टिकल के तहत राष्ट्रपति को क्षमादान की शक्ति प्राप्त होती है?",
-    "options": [
-      "अनुच्छेद 70 / Article 70",
-      "अनुच्छेद 72 / Article 72",
-      "अनुच्छेद 74 / Article 74",
-      "अनुच्छेद 76 / Article 76"
-    ]
-  },
-  {
-    "id": "239dae0ec318",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "चित्रकूट जलप्रपात किस नदी पर स्थित है?",
-    "options": [
-      "हंसदेव नदी / Hasdev River",
-      "इन्द्रावती नदी / Indravati River",
-      "नर्मदा नदी / Narmada River",
-      "मछकुंड नदी / Machkud River"
-    ]
-  },
-  {
-    "id": "52cec7a5292d",
-    "why": "arth: Typo in Marathi word karshripalika instead of karyapalika.",
-    "tries": 1,
-    "q": "कार्रपालिका का न्यायपालिका से पृथक्करण किस अनुच्छेद में है?",
-    "options": [
-      "44",
-      "50",
-      "48",
-      "39"
-    ]
-  },
-  {
     "id": "6e2856e171f5",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "सूची I को सूची II से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए - सूची I (स्थान) A. बेंगलूरु / Bengaluru B. कोरबा / Korba C. जमशेदपुर / Jamshedpur D. मलाजखंड / Malajkhand सूची II (उद्योग) 1. लोहा इस्पात / Iron and Steel 2. तांबा / Copper 3. वायुयान / Aircraft 4. एल्यूमीनियम / Aluminium",
     "options": [
       "1 4 2 3",
@@ -637,8 +193,8 @@
   },
   {
     "id": "b1846df4d722",
-    "why": "sawal me English shabd",
-    "tries": 1,
+    "why": "options me English shabd",
+    "tries": 2,
     "q": "निर्विरोध चुने वाले भारत के पहले राष्ट्रपति कौन थे?\nWho was the first President of India to be elected unopposed?",
     "options": [
       "डॉ. जाकिर हुसैन / Dr. Jakir Hussain",
@@ -649,8 +205,8 @@
   },
   {
     "id": "2d49f85ccf41",
-    "why": "arth: पदार्थसाठा used instead of standard translation पदार्थ की मात्रा",
-    "tries": 1,
+    "why": "options me English shabd",
+    "tries": 2,
     "q": "पदार्थ की मात्रा का मात्रक क्या है?",
     "options": [
       "स्टेरेडियन / Steredian",
@@ -661,8 +217,8 @@
   },
   {
     "id": "3f8a39b5d902",
-    "why": "translation nahi mili",
-    "tries": 1,
+    "why": "sawal me English shabd",
+    "tries": 2,
     "q": "सही मिलान कीजिए -\nA. हीरा / Diamond\nB. संगमरमर / Marble\nC. बालू / Sand\nAluminium\nD. माणिक्य / Ruby",
     "options": [
       "1. कैल्शियम / Calcium\n2. सिलिकॉन / Silicon\n    अल्युमिनियम\n4. कार्बन / Carbon",
@@ -674,7 +230,7 @@
   {
     "id": "4ae7497496d7",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "विटामिन G किस विटामिन का अन्य नाम है?",
     "options": [
       "राइबोफ्लेविन / Riboflavin",
@@ -686,7 +242,7 @@
   {
     "id": "e36c511baec3",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "राष्ट्रीय टीकाकरण दिवस कब मनाया जाता है?",
     "options": [
       "16 जनवरी / 16 January",
@@ -696,75 +252,231 @@
     ]
   },
   {
-    "id": "78a5a20e83ca",
+    "id": "58e82bc30002",
+    "why": "arth: Spelling mistake in option 2: अघान instead of अफगान",
+    "tries": 1,
+    "q": "दिल्ली के खिलजी सुल्तान थे ?",
+    "options": [
+      "मंगोल Mongol",
+      "अफगान Afghan",
+      "तुर्क Turk",
+      "एक जाट कबीला a Jat tribe"
+    ]
+  },
+  {
+    "id": "23fd12e3ee8a",
+    "why": "arth: शिक्षेच्या हक्काशी should be शिक्षणाच्या हक्काशी",
+    "tries": 1,
+    "q": "Which article of the Constitution of India deals with the right to education?\nभारत के संविधान का कौन सा अनुच्छेद शिक्षा के अधिकार से संबंधित है?",
+    "options": [
+      "Article 43B",
+      "Article 29",
+      "Article 19",
+      "Article 21A"
+    ]
+  },
+  {
+    "id": "50a46e0d92a2",
     "why": "options me English shabd",
     "tries": 1,
-    "q": "टारपीडो के नाम से कौन खिलाड़ी प्रसिद्ध है?",
+    "q": "लॉजिस्टिक्स परफॉर्मेंस इंडेक्स (LPI) किस अंतरराष्ट्रीय संगठन द्वारा प्रकाशित किया जाता है?",
     "options": [
-      "राज्यवर्धन सिंह राठौड़ / Rajyavardhan Singh Rathore",
-      "इयान थोर्पे / Ian Thorpe",
-      "क्रिस्टियानो रोनाल्डो / Cristiano Ronaldo",
-      "विश्वनाथन आनंद / Vishwanathan Anand"
+      "World Bank",
+      "IMF",
+      "WTO",
+      "UNCTAD"
     ]
   },
   {
-    "id": "66696bb6f898",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "कौन सा ज्योतिर्लिंग गुजरात में स्थित है?",
-    "options": [
-      "त्रयंबकेश्वर ज्योतिर्लिंग / Trimbakeshwar Jyotirlinga",
-      "भीमाशंकर ज्योतिर्लिंग / Bhimashankar Jyotirlinga",
-      "घृष्णेश्वर ज्योतिर्लिंग / Grishneshwar Jyotirlinga",
-      "नागेश्वर ज्योतिर्लिंग / Nageshwar Jyotirlinga"
-    ]
-  },
-  {
-    "id": "2d2a8d327452",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "लाल रंग का वस्तु सफेद प्रकाश में किस रंग का दिखेगा?",
-    "options": [
-      "लाल / Red",
-      "काला / Black",
-      "सफेद / White",
-      "इनमें से कोई नहीं / NOT"
-    ]
-  },
-  {
-    "id": "7aa41bda4ebe",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "चौरी-चौरा कांड किससे सम्बन्धित है?",
-    "options": [
-      "असहयोग आन्दोलन / Non-cooperation movement",
-      "सविनय अवज्ञा / Civil disobedience",
-      "स्वदेशी / Swadeshi",
-      "जलियांवाला बाग / Jallianwala Bagh"
-    ]
-  },
-  {
-    "id": "fce3f3d02ac4",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "निम्न में से कौन सी अयस्क खान कर्नाटक में स्थित है? / Which of the following ore mines is located in Karnataka?",
-    "options": [
-      "गुरुमहिंसानी / Gurumhisani",
-      "बैलाडिला / Baladila",
-      "कुद्रेमुख / Kudremukh",
-      "सलेम / Salem"
-    ]
-  },
-  {
-    "id": "0c6bc387c1fc",
+    "id": "67d95e5f24e4",
     "why": "sawal Devanagari me nahi",
     "tries": 1,
-    "q": "कौन सुमेलित नहीं है - Who is not matched-",
+    "q": "रिक्त स्थान भरें: Doctrine of Severability allows the ___ part of a law to be retained.",
     "options": [
-      "हड़प्पा Harappa : दयाराम साहनी Dairam Sawhney",
-      "लोथल Lothal : एस. आर. राव S. R. Rao",
-      "सुरकोटडा surkotada : जे. वी. जोशी J. V. Joshi",
-      "धोलावीरा dholavira : वी. के. थापर V K Thapar"
+      "Repealed",
+      "Inconsistent",
+      "Valid",
+      "Unconstitutional"
+    ]
+  },
+  {
+    "id": "53fd8bb07fb4",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "भारतीय संविधान में 42वें संशोधन के बाद शिक्षा को अब किस सूची में रखा गया है?",
+    "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "None of these"
+    ]
+  },
+  {
+    "id": "749b81ec5f46",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से किस राजवंश ने दिल्ली में \"देहलीवाल\" सिक्के ढाले?",
+    "options": [
+      "The Gahadavalas",
+      "The Tomaras",
+      "The Khaljis",
+      "The Lodis"
+    ]
+  },
+  {
+    "id": "0ed752cbba66",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "छठी-चौथी शताब्दी ईसा पूर्व के बीच कौन सा महाजनपद सबसे प्रमुख राजनीतिक शक्ति के रूप में उभरा?",
+    "options": [
+      "Gandhāra",
+      "Avanti",
+      "Magadha",
+      "Kuru"
+    ]
+  },
+  {
+    "id": "858fef64937f",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "तख्त-ए-बही (Takht-i-Bahi) शिलालेख किस क्षेत्र से संबंधित है?",
+    "options": [
+      "Gujarat / गुजरात",
+      "Kannauj / कन्नौज",
+      "Agra / आगरा",
+      "Gandhara / गांधार"
+    ]
+  },
+  {
+    "id": "ed31b3256358",
+    "why": "translation nahi mili",
+    "tries": 1,
+    "q": "ईस्ट इंडिया कंपनी के 1773 के रेग्युलेटिंग एक्ट के अनुसार, मद्रास और बॉम्बे के गवर्नर नियमित रूप से किसे रिपोर्ट करते थे?",
+    "options": [
+      "ब्रिटिश क्राउन (The British Crown)",
+      "कोर्ट ऑफ़ डायरेक्टर्स (Court of Directors)",
+      "बंगाल के गवर्नर जनरल (The Governor General of Bengal)",
+      "ब्रिटिश संसद (The British Parliament)"
+    ]
+  },
+  {
+    "id": "6d6f52aa2b3a",
+    "why": "arth: Option 2 wrongly translated 'law' into 'kapas' (cotton).",
+    "tries": 1,
+    "q": "Which of these is NOT included as a Fundamental Right in the Indian Constitution?",
+    "options": [
+      "Right to freedom to speech",
+      "Right to equality before Law",
+      "Right to constitutional remedies",
+      "Right to equal wages for equal work"
+    ]
+  },
+  {
+    "id": "a2ecd22ba883",
+    "why": "arth: Option 1 wrongly translated 'law' into 'kapas' (cotton).",
+    "tries": 1,
+    "q": "Civil equality implies-",
+    "options": [
+      "Equality before law",
+      "Equality of opportunity",
+      "Equal distribution of wealth",
+      "Equal right to participate in the affairs of the State"
+    ]
+  },
+  {
+    "id": "cdc4e570fc22",
+    "why": "arth: Option 1 has untranslated English word 'music'.",
+    "tries": 1,
+    "q": "Political right does NOT include which of the following?",
+    "options": [
+      "Right to vote",
+      "Right to life",
+      "Right to contest in election",
+      "Right to lodge complaint"
+    ]
+  },
+  {
+    "id": "114c80fa9f9f",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "A writ issued by the judiciary enquiring upon the executive to do what it should have done within its stipulated powers is called:",
+    "options": [
+      "Habeas Corpus",
+      "Mandamus",
+      "Prohibition",
+      "Quo Warranto"
+    ]
+  },
+  {
+    "id": "a549b7496afe",
+    "why": "arth: Chalukya dynasty translated as Chanakya gharane instead of Chalukya.",
+    "tries": 1,
+    "q": "Who was the founder of the Chalukya dynasty?\nचालुक्य वंश का संस्थापक कौन था?",
+    "options": [
+      "Narasimhavarman / नरसिंहवर्मन",
+      "Mangalesa / मंगलेसा",
+      "Kirtivarman / कीर्तिवर्मन",
+      "Pulakesin I / पुलकेशिन"
+    ]
+  },
+  {
+    "id": "64d243f8b464",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "Which one of the following Indus Civilization site gives evidence of a dockyard?\nनिम्नलिखित में से कौन सा सिंधु सभ्यता स्थल गोदी का साक्ष्य देता है?",
+    "options": [
+      "Harappa / हड़प्पा",
+      "Lothal / लोथल",
+      "Mohenjodaro / मोहनजोदड़ो",
+      "Rakhigarhi / राखीगढ़ी"
+    ]
+  },
+  {
+    "id": "76b8438f9034",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "Rock cut architecture in Harappan culture context has been found at-\nहड़प्पा संस्कृति के संदर्भ में रॉक कट वास्तुकला कहाँ पाई गई है-",
+    "options": [
+      "Kalibangan / कालीबंगन",
+      "Dholavira / धोलावीरा",
+      "Kotdiji / कोटदीजी",
+      "Amri / अमरी"
+    ]
+  },
+  {
+    "id": "1cebcfa8a964",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Cities which had elaborates store houses or Granaries:\nवे शहर जिनके पास विस्तृत भंडारगृह या अन्न भंडार थे:",
+    "options": [
+      "Harappa, Kalibangan / हड़प्पा, कालीबंगन",
+      "Mohenjo-Daro, Harappa / मोहेंजो-दारो, हड़प्पा",
+      "Surkotada, Harappa / सुरकोटडा, हड़प्पा",
+      "Harappa and Kalibangan / हड़प्पा और कालीबंगन"
+    ]
+  },
+  {
+    "id": "1ef6a54dd47b",
+    "why": "arth: Option 3 'लघुकूट' is a typo or wrong translation for acute angle.",
+    "tries": 1,
+    "q": "In the Grid system the intersection of road at which angle?\nग्रिड प्रणाली में सड़क का चौराहा किस कोण पर बनता है",
+    "options": [
+      "Straight",
+      "Obtuse",
+      "Acute",
+      "Right"
+    ]
+  },
+  {
+    "id": "d551f4d4a0b2",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "घाघरा का युद्ध कब हुआ था?",
+    "options": [
+      "6 May 1549",
+      "18 May 1519",
+      "6 May 1529",
+      "17 May 1539"
     ]
   }
 ]
