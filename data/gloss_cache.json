@@ -1,0 +1,3436 @@
+{
+  "9c4f4d52d373": {
+    "sig": "cee6b9d25f",
+    "pairs": []
+  },
+  "7a47618b87fb": {
+    "sig": "662f73c719",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "घटनादुरुस्ती",
+        "simple": "बदला"
+      }
+    ]
+  },
+  "d2c24115a77b": {
+    "sig": "82a0572ba5",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "श्रेय",
+        "simple": "मान"
+      }
+    ]
+  },
+  "3ad7fc87874d": {
+    "sig": "2c87977615",
+    "pairs": []
+  },
+  "bb89f65bbf9b": {
+    "sig": "2c0d963123",
+    "pairs": []
+  },
+  "04b56c546951": {
+    "sig": "92e9641ad5",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "अंतर्गत",
+        "simple": "नुसार"
+      }
+    ]
+  },
+  "efdf98138e92": {
+    "sig": "70dcd6c49e",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रक्रियेला",
+        "simple": "पद्धतीला"
+      }
+    ]
+  },
+  "511327198189": {
+    "sig": "d47b47e8bf",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "कार्यकाळ",
+        "simple": "मुदत"
+      }
+    ]
+  },
+  "abc681fce8c6": {
+    "sig": "79dee944c9",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रदान",
+        "simple": "दिला"
+      }
+    ]
+  },
+  "cebc1c2a41f6": {
+    "sig": "c0dfdd6cda",
+    "pairs": []
+  },
+  "3a8d7d2a5b10": {
+    "sig": "006e1d5564",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "समाधी स्थळ",
+        "simple": "स्मारक"
+      },
+      {
+        "where": "e",
+        "hard": "समाधी स्थळाला",
+        "simple": "स्मारकाला"
+      }
+    ]
+  },
+  "4feeb4077d39": {
+    "sig": "8935b1c2ac",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "वादनाशी",
+        "simple": "वाजवण्याशी"
+      }
+    ]
+  },
+  "c1bdb6a6eb0f": {
+    "sig": "fa11d501fa",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "व्यक्तींपैकी",
+        "simple": "लोकांमधून"
+      }
+    ]
+  },
+  "0aa9775550c8": {
+    "sig": "e08ca22fb2",
+    "pairs": []
+  },
+  "68b032c7128f": {
+    "sig": "05adb0ffc6",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "करण्यात आली",
+        "simple": "झाली"
+      }
+    ]
+  },
+  "a53a21b24a95": {
+    "sig": "d569e0ac21",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंधित",
+        "simple": "जुळलेला"
+      }
+    ]
+  },
+  "25a759fbc9d9": {
+    "sig": "0214d4e952",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "म्हटले जाते",
+        "simple": "बोले जातात"
+      }
+    ]
+  },
+  "a7485606e10a": {
+    "sig": "39a5b544a0",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विभागलेले",
+        "simple": "वाटलेले"
+      },
+      {
+        "where": "e",
+        "hard": "विभागलेले",
+        "simple": "वाटलेले"
+      }
+    ]
+  },
+  "339b2762ce0d": {
+    "sig": "19b86a4744",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्राचीन",
+        "simple": "जुने"
+      },
+      {
+        "where": "e",
+        "hard": "प्राचीन",
+        "simple": "जुने"
+      }
+    ]
+  },
+  "39e518715cd2": {
+    "sig": "478798a49e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पराभव",
+        "simple": "हरवणे"
+      },
+      {
+        "where": "e",
+        "hard": "पराभव",
+        "simple": "हरवल्याची"
+      }
+    ]
+  },
+  "57e168875d65": {
+    "sig": "8338d81679",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सीमा",
+        "simple": "हद्द"
+      }
+    ]
+  },
+  "e5de04fa9d35": {
+    "sig": "6f1a2691e7",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "काठावर",
+        "simple": "तीरावर"
+      }
+    ]
+  },
+  "a30a58c12fe1": {
+    "sig": "d021591b4c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रतिपादित",
+        "simple": "मांडला"
+      }
+    ]
+  },
+  "b64bb80d8120": {
+    "sig": "635efc0371",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंधित",
+        "simple": "निगडित"
+      }
+    ]
+  },
+  "85ee65b91177": {
+    "sig": "d5cd0adff5",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "म्हटले गेले आहे",
+        "simple": "सांगितले आहे"
+      }
+    ]
+  },
+  "eb4030c5ed92": {
+    "sig": "aa3923d560",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "शासनकाळात",
+        "simple": "राजवटीत"
+      }
+    ]
+  },
+  "a018ed8fe707": {
+    "sig": "44af38a589",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "चित्रण",
+        "simple": "दर्शन"
+      },
+      {
+        "where": "e",
+        "hard": "दर्शवला",
+        "simple": "दाखवला"
+      }
+    ]
+  },
+  "213e4fd06ba5": {
+    "sig": "35043b81f4",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संकलन",
+        "simple": "संग्रह"
+      }
+    ]
+  },
+  "b65e4f4a7ea7": {
+    "sig": "ae436bc597",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "निर्मिती"
+      }
+    ]
+  },
+  "b0f8835d7667": {
+    "sig": "41332dba13",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सिद्धांत",
+        "simple": "विचार"
+      },
+      {
+        "where": "e",
+        "hard": "प्रमुख",
+        "simple": "मुख्य"
+      }
+    ]
+  },
+  "0460186c05ff": {
+    "sig": "ee05a0b5de",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संयुक्त",
+        "simple": "भागीदारीचा"
+      },
+      {
+        "where": "e",
+        "hard": "संयुक्त",
+        "simple": "भागीदारीचा"
+      }
+    ]
+  },
+  "c5b394a1a05c": {
+    "sig": "754467ddcb",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सुरुवात",
+        "simple": "प्रारंभ"
+      }
+    ]
+  },
+  "1a26217534a5": {
+    "sig": "bd7e642165",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "आला आहे",
+        "simple": "केला आहे"
+      }
+    ]
+  },
+  "b0da3e399701": {
+    "sig": "c84224dcb1",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "दरवर्षी",
+        "simple": "प्रत्येक वर्षी"
+      }
+    ]
+  },
+  "f575f9b21c7e": {
+    "sig": "6ea079d145",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "इच्छिणाऱ्या",
+        "simple": "पाहिजे असलेल्या"
+      }
+    ]
+  },
+  "95ba9ea395c1": {
+    "sig": "140042c364",
+    "pairs": []
+  },
+  "2dc3c4a66f90": {
+    "sig": "75ab207c0e",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "दरवर्षी",
+        "simple": "प्रत्येक वर्षी"
+      }
+    ]
+  },
+  "71fef36bcddb": {
+    "sig": "3bb77fcec0",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "उपयुक्त",
+        "simple": "फायद्याची"
+      }
+    ]
+  },
+  "3e7bfdef1c7e": {
+    "sig": "f4bd4f049a",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "365711021e5f": {
+    "sig": "4b0ffd37e1",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सुरुवात",
+        "simple": "प्रारंभ"
+      }
+    ]
+  },
+  "80a83d4b07eb": {
+    "sig": "74f31cfca0",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संतुलन",
+        "simple": "तोल"
+      },
+      {
+        "where": "e",
+        "hard": "संतुलन",
+        "simple": "तोल"
+      }
+    ]
+  },
+  "10323ea2b47f": {
+    "sig": "d0e0afa0b1",
+    "pairs": []
+  },
+  "1fb9ee93774b": {
+    "sig": "54214f4056",
+    "pairs": []
+  },
+  "0eee23195780": {
+    "sig": "873195a076",
+    "pairs": []
+  },
+  "5a839579ad50": {
+    "sig": "a278c77d45",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उत्पादक",
+        "simple": "करणारा"
+      }
+    ]
+  },
+  "051f9c67f2ae": {
+    "sig": "3fd26ae8e0",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "निर्मिती",
+        "simple": "बनवणे"
+      },
+      {
+        "where": "e",
+        "hard": "निर्मिती",
+        "simple": "बनवणे"
+      }
+    ]
+  },
+  "0450aad4264b": {
+    "sig": "e931512abd",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रक्षेपित",
+        "simple": "सोडलेला"
+      },
+      {
+        "where": "e",
+        "hard": "प्रक्षेपित",
+        "simple": "सोडलेला"
+      }
+    ]
+  },
+  "1fc62adcf53b": {
+    "sig": "015366a270",
+    "pairs": []
+  },
+  "5cd8d50a3a74": {
+    "sig": "fe2f442a07",
+    "pairs": []
+  },
+  "6c73a3199d80": {
+    "sig": "fe9d0bad41",
+    "pairs": []
+  },
+  "e02bbc1a1436": {
+    "sig": "b24470ce30",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "df90ed72bb28": {
+    "sig": "1f9fef519a",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "4d891fcd8d0f": {
+    "sig": "51fb328932",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "जनक",
+        "simple": "संस्थापक"
+      }
+    ]
+  },
+  "eb0f99ec847b": {
+    "sig": "8afbf2a664",
+    "pairs": []
+  },
+  "28eb6a58102f": {
+    "sig": "1e82b619ff",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "मानली",
+        "simple": "समजली"
+      }
+    ]
+  },
+  "0833d0d65efb": {
+    "sig": "1cbcc45e81",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संचालन",
+        "simple": "कारभार"
+      }
+    ]
+  },
+  "828944156f8b": {
+    "sig": "4cffce4db0",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अर्थसंकल्प",
+        "simple": "बजेट"
+      }
+    ]
+  },
+  "3581813490c3": {
+    "sig": "78a3a0896b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पुनर्रचना",
+        "simple": "पुनर्बांधणी"
+      }
+    ]
+  },
+  "4a202f7695cd": {
+    "sig": "3f628cfc41",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "a4e8457bda10": {
+    "sig": "ea5faf8924",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "भाषा",
+        "simple": "बोली"
+      }
+    ]
+  },
+  "50900abb37f2": {
+    "sig": "d6a41a5680",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंध",
+        "simple": "घेणे-देणे"
+      }
+    ]
+  },
+  "c9ed15bb7dca": {
+    "sig": "f888fa1f21",
+    "pairs": []
+  },
+  "5ec87f322164": {
+    "sig": "ae3aafc352",
+    "pairs": []
+  },
+  "2a321815cf75": {
+    "sig": "210cd22c67",
+    "pairs": []
+  },
+  "dce20f57b1db": {
+    "sig": "29f9fc5238",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सर्वोच्च",
+        "simple": "सर्वात मोठे"
+      }
+    ]
+  },
+  "c7fc28f22616": {
+    "sig": "7a52fccbc5",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पारंपारिक",
+        "simple": "जुनी रीत"
+      }
+    ]
+  },
+  "85daf4ecdeee": {
+    "sig": "32e1e33b91",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "विक्रम",
+        "simple": "रेकॉर्ड"
+      }
+    ]
+  },
+  "8019ad30d3e0": {
+    "sig": "661d218563",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उपकरणाचा",
+        "simple": "साधनाचा"
+      }
+    ]
+  },
+  "47ff60e1715f": {
+    "sig": "c24b4cff78",
+    "pairs": []
+  },
+  "570fe4c5a075": {
+    "sig": "28df64ecec",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "मुख्य",
+        "simple": "महत्त्वाची"
+      }
+    ]
+  },
+  "fd2d7ad309be": {
+    "sig": "46400d061a",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्राप्त",
+        "simple": "मिळतो"
+      }
+    ]
+  },
+  "940304b60f86": {
+    "sig": "0d83517c96",
+    "pairs": []
+  },
+  "cf263776fc65": {
+    "sig": "c8ad944db5",
+    "pairs": []
+  },
+  "379de4ffa515": {
+    "sig": "66e06fa8b0",
+    "pairs": []
+  },
+  "f9b545643f72": {
+    "sig": "6a9d159a9e",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "मानले जातात",
+        "simple": "समजतात"
+      }
+    ]
+  },
+  "86daa1395cdc": {
+    "sig": "11e563383f",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उद्दिष्टे",
+        "simple": "हेतू"
+      },
+      {
+        "where": "e",
+        "hard": "उद्दिष्ट",
+        "simple": "हेतू"
+      }
+    ]
+  },
+  "5b3b75f8f984": {
+    "sig": "f55a2a4903",
+    "pairs": []
+  },
+  "99c7c0b58d60": {
+    "sig": "6f5c661b23",
+    "pairs": []
+  },
+  "55b06581c4f7": {
+    "sig": "6e6f56fec1",
+    "pairs": []
+  },
+  "8cc12ffee883": {
+    "sig": "ca07c4078f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "वाहतात",
+        "simple": "प्रवाहित होतात"
+      }
+    ]
+  },
+  "176c55f95681": {
+    "sig": "76e30d08fa",
+    "pairs": []
+  },
+  "2306aa11b3be": {
+    "sig": "ee3faae949",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "आयोजित",
+        "simple": "ठरवले"
+      }
+    ]
+  },
+  "6f3f7f4c1562": {
+    "sig": "2a5813c774",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "भूषवणाऱ्या",
+        "simple": "काम करणाऱ्या"
+      }
+    ]
+  },
+  "85c069a4ce12": {
+    "sig": "ff398f095a",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संबंधित",
+        "simple": "संबंध असलेले"
+      }
+    ]
+  },
+  "394bafdfb479": {
+    "sig": "20fb206cad",
+    "pairs": []
+  },
+  "86e97ecbe2d0": {
+    "sig": "6e1f45ef5c",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संस्थापक",
+        "simple": "चालू करणारा"
+      }
+    ]
+  },
+  "5ec2cea0dc4f": {
+    "sig": "14c9280736",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "साजरी",
+        "simple": "पाळली"
+      }
+    ]
+  },
+  "234e6b680257": {
+    "sig": "1c7a294dbc",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संबंधित",
+        "simple": "संबंध असलेले"
+      }
+    ]
+  },
+  "9dc6e0f5ffec": {
+    "sig": "6136e00134",
+    "pairs": []
+  },
+  "6c48fa36498a": {
+    "sig": "c854ba8f41",
+    "pairs": []
+  },
+  "8be3688b8439": {
+    "sig": "dbd95c5dd9",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "पराभव",
+        "simple": "हारे"
+      }
+    ]
+  },
+  "d92458a1da3f": {
+    "sig": "f96ea9855a",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "राज्याभिषेक",
+        "simple": "पदग्रहण"
+      },
+      {
+        "where": "e",
+        "hard": "राज्याभिषेक",
+        "simple": "पदग्रहण"
+      }
+    ]
+  },
+  "60aa8d1d0c69": {
+    "sig": "3e9d7ca2e0",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सामान्यतः",
+        "simple": "नेहमी"
+      }
+    ]
+  },
+  "e8dbc209fbea": {
+    "sig": "b5691a596b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पुनर्रचित",
+        "simple": "पुन्हा बनवलेले"
+      },
+      {
+        "where": "e",
+        "hard": "पुनर्रचित",
+        "simple": "पुन्हा बनवलेले"
+      }
+    ]
+  },
+  "975d17aae939": {
+    "sig": "7a6bbaf0d6",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सत्रावसानाचा",
+        "simple": "सत्र संपण्याचा"
+      }
+    ]
+  },
+  "24295a75f8c7": {
+    "sig": "96ae92f6f8",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अनर्हतेशी",
+        "simple": "अपात्रतेशी"
+      },
+      {
+        "where": "e",
+        "hard": "अनर्हतेसंबंधीच्या",
+        "simple": "अपात्रतेसंबंधीच्या"
+      }
+    ]
+  },
+  "e590f73a2c49": {
+    "sig": "7243b823d9",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सोपवतात",
+        "simple": "देतात"
+      }
+    ]
+  },
+  "40db9f3c4907": {
+    "sig": "a276dd268f",
+    "pairs": [
+      {
+        "where": "o1",
+        "hard": "सरीसृप",
+        "simple": "सरपटणारे"
+      },
+      {
+        "where": "e",
+        "hard": "जोडणारी",
+        "simple": "दुवा"
+      }
+    ]
+  },
+  "355b7aba6579": {
+    "sig": "3c3a29acdb",
+    "pairs": [
+      {
+        "where": "o1",
+        "hard": "सरीसृप",
+        "simple": "सरपटणारे"
+      },
+      {
+        "where": "e",
+        "hard": "जोडणारी",
+        "simple": "दुवा"
+      }
+    ]
+  },
+  "41b9c220bfa8": {
+    "sig": "5f170864f1",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "जबाबदार",
+        "simple": "कारणीभूत"
+      },
+      {
+        "where": "e",
+        "hard": "जबाबदार",
+        "simple": "कारणीभूत"
+      }
+    ]
+  },
+  "1138a4b2e9c5": {
+    "sig": "c30dc12b3b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रतिपादन",
+        "simple": "मांडणी"
+      },
+      {
+        "where": "e",
+        "hard": "प्रतिपादन",
+        "simple": "सांगणे"
+      }
+    ]
+  },
+  "76161548e043": {
+    "sig": "4e65b4320d",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "विद्रोह",
+        "simple": "बंड"
+      }
+    ]
+  },
+  "f702aa1e3b09": {
+    "sig": "4dff1b67a2",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "घृणास्पद",
+        "simple": "वाईट"
+      },
+      {
+        "where": "e",
+        "hard": "घृणास्पद",
+        "simple": "नकोसा"
+      }
+    ]
+  },
+  "a9bfc7392496": {
+    "sig": "505a5886ab",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "ओळखले जाणारे",
+        "simple": "सांगितले जाणारे"
+      }
+    ]
+  },
+  "bb920b4de166": {
+    "sig": "e5b1393abe",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "मुख्यत्वे",
+        "simple": "प्रामुख्याने"
+      }
+    ]
+  },
+  "e5f1ffd97acb": {
+    "sig": "094e05cac8",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "महसूल",
+        "simple": "कर"
+      },
+      {
+        "where": "e",
+        "hard": "संबंध",
+        "simple": "संबंधित"
+      }
+    ]
+  },
+  "9611b0fe4786": {
+    "sig": "54e9382c2e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "खात्री",
+        "simple": "नक्की"
+      }
+    ]
+  },
+  "ccbc1ad5240a": {
+    "sig": "32d14df615",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उल्लेख",
+        "simple": "माहिती"
+      }
+    ]
+  },
+  "ef5ab2749a09": {
+    "sig": "5ba142b5b7",
+    "pairs": []
+  },
+  "d86be61a656b": {
+    "sig": "28e3bead4b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "बंधनकारक",
+        "simple": "सक्तीचे"
+      },
+      {
+        "where": "e",
+        "hard": "बंधनकारक",
+        "simple": "आवश्यक"
+      }
+    ]
+  },
+  "ef47219a540e": {
+    "sig": "7c22bcacba",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "कुचालक",
+        "simple": "बॅड कंडक्टर"
+      }
+    ]
+  },
+  "c19b4469b963": {
+    "sig": "607f2aedaa",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्तंभांना",
+        "simple": "उभ्या रांगांना"
+      }
+    ]
+  },
+  "4730fc035bdb": {
+    "sig": "a063d493c7",
+    "pairs": []
+  },
+  "945f62fb09d3": {
+    "sig": "08766be6bb",
+    "pairs": []
+  },
+  "9781b4a170e4": {
+    "sig": "6cbffb8a46",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विलीनीकरण",
+        "simple": "एकत्रिकरण"
+      },
+      {
+        "where": "e",
+        "hard": "विलीनीकरण",
+        "simple": "एकत्रिकरण"
+      }
+    ]
+  },
+  "9bbc5a365df4": {
+    "sig": "a262ed8601",
+    "pairs": []
+  },
+  "0569290338d2": {
+    "sig": "f158a59f70",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "कलमांतर्गत",
+        "simple": "नियम"
+      },
+      {
+        "where": "e",
+        "hard": "मध्ये",
+        "simple": "अंतर्गत"
+      }
+    ]
+  },
+  "8bab3580018b": {
+    "sig": "7d185cf8af",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अवशिष्ट",
+        "simple": "उरलेले"
+      },
+      {
+        "where": "e",
+        "hard": "अधिनियमांतर्गत",
+        "simple": "कायद्यानुसार"
+      }
+    ]
+  },
+  "ea815589a279": {
+    "sig": "4be21ee68b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पुनर्विचारासाठी",
+        "simple": "पुन्हा तपासणी"
+      },
+      {
+        "where": "e",
+        "hard": "पुनर्विचारासाठी",
+        "simple": "पुन्हा तपासणी"
+      }
+    ]
+  },
+  "8f76248e6f31": {
+    "sig": "50aa5121fa",
+    "pairs": []
+  },
+  "3ac4e3fd4cc9": {
+    "sig": "cfdf1a8d48",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उगम",
+        "simple": "शुरुवात"
+      },
+      {
+        "where": "e",
+        "hard": "उगमस्थान",
+        "simple": "रिफ्रेशमेंट"
+      }
+    ]
+  },
+  "bd5790081521": {
+    "sig": "4d8803adf7",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "महासागरीय",
+        "simple": "समुद्र"
+      },
+      {
+        "where": "e",
+        "hard": "प्रभावित",
+        "simple": "परिणाम"
+      }
+    ]
+  },
+  "dfce1bee5e23": {
+    "sig": "f7b9f282a7",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "समांतर",
+        "simple": "सरळ"
+      }
+    ]
+  },
+  "9dc31f3160ed": {
+    "sig": "d651097997",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सर्वाधिक",
+        "simple": "जास्तीत जास्त"
+      }
+    ]
+  },
+  "f30bb61e7d4d": {
+    "sig": "2a665d8a98",
+    "pairs": []
+  },
+  "3cb2203694fb": {
+    "sig": "47ed5a852f",
+    "pairs": []
+  },
+  "fcef3cdcb80e": {
+    "sig": "83ba9d60f0",
+    "pairs": []
+  },
+  "2f2c4a03f3f9": {
+    "sig": "dc1039cb7e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "राजवट",
+        "simple": "सत्ता"
+      }
+    ]
+  },
+  "c8d4929ad92a": {
+    "sig": "a687b3a631",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "केवळ",
+        "simple": "फक्त"
+      }
+    ]
+  },
+  "2a0188694132": {
+    "sig": "9d660a2585",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "लक्ष",
+        "simple": "उद्दिष्ट"
+      }
+    ]
+  },
+  "0dffef525dd4": {
+    "sig": "f99b1fbe33",
+    "pairs": []
+  },
+  "2e6cc8e22abc": {
+    "sig": "ba5178d360",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्राप्त",
+        "simple": "मिळणे"
+      }
+    ]
+  },
+  "471960e717f8": {
+    "sig": "18a0e198af",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "8a40affcf6f1": {
+    "sig": "5b2689f4b1",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "साधारणपणे",
+        "simple": "नेहमी"
+      }
+    ]
+  },
+  "172f9936f26c": {
+    "sig": "92d8c9b71e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "नियुक्ती",
+        "simple": "नेमणूक"
+      }
+    ]
+  },
+  "11bc94778759": {
+    "sig": "e3f8e43a46",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "तरतुदी",
+        "simple": "नियम"
+      }
+    ]
+  },
+  "c7475efd88ac": {
+    "sig": "a8590c9e56",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संमतीशिवाय",
+        "simple": "परवानगीशिवाय"
+      }
+    ]
+  },
+  "70078f97ff9c": {
+    "sig": "d332238415",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "f007fa698a7d": {
+    "sig": "a59b4dd64f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "दरबारात",
+        "simple": "सभा"
+      }
+    ]
+  },
+  "f5a70de5da57": {
+    "sig": "827ccbe5c0",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "नागरिकाला",
+        "simple": "रहवाशाला"
+      }
+    ]
+  },
+  "4d35bccd0bcc": {
+    "sig": "7cd1bb0757",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "लागू",
+        "simple": "चालू"
+      }
+    ]
+  },
+  "8c25d21e420a": {
+    "sig": "3f2e97d216",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "8865ff2af0b5": {
+    "sig": "2f96f59f95",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "द्विपकल्पीय",
+        "simple": "द्वीपकल्पावरील"
+      }
+    ]
+  },
+  "c739b51dfdd0": {
+    "sig": "dcef0233c6",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "तरतूद",
+        "simple": "नियम"
+      }
+    ]
+  },
+  "0789b68af747": {
+    "sig": "f2972c42f4",
+    "pairs": []
+  },
+  "f2e710518d27": {
+    "sig": "2373445416",
+    "pairs": []
+  },
+  "62af809cdf88": {
+    "sig": "721eb5748e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "निषेध",
+        "simple": "विरोध"
+      }
+    ]
+  },
+  "d20a6877f886": {
+    "sig": "d71596c9e9",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संदर्भात",
+        "simple": "बाबत"
+      }
+    ]
+  },
+  "3eaded4d4133": {
+    "sig": "7bcd320253",
+    "pairs": []
+  },
+  "c44719a9b78c": {
+    "sig": "6772b0aad4",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रवेशद्वार",
+        "simple": "मुख्य दरवाजा"
+      }
+    ]
+  },
+  "0592264a8287": {
+    "sig": "1892c2a513",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विस्थापनाचे",
+        "simple": "अंतर बदलाचे"
+      }
+    ]
+  },
+  "12552069dec8": {
+    "sig": "cd7844c0d2",
+    "pairs": []
+  },
+  "2f77109c6e1f": {
+    "sig": "436ac3ecef",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "खनिजासाठी",
+        "simple": "धातूसाठी"
+      }
+    ]
+  },
+  "a1dda1b9e0e7": {
+    "sig": "2c85e2cbb8",
+    "pairs": []
+  },
+  "4b20c2b4d1cc": {
+    "sig": "4c182134e3",
+    "pairs": []
+  },
+  "d1cc392d6945": {
+    "sig": "b789e7a6d8",
+    "pairs": []
+  },
+  "d08f72c341b7": {
+    "sig": "f18864edd9",
+    "pairs": []
+  },
+  "f62f4a0422d3": {
+    "sig": "1d81ebb261",
+    "pairs": []
+  },
+  "0cfa6860c0cd": {
+    "sig": "bf671677e7",
+    "pairs": []
+  },
+  "2f4d17233ac8": {
+    "sig": "34ad5ad895",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "दरम्यान",
+        "simple": "मधे"
+      }
+    ]
+  },
+  "bf3759955f39": {
+    "sig": "19f9142181",
+    "pairs": []
+  },
+  "6c1f8e0685aa": {
+    "sig": "bf3a0c0a9f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "कार्यकाल",
+        "simple": "काळ"
+      }
+    ]
+  },
+  "1264d0ae36bc": {
+    "sig": "8b940f4143",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थायी",
+        "simple": "कायम"
+      }
+    ]
+  },
+  "8828d445e6d9": {
+    "sig": "3297bbf7b0",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अनुच्छेद",
+        "simple": "कलम"
+      },
+      {
+        "where": "e",
+        "hard": "समाविष्ट",
+        "simple": "आत"
+      }
+    ]
+  },
+  "520ec69a0a92": {
+    "sig": "916acb419e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "नाभीय",
+        "simple": "मध्य"
+      }
+    ]
+  },
+  "5311772e0acd": {
+    "sig": "57357a20d4",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "आवर्धनाचे",
+        "simple": "मोठे करण्याचे"
+      }
+    ]
+  },
+  "acc3b8b9aa25": {
+    "sig": "d6670b3c68",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रमाणित",
+        "simple": "नक्की"
+      },
+      {
+        "where": "e",
+        "hard": "विकसित",
+        "simple": "तयार"
+      }
+    ]
+  },
+  "0a9b57d8cb71": {
+    "sig": "829465ac10",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "परिमाण",
+        "simple": "मोजमाप"
+      },
+      {
+        "where": "e",
+        "hard": "बरोबरीने",
+        "simple": "समान"
+      }
+    ]
+  },
+  "58684a4e78cb": {
+    "sig": "0058bc3d22",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सशक्त",
+        "simple": "बळकट"
+      },
+      {
+        "where": "e",
+        "hard": "मजबूत",
+        "simple": "शक्तिशाली"
+      }
+    ]
+  },
+  "6ffe3848f656": {
+    "sig": "ea513660d0",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "अंतर्गत",
+        "simple": "आतील"
+      }
+    ]
+  },
+  "10e5429ea995": {
+    "sig": "37f0b4336b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्रोत",
+        "simple": "साधन"
+      }
+    ]
+  },
+  "c4b33f10b610": {
+    "sig": "9f1079c5a9",
+    "pairs": []
+  },
+  "0495957b9ee8": {
+    "sig": "7ecfb7796f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "अवलंबून",
+        "simple": "आधारीत"
+      }
+    ]
+  },
+  "066198291ef8": {
+    "sig": "65dd20b311",
+    "pairs": []
+  },
+  "3da18aee3256": {
+    "sig": "a3a86179c9",
+    "pairs": []
+  },
+  "f05f58d266c2": {
+    "sig": "8dff8ae41a",
+    "pairs": []
+  },
+  "ec232be16b79": {
+    "sig": "5e5644f800",
+    "pairs": []
+  },
+  "2037dbded136": {
+    "sig": "02a86aa1b9",
+    "pairs": []
+  },
+  "306560f3b7b7": {
+    "sig": "79beaf50be",
+    "pairs": []
+  },
+  "24cb07147df5": {
+    "sig": "95fc53a56e",
+    "pairs": []
+  },
+  "625e27238964": {
+    "sig": "5db0f8add6",
+    "pairs": []
+  },
+  "3b12ae1f873a": {
+    "sig": "596c8a7fd1",
+    "pairs": []
+  },
+  "e92b23977acd": {
+    "sig": "9a9737c55b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रागैतिहासिक",
+        "simple": "प्राचीन"
+      }
+    ]
+  },
+  "f7ffbc7fd2bf": {
+    "sig": "30e9b55056",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंध",
+        "simple": "नाते"
+      }
+    ]
+  },
+  "c6044d990973": {
+    "sig": "ce5fa3623a",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंधित",
+        "simple": "जुळलेला"
+      }
+    ]
+  },
+  "8e7416990a2d": {
+    "sig": "6ccd41f3b4",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "परंपरा",
+        "simple": "रीती"
+      }
+    ]
+  },
+  "9990c1727df0": {
+    "sig": "025b617d81",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "निधन",
+        "simple": "मृत्यू"
+      }
+    ]
+  },
+  "a000504c2cbf": {
+    "sig": "56f16f82bb",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "राजधानी",
+        "simple": "मुख्य शहर"
+      }
+    ]
+  },
+  "e52f5282fe27": {
+    "sig": "4e637de707",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "2e8b35349beb": {
+    "sig": "05687cda13",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "शासक",
+        "simple": "राजा"
+      }
+    ]
+  },
+  "e1a0b29eeb73": {
+    "sig": "6c7088f8ee",
+    "pairs": []
+  },
+  "5dc3eda7538a": {
+    "sig": "9fe3d76269",
+    "pairs": []
+  },
+  "6eb9606bc314": {
+    "sig": "29f1a73ad2",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पूजा",
+        "simple": "प्रार्थना"
+      }
+    ]
+  },
+  "c27e548dc8a6": {
+    "sig": "356ba5bd81",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंध",
+        "simple": "संबंधित"
+      }
+    ]
+  },
+  "f4e96ed6541a": {
+    "sig": "1a45059b1f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "33321f66a705": {
+    "sig": "a3fe0a495a",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संदेश",
+        "simple": "माहिती"
+      }
+    ]
+  },
+  "b39c9a66c66b": {
+    "sig": "4672435528",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "राष्ट्रीयकरण",
+        "simple": "सरकारीकरण"
+      }
+    ]
+  },
+  "ac30c3d5d82f": {
+    "sig": "de2f441ce4",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "मध्यवर्ती",
+        "simple": "मुख्य"
+      }
+    ]
+  },
+  "90b90211de0f": {
+    "sig": "0b300259fd",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सर्वाधिक",
+        "simple": "सर्वात जास्त"
+      }
+    ]
+  },
+  "713c942e68de": {
+    "sig": "a8b50aa97d",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "समाविष्ट",
+        "simple": "घेतलेला"
+      }
+    ]
+  },
+  "c594ec809976": {
+    "sig": "0b54eb3af5",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "तयार",
+        "simple": "बनवले"
+      }
+    ]
+  },
+  "a8f8b98e1301": {
+    "sig": "78a6f78b05",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "उत्पन्न",
+        "simple": "पैसा"
+      }
+    ]
+  },
+  "3c864e94d083": {
+    "sig": "be00d34aa4",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "मुख्यालय",
+        "simple": "मुख्य ऑफिस"
+      }
+    ]
+  },
+  "3bb234d984d5": {
+    "sig": "fe556f7b12",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्पर्धेला",
+        "simple": "सामन्याला"
+      },
+      {
+        "where": "e",
+        "hard": "सामन्याला",
+        "simple": "खेळाला"
+      }
+    ]
+  },
+  "a7aa4c03dad5": {
+    "sig": "392a40fd75",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "आयोजन",
+        "simple": "नियोजन"
+      }
+    ]
+  },
+  "ae83a5f7bbd3": {
+    "sig": "7c48408733",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "कोणतीही",
+        "simple": "एकही"
+      }
+    ]
+  },
+  "d40e89b5ce58": {
+    "sig": "3bdd5712a8",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उत्कृष्टतेसाठी",
+        "simple": "प्रशंसेसाठी"
+      }
+    ]
+  },
+  "9080778070de": {
+    "sig": "b0d9bd7bc7",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रदान",
+        "simple": "देण्यात"
+      },
+      {
+        "where": "e",
+        "hard": "सरकारद्वारे",
+        "simple": "सरकारकडून"
+      }
+    ]
+  },
+  "c94bcd794ae5": {
+    "sig": "cc4d554554",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "आत्मचरित्र",
+        "simple": "बायोग्राफी"
+      }
+    ]
+  },
+  "31079dc88243": {
+    "sig": "cd068fc36e",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रसिद्ध",
+        "simple": "लोकप्रिय"
+      }
+    ]
+  },
+  "6aeb0ba995b2": {
+    "sig": "3e997b0b54",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "7b1b9a36f4b0": {
+    "sig": "d5c9d0de88",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "ad832b917f51": {
+    "sig": "e1a2bee882",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "a9824661486f": {
+    "sig": "fdb5734b38",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "काठावर",
+        "simple": "किनारी"
+      },
+      {
+        "where": "e",
+        "hard": "काठावर",
+        "simple": "किनारी"
+      }
+    ]
+  },
+  "ba4e9248599a": {
+    "sig": "5913be0fd8",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "शांतिकारक",
+        "simple": "झोपेचे"
+      },
+      {
+        "where": "e",
+        "hard": "वापर",
+        "simple": "उपयोग"
+      }
+    ]
+  },
+  "859ef0b69732": {
+    "sig": "f698f1ece4",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सुरुवात",
+        "simple": "आरंभ"
+      }
+    ]
+  },
+  "43b3ce14067e": {
+    "sig": "2b58cb52e5",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पर्यटक",
+        "simple": "फिरण्याची"
+      }
+    ]
+  },
+  "8fbe4edef08a": {
+    "sig": "515f6f5530",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पृष्ठभागापासून",
+        "simple": "जमिनीपासून"
+      },
+      {
+        "where": "e",
+        "hard": "संबंधित",
+        "simple": "विषयी"
+      }
+    ]
+  },
+  "79b5893603b2": {
+    "sig": "9b56edab84",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अल्प",
+        "simple": "कमी"
+      }
+    ]
+  },
+  "65894dc757be": {
+    "sig": "cecb23625f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सर्वात",
+        "simple": "मोठी"
+      }
+    ]
+  },
+  "4cdb348aae53": {
+    "sig": "2cccdf8913",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संबंधित",
+        "simple": "निगडीत"
+      },
+      {
+        "where": "e",
+        "hard": "उत्पादनाशी",
+        "simple": "निर्मितीशी"
+      }
+    ]
+  },
+  "58ab0adc9848": {
+    "sig": "a687c21dbc",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अंतर्गत",
+        "simple": "खाली"
+      },
+      {
+        "where": "e",
+        "hard": "अधीन",
+        "simple": "अंतर्गत"
+      }
+    ]
+  },
+  "eee03846f713": {
+    "sig": "489166b692",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "उद्देश",
+        "simple": "हेतू"
+      }
+    ]
+  },
+  "1d4340cf959d": {
+    "sig": "7a2ca866d1",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "बलिदान",
+        "simple": "मृत्यू"
+      },
+      {
+        "where": "e",
+        "hard": "बलिदान",
+        "simple": "मृत्यू"
+      }
+    ]
+  },
+  "fddf39e76bc4": {
+    "sig": "75d8d23dd3",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थित",
+        "simple": "असलेला"
+      },
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेला"
+      }
+    ]
+  },
+  "d82b137b74f4": {
+    "sig": "5035fa47da",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "जुळतो",
+        "simple": "येतो"
+      },
+      {
+        "where": "e",
+        "hard": "जुळतो",
+        "simple": "येतो"
+      }
+    ]
+  },
+  "8f2dd808ba3d": {
+    "sig": "fc61937707",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "आढळते",
+        "simple": "दिसते"
+      },
+      {
+        "where": "e",
+        "hard": "आढळते",
+        "simple": "दिसते"
+      }
+    ]
+  },
+  "001b96084d13": {
+    "sig": "f6e1fa0194",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्राचीन",
+        "simple": "जुनी"
+      },
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेली"
+      }
+    ]
+  },
+  "bb087f12292c": {
+    "sig": "399ec38dd4",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "निर्मिती",
+        "simple": "स्थापन"
+      },
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "09af85b77415": {
+    "sig": "748c7c69e7",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "देशातील",
+        "simple": "राष्ट्रातील"
+      }
+    ]
+  },
+  "a4a1c7982b3e": {
+    "sig": "62abedc957",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "पुनर्रचना",
+        "simple": "सुधारणा"
+      }
+    ]
+  },
+  "af3952765df3": {
+    "sig": "6effdff5ee",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      },
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "f657049b65fd": {
+    "sig": "8e60b75768",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सुरू",
+        "simple": "आरंभ"
+      }
+    ]
+  },
+  "7e53fb79c6de": {
+    "sig": "d07c8c9f02",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंधित",
+        "simple": "नजीकचे"
+      }
+    ]
+  },
+  "983acfd92813": {
+    "sig": "91845a9304",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "becf75d2bb67": {
+    "sig": "29c7b84c8c",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सुवर्ण",
+        "simple": "सोने"
+      }
+    ]
+  },
+  "2f7d7f2daaec": {
+    "sig": "9f4bb6daf2",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "क्षेत्रातून",
+        "simple": "भागातून"
+      }
+    ]
+  },
+  "2554e20d5136": {
+    "sig": "9f3359524d",
+    "pairs": []
+  },
+  "78b927bd7f5b": {
+    "sig": "b8f02d4ad8",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सुपूर्द",
+        "simple": "दिले"
+      }
+    ]
+  },
+  "1cda3d830547": {
+    "sig": "d8b8ab5c6a",
+    "pairs": []
+  },
+  "71636186c0e3": {
+    "sig": "d4f466f960",
+    "pairs": []
+  },
+  "ef038a35c354": {
+    "sig": "4c7601ffc0",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्वातंत्र्यापूर्वी",
+        "simple": "आधी"
+      }
+    ]
+  },
+  "794f25674bcc": {
+    "sig": "1c87e574be",
+    "pairs": []
+  },
+  "b72afbe2324b": {
+    "sig": "12058bbe67",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "भूमीला",
+        "simple": "जमिनीला"
+      }
+    ]
+  },
+  "0e6650e23ab3": {
+    "sig": "f3e7e367d3",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रभाव",
+        "simple": "परिणाम"
+      }
+    ]
+  },
+  "4489f2b906da": {
+    "sig": "b68747a39f",
+    "pairs": []
+  },
+  "ee64f12f03e3": {
+    "sig": "74bbbfa5fe",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "उल्लेख",
+        "simple": "चर्चा"
+      }
+    ]
+  },
+  "233b55f479f3": {
+    "sig": "a3ff0f31fb",
+    "pairs": []
+  },
+  "916fa8f9daa7": {
+    "sig": "7fca39d003",
+    "pairs": []
+  },
+  "03eb4867de8c": {
+    "sig": "afaaad80e3",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सरनाम्यात",
+        "simple": "प्रस्तावनेत"
+      }
+    ]
+  },
+  "7c644e8ca854": {
+    "sig": "c72fda41f3",
+    "pairs": []
+  },
+  "b2632c3bc60d": {
+    "sig": "0072976d66",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "केवळ",
+        "simple": "फक्त"
+      }
+    ]
+  },
+  "2c3b83b49b6a": {
+    "sig": "df1ef24be8",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "तृतीयक",
+        "simple": "तिसरे"
+      }
+    ]
+  },
+  "4e6fb2787668": {
+    "sig": "470e4e1931",
+    "pairs": []
+  },
+  "95fdf3b94903": {
+    "sig": "7bc3c88315",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "शास्त्रीय",
+        "simple": "पारंपारिक"
+      }
+    ]
+  },
+  "fd3029a8c248": {
+    "sig": "fd86946c82",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "3bd21d325c44": {
+    "sig": "3b660becac",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "त्रिज्या",
+        "simple": "रेडिअस"
+      }
+    ]
+  },
+  "cb6968863cad": {
+    "sig": "b4a8684b70",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "निर्मिती",
+        "simple": "तयार होणे"
+      }
+    ]
+  },
+  "55d8a383d844": {
+    "sig": "6388be45e3",
+    "pairs": []
+  },
+  "ad28cb400791": {
+    "sig": "402eb96bcb",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेली"
+      }
+    ]
+  },
+  "7bcf8bed6fa1": {
+    "sig": "2ff1d6e11f",
+    "pairs": []
+  },
+  "8a027d8eec8f": {
+    "sig": "e5b282a815",
+    "pairs": []
+  },
+  "92c0ebb3040a": {
+    "sig": "c728cfb306",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रशासनात",
+        "simple": "कारभारात"
+      }
+    ]
+  },
+  "80924d031a3a": {
+    "sig": "6a9c17ad99",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उत्पादक",
+        "simple": "तयार करणारे"
+      },
+      {
+        "where": "e",
+        "hard": "उत्पादक",
+        "simple": "तयार करणारे"
+      }
+    ]
+  },
+  "81d4eaccb4f0": {
+    "sig": "a0a871c7d1",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्वीकारली",
+        "simple": "मान्य केली"
+      },
+      {
+        "where": "e",
+        "hard": "आधारित",
+        "simple": "अवलंबून"
+      }
+    ]
+  },
+  "8adf6d36ff34": {
+    "sig": "86758ad71a",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "स्थित",
+        "simple": "असलेली"
+      },
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेली"
+      }
+    ]
+  },
+  "f14e36bfc6ce": {
+    "sig": "1ff2482019",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "व्यवस्थापनासाठी",
+        "simple": "मॅनेजमेंटसाठी"
+      },
+      {
+        "where": "e",
+        "hard": "उत्कृष्ट",
+        "simple": "खूप चांगले"
+      },
+      {
+        "where": "e",
+        "hard": "प्रणालीसाठी",
+        "simple": "सिस्टमसाठी"
+      }
+    ]
+  },
+  "d79ab41e3fce": {
+    "sig": "8f8dcea651",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विशेषता",
+        "simple": "वैशिष्ट्य"
+      },
+      {
+        "where": "q",
+        "hard": "चौकटीची",
+        "simple": "रचनेची"
+      },
+      {
+        "where": "o2",
+        "hard": "न्यायव्यवस्था",
+        "simple": "कोर्टाची पद्धत"
+      },
+      {
+        "where": "o3",
+        "hard": "एक-स्तरीय",
+        "simple": "एका पातळीवरचे"
+      },
+      {
+        "where": "o4",
+        "hard": "विभाजन",
+        "simple": "वाटणी"
+      },
+      {
+        "where": "e",
+        "hard": "त्रि-स्तरीय",
+        "simple": "तीन पातळ्यांवरील"
+      }
+    ]
+  },
+  "5682085f0e81": {
+    "sig": "0fa4af4e14",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सूचीबद्ध",
+        "simple": "दिलेले"
+      },
+      {
+        "where": "e",
+        "hard": "वर्णन",
+        "simple": "माहिती"
+      }
+    ]
+  },
+  "08db6892cfc4": {
+    "sig": "75def241cc",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रवचनांचा",
+        "simple": "उपदेशांचा"
+      },
+      {
+        "where": "q",
+        "hard": "संग्रह",
+        "simple": "साठा"
+      },
+      {
+        "where": "e",
+        "hard": "संबंधित",
+        "simple": "जोडलेला"
+      }
+    ]
+  },
+  "b764310fed8e": {
+    "sig": "f45dbaf58f",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "दुय्यम",
+        "simple": "दुसरा"
+      }
+    ]
+  },
+  "ad2bbd1aad66": {
+    "sig": "d96d3cf5d1",
+    "pairs": []
+  },
+  "1a8bb5b6f811": {
+    "sig": "59822d088e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संकल्पनेचे",
+        "simple": "विचाराचे"
+      },
+      {
+        "where": "e",
+        "hard": "योग्यतमचा",
+        "simple": "सर्वात योग्य"
+      }
+    ]
+  },
+  "c3c574180cca": {
+    "sig": "55d0b126ba",
+    "pairs": []
+  },
+  "ad986eae2fe2": {
+    "sig": "ed3774c7db",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "fc05e8fe2523": {
+    "sig": "75c3422f82",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संबंधित",
+        "simple": "निगडीत"
+      }
+    ]
+  },
+  "1aba7299bb3c": {
+    "sig": "fb6f6288db",
+    "pairs": []
+  },
+  "da09b63b940e": {
+    "sig": "d04aed8194",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विजेतेपद",
+        "simple": "विजय"
+      }
+    ]
+  },
+  "830705034256": {
+    "sig": "c50c69b63c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विभवांतर",
+        "simple": "व्होल्टेज"
+      }
+    ]
+  },
+  "ff4bb9ee302b": {
+    "sig": "5fe2df711f",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्राथमिक",
+        "simple": "मुख्य"
+      }
+    ]
+  },
+  "47481e704284": {
+    "sig": "ff4a6b7c5c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संविधानाच्या",
+        "simple": "घटनेच्या"
+      },
+      {
+        "where": "e",
+        "hard": "स्थापनेशी",
+        "simple": "बनाविण्याशी"
+      }
+    ]
+  },
+  "680d7efa6734": {
+    "sig": "e877fdcb85",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संविधानांतर्गत",
+        "simple": "घटनेनुसार"
+      },
+      {
+        "where": "e",
+        "hard": "रोखणे",
+        "simple": "थांबवणे"
+      }
+    ]
+  },
+  "497cd9f92c18": {
+    "sig": "86ef81135f",
+    "pairs": []
+  },
+  "1a14bbfca546": {
+    "sig": "c806b13130",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "मावळत्या",
+        "simple": "जाणाऱ्या"
+      },
+      {
+        "where": "q",
+        "hard": "समाप्तीच्या",
+        "simple": "संपण्याच्या"
+      }
+    ]
+  },
+  "8adeed85bbd1": {
+    "sig": "6053b0960b",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "केली",
+        "simple": "झाली"
+      }
+    ]
+  },
+  "9ef215001979": {
+    "sig": "13ad1da775",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अस्तित्वात",
+        "simple": "सुरू"
+      },
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "1db08cce3930": {
+    "sig": "57c85eaf0a",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "म्हटले",
+        "simple": "बोले"
+      }
+    ]
+  },
+  "6fed3c8351fa": {
+    "sig": "cb78a13961",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "मानले",
+        "simple": "पाहिले"
+      }
+    ]
+  },
+  "be1430ea0508": {
+    "sig": "1917b42c9d",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्राप्त",
+        "simple": "मिळाले"
+      }
+    ]
+  },
+  "4d1dcf4be875": {
+    "sig": "f19af543e0",
+    "pairs": []
+  },
+  "013371aaf621": {
+    "sig": "7233a67a2d",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "द्वीपकल्पीय",
+        "simple": "पेनिन्सुला"
+      },
+      {
+        "where": "e",
+        "hard": "द्वीपकल्पीय",
+        "simple": "पेनिन्सुला"
+      }
+    ]
+  },
+  "487519b3f374": {
+    "sig": "6ce490be6d",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "अभिसरण",
+        "simple": "कन्व्हेक्शन"
+      }
+    ]
+  },
+  "b9137351b2a9": {
+    "sig": "8d2a66a243",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "राजवटीत",
+        "simple": "काळात"
+      }
+    ]
+  },
+  "a840b618aecf": {
+    "sig": "47f159f99f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "उगम",
+        "simple": "शुरुवात"
+      }
+    ]
+  },
+  "4d18373fca3b": {
+    "sig": "142390084c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "जोडतो",
+        "simple": "कनेक्ट करतो"
+      }
+    ]
+  },
+  "57b58ca99fe2": {
+    "sig": "130b1f058c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "राजवटीत",
+        "simple": "काळात"
+      }
+    ]
+  },
+  "e5267816a839": {
+    "sig": "055a93ef0f",
+    "pairs": []
+  },
+  "090432301075": {
+    "sig": "aca19b12c4",
+    "pairs": []
+  },
+  "76288084511b": {
+    "sig": "5ac2107f53",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "संबंधित",
+        "simple": "जुळलेल्या"
+      }
+    ]
+  },
+  "250be0236c10": {
+    "sig": "9ba752044a",
+    "pairs": []
+  },
+  "b0a240005d2a": {
+    "sig": "5a7e020a0a",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "समावेश",
+        "simple": "सहभाग"
+      }
+    ]
+  },
+  "ec5054260539": {
+    "sig": "2aaeddb18f",
+    "pairs": []
+  },
+  "c4315297a739": {
+    "sig": "edb2fd3620",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "सक्तीचे",
+        "simple": "बळजोरीचे"
+      },
+      {
+        "where": "e",
+        "hard": "अंतर्गत",
+        "simple": "आत"
+      }
+    ]
+  },
+  "0eb446398248": {
+    "sig": "17f86ace89",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "गोलार्धात",
+        "simple": "भागात"
+      }
+    ]
+  },
+  "9ed0351eb674": {
+    "sig": "bb29a76762",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "कमाल",
+        "simple": "जास्तीत जास्त"
+      }
+    ]
+  },
+  "e5de9272d818": {
+    "sig": "9a84c25adb",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संकल्पना",
+        "simple": "विचार"
+      }
+    ]
+  },
+  "3723f940c52d": {
+    "sig": "79986e2eaa",
+    "pairs": []
+  },
+  "ac347597f45d": {
+    "sig": "78f3ab2daf",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अन्वेषण",
+        "simple": "तपास"
+      }
+    ]
+  },
+  "0360ffd65ec0": {
+    "sig": "3d89f07fba",
+    "pairs": []
+  },
+  "f15b9a6d72d7": {
+    "sig": "a1dc1210e4",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "म्हटले",
+        "simple": "संबंधित"
+      }
+    ]
+  },
+  "d2f977c13d35": {
+    "sig": "0d3a54bd1b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रदान",
+        "simple": "दिला"
+      }
+    ]
+  },
+  "08e3430448f3": {
+    "sig": "c5f539bc71",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "गतीला",
+        "simple": "हालचालीस"
+      }
+    ]
+  },
+  "1f8a75cc293b": {
+    "sig": "820fd35f2e",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "दुर्बल",
+        "simple": "कमकुवत"
+      }
+    ]
+  },
+  "5365aec7c298": {
+    "sig": "652993ee1f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "कमतरतेमुळे",
+        "simple": "अभावामुळे"
+      }
+    ]
+  },
+  "0ca283afcb38": {
+    "sig": "9617839d1b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "अभिव्यक्ती",
+        "simple": "प्रकाशन"
+      }
+    ]
+  },
+  "a9af7be35340": {
+    "sig": "7e8c6e734c",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पुरापाषाणकालीन",
+        "simple": "अश्मयुगीन"
+      },
+      {
+        "where": "e",
+        "hard": "व्यवसाय",
+        "simple": "धंदा"
+      }
+    ]
+  },
+  "1110f3989ab9": {
+    "sig": "f4295a5f6e",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "पर्वतरांगांच्या",
+        "simple": "डोंगरांच्या"
+      }
+    ]
+  },
+  "8dc4adbb3348": {
+    "sig": "19e1f22836",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "पलटणीचे",
+        "simple": "पथकाचे"
+      }
+    ]
+  },
+  "345705e212b1": {
+    "sig": "370626fb95",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "मूलभूत",
+        "simple": "महत्वाचा"
+      }
+    ]
+  },
+  "5892e08fe33e": {
+    "sig": "b26f12957b",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "शतकापूर्वी",
+        "simple": "वर्षांआधी"
+      }
+    ]
+  },
+  "e277ade550a2": {
+    "sig": "e113d0915a",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "व्यपगत",
+        "simple": "खालसा"
+      }
+    ]
+  },
+  "056e054ee6e7": {
+    "sig": "1599550ca1",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्वातंत्र्यासह",
+        "simple": "मुक्तीसह"
+      }
+    ]
+  },
+  "81ea19abc659": {
+    "sig": "727f70cabe",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "उल्लेख",
+        "simple": "माहिती"
+      }
+    ]
+  },
+  "c9acbc9243d0": {
+    "sig": "db44bd1dca",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "दरवर्षी",
+        "simple": "रोज"
+      }
+    ]
+  },
+  "0d789e231181": {
+    "sig": "84a384c2b1",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "कृती",
+        "simple": "निर्मिती"
+      }
+    ]
+  },
+  "6525191b9215": {
+    "sig": "0cc944dca8",
+    "pairs": [
+      {
+        "where": "o2",
+        "hard": "प्रावरण",
+        "simple": "आवरण"
+      }
+    ]
+  },
+  "dd01286e1288": {
+    "sig": "de68016e93",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "दरम्यानचे",
+        "simple": "मदधले"
+      }
+    ]
+  },
+  "0347d0bf18f5": {
+    "sig": "6ef8517427",
+    "pairs": []
+  },
+  "ee961d1f18ac": {
+    "sig": "06db6ba542",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थित",
+        "simple": "असलेला"
+      }
+    ]
+  },
+  "3ef21c2b1c49": {
+    "sig": "3d7579decb",
+    "pairs": []
+  },
+  "95d8e313ea81": {
+    "sig": "276c99e0ed",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "वैशिष्ट्य",
+        "simple": "महत्त्वाची गोष्ट"
+      }
+    ]
+  },
+  "0ce7c18e5216": {
+    "sig": "66e1796fa1",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "संबंधित",
+        "simple": "असलेला"
+      },
+      {
+        "where": "q",
+        "hard": "निगडित",
+        "simple": "जोडलेला"
+      }
+    ]
+  },
+  "b500a777b974": {
+    "sig": "a1a61a3ff5",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रतिबंध",
+        "simple": "बंदी"
+      }
+    ]
+  },
+  "f67fdc3b1670": {
+    "sig": "a2847df9fb",
+    "pairs": []
+  },
+  "5c2aafda0c1b": {
+    "sig": "91a9727a96",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रशासकीय",
+        "simple": "कारсюаर्ची"
+      }
+    ]
+  },
+  "fd7aaab71baf": {
+    "sig": "f4123a0963",
+    "pairs": []
+  },
+  "08b2e9f46e13": {
+    "sig": "1de4c02196",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "राष्ट्रपतींनी",
+        "simple": "प्रमुखांनी"
+      },
+      {
+        "where": "e",
+        "hard": "घोषित",
+        "simple": "जाहीर"
+      }
+    ]
+  },
+  "3297be901d07": {
+    "sig": "8e4476d616",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "क्षेत्रफल",
+        "simple": "आकार"
+      },
+      {
+        "where": "e",
+        "hard": "दृष्टीने",
+        "simple": "बाबीनुसार"
+      }
+    ]
+  },
+  "6f426f018cc7": {
+    "sig": "bff0b10ea6",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "जोडतो",
+        "simple": "कनेक्ट करतो"
+      }
+    ]
+  },
+  "06783b1f7b0e": {
+    "sig": "cf8a31ebb6",
+    "pairs": []
+  },
+  "5c3464764d83": {
+    "sig": "86a3384ead",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रचुर",
+        "simple": "जास्त"
+      }
+    ]
+  },
+  "249bdbfd4fa8": {
+    "sig": "79c3150963",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "जमिनीच्या",
+        "simple": "मातीच्या"
+      }
+    ]
+  },
+  "562c02a9272f": {
+    "sig": "d0057828bc",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "विक्षेपित",
+        "simple": "वळतात"
+      },
+      {
+        "where": "e",
+        "hard": "परिवलनमुळे",
+        "simple": "फिरण्यामुळे"
+      }
+    ]
+  },
+  "20e7393ea639": {
+    "sig": "baab837257",
+    "pairs": []
+  },
+  "a8555f0c5dc8": {
+    "sig": "38fc119040",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "दरम्यान",
+        "simple": "मध्ये"
+      }
+    ]
+  },
+  "4cb64847de0e": {
+    "sig": "5edb201064",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "तरुण",
+        "simple": "नवीन"
+      }
+    ]
+  },
+  "22b59ef7f28b": {
+    "sig": "ebc0a57236",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "प्रणेता",
+        "simple": "संस्थापक"
+      }
+    ]
+  },
+  "25930a07e287": {
+    "sig": "ed7d7c2356",
+    "pairs": []
+  },
+  "080806c3e24d": {
+    "sig": "7ca24a3025",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "प्रांतात",
+        "simple": "भागात"
+      }
+    ]
+  },
+  "7edd3d6df0fe": {
+    "sig": "992f3dde54",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "उपयोग",
+        "simple": "वापर"
+      }
+    ]
+  },
+  "ee370f648e93": {
+    "sig": "b5a8517347",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "रचना",
+        "simple": "निर्मिती"
+      }
+    ]
+  },
+  "5149a0c95d97": {
+    "sig": "fb3627158e",
+    "pairs": []
+  },
+  "af19eb1e97a6": {
+    "sig": "757cffd1e5",
+    "pairs": [
+      {
+        "where": "q",
+        "hard": "शासक",
+        "simple": "राजा"
+      }
+    ]
+  },
+  "823d737d07e6": {
+    "sig": "edee9d0c1a",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "आधारित",
+        "simple": "असलेले"
+      }
+    ]
+  },
+  "19f872459fbf": {
+    "sig": "6c84e5a23f",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "पुरावे",
+        "simple": "माहिती"
+      }
+    ]
+  },
+  "56823db91679": {
+    "sig": "40b8ee9fa3",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "स्थापना",
+        "simple": "सुरुवात"
+      }
+    ]
+  },
+  "a49a32b6c264": {
+    "sig": "04ea0b3198",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "शासक",
+        "simple": "राणी"
+      }
+    ]
+  },
+  "49ab1dbd119c": {
+    "sig": "917a719086",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "निर्मिती",
+        "simple": "बिल्डिंग"
+      }
+    ]
+  },
+  "368294dac9c2": {
+    "sig": "adb5183f3a",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "सुपूर्द",
+        "simple": "देतात"
+      }
+    ]
+  },
+  "801788f59b2a": {
+    "sig": "a313593e68",
+    "pairs": []
+  },
+  "55a17a61cb96": {
+    "sig": "98164e6e6a",
+    "pairs": []
+  },
+  "cd6294684c93": {
+    "sig": "62c35118bc",
+    "pairs": []
+  },
+  "b7f31f2cb31e": {
+    "sig": "0d911db1ac",
+    "pairs": []
+  },
+  "af400f9b94df": {
+    "sig": "c66a3b6c76",
+    "pairs": []
+  },
+  "2e9334a1e306": {
+    "sig": "a9e938dcda",
+    "pairs": []
+  },
+  "46ce44446099": {
+    "sig": "26ab766e57",
+    "pairs": [
+      {
+        "where": "e",
+        "hard": "आयोजित",
+        "simple": "पार"
+      }
+    ]
+  }
+}
