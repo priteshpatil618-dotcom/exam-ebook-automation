@@ -39,14 +39,15 @@ EXP_SCHEMA = {
     },
 }
 
-GLOSS_PROMPT = """Below are Marathi exam MCQs for students of SSC exams. Find very formal, bookish or Sanskrit-heavy Marathi words that an average student may not understand easily, and give a simple everyday word for each.
+GLOSS_PROMPT = """Below are Marathi exam MCQs for SSC students. Mark ONLY rare, technical, or archaic single words that a student never hears in daily spoken Marathi, news, or school textbooks.
 Rules:
-1. Copy the hard word EXACTLY as it is written in the text (same spelling, same ending). Give only one word or a short two-word phrase.
-2. The simple word must mean the same thing, in everyday Marathi, or a very common English word written in Devanagari (for example: अर्धचालक -> सेमीकंडक्टर). Devanagari only.
-3. Do NOT touch names of people, places, books, laws, schemes, organisations, numbers, years, abbreviations, or words that are already simple.
-4. Never give a simple word that gives away or repeats the correct answer. correct_option is given only so that you can avoid this.
-5. At most 2 pairs for the question, 1 pair for each option, 2 pairs for the explanation. If a text has no hard word, give nothing for it.
-Return only a JSON array of objects with id and pairs. Each pair has where (one of q, o1, o2, o3, o4, e), hard and simple.
+1. Copy ONE exact single word (no spaces, no verb phrases) as written in the text.
+2. Give a 1-2 word everyday Marathi meaning (or common English word in Devanagari, e.g. अर्धचालक -> सेमीकंडक्टर). Pure Devanagari only.
+3. Return NOTHING for normal words like प्राचीन, स्थापना, संबंधित, स्थित, अंतर्गत, दरम्यान, प्रमुख, मुख्य, प्राप्त, उपयोग, रचना, शासनकाळ, राजवट, उल्लेख, or any verbs.
+4. Never touch names of people, places, books, laws, schemes, organisations, numbers, years, or abbreviations.
+5. Never give a word that hints at or repeats correct_option.
+6. Most MCQs should return pairs: []. At most 1 pair for q, 1 for e, 1 per option.
+Return only a JSON array of objects with id and pairs (where: q, o1, o2, o3, o4, e; hard; simple).
 
 Items:
 """
@@ -73,6 +74,39 @@ GLOSS_SCHEMA = {
         "required": ["id", "pairs"],
     },
 }
+
+DEV_SIMPLE = re.compile(r"^[\u0900-\u097F\u200C\u200D\s\-]+$")
+
+COMMON_EXACT = {
+    "श्रेय", "स्थित", "प्रमुख", "मुख्य", "सर्वोच्च", "सर्वाधिक", "सर्वात",
+    "प्राप्त", "केवळ", "जुळतो", "आढळते", "बलिदान", "दृष्टीने", "कोणतीही",
+    "लागू", "संग्रह", "संकलन", "वर्णन", "विजय", "विजेतेपद", "प्राथमिक",
+    "दुय्यम", "मध्यवर्ती", "स्थायी", "स्रोत", "मजबूत", "सशक्त", "विकसित",
+    "प्रमाणित", "कमतरतेमुळे", "दुर्बल", "गतीला", "प्रतिबंध", "रोखणे",
+    "प्रदान", "सुपूर्द", "संदेश", "शतकापूर्वी", "भूमीला", "पुरावे", "रचना",
+    "कृती", "कमाल", "जोडतो", "जोडणारी", "वाहतात", "चित्रण", "दर्शवला",
+    "संयुक्त", "संचालन", "अर्थसंकल्प", "विक्रम", "उपकरणाचा", "संस्थापक",
+    "भूषवणाऱ्या", "प्रभावित", "समांतर", "तरतूद", "तरतुदी", "निषेध",
+    "प्रवेशद्वार", "खनिजासाठी", "अनुच्छेद", "बरोबरीने", "स्वीकारली",
+    "प्रणालीसाठी", "चौकटीची", "सूचीबद्ध", "निधन", "पूजा", "भाषा",
+    "उत्पन्न", "तरुण", "जमिनीच्या", "देशातील", "क्षेत्रातून", "इच्छिणाऱ्या",
+    "मानले", "मानली",
+}
+
+COMMON_STEMS = (
+    "प्राचीन", "संबंध", "स्थाप", "सुरु", "सुरू", "निर्मित", "विभाग",
+    "प्रशास", "उत्पाद", "उद्देश", "उद्दिष्ट", "संकल्पन", "आधार", "अवलंब",
+    "अंतर्गत", "दरवर्षी", "दरम्यान", "राजवट", "शासनकाळ", "कार्यकाळ",
+    "कार्यकाल", "व्यक्ती", "पराभव", "काठा", "उल्लेख", "संविधान", "अस्तित्व",
+    "आयोज", "समाविष्ट", "समावेश", "सामान्य", "साधारण", "परंपर", "पारंपार",
+    "पारंपर", "प्रसिद्ध", "उपयोग", "उपयुक्त", "वैशिष्ट", "विशेषत", "शासक",
+    "राजधान", "नियुक्त", "संमती", "नागरिक", "स्पर्ध", "सामन्या", "पर्यटक",
+    "स्वातंत्र्य", "सरकार", "पृष्ठभाग", "पुनर्रच", "मुख्यालय", "दरबार",
+    "निगड", "संदर्भ", "उत्कृष्ट", "पर्वतरांग", "आत्मचरित्र", "राष्ट्रीयकरण",
+    "व्यवस्थापन", "न्यायव्यवस्था", "महासागर", "उगम",
+)
+
+BAD_SIMPLE = {"रिफ्रेशमेंट"}
 
 
 def gsub(text, pairs):
@@ -112,7 +146,7 @@ def clean_pairs(it, pairs):
     for i, o in enumerate(it["options"], 1):
         texts[f"o{i}"] = o
     correct = norm(it["options"][it["answer"] - 1])
-    limit = {"q": 2, "e": 2, "o1": 1, "o2": 1, "o3": 1, "o4": 1}
+    limit = {"q": 1, "e": 1, "o1": 1, "o2": 1, "o3": 1, "o4": 1}
     used = {k: 0 for k in limit}
     good = []
     for p in pairs or []:
@@ -121,12 +155,19 @@ def clean_pairs(it, pairs):
         s = (p.get("simple") or "").strip()
         if w not in texts or not h or not s or used[w] >= limit[w]:
             continue
+        if " " in h:
+            continue
+        h_dev = re.sub(r"[^\u0900-\u097F]", "", h)
+        if len(h_dev) < 4 or h_dev in COMMON_EXACT or h_dev.startswith(COMMON_STEMS):
+            continue
         t = texts[w]
         if not re.search(LEFT + re.escape(h) + RIGHT, t):
             continue
-        if not (2 <= len(s) <= 30):
+        if not (2 <= len(s) <= 25) or s in BAD_SIMPLE:
             continue
-        if re.search(r"[A-Za-z0-9()\[\]]", s) or bad_script(s) or hindi_hits(s) > 0:
+        if not DEV_SIMPLE.fullmatch(s):
+            continue
+        if re.search(r"[A-Za-z0-9\u0966-\u096F()\[\]]", s) or bad_script(s) or hindi_hits(s) > 0:
             continue
         if norm(s) == norm(h) or norm(s) in norm(t):
             continue
@@ -277,7 +318,8 @@ def main():
         glossed = 0
         for it in out:
             c = gloss_cache.get(it["id"], {})
-            pr = c.get("pairs", []) if c.get("sig") == sig(it) else []
+            raw_pr = c.get("pairs", []) if c.get("sig") == sig(it) else []
+            pr = clean_pairs(it, raw_pr)
             it["q_e"] = apply(it["q"], "q", pr)
             it["options_e"] = [apply(o, f"o{i}", pr) for i, o in enumerate(it["options"], 1)]
             it["explanation_e"] = apply(it["explanation"], "e", pr)
