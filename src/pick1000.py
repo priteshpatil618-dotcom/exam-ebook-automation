@@ -6,6 +6,7 @@ ORDER = ["इतिहास", "कला व संस्कृती", "भू
          "चालू घडामोडी"]
 KEEP = ["id", "video", "subject", "q", "options", "answer", "explanation",
         "q_e", "options_e", "explanation_e"]
+BR = re.compile(r"(\S+) \(([^()]+)\)")
 
 
 def load(path, default):
@@ -38,8 +39,29 @@ def order_key(x):
     return ORDER.index(s) if s in ORDER else len(ORDER)
 
 
+def clean_br(en, orig, allow):
+    removed = [0]
+
+    def rep(m):
+        whole, hard = m.group(0), m.group(1)
+        if whole in orig:
+            return whole
+        core = hard.strip("'\"“”‘’,.?;:–")
+        nxt = m.string[m.end():m.end() + 2]
+        if hard.startswith("(") or core not in allow or nxt == " (":
+            removed[0] += 1
+            return hard
+        return whole
+
+    return BR.sub(rep, en), removed[0]
+
+
 def main():
-    items = load("data/final_gkgs.json", [])
+    rules = load("data/book_rules.json", {})
+    allow = set(rules.get("gloss_allow", []))
+    excl = set(rules.get("book_exclude", []))
+
+    items = [it for it in load("data/final_gkgs.json", []) if it["id"] not in excl]
     for it in items:
         it.setdefault("subject", "सामान्य ज्ञान")
         it["_q"] = grams(norm(it["q"]))
@@ -83,22 +105,39 @@ def main():
                 del kept[i]
                 break
 
-    chapters, seen = [], {}
+    gone = 0
+    for it in kept:
+        it["q_e"], k = clean_br(it.get("q_e") or it["q"], it["q"], allow)
+        gone += k
+        oe = it.get("options_e") or it["options"]
+        new = []
+        for o, orig in zip(oe, it["options"]):
+            t, k = clean_br(o, orig, allow)
+            new.append(t)
+            gone += k
+        it["options_e"] = new
+        it["explanation_e"], k = clean_br(it.get("explanation_e") or it["explanation"],
+                                          it["explanation"], allow)
+        gone += k
+
+    chapters = []
     for c in range(20):
         part = kept[c * 50:(c + 1) * 50]
-        subs = [x["subject"] for x in part]
-        main_sub = max(set(subs), key=subs.count)
-        seen[main_sub] = seen.get(main_sub, 0) + 1
+        subs = []
+        for x in part:
+            if x["subject"] not in subs:
+                subs.append(x["subject"])
         chapters.append({
             "no": c + 1,
-            "title": f"{main_sub} – भाग {seen[main_sub]}",
+            "title": f"प्रकरण {c + 1}: " + " · ".join(subs),
             "items": [{k: x.get(k) for k in KEEP} for x in part],
         })
 
     save("data/book_gkgs.json", {"exam": "SSC CHSL GK/GS", "count": 1000,
                                   "chapters": chapters})
-    save("data/book_report.json", {"duplicates_removed": removed, "trimmed": trimmed})
-    print(f"Book taiyaar: 1000 sawal, 20 chapters | kaate gaye: {len(trimmed)}")
+    save("data/book_report.json", {"duplicates_removed": removed, "trimmed": trimmed,
+                                    "brackets_removed": gone})
+    print(f"Book taiyaar: 1000 sawal, 20 chapters | kaate gaye: {len(trimmed)} | bracket hate: {gone}")
 
 
 if __name__ == "__main__":
