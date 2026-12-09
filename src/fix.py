@@ -74,6 +74,7 @@ GLOSS_SCHEMA = {
         "required": ["id", "pairs"],
     },
 }
+
 GLOSS_STOP = {
     "खालीलपैकी", "वरीलपैकी", "यापैकी", "पैकी", "खालील", "कोणते", "कोणता",
     "कोणती", "कोणत्या", "कोणी", "कोणाला", "कोणाचे", "कोणाची", "म्हणतात",
@@ -83,6 +84,7 @@ GLOSS_STOP = {
     "पहिली", "पहिले", "आधुनिक", "भारतीय", "भारताचे", "भारतातील", "राज्य",
     "देश", "संविधान", "कलम",
 }
+BLOCK = set()
 DEV_SIMPLE = re.compile(r"^[\u0900-\u097F\u200C\u200D\s\-]+$")
 
 COMMON_EXACT = {
@@ -168,6 +170,8 @@ def clean_pairs(it, pairs):
         h_dev = re.sub(r"[^\u0900-\u097F]", "", h)
         if len(h_dev) < 4 or h_dev in COMMON_EXACT or h_dev.startswith(COMMON_STEMS):
             continue
+        if h in BLOCK or h_dev in BLOCK:
+            continue
         t = texts[w]
         if not re.search(LEFT + re.escape(h) + RIGHT, t):
             continue
@@ -212,6 +216,16 @@ def main():
     calls_exp = 0
     calls_gloss = 0
     seen_ids = set()
+
+    freq = {}
+    for c in gloss_cache.values():
+        for p in c.get("pairs", []):
+            freq[p["hard"]] = freq.get(p["hard"], 0) + 1
+    auto = {h for h, n in freq.items() if n >= 6}
+    BLOCK.clear()
+    BLOCK.update(set(fx.get("gloss_block", [])) | GLOSS_STOP | auto)
+    top = sorted(freq.items(), key=lambda x: -x[1])[:15]
+    print("[gloss] sabse zyada baar:", ", ".join(f"{h}={n}" for h, n in top))
 
     for book in cfg["books"]:
         key = book["key"]
