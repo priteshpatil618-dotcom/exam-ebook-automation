@@ -1,9 +1,11 @@
-import base64, gzip, html, json, os, re
+import base64, gzip, hashlib, html, json, os, re
 import requests
 
 BLOG = os.environ["BLOG_ID"]
 API = f"https://www.googleapis.com/blogger/v3/blogs/{BLOG}"
 STATE = "data/blog_state.json"
+SITE_NAME = "Marathi Exam PYQ"
+FORCE = os.environ.get("FORCE_PUBLISH") == "1"
 
 BOOT = ('(async function(){var r=document.getElementById("ebook-root");'
         'var u=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})};'
@@ -51,7 +53,11 @@ def api(tok, method, path, body):
 
 
 def upsert(tok, kind, key, title, content, labels, state):
+    h = hashlib.sha1((title + "|" + ",".join(labels) + "|" + content).encode("utf-8")).hexdigest()
     rec = state.setdefault(kind, {}).get(key)
+    if rec and rec.get("h") == h and not FORCE:
+        print("  (badlaav nahi, skip)")
+        return rec["url"]
     body = {"kind": "blogger#post" if kind == "posts" else "blogger#page",
             "title": title, "content": content}
     if kind == "posts":
@@ -60,7 +66,7 @@ def upsert(tok, kind, key, title, content, labels, state):
         res = api(tok, "PUT", f"/{kind}/{rec['id']}", body)
     else:
         res = api(tok, "POST", f"/{kind}", body)
-    state[kind][key] = {"id": res["id"], "url": res["url"]}
+    state[kind][key] = {"id": res["id"], "url": res["url"], "h": h}
     save(STATE, state)
     return res["url"]
 
@@ -77,7 +83,8 @@ def book_content(book, js, css):
                   it.get("explanation_e") or it.get("explanation") or ""]
                  for it in ch["items"]]
         chapters.append({"no": ch["no"], "title": ch["title"], "items": items})
-    data = {"id": book["key"], "title": book["post_title"], "chapters": chapters}
+    data = {"id": book["key"], "title": book["post_title"], "wm": SITE_NAME,
+            "chapters": chapters}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     out = (f"<style>{css}</style>"
            f'<div id="ebook-root" data-c="{z(js)}" data-d="{z(blob)}">'
@@ -105,23 +112,28 @@ def main():
     state = load(STATE, {})
     tok = access_token()
     for ex in exams:
-        cards = []
+        cards, any_ready = [], False
         for b in ex["books"]:
             url = None
             content = book_content(b, js, css)
             if content:
                 print(f"{b['post_title']}: post size {len(content):,} akshar")
                 if len(content) > 900_000:
-                    print("  CHETAVNI: post bahut badi hai, Blogger mana kar sakta hai")
+                    print("  CHETAVNI: post bahut badi hai")
                 url = upsert(tok, "posts", f"{ex['slug']}-{b['key']}", b["post_title"],
                              content, [ex["name"], b["label"]], state)
                 print("  post:", url)
+                any_ready = True
             else:
                 print(f"{b['post_title']}: book abhi taiyaar nahi, 'लवकरच' dikhega")
             cards.append(card_html(b, url))
-        page = (f'<div class="exam-hero"><h2>{html.escape(ex["name"])} – मागील वर्षांचे प्रश्न</h2>'
+        if not any_ready:
+            print(f"{ex['name']}: koi book taiyaar nahi, page nahi banaya")
+            continue
+        page = (f"<style>{css}</style><div id=\"exam-root\">"
+                f'<div class="exam-hero"><h2>{html.escape(ex["name"])} – मागील वर्षांचे प्रश्न</h2>'
                 f'<div>{html.escape(ex["sub"])}</div></div>'
-                f'<div class="book-grid">{"".join(cards)}</div>')
+                f'<div class="book-grid">{"".join(cards)}</div></div>')
         purl = upsert(tok, "pages", ex["slug"], ex["name"], page, [], state)
         print("page:", purl)
 
