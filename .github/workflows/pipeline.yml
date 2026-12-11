@@ -31,7 +31,34 @@ jobs:
       - name: Book ready check
         id: chk
         run: |
-          if [ -f data/book_gkgs.json ]; then echo "done=true" >> "$GITHUB_OUTPUT"; else echo "done=false" >> "$GITHUB_OUTPUT"; fi
+          python - << 'EOF'
+          import json, os, yaml
+
+          cfg = yaml.safe_load(open("config.yaml", encoding="utf-8")) or {}
+          keys = [b["key"] for b in cfg.get("books", []) if b.get("key")]
+
+          all_ready = bool(keys)
+          for k in keys:
+              path = f"data/book_{k}.json"
+              if not os.path.isfile(path):
+                  print(f"Pending book: {path} (abhi nahi bani)")
+                  all_ready = False
+                  break
+              try:
+                  d = json.load(open(path, encoding="utf-8"))
+                  if d.get("count") != 1000:
+                      print(f"Pending book: {path} (count={d.get('count')})")
+                      all_ready = False
+                      break
+              except Exception as e:
+                  print(f"Pending book: {path} (error: {e})")
+                  all_ready = False
+                  break
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"done={'true' if all_ready else 'false'}\n")
+          print("All books ready:", all_ready)
+          EOF
       - name: Find videos
         if: steps.chk.outputs.done != 'true'
         continue-on-error: true
