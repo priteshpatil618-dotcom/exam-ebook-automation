@@ -1,5 +1,21 @@
 (function () {
   var E = window.EBOOK, R = document.getElementById("ebook-root");
+    ["contextmenu", "copy", "cut", "dragstart", "selectstart"].forEach(function (n) {
+    document.addEventListener(n, function (e) { e.preventDefault(); });
+  });
+  document.addEventListener("keydown", function (e) {
+    var k = (e.key || "").toLowerCase();
+    if ((e.ctrlKey || e.metaKey) && k.length === 1 && "cpsua".indexOf(k) > -1) e.preventDefault();
+  });
+  var ps = document.createElement("style");
+  ps.textContent = "@media print{html{display:none!important}}";
+  document.head.appendChild(ps);
+  if (!document.querySelector(".wm")) {
+    var svg = "<svg xmlns='http://www.w3.org/2000/svg' width='260' height='170'><text x='130' y='90' text-anchor='middle' transform='rotate(-24 130 85)' font-family='sans-serif' font-size='20' font-weight='700' fill='gray'>" + (E.wm || "") + "</text></svg>";
+    var wm = document.createElement("div");
+    wm.style.cssText = "position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:40;opacity:.12;background-image:url(\"data:image/svg+xml," + encodeURIComponent(svg) + "\")";
+    document.body.appendChild(wm);
+  }
   var KEY = "eb_" + E.id, st = {};
   try { st = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { st = {}; }
   if (!st.a) st.a = {};
