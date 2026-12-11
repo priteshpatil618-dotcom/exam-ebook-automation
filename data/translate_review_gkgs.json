@@ -122,7 +122,7 @@
   {
     "id": "ede3c50b3d6c",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Truth is God किसकी रचना है?",
     "options": [
       "महात्मा गांधी / Mahatma Gandhi",
@@ -132,33 +132,9 @@
     ]
   },
   {
-    "id": "cdb98d821301",
-    "why": "arth: Rajya Sabha time period for Money Bill is 14 days, not 1 month.",
-    "tries": 4,
-    "q": "Which among the following is an incorrect statement regarding Money Bill?\nधन विधेयक के संबंध में निम्नलिखित में से कौन सा गलत कथन है?",
-    "options": [
-      "It can be introduced only in Lok Sabha",
-      "It can be introduced only on the recommendation of the President",
-      "The Rajya Sabha is given 1 months time period to make recommendation on a Money Bill",
-      "All are correct"
-    ]
-  },
-  {
-    "id": "030a26cee043",
-    "why": "arth: Startup India was launched in 2016, but options might have mismatched dates.",
-    "tries": 3,
-    "q": "निम्न में से कौन सी योजना 2016 में शुरू हुई थी?\nWhich of the following schemes was launched in 2016?",
-    "options": [
-      "मेक इन इंडिया / Make in India",
-      "श्रमएव जयते योजना / Shramev Jayate Yojana",
-      "स्टार्ट अप इंडिया / Startup India",
-      "सतत योजना / SATAT Yojana"
-    ]
-  },
-  {
     "id": "6e2856e171f5",
-    "why": "translation nahi mili",
-    "tries": 3,
+    "why": "sawal me English shabd",
+    "tries": 4,
     "q": "सूची I को सूची II से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए - सूची I (स्थान) A. बेंगलूरु / Bengaluru B. कोरबा / Korba C. जमशेदपुर / Jamshedpur D. मलाजखंड / Malajkhand सूची II (उद्योग) 1. लोहा इस्पात / Iron and Steel 2. तांबा / Copper 3. वायुयान / Aircraft 4. एल्यूमीनियम / Aluminium",
     "options": [
       "1 4 2 3",
@@ -168,21 +144,9 @@
     ]
   },
   {
-    "id": "58e82bc30002",
-    "why": "arth: Turk translated incorrectly as 'तर्क' instead of 'तुर्क'.",
-    "tries": 2,
-    "q": "दिल्ली के खिलजी सुल्तान थे ?",
-    "options": [
-      "मंगोल Mongol",
-      "अफगान Afghan",
-      "तुर्क Turk",
-      "एक जाट कबीला a Jat tribe"
-    ]
-  },
-  {
     "id": "50a46e0d92a2",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "लॉजिस्टिक्स परफॉर्मेंस इंडेक्स (LPI) किस अंतरराष्ट्रीय संगठन द्वारा प्रकाशित किया जाता है?",
     "options": [
       "World Bank",
@@ -193,8 +157,8 @@
   },
   {
     "id": "67d95e5f24e4",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "sawal me English shabd",
+    "tries": 3,
     "q": "रिक्त स्थान भरें: Doctrine of Severability allows the ___ part of a law to be retained.",
     "options": [
       "Repealed",
@@ -204,21 +168,9 @@
     ]
   },
   {
-    "id": "858fef64937f",
-    "why": "sawal me English shabd",
-    "tries": 2,
-    "q": "तख्त-ए-बही (Takht-i-Bahi) शिलालेख किस क्षेत्र से संबंधित है?",
-    "options": [
-      "Gujarat / गुजरात",
-      "Kannauj / कन्नौज",
-      "Agra / आगरा",
-      "Gandhara / गांधार"
-    ]
-  },
-  {
     "id": "6d6f52aa2b3a",
-    "why": "arth: Typo in option 2: कापद्यासमोर instead of कायद्यासमोर.",
-    "tries": 2,
+    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda.",
+    "tries": 3,
     "q": "Which of these is NOT included as a Fundamental Right in the Indian Constitution?",
     "options": [
       "Right to freedom to speech",
@@ -229,8 +181,8 @@
   },
   {
     "id": "a2ecd22ba883",
-    "why": "arth: Typo in option 1: कापद्यासमोर instead of कायद्यासमोर.",
-    "tries": 2,
+    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda.",
+    "tries": 3,
     "q": "Civil equality implies-",
     "options": [
       "Equality before law",
@@ -240,21 +192,9 @@
     ]
   },
   {
-    "id": "1ef6a54dd47b",
-    "why": "arth: Option 4 translated incorrectly as unnatural broken Marathi.",
-    "tries": 2,
-    "q": "In the Grid system the intersection of road at which angle?\nग्रिड प्रणाली में सड़क का चौराहा किस कोण पर बनता है",
-    "options": [
-      "Straight",
-      "Obtuse",
-      "Acute",
-      "Right"
-    ]
-  },
-  {
     "id": "d551f4d4a0b2",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "घाघरा का युद्ध कब हुआ था?",
     "options": [
       "6 May 1549",
@@ -264,15 +204,99 @@
     ]
   },
   {
-    "id": "dddee26a4617",
-    "why": "arth: Question uses Hindi words instead of proper Marathi.",
+    "id": "ebe006d25aae",
+    "why": "arth: Source asks for word not added, but Marathi asks for added.",
     "tries": 1,
-    "q": "जवाहर रोजगार योजना कब शुरू की गई थी:",
+    "q": "भारत के संविधान की प्रस्तावना में निम्नलिखित में से कौन सा शब्द संविधान (42nd) संशोधन अधिनियम, 1976 के माध्यम से नहीं डाला गया था?",
     "options": [
-      "5th five year plan",
-      "6th five year plan",
-      "8th five year plan",
-      "7th five year plan"
+      "Socialist / समाजवाद",
+      "Secular / धर्मनिरपेक्ष",
+      "Dignity / गरिमा",
+      "Integrity / अखंडता"
+    ]
+  },
+  {
+    "id": "8e5e8923a86e",
+    "why": "arth: Question phrasing is grammatically incorrect and mixes concepts.",
+    "tries": 1,
+    "q": "किसी देश की प्रधानमंत्री बनने वाली पहली महिला कौन थी?",
+    "options": [
+      "Golda Meir गोल्डा मेयर",
+      "Margaret Thatcher मार्गरेट थैचर",
+      "Indira Gandhi इंदिरा गांधी",
+      "Sirimavo Bhandarnaike सिरिमावो भंडारनायके"
+    ]
+  },
+  {
+    "id": "c9d8226cda4a",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "यात्री इब्न बतुता कहां से आया था?",
+    "options": [
+      "Morocco मोरोक्को",
+      "Persia फारस",
+      "Turkey तुर्की",
+      "Central Asia मध्य एशिया"
+    ]
+  },
+  {
+    "id": "4763f597540d",
+    "why": "arth: First option translation is unnatural and misses the correct explanation relation.",
+    "tries": 1,
+    "q": "Consider the following statements:\nStatement I: The city of Chennai is popularly known as the Detroit of India.\nStatement II: The city is a hub of the petrochemical industry and a leader in petrochemical product manufacturing in India.\nWhich of the following Statements is/are CORRECT?",
+    "options": [
+      "Both Statements are correct, and Statement II is the correct explanation for Statement I.",
+      "Both Statements are correct, and Statement II is not the correct explanation of Statement I.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, and Statement II is correct."
+    ]
+  },
+  {
+    "id": "0088cbfdb39d",
+    "why": "arth: Reason states Chotanagpur is drained by Chambal and Betwa which is false",
+    "tries": 1,
+    "q": "Read the following Assertion (A) and Reason (R) carefully and choose the correct option:\nAssertion (A): The Chotanagpur Plateau is considered an eastern extension of the Central Highlands.\nReason (R): The Chotanagpur Plateau is drained primarily by the Chambal and Betwa rivers.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is not the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ]
+  },
+  {
+    "id": "343ec5975545",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "What causes a river to develop meanders?",
+    "options": [
+      "High-altitude origin",
+      "Sudden tectonic uplift",
+      "Lateral erosion in flat terrain",
+      "Ocean current influence"
+    ]
+  },
+  {
+    "id": "71bbe1d41587",
+    "why": "translation nahi mili",
+    "tries": 1,
+    "q": "The Kudremukh mines in Karnataka are primarily known for the extraction of which important mineral resource?",
+    "options": [
+      "Bauxite",
+      "Limestone",
+      "Iron Ore",
+      "Copper"
+    ]
+  },
+  {
+    "id": "8752d68a54c7",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "Which of the following is not typically considered a weather element?",
+    "options": [
+      "Temperature",
+      "Humidity",
+      "Soil pH",
+      "Wind"
     ]
   }
 ]

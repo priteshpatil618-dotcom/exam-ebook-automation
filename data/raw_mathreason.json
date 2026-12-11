@@ -373,5 +373,755 @@
     "answer": 4,
     "explanation": "72 के गुणनखंड 9 और 8 हैं। y = 4 और x = 5 प्राप्त करने पर √(8(5) + 6(4)) = √64 = 8 प्राप्त होता है।",
     "topic": "Number System"
+  },
+  {
+    "id": "76fcca149b82",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster.\nRL : OQ :: GO : ?",
+    "options": [
+      "DT",
+      "CT",
+      "DS",
+      "ES"
+    ],
+    "answer": 1,
+    "explanation": "पहले अक्षर में 3 की कमी और 5 की वृद्धि है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "a81ef2ba8efb",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "284 is related to 142 following a certain logic. Following the same logic, 612 is related to 306. To which of the following is 522 related to, following the same logic?\n284, 142 से संबंधित है। उसी तर्क का अनुसरण करते हुए, 612, 306 से संबंधित है। समान तर्क का अनुसरण करते हुए, 522 निम्नलिखित में से किससे संबंधित है?",
+    "options": [
+      "262",
+      "261",
+      "263",
+      "264"
+    ],
+    "answer": 2,
+    "explanation": "दूसरी संख्या पहली संख्या की आधी है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "07d16d028941",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a certain code language,\n‘A + B’ means ‘A is the son of B’,\n‘A - B’ means ‘A is the wife of B’,\n‘A × B’ means ‘A is the brother of B’,\n‘A ÷ B’ means ‘A is the mother of B’.\nBased on this information, how is R related to P if ‘P + Q - R × S’?\nएक विशिष्ट कूट भाषा में,\n‘A + B’ का अर्थ ‘A, B का पुत्र है’,\n‘A - B’ का अर्थ ‘A, B की पत्नी है’,\n‘A × B’ का अर्थ ‘A, B का भाई है’,\n‘A ÷ B’ का अर्थ ‘A, B की माँ है’.\nइस जानकारी के आधार पर, यदि ‘P + Q - R × S’ है, तो R, P से किस प्रकार संबंधित है?",
+    "options": [
+      "Husband’s father / पति के पिता",
+      "Father’s brother / पति के भाई",
+      "Husband’s brother / पति के भाई",
+      "Father / पिता"
+    ],
+    "answer": 1,
+    "explanation": "P, Q का पुत्र है, Q, R की पत्नी है और R, S का भाई है।",
+    "topic": "Blood Relations"
+  },
+  {
+    "id": "84e99e76308c",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a certain code language,\n‘A + B’ means ‘A is the son of B’,\n‘A - B’ means ‘A is the wife of B’,\n‘A × B’ means ‘A is the brother of B’,\n‘A ÷ B’ means ‘A is the mother of B’.\nBased on the above, if ‘P + Q ÷ R - T × M’, which of the following is true?\nएक निश्चित कूट भाषा में,\n‘A + B’ का अर्थ ‘A, B का पुत्र है’,\n‘A - B’ का अर्थ ‘A, B की पत्नी है’,\n‘A × B’ का अर्थ ‘A, B का भाई है’,\n‘A ÷ B’ का अर्थ ‘A, B की माँ है’.\nतो उपरोक्त के आधार पर निम्नलिखित में से कौन-सा सत्य है?",
+    "options": [
+      "M is the sister of T / M, T की बहन है।",
+      "P is the brother of R / P, R का भाई है।",
+      "Q is the mother of R / Q, R की माँ है।",
+      "T is the brother of P / T, P का भाई है।"
+    ],
+    "answer": 2,
+    "explanation": "वंश वृक्ष बनाने पर P, R का भाई सिद्ध होता है।",
+    "topic": "Blood Relations"
+  },
+  {
+    "id": "91a990d64649",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "निम्नलिखित चार शब्दों में से तीन किसी प्रकार एक समान हैं और एक भिन्न है। उस शब्द का चयन कीजिए जो अन्य से भिन्न है।",
+    "options": [
+      "Rice / चावल",
+      "Maize / मक्का",
+      "Bajra / बाजरा",
+      "Wheat / गेहूँ"
+    ],
+    "answer": 4,
+    "explanation": "गेहूँ रबी की फसल है जबकि अन्य खरीफ की हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "1f519152dbb3",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the option in which the numbers are related in the same way as are the numbers of the following set.\n(25, 18, 225)\nउस विकल्प का चयन कीजिए जिसमें संख्याएं उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित समुच्चय की संख्याएं हैं:",
+    "options": [
+      "(9, 16, 170)",
+      "(24, 22, 264)",
+      "(15, 34, 190)",
+      "(17, 15, 220)"
+    ],
+    "answer": 2,
+    "explanation": "पहली और दूसरी संख्या के गुणनफल का आधा तीसरी संख्या है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "dc1172e6d007",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a certain code language ‘SNOW’ is written as ‘HMLD’. How will ‘MIST’ be written as in that language?\nकिसी कुट भाषा में ‘SNOW’ को ‘HMLD’ के रूप में लिखा जाता है। उसी भाषा में ‘MIST’ को कैसे लिखा जाएगा?",
+    "options": [
+      "MQHF",
+      "OSHI",
+      "NQHG",
+      "NRHG"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के विपरीत अक्षर लिखे गए हैं।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "7fbc67a21b08",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a certain code language the word CONCEPT is coded as 56 and SECTOR is coded as 48 then what is the code for ARRIVED?\nएक निश्चित कूट भाषा में CONCEPT शब्द को 56 के रूप में कुटित किया जाता है और SECTOR को 48 के रूप में कुटित किया जाता है, तो ARRIVED के लिए कूट क्या है?",
+    "options": [
+      "77",
+      "70",
+      "56",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों की संख्या को 8 से गुणा किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "22ea61ff83a4",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "If 4 x 9 x 3 = 4 and 5 x 3 x 1 = 3, then 9 x 9 x 7 = ?\nयदि 4 x 9 x 3 = 4 और 5 x 3 x 1 = 3, तो 9 x 9 x 7 = ?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "सभी संख्याओं को जोड़कर उसका वर्गमूल निकाला गया है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "859bcce17115",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "What will come in the place of question marks (?) in the given equation?\n10 ? 0 ? 9 ? 5 = 10\nदिए गए समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा?",
+    "options": [
+      "1) -, + and ÷",
+      "2) +, - and ×",
+      "3) +, × and ÷",
+      "4) ×, + and ÷"
+    ],
+    "answer": 3,
+    "explanation": "तीसरे विकल्प के संकेत रखने पर समीकरण संतुलित होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "b32f4f010379",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the correct combination of mathematical signs to replace (*) signs and to balance the given equation.\n18 * 2 * 864 * 24\n(*) चिन्हों को प्रतिस्थापित करने और दिए गए प्रश्न को संतुलित करने के लिए गणितीय संकेतों का सही संयोजन चुनिए।",
+    "options": [
+      "1) × = ÷",
+      "2) = + +",
+      "3) × = ÷",
+      "4) + - ="
+    ],
+    "answer": 3,
+    "explanation": "तीसरे विकल्प से 36 = 36 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "0f2b2459d20a",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series.\nC _ P _ _ M _ K CMP _ CM _ K",
+    "options": [
+      "MKCPKP",
+      "MKMPKP",
+      "PKCPKP",
+      "CMKCMC"
+    ],
+    "answer": 1,
+    "explanation": "CMPK शब्द की पुनरावृत्ति हो रही है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "3b78af47e1b5",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the figure that will replace the question mark (?) in the following figure series.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "तीर क्लॉकवाइज दिशा में 1, 2, 3 बक्से छोड़कर बढ़ रहा है।",
+    "topic": "Figure Series"
+  },
+  {
+    "id": "118e1f3fca69",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "A series is given, with one number missing. Choose the correct alternative from the given ones that will complete the series.\n0.05, -0.1, ? , -0.4, 0.8",
+    "options": [
+      "-0.2",
+      "0.25",
+      "-0.25",
+      "0.2"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक संख्या में 4 से गुणा किया जा रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "86d525df4000",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the option that is related to the third letter in the same way as the second letter-cluster is related to the first letter-cluster.\nPV : MQ :: FB : ?",
+    "options": [
+      "CX",
+      "DW",
+      "DX",
+      "CW"
+    ],
+    "answer": 4,
+    "explanation": "पहले में -3 और दूसरे में -5 किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "29bbecccc95d",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In the following question, select the odd word pair from the given alternatives.",
+    "options": [
+      "Scooter - Vehicle / स्कूटर - वाहन",
+      "Triangle - Figure / त्रिभुज - आकृति",
+      "Kidney - Organ / किडनी - अंग",
+      "Fruit - Apple / फल - सेब"
+    ],
+    "answer": 4,
+    "explanation": "चौथे विकल्प में क्रम गलत लिखा है, पहले सेब और बाद में फल होना चाहिए था।",
+    "topic": "Classification"
+  },
+  {
+    "id": "1b364c2d1215",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary.\n1. Wrong\n2. Write\n3. West\n4. Wind\n5. Walk",
+    "options": [
+      "53412",
+      "53421",
+      "43512",
+      "54312"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के क्रमानुसार व्यवस्थित करने पर 53421 प्राप्त होता है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "bb3d4fa6b94a",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "The ratio between the present ages of Gaurav and Rohit is 4 : 5. If the difference between their ages is 8 years, what will be the sum of their ages after 4 years?\nगौरव और रोहित की वर्तमान आयु के बीच का अनुपात 4 : 5 है। यदि उनकी आयु के बीच का अंतर 8 वर्ष है, तो 4 वर्ष बाद उनकी आयु का योग क्या होगा?",
+    "options": [
+      "80 years / 80 वर्ष",
+      "72 years / 72 वर्ष",
+      "65 years / 65 वर्ष",
+      "68 years / 68 वर्ष"
+    ],
+    "answer": 1,
+    "explanation": "x का मान 8 आने पर वर्तमान आयु 32 और 40 वर्ष होगी, 4 वर्ष बाद योग 80 होगा।",
+    "topic": "Age Problems"
+  },
+  {
+    "id": "1ec02c71ec83",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In the following question, from the given alternative words, select the word which cannot be formed using the letters of the given word.\nSuperconductors",
+    "options": [
+      "Sports",
+      "Spunt",
+      "Stern",
+      "Spectrum"
+    ],
+    "answer": 4,
+    "explanation": "Spectrum शब्द में M अक्षर का प्रयोग हुआ है जो दिए गए शब्द में नहीं है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "534ea956a108",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the option which is related to the third word in the same way as the second word is related to the first word.\nYearn : Crave :: Haste : ?",
+    "options": [
+      "Alacrity / तत्परता",
+      "Hanker / तरसना",
+      "Delay / विलम्ब",
+      "Leisure / विश्राम"
+    ],
+    "answer": 1,
+    "explanation": "दोनों शब्द एक-दूसरे के पर्यायवाची हैं।",
+    "topic": "Synonyms Analogy"
+  },
+  {
+    "id": "a73f701381cd",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "MONDAY : RJSIVD :: TROUBLE : ?",
+    "options": [
+      "XWJPFQJ",
+      "YVJPFQZ",
+      "YWJPGQZ",
+      "CWJQGQX"
+    ],
+    "answer": 3,
+    "explanation": "स्वर में -5 और व्यंजन में +5 किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "1b5a0310c167",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a family of four persons there is only one child. B is A’s wife and D’s daughter. If C is A’s daughter, how is C related to D?\nचार व्यक्तियों के एक परिवार में केवल एक बच्चा है। B, A की पत्नी और D की पुत्री है। यदि C, A की पुत्री है, तो C, D से किस प्रकार संबंधित है?",
+    "options": [
+      "Son’s son / पुत्र का पुत्र",
+      "Daughter’s daughter / पुत्री की पुत्री",
+      "Daughter / पुत्री",
+      "Son / पुत्र"
+    ],
+    "answer": 2,
+    "explanation": "C, D की बेटी की बेटी लगती है।",
+    "topic": "Blood Relations"
+  },
+  {
+    "id": "6d79bad9eda5",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\n3, 7, 15, 31, 63, 127, 255, ?",
+    "options": [
+      "520",
+      "510",
+      "511",
+      "560"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक संख्या को दोगुنا करके 1 जोड़ा गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "b937a872cd0f",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Study the pattern given below carefully and select the number from the options that will come in place of the question mark (?) in it?",
+    "options": [
+      "33",
+      "94",
+      "21",
+      "23"
+    ],
+    "answer": 1,
+    "explanation": "पहली दो संख्याओं के गुणनफल में तीसरी संख्या जोड़ी गई है।",
+    "topic": "Missing Numbers"
+  },
+  {
+    "id": "7803a17bb361",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In the following question, select the odd letters from the given alternatives.",
+    "options": [
+      "BOH",
+      "ERK",
+      "HVO",
+      "KXR"
+    ],
+    "answer": 4,
+    "explanation": "चौथे विकल्प को छोड़कर बाकी सभी में स्वर मौजूद है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "3cbb42e45a98",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Four letter-clusters have been given in the options, out of which three letter-clusters are alike in some manner and one is different. Select the letter-cluster that is different.",
+    "options": [
+      "JGDA",
+      "GDBY",
+      "UROL",
+      "QNKH"
+    ],
+    "answer": 2,
+    "explanation": "दूसरे विकल्प को छोड़कर बाकी सभी में -3 का अंतर है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "14542519d1d7",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the odd word from the given alternatives.",
+    "options": [
+      "Batsman / बल्लेबाज",
+      "Umpire / अंपायर",
+      "Bowler / गेंदबाज",
+      "Wicket-keeper / विकेटकीपर"
+    ],
+    "answer": 2,
+    "explanation": "अंपायर खेल का हिस्सा नहीं बल्कि निर्णय लेने वाला अधिकारी होता है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "710cba692ac8",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "Given, x + 1/x = 6, then determine the value of x^2 + 1/x^2.\nदिया है, x + 1/x = 6, तो x^2 + 1/x^2 का मान ज्ञात कीजिए।",
+    "options": [
+      "32",
+      "36",
+      "34",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "x + 1/x = a दिया हो तो x^2 + 1/x^2 का मान a^2 - 2 होता है, यानी 6^2 - 2 = 34.",
+    "topic": "Algebra"
+  },
+  {
+    "id": "378f1ad9a773",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A marathon runner's average speed for a certain number of races is 15 km/h. If in the next race they average 25 km/h, the overall average speed becomes 16 km/h. How many races did they run earlier?\nएक मैराथन धावक की कुछ दौड़ों में औसत गति 15 किमी/घंटा है। यदि अगली दौड़ में उनकी औसत गति 25 किमी/घंटा हो जाती है, तो समग्र औसत गति 16 किमी/घंटा हो जाती है। उन्होंने पहले कितनी दौड़ें दौड़ीं?",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "एलिगेशन विधि का उपयोग करके n का मान 9 प्राप्त होता है।",
+    "topic": "Average & Speed"
+  },
+  {
+    "id": "666b1126fe76",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "What is the equation of line through (0, -4) with slope 3?\n(0, -4) से गुजरने वाली और ढलान 3 वाली रेखा का समीकरण क्या है?",
+    "options": [
+      "y = 3x - 4",
+      "y = 3x + 4",
+      "y = -3x - 4",
+      "y = x - 3"
+    ],
+    "answer": 1,
+    "explanation": "y = mx + c के अनुसार, m = 3 और c = -4 रखने पर y = 3x - 4 समीकरण बनता है।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "05c18fca78ca",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "The compound interest on a sum at 20% p.a. for 1 1/2 years, compounded yearly, is 6,600. Find the principal.\nकिसी धनराशि पर 20% प्रति वर्ष की दर से 1 1/2 वर्षों के लिए चक्रवृद्धि ब्याज, वार्षिक रूप से संयोजित होने पर, 6,600 है। मूलधन ज्ञात कीजिए।",
+    "options": [
+      "20,625",
+      "20,000",
+      "21,000",
+      "19,800"
+    ],
+    "answer": 3,
+    "explanation": "सफलतापूर्वक दरों के अनुपात का उपयोग करके मूलधन 20,000 प्राप्त होता है।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "c858d6530fe8",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "The average of 11 numbers is 80. The average of the first four numbers is 70. The average of the next four numbers is 20% lower than the average of the first four numbers. The 9th number is 1 less than the 11th number, and the 10th number is 2 greater than the 11th number. What is the average of the 9th and 10th numbers?\n11 संख्याओं का औसत 80 है। पहली चार संख्याओं का औसत 70 है। अगली चार संख्याओं का औसत पहली चार संख्याओं के औसत से 20% कम है। 9वीं संख्या 11वीं संख्या से 1 कम है, और 10वीं संख्या 11वीं संख्या से 2 अधिक है। 9वीं और 10वीं संख्याओं का औसत क्या है?",
+    "options": [
+      "125.5",
+      "126",
+      "125",
+      "124.5"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के योग से समीकरण हल करने पर x का मान 125 प्राप्त होता है, जिससे औसत 125.5 आता है।",
+    "topic": "Average"
+  },
+  {
+    "id": "29c66980eb6d",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "If the compound interest on a certain sum at 10% per annum for 3 years is 3,310, find the simple interest on the same sum at the same rate and for the same period.\nयदि किसी निश्चित राशि पर 10% प्रति वर्ष की दर से 3 वर्षों का चक्रवृद्धि ब्याज 3,310 है, तो उसी राशि पर समान दर और समान अवधि के लिए साधारण ब्याज ज्ञात कीजिए।",
+    "options": [
+      "3,000",
+      "3,100",
+      "3,250",
+      "3,300"
+    ],
+    "answer": 1,
+    "explanation": "मूलधन 10,000 प्राप्त होता है जिस पर 3 वर्ष का 10% साधारण ब्याज 3,000 होगा।",
+    "topic": "Simple & Compound Interest"
+  },
+  {
+    "id": "d8a61a2e0eda",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "If a circular patio has an area of 616 m^2, what is the radius of the patio?\nयदि एक वृत्ताकार आंगन का क्षेत्रफल 616 m^2 है, तो आंगन की त्रिज्या क्या है?",
+    "options": [
+      "12 m / 12 मी",
+      "14 m / 14 मी",
+      "16 m / 16 मी",
+      "18 m / 18 मी"
+    ],
+    "answer": 2,
+    "explanation": "वृत्त के क्षेत्रफल πr^2 = 616 में मान रखने पर r = 14 मीटर प्राप्त होता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "25da73667722",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "The ratio of the circumferences of two circular gear wheels is 7:11. If the larger gear wheel has a radius of 33 cm, what is the radius of the smaller gear wheel?\nदो वृत्ताकार गियर पहियों की परिधियों का अनुपात 7:11 है। यदि बड़े गियर पहिये की त्रिज्या 33 सेमी है, तो छोटे गियर पहिये की त्रिज्या क्या है?",
+    "options": [
+      "21 cm / 21 सेमी",
+      "20 cm / 20 सेमी",
+      "22 cm / 22 सेमी",
+      "25 cm / 25 सेमी"
+    ],
+    "answer": 1,
+    "explanation": "परिधियों का अनुपात ही त्रिज्याओं का अनुपात होता है, जिससे छोटे गियर की त्रिज्या 21 सेमी आती है।",
+    "topic": "Ratio & Proportion"
+  },
+  {
+    "id": "517bdd351c01",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A circular path surrounds a fountain. The outer radius is 5 meters and the inner radius is 3 meters. What percentage of the full outer circle's area is the path?\nएक वृत्ताकार पथ एक फव्वारे को घेरता है। बाहरी त्रिज्या 5 मीटर और आंतरिक त्रिज्या 3 मीटर है। पूरे बाहरी वृत्त के क्षेत्रफल का कितना प्रतिशत पथ है?",
+    "options": [
+      "56%",
+      "60%",
+      "64%",
+      "72%"
+    ],
+    "answer": 3,
+    "explanation": "पथ का क्षेत्रफल (16π) बाहरी वृत्त के क्षेत्रफल (25π) का 64% है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "0d5aa1c8e31a",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "Three varieties of pulses costing 50/kg, 60/kg, and a third unknown price are mixed in the ratio 1:1:2. If the resulting mixture is sold at 72/kg, making a profit of 20% on the cost price, what is the price of the third variety of pulse per kg?\nतीन प्रकार की दालें जिनकी कीमत 50/kg, 60/kg है, और एक तीसरी अज्ञात कीमत वाली दाल को 1:1:2 के अनुपात में मिलाया जाता है। यदि परिणामी मिश्रण को 72/kg पर बेचा जाता है, जिससे क्रय मूल्य पर 20% का लाभ होता है, तो तीसरी प्रकार की दाल की कीमत प्रति kg क्या है?",
+    "options": [
+      "65",
+      "60",
+      "62.5",
+      "70"
+    ],
+    "answer": 1,
+    "explanation": "मिश्रण का क्रय मूल्य 60 निकालने के बाद औसत मूल्य समीकरण से तीसरी दाल का मूल्य 65 आता है।",
+    "topic": "Alligation & Mixture"
+  },
+  {
+    "id": "f288732a4d08",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A 60-liter solution contains alcohol and water in the ratio 7:5. If 12 liters of this solution are removed and replaced with 6 liters of pure water, what is the new ratio of alcohol to water in the final solution?\nएक 60-लीटर घोल में अल्कोहल और पानी का अनुपात 7:5 है। यदि इस घोल में से 12 लीटर निकाल दिया जाता है और 6 लीटर शुद्ध पानी से बदल दिया जाता है, तो अंतिम घोल में अल्कोहल और पानी का नया अनुपात क्या है?",
+    "options": [
+      "14:13",
+      "7:5",
+      "8:5",
+      "3:8"
+    ],
+    "answer": 1,
+    "explanation": "मात्रा घटाने और पानी मिलाने के बाद अल्कोहल 28 और पानी 26 बचता है, जिससे अनुपात 14:13 बनता है।",
+    "topic": "Ratio & Mixture"
+  },
+  {
+    "id": "b5ceea02ef85",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "Determine the ratio of the total number of students who drink Coffee to the total number of students who drink Tea in a survey of 100 students, given: Drink C and T: 30; Drink C but not T: 40; Drink T but not C: 15; Drink neither: 15.\n100 छात्रों के एक सर्वेक्षण में, कॉफी पीने वाले छात्रों की कुल संख्या का चाय पीने वाले छात्रों की कुल संख्या से अनुपात ज्ञात कीजिए। दिया गया है: C और T पीने वाले: 30; C पीने वाले लेकिन T नहीं: 40; T पीने वाले लेकिन C नहीं: 15; कोई भी नहीं पीने वाले: 15।",
+    "options": [
+      "14:9",
+      "9:14",
+      "7:5",
+      "11:8"
+    ],
+    "answer": 1,
+    "explanation": "कॉफी पीने वाले कुल छात्र 70 और चाय पीने वाले कुल छात्र 45 हैं, जिससे अनुपात 14:9 बनता है।",
+    "topic": "Set Theory & Venn Diagram"
+  },
+  {
+    "id": "1a009ebd6ff2",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "In an election, 90% of eligible voters cast their votes. Of these votes, 10% were declared invalid. If a losing candidate received 12,960 votes, which accounted for 40% of the total valid votes, what was the total number of eligible voters enrolled?\nएक चुनाव में, 90% योग्य मतदाताओं ने अपने वोट डाले। इन वोटों में से, 10% को अमान्य घोषित कर दिया गया। यदि एक हारने वाले उम्मीदवार को 12,960 वोट मिले, जो कुल वैध वोटों का 40% था, तो नामांकित योग्य मतदाताओं की कुल संख्या क्या थी?",
+    "options": [
+      "38,000",
+      "40,000",
+      "42,000",
+      "45,000"
+    ],
+    "answer": 2,
+    "explanation": "वैध वोटों की कुल संख्या 32,400 आती है, जिससे कुल मतदाता 40,000 निकलते हैं।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "8d293e8c0aec",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A grocer bought 20 kg of wheat type P at 50 per kg and 30 kg of wheat type Q at 80 per kg. He mixed them and sold the entire mixture at 70 per kg. Calculate his total profit or loss.\nएक किराने वाले ने 20 किलो गेहूं प्रकार P को 50 रुपये प्रति किलो और 30 किलो गेहूं प्रकार Q को 80 रुपये प्रति किलो पर खरीदा। उसने उन्हें मिलाया और पूरे मिश्रण को 70 रुपये प्रति किलो पर बेच दिया। उसका कुल लाभ या हानि ज्ञात कीजिए।",
+    "options": [
+      "Profit of 100 / 100 का लाभ",
+      "Loss of 100 / 100 की हानि",
+      "Profit of 50 / 50 का लाभ",
+      "No profit/loss / कोई लाभ/हानि नहीं"
+    ],
+    "answer": 1,
+    "explanation": "कुल क्रय मूल्य 3400 और कुल विक्रय मूल्य 3500 है, जिससे 100 रुपये का लाभ होता है।",
+    "topic": "Profit & Loss"
+  },
+  {
+    "id": "5a7da7b51ef5",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A seller sold three paintings, D, E, and F, with their selling prices in the ratio 2:3:5. He made a profit of 20% on item D, suffered a loss of 10% on item E, and made a profit of 25% on item F. What was his approximate percentage gain or loss in the overall deal?\nएक विक्रेता ने तीन पेंटिंग, D, E, और F, को 2:3:5 के अनुपात में उनके विक्रय मूल्यों पर बेचा। उसने वस्तु D पर 20% का लाभ कमाया, वस्तु E पर 10% की हानि हुई, और वस्तु F पर 25% का लाभ कमाया। समग्र सौदे में उसका अनुमानित प्रतिशत लाभ या हानि क्या थी?",
+    "options": [
+      "10% gain / 10% लाभ",
+      "11.11% gain / 11.11% लाभ",
+      "9.5% loss / 9.5% हानि",
+      "12.0% gain / 12.0% लाभ"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए क्रय और विक्रय मूल्यों के आधार पर कुल लाभ प्रतिशत निकाला जाता है।",
+    "topic": "Profit & Loss"
+  },
+  {
+    "id": "614f15de4bdf",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "C invests 50,000, while D invests 70,000. D receives an additional 10% of the total profit for administration. The total profit is 80,000. What is D's share?\nC 50,000 का निवेश करता है, जबकि D 70,000 का निवेश करता है। D को प्रशासन के लिए कुल लाभ का अतिरिक्त 10% प्राप्त होता है। कुल लाभ 80,000 है। D का हिस्सा क्या है?",
+    "options": [
+      "45,000",
+      "48,000",
+      "50,000",
+      "52,000"
+    ],
+    "answer": 2,
+    "explanation": "80,000 में से 10% (8,000) D को प्रशासन का मिलता है और शेष का अनुपात 5:7 से D का हिस्सा 42,000 होता है, कुल मिलाकर 50,000।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "eb71b46736f8",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "Ken and Lisa started a business with 80,000 and 120,000 respectively. After 3 months, Ken added 40,000 more. After 9 months (from the start), Lisa withdrew 60,000. What is the profit-sharing ratio at the end of 1 year?\nकेन और लिसा ने क्रमशः 80,000 और 120,000 के साथ एक व्यवसाय शुरू किया। 3 महीने बाद, केन ने 40,000 और जोड़े। 9 महीने बाद (शुरुआत से), लिसा ने 60,000 निकाल लिए। 1 वर्ष के अंत में लाभ-साझाकरण अनुपात क्या है?",
+    "options": [
+      "22:21",
+      "21:22",
+      "11:10",
+      "10:11"
+    ],
+    "answer": 1,
+    "explanation": "निवेश और महीनों के गुणनफल से केन और लिसा का अनुपात 22:21 आता है।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "d5b55b87258c",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "Simplify: (5 + 3.2) - 3/4\nसरल करें: (5 + 3.2) - 3/4",
+    "options": [
+      "7.5",
+      "7.45",
+      "8",
+      "7.25"
+    ],
+    "answer": 2,
+    "explanation": "8.2 में से 0.75 घटाने पर 7.45 प्राप्त होता है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "b4bf67e17417",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "Evaluate the expression: (1 / (6 - 5)) + (1 / (5 - 4)) + (1 / (4 - 3)) - 3 = ?\nव्यंजक का मूल्यांकन करें: (1 / (6 - 5)) + (1 / (5 - 4)) + (1 / (4 - 3)) - 3 = ?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक हर 1 है, जिससे 1 + 1 + 1 - 3 = 0 प्राप्त होता है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "0ae039b5121d",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "What is the value of 6 + 66 + 666 + 6666?\n6 + 66 + 666 + 6666 का मान क्या है?",
+    "options": [
+      "7398",
+      "7404",
+      "7390",
+      "7500"
+    ],
+    "answer": 2,
+    "explanation": "सभी संख्याओं को जोड़ने पर 7404 प्राप्त होता है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "5d1b3242d6d0",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A cyclist travels from his house to the park. If he travels at a speed of 20 km/h, he arrives 15 minutes late. If he travels at a speed of 30km/h, he arrives 15 minutes early. What is the distance (in km) between the house and the park?\nएक साइकिल चालक अपने घर से पार्क तक जाता है। यदि वह 20 किमी/घंटा की गति से यात्रा करता है, तो वह 15 मिनट देरी से पहुंचता है। यदि वह 30 किमी/घंटा की गति से यात्रा करता है, तो वह 15 मिनट पहले पहुंचता है। घर और पार्क के बीच की दूरी (किमी में) क्या है?",
+    "options": [
+      "25 km / 25 किमी",
+      "30 km / 30 किमी",
+      "35 km / 35 किमी",
+      "40 km / 40 किमी"
+    ],
+    "answer": 2,
+    "explanation": "समय का अंतर 30 मिनट ( 1/2 घंटा) रखकर दूरी का सूत्र लगाने पर 30 किमी दूरी आती है।",
+    "topic": "Speed, Time & Distance"
+  },
+  {
+    "id": "83ca9239e3ff",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A submarine travels a specific distance at a speed of 180 knots over the course of 8 hours. To cover the same distance in just 3 hours, it needs to travel at a speed of:\nएक पनडुब्बी 8 घंटे में 180 समुद्री मील की गति से एक निश्चित दूरी तय करती है। उसी दूरी को केवल 3 घंटे में तय करने के लिए, इसे किस गति से यात्रा करने की आवश्यकता है?",
+    "options": [
+      "540 knots / 540 समुद्री मील",
+      "480 knots / 480 समुद्री मील",
+      "400 knots / 400 समुद्री मील",
+      "450 knots / 450 समुद्री मील"
+    ],
+    "answer": 2,
+    "explanation": "कुल दूरी 180 × 8 है जिसे 3 से भाग देने पर 480 समुद्री मील प्रति घंटा गति आती है।",
+    "topic": "Speed, Time & Distance"
+  },
+  {
+    "id": "55db6cbd1594",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "Worker X paints a fence in 10 days while Worker Y can strip the paint in 5 days. X has worked for 5 days and then Y joined to work with X for another 1 day only. In how many days will X alone finish painting the remaining fence?\nकर्मचारी X एक बाड़ को 10 दिनों में पेंट कर सकता है जबकि कर्मचारी Y 5 दिनों में पेंट को हटा सकता है। X ने 5 दिनों तक काम किया और फिर Y केवल 1 दिन के लिए X के साथ काम करने के लिए शामिल हो गया। X अकेले शेष बाड़ को कितने दिनों में पेंट कर पाएगा?",
+    "options": [
+      "5 days / 5 दिन",
+      "6 days / 6 दिन",
+      "7 days / 7 दिन",
+      "8 days / 8 दिन"
+    ],
+    "answer": 2,
+    "explanation": "X द्वारा 5 दिन और एक दिन दोनों के साथ काम करने के बाद बचा हुआ काम 6 दिन में X अकेला पूरा करेगा।",
+    "topic": "Time & Work"
   }
 ]

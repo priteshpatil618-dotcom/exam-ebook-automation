@@ -2,10 +2,10 @@
   "exam_key": "chsl",
   "books": {
     "gkgs": {
-      "question_count": 1283
+      "question_count": 1338
     },
     "mathreason": {
-      "question_count": 25
+      "question_count": 75
     }
   }
 }

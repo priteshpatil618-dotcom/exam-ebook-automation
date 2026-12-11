@@ -40,55 +40,63 @@
     "why": "numbers badle"
   },
   "ede3c50b3d6c": {
+    "tries": 5,
+    "why": "sawal me English shabd"
+  },
+  "6e2856e171f5": {
     "tries": 4,
     "why": "sawal me English shabd"
   },
-  "cdb98d821301": {
-    "tries": 4,
-    "why": "arth: Rajya Sabha time period for Money Bill is 14 days, not 1 month."
-  },
-  "030a26cee043": {
-    "tries": 3,
-    "why": "arth: Startup India was launched in 2016, but options might have mismatched dates."
-  },
-  "6e2856e171f5": {
-    "tries": 3,
-    "why": "translation nahi mili"
-  },
-  "58e82bc30002": {
-    "tries": 2,
-    "why": "arth: Turk translated incorrectly as 'तर्क' instead of 'तुर्क'."
-  },
   "50a46e0d92a2": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "67d95e5f24e4": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "858fef64937f": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "6d6f52aa2b3a": {
-    "tries": 2,
-    "why": "arth: Typo in option 2: कापद्यासमोर instead of कायद्यासमोर."
+    "tries": 3,
+    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda."
   },
   "a2ecd22ba883": {
-    "tries": 2,
-    "why": "arth: Typo in option 1: कापद्यासमोर instead of कायद्यासमोर."
-  },
-  "1ef6a54dd47b": {
-    "tries": 2,
-    "why": "arth: Option 4 translated incorrectly as unnatural broken Marathi."
+    "tries": 3,
+    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda."
   },
   "d551f4d4a0b2": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
-  "dddee26a4617": {
+  "ebe006d25aae": {
     "tries": 1,
-    "why": "arth: Question uses Hindi words instead of proper Marathi."
+    "why": "arth: Source asks for word not added, but Marathi asks for added."
+  },
+  "8e5e8923a86e": {
+    "tries": 1,
+    "why": "arth: Question phrasing is grammatically incorrect and mixes concepts."
+  },
+  "c9d8226cda4a": {
+    "tries": 1,
+    "why": "akshar/script galat"
+  },
+  "4763f597540d": {
+    "tries": 1,
+    "why": "arth: First option translation is unnatural and misses the correct explanation relation."
+  },
+  "0088cbfdb39d": {
+    "tries": 1,
+    "why": "arth: Reason states Chotanagpur is drained by Chambal and Betwa which is false"
+  },
+  "343ec5975545": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "71bbe1d41587": {
+    "tries": 1,
+    "why": "translation nahi mili"
+  },
+  "8752d68a54c7": {
+    "tries": 1,
+    "why": "options me English shabd"
   }
 }

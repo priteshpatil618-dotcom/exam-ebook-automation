@@ -151,5 +151,458 @@
       "note": "",
       "exp_answer": 4
     }
+  },
+  {
+    "id": "07d16d028941",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a certain code language,\n‘A + B’ means ‘A is the son of B’,\n‘A - B’ means ‘A is the wife of B’,\n‘A × B’ means ‘A is the brother of B’,\n‘A ÷ B’ means ‘A is the mother of B’.\nBased on this information, how is R related to P if ‘P + Q - R × S’?\nएक विशिष्ट कूट भाषा में,\n‘A + B’ का अर्थ ‘A, B का पुत्र है’,\n‘A - B’ का अर्थ ‘A, B की पत्नी है’,\n‘A × B’ का अर्थ ‘A, B का भाई है’,\n‘A ÷ B’ का अर्थ ‘A, B की माँ है’.\nइस जानकारी के आधार पर, यदि ‘P + Q - R × S’ है, तो R, P से किस प्रकार संबंधित है?",
+    "options": [
+      "Husband’s father / पति के पिता",
+      "Father’s brother / पति के भाई",
+      "Husband’s brother / पति के भाई",
+      "Father / पिता"
+    ],
+    "answer": 1,
+    "explanation": "P, Q का पुत्र है, Q, R की पत्नी है और R, S का भाई है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "91a990d64649",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "निम्नलिखित चार शब्दों में से तीन किसी प्रकार एक समान हैं और एक भिन्न है। उस शब्द का चयन कीजिए जो अन्य से भिन्न है।",
+    "options": [
+      "Rice / चावल",
+      "Maize / मक्का",
+      "Bajra / बाजरा",
+      "Wheat / गेहूँ"
+    ],
+    "answer": 4,
+    "explanation": "गेहूँ रबी की फसल है जबकि अन्य खरीफ की हैं।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "dc1172e6d007",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a certain code language ‘SNOW’ is written as ‘HMLD’. How will ‘MIST’ be written as in that language?\nकिसी कुट भाषा में ‘SNOW’ को ‘HMLD’ के रूप में लिखा जाता है। उसी भाषा में ‘MIST’ को कैसे लिखा जाएगा?",
+    "options": [
+      "MQHF",
+      "OSHI",
+      "NQHG",
+      "NRHG"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के विपरीत अक्षर लिखे गए हैं।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "7fbc67a21b08",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a certain code language the word CONCEPT is coded as 56 and SECTOR is coded as 48 then what is the code for ARRIVED?\nएक निश्चित कूट भाषा में CONCEPT शब्द को 56 के रूप में कुटित किया जाता है और SECTOR को 48 के रूप में कुटित किया जाता है, तो ARRIVED के लिए कूट क्या है?",
+    "options": [
+      "77",
+      "70",
+      "56",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों की संख्या को 8 से गुणा किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "22ea61ff83a4",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "If 4 x 9 x 3 = 4 and 5 x 3 x 1 = 3, then 9 x 9 x 7 = ?\nयदि 4 x 9 x 3 = 4 और 5 x 3 x 1 = 3, तो 9 x 9 x 7 = ?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "सभी संख्याओं को जोड़कर उसका वर्गमूल निकाला गया है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "859bcce17115",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "What will come in the place of question marks (?) in the given equation?\n10 ? 0 ? 9 ? 5 = 10\nदिए गए समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा?",
+    "options": [
+      "1) -, + and ÷",
+      "2) +, - and ×",
+      "3) +, × and ÷",
+      "4) ×, + and ÷"
+    ],
+    "answer": 3,
+    "explanation": "तीसरे विकल्प के संकेत रखने पर समीकरण संतुलित होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "b32f4f010379",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the correct combination of mathematical signs to replace (*) signs and to balance the given equation.\n18 * 2 * 864 * 24\n(*) चिन्हों को प्रतिस्थापित करने और दिए गए प्रश्न को संतुलित करने के लिए गणितीय संकेतों का सही संयोजन चुनिए।",
+    "options": [
+      "1) × = ÷",
+      "2) = + +",
+      "3) × = ÷",
+      "4) + - ="
+    ],
+    "answer": 3,
+    "explanation": "तीसरे विकल्प से 36 = 36 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "3b78af47e1b5",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the figure that will replace the question mark (?) in the following figure series.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "तीर क्लॉकवाइज दिशा में 1, 2, 3 बक्से छोड़कर बढ़ रहा है।",
+    "topic": "Figure Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "Missing image."
+    }
+  },
+  {
+    "id": "118e1f3fca69",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "A series is given, with one number missing. Choose the correct alternative from the given ones that will complete the series.\n0.05, -0.1, ? , -0.4, 0.8",
+    "options": [
+      "-0.2",
+      "0.25",
+      "-0.25",
+      "0.2"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक संख्या में 4 से गुणा किया जा रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "86d525df4000",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Select the option that is related to the third letter in the same way as the second letter-cluster is related to the first letter-cluster.\nPV : MQ :: FB : ?",
+    "options": [
+      "CX",
+      "DW",
+      "DX",
+      "CW"
+    ],
+    "answer": 4,
+    "explanation": "पहले में -3 और दूसरे में -5 किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1b364c2d1215",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary.\n1. Wrong\n2. Write\n3. West\n4. Wind\n5. Walk",
+    "options": [
+      "53412",
+      "53421",
+      "43512",
+      "54312"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के क्रमानुसार व्यवस्थित करने पर 53421 प्राप्त होता है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "bb3d4fa6b94a",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "The ratio between the present ages of Gaurav and Rohit is 4 : 5. If the difference between their ages is 8 years, what will be the sum of their ages after 4 years?\nगौरव और रोहित की वर्तमान आयु के बीच का अनुपात 4 : 5 है। यदि उनकी आयु के बीच का अंतर 8 वर्ष है, तो 4 वर्ष बाद उनकी आयु का योग क्या होगा?",
+    "options": [
+      "80 years / 80 वर्ष",
+      "72 years / 72 वर्ष",
+      "65 years / 65 वर्ष",
+      "68 years / 68 वर्ष"
+    ],
+    "answer": 1,
+    "explanation": "x का मान 8 आने पर वर्तमान आयु 32 और 40 वर्ष होगी, 4 वर्ष बाद योग 80 होगा।",
+    "topic": "Age Problems",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "a73f701381cd",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "MONDAY : RJSIVD :: TROUBLE : ?",
+    "options": [
+      "XWJPFQJ",
+      "YVJPFQZ",
+      "YWJPGQZ",
+      "CWJQGQX"
+    ],
+    "answer": 3,
+    "explanation": "स्वर में -5 और व्यंजन में +5 किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1b5a0310c167",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "In a family of four persons there is only one child. B is A’s wife and D’s daughter. If C is A’s daughter, how is C related to D?\nचार व्यक्तियों के एक परिवार में केवल एक बच्चा है। B, A की पत्नी और D की पुत्री है। यदि C, A की पुत्री है, तो C, D से किस प्रकार संबंधित है?",
+    "options": [
+      "Son’s son / पुत्र का पुत्र",
+      "Daughter’s daughter / पुत्री की पुत्री",
+      "Daughter / पुत्री",
+      "Son / पुत्र"
+    ],
+    "answer": 2,
+    "explanation": "C, D की बेटी की बेटी लगती है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "6d79bad9eda5",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\n3, 7, 15, 31, 63, 127, 255, ?",
+    "options": [
+      "520",
+      "510",
+      "511",
+      "560"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b937a872cd0f",
+    "video": "uWPEBzZN0Q8",
+    "book": "mathreason",
+    "q": "Study the pattern given below carefully and select the number from the options that will come in place of the question mark (?) in it?",
+    "options": [
+      "33",
+      "94",
+      "21",
+      "23"
+    ],
+    "answer": 1,
+    "explanation": "पहली दो संख्याओं के गुणनफल में तीसरी संख्या जोड़ी गई है।",
+    "topic": "Missing Numbers",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Image missing for pattern"
+    }
+  },
+  {
+    "id": "666b1126fe76",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "What is the equation of line through (0, -4) with slope 3?\n(0, -4) से गुजरने वाली और ढलान 3 वाली रेखा का समीकरण क्या है?",
+    "options": [
+      "y = 3x - 4",
+      "y = 3x + 4",
+      "y = -3x - 4",
+      "y = x - 3"
+    ],
+    "answer": 1,
+    "explanation": "y = mx + c के अनुसार, m = 3 और c = -4 रखने पर y = 3x - 4 समीकरण बनता है।",
+    "topic": "Coordinate Geometry",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "05c18fca78ca",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "The compound interest on a sum at 20% p.a. for 1 1/2 years, compounded yearly, is 6,600. Find the principal.\nकिसी धनराशि पर 20% प्रति वर्ष की दर से 1 1/2 वर्षों के लिए चक्रवृद्धि ब्याज, वार्षिक रूप से संयोजित होने पर, 6,600 है। मूलधन ज्ञात कीजिए।",
+    "options": [
+      "20,625",
+      "20,000",
+      "21,000",
+      "19,800"
+    ],
+    "answer": 3,
+    "explanation": "सफलतापूर्वक दरों के अनुपात का उपयोग करके मूलधन 20,000 प्राप्त होता है।",
+    "topic": "Compound Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "c858d6530fe8",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "The average of 11 numbers is 80. The average of the first four numbers is 70. The average of the next four numbers is 20% lower than the average of the first four numbers. The 9th number is 1 less than the 11th number, and the 10th number is 2 greater than the 11th number. What is the average of the 9th and 10th numbers?\n11 संख्याओं का औसत 80 है। पहली चार संख्याओं का औसत 70 है। अगली चार संख्याओं का औसत पहली चार संख्याओं के औसत से 20% कम है। 9वीं संख्या 11वीं संख्या से 1 कम है, और 10वीं संख्या 11वीं संख्या से 2 अधिक है। 9वीं और 10वीं संख्याओं का औसत क्या है?",
+    "options": [
+      "125.5",
+      "126",
+      "125",
+      "124.5"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के योग से समीकरण हल करने पर x का मान 125 प्राप्त होता है, जिससे औसत 125.5 आता है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "1a009ebd6ff2",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "In an election, 90% of eligible voters cast their votes. Of these votes, 10% were declared invalid. If a losing candidate received 12,960 votes, which accounted for 40% of the total valid votes, what was the total number of eligible voters enrolled?\nएक चुनाव में, 90% योग्य मतदाताओं ने अपने वोट डाले। इन वोटों में से, 10% को अमान्य घोषित कर दिया गया। यदि एक हारने वाले उम्मीदवार को 12,960 वोट मिले, जो कुल वैध वोटों का 40% था, तो नामांकित योग्य मतदाताओं की कुल संख्या क्या थी?",
+    "options": [
+      "38,000",
+      "40,000",
+      "42,000",
+      "45,000"
+    ],
+    "answer": 2,
+    "explanation": "वैध वोटों की कुल संख्या 32,400 आती है, जिससे कुल मतदाता 40,000 निकलते हैं।",
+    "topic": "Percentage",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "83ca9239e3ff",
+    "video": "FRUgLzUfbQg",
+    "book": "mathreason",
+    "q": "A submarine travels a specific distance at a speed of 180 knots over the course of 8 hours. To cover the same distance in just 3 hours, it needs to travel at a speed of:\nएक पनडुब्बी 8 घंटे में 180 समुद्री मील की गति से एक निश्चित दूरी तय करती है। उसी दूरी को केवल 3 घंटे में तय करने के लिए, इसे किस गति से यात्रा करने की आवश्यकता है?",
+    "options": [
+      "540 knots / 540 समुद्री मील",
+      "480 knots / 480 समुद्री मील",
+      "400 knots / 400 समुद्री मील",
+      "450 knots / 450 समुद्री मील"
+    ],
+    "answer": 2,
+    "explanation": "कुल दूरी 180 × 8 है जिसे 3 से भाग देने पर 480 समुद्री मील प्रति घंटा गति आती है।",
+    "topic": "Speed, Time & Distance",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
   }
 ]

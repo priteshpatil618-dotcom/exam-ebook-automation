@@ -22,5 +22,29 @@
       "6 6/11 days",
       "5 5/17 days"
     ]
+  },
+  {
+    "id": "1ec02c71ec83",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In the following question, from the given alternative words, select the word which cannot be formed using the letters of the given word.\nSuperconductors",
+    "options": [
+      "Sports",
+      "Spunt",
+      "Stern",
+      "Spectrum"
+    ]
+  },
+  {
+    "id": "534ea956a108",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Select the option which is related to the third word in the same way as the second word is related to the first word.\nYearn : Crave :: Haste : ?",
+    "options": [
+      "Alacrity / तत्परता",
+      "Hanker / तरसना",
+      "Delay / विलम्ब",
+      "Leisure / विश्राम"
+    ]
   }
 ]

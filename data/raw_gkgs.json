@@ -19243,5 +19243,830 @@
     "answer": 3,
     "explanation": "ग्यारहवीं पंचवर्षीय योजना का मुख्य उद्देश्य सभी क्षेत्रों में समावेशी विकास (Inclusive Growth) था।",
     "topic": "Economy"
+  },
+  {
+    "id": "26fad66c39e7",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसने भारतीय संविधान के निर्माण में सबसे गहरा प्रभाव डाला?",
+    "options": [
+      "British Constitution ब्रिटिश संविधान",
+      "US Constitution अमेरिकी संविधान",
+      "Irish Constitution आयरिश संविधान",
+      "The Government of India Act, 1935 भारत सरकार अधिनियम, 1935"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय संविधान में अधिकांश प्रावधान 1935 के अधिनियम से लिए गए हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "637c40208a88",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "भारत की संविधान सभा की संघ शक्ति समिति के अध्यक्ष कौन थे?",
+    "options": [
+      "Sardar Vallabhbhai Patel सरदार वल्लभभाई पटेल",
+      "Dr. B. R. Ambedkar डॉ. बी.आर. अंबेडकर",
+      "Sir Alladi Krishnaswami Ayyar सर अल्लादी कृष्णस्वामी अय्यर",
+      "Pt. Jawaharlal Nehru पं. जवाहरलाल नेहरू"
+    ],
+    "answer": 4,
+    "explanation": "संघ शक्ति समिति के अध्यक्ष पंडित जवाहरलाल नेहरू थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "7beafb62567d",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "राष्ट्रपति सरकार किस सिद्धांत पर काम करती है?",
+    "options": [
+      "Division of powers between centre and states केंद्र और राज्यों के बीच शक्तियों का विभाजन",
+      "Centralisation of Powers शक्तियों का केंद्रीकरण",
+      "Balance of Powers शक्तियों का संतुलन",
+      "Separation of powers शक्तियों का पृथक्करण"
+    ],
+    "answer": 4,
+    "explanation": "राष्ट्रपति शासन प्रणाली शक्तियों के पृथक्करण के सिद्धांत पर आधारित होती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2d500e492d15",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "हमारे संविधान में न्यायिक समीक्षा की अवधारणा किस देश के संविधान से ली गई है?",
+    "options": [
+      "England / इंग्लैंड",
+      "USA / यूएसए",
+      "Canada / कनाडा",
+      "Australia / ऑस्ट्रेलिया"
+    ],
+    "answer": 2,
+    "explanation": "न्यायिक समीक्षा और मौलिक अधिकार संयुक्त राज्य अमेरिका से लिए गए हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "ebe006d25aae",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "भारत के संविधान की प्रस्तावना में निम्नलिखित में से कौन सा शब्द संविधान (42nd) संशोधन अधिनियम, 1976 के माध्यम से नहीं डाला गया था?",
+    "options": [
+      "Socialist / समाजवाद",
+      "Secular / धर्मनिरपेक्ष",
+      "Dignity / गरिमा",
+      "Integrity / अखंडता"
+    ],
+    "answer": 3,
+    "explanation": "42वें संशोधन द्वारा समाजवादी, धर्मनिरपेक्ष और अखंडता शब्द जोड़े गए थे, गरिमा नहीं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e4fc83acdb3b",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी समिति पिछड़े वर्ग से संबंधित है?",
+    "options": [
+      "Rajamannar Committee",
+      "Sarkaria Commission",
+      "Kaka Kalelkar Commission",
+      "Rangarajan committee"
+    ],
+    "answer": 3,
+    "explanation": "काका कालेलकर आयोग प्रथम पिछड़ा वर्ग आयोग था।",
+    "topic": "Polity"
+  },
+  {
+    "id": "8d470b0c034c",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "भारत का संविधान भारत को किस रूप में वर्णित करता है?",
+    "options": [
+      "A federation of States / राज्यों का संघ",
+      "A Union of States / राज्यों का संघ",
+      "Bharatvarsh / भारतवर्ष",
+      "A Federated Nation / एक संघीय राष्ट्र"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 1 के अनुसार भारत 'राज्यों का संघ' है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "1ef90752a405",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसके पास भारत में नागरिकता के अधिकार को विनियमित करने की शक्ति है?",
+    "options": [
+      "The Union Cabinet केंद्रीय मंत्रिमंडल",
+      "The Parliament संसद",
+      "The Supreme Court सर्वोच्च न्यायालय",
+      "The Law Commission विधि आयोग"
+    ],
+    "answer": 2,
+    "explanation": "संविधान के अनुच्छेद 11 के तहत नागरिकता पर कानून बनाने का अधिकार संसद के पास है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "c757beb6c239",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "इनमें से कौन सा भारतीय संविधान में मौलिक अधिकार के रूप में शामिल नहीं है?",
+    "options": [
+      "Right to freedom to speech अभिव्यक्ति की स्वतंत्रता का अधिकार",
+      "Right to equality before Law कानून के समक्ष समानता का अधिकार",
+      "Right to constitutional remedies संवैधानिक उपचारों का अधिकार",
+      "Right to equal wages for equal work कार्य के लिए समान वेतन का समान अधिकार"
+    ],
+    "answer": 4,
+    "explanation": "समान कार्य के लिए समान वेतन DPSP के अंतर्गत आता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "38a9db4f7f83",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के निम्नलिखित भागों में से एक में न्यायपालिका को कार्यपालिका से अलग करने का प्रावधान किया गया है:",
+    "options": [
+      "The Preamble प्रस्तावना",
+      "The Fundamental Rights मौलिक अधिकार",
+      "The Directive Principles of State Policy राज्य नीति के निदेशक सिद्धांत",
+      "The Seventh Schedule सातवीं अनुसूची"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 50 DPSP के तहत न्यायपालिका को कार्यपालिका से अलग करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "c2fae3ee6925",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "भारतीय संविधान की आठवीं अनुसूची किससे संबंधित है?",
+    "options": [
+      "Fundamental rights / मौलिक अधिकार",
+      "Official Indian languages / आधिकारिक भारतीय भाषाएं",
+      "Fundamental duties / मौलिक कर्तव्य",
+      "Jurisdiction of courts / न्यायालयों का क्षेत्राधिकार"
+    ],
+    "answer": 2,
+    "explanation": "आठवीं अनुसूची में 22 आधिकारिक भाषाओं का उल्लेख है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e550f21d75ee",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "रायसीना हिल कहां है?",
+    "options": [
+      "जहां राष्ट्रपति भवन स्थित है",
+      "श्रीनगर में हिल फीचर, जिसे शंकराचार्य हिल के नाम से भी जाना जाता था",
+      "वह स्थान जहां जम्मू और कश्मीर के डोगरा शासकों ने जम्मू में अपना किला बनवाया था",
+      "कन्याकुमारी में रॉक फीचर जहां स्वामी विवेकानंद की प्रतिमा स्थापित की गई थी"
+    ],
+    "answer": 1,
+    "explanation": "राष्ट्रपति भवन रायसीना हिल्स, दिल्ली में स्थित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e643d0f2ee78",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "उपराष्ट्रपति किसका पदेन अध्यक्ष होता है?",
+    "options": [
+      "Rajya Sabha राज्य सभा",
+      "Lok Sabha लोकसभा",
+      "Planning Commission योजना आयोग",
+      "National Development Council राष्ट्रीय विकास परिषद"
+    ],
+    "answer": 1,
+    "explanation": "उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "8e5e8923a86e",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "किसी देश की प्रधानमंत्री बनने वाली पहली महिला कौन थी?",
+    "options": [
+      "Golda Meir गोल्डा मेयर",
+      "Margaret Thatcher मार्गरेट थैचर",
+      "Indira Gandhi इंदिरा गांधी",
+      "Sirimavo Bhandarnaike सिरिमावो भंडारनायके"
+    ],
+    "answer": 4,
+    "explanation": "श्रीलंका की सिरिमावो भंडारनायके दुनिया की पहली महिला प्रधानमंत्री थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "f28d592eba48",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "मंत्रिपरिषद में शामिल नहीं है:",
+    "options": [
+      "Cabinet Ministers कैबिनेट मंत्री",
+      "Ministers of State राज्य मंत्री",
+      "Ministers without Portfolio बिना पोर्टफोलियो वाले मंत्री",
+      "Cabinet Secretary कैबिनेट सचिव"
+    ],
+    "answer": 4,
+    "explanation": "कैबिनेट सचिव एक प्रशासनिक अधिकारी होता है, वह मंत्रिपरिषद का हिस्सा नहीं होता।",
+    "topic": "Polity"
+  },
+  {
+    "id": "fcc254748b79",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "कांग्रेस के किस अधिवेशन में राज कुमार शुक्ला ने गांधीजी से मुलाकात की और चंपारण के किसानों की शिकायतें उनके सामने रखीं?",
+    "options": [
+      "1915 - Bombay Session",
+      "1916 - Lucknow Session",
+      "1917- Calcutta Session",
+      "More than one of the above"
+    ],
+    "answer": 2,
+    "explanation": "1916 के लखनऊ अधिवेशन में राजकुमार शुक्ल ने गांधीजी से मुलाकात की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "2803c1968cd6",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "आर्यन को एक जाति के रूप में नामित करने वाला पहला यूरोपीय कौन था?",
+    "options": [
+      "William Jones विलियम जोन्स",
+      "H.H.Wilson एच.एच.विल्सन",
+      "Max Muller मैक्स मूलर",
+      "General Cunningham जनरल कनिंघम"
+    ],
+    "answer": 3,
+    "explanation": "मैक्स मूलर ने सबसे पहले आर्यों को एक जाति के रूप में संदर्भित किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "5f10268b58ff",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन भारतीय राष्ट्रीय कांग्रेस का गर्म दलीय नेता था?",
+    "options": [
+      "M. G. Ranade",
+      "Lokmanya Tilak",
+      "Dadabhai Naoroji",
+      "More than one of the above"
+    ],
+    "answer": 2,
+    "explanation": "बाल गंगाधर तिलक गर्म दल के प्रमुख नेता थे।",
+    "topic": "History"
+  },
+  {
+    "id": "3e4afd232d94",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "भगवान बुद्ध ने अपनी अंतिम सांस (महापरिनिर्वाण) कहां ली थी?",
+    "options": [
+      "Rajgir राजगीर",
+      "Bodh Gaya बोधगया",
+      "Sarnath सारनाथ",
+      "Kushinagar कुशीनगर"
+    ],
+    "answer": 4,
+    "explanation": "महात्मा बुद्ध का महापरिनिर्वाण कुशीनगर में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "ae023b527b6f",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसका नाम देवानाम पियादसी भी था?",
+    "options": [
+      "Mauryan King Ashoka मौर्य राजा अशोक",
+      "Gautama Buddha गौतम बुद्ध",
+      "Mauryan King Chandragupta Maurya मौर्य राजा चंद्रगुप्त मौर्य",
+      "Bhagwan Mahavira भगवान महावीर"
+    ],
+    "answer": 1,
+    "explanation": "सम्राट अशोक को अभिलेखों में 'देवानांप्रिय' या 'पियादसी' कहा गया है।",
+    "topic": "History"
+  },
+  {
+    "id": "85e7832eb6f1",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "भारतीय रंगमंच में यवनिका (पर्दे) की शुरुआत निम्नलिखित में से किसके द्वारा की गई थी?",
+    "options": [
+      "Sakas शक",
+      "Parthians पार्थियन",
+      "Greeks यूनानी",
+      "Kushans कुषाण"
+    ],
+    "answer": 3,
+    "explanation": "रंगमंच पर पर्दे (यवनिका) की शुरुआत यूनानियों के प्रभाव से हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "01fcdb24654a",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "सूची-I को सूची-II से सुमेलित करें और सूचियों के नीचे दिए गए कोड से सही उत्तर चुनें:",
+    "options": [
+      "(a) 1, 2 & 3",
+      "(b) 3, 2 & 1",
+      "(c) 3, 1 & 2",
+      "(d) 2, 1 & 3"
+    ],
+    "answer": 3,
+    "explanation": "चोल का बाघ, चेरा का धनुष और पांड्या का मछली प्रतीक चिन्ह था।",
+    "topic": "History"
+  },
+  {
+    "id": "03bed25f37eb",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "प्रथम ज्ञात गुप्त शासक कौन था?",
+    "options": [
+      "Srigupta श्रीगुप्त",
+      "Chandragupta I चंद्रगुप्त प्रथम",
+      "Ghatotakacha घटोत्कच",
+      "Kumargupta I कुमारगुप्त प्रथम"
+    ],
+    "answer": 1,
+    "explanation": "गुप्त वंश के संस्थापक श्रीगुप्त थे।",
+    "topic": "History"
+  },
+  {
+    "id": "c763da6aa3d4",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "हर्षवर्धन की पराजय हुई",
+    "options": [
+      "Prabhakaravardhana / प्रभाकरवर्धन",
+      "Pulkesin II / पुलकेसिन II",
+      "Narasimhavarmana / नरसिंहवर्मन",
+      "Sasanka / सासंका"
+    ],
+    "answer": 2,
+    "explanation": "नर्मदा के युद्ध में चालुक्य राजा पुलकेशिन द्वितीय ने हर्षवर्धन को हराया था।",
+    "topic": "History"
+  },
+  {
+    "id": "52a4d5ec6ba5",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "निम्नलिखित गवर्नर-जनरलों को उनके महत्वपूर्ण सुधारों या कार्यों से सुमेलित करें:",
+    "options": [
+      "A) 4, B) 1, C) 3, D) 2",
+      "A) 1, B) 4, C) 2, D) 3",
+      "A) 3, B) 2, C) 1, D) 4",
+      "None of the Above"
+    ],
+    "answer": 3,
+    "explanation": "कार्लावलिस जमींदारी, डलहौजी लैप्स नीति और विलियम बेंटिक ने सती प्रथा का अंत किया।",
+    "topic": "History"
+  },
+  {
+    "id": "fc51023a1ddc",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "खजुराहो के मंदिरों का निर्माण किसने करवाया था?",
+    "options": [
+      "Holkars होल्कर",
+      "Scindias सिंधिया",
+      "Bundela बुंदेला",
+      "Chandela चंदेल"
+    ],
+    "answer": 4,
+    "explanation": "मध्य प्रदेश के खजुराहो मंदिरों का निर्माण चंदेल राजाओं ने करवाया था।",
+    "topic": "History"
+  },
+  {
+    "id": "5c6d1a11705f",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी उपाधि चोल राजा राजेंद्र द्वारा धारण की गई उपाधियों में से एक नहीं थी?",
+    "options": [
+      "Tyagasamudra त्यागसमुद्र",
+      "Gangikonda गंगीकोंडा",
+      "Mudikonda मुडिकोंडा",
+      "Pandita Chola पंडिता चोल"
+    ],
+    "answer": 1,
+    "explanation": "त्यागसमुद्र की उपाधि विक्रम चोल की थी, राजेंद्र प्रथम की नहीं।",
+    "topic": "History"
+  },
+  {
+    "id": "c9d8226cda4a",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "यात्री इब्न बतुता कहां से आया था?",
+    "options": [
+      "Morocco मोरोक्को",
+      "Persia फारस",
+      "Turkey तुर्की",
+      "Central Asia मध्य एशिया"
+    ],
+    "answer": 1,
+    "explanation": "इब्न बतुता मोरोक्को का यात्री था जो मुहम्मद बिन तुगलक के समय आया था।",
+    "topic": "History"
+  },
+  {
+    "id": "7055612b6142",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "गांधी-इरविन समझौता भारत के निम्नलिखित में से किस आंदोलन से संबंधित था?",
+    "options": [
+      "रोलैट सत्याग्रह",
+      "सविनय अवज्ञा आंदोलन",
+      "असहयोग आंदोलन",
+      "भारत छोड़ो आंदोलन"
+    ],
+    "answer": 2,
+    "explanation": "गांधी-इरविन पैक्ट सविनय अवज्ञा आंदोलन के स्थगन से जुड़ा था।",
+    "topic": "History"
+  },
+  {
+    "id": "b3e08cd967f7",
+    "video": "FxrNiMu6lPY",
+    "book": "gkgs",
+    "q": "आंध्र महिला सभा के संस्थापक कौन थे?",
+    "options": [
+      "Pandita Ramabai / पंडिता रमाबाई",
+      "Durgabai Deshmukh / दुर्गाबाई देशमुख",
+      "Gayatri Devi / गायत्री देवी",
+      "Sarojini Naidu / सरोजिनी नायडू"
+    ],
+    "answer": 2,
+    "explanation": "आंध्र महिला सभा की स्थापना दुर्गाबाई देशमुख ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "29887abcd389",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which of the following correctly describes cooperative sector industries?",
+    "options": [
+      "Owned and operated by central government agencies.",
+      "Operated solely for export purposes.",
+      "Owned by workers or suppliers sharing profits and losses",
+      "Maintained by foreign companies with Indian partnerships."
+    ],
+    "answer": 3,
+    "explanation": "सहकारी क्षेत्र के उद्योग वे होते हैं जिनका स्वामित्व और संचालन श्रमिकों या आपूर्तिकर्ताओं द्वारा होता है जो लाभ और हानि साझा करते हैं।",
+    "topic": "Economics"
+  },
+  {
+    "id": "4763f597540d",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Consider the following statements:\nStatement I: The city of Chennai is popularly known as the Detroit of India.\nStatement II: The city is a hub of the petrochemical industry and a leader in petrochemical product manufacturing in India.\nWhich of the following Statements is/are CORRECT?",
+    "options": [
+      "Both Statements are correct, and Statement II is the correct explanation for Statement I.",
+      "Both Statements are correct, and Statement II is not the correct explanation of Statement I.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, and Statement II is correct."
+    ],
+    "answer": 3,
+    "explanation": "चेन्नई को भारत का डेट्रायट कहा जाता है, लेकिन पेट्रोकेमिकल उद्योग का हब मुंबई है, इसलिए कथन II गलत है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2d862524aca1",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "According to Mahalanobis strategy, growth should primarily be driven by investment in:",
+    "options": [
+      "Agricultural inputs",
+      "Consumer goods sector",
+      "Capital goods sector",
+      "Import-led services sector"
+    ],
+    "answer": 3,
+    "explanation": "महालनोबिस मॉडल (दूसरी पंचवर्षीय योजना) में पूंजीगत वस्तु क्षेत्र (कैपिटल गुड्स सेक्टर) और उद्योगों पर जोर दिया गया था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "541a08dd5da8",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which of the following industry pairs is correctly grouped as heavy industries?",
+    "options": [
+      "Sewing machines and Paint brushes",
+      "Shipbuilding and Automobile",
+      "Electric bulbs and Fuse wires",
+      "Watches and Paint brushes"
+    ],
+    "answer": 2,
+    "explanation": "जहाज निर्माण और ऑटोमोबाइल उद्योग भारी उद्योगों की श्रेणी में आते हैं।",
+    "topic": "Economics"
+  },
+  {
+    "id": "4c3669706317",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Read the following Assertion (A) and Reason (R) carefully and choose the correct option.\nAssertion (A): India adopted import substitution during the planning era.\nReason (R): This was to protect infant domestic industries from foreign competition.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is not the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true."
+    ],
+    "answer": 1,
+    "explanation": "भारत ने घरेलू उद्योगों को विदेशी प्रतिस्पर्धा से बचाने के लिए आयात प्रतिस्थापन की नीति अपनाई थी।",
+    "topic": "Economics"
+  },
+  {
+    "id": "f10f1534b1e4",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "The BOP crisis of 1991 involved a shortage of?",
+    "options": [
+      "Water",
+      "Electricity",
+      "Foreign exchange",
+      "Labour"
+    ],
+    "answer": 3,
+    "explanation": "1991 के भुगतान संतुलन (BOP) संकट के समय भारत के पास केवल कुछ दिनों का विदेशी मुद्रा भंडार बचा था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "3b270f43d9e5",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Consider the following statements:\n1. The GST Council makes binding recommendations on GST rates.\n2. Article 246A allows States to legislate on intra-state supply of goods and services.\nWhich of the above is/are correct?",
+    "options": [
+      "Only 1",
+      "Only 2",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "answer": 2,
+    "explanation": "जीएसटी परिषद की सिफारिशें बाध्यकारी नहीं होती हैं, जबकि अनुच्छेद 246A राज्यों को अंतर-राज्यीय आपूर्ति पर कानून बनाने की अनुमति देता है।",
+    "topic": "Economics"
+  },
+  {
+    "id": "79471d5f322c",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "What was the main objective of the Industrial Policy of 1956?",
+    "options": [
+      "Profit Maximization",
+      "Growth with equity",
+      "Laissez-faire policy",
+      "Open market reforms"
+    ],
+    "answer": 2,
+    "explanation": "1956 की औद्योगिक नीति का मुख्य उद्देश्य इक्विटी के साथ विकास (Growth with equity) प्राप्त करना था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "7ff208e11554",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which sector suffered due to reduction in fertilizer subsidies post-1991?",
+    "options": [
+      "Industrial",
+      "Banking",
+      "Agriculture",
+      "Service"
+    ],
+    "answer": 3,
+    "explanation": "उवर्रक सब्सिडी में कमी के कारण कृषि क्षेत्र और किसानों को सबसे अधिक नुकसान हुआ।",
+    "topic": "Economics"
+  },
+  {
+    "id": "f963e05501c8",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "The rolling plan concept was introduced during which Prime Minister's tenure?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Indira Gandhi",
+      "Morarji Desai",
+      "Rajiv Gandhi"
+    ],
+    "answer": 3,
+    "explanation": "रोलिंग प्लान की अवधारणा मोरारजी देसाई के कार्यकाल के दौरान शुरू की गई थी।",
+    "topic": "Economics"
+  },
+  {
+    "id": "32dd20d8dc8f",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which BRICS country has the longest coastline?",
+    "options": [
+      "Russia",
+      "Brazil",
+      "China",
+      "South Africa"
+    ],
+    "answer": 1,
+    "explanation": "ब्रिक्स देशों में रूस की तटरेखा सबसे लंबी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2c1ac24ddd22",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which statement best reflects the role of non-metallic minerals in India?",
+    "options": [
+      "India lacks enough reserves for industrial use.",
+      "Mostly used as gems, with minimal industrial use.",
+      "India has rich reserves vital for major industries.",
+      "Only metallic minerals drive industrial growth."
+    ],
+    "answer": 3,
+    "explanation": "भारत में चूना पत्थर, अभ्रक और जिप्सम जैसे अधातु खनिज प्रमुख उद्योगों के लिए महत्वपूर्ण भंडार के रूप में मौजूद हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0088cbfdb39d",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Read the following Assertion (A) and Reason (R) carefully and choose the correct option:\nAssertion (A): The Chotanagpur Plateau is considered an eastern extension of the Central Highlands.\nReason (R): The Chotanagpur Plateau is drained primarily by the Chambal and Betwa rivers.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is not the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 3,
+    "explanation": "छोटा नागपुर पठार केंद्रीय उच्चभूमि का पूर्वी विस्तार है, लेकिन यह चंबल और बेतवा नदियों द्वारा नहीं बल्कि अन्य नदियों द्वारा अपवाहित होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "543b00fd9924",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which of the following is mined in the Badampahar mines of Odisha?",
+    "options": [
+      "Dolomite",
+      "Azurite",
+      "Hematite",
+      "Bauxite"
+    ],
+    "answer": 3,
+    "explanation": "ओडिशा के मयूरभंज जिले में स्थित बादामपहाड़ की खानों से उच्च कोटि का हेमेटाइट लोह अयस्क निकाला जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6932f047abb8",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Why does the Tamil Nadu coast remain dry during the southwest monsoon?",
+    "options": [
+      "Due to the presence of extra-tropical cyclonic situations during the winters.",
+      "It receives most of the rainfall from tropical cyclones originating over the Arabian Sea.",
+      "It is situated parallel to the Bay of Bengal branch of the southwest monsoon.",
+      "The inter-tropical convergence zone is located below the Tropic of Capricorn during the winter."
+    ],
+    "answer": 3,
+    "explanation": "तमिलनाडु तट दक्षिण-पश्चिम मानसून की बंगाल की खाड़ी शाखा के समानांतर स्थित होने के कारण सूखा रहता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7232708edc7b",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which state among the following is a major contributor to India's iron ore reserves?",
+    "options": [
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "answer": 3,
+    "explanation": "भारत के लौह अयस्क भंडारों में कर्नाटक एक प्रमुख योगदानकर्ता राज्य है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "343ec5975545",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "What causes a river to develop meanders?",
+    "options": [
+      "High-altitude origin",
+      "Sudden tectonic uplift",
+      "Lateral erosion in flat terrain",
+      "Ocean current influence"
+    ],
+    "answer": 3,
+    "explanation": "समतल भूभाग में पार्श्व अपरदन (lateral erosion) के कारण नदियां विसर्प (meanders) विकसित करती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "aa7891fb608d",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which corridor enhances India's access to Central Asia through Chabahar Port?",
+    "options": [
+      "East-West Corridor",
+      "India-Myanmar Highway",
+      "North-South Transport Corridor",
+      "South Asian Maritime Path"
+    ],
+    "answer": 3,
+    "explanation": "उत्तर-दक्षिण परिवहन गलियारा (INSTC) चाबहार बंदरगाह के माध्यम से भारत की पहुंच मध्य एशिया तक बढ़ाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "71bbe1d41587",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "The Kudremukh mines in Karnataka are primarily known for the extraction of which important mineral resource?",
+    "options": [
+      "Bauxite",
+      "Limestone",
+      "Iron Ore",
+      "Copper"
+    ],
+    "answer": 3,
+    "explanation": "कर्नाटक की कुद्रेमुख खदानें मुख्य रूप से लौह अयस्क के लिए जानी जाती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a080919adc43",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Evaluate the following statements and select the option that is accurate:\nStatement 1: Sun-synchronous orbits allow satellites to maintain consistent local solar time over a specific region.\nStatement 2: This orbital feature is ideal for continuous solar-powered communication satellites in geostationary orbit.",
+    "options": [
+      "Only Statement 1 is correct",
+      "Only Statement 2 is correct",
+      "Both 1 and 2 are correct",
+      "Neither 1 nor 2 are correct"
+    ],
+    "answer": 1,
+    "explanation": "सूर्य-तुल्यकालिक कक्षाएं स्थानीय सौर समय बनाए रखती हैं, जबकि दूसरा कथन जियोस्टेशनरी ऑर्बिट के बारे में है, इसलिए केवल 1 सही है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8752d68a54c7",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which of the following is not typically considered a weather element?",
+    "options": [
+      "Temperature",
+      "Humidity",
+      "Soil pH",
+      "Wind"
+    ],
+    "answer": 3,
+    "explanation": "मिट्टी का पीएच (Soil pH) मौसम का तत्व नहीं है, जबकि तापमान, आर्द्रता और हवा मौसम के तत्व हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5a530750f129",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which Indian Ocean island nation is the smallest by area?",
+    "options": [
+      "Seychelles",
+      "Maldives",
+      "Sri Lanka",
+      "Mauritius"
+    ],
+    "answer": 2,
+    "explanation": "हिंद महासागर के द्वीप राष्ट्रों में क्षेत्रफल की दृष्टि से मालदीव सबसे छोटा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2ca2802c66ff",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which of the given pairs is NOT matched correctly?",
+    "options": [
+      "Bari Doab - between Beas and Ravi",
+      "Bisht Doab - between Beas and Chenab",
+      "Rachna Doab - between Ravi and Chenab",
+      "Jech Doab - between Chenab and Jhelum"
+    ],
+    "answer": 2,
+    "explanation": "बिष्ट दोआब ब्यास और सतलुज के बीच है, न कि ब्यास और चिनाब के बीच।",
+    "topic": "Geography"
+  },
+  {
+    "id": "154e8d5014ca",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Earth's atmosphere reaches what height approximately (Kármán line)?",
+    "options": [
+      "100 km",
+      "1000 km",
+      "10,000 km",
+      "100,000 km"
+    ],
+    "answer": 1,
+    "explanation": "कार्मैन रेखा (Kármán line) पृथ्वी की सतह से लगभग 100 किमी की ऊंचाई पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "80cd64a9313e",
+    "video": "7vn42xm1g3A",
+    "book": "gkgs",
+    "q": "Which of the following is the headquarters of the South Central Zone of Indian Railways?",
+    "options": [
+      "Jabalpur",
+      "Secunderabad",
+      "Hajipur",
+      "Bilaspur"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय रेलवे के दक्षिण मध्य क्षेत्र का मुख्यालय सिकंदराबाद में स्थित है।",
+    "topic": "Geography"
   }
 ]
