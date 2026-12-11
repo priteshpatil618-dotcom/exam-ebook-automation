@@ -1,0 +1,24 @@
+#ebook-root{max-width:760px;margin:0 auto}
+.eb-head{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.eb-head h2{margin:0 0 4px;font-size:1.25em}
+.eb-sub{color:var(--mut);font-size:.9em}
+.eb-score{font-weight:700;margin-top:4px}
+.eb-tools{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.eb-tb{padding:6px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700}
+.eb-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.eb-ch{text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:2px}
+.eb-chn{font-size:1.15em;font-weight:800;color:var(--pri)}
+.eb-chs{font-size:.85em;color:var(--mut)}
+.eb-bar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:6px}
+.eb-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--pri2))}
+.eb-q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0;box-shadow:var(--shadow)}
+.eb-qn{font-size:.8em;font-weight:700;color:var(--pri);margin-bottom:4px}
+.eb-qt{font-weight:600;white-space:pre-line;margin-bottom:10px}
+.eb-opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:1em}
+.eb-l{min-width:26px;height:26px;border-radius:50%;background:var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85em}
+.eb-opt.ok{border-color:#16a34a;background:rgba(22,163,74,.14)}
+.eb-opt.bad{border-color:#dc2626;background:rgba(220,38,38,.12)}
+.eb-exp{margin-top:8px;padding:10px;border-radius:12px;background:rgba(232,89,12,.09);font-size:.92em}
+.eb-btn{display:block;width:100%;margin:12px 0;padding:12px;border:0;border-radius:14px;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-weight:700;font-size:1em}
+.eb-nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.eb-nav .eb-btn{width:auto;flex:1;margin:0;min-width:120px}
