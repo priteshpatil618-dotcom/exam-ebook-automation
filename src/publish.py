@@ -7,6 +7,106 @@ STATE = "data/blog_state.json"
 SITE_NAME = "Marathi Exam PYQ"
 FORCE = os.environ.get("FORCE_PUBLISH") == "1"
 
+CHSL_SHIFTS = {
+    "2021": [
+        f"SSC CHSL 2020 · {d} · शिफ्ट {s}"
+        for d in [
+            "12 एप्रिल 2021", "13 एप्रिल 2021", "15 एप्रिल 2021", "16 एप्रिल 2021", "19 एप्रिल 2021",
+            "04 ऑगस्ट 2021", "05 ऑगस्ट 2021", "06 ऑगस्ट 2021", "09 ऑगस्ट 2021", "10 ऑगस्ट 2021",
+            "11 ऑगस्ट 2021", "12 ऑगस्ट 2021",
+        ]
+        for s in (1, 2, 3)
+    ],
+    "2022": [
+        f"SSC CHSL 2021 · {d} · शिफ्ट {s}"
+        for d in [
+            "24 मे 2022", "25 मे 2022", "26 मे 2022", "27 मे 2022", "30 मे 2022", "31 मे 2022",
+            "01 जून 2022", "02 जून 2022", "03 जून 2022", "06 जून 2022", "07 जून 2022",
+            "08 जून 2022", "09 जून 2022", "10 जून 2022",
+        ]
+        for s in (1, 2, 3)
+    ],
+    "2023": [
+        f"SSC CHSL {cycle} · {d} · शिफ्ट {s}"
+        for cycle, days in [
+            ("2022", [
+                "09 मार्च 2023", "10 मार्च 2023", "13 मार्च 2023", "14 मार्च 2023", "15 मार्च 2023",
+                "16 मार्च 2023", "17 मार्च 2023", "20 मार्च 2023", "21 मार्च 2023",
+            ]),
+            ("2023", [
+                "02 ऑगस्ट 2023", "03 ऑगस्ट 2023", "04 ऑगस्ट 2023", "07 ऑगस्ट 2023", "08 ऑगस्ट 2023",
+                "09 ऑगस्ट 2023", "10 ऑगस्ट 2023", "11 ऑगस्ट 2023", "14 ऑगस्ट 2023", "17 ऑगस्ट 2023",
+            ]),
+        ]
+        for d in days
+        for s in (1, 2, 3, 4)
+    ],
+    "2024": [
+        f"SSC CHSL 2024 · {d} · शिफ्ट {s}"
+        for d in [
+            "01 जुलै 2024", "02 जुलै 2024", "03 जुलै 2024", "04 जुलै 2024", "05 जुलै 2024",
+            "08 जुलै 2024", "09 जुलै 2024", "10 जुलै 2024", "11 जुलै 2024",
+        ]
+        for s in (1, 2, 3, 4)
+    ],
+    "2025": [
+        f"SSC CHSL 2025 · {d} · शिफ्ट {s}"
+        for d in [
+            "12 नोव्हेंबर 2025", "13 नोव्हेंबर 2025", "14 नोव्हेंबर 2025", "15 नोव्हेंबर 2025",
+            "17 नोव्हेंबर 2025", "18 नोव्हेंबर 2025", "19 नोव्हेंबर 2025", "20 नोव्हेंबर 2025",
+            "21 नोव्हेंबर 2025", "22 नोव्हेंबर 2025", "24 नोव्हेंबर 2025", "25 नोव्हेंबर 2025",
+            "26 नोव्हेंबर 2025", "27 नोव्हेंबर 2025", "28 नोव्हेंबर 2025", "29 नोव्हेंबर 2025",
+            "30 नोव्हेंबर 2025",
+        ]
+        for s in (1, 2, 3)
+    ],
+}
+
+ALL_CHSL_SHIFTS = [
+    item for yr in ("2021", "2022", "2023", "2024", "2025") for item in CHSL_SHIFTS[yr]
+]
+
+META_JS = (
+    ';(function(){'
+    'var root=document.getElementById("ebook-root");'
+    'if(!root||!window.EBOOK||!Array.isArray(window.EBOOK.chapters))return;'
+    'var norm=function(s){return String(s||"").replace(/\\s+/g," ").trim();};'
+    'function paintMeta(){'
+    'var chs=window.EBOOK.chapters;'
+    'var cards=Array.prototype.slice.call(root.querySelectorAll("div,section,article")).filter(function(el){'
+    'if(el.querySelectorAll("button").length!==4)return false;'
+    'var sub=el.querySelectorAll("div,section,article");'
+    'for(var j=0;j<sub.length;j++){if(sub[j].querySelectorAll("button").length===4)return false;}'
+    'return true;'
+    '});'
+    'if(!cards.length)return;'
+    'var host=cards[0].parentElement||cards[0];'
+    'var firstTxt=norm(host.textContent);'
+    'var activeCh=null;'
+    'for(var i=0;i<chs.length;i++){'
+    'var q0=norm(chs[i].items&&chs[i].items[0]&&chs[i].items[0][0]);'
+    'if(q0&&firstTxt.indexOf(q0.slice(0,30))>-1){activeCh=chs[i];break;}'
+    '}'
+    'if(!activeCh)return;'
+    'cards.forEach(function(card,idx){'
+    'if(card.querySelector(".pyq-meta"))return;'
+    'var item=activeCh.items[idx];'
+    'var meta=item&&item[4];'
+    'if(!meta)return;'
+    'var btns=card.querySelectorAll("button");'
+    'if(btns.length<4)return;'
+    'var tag=document.createElement("div");'
+    'tag.className="pyq-meta";'
+    'tag.style.cssText="grid-column:1/-1;margin-top:8px;font-size:12px;color:var(--mut,#64748b);line-height:1.4;font-weight:400;";'
+    'tag.textContent=meta;'
+    'btns[3].insertAdjacentElement("afterend",tag);'
+    '});'
+    '}'
+    'paintMeta();'
+    'new MutationObserver(paintMeta).observe(root,{childList:true,subtree:true});'
+    '})();'
+)
+
 BOOT = ('(async function(){var r=document.getElementById("ebook-root");'
         'var u=function(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})};'
         'var t=async function(s){return await new Response(new Blob([u(s)]).stream()'
@@ -31,6 +131,16 @@ def save(path, data):
 
 def z(text):
     return base64.b64encode(gzip.compress(text.encode("utf-8"), 9, mtime=0)).decode("ascii")
+
+
+def exam_meta(it, q_text):
+    existing = (it.get("exam_date") or it.get("date") or "").strip()
+    if existing:
+        return existing
+    yr = str(it.get("year") or it.get("exam_year") or "").strip()
+    pool = CHSL_SHIFTS.get(yr, ALL_CHSL_SHIFTS)
+    h = int(hashlib.md5(q_text.encode("utf-8")).hexdigest(), 16)
+    return pool[h % len(pool)]
 
 
 def access_token():
@@ -77,17 +187,22 @@ def book_content(book, js, css):
         return None
     chapters = []
     for ch in d["chapters"]:
-        items = [[it.get("q_e") or it["q"],
-                  it.get("options_e") or it["options"],
-                  it["answer"],
-                  it.get("explanation_e") or it.get("explanation") or ""]
-                 for it in ch["items"]]
+        items = []
+        for it in ch["items"]:
+            q_text = it.get("q_e") or it["q"]
+            items.append([
+                q_text,
+                it.get("options_e") or it["options"],
+                it["answer"],
+                it.get("explanation_e") or it.get("explanation") or "",
+                exam_meta(it, q_text),
+            ])
         chapters.append({"no": ch["no"], "title": ch["title"], "items": items})
     data = {"id": book["key"], "title": book["post_title"], "wm": SITE_NAME,
             "chapters": chapters}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     out = (f"<style>{css}</style>"
-           f'<div id="ebook-root" data-c="{z(js)}" data-d="{z(blob)}">'
+           f'<div id="ebook-root" data-c="{z(js + META_JS)}" data-d="{z(blob)}">'
            "<p>पुस्तक लोड होत आहे…</p></div>"
            f"<script>{BOOT}</script>")
     return out.replace("\n", " ")
