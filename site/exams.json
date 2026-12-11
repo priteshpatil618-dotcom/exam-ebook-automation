@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "ssc-chsl",
+    "name": "SSC CHSL",
+    "sub": "12 वी पास · LDC / डेटा एंट्री ऑपरेटर",
+    "books": [
+      {"key": "gkgs", "name": "GK / GS", "label": "GK GS",
+       "post_title": "SSC CHSL GK GS PYQ", "data": "data/book_gkgs.json",
+       "desc": "इतिहास, भूगोल, राज्यशास्त्र, विज्ञान आणि चालू घडामोडी"},
+      {"key": "mathreason", "name": "गणित + बुद्धिमत्ता", "label": "Maths Reasoning",
+       "post_title": "SSC CHSL Maths Reasoning PYQ", "data": "data/book_mathreason.json",
+       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न"}
+    ]
+  }
+]
