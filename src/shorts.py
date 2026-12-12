@@ -38,6 +38,9 @@ BACKEND = "edge"
 GDEAD = set()          # jin Gemini TTS models ka quota khatam / band hai (is run me dobara try nahi)
 GBUDGET = 300          # Gemini TTS par poore run me zyada se zyada itne second, phir edge-tts
 GT = {"t0": None}
+# edge-tts (asli awaaz): saaf aur tez. Badalna ho to shorts.json me "edge_voice" / "edge_rate" likh sakte hain
+EDGE_VOICE = "mr-IN-AarohiNeural"   # mard ki awaaz chahiye to "mr-IN-ManoharNeural"
+EDGE_RATE = "+22%"                  # tez chahiye to +28%, saaf/dheema chahiye to +15%
 
 NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
       "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
@@ -250,7 +253,7 @@ def cta_bar(d, host):
     ctext(d, host, "b", 30, 1405, SOFT)
 
 
-def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg):
+def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg, nopt=4):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     header(d, bk, cfg, f"{n}/{total}")
@@ -290,12 +293,15 @@ def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg):
     for i in range(4):
         t = oy0 + i * 122
         box = [XL, t, XR, t + 112]
-        if phase == "A":
+        if phase == "A" or (phase == "B" and i >= nopt):
             d.rounded_rectangle(box, radius=30, fill=(236, 238, 245), outline=LINE, width=2)
             continue
         ok = phase == "C" and i == ans
+        now = phase == "B" and i == nopt - 1      # jo option abhi bola ja raha hai
         if ok:
             d.rounded_rectangle(box, radius=30, fill=GRNBG, outline=GRN, width=4)
+        elif now:
+            d.rounded_rectangle(box, radius=30, fill=(255, 243, 232), outline=PRI, width=4)
         else:
             d.rounded_rectangle(box, radius=30, fill=CARD, outline=LINE, width=3)
         cx0 = XL + 24
@@ -382,6 +388,10 @@ def sp_q(it, n):
 
 def sp_o(it):
     return " ".join(f"{SAY[i]}, {tts_prep(o)}." for i, o in enumerate(it["options"]))
+
+
+def sp_opt(it, i):
+    return f"{SAY[i]}, {tts_prep(it['options'][i])}."
 
 
 def sp_a(it):
@@ -485,7 +495,7 @@ def tts(text, path, cfg):
     last = None
     for _ in range(3):
         try:
-            asyncio.run(_edge(text, cfg["voice"], cfg.get("voice_rate", "+15%"), path))
+            asyncio.run(_edge(text, cfg.get("edge_voice", EDGE_VOICE), cfg.get("edge_rate", EDGE_RATE), path))
             if os.path.getsize(path) > 1000:
                 return
         except Exception as e:
@@ -514,14 +524,17 @@ def score(it, date):
 def prep(it, lay, tmp, cfg, n):
     base = f"{tmp}/{it['id']}"
     tts(sp_q(it, n), base + "_q.mp3", cfg)
-    tts(sp_o(it), base + "_o.mp3", cfg)
+    for i in range(4):
+        tts(sp_opt(it, i), f"{base}_o{i}.mp3", cfg)   # har option alag, taaki bolte hi screen par aaye
     tts(sp_a(it), base + "_a.mp3", cfg)
-    dq, do, da = (duration(base + k) for k in ("_q.mp3", "_o.mp3", "_a.mp3"))
-    dur_a = round(dq + 0.7, 2)
-    dur_b = round(do + 0.6, 2)
-    dur_c = round(max(2.6, da + 0.9), 2)
-    return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durB": dur_b,
-            "durC": dur_c, "total": dur_a + dur_b + TIMER + dur_c}
+    dq = duration(base + "_q.mp3")
+    dos = [duration(f"{base}_o{i}.mp3") for i in range(4)]
+    da = duration(base + "_a.mp3")
+    dur_a = round(dq + 0.45, 2)
+    dur_o = [round(d + 0.3, 2) for d in dos]
+    dur_c = round(max(2.4, da + 0.7), 2)
+    return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durO": dur_o,
+            "durC": dur_c, "total": dur_a + sum(dur_o) + TIMER + dur_c}
 
 
 def choose(items, used, cfg, tmp, date):
@@ -579,13 +592,15 @@ def build(chosen, bk, cfg, host, tmp, out_path):
     for n, c in enumerate(chosen, 1):
         it, lay, base = c["it"], c["lay"], c["base"]
         seg_audio(base + "_q.mp3", 0.15, c["durA"], f"{tmp}/a{n}A.wav", sp)
-        seg_audio(base + "_o.mp3", 0.2, c["durB"], f"{tmp}/a{n}B.wav", sp)
+        for i in range(4):
+            seg_audio(f"{base}_o{i}.mp3", 0.1, c["durO"][i], f"{tmp}/a{n}B{i}.wav", sp)
         seg_audio(base + "_a.mp3", 0.2, c["durC"], f"{tmp}/a{n}C.wav", sp)
-        aud += [f"a{n}A.wav", f"a{n}B.wav"] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
+        aud += [f"a{n}A.wav"] + [f"a{n}B{i}.wav" for i in range(4)] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
         q_frame(it, lay, n, total, "A", None, host, bk, cfg).save(f"{tmp}/q{n}A.png")
         seq.append((f"q{n}A.png", c["durA"]))
-        q_frame(it, lay, n, total, "B", None, host, bk, cfg).save(f"{tmp}/q{n}B.png")
-        seq.append((f"q{n}B.png", c["durB"]))
+        for i in range(4):   # option bolte hi ek-ek karke screen par aata hai
+            q_frame(it, lay, n, total, "B", None, host, bk, cfg, nopt=i + 1).save(f"{tmp}/q{n}B{i}.png")
+            seq.append((f"q{n}B{i}.png", c["durO"][i]))
         for s in range(TIMER, 0, -1):
             name = f"q{n}T{s}.png"
             q_frame(it, lay, n, total, "T", s, host, bk, cfg).save(f"{tmp}/{name}")
@@ -614,6 +629,7 @@ def build(chosen, bk, cfg, host, tmp, out_path):
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
         "-i", f"{tmp}/all.wav", "-vf", "fps=30,format=yuv420p",
         "-c:v", "libx264", "-preset", "medium", "-crf", "23",
+        "-af", "highpass=f=70,equalizer=f=3000:t=q:w=1.0:g=2,loudnorm=I=-16:TP=-1.5:LRA=11",
         "-c:a", "aac", "-b:a", "128k", "-shortest",
         "-movflags", "+faststart", out_path])
     dur = duration(out_path)
