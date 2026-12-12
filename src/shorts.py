@@ -35,7 +35,9 @@ HOOKS = ["पहिला", "पहिली", "पहिले", "सर्व�
 FACE = {}
 WM = None
 BACKEND = "edge"
-GDEAD = set()
+GDEAD = set()          # jin Gemini TTS models ka quota khatam / band hai (is run me dobara try nahi)
+GBUDGET = 300          # Gemini TTS par poore run me zyada se zyada itne second, phir edge-tts
+GT = {"t0": None}
 
 NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
       "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
@@ -405,18 +407,29 @@ def write_audio(data, path):
         w.writeframes(data)
 
 
+def _retry_after(text):
+    """429 jawab me 'retry in 12s' ya retryDelay ho to wo second. Nahi ho to None (matlab quota khatam)."""
+    m = re.search(r"retry in ([\d.]+)s", text) or re.search(r'"retryDelay":\s*"(\d+)s"', text)
+    return float(m.group(1)) if m else None
+
+
 def gemini_tts(text, path, cfg):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY workflow me nahi mila")
     style = cfg.get("gemini_style", GSTYLE)
-    models = cfg.get("gemini_tts_models", ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"])
+    models = [m for m in cfg.get("gemini_tts_models", ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"])
+              if m not in GDEAD]
+    if not models:
+        raise RuntimeError("Gemini TTS: saare models ka quota khatam/band, edge-tts par ja rahe hain")
+    if GT["t0"] is None:
+        GT["t0"] = time.time()
     last = ""
     for model in models:
-        if model in GDEAD:
-            continue
         use_style = True
-        for attempt in range(3):
+        for attempt in range(2):
+            if time.time() - GT["t0"] > GBUDGET:
+                raise RuntimeError("Gemini TTS ka time budget khatam: " + last)
             part = {"text": text}
             if use_style:
                 part["speechMetadata"] = {"style": style}
@@ -428,10 +441,10 @@ def gemini_tts(text, path, cfg):
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                    headers={"x-goog-api-key": key}, json=body, timeout=180)
+                    headers={"x-goog-api-key": key}, json=body, timeout=120)
             except requests.RequestException as e:
                 last = f"{model} network: {e}"
-                time.sleep(10)
+                time.sleep(5)
                 continue
             if r.status_code == 200:
                 try:
@@ -451,8 +464,16 @@ def gemini_tts(text, path, cfg):
             if r.status_code in (403, 404):
                 GDEAD.add(model)
                 break
-            if r.status_code in (429, 500, 503):
-                time.sleep(20 * (attempt + 1))
+            if r.status_code == 429:
+                wait = _retry_after(r.text)
+                if wait is not None and wait <= 25 and attempt == 0:
+                    time.sleep(wait + 1)      # sirf chhota rate-limit hai
+                    continue
+                GDEAD.add(model)              # quota khatam: is run me is model ko dobara mat chhedo
+                print(f"   {model}: quota khatam, ab skip")
+                break
+            if r.status_code in (500, 503):
+                time.sleep(6 * (attempt + 1))
                 continue
             break
     raise RuntimeError("Gemini TTS fail: " + last)
