@@ -9,7 +9,9 @@ XL, XR = 40, 900            # safe zone (daayein taraf YouTube ke buttons hote h
 MIN_Q, MAX_Q = 3, 5
 HARD_MAX = 170
 OUTRO_MIN = 6.0
-TIMER = 5
+TIMER = 5            # ginti 5 se 1 tak (5 number)
+TIMER_TOTAL = 3.0    # poori ginti itne second me khatam (har number 0.6 sec)
+TICK = TIMER_TOTAL / TIMER
 LETTERS = ["A", "B", "C", "D"]
 SAY = ["ए", "बी", "सी", "डी"]
 OUTRO_TEXT = ("याची एक हजार प्रश्नांची संपूर्ण ई बुक डिस्क्रिप्शनमध्ये "
@@ -39,8 +41,8 @@ GDEAD = set()          # jin Gemini TTS models ka quota khatam / band hai (is ru
 GBUDGET = 300          # Gemini TTS par poore run me zyada se zyada itne second, phir edge-tts
 GT = {"t0": None}
 # edge-tts (asli awaaz): saaf aur tez. Badalna ho to shorts.json me "edge_voice" / "edge_rate" likh sakte hain
-EDGE_VOICE = "mr-IN-AarohiNeural"   # mard ki awaaz chahiye to "mr-IN-ManoharNeural"
-EDGE_RATE = "+22%"                  # tez chahiye to +28%, saaf/dheema chahiye to +15%
+EDGE_VOICE = "mr-IN-ManoharNeural"   # mard ki awaaz. Female chahiye to "mr-IN-AarohiNeural"
+EDGE_RATE = "+35%"                  # aur tez chahiye to +45%, zyada saaf/dheema chahiye to +25%
 
 NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
       "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
@@ -534,7 +536,7 @@ def prep(it, lay, tmp, cfg, n):
     dur_o = [round(d + 0.3, 2) for d in dos]
     dur_c = round(max(2.4, da + 0.7), 2)
     return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durO": dur_o,
-            "durC": dur_c, "total": dur_a + sum(dur_o) + TIMER + dur_c}
+            "durC": dur_c, "total": dur_a + sum(dur_o) + TIMER_TOTAL + dur_c}
 
 
 def choose(items, used, cfg, tmp, date):
@@ -588,7 +590,7 @@ def build(chosen, bk, cfg, host, tmp, out_path):
     sp = max(1.0, float(cfg.get("atempo", 1.0)))
     seq, aud, total = [], [], len(chosen)
     sh(["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=frequency=1200:duration=0.07",
-        "-af", "volume=0.35,apad", "-t", "1", "-ar", "44100", "-ac", "2", f"{tmp}/tick.wav"])
+        "-af", "volume=0.35,apad", "-t", f"{TICK:.2f}", "-ar", "44100", "-ac", "2", f"{tmp}/tick.wav"])
     for n, c in enumerate(chosen, 1):
         it, lay, base = c["it"], c["lay"], c["base"]
         seg_audio(base + "_q.mp3", 0.15, c["durA"], f"{tmp}/a{n}A.wav", sp)
@@ -604,7 +606,7 @@ def build(chosen, bk, cfg, host, tmp, out_path):
         for s in range(TIMER, 0, -1):
             name = f"q{n}T{s}.png"
             q_frame(it, lay, n, total, "T", s, host, bk, cfg).save(f"{tmp}/{name}")
-            seq.append((name, 1.0))
+            seq.append((name, round(TICK, 2)))
         q_frame(it, lay, n, total, "C", None, host, bk, cfg).save(f"{tmp}/q{n}C.png")
         seq.append((f"q{n}C.png", c["durC"]))
 
