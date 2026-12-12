@@ -1,0 +1,28 @@
+[
+  {
+    "slot": "2026-12-13-morning",
+    "video": "uEh5Du5oBG8",
+    "book": "gkgs",
+    "ids": [
+      "be672ac0f74b",
+      "260d4c42db10",
+      "1aba7299bb3c",
+      "a4fee24267cc",
+      "e377c3f11fc7",
+      "6232b84e108c"
+    ]
+  },
+  {
+    "slot": "2026-12-13-evening",
+    "video": "nhge3p25Tm8",
+    "book": "gkgs",
+    "ids": [
+      "b9f9c5dcdc7e",
+      "ed11de46ff65",
+      "945f62fb09d3",
+      "a4dc0430922c",
+      "4b3cb954be8d",
+      "6c48fa36498a"
+    ]
+  }
+]
