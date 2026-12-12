@@ -1,0 +1,5 @@
+requests
+pyyaml
+pillow
+edge-tts
+gTTS
