@@ -8,9 +8,10 @@ W, H = 1080, 1920
 LIMIT = 53.5      # video ki max lambai (second)
 OUTRO = 6.0
 REVEAL = 1.2      # hare jawab ka time
-PLAY_MAX = 4.6    # isse lambi awaaz thodi tez ki jati hai
-MAXAUD = 6.0      # isse lambi awaaz wale sawal chhode jate hain
-MIN_Q = 5
+PLAY_MAX = 6.5    # isse lambi awaaz tez ki jati hai
+MAXSPEED = 1.45   # awaaz ki max speed-up
+MAXAUD = 10.0     # isse lambi awaaz wale sawal chhode jate hain
+MIN_Q = 4
 LETTERS = ["अ", "ब", "क", "ड"]
 OUTRO_TEXT = ("याची एक हजार प्रश्नांची संपूर्ण ई-बुक डिस्क्रिप्शनमध्ये "
               "दिलेल्या लिंकवर मोफत वाचा. चॅनेल प्रोफाईलमध्येही लिंक आहे.")
@@ -205,19 +206,22 @@ def short_ok(it):
     return all(len(o) <= 40 for o in it["options"])
 
 
+def speed(d):
+    return min(max(1.0, d / PLAY_MAX), MAXSPEED)
+
+
 def cost(d):
-    t = max(1.0, d / PLAY_MAX)
-    return d / t + 0.5 + REVEAL
+    return d / speed(d) + 0.5 + REVEAL
 
 
-def pick(items, used, cache, cfg, tmp, budget=45):
+def pick(items, used, cache, cfg, tmp, budget=60):
     os.makedirs(tmp, exist_ok=True)
     cand = [it for it in items if it["id"] not in used and short_ok(it)]
-    cand.sort(key=lambda x: hashlib.md5(x["id"].encode()).hexdigest())
+    cand.sort(key=lambda x: (len(spoken(x)), hashlib.md5(x["id"].encode()).hexdigest()))
     avail = LIMIT - OUTRO
     chosen, total, calls = [], 0.0, 0
     for it in cand:
-        if avail - total < 3.5:
+        if avail - total < 4.0:
             break
         d = cache.get(it["id"])
         if d is None:
@@ -240,6 +244,11 @@ def pick(items, used, cache, cfg, tmp, budget=45):
             continue
         chosen.append(it)
         total += c
+    vals = sorted(cache.values())
+    if vals:
+        short = sum(1 for v in vals if v <= MAXAUD)
+        print(f"  awaaz: sabse chhoti {vals[0]:.1f}s | median {vals[len(vals)//2]:.1f}s | "
+              f"{MAXAUD:.0f}s se chhoti {short}/{len(vals)}")
     print(f"  {len(chosen)} sawal chune | andaaza {total + OUTRO:.1f} sec | jaanche gaye {len(cache)}")
     return chosen
 
@@ -254,7 +263,7 @@ def build(items, bk, cfg, host, tmp, out_path):
         if not os.path.exists(mp3):
             tts(spoken(it), mp3, cfg, "+30%")
         d = duration(mp3)
-        t = max(1.0, d / PLAY_MAX)
+        t = speed(d)
         hold = round(d / t + 0.5, 2)
         slot = round(hold + REVEAL, 2)
         sh(["ffmpeg", "-y", "-i", mp3, "-af",
