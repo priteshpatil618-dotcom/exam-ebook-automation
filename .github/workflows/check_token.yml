@@ -1,0 +1,33 @@
+name: Check Token Scopes
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify Google Token Scopes
+        env:
+          CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: |
+          python - << 'EOF'
+          import os, requests
+
+          r = requests.post("https://oauth2.googleapis.com/token", data={
+              "client_id": os.environ["CLIENT_ID"],
+              "client_secret": os.environ["CLIENT_SECRET"],
+              "refresh_token": os.environ["REFRESH_TOKEN"],
+              "grant_type": "refresh_token",
+          }).json()
+
+          if "access_token" not in r:
+              print("Token error:", r)
+          else:
+              info = requests.get(
+                  "https://oauth2.googleapis.com/tokeninfo",
+                  params={"access_token": r["access_token"]}
+              ).json()
+              print("Granted Scopes:", info.get("scope"))
+          EOF
