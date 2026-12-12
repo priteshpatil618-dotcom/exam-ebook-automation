@@ -641,6 +641,10 @@ def build(chosen, bk, cfg, host, tmp, out_path):
 
 
 # ---------- YouTube ----------
+class UploadLimit(Exception):
+    """YouTube ne channel ki 24 ghante ki upload seema laga di (uploadLimitExceeded)."""
+
+
 def access_token():
     r = requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": os.environ["GOOGLE_CLIENT_ID"],
@@ -667,6 +671,8 @@ def upload(tok, path, title, desc, publish_at):
                                "Content-Type": "application/json; charset=UTF-8"},
                       data=json.dumps(meta, ensure_ascii=False).encode("utf-8"), timeout=60)
     if r.status_code != 200:
+        if "uploadLimitExceeded" in r.text:
+            raise UploadLimit(r.text[:200])
         raise RuntimeError(f"upload start {r.status_code}: {r.text[:400]}")
     with open(path, "rb") as f:
         r2 = requests.put(r.headers["Location"], data=f,
@@ -791,6 +797,12 @@ def main():
                         "commented": False})
             save("data/used_in_shorts.json", used)
             save("data/shorts_log.json", log)
+        except UploadLimit:
+            print("  YouTube upload seema (uploadLimitExceeded): is channel par 24 ghante ki limit lag gayi hai.")
+            print("  Baaki slots abhi nahi banenge. 24 ghante baad run dobara chalao (ya channel verify karo).")
+            print(f"  Video file Actions ke 'shorts' artifact me hai: {out}")
+            failed += 1
+            break
         except Exception:
             traceback.print_exc()
             failed += 1
