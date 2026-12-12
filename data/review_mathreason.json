@@ -953,5 +953,313 @@
       "note": "",
       "exp_answer": 4
     }
+  },
+  {
+    "id": "b9c3c5a92c30",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "What is the angle between the hands of the clock at 7 : 20?",
+    "options": [
+      "45°",
+      "100°",
+      "20°",
+      "80°"
+    ],
+    "answer": 2,
+    "explanation": "Formula 1/2 * |60 * 7 - 11 * 20| gives 100°.",
+    "topic": "Clock",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "de944d31308a",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "What is the angle made by the minute and hour hand of a clock at 9.10 am?",
+    "options": [
+      "150°",
+      "145°",
+      "142°",
+      "143°"
+    ],
+    "answer": 2,
+    "explanation": "Formula 1/2 * |60 * 9 - 11 * 10| gives 215°, and the exterior angle is 360° - 215° = 145°.",
+    "topic": "Clock",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "b58a5c0c486a",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "At 6 : 45 in a clock, the angle between the minute and hour hands is",
+    "options": [
+      "85.5°",
+      "50°",
+      "67.5°",
+      "77.5°"
+    ],
+    "answer": 3,
+    "explanation": "Formula 1/2 * |60 * 6 - 11 * 45| gives 67.5°.",
+    "topic": "Clock",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "cd66ae4c13dc",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Leela's birthday falls on Wednesday, 12th May. On what day of the week will Priya's birthday in the same year, if Priya was born on 14th December?",
+    "options": [
+      "Monday / सोमवार",
+      "Thursday / गुरुवार",
+      "Tuesday / मंगलवार",
+      "Saturday / शनिवार"
+    ],
+    "answer": 3,
+    "explanation": "बुधवार में बचे हुए शेष दिन जोड़ने पर मंगलवार उत्तर आएगा।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "35edfbac6919",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Mr. Ravi and Priyanka celebrated their anniversary on Friday, 4 February 2005. When would they celebrate their next anniversary on the same day?",
+    "options": [
+      "2009",
+      "2011",
+      "2015",
+      "2010"
+    ],
+    "answer": 2,
+    "explanation": "लीप वर्ष के बाद वाले वर्ष में 6 जोड़ने पर समान कैलेंडर वर्ष मिलता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "efc810b213c5",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "In the year 1979 X-mas day was celebrated on Tuesday. When will it be celebrated on same day?",
+    "options": [
+      "1987",
+      "1984",
+      "1990",
+      "1975"
+    ],
+    "answer": 3,
+    "explanation": "लीप वर्ष के 3 वर्ष बाद वाले वर्ष में 11 जोड़ने पर समान कैलेंडर वर्ष मिलता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "061a65d09bcc",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "The calendar for the year 1665 was the same for the year:",
+    "options": [
+      "1670",
+      "1669",
+      "1671",
+      "1668"
+    ],
+    "answer": 3,
+    "explanation": "लीप वर्ष के तुरंत बाद वाले वर्ष में 6 जोड़ने पर समान वर्ष मिलता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "b9fb4f47f76e",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Manoj celebrated his birthday on Saturday, 7 March, 2004. When will he celebrate his next birthday on same day?",
+    "options": [
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "answer": 2,
+    "explanation": "विषम दिनों की संख्या सात होने पर वर्ष 2010 में कैलेंडर रिपीट होगा।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "cf5c4ccbe770",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Y's 7th birthday is on 10th May which falls on Thursday of a leap year. What will be the day on his 10th birthday?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Monday / सोमवार",
+      "Sunday / रविवार",
+      "Saturday / शनिवार"
+    ],
+    "answer": 3,
+    "explanation": "बचे हुए वर्षों के साधारण वर्षों के विषम दिनों को जोड़ने पर रविवार आएगा।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "111af90590a6",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If day before yesterday was Thursday, what day will be four days after tomorrow?",
+    "options": [
+      "Monday / सोमवार",
+      "Thursday / गुरुवार",
+      "Sunday / रविवार",
+      "Wednesday / बुधवार"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए संदर्भ से आगे के दिनों को गिनने पर गुरुवार प्राप्त होता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "36f950d82a7e",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If June 30, 2225 is a Saturday, June 30, 2231 falls on which day of the week?",
+    "options": [
+      "Sunday / रविवार",
+      "Saturday / शनिवार",
+      "Friday / शुक्रवार",
+      "Monday / सोमवार"
+    ],
+    "answer": 2,
+    "explanation": "वर्षों के बीच के साधारण और लीप वर्ष गिनने पर शेष दिन शून्य आते हैं जिससे शनिवार ही रहेगा।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "e87aae75f6bc",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Calendar: If the first day of a non-leap year was Friday, then which was the second last day of that year?",
+    "options": [
+      "Monday / सोमवार",
+      "Thursday / गुरुवार",
+      "Friday / शुक्रवार",
+      "Wednesday / बुधवार"
+    ],
+    "answer": 2,
+    "explanation": "साधारण वर्ष का पहला और आखिरी दिन समान होता है, इसलिए दूसरा अंतिम दिन गुरुवार होगा।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "3a1d79f2d6e5",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "The calendar for the year 1105 will be the same for the year:",
+    "options": [
+      "1111",
+      "1114",
+      "1112",
+      "1116"
+    ],
+    "answer": 1,
+    "explanation": "1104 लीप वर्ष है, उसके बाद का वर्ष होने पर 6 जोड़ने पर 1111 प्राप्त होता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "4d3e5f1b5313",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If 5th May 2010 is Wednesday, then what will be the day of the week on 5th June 2022?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Monday / सोमवार",
+      "Wednesday / बुधवार",
+      "Sunday / रविवार"
+    ],
+    "answer": 4,
+    "explanation": "वर्षों और महीनों के कुल विषम दिनों की गणना करने पर रविवार प्राप्त होता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
   }
 ]

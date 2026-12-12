@@ -20938,5 +20938,1745 @@
     "answer": 3,
     "explanation": "जहां खनिज भंडार अधिक होते हैं, वहां उद्योग और रोजगार के अवसर आकर्षित होते हैं, जिससे जनसंख्या बढ़ती है।",
     "topic": "Geography"
+  },
+  {
+    "id": "570f36ed387e",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन से राज्य में विधानपरिषद नहीं है?",
+    "options": [
+      "कर्नाटक / Karnataka",
+      "तेलंगाना / Telangana",
+      "महाराष्ट्र / Maharashtra",
+      "केरल / Kerala"
+    ],
+    "answer": 4,
+    "explanation": "केरल में विधानपरिषद नहीं है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "943a0e67f497",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "प्रसिद्ध वास्तुकार ला कार्बुजिए द्वारा अभिकल्पित पैलेस ऑफ़ असेंबली नामक एक विधानसभा .......... में स्थित है।",
+    "options": [
+      "पुदुचेरी / Puducherry",
+      "चंडीगढ़ / Chandigarh",
+      "दादरा एवं नगर हवेली और दमन एवं दीव / Dadra and Nagara Haveli and Daman & Diu",
+      "लद्दाख / Ladakh"
+    ],
+    "answer": 2,
+    "explanation": "पैलेस ऑफ़ असेंबली चंडीगढ़ में स्थित है जिसे ला कार्बुजिए द्वारा डिज़ाइन किया गया था।",
+    "topic": "Polity"
+  },
+  {
+    "id": "97dfe7f2bef6",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "भारत में पहला उच्च न्यायालय कब स्थापित किया गया था?",
+    "options": [
+      "1860",
+      "1862",
+      "1867",
+      "1857"
+    ],
+    "answer": 2,
+    "explanation": "भारत में सबसे पहले उच्च न्यायालय 1862 में स्थापित किए गए थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "a87631ea8dd7",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "इन्दिरा साहनी और अन्य बनाम भारत संघ मामला किस विषय से सम्बन्धित है?",
+    "options": [
+      "पंचायत चुनाव / Panchayat elections",
+      "आरक्षण / Reservation",
+      "कार्यस्थल पर महिला उत्पीड़न / Harassment of women at the workplace",
+      "पुलिस सुधार / Police reforms"
+    ],
+    "answer": 2,
+    "explanation": "इन्दिरा साहनी मामला आरक्षण से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d9fafcfa15df",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "भारत के कार्यवाहक मुख्य न्यायाधीश की नियुक्ति का प्रावधान संविधान के किस अनुच्छेद में दिया गया है?",
+    "options": [
+      "अनुच्छेद 126 / Article 126",
+      "अनुच्छेद 124 / Article 124",
+      "अनुच्छेद 131 / Article 131",
+      "अनुच्छेद 14 / Article 14"
+    ],
+    "answer": 1,
+    "explanation": "कार्यवाहक मुख्य न्यायाधीश की नियुक्ति अनुच्छेद 126 के अंतर्गत होती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "78200a7fbc88",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से भारतीय संविधान का कौनसा अनुच्छेद आकस्मिकता निधि से संबंधित है?",
+    "options": [
+      "265",
+      "266",
+      "267",
+      "268"
+    ],
+    "answer": 3,
+    "explanation": "आकस्मिकता निधि अनुच्छेद 267 से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "be849957a015",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "लोकसभा में प्रश्नों की स्वीकार्यता का फैसला कौन करता है?",
+    "options": [
+      "प्रधानमंत्री / Prime Minister",
+      "उपाध्यक्ष / Deputy Speaker",
+      "अध्यक्ष / Speaker",
+      "उपराष्ट्रपति / Vice President"
+    ],
+    "answer": 3,
+    "explanation": "लोकसभा में प्रश्नों की स्वीकार्यता का निर्णय अध्यक्ष करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "50949f18c518",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "स्वतन्त्र भारत की प्रथम निर्वाचित संसद कब से अस्तित्व में आई थी?",
+    "options": [
+      "1947",
+      "1949",
+      "1951",
+      "1952"
+    ],
+    "answer": 4,
+    "explanation": "स्वतंत्र भारत की प्रथम निर्वाचित संसद 1952 में अस्तित्व में आई।",
+    "topic": "Polity"
+  },
+  {
+    "id": "4ff32f18e7ff",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "भारत के महान्यायवादी की नियुक्ति कौन करता है?",
+    "options": [
+      "सर्वोच्च न्यायालय का मुख्य न्यायाधीश / Chief Justice of the Supreme Court",
+      "प्रधानमंत्री / Prime Minister",
+      "राष्ट्रपति / President",
+      "विधि और न्याय मंत्री / Minister of Law and Justice"
+    ],
+    "answer": 3,
+    "explanation": "महान्यायवादी की नियुक्ति राष्ट्रपति द्वारा अनुच्छेद 76 के तहत की जाती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e2933b1a754d",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "राष्ट्रीय ध्वज और राष्ट्रगान का सम्मान प्रत्येक भारतीय नागरिक का है ....... है।",
+    "options": [
+      "राज्य की नीति निर्देशक तत्व / Directive Principles of State Policy",
+      "मौलिक अधिकार / Fundamental Rights",
+      "मौलिक कर्तव्य / Fundamental Duties",
+      "कानूनी अधिकार / Legal Rights"
+    ],
+    "answer": 3,
+    "explanation": "राष्ट्रीय ध्वज और राष्ट्रगान का सम्मान करना मौलिक कर्तव्य है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "b4fd3996f45f",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "आशीष सांकृत्यायन किस संगीत के प्रतिपादक हैं?",
+    "options": [
+      "ओडिसी / Odisi",
+      "ध्रुपद / Dhrupad",
+      "ठुमरी / Thumri",
+      "कजरी / Kajri"
+    ],
+    "answer": 2,
+    "explanation": "आशीष सांकृत्यायन ध्रुपद संगीत से संबंधित हैं।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "19f8f55794af",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "हाफिज अली खान बंगश घरराने के एक भारतीय ....... वादक थे?",
+    "options": [
+      "सारंगी / Sarangi",
+      "बांसुरी / Flute",
+      "सरोद / Sarod",
+      "सन्तूर / Santur"
+    ],
+    "answer": 3,
+    "explanation": "हाफिज अली खान बंगश घराने के सरोद वादक थे।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "408431f0784d",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "भारत में कौन सा शहर सबसे पारंपरिक कढ़ाई शैलियों में से एक चिकनकारी के लिए विश्व प्रसिद्ध है?",
+    "options": [
+      "अहमदाबाद / Ahmedabad",
+      "लखनऊ / Lucknow",
+      "उदयपुर / Udaipur",
+      "हैदराबाद / Hyderabad"
+    ],
+    "answer": 2,
+    "explanation": "चिकनकारी के लिए लखनऊ शहर प्रसिद्ध है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "905c776db0b2",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "कागजी शिल्पु सांझी की उत्पत्ति की भारत के निम्नलिखित में से किस स्थान पर हुई?",
+    "options": [
+      "कोयम्बतूर / Coimbatore",
+      "मथुरा / Mathura",
+      "भुवनेश्वर / Bhubaneswar",
+      "इंदौर / Indore"
+    ],
+    "answer": 2,
+    "explanation": "सांझी शिल्प की उत्पत्ति मथुरा से हुई है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "01f11722aa5e",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस मंदिर का निर्माण पल्लव वंश के शासकों द्वारा कराया गया था?",
+    "options": [
+      "कांचीपुरम कैलाशनाथ मंदिर / Kanchipuram Kailashnath Temple",
+      "कोणार्क सूर्य मंदिर / Konark Sun Temple",
+      "लिंगराज मंदिर / Lingaraj Temple",
+      "दिलवाड़ा मंदिर / Dilwara Temple"
+    ],
+    "answer": 1,
+    "explanation": "कांचीपुरम कैलाशनाथ मंदिर का निर्माण पल्लव वंश के शासकों ने कराया था।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "bbc970d4a39e",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "शोर मंदिर भारत के किस राज्य में स्थित है?",
+    "options": [
+      "ओडिशा / Odisha",
+      "तमिलनाडु / Tamilnadu",
+      "केरल / Kerala",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 2,
+    "explanation": "शोर मंदिर तमिलनाडु के महाबलीपुरम में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "3524345b02e5",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "बाइलाकुप्पे मठ (नामड्रोलिंग) भारत के किस राज्य में स्थित है?",
+    "options": [
+      "हिमाचल प्रदेश / Himachal Pradesh",
+      "कर्नाटक / Karnataka",
+      "अरुणाचल प्रदेश / Arunachal Pradesh",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 2,
+    "explanation": "बाइलाकुप्पे मठ कर्नाटक में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "129a6e695165",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "कार्दांग मठ जो एक बौद्ध तीर्थ है, भारत के किस राज्य में स्थित है?",
+    "options": [
+      "झारखंड / Jharkhand",
+      "गोवा / Goa",
+      "हिमाचल प्रदेश / Himachal Pradesh",
+      "केरल / Kerala"
+    ],
+    "answer": 3,
+    "explanation": "कार्दांग मठ हिमाचल प्रदेश में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "95cd2dc2141b",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "नटवरी नृत्य किस नृत्य शैली से संबंधित है?",
+    "options": [
+      "कथकली / Kathkali",
+      "कथक / Katthak",
+      "कुचिपुड़ी / Kuchipudi",
+      "ओडिसी / Odisi"
+    ],
+    "answer": 2,
+    "explanation": "नटवरी नृत्य कथक नृत्य शैली से संबंधित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "9bd4e1772696",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्न में से कौनसा शास्त्रीय नृत्य अपने वर्तमान स्वरूप में मुगल परंपरा से प्रभावित है?",
+    "options": [
+      "भरतनाट्यम / Bharatnatyam",
+      "कथकली / Kathakali",
+      "कथक / Katthak",
+      "मोहिनीअट्टम / Mohiniattam"
+    ],
+    "answer": 3,
+    "explanation": "कथक नृत्य मुगल परंपरा से प्रभावित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "f643521ee10d",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "ध्वनि की प्रबलता किसमें मापी जा सकती है?",
+    "options": [
+      "प्रतिध्वनि / Eco",
+      "आवृत्ति / Frequency",
+      "डेसीबल / Decibel",
+      "हर्ट्ज / Hertz"
+    ],
+    "answer": 3,
+    "explanation": "ध्वनि की प्रबलता डेसीबल में मापी जाती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "d715217df6a2",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "चुंबकीय फ्लक्स की SI इकाई क्या है?",
+    "options": [
+      "फैराड / Fairad",
+      "हेनरी / Henry",
+      "पास्कल / Pascal",
+      "वेबर / Vebar"
+    ],
+    "answer": 4,
+    "explanation": "चुंबकीय फ्लक्स की SI इकाई वेबर है।",
+    "topic": "Science"
+  },
+  {
+    "id": "fe0f0d456f78",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "गुरुत्व g के कारण त्वरण =",
+    "options": [
+      "GMR^2",
+      "MR^2/G",
+      "G/MR^2",
+      "GM/R^2"
+    ],
+    "answer": 4,
+    "explanation": "गुरुत्वीय त्वरण का सूत्र GM/R^2 होता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "bc31b2a72916",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "किसी वस्तु का भार सर्वाधिक होता है?",
+    "options": [
+      "ध्रुवों पर / At the poles",
+      "भूमध्य रेखा पर / At the equator",
+      "द्रव्यकटिबंधों पर / In the tropical zones",
+      "उपोष्ण कटिबंधों पर / In the subtropical zones"
+    ],
+    "answer": 1,
+    "explanation": "वस्तु का भार ध्रुवों पर सर्वाधिक होता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "5e1971e06429",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "वायु में ध्वनि की चाल ज्ञात करें?",
+    "options": [
+      "332 मी - से / 332 m - s",
+      "331 मी - से / 331 m - s",
+      "331 मी / से^2 / 331 m/s^2",
+      "331 मी / से^2 / 331 m/s^2"
+    ],
+    "answer": 2,
+    "explanation": "वायु में ध्वनि की सामान्य चाल 331 से 332 मीटर प्रति सेकंड होती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "a1875f49225c",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "AC करंट को कैसे उत्पन्न करते हैं?",
+    "options": [
+      "चोक कुण्डली द्वारा / By a choke coil",
+      "डायनेमो द्वारा / By a dynamo",
+      "ट्रान्सफॉर्मर द्वारा / By a transformer",
+      "उपरोक्त में से कोई नहीं / None of the above"
+    ],
+    "answer": 2,
+    "explanation": "AC करंट डायनेमो द्वारा उत्पन्न किया जाता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "f4595a5750d0",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा कार्बन का अपररूप (एलोट्रोप) नहीं है?",
+    "options": [
+      "ट्राइसल्फर / Trisulfur",
+      "हीरा / Diamond",
+      "लोन्सडेलाइट / Lonsdaleite",
+      "ग्रेफाइट / Graphite"
+    ],
+    "answer": 1,
+    "explanation": "ट्राइसल्फर कार्बन का अपररूप नहीं है।",
+    "topic": "Science"
+  },
+  {
+    "id": "6bca84b38b92",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किसे भारत में पारिस्थितिकी विज्ञान के जनक के रूप में जाना जाता है?",
+    "options": [
+      "डॉ. स्वामीनाथन / Dr. Swaminathan",
+      "एस एल बहुगुणा / SL Bahuguna",
+      "चार्ल्स डार्विन / Charles Darwin",
+      "डॉ. रामदेव मिश्र / Dr. Ramdev Mishra"
+    ],
+    "answer": 4,
+    "explanation": "भारत में पारिस्थितिकी विज्ञान के जनक डॉ. रामदेव मिश्र हैं।",
+    "topic": "Science"
+  },
+  {
+    "id": "164963646b98",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौनसा युग्म गलत रूप से सुमेलित है?",
+    "options": [
+      "ब्रायोफाइटा - मॉस / Bryophyta - Moss",
+      "एंजियोस्पर्म - गुलाब / Angiosperm - Rose",
+      "टेरिडोफाइटा - साइकस / Pteridophyta - Cycas",
+      "जिम्नोस्पर्म - पाइナス / Gymnosperm - Pinus"
+    ],
+    "answer": 3,
+    "explanation": "साइकस टेरिडोफाइटा का उदाहरण नहीं है।",
+    "topic": "Science"
+  },
+  {
+    "id": "3ca4f751d0d7",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा विटामिन आयरन के अवशोषण को प्रभावित करता है?",
+    "options": [
+      "विटामिन B / Vitamin B",
+      "विटामिन D / Vitamin D",
+      "विटामिन C / Vitamin C",
+      "विटामिन K / Vitamin K"
+    ],
+    "answer": 3,
+    "explanation": "विटामिन C आयरन के अवशोषण को प्रभावित करता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "ace4ec90c707",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "गैस, धूल और अरबों का सितारों का एक विशाल संग्रह क्या कहलाता है?",
+    "options": [
+      "ब्रह्मांड / Universe",
+      "आकाशगंगा / Galaxy",
+      "नक्षत्र / Constellation",
+      "विश्व / Cosmos"
+    ],
+    "answer": 2,
+    "explanation": "गैस, धूल और सितारों का संग्रह आकाशगंगा (Galaxy) कहलाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "ca56942c93e9",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "सबसे अधिक चमकीला तारा किसे माना जाता है?",
+    "options": [
+      "सिरिस तारा / Sirius",
+      "उत्तरी ध्रुवीय तारा / North Star (Pole Star)",
+      "अभिनव तारा / Supernova",
+      "न्यूट्रॉन तारा / Neutron star"
+    ],
+    "answer": 1,
+    "explanation": "सबसे अधिक चमकीला तारा साइरस (Sirius) है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "eec553468d9e",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "पृथ्वी ग्रह का औसत घनत्व कितना है?",
+    "options": [
+      "2.5 ग्राम / घन सेमी / 2.5 g/cm^3",
+      "3.5 ग्राम / घन सेमी / 3.5 g/cm^3",
+      "4.5 ग्राम / घन सेमी / 4.5 g/cm^3",
+      "5.5 ग्राम / घन सेमी / 5.5 g/cm^3"
+    ],
+    "answer": 4,
+    "explanation": "पृथ्वी का औसत घनत्व 5.5 ग्राम/घन सेमी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9cec0d0912ac",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "पृथ्वी अपनी ही धुरी पर एक घंटे में कितने डिग्री घूमती है?",
+    "options": [
+      "10",
+      "20",
+      "24",
+      "15"
+    ],
+    "answer": 4,
+    "explanation": "पृथ्वी एक घंटे में 15 डिग्री घूमती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "72f4d8430491",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "आंतरिक हिमालय की औसत ऊंचाई कितनी है?",
+    "options": [
+      "6000 m",
+      "4500 m",
+      "5200 m",
+      "7100 m"
+    ],
+    "answer": 1,
+    "explanation": "आंतरिक हिमालय की औसत ऊंचाई लगभग 6000 मीटर है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "fc0b19821e91",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा एक संग्रहीत पर्वत का उदाहरण है?",
+    "options": [
+      "ब्लैक पर्वंत / Black Mountain",
+      "पिदुरातलगोला पर्वत / Piduratalagela Mountain",
+      "मैकिन्ले पर्वत / McKinley Mountain",
+      "कोटोपैक्सी पर्वत / Cotopaxi Mountain"
+    ],
+    "answer": 4,
+    "explanation": "कोटोपैक्सी एक संग्रहित (ज्वालामुखी) पर्वत का उदाहरण है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "262bfb7a17ce",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "ध्रुवों और भूमध्य रेखा के पास क्षोभमंडल की ऊंचाई क्रमशः कितनी है?",
+    "options": [
+      "16 km और 6 km / 16 km and 6 km",
+      "4 km और 16 km / 4 km and 16 km",
+      "18 km और 8 km / 18 km and 8 km",
+      "8 km और 18 km / 8 km and 18 km"
+    ],
+    "answer": 4,
+    "explanation": "ध्रुवों पर क्षोभमंडल की ऊंचाई 8 किमी और भूमध्य रेखा पर 18 किमी होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7b746510098f",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस परत में ओजोन होती है?",
+    "options": [
+      "क्षोभमंडल / Troposphere",
+      "तापमंडल / Thermosphere",
+      "समतापमंडल / Stratosphere",
+      "मध्यमंडल / Mesosphere"
+    ],
+    "answer": 3,
+    "explanation": "ओजोन परत समतापमंडल में पाई जाती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0cc52f2b105d",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "समुद्रतल पर सामान्य वायुदाब क्या है?",
+    "options": [
+      "1013.25 मिलिबार / 1013.25 millibars",
+      "886.13 मिलिबार / 886.13 millibars",
+      "985.14 मिलिबार / 985.14 millibars",
+      "1100.12 मिलिबार / 1100.12 millibars"
+    ],
+    "answer": 1,
+    "explanation": "समुद्रतल पर सामान्य वायुदाब 1013.25 मिलिबार होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "543727e52dd9",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "आठ डिग्री चैनल निम्नलिखित में से किसको पृथक करता है?",
+    "options": [
+      "भारत को श्रीलंका से / India from Sri Lanka",
+      "लक्षद्वीप को मालदीव से / Lakshadweep from the Maldives",
+      "अंडमान को निकोबार द्वीपसमूह से / Andaman from the Nicobar Islands",
+      "इदिंरा प्वाइंट को इंडोनेशिया से / Indira Point from Indonesia"
+    ],
+    "answer": 2,
+    "explanation": "8 डिग्री चैनल लक्षद्वीप को मालदीव से अलग करता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "215a236c20e8",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "गौतम बुद्ध ने अपना पहला उपदेश कहाँ दिया था?",
+    "options": [
+      "बोधगया / Bodhgaya",
+      "लुम्बिनी / Lumbini",
+      "सारनाथ / Sarnath",
+      "कुशीनगर / Kushinagar"
+    ],
+    "answer": 3,
+    "explanation": "गौतम बुद्ध ने अपना पहला उपदेश सारनाथ में दिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "3c355089b533",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "चन्द्रगुप्त मौर्य ने किस स्थान पर संलेखना विधि से 43 दुक्नों में जीवन का अंत कर दिया था?",
+    "options": [
+      "मगध / Magadh",
+      "कलिंग / Kalingag",
+      "श्रवणबेलगोला / Shravanbelgola",
+      "बोधगया / Bodhgaya"
+    ],
+    "answer": 3,
+    "explanation": "चंद्रगुप्त मौर्य ने श्रवणबेलगोला में संलेखना विधि से प्राण त्यागे थे।",
+    "topic": "History"
+  },
+  {
+    "id": "a52d59b718e6",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "कनिष्ठ किस वंश से संबंधित था?",
+    "options": [
+      "चोल / Chola",
+      "पल्लव / Pallava",
+      "कुषाण / Kushana",
+      "मौर्य / Maurya"
+    ],
+    "answer": 3,
+    "explanation": "कनिष्क कुषाण वंश से संबंधित था।",
+    "topic": "History"
+  },
+  {
+    "id": "2573778062e7",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "महाभारत महाकाव्य को कितने चरणों में अंतिम रूप दिया गया?",
+    "options": [
+      "एक चरण / One Phase",
+      "दो चरण / Two Phase",
+      "तीन चरण / Three Phase",
+      "चार चरण / Four Phase"
+    ],
+    "answer": 3,
+    "explanation": "महाभारत को तीन चरणों में अंतिम रूप दिया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "920beaa9f88f",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्न में से कौन हिंदुस्तान रिपब्लिकन एसोसिएशन के संस्थापक सदस्यों में से एक थे?",
+    "options": [
+      "रामप्रसाद बिस्मिल / Ramprasad Bismil",
+      "लाला लाजपत राय / Lala Lajpat Rai",
+      "सूर्य सेन / Suryasen",
+      "जतीन्द्रनाथ मुखर्जी / Jateendranath Mukherjee"
+    ],
+    "answer": 1,
+    "explanation": "HRA के संस्थापकों में रामप्रसाद बिस्मिल शामिल थे।",
+    "topic": "History"
+  },
+  {
+    "id": "8494bde30471",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "कांग्रेस अधिवेशन में वन्दे मातरम गाने वाली पहली मुस्लिम महिला कौन थीं?",
+    "options": [
+      "रेहाना तैयबजी / Rehana Taiyabji",
+      "बेगम हजरत महल / Begam Hazrat Mehal",
+      "असारी बेगम / Asgari Begam",
+      "रजिया खातून / Rajia Khatun"
+    ],
+    "answer": 1,
+    "explanation": "वंदे मातरम गाने वाली पहली मुस्लिम महिला रेहाना तैयबजी थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "36a899327ed5",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "एओ ह्यूम का वह जीवनी लेखक कौन था जो बाद में इंडियन नेशनल कांग्रेस का अध्यक्ष बना?",
+    "options": [
+      "एच एस ऑलकॉट / H.S. Olcott",
+      "एसी बनर्जी / A.C. Banerjee",
+      "सुब्रह्मण्यन अय्यर / Subramanian Iyer",
+      "विलियम वेडरबर्न / William Wedderburn"
+    ],
+    "answer": 4,
+    "explanation": "एओ ह्यूम के जीवनी लेखक विलियम वेडरबर्न थे जो कांग्रेस के अध्यक्ष भी बने।",
+    "topic": "History"
+  },
+  {
+    "id": "e847264d6b97",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित किस शासक के समय से झरोखा दर्शन बंद हो गया?",
+    "options": [
+      "अकबर / Akbar",
+      "जहाँगीर / Jahangir",
+      "शाहजहाँ / Shahjahan",
+      "औरंगजेब / Aurangzeb"
+    ],
+    "answer": 4,
+    "explanation": "औरंगजेब के समय झरोखा दर्शन की प्रथा बंद हो गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "27faf3dd9515",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "व्यक्तिगत श्रेणी में सुभाष चंद्र बोस राष्ट्रीय आपदा प्रबंधन पुरस्कार 2026 के लिए किसे चुना गया है?",
+    "options": [
+      "राजीव जैन / Rajiv Jain",
+      "निधि तिवारी / Nidhi Tiwari",
+      "अनुपम प्रसाद / Anupam Prasad",
+      "सीता शेलके / Seeta Shelke"
+    ],
+    "answer": 4,
+    "explanation": "यह पुरस्कार व्यक्तिगत श्रेणी में सीता शेलके को दिया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "d54933c19803",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "दुनिया के सबसे बड़े इंटरनेशनल थियेटर फेस्टिवल का आयोजन किस देश में किया जाएगा?",
+    "options": [
+      "भारत / India",
+      "जापान / Japan",
+      "अमेरिका / America",
+      "फ्रांस / France"
+    ],
+    "answer": 1,
+    "explanation": "इस फेस्टिवल का आयोजन भारत में किया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "29aa5a0e3ab7",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "शांति, निरस्त्रीकरण और विकास के लिए इंदिरा गांधी पुरस्कार 2025 के लिए किसे चुना गया है?",
+    "options": [
+      "मिशेल बाचेलेट / Michelle Bachelet",
+      "मसाकी काशीवारा / Mashaki Kashiwara",
+      "अली अबू अवाद / Ali Abu Awwad",
+      "ग्राका माचेल / Graca Machel"
+    ],
+    "answer": 4,
+    "explanation": "यह पुरस्कार ग्राका माचेल को दिया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "1a70caf463eb",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "दुनिया का पहला व्यापक हवाई कानून किस देश ने पारित किया है?",
+    "options": [
+      "भारत / India",
+      "दक्षिण कोरिया / South Korea",
+      "फ्रांस / France",
+      "स्वीडन / Sweden"
+    ],
+    "answer": 2,
+    "explanation": "दक्षिण कोरिया ने पहला व्यापक हवाई कानून पारित किया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "9fe3a92b530b",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "गृह मंत्रालय ने 2026 के लिए कितने पद्म पुरस्कारों की घोषणा की है?",
+    "options": [
+      "111",
+      "121",
+      "131",
+      "141"
+    ],
+    "answer": 3,
+    "explanation": "गृह मंत्रालय ने 131 पद्म पुरस्कारों की घोषणा की है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "4c59a7b7ba98",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "एशिया का सबसे बड़ा सिविल एविएशन इवेंट विंग्स इंडिया 2026 किस राज्य में आयोजित किया जाएगा?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "नागालैंड / Nagaland",
+      "तेलंगाना / Telangana",
+      "मणिपुर / Manipur"
+    ],
+    "answer": 3,
+    "explanation": "विंग्स इंडिया 2026 का आयोजन तेलंगाना में होगा।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "90023114d0a5",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "भारत के सर्वोच्च शांतीकालीन वीरता पुरस्कार अशोक चक्र से किसे सम्मानित किया गया है?",
+    "options": [
+      "शुभांशु शुक्ला / Shubhanshu Shukla",
+      "प्रशांत बालकृष्णन नायर / Prashanth Balakrishnan Nair",
+      "अजित कृष्णन / Ajit Krishnan",
+      "अंगद प्रताप / Angad Pratap"
+    ],
+    "answer": 1,
+    "explanation": "अशोक चक्र शुभांशु शुक्ला को दिया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "0e2e7ff0b128",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "वाइली रिसर्च हीरोज पुरस्कार जीतने वाले पहले भारतीय कौन बन गए हैं?",
+    "options": [
+      "राजीव मिश्रा / Rajiv Mishra",
+      "निधि गुप्ता / Nidhi Gupta",
+      "चंद्रकांत लहरिया / Chandrakant Lahariya",
+      "अंकिता राणा / Ankita Rana"
+    ],
+    "answer": 3,
+    "explanation": "यह पुरस्कार जीतने वाले पहले भारतीय चंद्रकांत लहरिया हैं।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "825c518bd49d",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "दुनिया का सबसे बड़ा कंप्रेस्ड-एयर एनर्जी स्टोरेज प्लांट किस देश ने शुरू किया है?",
+    "options": [
+      "भारत / India",
+      "अमेरिका / America",
+      "चीन / China",
+      "जापान / Japan"
+    ],
+    "answer": 3,
+    "explanation": "यह प्लांट चीन द्वारा शुरू किया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "383af56c78ec",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "400 ग्रैंड स्लैम जीत हासिल करने वाले पहले खिलाड़ी कौन बन गए हैं?",
+    "options": [
+      "जैनिक सिनर / Jannic Sinner",
+      "नोवाक जोकोविच / Novac Djokovic",
+      "राफेल नडाल / Rafale Nadale",
+      "कार्लोस अल्काराज / Carlos Alcraz"
+    ],
+    "answer": 2,
+    "explanation": "400 ग्रैंड स्लैम जीत हासिल करने वाले पहले खिलाड़ी नोवाक जोकोविच हैं।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "50c864033b60",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "हड़प्पा सभ्यता की मुहरों पर निम्नलिखित में से कौन सा पशु अक्सर देखा जाता था?",
+    "options": [
+      "हाथी / Elephant",
+      "बैंल / Bull",
+      "बाघ / Tiger",
+      "घोड़ा / Horse"
+    ],
+    "answer": 2,
+    "explanation": "हड़प्पा मुहरों पर सबसे अधिक बैल का अंकन मिलता है।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "ff57ef51dbe3",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "तारों का ऐसा समूह, जिसको उसकी आकृति से पहचाना जाता है, कहलाता है?",
+    "options": [
+      "आकाशगंगा / Galaxy",
+      "नीहारिका / Nebula",
+      "तारामंडल / Constellation",
+      "उपग्रह / Satellite"
+    ],
+    "answer": 3,
+    "explanation": "तारों का ऐसा समूह तारामंडल कहलाता है।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "56bce5614462",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "संविधान के निम्नांकित में से किस प्रावधान के अंतर्गत भारतीय संसद को नया राज्य बनाने का अधिकार है?",
+    "options": [
+      "अनुच्छेद 1 / Article 1",
+      "अनुच्छेद 2 / Article 2",
+      "अनुच्छेद 3 / Article 3",
+      "अनुच्छेद 4 / Article 4"
+    ],
+    "answer": 3,
+    "explanation": "नया राज्य बनाने का अधिकार संसद को अनुच्छेद 3 के तहत है।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "9f84f093e22e",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "भारत के संविधान का अनुच्छेद 371(A) किसे असाधारण विशेषाधिकार प्रदान करता है?",
+    "options": [
+      "नागालैंड / Nagaland",
+      "मिजोरम / Mizoram",
+      "सिक्किम / Sikkim",
+      "मणिपुर / Manipur"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 371(A) नागालैंड को विशेष दर्जा देता है।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "e1a27a4637ef",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी अदिश राशि है?",
+    "options": [
+      "बल / Force",
+      "दाब / Pressure",
+      "वेग / Velocity",
+      "त्वरण / Acceleration"
+    ],
+    "answer": 2,
+    "explanation": "दाब एक अदिश राशि है।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "488066d7fef4",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "पास्कल किसकी इकाई है?",
+    "options": [
+      "दूरी की / Distance",
+      "समय की / Time",
+      "प्रकाश की चमक की / Brightness of light",
+      "चुंबकीय बल की / Magnetic force"
+    ],
+    "answer": 1,
+    "explanation": "पास्कल दाब या दूरी के संदर्भ में उपयोग होता है।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "7f19fe9486cc",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "संयुक्त राष्ट्र के पहले महासचिव कौन थे?",
+    "options": [
+      "डैग हैमरशोल्ड / Dag Hammarskjöld",
+      "यू थोंट / U Thant",
+      "ट्रिग्वे ली / Trygve Lie",
+      "कोफी अन्नान / Kofi Annan"
+    ],
+    "answer": 3,
+    "explanation": "संयुक्त राष्ट्र के पहले महासचिव ट्रिग्वे ली थे।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "88624c774c8d",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौनसा पेड़ मलेरिया के इलाज के लिए दवा प्रदान करता है?",
+    "options": [
+      "सागौन / Teak",
+      "नीम / Neem",
+      "सिनकोना का पेड़ / Cinchona Tree",
+      "साल / Sal"
+    ],
+    "answer": 3,
+    "explanation": "मलेरिया की दवा सिनकोना के पेड़ से मिलती है।",
+    "topic": "GK / GS"
+  },
+  {
+    "id": "f012a4f2945d",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "लोकसभा में पद संभालने के लिए न्यूनतम आयु क्या है?",
+    "options": [
+      "18 Years",
+      "21 Years",
+      "25 Years",
+      "30 Years"
+    ],
+    "answer": 3,
+    "explanation": "लोकसभा सदस्य बनने के लिए न्यूनतम आयु 25 वर्ष होती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0aeae72d9513",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "सरकार के खिलाफ अविश्वास प्रस्ताव पेश किया जा सकता है:",
+    "options": [
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Both a & b",
+      "Neither a nor b"
+    ],
+    "answer": 2,
+    "explanation": "अविश्वास प्रस्ताव केवल लोकसभा में ही पेश किया जा सकता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f0f729a1ee9f",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "एक वर्ष में लोकसभा के कितने सत्र होते हैं?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "एक वर्ष में संसद के तीन सत्र होते हैं: बजट सत्र, मानसून सत्र और शीतकालीन सत्र।",
+    "topic": "Polity"
+  },
+  {
+    "id": "9e97b1f95168",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "बजट को किस नाम से भी जाना जाता है:",
+    "options": [
+      "Annual Financial Statement",
+      "Monthly Financial Statement",
+      "Receipt and Expenditure Statement",
+      "Taxation Statement"
+    ],
+    "answer": 1,
+    "explanation": "संविधान के अनुच्छेद 112 में बजट को वार्षिक वित्तीय विवरण (Annual Financial Statement) कहा गया है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e551ad8e7dc6",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत की संसद में निम्नलिखित शामिल हैं:",
+    "options": [
+      "President",
+      "Lok Sabha & Rajya Sabha",
+      "Both A and B",
+      "None of the above"
+    ],
+    "answer": 3,
+    "explanation": "संसद राष्ट्रपति, लोकसभा और राज्यसभा से मिलकर बनती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "c00aa3c308be",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "यह कौन तय करता है कि कोई विधेयक धन विधेयक है या नहीं?",
+    "options": [
+      "President",
+      "Prime Minister",
+      "Speaker of the Lok Sabha",
+      "Finance Minister"
+    ],
+    "answer": 3,
+    "explanation": "लोकसभा के अध्यक्ष यह निर्णय करते हैं कि कोई विधेयक धन विधेयक है या नहीं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2c687e47ba2d",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत सरकार की संघीय संरचना प्रदान करती है:",
+    "options": [
+      "Two-tier system",
+      "Three-tier system",
+      "Four-tier system",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "भारत में त्रिस्तरीय (Three-tier) संघीय संरचना है, जिसमें संसद, राज्य सरकार और स्थानीय सरकार शामिल हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0b141954a1af",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "लोकसभा के जनक के रूप में किसे जाना जाता है?",
+    "options": [
+      "G V Mavalankar",
+      "Rabi Ray",
+      "P A Sangma",
+      "Balram Jakha"
+    ],
+    "answer": 1,
+    "explanation": "जी.वी. मावलंकर लोकसभा के पहले स्पीकर थे और उन्हें लोकसभा का जनक कहा जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "c4967f7baa73",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारतीय संसदीय प्रणाली किस मॉडल पर आधारित है?",
+    "options": [
+      "Westminster model",
+      "Welfare State model",
+      "Both a & b",
+      "Neither a nor b"
+    ],
+    "answer": 1,
+    "explanation": "भारत का संसदीय सिस्टम ब्रिटेन के वेस्टमिंस्टर मॉडल पर आधारित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "903139de1123",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारतीय संसद के निचले सदन लोकसभा में कितने सदस्य हैं?",
+    "options": [
+      "552",
+      "545",
+      "550",
+      "543"
+    ],
+    "answer": 4,
+    "explanation": "लोकसभा में वर्तमान सदस्य संख्या 543 है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "813b68e732f8",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "संसद के दो लगातार सत्रों के बीच कितना अंतराल होना चाहिए?",
+    "options": [
+      "चार महीने",
+      "छह महीने",
+      "1 वर्ष",
+      "राष्ट्रपति द्वारा निर्धारित"
+    ],
+    "answer": 2,
+    "explanation": "संसद के दो सत्रों के बीच अधिकतम अंतराल 6 महीने का हो सकता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "7e0f631e60ec",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "नए संसद भवन के वास्तुकार कौन हैं?",
+    "options": [
+      "Raj Reval",
+      "Bimal Patel",
+      "Anupama Kundoo",
+      "BV Doshi"
+    ],
+    "answer": 2,
+    "explanation": "नए संसद भवन के वास्तुकार पदमश्री बिमल हसमुख पटेल हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "103531110640",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन/कौन संसद का अभिन्न अंग नहीं है?",
+    "options": [
+      "राष्ट्रपति",
+      "उपराष्ट्रपति",
+      "लोकसभा",
+      "राज्यसभा"
+    ],
+    "answer": 2,
+    "explanation": "उपराष्ट्रपति संसद का सदस्य या अंग नहीं होता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "2779bad7817b",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "विश्व का सबसे बड़ा संसद भवन कौन सा है?",
+    "options": [
+      "China",
+      "Romania",
+      "United States",
+      "Russia"
+    ],
+    "answer": 2,
+    "explanation": "रोमानिया के बुखारेस्ट में स्थित संसद भवन दुनिया की सबसे बड़ी संसद इमारत है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "50b7b8537d80",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "सेंगोल अतीत के किस साम्राज्य के शासन का प्रतीक है?",
+    "options": [
+      "Gupta Empire",
+      "Chola Empire",
+      "Maurya Empire",
+      "Mughal Empire"
+    ],
+    "answer": 2,
+    "explanation": "सेंगोल चोल साम्राज्य की विरासत और शासन का प्रतीक है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "64e62c2ac23f",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस राज्य में सबसे अधिक लोकसभा सीटें हैं?",
+    "options": [
+      "पश्चिम बंगाल",
+      "महाराष्ट्र",
+      "बिहार",
+      "उत्तर प्रदेश"
+    ],
+    "answer": 4,
+    "explanation": "उत्तर प्रदेश में लोकसभा की सबसे अधिक 80 सीटें हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "39fdecf352f6",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "यदि कोई संसद सदस्य संबंधित सदन को सूचित किए बिना 15 दिन की अवधि तक अनुपस्थित रहता है तो उसकी सदस्यता समाप्त की जा सकती है।",
+    "options": [
+      "60 दिन",
+      "90 दिन",
+      "120 दिन",
+      "150 दिन"
+    ],
+    "answer": 1,
+    "explanation": "बिना बताए 60 दिनों तक अनुपस्थित रहने पर संसद सदस्य की सदस्यता समाप्त की जा सकती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5fe53a2c2785",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "लोकसभा में अनुसूचित जाति के सदस्यों के लिए ________ सीटें आरक्षित हैं।",
+    "options": [
+      "80",
+      "82",
+      "73",
+      "84"
+    ],
+    "answer": 4,
+    "explanation": "लोकसभा में अनुसूचित जाति (SC) के लिए 84 सीटें आरक्षित हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "99dfe1761fc2",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "2019 के आम चुनाव में लोकसभा में अनुसूचित जनजातियों के लिए कितनी सीटें आरक्षित की गई?",
+    "options": [
+      "46",
+      "43",
+      "47",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "लोकसभा में अनुसूचित जनजाति (ST) के लिए 47 सीटें आरक्षित हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "52de0576e4b7",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत के राष्ट्रपति द्वारा राज्यसभा में कितने सदस्यों को मनोनीत किया जाता है?",
+    "options": [
+      "12",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "राष्ट्रपति द्वारा राज्यसभा में 12 सदस्यों को मनोनीत किया जाता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "cf34de8ba63b",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "What are the qualifications required for a person to participate in the Lok Sabha election?",
+    "options": [
+      "A and B",
+      "A, B and C",
+      "A, B and D",
+      "Only A"
+    ],
+    "answer": 3,
+    "explanation": "लोकसभा चुनाव लड़ने के लिए आयु कम से कम 25 वर्ष होनी चाहिए, कोई आपराधिक रिकॉर्ड नहीं होना चाहिए और भारत का नागरिक होना जरूरी है, शैक्षिक योग्यता की आवश्यकता नहीं होती।",
+    "topic": "Polity"
+  },
+  {
+    "id": "28ffde29f315",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "Which of the statements given above is/are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 2,
+    "explanation": "संयुक्त बैठक केवल साधारण विधेयकों पर होती है, जिसकी अध्यक्षता लोकसभा अध्यक्ष करते हैं और कोरम कुल सदस्यों का 1/10 होता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "71ea822b441d",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "कोई विधेयक धन विधेयक है या नहीं इसका निर्णय कौन करता है?",
+    "options": [
+      "President of India",
+      "Finance Minister of India",
+      "Chairman of Rajya Sabha",
+      "Speaker of Lok Sabha"
+    ],
+    "answer": 4,
+    "explanation": "धन विधेयक का निर्णय लोकसभा अध्यक्ष करते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "9cce07914bea",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "राज्यसभा की अधिकतम अनुमेये शक्ति है:",
+    "options": [
+      "250",
+      "260",
+      "300",
+      "225"
+    ],
+    "answer": 1,
+    "explanation": "राज्यसभा की अधिकतम सदस्य संख्या 250 हो सकती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0e308bb0736e",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "________ is ex-officio Chairman of Rajya Sabha.",
+    "options": [
+      "The Vice-President of India",
+      "The President of India",
+      "The Prime Minister",
+      "The Speaker of the Rajya Sabha"
+    ],
+    "answer": 1,
+    "explanation": "भारत के उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "ef96e116b88c",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से किस वाद्ययंत्र के साथ संगीतकार सिक्किल माला चंद्रशेखर जुड़े हुए हैं?",
+    "options": [
+      "Swarmandal",
+      "Flute",
+      "Tanpura",
+      "Tabla"
+    ],
+    "answer": 2,
+    "explanation": "सिक्किल माला चंद्रशेखर प्रसिद्ध कार्नाटक बांसुरी वादक हैं।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "1e228b4a1495",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत ने पहली बार एशियाई खेलों में फुटबॉल का स्वर्ण पदक जीता:",
+    "options": [
+      "1958",
+      "1962",
+      "1951",
+      "1954"
+    ],
+    "answer": 3,
+    "explanation": "भारत ने 1951 के एशियाई खेलों में फुटबॉल का पहला स्वर्ण पदक जीता था।",
+    "topic": "Sports"
+  },
+  {
+    "id": "e1237d421f76",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "जनवरी 2024 में 16वें वित्त आयोग के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
+    "options": [
+      "Amitabh Kant",
+      "Rajiv Kumar",
+      "Arvind Subramanian",
+      "Dr Arvind Panagariya"
+    ],
+    "answer": 4,
+    "explanation": "16वें वित्त आयोग के अध्यक्ष के रूप में डॉ. अरविंद पनगड़िया को नियुक्त किया गया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "0bcf72af0140",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "The Minimum Needs Programme was introduced during the",
+    "options": [
+      "Third Five Year Plan",
+      "Eighth Five Year Plan",
+      "Fifth Five Year Plan",
+      "Ninth Five Year Plan"
+    ],
+    "answer": 3,
+    "explanation": "न्यूनतम आवश्यकता कार्यक्रम (Minimum Needs Programme) पांचवीं पंचवर्षीय योजना के दौरान शुरू किया गया था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "22f9ecaa895c",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "'हर्षचरित' की रचना किसने की थी?",
+    "options": [
+      "Kalidas",
+      "Harishena",
+      "Banbhatta",
+      "Ravikirti"
+    ],
+    "answer": 3,
+    "explanation": "हर्षचरित और कादंबरी की रचना बाणभट्ट ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "545b91194700",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "पुष्कर का ब्रह्मा मंदिर निम्नलिखित में से किस राज्य में स्थित है?",
+    "options": [
+      "Rajasthan",
+      "Uttar Pradesh",
+      "Gujarat",
+      "Himachal Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "पुष्कर का प्रसिद्ध ब्रह्मा मंदिर राजस्थान में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b1b1c8f6e1cc",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "कोणार्क किस देवता का मन्दिर है?",
+    "options": [
+      "Brahma",
+      "Sun",
+      "Vishnu",
+      "Shiva (Nataraja)"
+    ],
+    "answer": 2,
+    "explanation": "कोणार्क का सूर्य मंदिर भगवान सूर्य को समर्पित है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "7d8a1d34d715",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा देश ब्रिक्स का सदस्य नहीं है?",
+    "options": [
+      "India",
+      "China",
+      "Brazil",
+      "South Korea"
+    ],
+    "answer": 4,
+    "explanation": "दक्षिण कोरिया ब्रिक्स का सदस्य देश नहीं है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "e250b586af2f",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "What was the main theme of twelfth five year plan of India?",
+    "options": [
+      "More rapid and more inclusive growth",
+      "Rapid, more inclusive and sustainable growth.",
+      "Growth with justice and equality.",
+      "Sustainable development."
+    ],
+    "answer": 2,
+    "explanation": "भारत की 12वीं पंचवर्षीय योजना का मुख्य उद्देश्य तीव्र, अधिक समावेशी और टिकाऊ विकास था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "12ac5704da4f",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारतीय विधान परिधानों में चुनाव के लिए पहली बार भारतीय प्रतिनिधियों को किस ब्रिटिश कानून द्वारा सीटें आवंटित की गई?",
+    "options": [
+      "Government of India Act, 1833",
+      "Indian Councils Act, 1892",
+      "Government of India Act, 1915",
+      "Indian Councils Act, 1861"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय परिषद अधिनियम 1892 के तहत पहली बार भारतीयों को विधान परिषद में चुनाव के लिए सीटें दी गईं।",
+    "topic": "History"
+  },
+  {
+    "id": "ff10db7236d2",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत में सबसे लम्बी नदी कौन सी है?",
+    "options": [
+      "Godavari",
+      "Yamuna",
+      "Ganga",
+      "Brahmaputra"
+    ],
+    "answer": 3,
+    "explanation": "गंगा भारत की सबसे लंबी नदी है, जिसकी लंबाई लगभग 2,525 किमी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "1a01ec5f285b",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "दीन-ए-इलाही की शुरुआत किसने की?",
+    "options": [
+      "Babur",
+      "Akbar",
+      "Jahangir",
+      "Shahjahan"
+    ],
+    "answer": 2,
+    "explanation": "दीन-ए-इलाही की शुरुआत मुगल सम्राट अकबर ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "cc336c495a96",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "'आजाद हिंद फौज' का गठन कब हुआ था?",
+    "options": [
+      "1, October, 1939",
+      "10, August, 1940",
+      "11, May, 1941",
+      "21, October, 1943"
+    ],
+    "answer": 4,
+    "explanation": "सुभाष चंद्र बोस द्वारा आजाद हिंद सरकार और सेना की पुनर्रचना 21 अक्टूबर 1943 को सिंगापुर में की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "9781a3a8e192",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "पानीपत की पहली लड़ाई कब लड़ी गई थी?",
+    "options": [
+      "1521",
+      "1523",
+      "1525",
+      "1526"
+    ],
+    "answer": 4,
+    "explanation": "पानीपत की पहली लड़ाई 21 अप्रैल 1526 को बाबर और इब्राहिम लोदी के बीच हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "d9d9bb7cbda9",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन भारत में माही नदी की एक अनोखी विशेषता है?",
+    "options": [
+      "It crosses the Tropic of Cancer twice.",
+      "It crosses the Tropic of Cancer three times.",
+      "It crosses the Tropic of Capricorn twice.",
+      "It is the longest river in India."
+    ],
+    "answer": 1,
+    "explanation": "माही नदी एकमात्र ऐसी नदी है जो भारत में कर्क रेखा (Tropic of Cancer) को दो बार पार करती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c9db9cfe6618",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारतीय संविधान के किस अनुच्छेद में प्रत्येक राज्य के लिए एक राज्यपाल का प्रावधान है?",
+    "options": [
+      "Article 173",
+      "Article 157",
+      "Article 153",
+      "Article 156"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 153 के तहत प्रत्येक राज्य के लिए एक राज्यपाल का प्रावधान है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f171e31ac5e5",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "According to the 2011 census, which state of India is such where the number of women is more than men?",
+    "options": [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka",
+      "Himachal Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "2011 की जनगणना के अनुसार केरल में महिलाओं की संख्या पुरुषों से अधिक है।",
+    "topic": "Census"
+  },
+  {
+    "id": "e284d72ebcc3",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "2011 की जनगणना के अनुसार, 2001-11 के बीच नकारात्मक दशकीय जनसंख्या वृद्धि दर वाला एकमात्र भारतीय राज्य ________ है।",
+    "options": [
+      "Goa",
+      "Uttarakhand",
+      "Sikkim",
+      "Nagaland"
+    ],
+    "answer": 4,
+    "explanation": "2011 की जनगणना के अनुसार नागालैंड एकमात्र ऐसा राज्य था जहाँ नकारात्मक दशकीय वृद्धि दर दर्ज की गई।",
+    "topic": "Census"
+  },
+  {
+    "id": "f08530a1b5f5",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत के संविधान का 73वां संशोधन निम्नलिखित में से किससे संबंधित है?",
+    "options": [
+      "Townships",
+      "Panchayats",
+      "Municipalities",
+      "District Boards"
+    ],
+    "answer": 2,
+    "explanation": "संविधान का 73वां संशोधन पंचायती राज से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "ec57d09301a2",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "काजीरंगा राष्ट्रीय उद्यान कहाँ स्थित है?",
+    "options": [
+      "Himachal Pradesh",
+      "Uttar Pradesh",
+      "Karnataka",
+      "Assam"
+    ],
+    "answer": 4,
+    "explanation": "काजीरंगा राष्ट्रीय उद्यान असम राज्य में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2bdaf076999a",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
+    "options": [
+      "22^nd December",
+      "1^st May",
+      "6^th February",
+      "5^th June"
+    ],
+    "answer": 4,
+    "explanation": "विश्व पर्यावरण दिवस प्रत्येक वर्ष 5 जून को मनाया जाता है।",
+    "topic": "Environment"
+  },
+  {
+    "id": "8499f548f8bc",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत के संविधान का अनुच्छेद 51A संबंधित है:",
+    "options": [
+      "right to property",
+      "fundamental rights",
+      "fundamental duties",
+      "directive principles of state policy"
+    ],
+    "answer": 3,
+    "explanation": "संविधान का अनुच्छेद 51A मौलिक कर्तव्यों (Fundamental Duties) से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "adae3777202c",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "What were the main objectives of the Fifth Five-Year Plan (1974-79)?",
+    "options": [
+      "Industrialisation and infrastructure",
+      "Removal of poverty and attainment of self-reliance",
+      "Defense and military expansion",
+      "Agricultural development and education"
+    ],
+    "answer": 2,
+    "explanation": "पाँचवीं पंचवर्षीय योजना का मुख्य उद्देश्य गरीबी हटाओ (Removal of poverty) और आत्मनिर्भरता था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "5fea6280d517",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी नदी इंद्रावती एक सहायक नदी है?",
+    "options": [
+      "Mahanadi",
+      "Krishna",
+      "Godavari",
+      "Tungabhadra"
+    ],
+    "answer": 3,
+    "explanation": "इंद्रावती गोदावरी नदी की एक प्रमुख सहायक नदी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8d851fcd3ad2",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "Who was the British Prime Minister at the time of Cripps Mission in India?",
+    "options": [
+      "Stafford Cripps",
+      "Ramsay Macdonald",
+      "Clement Atlee",
+      "Winston Churchill"
+    ],
+    "answer": 4,
+    "explanation": "क्रिप्स मिशन के भारत आने के समय ब्रिटेन के प्रधानमंत्री विंस्टन चर्चिल थे।",
+    "topic": "History"
   }
 ]

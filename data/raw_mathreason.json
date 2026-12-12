@@ -1573,5 +1573,425 @@
     "answer": 3,
     "explanation": "कुल आदमियों की आवश्यकता 88 है, और अतिरिक्त श्रमिक 88 - 55 = 33 होंगे।",
     "topic": "Time and Work"
+  },
+  {
+    "id": "9cbf832d8c83",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "Find out the angle (smaller between the two) between the hour hand and minute hand at 11:00 am.",
+    "options": [
+      "20°",
+      "30°",
+      "25°",
+      "50°"
+    ],
+    "answer": 2,
+    "explanation": "Formula is 1/2 * |60H - 11M|. For 11:00, H=11, M=0 gives 330°, and the smaller angle is 360° - 330° = 30°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "b9c3c5a92c30",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "What is the angle between the hands of the clock at 7 : 20?",
+    "options": [
+      "45°",
+      "100°",
+      "20°",
+      "80°"
+    ],
+    "answer": 2,
+    "explanation": "Formula 1/2 * |60 * 7 - 11 * 20| gives 100°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "de944d31308a",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "What is the angle made by the minute and hour hand of a clock at 9.10 am?",
+    "options": [
+      "150°",
+      "145°",
+      "142°",
+      "143°"
+    ],
+    "answer": 2,
+    "explanation": "Formula 1/2 * |60 * 9 - 11 * 10| gives 215°, and the exterior angle is 360° - 215° = 145°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "634a336136dd",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "What will be the measure of the acute angle formed between the hour hand and the minute hand at 6:43 a.m.?",
+    "options": [
+      "78°",
+      "21.5°",
+      "56.5°",
+      "56°"
+    ],
+    "answer": 3,
+    "explanation": "Formula 1/2 * |60 * 6 - 11 * 43| gives 56.5°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "c05f323c6e78",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "At what time does the mirror image of the clock show the time of 3:00 AM?",
+    "options": [
+      "9:00 AM",
+      "6:00 AM",
+      "3:00 AM",
+      "3:30 AM"
+    ],
+    "answer": 1,
+    "explanation": "Mirror image time can be found by subtracting the given time from 11:60.",
+    "topic": "Clock"
+  },
+  {
+    "id": "8a0c3e9ef5c9",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "The angle between small hand and big hand at 6.00 hours is",
+    "options": [
+      "90°",
+      "180°",
+      "60°",
+      "360°"
+    ],
+    "answer": 2,
+    "explanation": "At 6:00, hour hand points to 6 and minute hand to 12, forming a straight line angle of 180°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "9bee720fb1b7",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "If water image of the clock shows 08:40, then what is the actual time?",
+    "options": [
+      "09:30",
+      "09:50",
+      "11:30",
+      "10:00"
+    ],
+    "answer": 2,
+    "explanation": "Water image time can be found by subtracting the given time from 17:90.",
+    "topic": "Clock"
+  },
+  {
+    "id": "6dbd7207f5b9",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "What would be the smaller of the two angles formed by the hour hand and the minute hand at 4 : 52 p.m.?",
+    "options": [
+      "162°",
+      "164.5°",
+      "165°",
+      "166°"
+    ],
+    "answer": 4,
+    "explanation": "Formula 1/2 * |60 * 4 - 11 * 52| gives 166°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "b58a5c0c486a",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "At 6 : 45 in a clock, the angle between the minute and hour hands is",
+    "options": [
+      "85.5°",
+      "50°",
+      "67.5°",
+      "77.5°"
+    ],
+    "answer": 3,
+    "explanation": "Formula 1/2 * |60 * 6 - 11 * 45| gives 67.5°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "b66be6968d65",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "Select the time that would depict the correct mirror image of 9:30 in a clock.",
+    "options": [
+      "2:30",
+      "6:30",
+      "7:30",
+      "4:30"
+    ],
+    "answer": 1,
+    "explanation": "Subtract 9:30 from 11:60 to get the mirror image time 2:30.",
+    "topic": "Clock"
+  },
+  {
+    "id": "1b1dd1e6c382",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "It is 5 o'clock. What is the measure of the angle formed between the hour hand and the minute hand?",
+    "options": [
+      "150°",
+      "120°",
+      "140°",
+      "130°"
+    ],
+    "answer": 1,
+    "explanation": "At 5 o'clock, each hour block represents 30°, so 5 * 30° = 150°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "a3e608dc5ca0",
+    "video": "U8jiVSseoJc",
+    "book": "mathreason",
+    "q": "What will be the approximate angle between the two hands of a clock (hour hand and minute hand) when the time is 8:45?",
+    "options": [
+      "10°",
+      "7°",
+      "2°",
+      "17°"
+    ],
+    "answer": 2,
+    "explanation": "Formula 1/2 * |60 * 8 - 11 * 45| gives 7.5°, which approximates to 7°.",
+    "topic": "Clock"
+  },
+  {
+    "id": "cd66ae4c13dc",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Leela's birthday falls on Wednesday, 12th May. On what day of the week will Priya's birthday in the same year, if Priya was born on 14th December?",
+    "options": [
+      "Monday / सोमवार",
+      "Thursday / गुरुवार",
+      "Tuesday / मंगलवार",
+      "Saturday / शनिवार"
+    ],
+    "answer": 3,
+    "explanation": "बुधवार में बचे हुए शेष दिन जोड़ने पर मंगलवार उत्तर आएगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "e6ff69bf9eb7",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If 16 April 1999 is Friday, then what will 20 February 2001 be?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Wednesday / बुधवार",
+      "Thursday / गुरुवार",
+      "Friday / शुक्रवार"
+    ],
+    "answer": 1,
+    "explanation": "दिनों के शेषफल निकालकर दिए गए दिन में जोड़ने पर मंगलवार प्राप्त होता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "35edfbac6919",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Mr. Ravi and Priyanka celebrated their anniversary on Friday, 4 February 2005. When would they celebrate their next anniversary on the same day?",
+    "options": [
+      "2009",
+      "2011",
+      "2015",
+      "2010"
+    ],
+    "answer": 2,
+    "explanation": "लीप वर्ष के बाद वाले वर्ष में 6 जोड़ने पर समान कैलेंडर वर्ष मिलता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "0f06eb64e99e",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Suresh was born on 4 October 1999. Shashikant was born 6 days before Suresh. The Independence Day of the year fell on Sunday. Which day was Shashikant born?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Wednesday / बुधवार",
+      "Monday / सोमवार",
+      "Sunday / रविवार"
+    ],
+    "answer": 1,
+    "explanation": "स्वतंत्रता दिवस के आधार पर शेष दिन जोड़कर मंगलवार उत्तर आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "efc810b213c5",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "In the year 1979 X-mas day was celebrated on Tuesday. When will it be celebrated on same day?",
+    "options": [
+      "1987",
+      "1984",
+      "1990",
+      "1975"
+    ],
+    "answer": 3,
+    "explanation": "लीप वर्ष के 3 वर्ष बाद वाले वर्ष में 11 जोड़ने पर समान कैलेंडर वर्ष मिलता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "1f6790055e13",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If 15th August 2011 was Monday, what day of the week was on 18th September, 2011?",
+    "options": [
+      "Friday / शुक्रवार",
+      "Monday / सोमवार",
+      "Sunday / रविवार",
+      "Saturday / शनिवार"
+    ],
+    "answer": 3,
+    "explanation": "अगस्त और सितम्बर के शेष दिन निकालकर सोमवार में जोड़ने पर रविवार आएगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "061a65d09bcc",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "The calendar for the year 1665 was the same for the year:",
+    "options": [
+      "1670",
+      "1669",
+      "1671",
+      "1668"
+    ],
+    "answer": 3,
+    "explanation": "लीप वर्ष के तुरंत बाद वाले वर्ष में 6 जोड़ने पर समान वर्ष मिलता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "b9fb4f47f76e",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Manoj celebrated his birthday on Saturday, 7 March, 2004. When will he celebrate his next birthday on same day?",
+    "options": [
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "answer": 2,
+    "explanation": "विषम दिनों की संख्या सात होने पर वर्ष 2010 में कैलेंडर रिपीट होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "cf5c4ccbe770",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Y's 7th birthday is on 10th May which falls on Thursday of a leap year. What will be the day on his 10th birthday?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Monday / सोमवार",
+      "Sunday / रविवार",
+      "Saturday / शनिवार"
+    ],
+    "answer": 3,
+    "explanation": "बचे हुए वर्षों के साधारण वर्षों के विषम दिनों को जोड़ने पर रविवार आएगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "111af90590a6",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If day before yesterday was Thursday, what day will be four days after tomorrow?",
+    "options": [
+      "Monday / सोमवार",
+      "Thursday / गुरुवार",
+      "Sunday / रविवार",
+      "Wednesday / बुधवार"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए संदर्भ से आगे के दिनों को गिनने पर गुरुवार प्राप्त होता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "0db1d6a73134",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If the first day of 1812 was a Wednesday, what day was the last day of that year?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Wednesday / बुधवार",
+      "Friday / शुक्रवार",
+      "Thursday / वृहस्पतिवार"
+    ],
+    "answer": 4,
+    "explanation": "1812 एक लीप वर्ष है, इसलिए अंतिम दिन पहले दिन से एक दिन आगे यानी गुरुवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "36f950d82a7e",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If June 30, 2225 is a Saturday, June 30, 2231 falls on which day of the week?",
+    "options": [
+      "Sunday / रविवार",
+      "Saturday / शनिवार",
+      "Friday / शुक्रवार",
+      "Monday / सोमवार"
+    ],
+    "answer": 2,
+    "explanation": "वर्षों के बीच के साधारण और लीप वर्ष गिनने पर शेष दिन शून्य आते हैं जिससे शनिवार ही रहेगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "d5a915c90f88",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "What was the day of the week on 25th July 2011?",
+    "options": [
+      "Sunday / रविवार",
+      "Monday / सोमवार",
+      "Tuesday / मंगलवार",
+      "None of the given options / दिए गए विकल्पों में से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "कोडिंग मेथड का प्रयोग करने पर शेषफल 2 प्राप्त होता है जिसका कूट सोमवार है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "e87aae75f6bc",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "Calendar: If the first day of a non-leap year was Friday, then which was the second last day of that year?",
+    "options": [
+      "Monday / सोमवार",
+      "Thursday / गुरुवार",
+      "Friday / शुक्रवार",
+      "Wednesday / बुधवार"
+    ],
+    "answer": 2,
+    "explanation": "साधारण वर्ष का पहला और आखिरी दिन समान होता है, इसलिए दूसरा अंतिम दिन गुरुवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "3a1d79f2d6e5",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "The calendar for the year 1105 will be the same for the year:",
+    "options": [
+      "1111",
+      "1114",
+      "1112",
+      "1116"
+    ],
+    "answer": 1,
+    "explanation": "1104 लीप वर्ष है, उसके बाद का वर्ष होने पर 6 जोड़ने पर 1111 प्राप्त होता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "4d3e5f1b5313",
+    "video": "WJef29FdpHs",
+    "book": "mathreason",
+    "q": "If 5th May 2010 is Wednesday, then what will be the day of the week on 5th June 2022?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Monday / सोमवार",
+      "Wednesday / बुधवार",
+      "Sunday / रविवार"
+    ],
+    "answer": 4,
+    "explanation": "वर्षों और महीनों के कुल विषम दिनों की गणना करने पर रविवार प्राप्त होता है।",
+    "topic": "Calendar"
   }
 ]

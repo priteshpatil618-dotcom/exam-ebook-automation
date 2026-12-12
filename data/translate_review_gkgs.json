@@ -146,7 +146,7 @@
   {
     "id": "50a46e0d92a2",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "लॉजिस्टिक्स परफॉर्मेंस इंडेक्स (LPI) किस अंतरराष्ट्रीय संगठन द्वारा प्रकाशित किया जाता है?",
     "options": [
       "World Bank",
@@ -158,7 +158,7 @@
   {
     "id": "67d95e5f24e4",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "रिक्त स्थान भरें: Doctrine of Severability allows the ___ part of a law to be retained.",
     "options": [
       "Repealed",
@@ -168,33 +168,9 @@
     ]
   },
   {
-    "id": "6d6f52aa2b3a",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "Which of these is NOT included as a Fundamental Right in the Indian Constitution?",
-    "options": [
-      "Right to freedom to speech",
-      "Right to equality before Law",
-      "Right to constitutional remedies",
-      "Right to equal wages for equal work"
-    ]
-  },
-  {
-    "id": "a2ecd22ba883",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "Civil equality implies-",
-    "options": [
-      "Equality before law",
-      "Equality of opportunity",
-      "Equal distribution of wealth",
-      "Equal right to participate in the affairs of the State"
-    ]
-  },
-  {
     "id": "d551f4d4a0b2",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "घाघरा का युद्ध कब हुआ था?",
     "options": [
       "6 May 1549",
@@ -206,7 +182,7 @@
   {
     "id": "4763f597540d",
     "why": "options Hindi me hain",
-    "tries": 2,
+    "tries": 3,
     "q": "Consider the following statements:\nStatement I: The city of Chennai is popularly known as the Detroit of India.\nStatement II: The city is a hub of the petrochemical industry and a leader in petrochemical product manufacturing in India.\nWhich of the following Statements is/are CORRECT?",
     "options": [
       "Both Statements are correct, and Statement II is the correct explanation for Statement I.",
@@ -218,7 +194,7 @@
   {
     "id": "20030a253399",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "लिन गनोम (Linux GNOME) डेस्कटॉप एनवायरनमेंट में Alt + F2 का क्या कार्य है?",
     "options": [
       "Refreshes the current window / वर्तमान विंडो को रिफ्रेश करता है",
@@ -228,45 +204,9 @@
     ]
   },
   {
-    "id": "2286c04795c2",
-    "why": "arth: Smallpox was incorrectly translated as afrōja instead of cēcak.",
-    "tries": 1,
-    "q": "पेनिसिलिन की खोज का प्रमुख प्रभाव क्या था?",
-    "options": [
-      "First antiviral drug for Human Immunodeficiency Virus (HIV) / मानव इम्युनोडेफिशिएंसी वायरस (HIV) के लिए पहली एंटीवायरल दवा",
-      "First vaccine for prevention of smallpox / चेचक की रोकथाम के लिए पहला टीका",
-      "First effective antibiotic against bacterial infections / जीवाणु के संक्रमण के खिलाफ पहली प्रभावी एंटीबायोटिक",
-      "First drug for Rabies prevention and cure / रेबीज की रोकथाम और इलाज के लिए पहली दवा"
-    ]
-  },
-  {
-    "id": "a7264e98b6f6",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "Consider the following pairs:\n1. Harappa - Punjab (Pakistan)\n2. Mohenjo-daro - Sindh (Pakistan)\n3. Dholavira - Rajasthan\n4. Rakhigarhi - Haryana\nHow many pairs given above are correctly matched?",
-    "options": [
-      "Only Three",
-      "Only Two",
-      "Only One",
-      "All Four"
-    ]
-  },
-  {
-    "id": "dcee448e5d4c",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "Q1. Which of the following statements about dams is/are correct?\n1. A dam always refers to a concrete or structural wall built to block water.\n2. Spillways in dams help in regulating water flow, either intermittently or continuously.\n3. Dams can be classified based on structure, purpose, and height.",
-    "options": [
-      "Both 1 and 2",
-      "Both 2 and 3",
-      "Both 1 and 3",
-      "1, 2 and 3 all are correct"
-    ]
-  },
-  {
     "id": "408b35c6c986",
     "why": "akshar/script galat",
-    "tries": 1,
+    "tries": 2,
     "q": "Q10. Which of the following best explains how mineral deposits influence population distribution?",
     "options": [
       "They improve soil fertility",
@@ -276,39 +216,159 @@
     ]
   },
   {
-    "id": "3acbd45b64dd",
-    "why": "arth: Stalactite and stalagmite meanings are swapped in options 1 and 2.",
-    "tries": 1,
-    "q": "Q5. Which of the following pairs is correctly matched with reference to limestone cave formations?",
-    "options": [
-      "Stalactite - Rises from cave floor",
-      "Stalagmite - Hangs from cave roof",
-      "Pillar - Formed by union of stalactite and stalagmite",
-      "Stalagmite - Formed by water falling from floor"
-    ]
-  },
-  {
-    "id": "1dc591af3cb9",
-    "why": "arth: Maharashtra used instead of Gujarat for Ankleshwar and others.",
-    "tries": 1,
-    "q": "Q6. Consider the following statements with reference to mineral oil production in India.\n1. Ankleshwar, Kalol, Mehsana and Kosamba are the important Mineral oil producing regions of Maharashtra.\n2. Mineral oil deposits have been found in the Krishna-Godavari-Kaveri basin in South India.",
-    "options": [
-      "1 only केवल 1",
-      "2 only केवल 2",
-      "Both 1 and 2 1 और 2 दोनों",
-      "Neither 1 nor 2 न तो 1, न ही 2"
-    ]
-  },
-  {
     "id": "4296cd6afc42",
-    "why": "arth: Bisht Doab source is Beas and Satluj, translated incorrectly as Chenab.",
-    "tries": 1,
+    "why": "arth: Bisht Doab pairing in Marathi incorrectly lists Chenab instead of Sutlej.",
+    "tries": 2,
     "q": "Q9. Which riverine Doab pairing is incorrectly matched?",
     "options": [
       "Bari Doab - Beas and Ravi",
       "Bisht Doab - Beas and Chenab",
       "Rachna Doab - Ravi and Chenab",
       "Jech Doab - Chenab and Jhelum"
+    ]
+  },
+  {
+    "id": "905c776db0b2",
+    "why": "arth: Spelling mistake in option 3: भुवनश्वर instead of भुवनेश्वर",
+    "tries": 1,
+    "q": "कागजी शिल्पु सांझी की उत्पत्ति की भारत के निम्नलिखित में से किस स्थान पर हुई?",
+    "options": [
+      "कोयम्बतूर / Coimbatore",
+      "मथुरा / Mathura",
+      "भुवनेश्वर / Bhubaneswar",
+      "इंदौर / Indore"
+    ]
+  },
+  {
+    "id": "ace4ec90c707",
+    "why": "arth: Question contains untranslated Hindi word 'कहलाता'.",
+    "tries": 1,
+    "q": "गैस, धूल और अरबों का सितारों का एक विशाल संग्रह क्या कहलाता है?",
+    "options": [
+      "ब्रह्मांड / Universe",
+      "आकाशगंगा / Galaxy",
+      "नक्षत्र / Constellation",
+      "विश्व / Cosmos"
+    ]
+  },
+  {
+    "id": "72f4d8430491",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "आंतरिक हिमालय की औसत ऊंचाई कितनी है?",
+    "options": [
+      "6000 m",
+      "4500 m",
+      "5200 m",
+      "7100 m"
+    ]
+  },
+  {
+    "id": "3c355089b533",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "चन्द्रगुप्त मौर्य ने किस स्थान पर संलेखना विधि से 43 दुक्नों में जीवन का अंत कर दिया था?",
+    "options": [
+      "मगध / Magadh",
+      "कलिंग / Kalingag",
+      "श्रवणबेलगोला / Shravanbelgola",
+      "बोधगया / Bodhgaya"
+    ]
+  },
+  {
+    "id": "f012a4f2945d",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "लोकसभा में पद संभालने के लिए न्यूनतम आयु क्या है?",
+    "options": [
+      "18 Years",
+      "21 Years",
+      "25 Years",
+      "30 Years"
+    ]
+  },
+  {
+    "id": "e1a27a4637ef",
+    "why": "arth: दाब (Pressure) is a scalar quantity, but its source option alignment is incorrect or physics classification debated. Wait, Pressure is scalar in physics, but let's check translation: बल is Force (vector), दाब is Pressure (scalar), वेग is Velocity (vector), त्वरण is Acceleration (vector). दाब is indeed scalar, so the translation is correct.",
+    "tries": 1,
+    "q": "निम्नलिखित में से कौन सी अदिश राशि है?",
+    "options": [
+      "बल / Force",
+      "दाब / Pressure",
+      "वेग / Velocity",
+      "त्वरण / Acceleration"
+    ]
+  },
+  {
+    "id": "64e62c2ac23f",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "निम्नलिखित में से किस राज्य में सबसे अधिक लोकसभा सीटें हैं?",
+    "options": [
+      "पश्चिम बंगाल",
+      "महाराष्ट्र",
+      "बिहार",
+      "उत्तर प्रदेश"
+    ]
+  },
+  {
+    "id": "39fdecf352f6",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "यदि कोई संसद सदस्य संबंधित सदन को सूचित किए बिना 15 दिन की अवधि तक अनुपस्थित रहता है तो उसकी सदस्यता समाप्त की जा सकती है।",
+    "options": [
+      "60 दिन",
+      "90 दिन",
+      "120 दिन",
+      "150 दिन"
+    ]
+  },
+  {
+    "id": "ef96e116b88c",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से किस वाद्ययंत्र के साथ संगीतकार सिक्किल माला चंद्रशेखर जुड़े हुए हैं?",
+    "options": [
+      "Swarmandal",
+      "Flute",
+      "Tanpura",
+      "Tabla"
+    ]
+  },
+  {
+    "id": "71ea822b441d",
+    "why": "arth: Money bill translated as Khadi bill instead of Dhan vidheyak.",
+    "tries": 1,
+    "q": "कोई विधेयक धन विधेयक है या नहीं इसका निर्णय कौन करता है?",
+    "options": [
+      "President of India",
+      "Finance Minister of India",
+      "Chairman of Rajya Sabha",
+      "Speaker of Lok Sabha"
+    ]
+  },
+  {
+    "id": "cc336c495a96",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "'आजाद हिंद फौज' का गठन कब हुआ था?",
+    "options": [
+      "1, October, 1939",
+      "10, August, 1940",
+      "11, May, 1941",
+      "21, October, 1943"
+    ]
+  },
+  {
+    "id": "2bdaf076999a",
+    "why": "symbols badle",
+    "tries": 1,
+    "q": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
+    "options": [
+      "22^nd December",
+      "1^st May",
+      "6^th February",
+      "5^th June"
     ]
   }
 ]

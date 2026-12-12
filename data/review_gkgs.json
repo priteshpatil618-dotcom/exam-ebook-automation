@@ -3949,5 +3949,441 @@
       "video_answer": 2,
       "note": "Verify official NRCP inclusion for 2024."
     }
+  },
+  {
+    "id": "fe0f0d456f78",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "गुरुत्व g के कारण त्वरण =",
+    "options": [
+      "GMR^2",
+      "MR^2/G",
+      "G/MR^2",
+      "GM/R^2"
+    ],
+    "answer": 4,
+    "explanation": "गुरुत्वीय त्वरण का सूत्र GM/R^2 होता है।",
+    "topic": "Science",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "5e1971e06429",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "वायु में ध्वनि की चाल ज्ञात करें?",
+    "options": [
+      "332 मी - से / 332 m - s",
+      "331 मी - से / 331 m - s",
+      "331 मी / से^2 / 331 m/s^2",
+      "331 मी / से^2 / 331 m/s^2"
+    ],
+    "answer": 2,
+    "explanation": "वायु में ध्वनि की सामान्य चाल 331 से 332 मीटर प्रति सेकंड होती है।",
+    "topic": "Science",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "164963646b98",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौनसा युग्म गलत रूप से सुमेलित है?",
+    "options": [
+      "ब्रायोफाइटा - मॉस / Bryophyta - Moss",
+      "एंजियोस्पर्म - गुलाब / Angiosperm - Rose",
+      "टेरिडोफाइटा - साइकस / Pteridophyta - Cycas",
+      "जिम्नोस्पर्म - पाइナス / Gymnosperm - Pinus"
+    ],
+    "answer": 3,
+    "explanation": "साइकस टेरिडोफाइटा का उदाहरण नहीं है।",
+    "topic": "Science",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "fc0b19821e91",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा एक संग्रहीत पर्वत का उदाहरण है?",
+    "options": [
+      "ब्लैक पर्वंत / Black Mountain",
+      "पिदुरातलगोला पर्वत / Piduratalagela Mountain",
+      "मैकिन्ले पर्वत / McKinley Mountain",
+      "कोटोपैक्सी पर्वत / Cotopaxi Mountain"
+    ],
+    "answer": 4,
+    "explanation": "कोटोपैक्सी एक संग्रहित (ज्वालामुखी) पर्वत का उदाहरण है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Question refers to stored/accumulated mountain mistranslation."
+    }
+  },
+  {
+    "id": "27faf3dd9515",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "व्यक्तिगत श्रेणी में सुभाष चंद्र बोस राष्ट्रीय आपदा प्रबंधन पुरस्कार 2026 के लिए किसे चुना गया है?",
+    "options": [
+      "राजीव जैन / Rajiv Jain",
+      "निधि तिवारी / Nidhi Tiwari",
+      "अनुपम प्रसाद / Anupam Prasad",
+      "सीता शेलके / Seeta Shelke"
+    ],
+    "answer": 4,
+    "explanation": "यह पुरस्कार व्यक्तिगत श्रेणी में सीता शेलके को दिया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "d54933c19803",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "दुनिया के सबसे बड़े इंटरनेशनल थियेटर फेस्टिवल का आयोजन किस देश में किया जाएगा?",
+    "options": [
+      "भारत / India",
+      "जापान / Japan",
+      "अमेरिका / America",
+      "फ्रांस / France"
+    ],
+    "answer": 1,
+    "explanation": "इस फेस्टिवल का आयोजन भारत में किया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "29aa5a0e3ab7",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "शांति, निरस्त्रीकरण और विकास के लिए इंदिरा गांधी पुरस्कार 2025 के लिए किसे चुना गया है?",
+    "options": [
+      "मिशेल बाचेलेट / Michelle Bachelet",
+      "मसाकी काशीवारा / Mashaki Kashiwara",
+      "अली अबू अवाद / Ali Abu Awwad",
+      "ग्राका माचेल / Graca Machel"
+    ],
+    "answer": 4,
+    "explanation": "यह पुरस्कार ग्राका माचेल को दिया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "1a70caf463eb",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "दुनिया का पहला व्यापक हवाई कानून किस देश ने पारित किया है?",
+    "options": [
+      "भारत / India",
+      "दक्षिण कोरिया / South Korea",
+      "फ्रांस / France",
+      "स्वीडन / Sweden"
+    ],
+    "answer": 2,
+    "explanation": "दक्षिण कोरिया ने पहला व्यापक हवाई कानून पारित किया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "9fe3a92b530b",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "गृह मंत्रालय ने 2026 के लिए कितने पद्म पुरस्कारों की घोषणा की है?",
+    "options": [
+      "111",
+      "121",
+      "131",
+      "141"
+    ],
+    "answer": 3,
+    "explanation": "गृह मंत्रालय ने 131 पद्म पुरस्कारों की घोषणा की है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "4c59a7b7ba98",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "एशिया का सबसे बड़ा सिविल एविएशन इवेंट विंग्स इंडिया 2026 किस राज्य में आयोजित किया जाएगा?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "नागालैंड / Nagaland",
+      "तेलंगाना / Telangana",
+      "मणिपुर / Manipur"
+    ],
+    "answer": 3,
+    "explanation": "विंग्स इंडिया 2026 का आयोजन तेलंगाना में होगा।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "90023114d0a5",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "भारत के सर्वोच्च शांतीकालीन वीरता पुरस्कार अशोक चक्र से किसे सम्मानित किया गया है?",
+    "options": [
+      "शुभांशु शुक्ला / Shubhanshu Shukla",
+      "प्रशांत बालकृष्णन नायर / Prashanth Balakrishnan Nair",
+      "अजित कृष्णन / Ajit Krishnan",
+      "अंगद प्रताप / Angad Pratap"
+    ],
+    "answer": 1,
+    "explanation": "अशोक चक्र शुभांशु शुक्ला को दिया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Ashoka Chakra 2026 not awarded to these astronauts."
+    }
+  },
+  {
+    "id": "0e2e7ff0b128",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "वाइली रिसर्च हीरोज पुरस्कार जीतने वाले पहले भारतीय कौन बन गए हैं?",
+    "options": [
+      "राजीव मिश्रा / Rajiv Mishra",
+      "निधि गुप्ता / Nidhi Gupta",
+      "चंद्रकांत लहरिया / Chandrakant Lahariya",
+      "अंकिता राणा / Ankita Rana"
+    ],
+    "answer": 3,
+    "explanation": "यह पुरस्कार जीतने वाले पहले भारतीय चंद्रकांत लहरिया हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "825c518bd49d",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "दुनिया का सबसे बड़ा कंप्रेस्ड-एयर एनर्जी स्टोरेज प्लांट किस देश ने शुरू किया है?",
+    "options": [
+      "भारत / India",
+      "अमेरिका / America",
+      "चीन / China",
+      "जापान / Japan"
+    ],
+    "answer": 3,
+    "explanation": "यह प्लांट चीन द्वारा शुरू किया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "383af56c78ec",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "400 ग्रैंड स्लैम जीत हासिल करने वाले पहले खिलाड़ी कौन बन गए हैं?",
+    "options": [
+      "जैनिक सिनर / Jannic Sinner",
+      "नोवाक जोकोविच / Novac Djokovic",
+      "राफेल नडाल / Rafale Nadale",
+      "कार्लोस अल्काराज / Carlos Alcraz"
+    ],
+    "answer": 2,
+    "explanation": "400 ग्रैंड स्लैम जीत हासिल करने वाले पहले खिलाड़ी नोवाक जोकोविच हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "488066d7fef4",
+    "video": "InoHsx9UL9I",
+    "book": "gkgs",
+    "q": "पास्कल किसकी इकाई है?",
+    "options": [
+      "दूरी की / Distance",
+      "समय की / Time",
+      "प्रकाश की चमक की / Brightness of light",
+      "चुंबकीय बल की / Magnetic force"
+    ],
+    "answer": 1,
+    "explanation": "पास्कल दाब या दूरी के संदर्भ में उपयोग होता है।",
+    "topic": "GK / GS",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Pascal is unit of pressure, not among options"
+    }
+  },
+  {
+    "id": "903139de1123",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारतीय संसद के निचले सदन लोकसभा में कितने सदस्य हैं?",
+    "options": [
+      "552",
+      "545",
+      "550",
+      "543"
+    ],
+    "answer": 4,
+    "explanation": "लोकसभा में वर्तमान सदस्य संख्या 543 है।",
+    "topic": "Polity",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "cf34de8ba63b",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "What are the qualifications required for a person to participate in the Lok Sabha election?",
+    "options": [
+      "A and B",
+      "A, B and C",
+      "A, B and D",
+      "Only A"
+    ],
+    "answer": 3,
+    "explanation": "लोकसभा चुनाव लड़ने के लिए आयु कम से कम 25 वर्ष होनी चाहिए, कोई आपराधिक रिकॉर्ड नहीं होना चाहिए और भारत का नागरिक होना जरूरी है, शैक्षिक योग्यता की आवश्यकता नहीं होती।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Question options refer to missing statements A, B, C, D."
+    }
+  },
+  {
+    "id": "28ffde29f315",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "Which of the statements given above is/are correct?",
+    "options": [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3"
+    ],
+    "answer": 2,
+    "explanation": "संयुक्त बैठक केवल साधारण विधेयकों पर होती है, जिसकी अध्यक्षता लोकसभा अध्यक्ष करते हैं और कोरम कुल सदस्यों का 1/10 होता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Context statements are missing."
+    }
+  },
+  {
+    "id": "1e228b4a1495",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "भारत ने पहली बार एशियाई खेलों में फुटबॉल का स्वर्ण पदक जीता:",
+    "options": [
+      "1958",
+      "1962",
+      "1951",
+      "1954"
+    ],
+    "answer": 3,
+    "explanation": "भारत ने 1951 के एशियाई खेलों में फुटबॉल का पहला स्वर्ण पदक जीता था।",
+    "topic": "Sports",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "e1237d421f76",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "जनवरी 2024 में 16वें वित्त आयोग के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
+    "options": [
+      "Amitabh Kant",
+      "Rajiv Kumar",
+      "Arvind Subramanian",
+      "Dr Arvind Panagariya"
+    ],
+    "answer": 4,
+    "explanation": "16वें वित्त आयोग के अध्यक्ष के रूप में डॉ. अरविंद पनगड़िया को नियुक्त किया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "7d8a1d34d715",
+    "video": "PKiHBqrwLEw",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा देश ब्रिक्स का सदस्य नहीं है?",
+    "options": [
+      "India",
+      "China",
+      "Brazil",
+      "South Korea"
+    ],
+    "answer": 4,
+    "explanation": "दक्षिण कोरिया ब्रिक्स का सदस्य देश नहीं है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
   }
 ]
