@@ -1,7 +1,12 @@
 {
   "channel_name": "Marathi Exam PYQ",
+  "tts": "gemini",
+  "gemini_voice": "Kore",
+  "gemini_tts_models": ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"],
   "voice": "mr-IN-AarohiNeural",
-  "per_video": 10,
+  "voice_rate": "+15%",
+  "atempo": 1.0,
+  "max_seconds": 120,
   "fallback_book": "gkgs",
   "slots": [
     {"name": "morning", "ist": "08:00", "book": "gkgs"},
