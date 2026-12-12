@@ -604,5 +604,354 @@
       "note": "",
       "exp_answer": 2
     }
+  },
+  {
+    "id": "d9b3a2dbea05",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'HANG' को 'LSFM' के रूप में कृतबद्ध किया जाता है। उस कूट भाषा में 'GRAW' के लिए कूट क्या है?",
+    "options": [
+      "BGXK",
+      "CGXL",
+      "BFVL",
+      "BFWL"
+    ],
+    "answer": 4,
+    "explanation": "सभी अक्षरों में +5 जोड़ा गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "bfffdd5cbc00",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "दिए गए शब्दों को शब्दकोश क्रम के अनुसार व्यवस्थित करने पर 'पांचवें' स्थान पर कौन-सा शब्द आएगा?",
+    "options": [
+      "Wrangler",
+      "Wrack",
+      "Wrath",
+      "Wrasse"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के अनुसार व्यवस्थित करने पर 'Wrath' पांचवें स्थान पर आएगा।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing words to order."
+    }
+  },
+  {
+    "id": "c6e6ef0f2e6d",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम अक्षर/अक्षरों को चुनिए।",
+    "options": [
+      "OSX",
+      "IMQ",
+      "FJN",
+      "NRV"
+    ],
+    "answer": 1,
+    "explanation": "बाकी सभी विकल्पों में 4-4 का अंतर है, जबकि पहले विकल्प में 5 का अंतर है।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "195cb1e76f1c",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "उस विकल्प का चयन कीजिए जिसमें संख्याएँ समूह में वही संबंध साझा करती हैं जो दिए गए समूह में संख्याओं द्वारा साझा किया गया है। (NOTE: संख्याओं को उनके दंड अंकों में विभाजित किए बिना, पूर्ण संख्याओं पर संक्रियाएँ की जानी चाहिए। उदाहरण 13 - 13 जैसे आप संक्रियाएँ करना, जैसे 13 को जोड़ना/घटाना/गुणा करना आदि किया जा सकता है। 13 1 और 3 में जोड़ना और फिर 1 और 3 पर गणितीय संक्रियाएँ करने की अनुमति नहीं है) (12, 28, 8) (72, 48, 12)",
+    "options": [
+      "(63, 36, 17)",
+      "(119, 29, 55)",
+      "(97, 55, 24)",
+      "(108, 58, 25)"
+    ],
+    "answer": 4,
+    "explanation": "दूसरी संख्या में से पहली संख्या घटाकर आधा करने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Number Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "8b47325991ce",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "यदि '+' का अर्थ 'घटाव', '-' का अर्थ 'गुणा', '÷' का अर्थ 'जोड़' और '×' का अर्थ 'भाग' है, तो निम्नलिखित व्यंजक का मान कितना है? 23 - 31 + 135 × 15 ÷ 16",
+    "options": [
+      "698",
+      "794",
+      "680",
+      "720"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को बदलकर बोडमास नियम से हल करने पर 720 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "b243750b89ac",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'HOTEL' को 'DQPGH' के रूप में और 'BANKS' को 'XCJMO' के रूप में कूटबद्ध किया जाता है। इस भाषा में 'LOGIC' को कैसे कूटबद्ध किया जाएगा?",
+    "options": [
+      "POKKG",
+      "HMCGY",
+      "HQCKY",
+      "PMKGG"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों में -4, +2 का क्रमबद्ध पैटर्न लगाया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "3da071d4bc79",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "अंग्रेजी शब्दकोश के अनुसार, दिए गए शब्दों के सही क्रम को दर्शाने वाले विकल्प का चयन कीजिए। 1. Objectifying 2. Obfuscations 3. Objubargatory 4. Obdurateness 5. Obdurgations 6. Objectivisms",
+    "options": [
+      "5, 2, 6, 1, 4, 3",
+      "4, 2, 1, 5, 1, 3",
+      "4, 2, 1, 6, 5, 3",
+      "4, 2, 1, 6, 3"
+    ],
+    "answer": 3,
+    "explanation": "अंग्रेजी वर्णमाला के क्रमानुसार शब्दों को व्यवस्थित करने पर विकल्प 3 सही है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Options contain duplicate numbers."
+    }
+  },
+  {
+    "id": "32eace4185d5",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "इनमें से कौन-सा विकल्प 'द लाइट हाउस' के लिए सही कूट होगा?",
+    "options": [
+      "chi / chi",
+      "mo / mo",
+      "riz / riz",
+      "big / big"
+    ],
+    "answer": 1,
+    "explanation": "कॉमन शब्दों को हटाकर 'light' के लिए सही कूट 'chi' प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing comprehension passage."
+    }
+  },
+  {
+    "id": "6d3428f62376",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "निम्नलिखित में से कौन-सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 6, 10, 19, 35, ?, 96",
+    "options": [
+      "70",
+      "68",
+      "60",
+      "74"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं के बीच का अंतर क्रमशः 4, 9, 16 (वर्ग) है, अतः अगला अंतर 25 होगा जिससे 60 आएगा।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "adb98de2caf8",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "In a team of 75 employees, the average monthly sales per employee is ₹ 1.8 lakh. If 30 junior employees average ₹ 1.2 lakh each, what is the average monthly sales figure (in ₹ lakh) for the senior employees?",
+    "options": [
+      "₹ 4.2 lakh / ₹ 4.2 लाख",
+      "₹ 2.2 lakh / ₹ 2.2 लाख",
+      "₹ 2.8 lakh / ₹ 2.8 लाख",
+      "₹ 2.7 lakh / ₹ 2.7 लाख"
+    ],
+    "answer": 1,
+    "explanation": "कुल योग में से जूनियर कर्मचारियों का योग घटाकर वरिष्ठ कर्मचारियों की संख्या से भाग देने पर 2.2 लाख आता है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "1684180f1ddc",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "Two triangles are similar with sides in the ratio 3:5. What is the ratio of their areas?",
+    "options": [
+      "3:5",
+      "5:3",
+      "9:25",
+      "25:9"
+    ],
+    "answer": 2,
+    "explanation": "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात भुजाओं के वर्ग के अनुपात के बराबर होता है।",
+    "topic": "Geometry",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "aa44a222a6e2",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A circular park having a radius of 14 m. If a 1.4 m wide path is built around it, what is the approximate area of the path?",
+    "options": [
+      "139 m^2 / 139 मीटर^2",
+      "135 m^2 / 135 मीटर^2",
+      "142 m^2 / 142 मीटर^2",
+      "130 m^2 / 150 मीटर^2"
+    ],
+    "answer": 3,
+    "explanation": "बाहरी वृत्त के क्षेत्रफल में से आंतरिक वृत्त का क्षेत्रफल घटाने पर लगभग 130 मीटर^2 आता है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "6238e228b94a",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "What is the central angle of a sector with an arc length of 10 cm in a circle of radius 5 cm?",
+    "options": [
+      "6 radians / 6 रेडियन",
+      "3 radians / 3 रेडियन",
+      "2 radians / 2 रेडियन",
+      "4 radians / 4 रेडियन"
+    ],
+    "answer": 2,
+    "explanation": "केंद्रीय कोण = चाप / त्रिज्या, यानी 10/5 = 2 रेडियन।",
+    "topic": "Geometry",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "c6951782e5fa",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The ratio of boys to girls in a school is 7:5. If 20 more girls join the school, the new ratio of boys to girls becomes 7:6. What is the total number of students in the school initially?",
+    "options": [
+      "200",
+      "240",
+      "300",
+      "360"
+    ],
+    "answer": 1,
+    "explanation": "लड़कियों की संख्या में अंतर 1 इकाई बराबर 20 है, जिससे प्रारंभिक कुल छात्र 240 आते हैं।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "e04081d0630d",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The number of red, blue, and green marbles in a bag is in the ratio 3 : 4 : 6. If 20 red marbles, 15 blue marbles, and an unknown number of green marbles are added to the bag, the ratio of red, blue, and green marbles becomes 4 : 5 : 7. Determine the number of green marbles added.",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "समीकरण को हल करने पर जोड़े गए हरे कंचों की संख्या 5 प्राप्त होती है।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "d45d3ac1d3a2",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "55 workers can finish a work in 16 days. For finishing the same work in 10 days, how many more workers are required?",
+    "options": [
+      "31",
+      "68",
+      "88",
+      "33"
+    ],
+    "answer": 3,
+    "explanation": "कुल आदमियों की आवश्यकता 88 है, और अतिरिक्त श्रमिक 88 - 55 = 33 होंगे।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 4
+    }
   }
 ]

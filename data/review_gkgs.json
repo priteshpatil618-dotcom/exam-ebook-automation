@@ -3674,5 +3674,280 @@
       "video_answer": 3,
       "note": "Incomplete lists and mismatched option formats."
     }
+  },
+  {
+    "id": "eddabdcde42e",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "फरवरी 2025 में, ISRO द्वारा विकसित वर्टिकल प्लेनेटरी मिक्सर (vertical planetary mixer) का प्राथमिक उद्देश्य क्या है?",
+    "options": [
+      "To improve satellite communication systems / उपग्रह संचार प्रणालियों में सुधार करना",
+      "To develop new materials for spacecraft / अंतरिक्ष यान के लिए नई सामग्री विकसित करना",
+      "To create advanced propulsion systems for deep space missions / गहन अंतरिक्ष मिशनों के लिए उन्नत प्रनोधन प्रणाली बनाना",
+      "To enhance the efficiency and safety of solid rocket motor manufacturing / ठोस रॉकेट मोटर निर्माण की दक्षता और सुरक्षा को बढ़ाना"
+    ],
+    "answer": 4,
+    "explanation": "यह मिक्सर ठोस रॉकेट मोटर निर्माण की दक्षता, गुणवत्ता और सुरक्षा को बढ़ाने के लिए विकसित किया गया है।",
+    "topic": "Science and Technology",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "fa4c0470c125",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "संयुक्त राष्ट्र मुख्यालय, न्यूयॉर्क में आयोजित महिलाओं की स्थिति पर संयुक्त राष्ट्र आयोग (UNCSW) के 69वें सत्र में किसने भाग लिया?",
+    "options": [
+      "Annpurna Devi / अन्नपूर्णा देवी",
+      "Sumita Dawra / सुमिता दवरा",
+      "Rekha Gupta / रेखा गुप्ता",
+      "Narendra Modi / नरेंद्र मोदी"
+    ],
+    "answer": 1,
+    "explanation": "इस सत्र में भारत का प्रतिनिधित्व शिक्षा राज्य मंत्री अन्नपूर्णा देवी ने किया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "34070b87270d",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "ग्रामीण विकास मंत्रालय द्वारा प्रकाशित वार्षिक रिपोर्ट 2024-25 के अनुसार, कितने प्रतिशत ग्रामीण परिवार अपनी आजीविका के लिए कृषि, पशुधन और गैर-लकड़ी वन उत्पादों (NTFP) पर निर्भर हैं?",
+    "options": [
+      "95%",
+      "70%",
+      "80%",
+      "90%"
+    ],
+    "answer": 4,
+    "explanation": "रिपोर्ट के अनुसार आज भी 90% ग्रामीण परिवार अपनी आजीविका के लिए कृषि, पशुधन और NTFP पर निर्भर हैं।",
+    "topic": "Economy",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "4641e8d579b3",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "नवंबर 2024 में, ICA वैश्विक सहकारी सम्मेलन का विषय क्या था?",
+    "options": [
+      "Cooperatives Build a Better World / सहकारिता बेहतर विश्व का निर्माण करती है।",
+      "Cooperatives for Economic Growth / आर्थिक विकास के लिए सहकारिताएं",
+      "Sustainable Development through Cooperatives / सहकारिताों के माध्यम से सतत विकास",
+      "Cooperatives Build Prosperity for All / सहकारिता सभी के लिए समृद्धि का निर्माण करती है।"
+    ],
+    "answer": 4,
+    "explanation": "नवंबर 2024 में नई दिल्ली में आयोजित ICA वैश्विक सहकारी सम्मेलन की थीम 'Cooperatives Build Prosperity for All' थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "466ed64ec0ac",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "97वें संवैधानिक संशोधन के बाद, राज्य सहकारी कानून जो संशोधन के साथ असंगत है, कब तक लागू रह सकता है?",
+    "options": [
+      "2 years / 2 वर्ष",
+      "6 months / 6 महीने",
+      "1 year / 1 वर्ष",
+      "5 years / 5 वर्ष"
+    ],
+    "answer": 3,
+    "explanation": "97वें संशोधन के बाद असंगत राज्य कानून लगभग 1 वर्ष तक लागू रह सकता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "1b192fe228bb",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "बुकर 2024 के लिए लघुसूचिप लोकप्रिय उपन्यास 'Held' के लेखक का नाम क्या है?",
+    "options": [
+      "JK Rowling / जे के रोलिंग",
+      "Sarah J Maas / सारा जे मास",
+      "Rick Riordan / रिक रिऑर्स्टन",
+      "Anne Michaels / एनी माइकल्स"
+    ],
+    "answer": 4,
+    "explanation": "'Held' नामक उपन्यास एनी माइकल्स द्वारा लिखा गया है जिसे बुकर 2024 के लिए शॉर्टलिस्ट किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "cee34f375945",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "2023-24 के संशोधित प्राक्कलन से 2024-25 के बजट अनुमान तक भारत में स्मार्ट सिटीज मिशन के लिए आंटन में कितने प्रतिशत परिवर्तन हुआ है?",
+    "options": [
+      "-50%",
+      "-70%",
+      "-80%",
+      "-60%"
+    ],
+    "answer": 2,
+    "explanation": "बजट में स्मार्ट सिटीज मिशन के आवंटन में 70% की कमी (कटौती) की गई है।",
+    "topic": "Economy",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "a230ba2c5ebe",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "2019 में, नमूना पंजीकरण प्रणाली (SRS) के अनुसार, भारत में शिशु मृत्यु दर (IMR) क्या थी?",
+    "options": [
+      "28 per 1000 live births / प्रति 1000 जीवित जन्मों पर 28",
+      "32 per 1000 live births / प्रति 1000 जीवित जन्मों पर 32",
+      "30 per 1000 live births / 1000 जीवित जन्मों पर 30",
+      "34 per 1000 live births / प्रति 1000 जीवित जन्मों पर 34"
+    ],
+    "answer": 3,
+    "explanation": "SRS 2019 की रिपोर्ट के अनुसार भारत में शिशु मृत्यु दर प्रति 1000 जीवित जन्मों पर 30 थी।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "2aa621aa17ac",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "अप्रैल 2025 में, मुख्य न्यायाधीश संजीव खन्ना ने ________ को अपना उत्तराधिकारी नामित किया, जो नियुक्ति के बाद ________ होंगे/होंगी।",
+    "options": [
+      "Justice B R Gavai; 53rd Chief Justice of India / न्यायमूर्ति बी आर गवई; भारत के 53वें मुख्य न्यायाधीश",
+      "Justice B R Gavai; 52nd Chief Justice of India / न्यायमूर्ति बी आर गवई; भारत के 52वें मुख्य न्यायाधीश",
+      "Justice Hima Kohli; 53rd Chief Justice of India / न्यायमूर्ति हिमा कोहली; भारत के 53वें मुख्य न्यायाधीश",
+      "Justice Surya Kant; 51st Chief Justice of India / न्यायमूर्ति सूर्यकांत; भारत के 51वें मुख्य न्यायाधीश"
+    ],
+    "answer": 2,
+    "explanation": "मुख्य न्यायाधीश संजीव खन्ना ने अपने उत्तराधिकारी के रूप में अगले क्रम का उल्लेख किया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "81678d33a78a",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "2028 और 2036 ओलंपिक की तैयारियों पर चर्चा के लिए 7-8 मार्च 2025 को आयोजित दो दिवसीय चिंतन शिविर कहाँ आयोजित किया गया?",
+    "options": [
+      "Mumbai / मुंबई",
+      "New Delhi / नई दिल्ली",
+      "Hyderabad / हैदराबाद",
+      "Bengaluru / बेंगलुरु"
+    ],
+    "answer": 3,
+    "explanation": "ओलंपिक तैयारियों पर चर्चा के लिए यह दो दिवसीय चिंतन शिविर हैदराबाद में आयोजित किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "d955ecdd4263",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "फरवरी 2025 तक, नेहरू युवा केंद्र संगठन की पहलों के तहत कितने युवाओं को व्यावसायिक कौशल में प्रशिक्षित किया गया था?",
+    "options": [
+      "28,275",
+      "18,041",
+      "12,571",
+      "35,677"
+    ],
+    "answer": 1,
+    "explanation": "इस योजना के तहत फरवरी 2025 तक 28,275 युवाओं को व्यावसायिक प्रशिक्षण दिया जा चुका है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Unverified government scheme data stats."
+    }
+  },
+  {
+    "id": "7f6da29fb11f",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "अप्रैल 2025 में, भारत और चीन ने सीधे यात्री उड़ानों को फिर से शुरू करने पर चर्चा शुरू की, जो किस वर्ष से निलंबित थीं?",
+    "options": [
+      "2021",
+      "2022",
+      "2020",
+      "2019"
+    ],
+    "answer": 3,
+    "explanation": "कोविड-19 महामारी के कारण वर्ष 2020 से भारत और चीन के बीच सीधी उड़ानें बंद थीं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "1737112fc2f0",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q2. Which Indian river was added to the National River Conservation Plan in 2024?",
+    "options": [
+      "Yamuna यमुना",
+      "Musi मूसी",
+      "Krishna कृष्णा",
+      "Gomti गोमती"
+    ],
+    "answer": 2,
+    "explanation": "2024 में मूसी नदी को राष्ट्रीय नदी संरक्षण योजना में जोड़ा गया।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Verify official NRCP inclusion for 2024."
+    }
   }
 ]

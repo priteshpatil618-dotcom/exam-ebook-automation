@@ -20068,5 +20068,875 @@
     "answer": 2,
     "explanation": "भारतीय रेलवे के दक्षिण मध्य क्षेत्र का मुख्यालय सिकंदराबाद में स्थित है।",
     "topic": "Geography"
+  },
+  {
+    "id": "6c9ab7e7659f",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "किस शासक ने शेरशाह सूरी के उत्तराधिकारियों को हराकर 1555 तक अपना खोया हुआ राज्य पुनः प्राप्त कर लिया, जिससे द्वितीय अफगान साम्राज्य का अंत हो गया?",
+    "options": [
+      "Aurangzeb / औरंगजेब",
+      "Muhammad bin Tughluq / मुहम्मद बिन तुगलक",
+      "Babur / बाबर",
+      "Humayun / हुमायूं"
+    ],
+    "answer": 4,
+    "explanation": "हुमायूं ने 1555 में सरहिंद के युद्ध में शेरशाह सूरी के उत्तराधिकारियों को हराकर अपना खोया हुआ राज्य वापस प्राप्त किया।",
+    "topic": "History"
+  },
+  {
+    "id": "eddabdcde42e",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "फरवरी 2025 में, ISRO द्वारा विकसित वर्टिकल प्लेनेटरी मिक्सर (vertical planetary mixer) का प्राथमिक उद्देश्य क्या है?",
+    "options": [
+      "To improve satellite communication systems / उपग्रह संचार प्रणालियों में सुधार करना",
+      "To develop new materials for spacecraft / अंतरिक्ष यान के लिए नई सामग्री विकसित करना",
+      "To create advanced propulsion systems for deep space missions / गहन अंतरिक्ष मिशनों के लिए उन्नत प्रनोधन प्रणाली बनाना",
+      "To enhance the efficiency and safety of solid rocket motor manufacturing / ठोस रॉकेट मोटर निर्माण की दक्षता और सुरक्षा को बढ़ाना"
+    ],
+    "answer": 4,
+    "explanation": "यह मिक्सर ठोस रॉकेट मोटर निर्माण की दक्षता, गुणवत्ता और सुरक्षा को बढ़ाने के लिए विकसित किया गया है।",
+    "topic": "Science and Technology"
+  },
+  {
+    "id": "a1e747a6f69b",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "लैपटॉप में ऑपरेटिंग सिस्टम का प्राथमिक कार्य क्या है?",
+    "options": [
+      "To type documents / दस्तावेज टाइप करना",
+      "To run internet browsers only / केवल इंटरनेट ब्राउज़र चलाना",
+      "To manage hardware and software resources / हार्डवेयर और सॉफ्टवेयर संसाधनों का प्रबंधन करना",
+      "To edit videos / वीडियो संपादित करना"
+    ],
+    "answer": 3,
+    "explanation": "ऑपरेटिंग सिस्टम का मुख्य कार्य कंप्यूटर के हार्डवेयर और सॉफ्टवेयर संसाधनों का प्रबंधन करना होता है।",
+    "topic": "Computer"
+  },
+  {
+    "id": "8946bc35d4a8",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सी कृषि पद्धति मुख्य रूप से उत्तर-पूर्व भारत में प्रचलित है और मृदा अपरदन का कारण बनती है?",
+    "options": [
+      "Mixed farming / मिश्रित कृषि",
+      "Terrace farming / वेदिका कृषि",
+      "Shifting agriculture / स्थानांतरी कृषि",
+      "Dairy farming / डेयरी कृषि"
+    ],
+    "answer": 3,
+    "explanation": "उत्तर-पूर्व भारत में झूम या स्थानांतरी कृषि की जाती है, जिससे मृदा अपरदन की समस्या होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "778eea016b73",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सिंधु बेसिन तंत्र की एक प्रमुख नदी है?",
+    "options": [
+      "Godavari / गोदावरी",
+      "Yamuna / यमुना",
+      "Kaveri / कावेरी",
+      "Ravi / रावी"
+    ],
+    "answer": 4,
+    "explanation": "रावी नदी सिंधु नदी तंत्र की प्रमुख सहायक नदियों में से एक है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "dd140ed338da",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "यदि कोई भारतीय नागरिक स्वेच्छा से किसी अन्य देश का नागरिक बन जाता है, तो क्या होता है?",
+    "options": [
+      "Their Indian citizenship ends automatically / उसकी भारतीय नागरिकता स्वतः समाप्त हो जाती है।",
+      "They must get government approval / उसे सरकारी अनुमोदन प्राप्त करना होगा।",
+      "They become dual citizens. / वे दोहरी नागरिकता वाले बन जाते हैं।",
+      "Nothing changes. / कुछ नहीं बदलता है।"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय संविधान के अनुच्छेद 9 के अनुसार, स्वेच्छा से विदेश की नागरिकता लेने पर भारतीय नागरिकता स्वतः समाप्त हो जाती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f1d6c2de0d87",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "मेंडलीफ ने अपनी आवर्ती सारणी में तत्वों को किस क्रम में व्यवस्थित किया था?",
+    "options": [
+      "Increasing atomic mass / परमाणु द्रव्यमान के बढ़ते क्रम में",
+      "Increasing atomic number / परमाणु क्रमांक के बढ़ते क्रम में",
+      "Decreasing atomic radius / परमाणु त्रिज्या के घटते क्रम में",
+      "Increasing number of neutrons / न्यूट्रॉनों की संख्या के बढ़ते क्रम में"
+    ],
+    "answer": 1,
+    "explanation": "मेंडलीफ ने तत्वों को उनके परमाणु द्रव्यमान के बढ़ते क्रम में व्यवस्थित किया था।",
+    "topic": "Chemistry"
+  },
+  {
+    "id": "fa4c0470c125",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "संयुक्त राष्ट्र मुख्यालय, न्यूयॉर्क में आयोजित महिलाओं की स्थिति पर संयुक्त राष्ट्र आयोग (UNCSW) के 69वें सत्र में किसने भाग लिया?",
+    "options": [
+      "Annpurna Devi / अन्नपूर्णा देवी",
+      "Sumita Dawra / सुमिता दवरा",
+      "Rekha Gupta / रेखा गुप्ता",
+      "Narendra Modi / नरेंद्र मोदी"
+    ],
+    "answer": 1,
+    "explanation": "इस सत्र में भारत का प्रतिनिधित्व शिक्षा राज्य मंत्री अन्नपूर्णा देवी ने किया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "4958ff39e09a",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "बिहार का वह लोकप्रिय लोक नृत्य, जो विवाहित युगलों के प्रेम और तकरार का प्रतिनिधित्व करता है, क्या कहलाता है?",
+    "options": [
+      "Singhi Chham / सिंघी छम",
+      "Gaur Maria / गौर माड़िया",
+      "Jat-Jatin / जट-जटिन",
+      "Pata Kunitha / पता कुनिथा"
+    ],
+    "answer": 3,
+    "explanation": "जट-जटिन बिहार का एक प्रसिद्ध लोक नृत्य है जो पति-पत्नी के प्रेम और नोकझोक को दर्शाता है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "bedd98d157bc",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "कौन सी अनुसूची जनजातीय मामलों के लिए ग्राम परिषदों या न्यायालयों के निर्माण की अनुमति देती है?",
+    "options": [
+      "Tenth Schedule / दसवीं अनुसूची",
+      "Seventh Schedule / सातवीं अनुसूची",
+      "Sixth Schedule / छठी अनुसूची",
+      "Fifth Schedule / पाँचवीं अनुसूची"
+    ],
+    "answer": 3,
+    "explanation": "संविधान की छठी अनुसूची उत्तर-पूर्व के चार राज्यों के जनजातीय क्षेत्रों में स्वायत्त जिलों और परिषदों के गठन का प्रावधान करती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "34070b87270d",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "ग्रामीण विकास मंत्रालय द्वारा प्रकाशित वार्षिक रिपोर्ट 2024-25 के अनुसार, कितने प्रतिशत ग्रामीण परिवार अपनी आजीविका के लिए कृषि, पशुधन और गैर-लकड़ी वन उत्पादों (NTFP) पर निर्भर हैं?",
+    "options": [
+      "95%",
+      "70%",
+      "80%",
+      "90%"
+    ],
+    "answer": 4,
+    "explanation": "रिपोर्ट के अनुसार आज भी 90% ग्रामीण परिवार अपनी आजीविका के लिए कृषि, पशुधन और NTFP पर निर्भर हैं।",
+    "topic": "Economy"
+  },
+  {
+    "id": "4641e8d579b3",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "नवंबर 2024 में, ICA वैश्विक सहकारी सम्मेलन का विषय क्या था?",
+    "options": [
+      "Cooperatives Build a Better World / सहकारिता बेहतर विश्व का निर्माण करती है।",
+      "Cooperatives for Economic Growth / आर्थिक विकास के लिए सहकारिताएं",
+      "Sustainable Development through Cooperatives / सहकारिताों के माध्यम से सतत विकास",
+      "Cooperatives Build Prosperity for All / सहकारिता सभी के लिए समृद्धि का निर्माण करती है।"
+    ],
+    "answer": 4,
+    "explanation": "नवंबर 2024 में नई दिल्ली में आयोजित ICA वैश्विक सहकारी सम्मेलन की थीम 'Cooperatives Build Prosperity for All' थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "20030a253399",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "लिन गनोम (Linux GNOME) डेस्कटॉप एनवायरनमेंट में Alt + F2 का क्या कार्य है?",
+    "options": [
+      "Refreshes the current window / वर्तमान विंडो को रिफ्रेश करता है",
+      "Closes the current application / वर्तमान एप्लिकेशन को बंद करता है",
+      "Toggles between full-screen and windowed mode / पूर्ण-स्क्रीन और विंडो मोड के बीच टॉगल करता है",
+      "Opens the Run Command dialog box / रन कमांड डायलॉग बॉक्स खोलता है"
+    ],
+    "answer": 4,
+    "explanation": "Linux GNOME में Alt + F2 दबाने से रन कमांड डायलॉग बॉक्स खुलता है।",
+    "topic": "Computer"
+  },
+  {
+    "id": "466ed64ec0ac",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "97वें संवैधानिक संशोधन के बाद, राज्य सहकारी कानून जो संशोधन के साथ असंगत है, कब तक लागू रह सकता है?",
+    "options": [
+      "2 years / 2 वर्ष",
+      "6 months / 6 महीने",
+      "1 year / 1 वर्ष",
+      "5 years / 5 वर्ष"
+    ],
+    "answer": 3,
+    "explanation": "97वें संशोधन के बाद असंगत राज्य कानून लगभग 1 वर्ष तक लागू रह सकता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e949afdd2158",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन संथाल विद्रोह का भागीदार नहीं था?",
+    "options": [
+      "Chand / चांद",
+      "Kanho / कान्हू",
+      "Bhairav / भैरव",
+      "Tana Bhagats / ताना भगत"
+    ],
+    "answer": 4,
+    "explanation": "ताना भगत आंदोलन बाद में झारखंड क्षेत्र में हुआ था, जबकि चांद, कान्हू और भैरव संथाल विद्रोह से जुड़े थे।",
+    "topic": "History"
+  },
+  {
+    "id": "bf83a1b1fd98",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "106वें संशोधन अधिनियम के तहत महिलाओं के लिए कितने प्रतिशत सीटें आरक्षित हैं?",
+    "options": [
+      "10%",
+      "25%",
+      "33%",
+      "50%"
+    ],
+    "answer": 3,
+    "explanation": "106वें संविधान संशोधन (नारी शक्ति वंदन अधिनियम) के तहत महिलाओं के लिए 33% आरक्षण का प्रावधान है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d1831d672fa0",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "कंप्यूटर में कैश मेमोरी का मुख्य उद्देश्य क्या है?",
+    "options": [
+      "To store frequently accessed data for quick retrieval / त्वरित पुनर्प्राप्ति के लिए प्राप्य एक्सेस किए जाने वाले डेटा को संग्रहीत करना",
+      "To serve as virtual memory / वर्चुअल मेमोरी के रूप में काम करना",
+      "To permanently store user files / स्थायी रूप से उपयोगकर्ता फ़ाइलों को संग्रहीत करना",
+      "To provide backup for RAM / RAM के लिए बैकेप प्रदान करना"
+    ],
+    "answer": 1,
+    "explanation": "कैश मेमोरी का मुख्य उद्देश्य बार-बार उपयोग होने वाले डेटा को तेजी से उपलब्ध कराना होता है।",
+    "topic": "Computer"
+  },
+  {
+    "id": "46d1808d3813",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "किस रियासत के शासक ने सिख समुदाय और संस्थाओं को संरक्षण दिया?",
+    "options": [
+      "Maharaja of Jaipur / जयपुर के महाराजा",
+      "Raja of Travancore / त्रावणकोर के राजा",
+      "Bhupinder Singh of Patiala / पटियाला के भूपिंदर सिंह",
+      "Gaikwad of Baroda / बड़ौदा के गायकवाड"
+    ],
+    "answer": 3,
+    "explanation": "पटियाला के महाराजा भूपिंदर सिंह ने सिख समुदाय और उनकी संस्थाओं को बड़ा संरक्षण प्रदान किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "1b192fe228bb",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "बुकर 2024 के लिए लघुसूचिप लोकप्रिय उपन्यास 'Held' के लेखक का नाम क्या है?",
+    "options": [
+      "JK Rowling / जे के रोलिंग",
+      "Sarah J Maas / सारा जे मास",
+      "Rick Riordan / रिक रिऑर्स्टन",
+      "Anne Michaels / एनी माइकल्स"
+    ],
+    "answer": 4,
+    "explanation": "'Held' नामक उपन्यास एनी माइकल्स द्वारा लिखा गया है जिसे बुकर 2024 के लिए शॉर्टलिस्ट किया गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "cee34f375945",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "2023-24 के संशोधित प्राक्कलन से 2024-25 के बजट अनुमान तक भारत में स्मार्ट सिटीज मिशन के लिए आंटन में कितने प्रतिशत परिवर्तन हुआ है?",
+    "options": [
+      "-50%",
+      "-70%",
+      "-80%",
+      "-60%"
+    ],
+    "answer": 2,
+    "explanation": "बजट में स्मार्ट सिटीज मिशन के आवंटन में 70% की कमी (कटौती) की गई है।",
+    "topic": "Economy"
+  },
+  {
+    "id": "a230ba2c5ebe",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "2019 में, नमूना पंजीकरण प्रणाली (SRS) के अनुसार, भारत में शिशु मृत्यु दर (IMR) क्या थी?",
+    "options": [
+      "28 per 1000 live births / प्रति 1000 जीवित जन्मों पर 28",
+      "32 per 1000 live births / प्रति 1000 जीवित जन्मों पर 32",
+      "30 per 1000 live births / 1000 जीवित जन्मों पर 30",
+      "34 per 1000 live births / प्रति 1000 जीवित जन्मों पर 34"
+    ],
+    "answer": 3,
+    "explanation": "SRS 2019 की रिपोर्ट के अनुसार भारत में शिशु मृत्यु दर प्रति 1000 जीवित जन्मों पर 30 थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "2aa621aa17ac",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "अप्रैल 2025 में, मुख्य न्यायाधीश संजीव खन्ना ने ________ को अपना उत्तराधिकारी नामित किया, जो नियुक्ति के बाद ________ होंगे/होंगी।",
+    "options": [
+      "Justice B R Gavai; 53rd Chief Justice of India / न्यायमूर्ति बी आर गवई; भारत के 53वें मुख्य न्यायाधीश",
+      "Justice B R Gavai; 52nd Chief Justice of India / न्यायमूर्ति बी आर गवई; भारत के 52वें मुख्य न्यायाधीश",
+      "Justice Hima Kohli; 53rd Chief Justice of India / न्यायमूर्ति हिमा कोहली; भारत के 53वें मुख्य न्यायाधीश",
+      "Justice Surya Kant; 51st Chief Justice of India / न्यायमूर्ति सूर्यकांत; भारत के 51वें मुख्य न्यायाधीश"
+    ],
+    "answer": 2,
+    "explanation": "मुख्य न्यायाधीश संजीव खन्ना ने अपने उत्तराधिकारी के रूप में अगले क्रम का उल्लेख किया है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "4802d158caba",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "जल जीवन मिशन के अनुसार, 2024 तक ग्रामीण परिवारों को नल का जल प्राप्त कराने का कितने प्रतिशत लक्ष्य है?",
+    "options": [
+      "50%",
+      "100%",
+      "85%",
+      "70%"
+    ],
+    "answer": 2,
+    "explanation": "जल जीवन मिशन के तहत 2024 तक सभी ग्रामीण घरों (100%) को नल से जल उपलब्ध कराने का लक्ष्य रखा गया था।",
+    "topic": "Government Schemes"
+  },
+  {
+    "id": "2286c04795c2",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "पेनिसिलिन की खोज का प्रमुख प्रभाव क्या था?",
+    "options": [
+      "First antiviral drug for Human Immunodeficiency Virus (HIV) / मानव इम्युनोडेफिशिएंसी वायरस (HIV) के लिए पहली एंटीवायरल दवा",
+      "First vaccine for prevention of smallpox / चेचक की रोकथाम के लिए पहला टीका",
+      "First effective antibiotic against bacterial infections / जीवाणु के संक्रमण के खिलाफ पहली प्रभावी एंटीबायोटिक",
+      "First drug for Rabies prevention and cure / रेबीज की रोकथाम और इलाज के लिए पहली दवा"
+    ],
+    "answer": 3,
+    "explanation": "अलेक्जेंडर फ्लेमिंग द्वारा खोजी गई पेनिसिलिन पहली प्रभावी एंटीबायोटिक थी जो जीवाणु संक्रमण से बचाती है।",
+    "topic": "Science"
+  },
+  {
+    "id": "ac0e0804e410",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "एक कंप्यूटर सिस्टम में CPU का प्राथमिक कार्य क्या है?",
+    "options": [
+      "Store data permanently / डेटा को स्थायी रूप से संग्रहीत करना",
+      "Connect input and output devices / इनपुट और आउटपुट डिवाइस को जोड़ना",
+      "Manage the power supply / पावर सप्लाई का प्रबंधन करना",
+      "Execute instructions and process data / निर्देशों को निष्पादित करना और डेटा को संशोषित करना"
+    ],
+    "answer": 4,
+    "explanation": "CPU का मुख्य कार्य निर्देशों को निष्पादित करना और डेटा को प्रोसेस करना है।",
+    "topic": "Computer"
+  },
+  {
+    "id": "70e0f0f9f70d",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "शुष्क भूमि कृषि में सबसे बड़ी बाधा क्या है?",
+    "options": [
+      "Too much rainfall / अत्यधिक वर्षा",
+      "Use of hybrid seeds / संकर बीजों का उपयोग",
+      "Low water availability / कम पानी की उपलब्धता",
+      "Lack of fertilisers / उर्वरकों की कमी"
+    ],
+    "answer": 3,
+    "explanation": "शुष्क भूमि (dry land) में कृषि के सामने सबसे बड़ी समस्या पानी या वर्षा की कमी होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "81678d33a78a",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "2028 और 2036 ओलंपिक की तैयारियों पर चर्चा के लिए 7-8 मार्च 2025 को आयोजित दो दिवसीय चिंतन शिविर कहाँ आयोजित किया गया?",
+    "options": [
+      "Mumbai / मुंबई",
+      "New Delhi / नई दिल्ली",
+      "Hyderabad / हैदराबाद",
+      "Bengaluru / बेंगलुरु"
+    ],
+    "answer": 3,
+    "explanation": "ओलंपिक तैयारियों पर चर्चा के लिए यह दो दिवसीय चिंतन शिविर हैदराबाद में आयोजित किया गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "d955ecdd4263",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "फरवरी 2025 तक, नेहरू युवा केंद्र संगठन की पहलों के तहत कितने युवाओं को व्यावसायिक कौशल में प्रशिक्षित किया गया था?",
+    "options": [
+      "28,275",
+      "18,041",
+      "12,571",
+      "35,677"
+    ],
+    "answer": 1,
+    "explanation": "इस योजना के तहत फरवरी 2025 तक 28,275 युवाओं को व्यावसायिक प्रशिक्षण दिया जा चुका है।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "7f6da29fb11f",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "अप्रैल 2025 में, भारत और चीन ने सीधे यात्री उड़ानों को फिर से शुरू करने पर चर्चा शुरू की, जो किस वर्ष से निलंबित थीं?",
+    "options": [
+      "2021",
+      "2022",
+      "2020",
+      "2019"
+    ],
+    "answer": 3,
+    "explanation": "कोविड-19 महामारी के कारण वर्ष 2020 से भारत और चीन के बीच सीधी उड़ानें बंद थीं।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "301a0621a99d",
+    "video": "ziz4DzlJXI0",
+    "book": "gkgs",
+    "q": "निम्नलिखित में से कौन सा ऑपरेटिंग सिस्टम के कर्नल की भूमिका को सबसे अच्छी तरह से दर्शाता है?",
+    "options": [
+      "Managing user accounts and access permissions / उपयोगकर्ता खातों और पहुंच अनुमतियों का प्रबंधन करना",
+      "Providing the graphical user interface for user interaction / उपयोगकर्ता सहभागिता के लिए ग्राफिकल यूजर इंटरफेस प्रदान करना",
+      "Offering a suite of utility programs for file management and system configuration / फ़ाइल प्रबंधन और सिस्टम कॉन्फ़िगरेशन के लिए उपयोगिता कार्यक्रमों का एक सूट प्रदान करना",
+      "Acting as the core interface between applications and the system hardware / एप्लिकेशन और सिस्टम हार्डवेयर के बीच कोर इंटरफेस के रूप में कार्य करना"
+    ],
+    "answer": 4,
+    "explanation": "कर्नल एप्लिकेशन सॉफ्टवेयर और कंप्यूटर के भौतिक हार्डवेयर के बीच मुख्य इंटरफेस का काम करता है।",
+    "topic": "Computer"
+  },
+  {
+    "id": "21af3ad89641",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "2. Which one of the following Harappan sites is located in Gujarat and is known for its dockyard?\n\nA) Kalibangan\nB) Banawali\nC) Lothal\nD) Ropar",
+    "options": [
+      "Kalibangan",
+      "Banawali",
+      "Lothal",
+      "Ropar"
+    ],
+    "answer": 3,
+    "explanation": "लोथल गुजरात में स्थित है और यह अपने डॉकयार्ड (गोदी) के लिए जाना जाता है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "a7264e98b6f6",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "3. Consider the following pairs:\n1. Harappa - Punjab (Pakistan)\n2. Mohenjo-daro - Sindh (Pakistan)\n3. Dholavira - Rajasthan\n4. Rakhigarhi - Haryana\nHow many pairs given above are correctly matched?",
+    "options": [
+      "Only Three",
+      "Only Two",
+      "Only One",
+      "All Four"
+    ],
+    "answer": 1,
+    "explanation": "धोलावीरा राजस्थान में नहीं बल्कि गुजरात में स्थित है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "5363c3cef740",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "4. The Indus Valley people traded with-\n(a) Chinese चीनी\n(b) Mesopotamians मेसोपोटामिया\n(c) Parthians पार्थियन\n(d) Romans रोमन",
+    "options": [
+      "Chinese चीनी",
+      "Mesopotamians मेसोपोटामिया",
+      "Parthians पार्थियन",
+      "Romans रोमन"
+    ],
+    "answer": 2,
+    "explanation": "सिंधु घाटी के लोग मेसोपोटामिया के साथ व्यापार करते थे।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "1d3743499afc",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "5. Where was the Indus Valley Civilization primarily located?\n\na) Present-day Iran\nb) Present-day Pakistan and northwest India\nc) Present-day Iraq\nd) Present-day Afghanistan",
+    "options": [
+      "वर्तमान ईरान",
+      "वर्तमान पाकिस्तान और उत्तर-पश्चिम भारत",
+      "वर्तमान इराक",
+      "वर्तमान अफगानिस्तान"
+    ],
+    "answer": 2,
+    "explanation": "सिंधु घाटी सभ्यता मुख्य रूप से वर्तमान पाकिस्तान और उत्तर-पश्चिम भारत में स्थित थी।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "83d1b7b7346d",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "6. The local name Mohenjodaro is-\nमोहनजोदड़ो का स्थानीय नाम है-\n(a) Mound of the Living जीवियों का टीला\n(b) Mound of the Great महान का टीला\n(c) Mound of the Dead मृतकों का टीला\n(d) Mound of the Survivor उसजीवी का टीला",
+    "options": [
+      "Mound of the Living जीवियों का टीला",
+      "Mound of the Great महान का टीला",
+      "Mound of the Dead मृतकों का टीला",
+      "Mound of the Survivor उसजीवी का टीला"
+    ],
+    "answer": 3,
+    "explanation": "मोहनजोदड़ो का स्थानीय नाम 'मृतकों का टीला' (Mound of the Dead) है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "13bc5b6ebc5b",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "7. At which of the following Indus Valley Civilisation sites, the evidence of use of rice was discovered by archaeologists?",
+    "options": [
+      "Lothal लोथल",
+      "Banawali बनावाली",
+      "Kalibangan कालीबंगा",
+      "Ropar रोपण"
+    ],
+    "answer": 1,
+    "explanation": "लोथल में चावल और चावल के छिलके के प्रमाण मिले हैं।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "d0515508b51b",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "8. The famous figure of a dancing girl found in the excavation of Mohenjodaro was made up of:\n(a) terracotta टेराकोटा\n(b) bronze कांस्य\n(c) steatite स्टीटाइट\n(d) red limestone लाल चूना पत्थर",
+    "options": [
+      "terracotta टेराकोटा",
+      "bronze कांस्य",
+      "steatite स्टीटाइट",
+      "red limestone लाल चूना पत्थर"
+    ],
+    "answer": 2,
+    "explanation": "मोहनजोदड़ो से मिली नृत्यंगना की प्रसिद्ध मूर्ति कांस्य (bronze) से बनी थी।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "daa37c190098",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "9. The ancient Harappan site of Daimabad is located in which Indian state?",
+    "options": [
+      "Rajasthan / राजस्थान",
+      "Uttar Pradesh / उत्तर प्रदेश",
+      "Madhya Pradesh / मध्य प्रदेश",
+      "Maharashtra / महाराष्ट्र"
+    ],
+    "answer": 4,
+    "explanation": "प्राचीन हड़प्पा स्थल दैमाबाद महाराष्ट्र में स्थित है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "2519e133c133",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "10. Out of the following remains excavated in Indus Valley, which one indicates the commercial and economic development?",
+    "options": [
+      "Pottery मिट्टी के बर्तन",
+      "Seals मुहरें",
+      "Boats नावें",
+      "Houses मकान"
+    ],
+    "answer": 2,
+    "explanation": "खुदाई से प्राप्त मुहरें (Seals) सिंधु घाटी के वाणिज्यिक और आर्थिक विकास का संकेत देती हैं।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "e9e0d88c03ed",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "11. At which of the following Indus Valley sites was a terracotta replica relating to exploration of a plough discovered?",
+    "options": [
+      "Dholavira / धोलावीरा",
+      "Kalibangan / कालीबंगा",
+      "Rakhigarhi / राखीगढ़ी",
+      "Banawali / बनावली"
+    ],
+    "answer": 4,
+    "explanation": "हरियाणा के फतेहाबाद में स्थित बनावली में हल की टेराकोटा प्रतिकृति मिली है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "f0ae426abcb9",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "12. Which one of the following Indus Civilization site gives evidence of a dockyard?",
+    "options": [
+      "Harappa हड़प्पा",
+      "Lothal लोथल",
+      "Mohenjodaro मोहनजोदड़ो",
+      "Rakhigarhi राखीगढ़ी"
+    ],
+    "answer": 2,
+    "explanation": "लोथल सिंधु सभ्यता का वह स्थल है जो गोदी (dockyard) का साक्ष्य देता है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "2b8efad5bc96",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "13. The archaeological finds from Alamgirpur in Ghaziabad district reflected the-\n(a) Harappa Culture\n(b) Vedic Culture\n(c) Mauryan Culture\n(d) Gupta Period Culture",
+    "options": [
+      "Harappa Culture",
+      "Vedic Culture",
+      "Mauryan Culture",
+      "Gupta Period Culture"
+    ],
+    "answer": 1,
+    "explanation": "गाजियाबाद के आलमगीरपुर से प्राप्त पुरातात्विक खोजों से हड़प्पा संस्कृति (Harappa Culture) का पता चलता है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "2c3ff4352870",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "14. What is the Great Bath at Mohenjodaro known for?",
+    "options": [
+      "A place for agricultural activities. / खेती-बाड़ी के कामों के लिए जगह।",
+      "A large rectangular tank. / एक बड़ा आयताकार टंका।",
+      "A residential building for high-ranking officials. / बड़े अधिकारियों के लिए एक रहने की बिल्डिंग।",
+      "A storage facility for grains. / अनाज के लिए स्टोरेज की सुविधा।"
+    ],
+    "answer": 2,
+    "explanation": "मोहनजोदड़ो का विशाल स्नानगार एक बड़ा आयताकार टैंक (large rectangular tank) है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "9290eea069d2",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "15. Rock cut architecture in Harappan culture context has been found at-\n(a) Kalibangan कालीबंगा\n(b) Dholavira धोलावीरा\n(c) Kotdiji कोटदीजी\n(d) Amri अमरी",
+    "options": [
+      "Kalibangan कालीबंगा",
+      "Dholavira धोलावीरा",
+      "Kotdiji कोटदीजी",
+      "Amri अमरी"
+    ],
+    "answer": 2,
+    "explanation": "रॉक-कट वास्तुकला हड़प्पा संस्कृति के संदर्भ में धोलावीरा में पाई गई है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "bd0b6aa07cfb",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "16. In the Harappan site of Chanhudaro, the main specialized activity was:\n\nA) Textile production / वस्त्र उत्पादन\nB) Agriculture / कृषि\nC) Bead manufacturing / मनका निर्माण\nD) Making stone tools / पत्थर के औजार बनाना",
+    "options": [
+      "Textile production / वस्त्र उत्पादन",
+      "Agriculture / कृषि",
+      "Bead manufacturing / मनका निर्माण",
+      "Making stone tools / पत्थर के औजार बनाना"
+    ],
+    "answer": 3,
+    "explanation": "चन्हूड़ड़ों में मुख्य विशिष्ट गतिविधि मनका निर्माण (Bead manufacturing) थी।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "8061092e895f",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "17. Sites in Sindh and west Punjab are in present-day____.\nसिंह और पश्चिम पंजाब में स्थल वर्तमान समय में हैं:",
+    "options": [
+      "भारत",
+      "चीन",
+      "पाकिस्तान",
+      "नेपाल"
+    ],
+    "answer": 3,
+    "explanation": "सिंध और पश्चिम पंजाब के स्थल वर्तमान समय में पाकिस्तान में हैं।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "2dd09ba0fd1d",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "18. The drainage system of Mohenjodaro was remarkable because houses were linked to:",
+    "options": [
+      "Underground reservoirs / भूमिगत जलाशय",
+      "Structural support columns / संरचनात्मक समर्थन स्तंभ",
+      "Covered street drains / ढके हुए सड़क नालियां",
+      "Rooftop water tanks / छत पर पानी की टंकियां"
+    ],
+    "answer": 3,
+    "explanation": "मोहनजोदड़ो की जल निकासी प्रणाली में घरों को ढकी हुई सड़क नालियों (Covered street drains) से जोड़ा गया था।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "2fd4c4c5fcc5",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "19. What were the cities of the Indus Valley generally enclosed with?",
+    "options": [
+      "Wooden fences / लकड़ी की बाड़",
+      "Fortified walls with gateways / गेटवे के साथ किलेनुमा दीवारें",
+      "Stone barricades / पत्थर के अवरोध",
+      "Moats and drawbridges / खाई और चल पुल"
+    ],
+    "answer": 2,
+    "explanation": "सिंधु घाटी के शहर आमतौर पर गेटवे के साथ किलेनुमा दीवारों (Fortified walls with gateways) से घिरे होते थे।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "16e8f6b1b591",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "20. In the Grid system the intersection of road at which angle\nग्रिड प्रणाली में सड़क का चौराहा किस कोण पर बनता है",
+    "options": [
+      "Straight",
+      "Obtuse",
+      "Acute",
+      "Right"
+    ],
+    "answer": 4,
+    "explanation": "ग्रिड प्रणाली में सड़क का चौराहा 90 डिग्री यानी समकोण (Right angle) पर बनता है।",
+    "topic": "Indus Valley Civilization"
+  },
+  {
+    "id": "dcee448e5d4c",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q1. Which of the following statements about dams is/are correct?\n1. A dam always refers to a concrete or structural wall built to block water.\n2. Spillways in dams help in regulating water flow, either intermittently or continuously.\n3. Dams can be classified based on structure, purpose, and height.",
+    "options": [
+      "Both 1 and 2",
+      "Both 2 and 3",
+      "Both 1 and 3",
+      "1, 2 and 3 all are correct"
+    ],
+    "answer": 2,
+    "explanation": "बांध हमेशा केवल कंक्रीट के नहीं बने होते, इसलिए पहली स्टेटमेंट गलत है; 2 और 3 सही हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "1737112fc2f0",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q2. Which Indian river was added to the National River Conservation Plan in 2024?",
+    "options": [
+      "Yamuna यमुना",
+      "Musi मूसी",
+      "Krishna कृष्णा",
+      "Gomti गोमती"
+    ],
+    "answer": 2,
+    "explanation": "2024 में मूसी नदी को राष्ट्रीय नदी संरक्षण योजना में जोड़ा गया।",
+    "topic": "Geography"
+  },
+  {
+    "id": "605499d94e3d",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q3. The Vindhyan system of rocks is known for the production of which of the following?",
+    "options": [
+      "Manganese मैंगनीज",
+      "Iron ore and coal लौह अयस्क और कोयला",
+      "Limestones चूना पत्थर",
+      "Bauxite बॉक्साइट"
+    ],
+    "answer": 3,
+    "explanation": "विंध्यन चट्टान प्रणाली चूना पत्थर (Limestones) के उत्पादन के लिए जानी जाती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8afbef8bb941",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q4. Which of the following minerals is found in large quantities in India and holds high economic importance?",
+    "options": [
+      "Copper तांबा",
+      "Petroleum पेट्रोलियम",
+      "Iron ore लौह अयस्क",
+      "Tin टिन"
+    ],
+    "answer": 3,
+    "explanation": "भारत में लौह अयस्क (Iron ore) बड़ी मात्रा में पाया जाता है और इसका उच्च आर्थिक महत्व है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3acbd45b64dd",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q5. Which of the following pairs is correctly matched with reference to limestone cave formations?",
+    "options": [
+      "Stalactite - Rises from cave floor",
+      "Stalagmite - Hangs from cave roof",
+      "Pillar - Formed by union of stalactite and stalagmite",
+      "Stalagmite - Formed by water falling from floor"
+    ],
+    "answer": 3,
+    "explanation": "स्टैलेक्टाइट और स्टैलेग्माइट के मिलने से पिलर (स्तंभ) बनता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "1dc591af3cb9",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q6. Consider the following statements with reference to mineral oil production in India.\n1. Ankleshwar, Kalol, Mehsana and Kosamba are the important Mineral oil producing regions of Maharashtra.\n2. Mineral oil deposits have been found in the Krishna-Godavari-Kaveri basin in South India.",
+    "options": [
+      "1 only केवल 1",
+      "2 only केवल 2",
+      "Both 1 and 2 1 और 2 दोनों",
+      "Neither 1 nor 2 न तो 1, न ही 2"
+    ],
+    "answer": 2,
+    "explanation": "अंकलेश्वर, कलोल आदि गुजरात में हैं, महाराष्ट्र में नहीं; दक्षिण भारत में बेसिन में खनिज तेल पाया गया है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9c503ebacba3",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q7. Which Indian city experiences the LEAST difference in average temperature between its hottest and coldest months?",
+    "options": [
+      "Mumbai मुंबई",
+      "Srinagar श्रीनगर",
+      "Bhopal भोपाल",
+      "Delhi दिल्ली"
+    ],
+    "answer": 1,
+    "explanation": "मुंबई एक तटीय शहर है, इसलिए इसके सबसे गर्म और सबसे ठंडे महीनों के तापमान में सबसे कम अंतर होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4296cd6afc42",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q9. Which riverine Doab pairing is incorrectly matched?",
+    "options": [
+      "Bari Doab - Beas and Ravi",
+      "Bisht Doab - Beas and Chenab",
+      "Rachna Doab - Ravi and Chenab",
+      "Jech Doab - Chenab and Jhelum"
+    ],
+    "answer": 2,
+    "explanation": "बिष्ट दोआब ब्यास और सतलुज के बीच बनता है, चेनाब के साथ नहीं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "408b35c6c986",
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "q": "Q10. Which of the following best explains how mineral deposits influence population distribution?",
+    "options": [
+      "They improve soil fertility",
+      "They reduce need for employment",
+      "They attract industries and create jobs",
+      "They lead to deforestation only"
+    ],
+    "answer": 3,
+    "explanation": "जहां खनिज भंडार अधिक होते हैं, वहां उद्योग और रोजगार के अवसर आकर्षित होते हैं, जिससे जनसंख्या बढ़ती है।",
+    "topic": "Geography"
   }
 ]

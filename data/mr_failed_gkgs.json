@@ -44,59 +44,63 @@
     "why": "sawal me English shabd"
   },
   "6e2856e171f5": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "50a46e0d92a2": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "67d95e5f24e4": {
-    "tries": 3,
-    "why": "sawal me English shabd"
+    "tries": 4,
+    "why": "sawal Devanagari me nahi"
   },
   "6d6f52aa2b3a": {
-    "tries": 3,
-    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda."
-  },
-  "a2ecd22ba883": {
-    "tries": 3,
-    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda."
-  },
-  "d551f4d4a0b2": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
-  "ebe006d25aae": {
-    "tries": 1,
-    "why": "arth: Source asks for word not added, but Marathi asks for added."
+  "a2ecd22ba883": {
+    "tries": 4,
+    "why": "options me English shabd"
   },
-  "8e5e8923a86e": {
-    "tries": 1,
-    "why": "arth: Question phrasing is grammatically incorrect and mixes concepts."
+  "d551f4d4a0b2": {
+    "tries": 4,
+    "why": "options me English shabd"
   },
-  "c9d8226cda4a": {
+  "4763f597540d": {
+    "tries": 2,
+    "why": "options Hindi me hain"
+  },
+  "20030a253399": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "2286c04795c2": {
+    "tries": 1,
+    "why": "arth: Smallpox was incorrectly translated as afrōja instead of cēcak."
+  },
+  "a7264e98b6f6": {
+    "tries": 1,
+    "why": "ajeeb akshar"
+  },
+  "dcee448e5d4c": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "408b35c6c986": {
     "tries": 1,
     "why": "akshar/script galat"
   },
-  "4763f597540d": {
+  "3acbd45b64dd": {
     "tries": 1,
-    "why": "arth: First option translation is unnatural and misses the correct explanation relation."
+    "why": "arth: Stalactite and stalagmite meanings are swapped in options 1 and 2."
   },
-  "0088cbfdb39d": {
+  "1dc591af3cb9": {
     "tries": 1,
-    "why": "arth: Reason states Chotanagpur is drained by Chambal and Betwa which is false"
+    "why": "arth: Maharashtra used instead of Gujarat for Ankleshwar and others."
   },
-  "343ec5975545": {
+  "4296cd6afc42": {
     "tries": 1,
-    "why": "sawal me English shabd"
-  },
-  "71bbe1d41587": {
-    "tries": 1,
-    "why": "translation nahi mili"
-  },
-  "8752d68a54c7": {
-    "tries": 1,
-    "why": "options me English shabd"
+    "why": "arth: Bisht Doab source is Beas and Satluj, translated incorrectly as Chenab."
   }
 }

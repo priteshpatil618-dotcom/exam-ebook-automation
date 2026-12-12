@@ -706,5 +706,225 @@
     "answer": 2,
     "explanation": "X द्वारा 5 दिन और एक दिन दोनों के साथ काम करने के बाद बचा हुआ काम 6 दिन में X अकेला पूरा करेगा।",
     "topic": "Time & Work"
+  },
+  {
+    "id": "1048430cb1b4",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "दिए गए संख्या युग्म में दूसरी संख्या, पहली संख्या पर कुछ गणितीय संक्रिया/संक्रियाएँ करके प्राप्त की जाती है। एक को छोड़कर सभी संख्या युग्मों में समान संक्रियाओं का अनुसरण किया जाता है। विषम संख्या युग्म ज्ञात कीजिए?",
+    "options": [
+      "100 : 81",
+      "36 : 16",
+      "49 : 25",
+      "81 : 49"
+    ],
+    "answer": 1,
+    "explanation": "पहले तीन विकल्पों में दोनों संख्याएं क्रमिक वर्ग हैं, जबकि 100 और 81 में दो का अंतर नहीं है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "8c259d7aac81",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "इस विकल्प का चयन कीजिए जो चौथी संख्या से उसी प्रकार संबंधित है जिस प्रकार पहली संख्या, दूसरी संख्या से संबंधित है और पाँचवीं संख्या, छठी संख्या से संबंधित है। 12 : 216 :: ? : 729 :: 24 : 1728",
+    "options": [
+      "12 / 12",
+      "16 / 16",
+      "18 / 18",
+      "9 / 9"
+    ],
+    "answer": 3,
+    "explanation": "संख्या के आधे का घन लिखा गया है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "bf3b5235c373",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "Doctor : Stethoscope :: Blacksmith : ?",
+    "options": [
+      "Axe / कुल्हाड़ी",
+      "Iron / लोहा",
+      "Pen / कलम",
+      "Anvil / निहाई (एनविल)"
+    ],
+    "answer": 4,
+    "explanation": "जिस प्रकार डॉक्टर स्टेथस्कोप का उपयोग करता है, उसी प्रकार लोहार निहाई का उपयोग करता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "019cb4b7c7bf",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "यदि '+' का अर्थ 'घटाव', '-' का अर्थ 'गुणा', '÷' का अर्थ 'जोड़' और '×' का अर्थ 'भाग' है, तो निम्नलिखित व्यंजक का मान कितना है? 3 - 21 + 153 × 17 ÷ 26",
+    "options": [
+      "84",
+      "80",
+      "76",
+      "58"
+    ],
+    "answer": 2,
+    "explanation": "चिन्हों को बदलकर हल करने पर सही उत्तर 80 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "96ab4941cd4f",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "If x = √(2 + √3) / √(2 - √3), then determine the value of x^2 + x - 9?",
+    "options": [
+      "3√3",
+      "5√3",
+      "7√3",
+      "9√3"
+    ],
+    "answer": 2,
+    "explanation": "x का मान निकालने के बाद समीकरण में रखने पर 5√3 प्राप्त होता है।",
+    "topic": "Algebra",
+    "fixed": true
+  },
+  {
+    "id": "a4cd5454691a",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A 100-litre solution contains acid and water in the ratio 3:2. Some quantity of this solution is removed and replaced with pure acid. If the final ratio of acid to water becomes 7:3, how many litres of solution were replaced?",
+    "options": [
+      "35 litres / 35 लीटर",
+      "25 litres / 25 लीटर",
+      "50 litres / 50 लीटर",
+      "20 litres / 20 लीटर"
+    ],
+    "answer": 2,
+    "explanation": "पानी की मात्रा को स्थिर करके गणना करने पर 25 लीटर उत्तर आता है।",
+    "topic": "Alligation and Mixture",
+    "fixed": true
+  },
+  {
+    "id": "0f0f72102df3",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "Let x = √3 + √5 and y = √8 + √2. Which is greater?",
+    "options": [
+      "x = y",
+      "x > y",
+      "y > x",
+      "Cannot be determined / तय नहीं किया जा सकता"
+    ],
+    "answer": 3,
+    "explanation": "वर्ग करने पर y का मान अधिक आता है, इसलिए y > x है।",
+    "topic": "Number System",
+    "fixed": true
+  },
+  {
+    "id": "e57a79fd6391",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The price of petrol shot up by 5%. Before the hike, the price was Rs. 82 per litre. A man travels 3045 km every month and his car gives a mileage of 15 km per litre. What is the increase in the monthly expenditure (to the nearest Rs.) on the man's travel due to the hike in the petrol prices?",
+    "options": [
+      "₹820",
+      "₹832",
+      "₹845",
+      "₹850"
+    ],
+    "answer": 2,
+    "explanation": "कुल पेट्रोल की खपत निकालकर 5% वृद्धि का मूल्य ज्ञात करने पर ₹832 आता है।",
+    "topic": "Percentage",
+    "fixed": true
+  },
+  {
+    "id": "ff57a8f23170",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A and B contribute to a business investment in the ratio 3:5. They earn a profit of ₹64,000. A is a working partner and receives 10% of the profit extra. What is A's total share?",
+    "options": [
+      "₹ 26,500",
+      "₹ 28,000",
+      "₹ 38,500",
+      "₹ 36,000"
+    ],
+    "answer": 2,
+    "explanation": "A का हिस्सा निवेश अनुपात और अतिरिक्त 10% लाभ जोड़ने पर ₹28,000 बनता है।",
+    "topic": "Partnership",
+    "fixed": true
+  },
+  {
+    "id": "f7967d71bcf1",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A and B invest ₹40,000 and ₹60,000 respectively in a business. What is A's share in a profit of ₹50,000?",
+    "options": [
+      "₹15,000",
+      "₹20,000",
+      "₹25,000",
+      "₹30,000"
+    ],
+    "answer": 2,
+    "explanation": "निवेश के अनुपात 2:3 में लाभ को बांटने पर A का हिस्सा ₹20,000 आता है।",
+    "topic": "Partnership",
+    "fixed": true
+  },
+  {
+    "id": "451cb63d8187",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A car starts from point P on a circular track and an SUV starts from point Q, which is 600 meters ahead of P in the direction of motion. The car's speed is 15 m/s, and the SUV's speed is 10 m/s. The circumference of the track is 1.5 km. How much distance will the car have traveled when it first overtakes the SUV?",
+    "options": [
+      "900 m / 900 मी",
+      "1200 m / 1200 मी",
+      "1500 m / 1500 मी",
+      "1800 m / 1800 मी"
+    ],
+    "answer": 4,
+    "explanation": "सापेक्ष गति और समय की गणना करके दूरी निकालने पर 1800 मीटर प्राप्त होता है।",
+    "topic": "Speed, Time and Distance",
+    "fixed": true
+  },
+  {
+    "id": "5de7d8c28a5d",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The ratio of the efficiencies of two workers, P and Q, is 5 : 2. If P can complete a project in 12 days, how many days will Q take to complete the same project alone?",
+    "options": [
+      "24 days / 24 दिन",
+      "30 days / 30 दिन",
+      "35 days / 35 दिन",
+      "40 days / 40 दिन"
+    ],
+    "answer": 2,
+    "explanation": "कुल काम (5 × 12) को Q की दक्षता 2 से भाग देने पर 30 दिन प्राप्त होता है।",
+    "topic": "Time and Work",
+    "fixed": true
+  },
+  {
+    "id": "5f645e0f9a5d",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "If secA = 13/5 and A is acute, find sinA",
+    "options": [
+      "5/13",
+      "12/13",
+      "13/12",
+      "13/5"
+    ],
+    "answer": 2,
+    "explanation": "त्रिकोणमितीय त्रिपलेट (5, 12, 13) का उपयोग करके sinA का मान 12/13 आता है।",
+    "topic": "Trigonometry",
+    "fixed": true
+  },
+  {
+    "id": "442fd0cbde49",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "Raju and Ramu have more land than Sonu by 15% and 25%, respectively. What is the ratio of land owned by Raju and Ramu?",
+    "options": [
+      "21 : 23",
+      "15 : 25",
+      "25 : 23",
+      "23 : 25"
+    ],
+    "answer": 4,
+    "explanation": "115 और 125 का अनुपात निकालने पर 23:25 प्राप्त होता है।",
+    "topic": "Ratio and Proportion",
+    "fixed": true
   }
 ]

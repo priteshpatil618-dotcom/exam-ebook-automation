@@ -8034,5 +8034,319 @@
     "model_answer": 2,
     "video_answer": 2,
     "note": ""
+  },
+  "6c9ab7e7659f": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "eddabdcde42e": {
+    "status": "time",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "a1e747a6f69b": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "8946bc35d4a8": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "778eea016b73": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "dd140ed338da": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "f1d6c2de0d87": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "fa4c0470c125": {
+    "status": "time",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": ""
+  },
+  "4958ff39e09a": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "bedd98d157bc": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "34070b87270d": {
+    "status": "time",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": ""
+  },
+  "4641e8d579b3": {
+    "status": "time",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "20030a253399": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "466ed64ec0ac": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "e949afdd2158": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "bf83a1b1fd98": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "d1831d672fa0": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "46d1808d3813": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "1b192fe228bb": {
+    "status": "time",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "cee34f375945": {
+    "status": "time",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "a230ba2c5ebe": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "2aa621aa17ac": {
+    "status": "time",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "4802d158caba": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "2286c04795c2": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "ac0e0804e410": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "70e0f0f9f70d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "81678d33a78a": {
+    "status": "time",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": ""
+  },
+  "d955ecdd4263": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Unverified government scheme data stats."
+  },
+  "7f6da29fb11f": {
+    "status": "time",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "301a0621a99d": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "21af3ad89641": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "a7264e98b6f6": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "1d3743499afc": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "83d1b7b7346d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "13bc5b6ebc5b": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "daa37c190098": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "e9e0d88c03ed": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "f0ae426abcb9": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "2c3ff4352870": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "9290eea069d2": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "bd0b6aa07cfb": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2dd09ba0fd1d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2fd4c4c5fcc5": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "dcee448e5d4c": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "1737112fc2f0": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Verify official NRCP inclusion for 2024."
+  },
+  "605499d94e3d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "8afbef8bb941": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "3acbd45b64dd": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "1dc591af3cb9": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "9c503ebacba3": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "4296cd6afc42": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "408b35c6c986": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
   }
 }

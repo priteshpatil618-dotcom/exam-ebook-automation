@@ -26,7 +26,7 @@
   {
     "id": "1ec02c71ec83",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In the following question, from the given alternative words, select the word which cannot be formed using the letters of the given word.\nSuperconductors",
     "options": [
       "Sports",
@@ -38,13 +38,121 @@
   {
     "id": "534ea956a108",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Select the option which is related to the third word in the same way as the second word is related to the first word.\nYearn : Crave :: Haste : ?",
     "options": [
       "Alacrity / तत्परता",
       "Hanker / तरसना",
       "Delay / विलम्ब",
       "Leisure / विश्राम"
+    ]
+  },
+  {
+    "id": "bf3b5235c373",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Doctor : Stethoscope :: Blacksmith : ?",
+    "options": [
+      "Axe / कुल्हाड़ी",
+      "Iron / लोहा",
+      "Pen / कलम",
+      "Anvil / निहाई (एनविल)"
+    ]
+  },
+  {
+    "id": "96ab4941cd4f",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "If x = √(2 + √3) / √(2 - √3), then determine the value of x^2 + x - 9?",
+    "options": [
+      "3√3",
+      "5√3",
+      "7√3",
+      "9√3"
+    ]
+  },
+  {
+    "id": "a4cd5454691a",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "A 100-litre solution contains acid and water in the ratio 3:2. Some quantity of this solution is removed and replaced with pure acid. If the final ratio of acid to water becomes 7:3, how many litres of solution were replaced?",
+    "options": [
+      "35 litres / 35 लीटर",
+      "25 litres / 25 लीटर",
+      "50 litres / 50 लीटर",
+      "20 litres / 20 लीटर"
+    ]
+  },
+  {
+    "id": "0f0f72102df3",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Let x = √3 + √5 and y = √8 + √2. Which is greater?",
+    "options": [
+      "x = y",
+      "x > y",
+      "y > x",
+      "Cannot be determined / तय नहीं किया जा सकता"
+    ]
+  },
+  {
+    "id": "e57a79fd6391",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "The price of petrol shot up by 5%. Before the hike, the price was Rs. 82 per litre. A man travels 3045 km every month and his car gives a mileage of 15 km per litre. What is the increase in the monthly expenditure (to the nearest Rs.) on the man's travel due to the hike in the petrol prices?",
+    "options": [
+      "₹820",
+      "₹832",
+      "₹845",
+      "₹850"
+    ]
+  },
+  {
+    "id": "ff57a8f23170",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "A and B contribute to a business investment in the ratio 3:5. They earn a profit of ₹64,000. A is a working partner and receives 10% of the profit extra. What is A's total share?",
+    "options": [
+      "₹ 26,500",
+      "₹ 28,000",
+      "₹ 38,500",
+      "₹ 36,000"
+    ]
+  },
+  {
+    "id": "f7967d71bcf1",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "A and B invest ₹40,000 and ₹60,000 respectively in a business. What is A's share in a profit of ₹50,000?",
+    "options": [
+      "₹15,000",
+      "₹20,000",
+      "₹25,000",
+      "₹30,000"
+    ]
+  },
+  {
+    "id": "5f645e0f9a5d",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "If secA = 13/5 and A is acute, find sinA",
+    "options": [
+      "5/13",
+      "12/13",
+      "13/12",
+      "13/5"
+    ]
+  },
+  {
+    "id": "442fd0cbde49",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "Raju and Ramu have more land than Sonu by 15% and 25%, respectively. What is the ratio of land owned by Raju and Ramu?",
+    "options": [
+      "21 : 23",
+      "15 : 25",
+      "25 : 23",
+      "23 : 25"
     ]
   }
 ]

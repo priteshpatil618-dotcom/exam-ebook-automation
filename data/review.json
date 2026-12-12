@@ -737,5 +737,148 @@
       "explanation": "दादरा और नगर हवेली को 10वें संविधान संशोधन अधिनियम 1961 के तहत केंद्र शासित प्रदेश बनाया गया था।",
       "topic": "Polity"
     }
+  },
+  {
+    "video": "5A2yeAjtrXc",
+    "book": "gkgs",
+    "item": {
+      "question": "1. Consider the following statements with reference to the Indus Valley Civilization and choose incorrect one:\n\na. Harappa was the first site to be discovered.\nb. The civilization was named after Harappa.\nc. Rakhal Das Banerji discovered Harappa.",
+      "options": [
+        "Harappa सबसे पहले खोजी गई जगह थी।",
+        "इस सभ्यता का नाम हड़प्पा के नाम पर रखा गया।",
+        "राखाल दास बनर्जी ने हड़प्पा की खोज की थी।"
+      ],
+      "answer": 3,
+      "explanation": "हड़प्पा की खोज 1921 में दयाराम साहनी ने की थी, न कि राखाल दास बनर्जी ने।",
+      "topic": "Indus Valley Civilization"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "If x = √7, determine the value of x + 1/x.",
+      "options": [
+        "8√7 / 7",
+        "7√7 / 8",
+        "7√7 / 9",
+        "9√7 / 7"
+      ],
+      "answer": 0,
+      "explanation": "√7 + 1/√7 को हल करने पर 8√7 / 7 प्राप्त होता है।",
+      "topic": "Algebra"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "The line y = -x + 4 passes through which of the following points?",
+      "options": [
+        "(2, 2)",
+        "(5, 4)",
+        "(1, 2)",
+        "(3, 6)"
+      ],
+      "answer": 0,
+      "explanation": "(2, 2) बिंदु समीकरण को संतुष्ट करता है।",
+      "topic": "Coordinate Geometry"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "The angles of a cyclic quadrilateral are in the ratio 1:2:3:4. What is the measure of the smallest angle?",
+      "options": [
+        "36°",
+        "72°",
+        "108°",
+        "144°"
+      ],
+      "answer": 0,
+      "explanation": "चक्र्य चतुर्भुज के कोणों का योग 360° होता है, सबसे छोटे कोण का मान 36° है।",
+      "topic": "Geometry"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "Find the compound interest on ₹ 10,000 at 12% per annum for 1 years 4 months, compounded annually.",
+      "options": [
+        "₹ 1648",
+        "₹ 2,000",
+        "₹ 3,689",
+        "₹ 3,000"
+      ],
+      "answer": 0,
+      "explanation": "चक्रवृद्धि ब्याज निकालने पर 1648 रुपये प्राप्त होता है।",
+      "topic": "Compound Interest"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "Evaluate the continued fraction: x = 2 + (1 / (3 + (1 / (4 + (1 / 2)))))",
+      "options": [
+        "67/29",
+        "41/17",
+        "45/19",
+        "47/20"
+      ],
+      "answer": 0,
+      "explanation": "नीचे से हल करते हुए मान निकालने पर 67/29 प्राप्त होता है।",
+      "topic": "Simplification"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "A, B, and C are capable of completing a job in 30, 45, and 90 days, respectively. A works every day, while B and C join A every fifth day. How long will it take to finish the task?",
+      "options": [
+        "25 days / 25 दिन",
+        "18 days / 18 दिन",
+        "16 days / 16 दिन",
+        "12 days / 12 दिन"
+      ],
+      "answer": 0,
+      "explanation": "5 दिन के चक्र में कुल कार्य की गणना करने पर 25 दिन प्राप्त होते हैं।",
+      "topic": "Time and Work"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "If tan(90° - A) = √3, what is sin A?",
+      "options": [
+        "1/2",
+        "√3/2",
+        "√2/2",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "cotA = √3 से A = 30° आता है, और sin 30° का मान 1/2 होता है।",
+      "topic": "Trigonometry"
+    }
+  },
+  {
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "item": {
+      "question": "What 5π/4 radians in degrees?",
+      "options": [
+        "225°",
+        "180°",
+        "240°",
+        "360°"
+      ],
+      "answer": 0,
+      "explanation": "रेडियन को डिग्री में बदलने के लिए 180/π से गुणा करने पर 225° आता है।",
+      "topic": "Trigonometry"
+    }
   }
 ]

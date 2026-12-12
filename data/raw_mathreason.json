@@ -1123,5 +1123,455 @@
     "answer": 2,
     "explanation": "X द्वारा 5 दिन और एक दिन दोनों के साथ काम करने के बाद बचा हुआ काम 6 दिन में X अकेला पूरा करेगा।",
     "topic": "Time & Work"
+  },
+  {
+    "id": "d9b3a2dbea05",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'HANG' को 'LSFM' के रूप में कृतबद्ध किया जाता है। उस कूट भाषा में 'GRAW' के लिए कूट क्या है?",
+    "options": [
+      "BGXK",
+      "CGXL",
+      "BFVL",
+      "BFWL"
+    ],
+    "answer": 4,
+    "explanation": "सभी अक्षरों में +5 जोड़ा गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "bfffdd5cbc00",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "दिए गए शब्दों को शब्दकोश क्रम के अनुसार व्यवस्थित करने पर 'पांचवें' स्थान पर कौन-सा शब्द आएगा?",
+    "options": [
+      "Wrangler",
+      "Wrack",
+      "Wrath",
+      "Wrasse"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के अनुसार व्यवस्थित करने पर 'Wrath' पांचवें स्थान पर आएगा।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "1048430cb1b4",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "दिए गए संख्या युग्म में दूसरी संख्या, पहली संख्या पर कुछ गणितीय संक्रिया/संक्रियाएँ करके प्राप्त की जाती है। एक को छोड़कर सभी संख्या युग्मों में समान संक्रियाओं का अनुसरण किया जाता है। विषम संख्या युग्म ज्ञात कीजिए?",
+    "options": [
+      "100 : 81",
+      "36 : 16",
+      "49 : 25",
+      "81 : 49"
+    ],
+    "answer": 1,
+    "explanation": "पहले तीन विकल्पों में दोनों संख्याएं क्रमिक वर्ग हैं, जबकि 100 और 81 में दो का अंतर नहीं है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "8c259d7aac81",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "इस विकल्प का चयन कीजिए जो चौथी संख्या से उसी प्रकार संबंधित है जिस प्रकार पहली संख्या, दूसरी संख्या से संबंधित है और पाँचवीं संख्या, छठी संख्या से संबंधित है। 12 : 216 :: ? : 729 :: 24 : 1728",
+    "options": [
+      "12 / 12",
+      "16 / 16",
+      "18 / 18",
+      "9 / 9"
+    ],
+    "answer": 3,
+    "explanation": "संख्या के आधे का घन लिखा गया है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "bf3b5235c373",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "Doctor : Stethoscope :: Blacksmith : ?",
+    "options": [
+      "Axe / कुल्हाड़ी",
+      "Iron / लोहा",
+      "Pen / कलम",
+      "Anvil / निहाई (एनविल)"
+    ],
+    "answer": 4,
+    "explanation": "जिस प्रकार डॉक्टर स्टेथस्कोप का उपयोग करता है, उसी प्रकार लोहार निहाई का उपयोग करता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "019cb4b7c7bf",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "यदि '+' का अर्थ 'घटाव', '-' का अर्थ 'गुणा', '÷' का अर्थ 'जोड़' और '×' का अर्थ 'भाग' है, तो निम्नलिखित व्यंजक का मान कितना है? 3 - 21 + 153 × 17 ÷ 26",
+    "options": [
+      "84",
+      "80",
+      "76",
+      "58"
+    ],
+    "answer": 2,
+    "explanation": "चिन्हों को बदलकर हल करने पर सही उत्तर 80 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "c6e6ef0f2e6d",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम अक्षर/अक्षरों को चुनिए।",
+    "options": [
+      "OSX",
+      "IMQ",
+      "FJN",
+      "NRV"
+    ],
+    "answer": 1,
+    "explanation": "बाकी सभी विकल्पों में 4-4 का अंतर है, जबकि पहले विकल्प में 5 का अंतर है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "195cb1e76f1c",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "उस विकल्प का चयन कीजिए जिसमें संख्याएँ समूह में वही संबंध साझा करती हैं जो दिए गए समूह में संख्याओं द्वारा साझा किया गया है। (NOTE: संख्याओं को उनके दंड अंकों में विभाजित किए बिना, पूर्ण संख्याओं पर संक्रियाएँ की जानी चाहिए। उदाहरण 13 - 13 जैसे आप संक्रियाएँ करना, जैसे 13 को जोड़ना/घटाना/गुणा करना आदि किया जा सकता है। 13 1 और 3 में जोड़ना और फिर 1 और 3 पर गणितीय संक्रियाएँ करने की अनुमति नहीं है) (12, 28, 8) (72, 48, 12)",
+    "options": [
+      "(63, 36, 17)",
+      "(119, 29, 55)",
+      "(97, 55, 24)",
+      "(108, 58, 25)"
+    ],
+    "answer": 4,
+    "explanation": "दूसरी संख्या में से पहली संख्या घटाकर आधा करने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "8b47325991ce",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "यदि '+' का अर्थ 'घटाव', '-' का अर्थ 'गुणा', '÷' का अर्थ 'जोड़' और '×' का अर्थ 'भाग' है, तो निम्नलिखित व्यंजक का मान कितना है? 23 - 31 + 135 × 15 ÷ 16",
+    "options": [
+      "698",
+      "794",
+      "680",
+      "720"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को बदलकर बोडमास नियम से हल करने पर 720 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "b243750b89ac",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'HOTEL' को 'DQPGH' के रूप में और 'BANKS' को 'XCJMO' के रूप में कूटबद्ध किया जाता है। इस भाषा में 'LOGIC' को कैसे कूटबद्ध किया जाएगा?",
+    "options": [
+      "POKKG",
+      "HMCGY",
+      "HQCKY",
+      "PMKGG"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों में -4, +2 का क्रमबद्ध पैटर्न लगाया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "3da071d4bc79",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "अंग्रेजी शब्दकोश के अनुसार, दिए गए शब्दों के सही क्रम को दर्शाने वाले विकल्प का चयन कीजिए। 1. Objectifying 2. Obfuscations 3. Objubargatory 4. Obdurateness 5. Obdurgations 6. Objectivisms",
+    "options": [
+      "5, 2, 6, 1, 4, 3",
+      "4, 2, 1, 5, 1, 3",
+      "4, 2, 1, 6, 5, 3",
+      "4, 2, 1, 6, 3"
+    ],
+    "answer": 3,
+    "explanation": "अंग्रेजी वर्णमाला के क्रमानुसार शब्दों को व्यवस्थित करने पर विकल्प 3 सही है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "32eace4185d5",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "इनमें से कौन-सा विकल्प 'द लाइट हाउस' के लिए सही कूट होगा?",
+    "options": [
+      "chi / chi",
+      "mo / mo",
+      "riz / riz",
+      "big / big"
+    ],
+    "answer": 1,
+    "explanation": "कॉमन शब्दों को हटाकर 'light' के लिए सही कूट 'chi' प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "6d3428f62376",
+    "video": "FMhXYn6u6ps",
+    "book": "mathreason",
+    "q": "निम्नलिखित में से कौन-सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 6, 10, 19, 35, ?, 96",
+    "options": [
+      "70",
+      "68",
+      "60",
+      "74"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं के बीच का अंतर क्रमशः 4, 9, 16 (वर्ग) है, अतः अगला अंतर 25 होगा जिससे 60 आएगा।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "96ab4941cd4f",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "If x = √(2 + √3) / √(2 - √3), then determine the value of x^2 + x - 9?",
+    "options": [
+      "3√3",
+      "5√3",
+      "7√3",
+      "9√3"
+    ],
+    "answer": 1,
+    "explanation": "x का मान निकालने के बाद समीकरण में रखने पर 5√3 प्राप्त होता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "adb98de2caf8",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "In a team of 75 employees, the average monthly sales per employee is ₹ 1.8 lakh. If 30 junior employees average ₹ 1.2 lakh each, what is the average monthly sales figure (in ₹ lakh) for the senior employees?",
+    "options": [
+      "₹ 4.2 lakh / ₹ 4.2 लाख",
+      "₹ 2.2 lakh / ₹ 2.2 लाख",
+      "₹ 2.8 lakh / ₹ 2.8 लाख",
+      "₹ 2.7 lakh / ₹ 2.7 लाख"
+    ],
+    "answer": 1,
+    "explanation": "कुल योग में से जूनियर कर्मचारियों का योग घटाकर वरिष्ठ कर्मचारियों की संख्या से भाग देने पर 2.2 लाख आता है।",
+    "topic": "Average"
+  },
+  {
+    "id": "1684180f1ddc",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "Two triangles are similar with sides in the ratio 3:5. What is the ratio of their areas?",
+    "options": [
+      "3:5",
+      "5:3",
+      "9:25",
+      "25:9"
+    ],
+    "answer": 2,
+    "explanation": "समरूप त्रिभुजों के क्षेत्रफलों का अनुपात भुजाओं के वर्ग के अनुपात के बराबर होता है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "aa44a222a6e2",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A circular park having a radius of 14 m. If a 1.4 m wide path is built around it, what is the approximate area of the path?",
+    "options": [
+      "139 m^2 / 139 मीटर^2",
+      "135 m^2 / 135 मीटर^2",
+      "142 m^2 / 142 मीटर^2",
+      "130 m^2 / 150 मीटर^2"
+    ],
+    "answer": 3,
+    "explanation": "बाहरी वृत्त के क्षेत्रफल में से आंतरिक वृत्त का क्षेत्रफल घटाने पर लगभग 130 मीटर^2 आता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "6238e228b94a",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "What is the central angle of a sector with an arc length of 10 cm in a circle of radius 5 cm?",
+    "options": [
+      "6 radians / 6 रेडियन",
+      "3 radians / 3 रेडियन",
+      "2 radians / 2 रेडियन",
+      "4 radians / 4 रेडियन"
+    ],
+    "answer": 2,
+    "explanation": "केंद्रीय कोण = चाप / त्रिज्या, यानी 10/5 = 2 रेडियन।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "a4cd5454691a",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A 100-litre solution contains acid and water in the ratio 3:2. Some quantity of this solution is removed and replaced with pure acid. If the final ratio of acid to water becomes 7:3, how many litres of solution were replaced?",
+    "options": [
+      "35 litres / 35 लीटर",
+      "25 litres / 25 लीटर",
+      "50 litres / 50 लीटर",
+      "20 litres / 20 लीटर"
+    ],
+    "answer": 1,
+    "explanation": "पानी की मात्रा को स्थिर करके गणना करने पर 25 लीटर उत्तर आता है।",
+    "topic": "Alligation and Mixture"
+  },
+  {
+    "id": "0f0f72102df3",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "Let x = √3 + √5 and y = √8 + √2. Which is greater?",
+    "options": [
+      "x = y",
+      "x > y",
+      "y > x",
+      "Cannot be determined / तय नहीं किया जा सकता"
+    ],
+    "answer": 2,
+    "explanation": "वर्ग करने पर y का मान अधिक आता है, इसलिए y > x है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "e57a79fd6391",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The price of petrol shot up by 5%. Before the hike, the price was Rs. 82 per litre. A man travels 3045 km every month and his car gives a mileage of 15 km per litre. What is the increase in the monthly expenditure (to the nearest Rs.) on the man's travel due to the hike in the petrol prices?",
+    "options": [
+      "₹820",
+      "₹832",
+      "₹845",
+      "₹850"
+    ],
+    "answer": 1,
+    "explanation": "कुल पेट्रोल की खपत निकालकर 5% वृद्धि का मूल्य ज्ञात करने पर ₹832 आता है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "ff57a8f23170",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A and B contribute to a business investment in the ratio 3:5. They earn a profit of ₹64,000. A is a working partner and receives 10% of the profit extra. What is A's total share?",
+    "options": [
+      "₹ 26,500",
+      "₹ 28,000",
+      "₹ 38,500",
+      "₹ 36,000"
+    ],
+    "answer": 1,
+    "explanation": "A का हिस्सा निवेश अनुपात और अतिरिक्त 10% लाभ जोड़ने पर ₹28,000 बनता है।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "f7967d71bcf1",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A and B invest ₹40,000 and ₹60,000 respectively in a business. What is A's share in a profit of ₹50,000?",
+    "options": [
+      "₹15,000",
+      "₹20,000",
+      "₹25,000",
+      "₹30,000"
+    ],
+    "answer": 1,
+    "explanation": "निवेश के अनुपात 2:3 में लाभ को बांटने पर A का हिस्सा ₹20,000 आता है।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "c6951782e5fa",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The ratio of boys to girls in a school is 7:5. If 20 more girls join the school, the new ratio of boys to girls becomes 7:6. What is the total number of students in the school initially?",
+    "options": [
+      "200",
+      "240",
+      "300",
+      "360"
+    ],
+    "answer": 1,
+    "explanation": "लड़कियों की संख्या में अंतर 1 इकाई बराबर 20 है, जिससे प्रारंभिक कुल छात्र 240 आते हैं।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "e04081d0630d",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The number of red, blue, and green marbles in a bag is in the ratio 3 : 4 : 6. If 20 red marbles, 15 blue marbles, and an unknown number of green marbles are added to the bag, the ratio of red, blue, and green marbles becomes 4 : 5 : 7. Determine the number of green marbles added.",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "समीकरण को हल करने पर जोड़े गए हरे कंचों की संख्या 5 प्राप्त होती है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "451cb63d8187",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "A car starts from point P on a circular track and an SUV starts from point Q, which is 600 meters ahead of P in the direction of motion. The car's speed is 15 m/s, and the SUV's speed is 10 m/s. The circumference of the track is 1.5 km. How much distance will the car have traveled when it first overtakes the SUV?",
+    "options": [
+      "900 m / 900 मी",
+      "1200 m / 1200 मी",
+      "1500 m / 1500 मी",
+      "1800 m / 1800 मी"
+    ],
+    "answer": 3,
+    "explanation": "सापेक्ष गति और समय की गणना करके दूरी निकालने पर 1800 मीटर प्राप्त होता है।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "5de7d8c28a5d",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "The ratio of the efficiencies of two workers, P and Q, is 5 : 2. If P can complete a project in 12 days, how many days will Q take to complete the same project alone?",
+    "options": [
+      "24 days / 24 दिन",
+      "30 days / 30 दिन",
+      "35 days / 35 दिन",
+      "40 days / 40 दिन"
+    ],
+    "answer": 1,
+    "explanation": "कुल काम (5 × 12) को Q की दक्षता 2 से भाग देने पर 30 दिन प्राप्त होता है।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "5f645e0f9a5d",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "If secA = 13/5 and A is acute, find sinA",
+    "options": [
+      "5/13",
+      "12/13",
+      "13/12",
+      "13/5"
+    ],
+    "answer": 1,
+    "explanation": "त्रिकोणमितीय त्रिपलेट (5, 12, 13) का उपयोग करके sinA का मान 12/13 आता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "442fd0cbde49",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "Raju and Ramu have more land than Sonu by 15% and 25%, respectively. What is the ratio of land owned by Raju and Ramu?",
+    "options": [
+      "21 : 23",
+      "15 : 25",
+      "25 : 23",
+      "23 : 25"
+    ],
+    "answer": 3,
+    "explanation": "115 और 125 का अनुपात निकालने पर 23:25 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "d45d3ac1d3a2",
+    "video": "6Ad0JVHOQss",
+    "book": "mathreason",
+    "q": "55 workers can finish a work in 16 days. For finishing the same work in 10 days, how many more workers are required?",
+    "options": [
+      "31",
+      "68",
+      "88",
+      "33"
+    ],
+    "answer": 3,
+    "explanation": "कुल आदमियों की आवश्यकता 88 है, और अतिरिक्त श्रमिक 88 - 55 = 33 होंगे।",
+    "topic": "Time and Work"
   }
 ]

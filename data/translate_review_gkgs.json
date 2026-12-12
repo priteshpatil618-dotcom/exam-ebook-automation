@@ -134,7 +134,7 @@
   {
     "id": "6e2856e171f5",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "सूची I को सूची II से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए - सूची I (स्थान) A. बेंगलूरु / Bengaluru B. कोरबा / Korba C. जमशेदपुर / Jamshedpur D. मलाजखंड / Malajkhand सूची II (उद्योग) 1. लोहा इस्पात / Iron and Steel 2. तांबा / Copper 3. वायुयान / Aircraft 4. एल्यूमीनियम / Aluminium",
     "options": [
       "1 4 2 3",
@@ -146,7 +146,7 @@
   {
     "id": "50a46e0d92a2",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "लॉजिस्टिक्स परफॉर्मेंस इंडेक्स (LPI) किस अंतरराष्ट्रीय संगठन द्वारा प्रकाशित किया जाता है?",
     "options": [
       "World Bank",
@@ -157,8 +157,8 @@
   },
   {
     "id": "67d95e5f24e4",
-    "why": "sawal me English shabd",
-    "tries": 3,
+    "why": "sawal Devanagari me nahi",
+    "tries": 4,
     "q": "रिक्त स्थान भरें: Doctrine of Severability allows the ___ part of a law to be retained.",
     "options": [
       "Repealed",
@@ -169,8 +169,8 @@
   },
   {
     "id": "6d6f52aa2b3a",
-    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda.",
-    "tries": 3,
+    "why": "options me English shabd",
+    "tries": 4,
     "q": "Which of these is NOT included as a Fundamental Right in the Indian Constitution?",
     "options": [
       "Right to freedom to speech",
@@ -181,8 +181,8 @@
   },
   {
     "id": "a2ecd22ba883",
-    "why": "arth: Law was incorrectly translated as Kala meaning time/black instead of Kayda.",
-    "tries": 3,
+    "why": "options me English shabd",
+    "tries": 4,
     "q": "Civil equality implies-",
     "options": [
       "Equality before law",
@@ -194,7 +194,7 @@
   {
     "id": "d551f4d4a0b2",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "घाघरा का युद्ध कब हुआ था?",
     "options": [
       "6 May 1549",
@@ -204,45 +204,9 @@
     ]
   },
   {
-    "id": "ebe006d25aae",
-    "why": "arth: Source asks for word not added, but Marathi asks for added.",
-    "tries": 1,
-    "q": "भारत के संविधान की प्रस्तावना में निम्नलिखित में से कौन सा शब्द संविधान (42nd) संशोधन अधिनियम, 1976 के माध्यम से नहीं डाला गया था?",
-    "options": [
-      "Socialist / समाजवाद",
-      "Secular / धर्मनिरपेक्ष",
-      "Dignity / गरिमा",
-      "Integrity / अखंडता"
-    ]
-  },
-  {
-    "id": "8e5e8923a86e",
-    "why": "arth: Question phrasing is grammatically incorrect and mixes concepts.",
-    "tries": 1,
-    "q": "किसी देश की प्रधानमंत्री बनने वाली पहली महिला कौन थी?",
-    "options": [
-      "Golda Meir गोल्डा मेयर",
-      "Margaret Thatcher मार्गरेट थैचर",
-      "Indira Gandhi इंदिरा गांधी",
-      "Sirimavo Bhandarnaike सिरिमावो भंडारनायके"
-    ]
-  },
-  {
-    "id": "c9d8226cda4a",
-    "why": "akshar/script galat",
-    "tries": 1,
-    "q": "यात्री इब्न बतुता कहां से आया था?",
-    "options": [
-      "Morocco मोरोक्को",
-      "Persia फारस",
-      "Turkey तुर्की",
-      "Central Asia मध्य एशिया"
-    ]
-  },
-  {
     "id": "4763f597540d",
-    "why": "arth: First option translation is unnatural and misses the correct explanation relation.",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "Consider the following statements:\nStatement I: The city of Chennai is popularly known as the Detroit of India.\nStatement II: The city is a hub of the petrochemical industry and a leader in petrochemical product manufacturing in India.\nWhich of the following Statements is/are CORRECT?",
     "options": [
       "Both Statements are correct, and Statement II is the correct explanation for Statement I.",
@@ -252,51 +216,99 @@
     ]
   },
   {
-    "id": "0088cbfdb39d",
-    "why": "arth: Reason states Chotanagpur is drained by Chambal and Betwa which is false",
-    "tries": 1,
-    "q": "Read the following Assertion (A) and Reason (R) carefully and choose the correct option:\nAssertion (A): The Chotanagpur Plateau is considered an eastern extension of the Central Highlands.\nReason (R): The Chotanagpur Plateau is drained primarily by the Chambal and Betwa rivers.",
-    "options": [
-      "Both A and R are true, and R is the correct explanation of A",
-      "Both A and R are true, but R is not the correct explanation of A",
-      "A is true, but R is false",
-      "A is false, but R is true"
-    ]
-  },
-  {
-    "id": "343ec5975545",
+    "id": "20030a253399",
     "why": "sawal me English shabd",
     "tries": 1,
-    "q": "What causes a river to develop meanders?",
+    "q": "लिन गनोम (Linux GNOME) डेस्कटॉप एनवायरनमेंट में Alt + F2 का क्या कार्य है?",
     "options": [
-      "High-altitude origin",
-      "Sudden tectonic uplift",
-      "Lateral erosion in flat terrain",
-      "Ocean current influence"
+      "Refreshes the current window / वर्तमान विंडो को रिफ्रेश करता है",
+      "Closes the current application / वर्तमान एप्लिकेशन को बंद करता है",
+      "Toggles between full-screen and windowed mode / पूर्ण-स्क्रीन और विंडो मोड के बीच टॉगल करता है",
+      "Opens the Run Command dialog box / रन कमांड डायलॉग बॉक्स खोलता है"
     ]
   },
   {
-    "id": "71bbe1d41587",
-    "why": "translation nahi mili",
+    "id": "2286c04795c2",
+    "why": "arth: Smallpox was incorrectly translated as afrōja instead of cēcak.",
     "tries": 1,
-    "q": "The Kudremukh mines in Karnataka are primarily known for the extraction of which important mineral resource?",
+    "q": "पेनिसिलिन की खोज का प्रमुख प्रभाव क्या था?",
     "options": [
-      "Bauxite",
-      "Limestone",
-      "Iron Ore",
-      "Copper"
+      "First antiviral drug for Human Immunodeficiency Virus (HIV) / मानव इम्युनोडेफिशिएंसी वायरस (HIV) के लिए पहली एंटीवायरल दवा",
+      "First vaccine for prevention of smallpox / चेचक की रोकथाम के लिए पहला टीका",
+      "First effective antibiotic against bacterial infections / जीवाणु के संक्रमण के खिलाफ पहली प्रभावी एंटीबायोटिक",
+      "First drug for Rabies prevention and cure / रेबीज की रोकथाम और इलाज के लिए पहली दवा"
     ]
   },
   {
-    "id": "8752d68a54c7",
-    "why": "options me English shabd",
+    "id": "a7264e98b6f6",
+    "why": "ajeeb akshar",
     "tries": 1,
-    "q": "Which of the following is not typically considered a weather element?",
+    "q": "Consider the following pairs:\n1. Harappa - Punjab (Pakistan)\n2. Mohenjo-daro - Sindh (Pakistan)\n3. Dholavira - Rajasthan\n4. Rakhigarhi - Haryana\nHow many pairs given above are correctly matched?",
     "options": [
-      "Temperature",
-      "Humidity",
-      "Soil pH",
-      "Wind"
+      "Only Three",
+      "Only Two",
+      "Only One",
+      "All Four"
+    ]
+  },
+  {
+    "id": "dcee448e5d4c",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Q1. Which of the following statements about dams is/are correct?\n1. A dam always refers to a concrete or structural wall built to block water.\n2. Spillways in dams help in regulating water flow, either intermittently or continuously.\n3. Dams can be classified based on structure, purpose, and height.",
+    "options": [
+      "Both 1 and 2",
+      "Both 2 and 3",
+      "Both 1 and 3",
+      "1, 2 and 3 all are correct"
+    ]
+  },
+  {
+    "id": "408b35c6c986",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "Q10. Which of the following best explains how mineral deposits influence population distribution?",
+    "options": [
+      "They improve soil fertility",
+      "They reduce need for employment",
+      "They attract industries and create jobs",
+      "They lead to deforestation only"
+    ]
+  },
+  {
+    "id": "3acbd45b64dd",
+    "why": "arth: Stalactite and stalagmite meanings are swapped in options 1 and 2.",
+    "tries": 1,
+    "q": "Q5. Which of the following pairs is correctly matched with reference to limestone cave formations?",
+    "options": [
+      "Stalactite - Rises from cave floor",
+      "Stalagmite - Hangs from cave roof",
+      "Pillar - Formed by union of stalactite and stalagmite",
+      "Stalagmite - Formed by water falling from floor"
+    ]
+  },
+  {
+    "id": "1dc591af3cb9",
+    "why": "arth: Maharashtra used instead of Gujarat for Ankleshwar and others.",
+    "tries": 1,
+    "q": "Q6. Consider the following statements with reference to mineral oil production in India.\n1. Ankleshwar, Kalol, Mehsana and Kosamba are the important Mineral oil producing regions of Maharashtra.\n2. Mineral oil deposits have been found in the Krishna-Godavari-Kaveri basin in South India.",
+    "options": [
+      "1 only केवल 1",
+      "2 only केवल 2",
+      "Both 1 and 2 1 और 2 दोनों",
+      "Neither 1 nor 2 न तो 1, न ही 2"
+    ]
+  },
+  {
+    "id": "4296cd6afc42",
+    "why": "arth: Bisht Doab source is Beas and Satluj, translated incorrectly as Chenab.",
+    "tries": 1,
+    "q": "Q9. Which riverine Doab pairing is incorrectly matched?",
+    "options": [
+      "Bari Doab - Beas and Ravi",
+      "Bisht Doab - Beas and Chenab",
+      "Rachna Doab - Ravi and Chenab",
+      "Jech Doab - Chenab and Jhelum"
     ]
   }
 ]
