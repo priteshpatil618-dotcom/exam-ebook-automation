@@ -1,16 +1,19 @@
 import asyncio, datetime, functools, glob, hashlib, json, os, re
 import shutil, subprocess, sys, time, traceback
+from urllib.parse import urlparse
 import requests
 from PIL import Image, ImageDraw, ImageFont, features
 
 W, H = 1080, 1920
-SLOT = 3.9       # har sawal ka total time
-HOLD = 2.95      # jawab dikhne se pehle ka time
-AUD_MAX = 2.8    # voiceover ka max time
-OUTRO = 5.0
+LIMIT = 53.5      # video ki max lambai (second)
+OUTRO = 6.0
+REVEAL = 1.2      # hare jawab ka time
+PLAY_MAX = 4.6    # isse lambi awaaz thodi tez ki jati hai
+MAXAUD = 6.0      # isse lambi awaaz wale sawal chhode jate hain
+MIN_Q = 5
 LETTERS = ["अ", "ब", "क", "ड"]
 OUTRO_TEXT = ("याची एक हजार प्रश्नांची संपूर्ण ई-बुक डिस्क्रिप्शनमध्ये "
-              "दिलेल्या लिंकवर मोफत वाचा.")
+              "दिलेल्या लिंकवर मोफत वाचा. चॅनेल प्रोफाईलमध्येही लिंक आहे.")
 
 
 def load(path, default):
@@ -85,7 +88,18 @@ def center(d, text, f, y, fill, width=W):
     d.text(((width - f.getlength(text)) / 2, y), text, font=f, fill=fill)
 
 
-def q_frame(it, n, total, reveal, bk, cfg, FB, FR):
+def cta_button(d, host, FB):
+    d.rounded_rectangle([50, 1480, W - 50, 1610], radius=40, fill=(232, 89, 12))
+    center(d, "संपूर्ण 1000 प्रश्न मोफत वाचा", mf(FB, 44), 1493, (255, 255, 255))
+    hf = mf(FB, 40)
+    for sz in [40, 36, 32, 28]:
+        hf = mf(FB, sz)
+        if hf.getlength(host) <= 940:
+            break
+    center(d, host, hf, 1548, (255, 235, 210))
+
+
+def q_frame(it, n, total, reveal, bk, cfg, host, FB, FR):
     im = Image.new("RGB", (W, H), (15, 20, 32))
     d = ImageDraw.Draw(im)
     d.rectangle([0, 0, W, 140], fill=(23, 30, 46))
@@ -95,9 +109,12 @@ def q_frame(it, n, total, reveal, bk, cfg, FB, FR):
     d.text((W - 60 - f.getlength(cnt), 40), cnt, font=f, fill=(238, 241, 248))
     d.rectangle([0, 140, W, 152], fill=(38, 48, 73))
     d.rectangle([0, 140, int(W * n / total), 152], fill=(232, 89, 12))
-    d.text((60, 185), bk["label"], font=mf(FR, 38), fill=(154, 164, 184))
+    d.text((60, 175), bk["label"], font=mf(FR, 36), fill=(154, 164, 184))
+    hook = "किती उत्तरे बरोबर येतात?"
+    hf = mf(FB, 48)
+    d.text((W - 60 - hf.getlength(hook), 168), hook, font=hf, fill=(255, 146, 43))
 
-    f, lines, s = fit(it["q"], FB, 880, 420, [66, 60, 54, 48, 44, 40, 36])
+    f, lines, s = fit(it["q"], FB, 880, 420, [64, 58, 52, 46, 42, 38, 34])
     lh = int(s * 1.4)
     qh = len(lines) * lh + 70
     d.rounded_rectangle([50, 250, W - 50, 250 + qh], radius=36,
@@ -107,46 +124,50 @@ def q_frame(it, n, total, reveal, bk, cfg, FB, FR):
         d.text((90, y), ln, font=f, fill=(255, 255, 255))
         y += lh
 
-    oy = max(250 + qh + 50, 720)
+    oy = max(250 + qh + 45, 700)
     for i, o in enumerate(it["options"]):
-        top = oy + i * 157
+        top = oy + i * 152
         ok = reveal and (i + 1 == it["answer"])
         dim = reveal and not ok
         fill = (22, 163, 74) if ok else (23, 30, 46)
         line = (74, 222, 128) if ok else (38, 48, 73)
         tc = (255, 255, 255) if not dim else (110, 118, 135)
-        d.rounded_rectangle([50, top, W - 50, top + 135], radius=30,
+        d.rounded_rectangle([50, top, W - 50, top + 132], radius=30,
                             fill=fill, outline=line, width=4)
-        d.ellipse([80, top + 30, 155, top + 105],
+        d.ellipse([80, top + 29, 154, top + 103],
                   fill=(255, 255, 255) if ok else (38, 48, 73))
         lf = mf(FB, 42)
-        d.text((117 - lf.getlength(LETTERS[i]) / 2, top + 36), LETTERS[i], font=lf,
+        d.text((117 - lf.getlength(LETTERS[i]) / 2, top + 34), LETTERS[i], font=lf,
                fill=(22, 163, 74) if ok else tc)
         of = mf(FB, 30)
         for sz in [50, 46, 42, 38, 34, 30]:
             of = mf(FB, sz)
             if of.getlength(o) <= 810:
                 break
-        d.text((190, top + (135 - of.size) // 2 - 8), o, font=of, fill=tc)
+        d.text((190, top + (132 - of.size) // 2 - 8), o, font=of, fill=tc)
 
-    foot = "संपूर्ण 1000 प्रश्न · डिस्क्रिप्शनमधील लिंकवर मोफत वाचा"
-    ff, fl, _ = fit(foot, FB, 960, 60, [36, 32, 28])
-    center(d, fl[0], ff, 1470, (255, 146, 43))
+    cta_button(d, host, FB)
     return im
 
 
-def outro_frame(bk, cfg, FB, FR):
+def outro_frame(bk, cfg, host, FB, FR):
     im = Image.new("RGB", (W, H), (15, 20, 32))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([140, 330, 940, 1130], radius=50, fill=(232, 89, 12))
-    d.rounded_rectangle([140, 330, 200, 1130], radius=30, fill=(180, 60, 5))
-    center(d, bk["title"], mf(FB, 110), 450, (255, 255, 255))
-    center(d, bk["sub"], mf(FB, 84), 610, (255, 235, 210))
-    center(d, "1000 प्रश्न", mf(FB, 96), 760, (255, 255, 255))
-    center(d, "20 प्रकरणे · मोफत", mf(FB, 56), 920, (255, 235, 210))
-    center(d, "संपूर्ण ई-बुक मोफत वाचा", mf(FB, 64), 1230, (255, 146, 43))
-    center(d, "लिंक: डिस्क्रिप्शनमध्ये", mf(FB, 56), 1330, (238, 241, 248))
-    center(d, cfg["channel_name"], mf(FR, 44), 1440, (154, 164, 184))
+    d.rounded_rectangle([110, 300, 970, 1180], radius=50, fill=(232, 89, 12))
+    center(d, bk["title"], mf(FB, 110), 400, (255, 255, 255))
+    center(d, bk["sub"], mf(FB, 84), 560, (255, 235, 210))
+    center(d, "1000 प्रश्न", mf(FB, 104), 720, (255, 255, 255))
+    center(d, "20 प्रकरणे · मोफत", mf(FB, 56), 880, (255, 235, 210))
+    center(d, "संपूर्ण ई-बुक मोफत वाचा", mf(FB, 66), 1020, (255, 255, 255))
+    center(d, "लिंक: डिस्क्रिप्शनमध्ये", mf(FB, 56), 1260, (255, 146, 43))
+    center(d, "आणि चॅनेल प्रोफाईलमध्ये", mf(FB, 50), 1345, (238, 241, 248))
+    hf = mf(FB, 40)
+    for sz in [44, 40, 36, 32, 28]:
+        hf = mf(FB, sz)
+        if hf.getlength(host) <= 960:
+            break
+    center(d, host, hf, 1450, (255, 235, 210))
+    center(d, cfg["channel_name"], mf(FR, 44), 1550, (154, 164, 184))
     return im
 
 
@@ -179,28 +200,29 @@ def spoken(it):
 
 
 def short_ok(it):
-    if "\n" in it["q"] or len(it["q"]) > 70:
+    if "\n" in it["q"] or len(it["q"]) > 110:
         return False
-    if any(len(o) > 30 for o in it["options"]):
-        return False
-    return len(it["q"]) + sum(len(o) for o in it["options"]) <= 90
+    return all(len(o) <= 40 for o in it["options"])
 
 
-def pick(items, used, cache, cfg, tmp, need, budget=150):
+def cost(d):
+    t = max(1.0, d / PLAY_MAX)
+    return d / t + 0.5 + REVEAL
+
+
+def pick(items, used, cache, cfg, tmp, budget=45):
     os.makedirs(tmp, exist_ok=True)
-    order = sorted(items, key=lambda x: hashlib.md5(x["id"].encode()).hexdigest())
-    chosen, calls = [], 0
-    for it in order:
-        if len(chosen) >= need:
+    cand = [it for it in items if it["id"] not in used and short_ok(it)]
+    cand.sort(key=lambda x: hashlib.md5(x["id"].encode()).hexdigest())
+    avail = LIMIT - OUTRO
+    chosen, total, calls = [], 0.0, 0
+    for it in cand:
+        if avail - total < 3.5:
             break
-        if it["id"] in used or not short_ok(it):
-            continue
-        c = cache.get(it["id"])
-        if c == 0:
-            continue
-        if c is None:
+        d = cache.get(it["id"])
+        if d is None:
             if calls >= budget:
-                continue
+                break
             calls += 1
             p = f"{tmp}/{it['id']}.mp3"
             try:
@@ -209,18 +231,21 @@ def pick(items, used, cache, cfg, tmp, need, budget=150):
             except Exception as e:
                 print("  tts fail:", str(e)[:120])
                 continue
-            cache[it["id"]] = round(d, 2) if d <= AUD_MAX * 1.25 else 0
-            save("data/short_tts.json", cache)
-            if cache[it["id"]] == 0:
-                continue
+            cache[it["id"]] = round(d, 2)
+            save("data/short_tts2.json", cache)
+        if d > MAXAUD:
+            continue
+        c = cost(d)
+        if total + c > avail:
+            continue
         chosen.append(it)
-    ok_total = sum(1 for v in cache.values() if v)
-    print(f"  chhote sawal mile {len(chosen)}/{need} | jaanche gaye {len(cache)} | kul short-layak {ok_total}")
+        total += c
+    print(f"  {len(chosen)} sawal chune | andaaza {total + OUTRO:.1f} sec | jaanche gaye {len(cache)}")
     return chosen
 
 
 # ---------- video ----------
-def build(items, bk, cfg, tmp, out_path):
+def build(items, bk, cfg, host, tmp, out_path):
     FB, FR = find_fonts()
     os.makedirs(tmp, exist_ok=True)
     seq, aud, total = [], [], len(items)
@@ -228,20 +253,23 @@ def build(items, bk, cfg, tmp, out_path):
         mp3 = f"{tmp}/{it['id']}.mp3"
         if not os.path.exists(mp3):
             tts(spoken(it), mp3, cfg, "+30%")
-        t = max(1.0, duration(mp3) / AUD_MAX)
+        d = duration(mp3)
+        t = max(1.0, d / PLAY_MAX)
+        hold = round(d / t + 0.5, 2)
+        slot = round(hold + REVEAL, 2)
         sh(["ffmpeg", "-y", "-i", mp3, "-af",
-            f"atempo={t:.3f},adelay=100|100,apad", "-t", str(SLOT),
+            f"atempo={t:.3f},adelay=100|100,apad", "-t", str(slot),
             "-ar", "44100", "-ac", "2", f"{tmp}/a{n}.wav"])
-        q_frame(it, n, total, False, bk, cfg, FB, FR).save(f"{tmp}/q{n}a.png")
-        q_frame(it, n, total, True, bk, cfg, FB, FR).save(f"{tmp}/q{n}b.png")
-        seq += [(f"q{n}a.png", HOLD), (f"q{n}b.png", round(SLOT - HOLD, 2))]
+        q_frame(it, n, total, False, bk, cfg, host, FB, FR).save(f"{tmp}/q{n}a.png")
+        q_frame(it, n, total, True, bk, cfg, host, FB, FR).save(f"{tmp}/q{n}b.png")
+        seq += [(f"q{n}a.png", hold), (f"q{n}b.png", REVEAL)]
         aud.append(f"a{n}.wav")
     mp3 = f"{tmp}/outro.mp3"
     tts(OUTRO_TEXT, mp3, cfg, "+10%")
     t = max(1.0, duration(mp3) / (OUTRO - 0.4))
     sh(["ffmpeg", "-y", "-i", mp3, "-af", f"atempo={t:.3f},adelay=100|100,apad",
         "-t", str(OUTRO), "-ar", "44100", "-ac", "2", f"{tmp}/a_out.wav"])
-    outro_frame(bk, cfg, FB, FR).save(f"{tmp}/outro.png")
+    outro_frame(bk, cfg, host, FB, FR).save(f"{tmp}/outro.png")
     seq.append(("outro.png", OUTRO))
     aud.append("a_out.wav")
 
@@ -260,7 +288,10 @@ def build(items, bk, cfg, tmp, out_path):
         "-c:v", "libx264", "-preset", "medium", "-crf", "23",
         "-c:a", "aac", "-b:a", "128k", "-shortest",
         "-movflags", "+faststart", out_path])
-    print(f"  video taiyaar: {out_path} ({duration(out_path):.1f} sec)")
+    dur = duration(out_path)
+    print(f"  video taiyaar: {out_path} ({dur:.1f} sec)")
+    if dur >= 55:
+        raise RuntimeError(f"video {dur:.1f} sec ka hai, 55 se kam chahiye")
 
 
 # ---------- YouTube ----------
@@ -277,7 +308,8 @@ def access_token():
 
 def upload(tok, path, title, desc, publish_at):
     meta = {"snippet": {"title": title[:100], "description": desc,
-                        "tags": ["SSC CHSL", "Marathi", "PYQ", "Shorts", "Marathi Exam PYQ"],
+                        "tags": ["SSC CHSL", "Marathi", "PYQ", "Shorts",
+                                 "Marathi Exam PYQ", "GK GS"],
                         "categoryId": "27", "defaultLanguage": "mr",
                         "defaultAudioLanguage": "mr"},
             "status": {"privacyStatus": "private", "publishAt": publish_at,
@@ -336,7 +368,7 @@ def main():
     cfg = load("site/shorts.json", None)
     state = load("data/blog_state.json", {})
     used = load("data/used_in_shorts.json", {})
-    cache = load("data/short_tts.json", {})
+    cache = load("data/short_tts2.json", {})
     log = load("data/shorts_log.json", [])
     date = target_date()
     tok, failed = None, 0
@@ -357,23 +389,25 @@ def main():
             print(sid, ": E-book abhi publish nahi hui, Shorts nahi bane")
             failed += 1
             continue
+        host = urlparse(url).netloc
         print(f"[{sid}] book={key}")
         tmp = f"tmp/{slot['name']}"
         try:
             shutil.rmtree(tmp, ignore_errors=True)
-            items = pick(book_items(bk["data"]), set(used.get(key, [])), cache,
-                         cfg, tmp, cfg["per_video"])
-            if len(items) < cfg["per_video"]:
-                raise RuntimeError("chhote sawal kam hain, agle run me aur jaanche jayenge")
+            items = pick(book_items(bk["data"]), set(used.get(key, [])), cache, cfg, tmp)
+            if len(items) < MIN_Q:
+                raise RuntimeError("chhote sawal kam mile, agle run me aur jaanche jayenge")
             out = f"out/{sid}.mp4"
-            build(items, bk, cfg, tmp, out)
+            build(items, bk, cfg, host, tmp, out)
             tok = tok or access_token()
-            title = f"{bk['title']} {bk['sub']} PYQ – {len(items)} प्रश्न #Shorts"
+            title = f"{bk['title']} {bk['sub']} PYQ – {len(items)} प्रश्न, किती बरोबर? #Shorts"
             desc = (f"📚 संपूर्ण 1000 प्रश्नांची ई-बुक मोफत वाचा 👉 {url}\n\n"
-                    f"#SSCCHSL #MarathiExamPyq #Shorts #PYQ")
+                    f"या व्हिडिओमधील प्रश्न त्याच ई-बुकमधील आहेत. "
+                    f"प्रकरणानुसार सराव करा, उत्तर लगेच तपासा.\n\n"
+                    f"#SSCCHSL #MarathiExamPyq #Shorts #PYQ #GKGS")
             vid = upload(tok, out, title, desc, publish_at(date, slot["ist"]))
             print("  upload ho gaya:", vid)
-            comment(tok, vid, f"संपूर्ण 1000 प्रश्नांची ई-बुक मोफत वाचा 👉 {url}")
+            comment(tok, vid, f"📚 संपूर्ण 1000 प्रश्नांची ई-बुक मोफत वाचा 👉 {url}")
             used.setdefault(key, []).extend(i["id"] for i in items)
             log.append({"slot": sid, "video": vid, "book": key,
                         "ids": [i["id"] for i in items]})
