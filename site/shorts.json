@@ -1,0 +1,19 @@
+{
+  "channel_name": "Marathi Exam PYQ",
+  "voice": "mr-IN-AarohiNeural",
+  "per_video": 10,
+  "fallback_book": "gkgs",
+  "slots": [
+    {"name": "morning", "ist": "08:00", "book": "gkgs"},
+    {"name": "evening", "ist": "17:00", "book": "gkgs"}
+  ],
+  "books": {
+    "gkgs": {
+      "state_key": "ssc-chsl-gkgs",
+      "data": "data/book_gkgs.json",
+      "title": "SSC CHSL",
+      "sub": "GK / GS",
+      "label": "SSC CHSL · GK/GS"
+    }
+  }
+}
