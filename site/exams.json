@@ -3,13 +3,120 @@
     "slug": "ssc-chsl",
     "name": "SSC CHSL",
     "sub": "12 वी पास · LDC / डेटा एंट्री ऑपरेटर",
+    "active_from": "2026-12-01",
+    "active_until": "2026-12-31",
+    "must_any": ["chsl"],
     "books": [
       {"key": "gkgs", "name": "GK / GS", "label": "GK GS",
        "post_title": "SSC CHSL GK GS PYQ", "data": "data/book_gkgs.json",
-       "desc": "इतिहास, भूगोल, राज्यशास्त्र, विज्ञान आणि चालू घडामोडी"},
+       "desc": "इतिहास, भूगोल, राज्यशास्त्र, विज्ञान आणि चालू घडामोडी",
+       "title_any": ["gk", "history", "polity", "geography", "science", "gs"],
+       "queries": ["SSC CHSL GK GS PYQ", "SSC CHSL GK GS previous year questions", "CHSL history polity geography PYQ"]},
       {"key": "mathreason", "name": "गणित + बुद्धिमत्ता", "label": "Maths Reasoning",
        "post_title": "SSC CHSL Maths Reasoning PYQ", "data": "data/book_mathreason.json",
-       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न"}
+       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न",
+       "title_any": ["math", "reasoning", "quant"],
+       "queries": ["SSC CHSL Maths PYQ", "SSC CHSL Maths previous year questions", "SSC CHSL Reasoning PYQ"]}
+    ]
+  },
+  {
+    "slug": "ssc-gd",
+    "name": "SSC GD",
+    "sub": "10 वी पास · कॉन्स्टेबल भरती",
+    "active_from": "2027-01-01",
+    "active_until": "2027-02-28",
+    "must_any": ["ssc gd", "gd"],
+    "books": [
+      {"key": "ssc-gd-gkgs", "name": "GK / GS", "label": "GK GS",
+       "post_title": "SSC GD GK GS PYQ", "data": "data/book_ssc-gd-gkgs.json",
+       "desc": "इतिहास, भूगोल, राज्यशास्त्र, विज्ञान आणि चालू घडामोडी",
+       "title_any": ["gk", "gs", "history", "polity", "geography", "science"],
+       "queries": ["SSC GD GK GS PYQ", "SSC GD GK GS previous year questions", "SSC GD static GK PYQ"]},
+      {"key": "ssc-gd-mathreason", "name": "गणित + बुद्धिमत्ता", "label": "Maths Reasoning",
+       "post_title": "SSC GD Maths Reasoning PYQ", "data": "data/book_ssc-gd-mathreason.json",
+       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न",
+       "title_any": ["math", "reasoning", "quant"],
+       "queries": ["SSC GD Maths PYQ", "SSC GD Reasoning PYQ", "SSC GD maths reasoning previous year"]}
+    ]
+  },
+  {
+    "slug": "rrb-ntpc",
+    "name": "RRB NTPC",
+    "sub": "12 वी / पदवी · रेल्वे भरती",
+    "active_from": "2027-03-01",
+    "active_until": "2027-04-30",
+    "must_any": ["ntpc"],
+    "books": [
+      {"key": "rrb-ntpc-gkgs", "name": "GK / GS", "label": "GK GS",
+       "post_title": "RRB NTPC GK GS PYQ", "data": "data/book_rrb-ntpc-gkgs.json",
+       "desc": "रेल्वे सामान्य ज्ञान, विज्ञान आणि चालू घडामोडी",
+       "title_any": ["gk", "gs", "science", "history", "polity", "geography"],
+       "queries": ["RRB NTPC GK GS PYQ", "RRB NTPC previous year questions GK", "NTPC science GK PYQ"]},
+      {"key": "rrb-ntpc-mathreason", "name": "गणित + बुद्धिमत्ता", "label": "Maths Reasoning",
+       "post_title": "RRB NTPC Maths Reasoning PYQ", "data": "data/book_rrb-ntpc-mathreason.json",
+       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न",
+       "title_any": ["math", "reasoning", "quant"],
+       "queries": ["RRB NTPC Maths PYQ", "RRB NTPC Reasoning PYQ", "NTPC previous year maths reasoning"]}
+    ]
+  },
+  {
+    "slug": "rrb-group-d",
+    "name": "RRB Group D",
+    "sub": "10 वी / ITI · रेल्वे भरती",
+    "active_from": "2027-05-01",
+    "active_until": "2027-06-30",
+    "must_any": ["group d", "group-d"],
+    "books": [
+      {"key": "rrb-group-d-gkgs", "name": "GK / GS", "label": "GK GS",
+       "post_title": "RRB Group D GK GS PYQ", "data": "data/book_rrb-group-d-gkgs.json",
+       "desc": "सामान्य विज्ञान, सामान्य ज्ञान आणि चालू घडामोडी",
+       "title_any": ["gk", "gs", "science", "history", "polity"],
+       "queries": ["RRB Group D GK GS PYQ", "RRB Group D science previous year questions"]},
+      {"key": "rrb-group-d-mathreason", "name": "गणित + बुद्धिमत्ता", "label": "Maths Reasoning",
+       "post_title": "RRB Group D Maths Reasoning PYQ", "data": "data/book_rrb-group-d-mathreason.json",
+       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न",
+       "title_any": ["math", "reasoning", "quant"],
+       "queries": ["RRB Group D Maths PYQ", "RRB Group D Reasoning PYQ"]}
+    ]
+  },
+  {
+    "slug": "ssc-mts",
+    "name": "SSC MTS",
+    "sub": "10 वी पास · मल्टी टास्किंग स्टाफ",
+    "active_from": "2027-07-01",
+    "active_until": "2027-08-31",
+    "must_any": ["mts"],
+    "books": [
+      {"key": "ssc-mts-gkgs", "name": "GK / GS", "label": "GK GS",
+       "post_title": "SSC MTS GK GS PYQ", "data": "data/book_ssc-mts-gkgs.json",
+       "desc": "इतिहास, भूगोल, राज्यशास्त्र, विज्ञान आणि चालू घडामोडी",
+       "title_any": ["gk", "gs", "history", "polity", "geography", "science"],
+       "queries": ["SSC MTS GK GS PYQ", "SSC MTS previous year questions GK"]},
+      {"key": "ssc-mts-mathreason", "name": "गणित + बुद्धिमत्ता", "label": "Maths Reasoning",
+       "post_title": "SSC MTS Maths Reasoning PYQ", "data": "data/book_ssc-mts-mathreason.json",
+       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न",
+       "title_any": ["math", "reasoning", "quant"],
+       "queries": ["SSC MTS Maths PYQ", "SSC MTS Reasoning PYQ"]}
+    ]
+  },
+  {
+    "slug": "ssc-cgl",
+    "name": "SSC CGL",
+    "sub": "पदवीधर · कम्बाइंड ग्रॅज्युएट लेव्हल",
+    "active_from": "2027-09-01",
+    "active_until": "2027-10-31",
+    "must_any": ["cgl"],
+    "books": [
+      {"key": "ssc-cgl-gkgs", "name": "GK / GS", "label": "GK GS",
+       "post_title": "SSC CGL GK GS PYQ", "data": "data/book_ssc-cgl-gkgs.json",
+       "desc": "इतिहास, भूगोल, राज्यशास्त्र, विज्ञान आणि चालू घडामोडी",
+       "title_any": ["gk", "gs", "history", "polity", "geography", "science"],
+       "queries": ["SSC CGL GK GS PYQ", "SSC CGL previous year questions GK"]},
+      {"key": "ssc-cgl-mathreason", "name": "गणित + बुद्धिमत्ता", "label": "Maths Reasoning",
+       "post_title": "SSC CGL Maths Reasoning PYQ", "data": "data/book_ssc-cgl-mathreason.json",
+       "desc": "गणित आणि बुद्धिमत्ता चाचणीचे प्रश्न",
+       "title_any": ["math", "reasoning", "quant"],
+       "queries": ["SSC CGL Maths PYQ", "SSC CGL Reasoning PYQ"]}
     ]
   }
 ]
