@@ -8,16 +8,16 @@ W, H = 1080, 1920
 XL, XR = 40, 900            # safe zone (daayein taraf YouTube ke buttons hote hain)
 MIN_Q, MAX_Q = 3, 5
 HARD_MAX = 170
-OUTRO_MIN = 5.2
+OUTRO_MIN = 5.0
 TIMER = 5            # ginti 5 se 1 tak (5 number)
-TIMER_TOTAL = 2.5    # poori ginti 2.5 sec me khatam (tez aur crisp pacing)
+TIMER_TOTAL = 2.4    # poori ginti 2.4 sec me khatam (tez aur crisp pacing)
 TICK = TIMER_TOTAL / TIMER
 LETTERS = ["A", "B", "C", "D"]
 SAY = ["ए", "बी", "सी", "डी"]
 OUTRO_TEXT = ("याची एक हजार प्रश्नांची संपूर्ण ई-बुक, डिस्क्रिप्शनमध्ये "
-              "दिलेल्या लिंकवर मोफत वाचा. चॅनेल प्रोफाईलमध्येही लिंक आहे.")
-GSTYLE = ("Speak in warm, expressive, natural native Marathi like an energetic teacher "
-          "explaining an exam question. Crisp Marathi and English pronunciation, lively fast pace, natural pauses.")
+              "दिलेल्या लिंकवर मोफत वाचा! चॅनेल प्रोफाईलमध्येही लिंक आहे.")
+GSTYLE = ("Speak in an energetic, clear, natural male Marathi voice like an enthusiastic "
+          "teacher hosting a rapid-fire quiz. Crisp Marathi and English pronunciation, fast lively pace, no long pauses.")
 
 BG = (246, 247, 251)
 CARD = (255, 255, 255)
@@ -41,11 +41,13 @@ GDEAD = set()          # jin Gemini TTS models ka quota khatam / band hai (is ru
 GBUDGET = 300          # Gemini TTS par poore run me zyada se zyada itne second, phir edge-tts
 GT = {"t0": None}
 
-# Natural + Fast Voice Settings (1.20 * 1.24 = ~1.49x effective speed, pehle ke +35% se bhi tez)
-EDGE_VOICE = "mr-IN-AarohiNeural"   # zyada warm aur natural Marathi awaaz (male chahiye to "mr-IN-ManoharNeural")
-EDGE_RATE = "+20%"                  # neural prosody natural rakhne ke liye +20%, baaki speed DEFAULT_ATEMPO se milti hai
-EDGE_PITCH = "-2Hz"                 # halka natural depth (patli/robotic tone hatane ke liye)
-DEFAULT_ATEMPO = 1.24               # aur tez chahiye to 1.30 karein, thoda dheema chahiye to 1.16 karein
+# Male Energetic + Fast Voice Settings (~1.52x - 1.56x effective speed, zero dead gaps)
+EDGE_VOICE = "mr-IN-ManoharNeural"  # energetic male Marathi awaaz
+EDGE_RATE = "+22%"                  # sawal padhne ki brisk rate
+EDGE_PITCH = "+3Hz"                 # clear, alert male tone
+OPT_RATE = "+26%"                   # options aur answer bolte waqt aur zyada energetic speed
+OPT_PITCH = "+6Hz"                  # options bolte waqt bright, energetic pitch lift
+DEFAULT_ATEMPO = 1.24               # aur tez chahiye to 1.30 karein, thoda kam chahiye to 1.18 karein
 
 NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
       "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
@@ -61,9 +63,28 @@ NW = ("शून्य एक दोन तीन चार पाच सहा 
 CAPS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
                 "ए बी सी डी ई एफ जी एच आय जे के एल एम एन ओ पी क्यू आर एस टी यू व्ही "
                 "डब्ल्यू एक्स वाय झेड".split()))
-ABBR = {"ISRO": "इस्रो", "NATO": "नाटो", "UNESCO": "युनेस्को", "UNICEF": "युनिसेफ",
-        "NASA": "नासा", "SAARC": "सार्क", "ASEAN": "आसियान", "OPEC": "ओपेक",
-        "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स", "RAM": "रॅम", "ROM": "रॉम"}
+ABBR = {
+    "ISRO": "इस्रो", "NATO": "नाटो", "UNESCO": "युनेस्को", "UNICEF": "युनिसेफ",
+    "NASA": "नासा", "SAARC": "सार्क", "ASEAN": "आसियान", "OPEC": "ओपेक",
+    "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स", "RAM": "रॅम", "ROM": "रॉम",
+    "SSC": "एस एस सी", "CGL": "सी जी एल", "CHSL": "सी एच एस एल", "MTS": "एम टी एस",
+    "RRB": "आर आर बी", "NTPC": "एन टी पी सी", "GK": "जी के", "GS": "जी एस",
+    "GDP": "जी डी पी", "GNP": "जी एन पी", "GST": "जी एस टी", "RBI": "आर बी आय",
+    "SBI": "एस बी आय", "SEBI": "सेबी", "NITI": "नीती", "DNA": "डी एन ए",
+    "RNA": "आर एन ए", "AIDS": "एड्स", "COVID": "कोविड", "BCG": "बी सी जी",
+    "ECG": "ई सी जी", "EEG": "ई ई जी", "MRI": "एम आर आय", "LED": "एल ई डी",
+    "LCD": "एल सी डी", "CPU": "सी पी यू", "GPU": "जी पी यू", "USB": "यू एस बी",
+    "URL": "यू आर एल", "HTML": "एच टी एम एल", "PDF": "पी डी एफ", "SIM": "सिम",
+    "GPS": "जी पी एस", "ATM": "ए टी एम", "UPI": "यू पी आय", "PAN": "पॅन",
+    "PIN": "पिन", "OTP": "ओ टी पी", "FIR": "एफ आय आर", "IPC": "आय पी सी",
+    "CBI": "सी बी आय", "CAG": "कॅग", "UPSC": "यू पी एस सी", "MPSC": "एम पी एस सी",
+    "BCCI": "बी सी सी आय", "ICC": "आय सी सी", "IPL": "आय पी एल", "WPL": "डब्ल्यू पी एल",
+    "WHO": "डब्ल्यू एच ओ", "WTO": "डब्ल्यू टी ओ", "IMF": "आय एम एफ", "UNO": "यु नो",
+}
+ROMAN_MAP = {
+    "II": "दोन", "III": "तीन", "IV": "चार", "VI": "सहा",
+    "VII": "सात", "VIII": "आठ", "IX": "नऊ", "XI": "अकरा", "XII": "बारा",
+}
 
 
 def load(path, default):
@@ -344,7 +365,7 @@ def outro_frame(bk, cfg, host):
     return finish(im)
 
 
-# ---------- text saaf karna (natural Marathi awaaz ke liye) ----------
+# ---------- text saaf karna (Marathi + English pronunciation fix) ----------
 def nwords(n):
     if len(NW) != 100:
         return str(n)
@@ -374,17 +395,46 @@ def _num(m):
 
 
 def tts_prep(t):
-    t = t.replace("\n", ". ")
+    t = t.replace("\n", " ")
     t = re.sub(r"[_\.…]{2,}", " रिकामी जागा ", t)
+
+    # Marathi ordinal numbers (1ल्या -> पहिल्या, 2ऱ्या -> दुसऱ्या)
+    t = re.sub(r"\b1ल्या\b", " पहिल्या ", t)
+    t = re.sub(r"\b2ऱ्या\b", " दुसऱ्या ", t)
+    t = re.sub(r"\b3ऱ्या\b", " तिसऱ्या ", t)
+    t = re.sub(r"\b4थ्या\b", " चौथ्या ", t)
+
+    # Chemical formulas & scientific units (pehle handle karein taaki numbers na bigdein)
+    chem = {
+        "H2SO4": "एच टू एस ओ फोर", "NaCl": "एन ए सी एल", "CaCO3": "सी ए सी ओ थ्री",
+        "H2O": "एच टू ओ", "CO2": "सी ओ टू", "O2": "ओ टू", "N2": "एन टू", "H2": "एच टू",
+    }
+    for k, v in chem.items():
+        t = re.sub(rf"\b{k}\b", f" {v} ", t)
+    t = re.sub(r"\bpH\b", " पी एच ", t)
+    t = t.replace("°C", " अंश सेल्सिअस ").replace("°F", " अंश फॅरेनहाइट ")
+    t = re.sub(r"(\d+)\s*km/h\b", r"\1 किलोमीटर प्रति तास", t, flags=re.I)
+    t = re.sub(r"(\d+)\s*km\b", r"\1 किलोमीटर", t, flags=re.I)
+    t = re.sub(r"(\d+)\s*cm\b", r"\1 सेंटीमीटर", t, flags=re.I)
+    t = re.sub(r"(\d+)\s*mm\b", r"\1 मिलीमीटर", t, flags=re.I)
+    t = re.sub(r"(\d+)\s*kg\b", r"\1 किलोग्रॅम", t, flags=re.I)
+    t = re.sub(r"(\d+)\s*mg\b", r"\1 मिलीग्रॅम", t, flags=re.I)
+
+    # Roman numerals (II, III, IV -> दोन, तीन, चार)
+    t = re.sub(r"\b(?:XII|XI|IX|VIII|VII|VI|IV|III|II)\b",
+               lambda m: " " + ROMAN_MAP[m.group(0)] + " ", t)
+
+    # Numbers -> Marathi words
     t = re.sub(r"\d[\d,]*(?:\.\d+)?", lambda m: " " + _num(m) + " ", t)
+
+    # Acronyms & Single English Capitals
     t = re.sub(r"\b[A-Z]{2,}\b",
                lambda m: ABBR.get(m.group(0)) or " ".join(CAPS[c] for c in m.group(0)), t)
     t = re.sub(r"\b[A-Z]\b", lambda m: CAPS[m.group(0)], t)
+
     t = t.replace("%", " टक्के ")
     t = re.sub(r"[()\[\]{}\"“”‘’'*]", " ", t)
     t = re.sub(r"\s*[-–—/]\s*", ", ", t)
-    # Natural Marathi clause pauses
-    t = re.sub(r"\s+(म्हणजेच|तसेच|परंतु|कारण|आणि)\s+", r", \1 ", t)
     t = re.sub(r"\s+", " ", t)
     return t.strip()
 
@@ -393,20 +443,21 @@ def sp_q(it, n):
     q_clean = tts_prep(it["q"])
     if not q_clean.endswith(("?", ".", "!", "।")):
         q_clean += "?"
-    return f"प्रश्न {nwords(n)} — {q_clean}"
+    return f"प्रश्न {nwords(n)}, {q_clean}"
 
 
 def sp_o(it):
-    return " ".join(f"{SAY[i]} — {tts_prep(o)}." for i, o in enumerate(it["options"]))
+    return " ".join(f"{SAY[i]}! {tts_prep(o)}." for i, o in enumerate(it["options"]))
 
 
 def sp_opt(it, i):
-    return f"{SAY[i]} — {tts_prep(it['options'][i])}."
+    # Exclamation mark gives energetic upward pitch on option letter without artificial pause
+    return f"{SAY[i]}! {tts_prep(it['options'][i])}."
 
 
 def sp_a(it):
     i = it["answer"] - 1
-    return f"बरोबर उत्तर आहे, पर्याय {SAY[i]} — {tts_prep(it['options'][i])}."
+    return f"बरोबर उत्तर आहे, {SAY[i]}! {tts_prep(it['options'][i])}."
 
 
 # ---------- voice ----------
@@ -428,7 +479,6 @@ def write_audio(data, path):
 
 
 def _retry_after(text):
-    """429 jawab me 'retry in 12s' ya retryDelay ho to wo second. Nahi ho to None (matlab quota khatam)."""
     m = re.search(r"retry in ([\d.]+)s", text) or re.search(r'"retryDelay":\s*"(\d+)s"', text)
     return float(m.group(1)) if m else None
 
@@ -440,9 +490,9 @@ def sarvam_tts(text, path, cfg):
     body = {
         "text": text[:500],
         "target_language_code": "mr-IN",
-        "speaker": cfg.get("sarvam_speaker", "shreya"),
+        "speaker": cfg.get("sarvam_speaker", "shubh"),
         "model": cfg.get("sarvam_model", "bulbul:v3"),
-        "pace": float(cfg.get("sarvam_pace", 1.25)),
+        "pace": float(cfg.get("sarvam_pace", 1.3)),
         "enable_preprocessing": True,
     }
     r = requests.post("https://api.sarvam.ai/text-to-speech",
@@ -484,7 +534,7 @@ def gemini_tts(text, path, cfg):
                     "generationConfig": {
                         "responseModalities": ["AUDIO"],
                         "speechConfig": {"voiceConfig": {
-                            "voice": cfg.get("gemini_voice", "Kore")}}}}
+                            "voice": cfg.get("gemini_voice", "Puck")}}}}
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -514,9 +564,9 @@ def gemini_tts(text, path, cfg):
             if r.status_code == 429:
                 wait = _retry_after(r.text)
                 if wait is not None and wait <= 25 and attempt == 0:
-                    time.sleep(wait + 1)      # sirf chhota rate-limit hai
+                    time.sleep(wait + 1)
                     continue
-                GDEAD.add(model)              # quota khatam: is run me is model ko dobara mat chhedo
+                GDEAD.add(model)
                 print(f"   {model}: quota khatam, ab skip")
                 break
             if r.status_code in (500, 503):
@@ -527,21 +577,22 @@ def gemini_tts(text, path, cfg):
 
 
 def get_speed(cfg):
-    return max(1.15, float(cfg.get("atempo", DEFAULT_ATEMPO)))
+    return max(1.18, float(cfg.get("atempo", DEFAULT_ATEMPO)))
 
 
-def tts(text, path, cfg):
+def tts(text, path, cfg, role="q"):
     if BACKEND == "sarvam":
         return sarvam_tts(text, path, cfg)
     if BACKEND == "gemini":
         return gemini_tts(text, path, cfg)
-    # Natural prosody: edge-tts ko +20% par natural rakhkar final speed FFmpeg atempo se tez karte hain
-    raw_rate = cfg.get("edge_rate", EDGE_RATE)
-    m = re.match(r"^\+(\d+)%$", str(raw_rate).strip())
-    if m and int(m.group(1)) > 22:
-        raw_rate = "+20%"
-    voice = cfg.get("edge_voice", EDGE_VOICE)
-    pitch = cfg.get("edge_pitch", EDGE_PITCH)
+    # Male voice (ManoharNeural): options & answer me thodi zyada pitch aur speed taaki energetic lage
+    voice = EDGE_VOICE
+    if role in ("opt", "ans"):
+        raw_rate = OPT_RATE
+        pitch = OPT_PITCH
+    else:
+        raw_rate = EDGE_RATE
+        pitch = EDGE_PITCH
     last = None
     for _ in range(3):
         try:
@@ -559,6 +610,16 @@ def tts(text, path, cfg):
         raise RuntimeError(f"TTS fail: {last} / {e}")
 
 
+def clean_clip(raw_mp3, clean_wav, sp):
+    """edge-tts ke shuru, beech aur aakhir ke extra silent gaps kaat kar crisp speed lagata hai."""
+    af = (
+        "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB:"
+        "stop_periods=-1:stop_duration=0.14:stop_threshold=-45dB,"
+        f"apad=pad_dur=0.04,atempo={sp:.3f}"
+    )
+    sh(["ffmpeg", "-y", "-i", raw_mp3, "-af", af, "-ar", "44100", "-ac", "2", clean_wav])
+
+
 # ---------- sawal chunna ----------
 def score(it, date):
     s = sum(2 for w in HOOKS if w in it["q"])
@@ -574,16 +635,25 @@ def score(it, date):
 def prep(it, lay, tmp, cfg, n):
     sp = get_speed(cfg)
     base = f"{tmp}/{it['id']}"
-    tts(sp_q(it, n), base + "_q.mp3", cfg)
+
+    tts(sp_q(it, n), base + "_q_raw.mp3", cfg, role="q")
+    clean_clip(base + "_q_raw.mp3", base + "_q.wav", sp)
+
     for i in range(4):
-        tts(sp_opt(it, i), f"{base}_o{i}.mp3", cfg)   # har option alag, taaki bolte hi screen par aaye
-    tts(sp_a(it), base + "_a.mp3", cfg)
-    dq = duration(base + "_q.mp3") / sp
-    dos = [duration(f"{base}_o{i}.mp3") / sp for i in range(4)]
-    da = duration(base + "_a.mp3") / sp
-    dur_a = round(dq + 0.25, 2)
-    dur_o = [round(d + 0.18, 2) for d in dos]
-    dur_c = round(max(2.0, da + 0.45), 2)
+        tts(sp_opt(it, i), f"{base}_o{i}_raw.mp3", cfg, role="opt")
+        clean_clip(f"{base}_o{i}_raw.mp3", f"{base}_o{i}.wav", sp)
+
+    tts(sp_a(it), base + "_a_raw.mp3", cfg, role="ans")
+    clean_clip(base + "_a_raw.mp3", base + "_a.wav", sp)
+
+    dq = duration(base + "_q.wav")
+    dos = [duration(f"{base}_o{i}.wav") for i in range(4)]
+    da = duration(base + "_a.wav")
+
+    # Bilkul tight gaps: sawal ke turant baad option A, aur options ke beech 0.06s
+    dur_a = round(dq + 0.12, 2)
+    dur_o = [round(d + 0.08, 2) for d in dos]
+    dur_c = round(max(1.8, da + 0.35), 2)
     return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durO": dur_o,
             "durC": dur_c, "total": dur_a + sum(dur_o) + TIMER_TOTAL + dur_c}
 
@@ -628,9 +698,9 @@ def choose(items, used, cfg, tmp, date):
 
 
 # ---------- video ----------
-def seg_audio(src, delay, dur, out, sp=1.0):
+def seg_audio(src, delay, dur, out):
     ms = int(delay * 1000)
-    f = (f"atempo={sp:.3f}," if abs(sp - 1) > 0.01 else "") + f"adelay={ms}|{ms},apad"
+    f = f"adelay={ms}|{ms},apad"
     sh(["ffmpeg", "-y", "-i", src, "-af", f, "-t", str(dur),
         "-ar", "44100", "-ac", "2", out])
 
@@ -642,10 +712,10 @@ def build(chosen, bk, cfg, host, tmp, out_path):
         "-af", "volume=0.35,apad", "-t", f"{TICK:.2f}", "-ar", "44100", "-ac", "2", f"{tmp}/tick.wav"])
     for n, c in enumerate(chosen, 1):
         it, lay, base = c["it"], c["lay"], c["base"]
-        seg_audio(base + "_q.mp3", 0.10, c["durA"], f"{tmp}/a{n}A.wav", sp)
+        seg_audio(base + "_q.wav", 0.03, c["durA"], f"{tmp}/a{n}A.wav")
         for i in range(4):
-            seg_audio(f"{base}_o{i}.mp3", 0.08, c["durO"][i], f"{tmp}/a{n}B{i}.wav", sp)
-        seg_audio(base + "_a.mp3", 0.12, c["durC"], f"{tmp}/a{n}C.wav", sp)
+            seg_audio(f"{base}_o{i}.wav", 0.02, c["durO"][i], f"{tmp}/a{n}B{i}.wav")
+        seg_audio(base + "_a.wav", 0.05, c["durC"], f"{tmp}/a{n}C.wav")
         aud += [f"a{n}A.wav"] + [f"a{n}B{i}.wav" for i in range(4)] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
         q_frame(it, lay, n, total, "A", None, host, bk, cfg).save(f"{tmp}/q{n}A.png")
         seq.append((f"q{n}A.png", c["durA"]))
@@ -659,10 +729,12 @@ def build(chosen, bk, cfg, host, tmp, out_path):
         q_frame(it, lay, n, total, "C", None, host, bk, cfg).save(f"{tmp}/q{n}C.png")
         seq.append((f"q{n}C.png", c["durC"]))
 
-    mp3 = f"{tmp}/outro.mp3"
-    tts(OUTRO_TEXT, mp3, cfg)
-    od = round(max(OUTRO_MIN, duration(mp3) / sp + 0.6), 2)
-    seg_audio(mp3, 0.12, od, f"{tmp}/a_out.wav", sp)
+    raw_mp3 = f"{tmp}/outro_raw.mp3"
+    out_wav = f"{tmp}/outro.wav"
+    tts(OUTRO_TEXT, raw_mp3, cfg, role="ans")
+    clean_clip(raw_mp3, out_wav, sp)
+    od = round(max(OUTRO_MIN, duration(out_wav) + 0.45), 2)
+    seg_audio(out_wav, 0.05, od, f"{tmp}/a_out.wav")
     aud.append("a_out.wav")
     outro_frame(bk, cfg, host).save(f"{tmp}/outro.png")
     seq.append(("outro.png", od))
@@ -677,11 +749,11 @@ def build(chosen, bk, cfg, host, tmp, out_path):
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/alist.txt",
         "-c", "copy", f"{tmp}/all.wav"])
     os.makedirs("out", exist_ok=True)
-    # Warm broadcast EQ: 180Hz warmth + 2.8kHz clarity + 6.5kHz harshness cut
+    # Crisp male broadcast EQ: chest warmth + vocal presence + loudnorm
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
         "-i", f"{tmp}/all.wav", "-vf", "fps=30,format=yuv420p",
         "-c:v", "libx264", "-preset", "medium", "-crf", "23",
-        "-af", "highpass=f=75,equalizer=f=180:t=q:w=1.2:g=2.5,equalizer=f=2800:t=q:w=1.2:g=1.8,equalizer=f=6500:t=q:w=2.0:g=-2.5,loudnorm=I=-16:TP=-1.5:LRA=11",
+        "-af", "highpass=f=80,equalizer=f=160:t=q:w=1.2:g=2.5,equalizer=f=3000:t=q:w=1.2:g=2.2,equalizer=f=6500:t=q:w=2.0:g=-2.0,loudnorm=I=-16:TP=-1.5:LRA=11",
         "-c:a", "aac", "-b:a", "128k", "-shortest",
         "-movflags", "+faststart", out_path])
     dur = duration(out_path)
