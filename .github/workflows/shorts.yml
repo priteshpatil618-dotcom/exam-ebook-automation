@@ -1,14 +1,12 @@
-name: Daily Shorts
+name: Daily Shorts (Manual)
 on:
-  schedule:
-    - cron: "30 12 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: shorts
+  group: data-writes
   cancel-in-progress: false
 
 jobs:
