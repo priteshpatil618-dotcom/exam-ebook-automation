@@ -10,8 +10,10 @@ max_gloss_calls: 0
 channels:
   - handle: sscadda247
   - handle: SSCTestbook
+  - handle: RojgarwithAnkit
+  - handle: EngineerAdda247
 title_must_contain_any: ["chsl"]
-title_hint_any: ["pyq", "previous year", "previous years", "solution", "solved"]
+title_hint_any: ["pyq", "previous year", "previous years", "solution", "solved", "practice set", "shift", "paper", "marathon"]
 title_exclude_any: ["english"]
 min_duration_min: 20
 max_duration_min: 70
@@ -24,7 +26,7 @@ books:
   - key: gkgs
     name: "SSC CHSL GK GS"
     media_resolution: "MEDIA_RESOLUTION_LOW"
-    title_any: ["gk", "history", "polity", "geography"]
+    title_any: ["gk", "history", "polity", "geography", "science", "gs"]
     queries:
       - "SSC CHSL GK GS PYQ"
       - "SSC CHSL GK GS previous year questions"
@@ -33,7 +35,7 @@ books:
   - key: mathreason
     name: "SSC CHSL Maths Reasoning"
     media_resolution: "MEDIA_RESOLUTION_MEDIUM"
-    title_any: ["math", "reasoning"]
+    title_any: ["math", "reasoning", "quant"]
     queries:
       - "SSC CHSL Maths PYQ"
       - "SSC CHSL Maths previous year questions"
