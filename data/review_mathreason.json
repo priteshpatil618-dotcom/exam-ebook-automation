@@ -1261,5 +1261,796 @@
       "note": "",
       "exp_answer": 4
     }
+  },
+  {
+    "id": "b696a85c550f",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक व्यक्ति के चित्र की ओर इशारा करते हुए, हेमंत ने कहा, 'वह मेरी मां की बेटी के पिता के पिता हैं।' चित्र में उपस्थित व्यक्ति हेमंत की बहन से किस प्रकार संबंधित है?",
+    "options": [
+      "Uncle (अंकेल)",
+      "Paternal grandfather (पैटर्नल ग्रैंडफादर)",
+      "Father (पिता)",
+      "Maternal grandfather (मैटर्नल ग्रैंडफादर)"
+    ],
+    "answer": 2,
+    "explanation": "हेमंत की माँ की बेटी यानी हेमंत की बहन, और उसके पिता यानी हेमंत के पिता, जिनके पिता दादा (पैटर्नल ग्रैंडफादर) होते हैं।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "ea85bef26aa8",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक कूट भाषा में, 'MERCURY' को 'NGUGXTZ' के रूप में लिखा जाता है। समान भाषा में 'JUPITER' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "KVQJVGS",
+      "KSWLWGS",
+      "KVQJUFS",
+      "KWSMWGS"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों में क्रमिक रूप से +1, +2, +3, +4, +3, +2, +1 जोड़ा गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "18fba6553307",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "इस प्रश्न में दो कथन दिए गए हैं, और दो निष्कर्ष हैं। I और II। आपको यह विचार करना है कि कथन सत्य हैं भले ही वे सामान्यतः ज्ञात तथ्यों से असंगत प्रतीत होते हैं। आपको यह निर्णय करना है कि इनमें से कौन सा कथन सत्य है यदि यह इस कथन का अनुसरण करती है।\nकथन:\n1. सभी बेबीज़ टॉय हैं।\n2. सभी चिल्ड्रन टॉय हैं।\nनिष्कर्ष:\nI. कुछ बच्चे टॉय हैं।\nII. कोई भी बच्चे शिशु नहीं है।",
+    "options": [
+      "केवल निष्कर्ष I फॉलोव्स",
+      "केवल निष्कर्ष II फॉलोव्स",
+      "या तो I या II फॉलोव्स",
+      "न तो निष्कर्ष I न ही II फॉलोव्स"
+    ],
+    "answer": 3,
+    "explanation": "कथन सकारात्मक हैं और निष्कर्षों में एक सकारात्मक तथा एक नकारात्मक पूरक जोड़ा है, इसलिए या तो I या II सही होगा।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "49d107b9c635",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "चिह्नों को क्रमिक रूप से बदलने और दिए गए समीकरण को संतुलित करने के लिए गणितीय चिह्नों के सही संयोजन का चयन करें।\n8 * 2 * 2 * 2 * 2 = 8",
+    "options": [
+      "*, +, -, ÷",
+      "-, ÷, +, *",
+      "*, ÷, +, -",
+      "÷, +, -, *"
+    ],
+    "answer": 3,
+    "explanation": "बोर्डमास नियम और विकल्पों के मान रखने पर समीकरण संतुष्ट होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "fd0bb4beae90",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "पंकज, राजेश और सपना का बेटा है, जबकि दीपा, शीला जो प्रकाश और सपना की मां हैं, की एकमात्र पोती/नातिनी है। यदि प्रकाश अविवाहित है और राजेश की पत्नी का भाई है, तो पंकज, दीपा से कैसे संबंधित है?",
+    "options": [
+      "Paternal Uncle (चाचा)",
+      "Brother (भाई)",
+      "Grandfather (दादा)",
+      "Maternal Uncle (मामा)"
+    ],
+    "answer": 2,
+    "explanation": "प्रकाश और सपना भाई-बहन हैं, और पंकज सपना का बेटा है, अतः पंकज दीपा का भाई होगा।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "8f0820077ce5",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "प्रश्न चिह्न के स्थान पर वह विकल्प रखें जो पहले युग्म में अनुसरण तर्क का अनुसरण करता है।\nLiquidate : Owe :: Usurp : ??",
+    "options": [
+      "Appropriate (उपयुक्त)",
+      "Seize (ज़ब्त)",
+      "Take (लेना)",
+      "Release (मुक्त करना)"
+    ],
+    "answer": 4,
+    "explanation": "लिक्विडेट का विपरीत अर्थ है, उसी प्रकार उजर्प का विपरीत अर्थ रिलीज (मुक्त करना) है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "f837eadc49e4",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। मान लीजिए कि कथनों में दी गई जानकारी सत्य है, भले ही यह सामान्यतः ज्ञात तथ्यों से असंगत प्रतीत होती हो। फिर यह निर्णय लीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष कथनों का तार्किक रूप से अनुसरण करता है।\nकथन:\nI. कुछ शिक्षक हैं मेंटॉर हैं।\nII. कुछ मेंटॉर हैं लेक्चरर।\nIII. सभी द लेक्चरर आ प्रोफेसर्स।\nनिष्कर्ष:\nI. कुछ लेक्चरर हैं मेंटॉर हैं।\nII. कुछ प्रोफेसर हैं टीचर्स।\nIII. कुछ प्रोफेसर्स मेंटॉर हैं।",
+    "options": [
+      "Both conclusions I and II follow.",
+      "Both conclusions I and III follow.",
+      "Only conclusion I follows.",
+      "Both conclusions II and III follow."
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार पहला और तीसरा निष्कर्ष सत्य हैं।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "508d956b1386",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'LANDS' is written as '10' and 'TRAM' is written as '13'. How will 'TASTE' be written in that language?",
+    "options": [
+      "17",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के स्थानीय मानों के योग को शब्दों में कुल अक्षरों की संख्या से विभाजित किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e60cf0ac697c",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक ही पासे की दो अलग-अलग स्थितियों को दिखाया गया है। उस अक्षर का चयन कीजिए जो T अक्षर वाली फलक के विपरीत फलक पर होगी?",
+    "options": [
+      "U",
+      "P",
+      "Q",
+      "R"
+    ],
+    "answer": 2,
+    "explanation": "दोनों पासा में Q कॉमन है, क्लॉकवाइज घुमाने पर T का विपरीत P प्राप्त होता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The image showing the dice faces is missing."
+    }
+  },
+  {
+    "id": "efd941d4b8e9",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "Four letter-clusters pairs have been given, out of which three are alike in some manner and one is different. Select the letter-cluster pair that is different.\nचार अक्षर-समुग्म युग्म दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। उस अक्षर-समुह युग्म का चयन कीजिए जो भिन्न है।\n1) TAPE : VWRA\n2) NEST : PAUO\n3) SILK : UENG\n4) PAGE : RWIA",
+    "options": [
+      "1) TAPE : VWRA",
+      "2) NEST : PAUO",
+      "3) SILK : UENG",
+      "4) PAGE : RWIA"
+    ],
+    "answer": 2,
+    "explanation": "पहले अक्षर में +2, -4, +2, -4 का पैटर्न सभी में लगता है सिवाय विकल्प 2 के।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "e81aec6d7dee",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "If 2 is added to each odd digit and 1 is subtracted from each even digit in the number 5317846, what will be the sum of the digits which are second from the left and second from the right, in the number thus formed?\nयदि संख्या 5317846 में प्रत्येक विषम अंक में 2 जोड़ा जाता है और प्रत्येक सम अंक से 1 घटाया जाता है, तो इस प्रकार बनी संख्या में बाएं से दूसरे और दाएं से दूसरे अंक का योग कितना होगा?",
+    "options": [
+      "1) 12",
+      "2) 11",
+      "3) 10",
+      "4) 8"
+    ],
+    "answer": 4,
+    "explanation": "नंबर में परिवर्तन करने के बाद बाएं से दूसरा 5 और दाएं से दूसरा 3 आता है, जिनका योग 8 है।",
+    "topic": "Number Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "6699af1eee71",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "In a certain code language, if BRAVE is written as FWDSC, then how is ACRON written in that code?\nएक निश्चित कूट भाषा में, यदि BRAVE को FWDSC के रूप में लिखा जाता है, तो उस कूट भाषा में ACRON को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "1) BEUSS",
+      "2) BPSDO",
+      "3) OPUDB",
+      "4) DBSOP"
+    ],
+    "answer": 3,
+    "explanation": "मध्य अक्षर में +3 और बाकी अक्षरों में +1 जोड़ने पर कूट बनता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c1efe2e67c85",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "In a certain code language, 'FLOOD' is written as '25', and 'HINT' is written as '15'. How will 'FAST' be written in that language?\nएक निश्चित कूट भाषा में, 'FLOOD' को '25' के रूप में लिखा जाता है और 'HINT' को '15' के रूप में लिखा जाता है। उसी भाषा में 'FAST' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "1) 78",
+      "2) 18",
+      "3) 64",
+      "4) 60"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के स्थानीय मानों के योग को उल्टा (reverse) करके लिखा गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c4c1a65446a4",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "If '+' means '-', '-' means '×', '×' means '÷', and '÷' means '+'. Which of the following will be the value of the expression?\n125 - 25 ÷ 3 + 14 × 36",
+    "options": [
+      "1) 43",
+      "2) 48",
+      "3) 37",
+      "4) 35"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए समीकरण में चिन्ह बदलकर बॉडमास नियम से हल करने पर उत्तर 37 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "15b93b58fcb7",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\n62498, 61874, ?, 60644, 60038, 59438",
+    "options": [
+      "1) 61256",
+      "2) 61656",
+      "3) 60544",
+      "4) 60446"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के बीच 6 की टेबल के अनुसार अंतर कम हो रहा है (624, 618, 612...)।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ad2a9fcd23de",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets.\n(17, 35, 72)\n(21, 15, 31, 64)",
+    "options": [
+      "1) (11, 24, 50)",
+      "2) (15, 31, 64)",
+      "3) (18, 36, 110)",
+      "4) (12, 25, 50)"
+    ],
+    "answer": 2,
+    "explanation": "पहली दो संख्याओं का अंतर लेकर 4 से गुणा करने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Number Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b0c57bf8ba18",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q3. Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. दिए गए विकल्पों में से उस अक्षर-समूह को चुनिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिन्ह (?) को प्रतिस्थापित कर सकता है। acbd, fheg, ikjl, npmo, ?, vxuW 1) rtqs 2) rtsu 3) prqs 4) qsrt",
+    "options": [
+      "rtqs",
+      "rtsu",
+      "prqs",
+      "qsrt"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में अक्षरों के बीच +5 और +3 का पैटर्न चल रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6ce604c93e61",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q4. How many squares are there in the given figure? दी गई आकृति में कितने वर्ग हैं? 1) 20 2) 18 3) 12 4) 24",
+    "options": [
+      "20",
+      "18",
+      "12",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "आकृति में कुल 18 वर्ग हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Figure missing"
+    }
+  },
+  {
+    "id": "16296bdf25d4",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q5. Directions: Which of the following symbols should be placed in the blank spaces respectively (in the same order from left to right) in order to complete the given expression in such a manner that 'F < C' and 'T > F' definitely holds true. निर्देश: दिए गए व्यंजक को पूरा करने के लिए निम्नलिखित में से कौन से चिन्हों को क्रमशः रिक्त स्थानों में (बाएं से दाएं समान क्रम में) रखा जाना चाहिए ताकि 'F < C' और 'T > F' निश्चित रूप से सत्य हो। Statement: कथन: T ≥ P _ F _ G = C 1) >, < 2) ≤, ≥ 3) <, > 4) ≥, ≤",
+    "options": [
+      ">, <",
+      "≤, ≥",
+      "<, >",
+      "≥, ≤"
+    ],
+    "answer": 1,
+    "explanation": "चिन्हों को रखने पर 'F < C' और 'T > F' की शर्तें पूरी होती हैं।",
+    "topic": "Inequality",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "ece33a3fec69",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q9. Evaluate the following expression: निम्नलिखित व्यंजक का मान ज्ञात कीजिए: |100-(10x6+25÷5)+10| mod 8 1) 3 2) 2 3) 5 4) 4",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "बोर्डमास नियम का पालन करते हुए व्यंजक को हल करने पर शेषफल 5 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "aba12d1d26ec",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q10. Three different positions of the same dice are shown. Select the symbol that will be on the face opposite to the one showing '@'. एक ही पासे की तीन स्थितियों को नीचे दर्शाया गया है। उस चिह्न का चयन कीजिए जो '@' प्रतीक वाले फलक के विपरीत फलक पर होगा। 1) < 2) # 3) & 4) !",
+    "options": [
+      "<",
+      "#",
+      "&",
+      "!"
+    ],
+    "answer": 2,
+    "explanation": "पासे की स्थितियों का विश्लेषण करने पर '@' के विपरीत '#' चिन्ह आता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "rule",
+      "note": "option khali"
+    }
+  },
+  {
+    "id": "6cf7fa82d9eb",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q11. Replace the question mark with an option that follows the same logic applied in the first pair. प्रश्नवाचक चिह्न को उस विकल्प से प्रतिस्थापित कीजिए जो पहले युग्म में लागू तर्क का अनुसरण करता है। MAGIC : PDGGA :: QUOTE : ?? 1) TYOSC 2) TXORC 3) TYORD 4) TXOSD",
+    "options": [
+      "TYOSC",
+      "TXORC",
+      "TYORD",
+      "TXOSD"
+    ],
+    "answer": 2,
+    "explanation": "तर्क के अनुसार अक्षरों में +3, +3, -2, -2 का पैटर्न लागू होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "390e5303f223",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q13. 'A + B' means 'A is the sister of B' 'A @ B' means 'A is the son of B' 'A # B' means 'A is the father of B' 'A % B' means 'A is the daughter of B' If H # K + U + T @ M % G + N, then how is G related to U? यदि H # K + U + T @ M % G + N है, तो G, U से किस प्रकार संबंधित है? 1) Paternal grandmother / दादी 2) Maternal grandmother / नानी 3) Paternal grandfather / दादा 4) Maternal grandfather / नाना",
+    "options": [
+      "Paternal grandmother / दादी",
+      "Maternal grandmother / नानी",
+      "Paternal grandfather / दादा",
+      "Maternal grandfather / नाना"
+    ],
+    "answer": 2,
+    "explanation": "रक्त संबंधों के विश्लेषण से पता चलता है कि G, U की नानी है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Options do not match the correct relation."
+    }
+  },
+  {
+    "id": "c126fdd598f7",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q14. Of the given three questions, the first two are solved on the basis of a certain system, where the function of ◊ and ♡ remains the same. On the same basis, what does the question mark (?) stand for in the third equation? दिए गए तीन प्रश्नों में से, पहले दो को एक निश्चित प्रणाली के आधार पर हल किया गया है, जहाँ ◊ और ♡ का कार्य समान रहता है। उसी आधार पर, तीसरे समीकरण में प्रश्न चिह्न (?) का क्या अर्थ है? 1. A ◊ B = A^2 x B ÷ 2 2. A ♡ B = A + B^2 3. (4 ◊ 6) ♡ 2 = ? 1) 52 2) 800 3) 80 4) 20",
+    "options": [
+      "52",
+      "800",
+      "80",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए नियमों के अनुसार समीकरण को हल करने पर 52 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "7d10a4536d37",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q15. Shiv started from his office and walked 15 m towards the south. He then turned right and walked 20 m. He then turned right again and walked 15 m. He then turned left and walked another 15 m to reach the place where his car is parked. How far and in which direction is the car parked from the office? शिव ने अपने कार्यालय से चलना शुरू किया और 15 मीटर दक्षिण की ओर चला। फिर वह दाएं मुड़ा और 20 मीटर चला। फिर वह दाएं मुड़ा और 15 मीटर चला। फिर वह बाएं मुड़ा और 15 मीटर चलकर उस स्थान पर पहुंचा, जहां उसकी कार खड़ी है। कार कार्यालय से कितनी दूर और किस दिशा में खड़ी है? 1) 35 meters West / 35 मीटर पश्चिम में 2) 68 meters South-East / 68 मीटर दक्षिण-पूर्व 3) 35 meters West / 35 मीटर पश्चिम में 4) 20 meters North / 20 मीटर उत्तर में",
+    "options": [
+      "35 meters West / 35 मीटर पश्चिम में",
+      "68 meters South-East / 68 मीटर दक्षिण-पूर्व",
+      "35 meters West / 35 मीटर पश्चिम में",
+      "20 meters North / 20 मीटर उत्तर में"
+    ],
+    "answer": 3,
+    "explanation": "दिशा और दूरी के अनुसार कार कार्यालय से 35 मीटर पश्चिम में है।",
+    "topic": "Direction Sense",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "78189742cac7",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q16. Find the number that should replace the question mark. वह संख्या चुनिए जिसे प्रश्न चिह्न (?) के स्थान पर रखा जा सकता है। 1) 41 2) 42 3) 43 4) 44",
+    "options": [
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "answer": 4,
+    "explanation": "आकृतियों में संख्याओं के बीच एक निश्चित पैटर्न (एक-एक का अंतर) है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Question image/figure missing."
+    }
+  },
+  {
+    "id": "0097574b1139",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q18. In a certain code language, 'BR-EW' is coded as '8', 'CA-LF' is coded as '14'. What is the code for 'DA-WN' in that code language? एक निश्चित कूट भाषा में, 'BR-EW' का कूट '8' है, 'CA-LF' का कूट '14' है। उसी कूट भाषा में 'DA-WN' का कूट क्या है? 1) 30 2) 32 3) 34 4) 36",
+    "options": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के मानों के आधार पर गणना करने पर 'DA-WN' का कूट 32 आता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "a6db80dfc942",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q21. Seven children A, B, C, D, E, F and G are standing in a queue from top to bottom. E is at fifth place. Only C is between A and B. G is at bottom. B is three places after F. What is the position of D from top? सात बच्चे A, B, C, D, E, F और G एक पंक्ति में शीर्ष से तल के अनुसार खड़े हुए हैं। E पांचवें स्थान पर है। A और B के मध्य में केवल C है। G तल पर है। B, F के तीन स्थान बाद में है। शीर्ष से D की स्थिति क्या है? 1) Sixth / छठा 2) Fourth / चौथा 3) Second / दूसरी 4) Last / अंतिम",
+    "options": [
+      "Sixth / छठा",
+      "Fourth / चौथा",
+      "Second / दूसरी",
+      "Last / अंतिम"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शर्तों के अनुसार व्यवस्थित करने पर D छठे स्थान पर आता है।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "f41700548daf",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q23. In a certain code language, 'Space Thee Bliss' is 'js jk th', 'Bliss Youth Last' is 'th cu wn', 'River Last God' is 'cu gd ap', 'Bliss Thee Bad' is 'jk th if'. How will 'Bliss Thee Youth' be written in that language? एक निश्चित कूट भाषा में, 'Space Thee Bliss' को 'js jk th' के रूप में लिखा जाता है, 'Bliss Youth Last' को 'th cu wn' के रूप में लिखा जाता है, 'River Last God' को 'cu gd ap' के रूप में लिखा जाता है, 'Bliss Thee Bad' को 'jk th if' के रूप में लिखा जाता है। उस भाषा में 'Bliss Thee Youth' को किस प्रकार लिखा जाएगा? 1) th cu wn 2) th jk wn 3) th jk gd 4) th jk wn",
+    "options": [
+      "th cu wn",
+      "th jk wn",
+      "th jk gd",
+      "th jk wn"
+    ],
+    "answer": 2,
+    "explanation": "शब्दों के कूट का विश्लेषण करने पर 'Bliss Thee Youth' का कूट 'th jk wn' प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "5a49cd5d778f",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "यदि x + y + z = 0, और x^2 + y^2 + z^2 = 32 है, तो xy + yz + xz का मान ज्ञात कीजिए।",
+    "options": [
+      "-16",
+      "16",
+      "-32",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "सर्वसमिका (x+y+z)^2 का उपयोग करके मान -16 प्राप्त होता है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "34fa4c4cbee7",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "यदि cos A = 12/13 और sin B = 5/13 है, तो sin A cos B + cos A sin B ज्ञात कीजिए:",
+    "options": [
+      "60/169",
+      "13/169",
+      "120/169",
+      "5/13"
+    ],
+    "answer": 3,
+    "explanation": "त्रिकोणमितीय अनुपातों के मान रखकर sin(A+B) के सूत्र का उपयोग करते हैं।",
+    "topic": "Trigonometry",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "cbae78fa2ae8",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक विक्रेता ₹ 120 में 10 सेब खरीदता है और उन्हें ₹ 100 में 8 सेब बेचता है। उसका लाभ या हानि प्रतिशत क्या है?",
+    "options": [
+      "4.17% profit / 4.17% लाभ",
+      "4.17% loss / 4.17% हानि",
+      "5.27% profit / 5.27% लाभ",
+      "5.27% loss / 5.27% हानि"
+    ],
+    "answer": 1,
+    "explanation": "क्रय मूल्य और विक्रय मूल्य की तुलना करके प्रतिशत लाभ निकाला जाता है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ad709160e8a9",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "A और B के पास कुल ₹ 9000 है। यदि A की धनराशि का 4/11 भाग, B की धनराशि के 3/5 बराबर है, तो A के पास कितनी धनराशि है?",
+    "options": [
+      "Rs. 5603.8 / ₹ 5603.8",
+      "Rs. 6000 / ₹ 6000",
+      "Rs. 4013 / ₹ 4013",
+      "Rs. 3478.5 / ₹ 3478.5"
+    ],
+    "answer": 1,
+    "explanation": "दी गई समीकरणों को हल करके A और B की राशि का अनुपात ज्ञात करते हैं।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "16b72dbf32a4",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "A एक कार्य को 10 दिनों में पूरा कर सकता है और B उस कार्य को 15 दिनों में पूरा कर सकता है। A कार्य शुरू करता है और 4 दिनों तक कार्य करता है, उसके बाद B, A के साथ शामिल हो जाता है। वे कार्य पूरा करने के लिए कितने अतिरिक्त दिन लेंगे?",
+    "options": [
+      "3.6 days",
+      "2.8 days",
+      "7.8 days",
+      "1.4 days"
+    ],
+    "answer": 1,
+    "explanation": "A द्वारा 4 दिन में किए गए काम को कुल काम से घटाकर शेष काम दोनों की संयुक्त क्षमता से विभाजित करते हैं।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "65412815cbdb",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक धनराशि साधारण ब्याज की एक निश्चित दर पर 4 वर्षों में ₹6,720 और 6 वर्षों में ₹7,680 हो जाती है। वार्षिक ब्याज दर क्या है?",
+    "options": [
+      "8%",
+      "9%",
+      "10%",
+      "12%"
+    ],
+    "answer": 3,
+    "explanation": "2 वर्षों का साधारण ब्याज निकालकर मूलधन और फिर दर ज्ञात करते हैं।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "3c6814191de5",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक ठोस अर्द्धगोलाकार ब्लॉक को पिघलाकर समान त्रिज्या का एक बेलन बनाया जाता है। बेलन की ऊँचाई, अर्द्धगोले की त्रिज्या का कितना भाग है?",
+    "options": [
+      "2/3",
+      "3/2",
+      "1/4",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "अर्द्धगोले का आयतन और बेलन का आयतन बराबर रखकर ऊँचाई निकालते हैं।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "800e77fa3824",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "Find the value of k such that the quadratic equation x^2 + kx + 16 = 0 has real and distinct roots.",
+    "options": [
+      "k > 8",
+      "k > 5",
+      "k < -7",
+      "k < -9"
+    ],
+    "answer": 1,
+    "explanation": "वास्तविक और भिन्न मूलों के लिए विविक्तकर D > 0 (b^2 - 4ac > 0) होना चाहिए।",
+    "topic": "Algebra",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Roots are real and distinct when k < -8 or k > 8, options only have one inequality."
+    }
   }
 ]

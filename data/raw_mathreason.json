@@ -1993,5 +1993,1100 @@
     "answer": 4,
     "explanation": "वर्षों और महीनों के कुल विषम दिनों की गणना करने पर रविवार प्राप्त होता है।",
     "topic": "Calendar"
+  },
+  {
+    "id": "27af6f421e9e",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक कूट भाषा में 'TEPID' को 'GVKRW' के रूप में लिखा जाता है, 'FREQUENT' को 'UIVJFVMG' के रूप में लिखा जाता है, उस भाषा में 'SPORADIC' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "HKLIZYRX",
+      "HKLIZWRX",
+      "WRYZHKLO",
+      "HRLWIZXK"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए शब्दों में अक्षरों को उनके विपरीत (opposite) अक्षरों से प्रतिस्थापित किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b696a85c550f",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक व्यक्ति के चित्र की ओर इशारा करते हुए, हेमंत ने कहा, 'वह मेरी मां की बेटी के पिता के पिता हैं।' चित्र में उपस्थित व्यक्ति हेमंत की बहन से किस प्रकार संबंधित है?",
+    "options": [
+      "Uncle (अंकेल)",
+      "Paternal grandfather (पैटर्नल ग्रैंडफादर)",
+      "Father (पिता)",
+      "Maternal grandfather (मैटर्नल ग्रैंडफादर)"
+    ],
+    "answer": 2,
+    "explanation": "हेमंत की माँ की बेटी यानी हेमंत की बहन, और उसके पिता यानी हेमंत के पिता, जिनके पिता दादा (पैटर्नल ग्रैंडफादर) होते हैं।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "ea85bef26aa8",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक कूट भाषा में, 'MERCURY' को 'NGUGXTZ' के रूप में लिखा जाता है। समान भाषा में 'JUPITER' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "KVQJVGS",
+      "KSWLWGS",
+      "KVQJUFS",
+      "KWSMWGS"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों में क्रमिक रूप से +1, +2, +3, +4, +3, +2, +1 जोड़ा गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "144c91355e0e",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक अनुक्रम दिया गया है, जिसमें से एक पद लुप्त है। दिए गए विकल्पों में से वह सही विकल्प चुनिए, जो अनुक्रम को पूरा करेगा।\nROCK, UKFG, XGIC, ACLY, ?",
+    "options": [
+      "DZPS",
+      "DYOU",
+      "EASU",
+      "CROP"
+    ],
+    "answer": 2,
+    "explanation": "पहला अक्षर +3 बढ़ता है और दूसरा अक्षर -4 घटता है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "18fba6553307",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "इस प्रश्न में दो कथन दिए गए हैं, और दो निष्कर्ष हैं। I और II। आपको यह विचार करना है कि कथन सत्य हैं भले ही वे सामान्यतः ज्ञात तथ्यों से असंगत प्रतीत होते हैं। आपको यह निर्णय करना है कि इनमें से कौन सा कथन सत्य है यदि यह इस कथन का अनुसरण करती है।\nकथन:\n1. सभी बेबीज़ टॉय हैं।\n2. सभी चिल्ड्रन टॉय हैं।\nनिष्कर्ष:\nI. कुछ बच्चे टॉय हैं।\nII. कोई भी बच्चे शिशु नहीं है।",
+    "options": [
+      "केवल निष्कर्ष I फॉलोव्स",
+      "केवल निष्कर्ष II फॉलोव्स",
+      "या तो I या II फॉलोव्स",
+      "न तो निष्कर्ष I न ही II फॉलोव्स"
+    ],
+    "answer": 3,
+    "explanation": "कथन सकारात्मक हैं और निष्कर्षों में एक सकारात्मक तथा एक नकारात्मक पूरक जोड़ा है, इसलिए या तो I या II सही होगा।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "61c0c397c4d1",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "उस विकल्प का चयन कीजिए, जो तीसरे पद से उसी प्रकार संबंधित है जिस प्रकार दूसरा पद, पहले पद से सम्बन्धित है और छठा पद, पांचवें पद से सम्बन्धित है।\n132 : 99 :: 112 : ? :: 96 : 72",
+    "options": [
+      "89",
+      "84",
+      "80",
+      "78"
+    ],
+    "answer": 2,
+    "explanation": "संख्या को 3 से भाग देकर उसमें वही संख्या जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "195bbaff19d0",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "दिए गए विकल्पों में से उस संख्या का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित कर सके।\n18, 34, 40, 78, 84, 166, 172, ?",
+    "options": [
+      "344",
+      "342",
+      "324",
+      "322"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में गुणा 2 और -2 का पैटर्न चल रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "0b0994b78294",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "उस विकल्प का चयन कीजिए, जो उन अक्षरों को दर्शाता है, जिसे नीचे दिए गए रिक्त स्थान में बाएं से दाएं क्रमिक रूप से रखे जाने पर अक्षर श्रृंखला पूरी हो जायेगी।\nQ___T_IFT__FTQ_FTQIFT",
+    "options": [
+      "IQFQII",
+      "IFOQII",
+      "IFIIFF",
+      "IFQQFF"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों का समूह 'QIFTO' या निश्चित आवृति में पुनरावृत्ति करता है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "49d107b9c635",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "चिह्नों को क्रमिक रूप से बदलने और दिए गए समीकरण को संतुलित करने के लिए गणितीय चिह्नों के सही संयोजन का चयन करें।\n8 * 2 * 2 * 2 * 2 = 8",
+    "options": [
+      "*, +, -, ÷",
+      "-, ÷, +, *",
+      "*, ÷, +, -",
+      "÷, +, -, *"
+    ],
+    "answer": 3,
+    "explanation": "बोर्डमास नियम और विकल्पों के मान रखने पर समीकरण संतुष्ट होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "f99cd05177db",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "निम्नलिखित प्रश्न में दी गयी श्रृंखला में से लुप्त संख्या को चुनिए।\n41, 64, 110, 202, 386, ?",
+    "options": [
+      "754",
+      "876",
+      "972",
+      "927"
+    ],
+    "answer": 1,
+    "explanation": "अंतर क्रमशः 23, 46, 92, 184 और 368 है, जो दो गुना बढ़ता जाता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "fd0bb4beae90",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "पंकज, राजेश और सपना का बेटा है, जबकि दीपा, शीला जो प्रकाश और सपना की मां हैं, की एकमात्र पोती/नातिनी है। यदि प्रकाश अविवाहित है और राजेश की पत्नी का भाई है, तो पंकज, दीपा से कैसे संबंधित है?",
+    "options": [
+      "Paternal Uncle (चाचा)",
+      "Brother (भाई)",
+      "Grandfather (दादा)",
+      "Maternal Uncle (मामा)"
+    ],
+    "answer": 2,
+    "explanation": "प्रकाश और सपना भाई-बहन हैं, और पंकज सपना का बेटा है, अतः पंकज दीपा का भाई होगा।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "f02341470f84",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "दिए गए समूह को बाएं से दाएं पढ़ने पर, ऐसे कितने व्यंजन हैं जिनके ठीक बाद एक स्वर आता है?\n(Left) ATGH@7DOGKI7#PE41D&GOH4@31KMBUCD (Right)",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "बाएं से दाएं पढ़ने पर ऐसे 5 व्यंजन हैं जिनके तुरंत बाद स्वर आता है।",
+    "topic": "Series"
+  },
+  {
+    "id": "8f0820077ce5",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "प्रश्न चिह्न के स्थान पर वह विकल्प रखें जो पहले युग्म में अनुसरण तर्क का अनुसरण करता है।\nLiquidate : Owe :: Usurp : ??",
+    "options": [
+      "Appropriate (उपयुक्त)",
+      "Seize (ज़ब्त)",
+      "Take (लेना)",
+      "Release (मुक्त करना)"
+    ],
+    "answer": 4,
+    "explanation": "लिक्विडेट का विपरीत अर्थ है, उसी प्रकार उजर्प का विपरीत अर्थ रिलीज (मुक्त करना) है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "f837eadc49e4",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। मान लीजिए कि कथनों में दी गई जानकारी सत्य है, भले ही यह सामान्यतः ज्ञात तथ्यों से असंगत प्रतीत होती हो। फिर यह निर्णय लीजिए कि दिए गए निष्कर्षों में से कौन-सा निष्कर्ष कथनों का तार्किक रूप से अनुसरण करता है।\nकथन:\nI. कुछ शिक्षक हैं मेंटॉर हैं।\nII. कुछ मेंटॉर हैं लेक्चरर।\nIII. सभी द लेक्चरर आ प्रोफेसर्स।\nनिष्कर्ष:\nI. कुछ लेक्चरर हैं मेंटॉर हैं।\nII. कुछ प्रोफेसर हैं टीचर्स।\nIII. कुछ प्रोफेसर्स मेंटॉर हैं।",
+    "options": [
+      "Both conclusions I and II follow.",
+      "Both conclusions I and III follow.",
+      "Only conclusion I follows.",
+      "Both conclusions II and III follow."
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार पहला और तीसरा निष्कर्ष सत्य हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "508d956b1386",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'LANDS' is written as '10' and 'TRAM' is written as '13'. How will 'TASTE' be written in that language?",
+    "options": [
+      "17",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के स्थानीय मानों के योग को शब्दों में कुल अक्षरों की संख्या से विभाजित किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "1ce9b2d01b9f",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "L, M, N, D, E, F और G एक वृत्ताकार मेज के चारों ओर केंद्र के सम्मुख होकर बैठे हैं (ज़रूरी नहीं कि इसी क्रम में हों)। G के बाएँ से गिनने पर F और N के बीच केवल तीन लोग हैं। L के बाएँ से गिनने पर L और E के बीच केवल तीन लोग हैं। G के बाएँ से गिनने पर G और D के बीच केवल तीन लोग हैं। D, N के ठीक बाये बैठा है। M, E का निकटतम पड़ोसी नहीं है। M के दाएँ से तीसरे स्थान पर कौन बैठा है?",
+    "options": [
+      "F",
+      "D",
+      "G",
+      "E"
+    ],
+    "answer": 1,
+    "explanation": "वृत्ताकार मेज पर बैठने की स्थिति के अनुसार M के दाएँ से तीसरा व्यक्ति F है।",
+    "topic": "Sitting Arrangement"
+  },
+  {
+    "id": "e60cf0ac697c",
+    "video": "KkLxC6g6P3I",
+    "book": "mathreason",
+    "q": "एक ही पासे की दो अलग-अलग स्थितियों को दिखाया गया है। उस अक्षर का चयन कीजिए जो T अक्षर वाली फलक के विपरीत फलक पर होगी?",
+    "options": [
+      "U",
+      "P",
+      "Q",
+      "R"
+    ],
+    "answer": 2,
+    "explanation": "दोनों पासा में Q कॉमन है, क्लॉकवाइज घुमाने पर T का विपरीत P प्राप्त होता है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "efd941d4b8e9",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "Four letter-clusters pairs have been given, out of which three are alike in some manner and one is different. Select the letter-cluster pair that is different.\nचार अक्षर-समुग्म युग्म दिए गए हैं, जिनमें से तीन किसी न किसी रूप में एक जैसे हैं और एक भिन्न है। उस अक्षर-समुह युग्म का चयन कीजिए जो भिन्न है।\n1) TAPE : VWRA\n2) NEST : PAUO\n3) SILK : UENG\n4) PAGE : RWIA",
+    "options": [
+      "1) TAPE : VWRA",
+      "2) NEST : PAUO",
+      "3) SILK : UENG",
+      "4) PAGE : RWIA"
+    ],
+    "answer": 2,
+    "explanation": "पहले अक्षर में +2, -4, +2, -4 का पैटर्न सभी में लगता है सिवाय विकल्प 2 के।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "2839b2e93ef2",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "In the following question, select the odd word pair from the given alternatives.\nनिम्नलिखित प्रश्न में, दिए गए विकल्पों में से बेजोड़ शब्द युग्म का चयन कीजिए।\n1) Architect - Design / वास्तुकार - डिज़ाइन\n2) Furniture - Wood / फर्नीचर - लकड़ी\n3) Shoes - Leather / जूते - चमड़ा\n4) Clothes - Fiber / कपड़े - फाइबर",
+    "options": [
+      "1) Architect - Design / वास्तुकार - डिज़ाइन",
+      "2) Furniture - Wood / फर्नीचर - लकड़ी",
+      "3) Shoes - Leather / जूते - चमड़ा",
+      "4) Clothes - Fiber / कपड़े - फाइबर"
+    ],
+    "answer": 1,
+    "explanation": "विकल्प 1 को छोड़कर बाकी सभी में वस्तु और उसके निर्माण की सामग्री दी गई है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "10b9153a78ec",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "If the value of '12 - 3' is equal to 36, the value of '21 + 3' is equal to 7, the value of '17 x 2' is equal to 19 and the value of '15 ÷ 3' is equal to 12, then find the value of the following code.\n144 + 315 ÷ 35 × 16 - 17 = ?",
+    "options": [
+      "1) 165",
+      "2) 534",
+      "3) 407",
+      "4) 385"
+    ],
+    "answer": 3,
+    "explanation": "चिन्हों के अर्थ बदलकर दिए गए समीकरण को बॉडमास नियम से हल करने पर 407 आता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "e81aec6d7dee",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "If 2 is added to each odd digit and 1 is subtracted from each even digit in the number 5317846, what will be the sum of the digits which are second from the left and second from the right, in the number thus formed?\nयदि संख्या 5317846 में प्रत्येक विषम अंक में 2 जोड़ा जाता है और प्रत्येक सम अंक से 1 घटाया जाता है, तो इस प्रकार बनी संख्या में बाएं से दूसरे और दाएं से दूसरे अंक का योग कितना होगा?",
+    "options": [
+      "1) 12",
+      "2) 11",
+      "3) 10",
+      "4) 8"
+    ],
+    "answer": 4,
+    "explanation": "नंबर में परिवर्तन करने के बाद बाएं से दूसरा 5 और दाएं से दूसरा 3 आता है, जिनका योग 8 है।",
+    "topic": "Number Operations"
+  },
+  {
+    "id": "6699af1eee71",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "In a certain code language, if BRAVE is written as FWDSC, then how is ACRON written in that code?\nएक निश्चित कूट भाषा में, यदि BRAVE को FWDSC के रूप में लिखा जाता है, तो उस कूट भाषा में ACRON को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "1) BEUSS",
+      "2) BPSDO",
+      "3) OPUDB",
+      "4) DBSOP"
+    ],
+    "answer": 3,
+    "explanation": "मध्य अक्षर में +3 और बाकी अक्षरों में +1 जोड़ने पर कूट बनता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c1efe2e67c85",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "In a certain code language, 'FLOOD' is written as '25', and 'HINT' is written as '15'. How will 'FAST' be written in that language?\nएक निश्चित कूट भाषा में, 'FLOOD' को '25' के रूप में लिखा जाता है और 'HINT' को '15' के रूप में लिखा जाता है। उसी भाषा में 'FAST' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "1) 78",
+      "2) 18",
+      "3) 64",
+      "4) 60"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के स्थानीय मानों के योग को उल्टा (reverse) करके लिखा गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c4c1a65446a4",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "If '+' means '-', '-' means '×', '×' means '÷', and '÷' means '+'. Which of the following will be the value of the expression?\n125 - 25 ÷ 3 + 14 × 36",
+    "options": [
+      "1) 43",
+      "2) 48",
+      "3) 37",
+      "4) 35"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए समीकरण में चिन्ह बदलकर बॉडमास नियम से हल करने पर उत्तर 37 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "a2559a453b5e",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series?\nBDH, CEI, DFJ, EGK, FHL, ?",
+    "options": [
+      "1) GHJ",
+      "2) GKM",
+      "3) GHM",
+      "4) GIM"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर में +1 की क्रमिक वृद्धि की जा रही है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "15b93b58fcb7",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\n62498, 61874, ?, 60644, 60038, 59438",
+    "options": [
+      "1) 61256",
+      "2) 61656",
+      "3) 60544",
+      "4) 60446"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के बीच 6 की टेबल के अनुसार अंतर कम हो रहा है (624, 618, 612...)।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "ad2a9fcd23de",
+    "video": "_tozT1BjxC8",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets.\n(17, 35, 72)\n(21, 15, 31, 64)",
+    "options": [
+      "1) (11, 24, 50)",
+      "2) (15, 31, 64)",
+      "3) (18, 36, 110)",
+      "4) (12, 25, 50)"
+    ],
+    "answer": 2,
+    "explanation": "पहली दो संख्याओं का अंतर लेकर 4 से गुणा करने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "3d31853e2755",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q1. Find the odd set of letters form the given alternatives. दिए गए विकल्प में बेजोड़ समूह का चुनाव कीजिये। 1) QRS 2) MLK 3) WXY 4) FGH",
+    "options": [
+      "QRS",
+      "MLK",
+      "WXY",
+      "FGH"
+    ],
+    "answer": 2,
+    "explanation": "बाकी सभी में +1 का पैटर्न है, जबकि दूसरे विकल्प में -1 का पैटर्न है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "262be43ca334",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q2. The position of how many letters will change if each of the letters in the word 'CORNFLAKES' is re-arranged in the English alphabetical order from left to right? यदि शब्द 'CORNFLAKES' के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में बाएं से दाएं पुनर्व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति बदल जाएगी? 1) Nine / नौ 2) Seven / सात 3) Eight / आठ 4) Ten / दस",
+    "options": [
+      "Nine / नौ",
+      "Seven / सात",
+      "Eight / आठ",
+      "Ten / दस"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों को वर्णमाला क्रम में व्यवस्थित करने पर 8 अक्षरों की स्थिति बदल जाती है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "b0c57bf8ba18",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q3. Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. दिए गए विकल्पों में से उस अक्षर-समूह को चुनिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिन्ह (?) को प्रतिस्थापित कर सकता है। acbd, fheg, ikjl, npmo, ?, vxuW 1) rtqs 2) rtsu 3) prqs 4) qsrt",
+    "options": [
+      "rtqs",
+      "rtsu",
+      "prqs",
+      "qsrt"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में अक्षरों के बीच +5 और +3 का पैटर्न चल रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "6ce604c93e61",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q4. How many squares are there in the given figure? दी गई आकृति में कितने वर्ग हैं? 1) 20 2) 18 3) 12 4) 24",
+    "options": [
+      "20",
+      "18",
+      "12",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "आकृति में कुल 18 वर्ग हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "16296bdf25d4",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q5. Directions: Which of the following symbols should be placed in the blank spaces respectively (in the same order from left to right) in order to complete the given expression in such a manner that 'F < C' and 'T > F' definitely holds true. निर्देश: दिए गए व्यंजक को पूरा करने के लिए निम्नलिखित में से कौन से चिन्हों को क्रमशः रिक्त स्थानों में (बाएं से दाएं समान क्रम में) रखा जाना चाहिए ताकि 'F < C' और 'T > F' निश्चित रूप से सत्य हो। Statement: कथन: T ≥ P _ F _ G = C 1) >, < 2) ≤, ≥ 3) <, > 4) ≥, ≤",
+    "options": [
+      ">, <",
+      "≤, ≥",
+      "<, >",
+      "≥, ≤"
+    ],
+    "answer": 1,
+    "explanation": "चिन्हों को रखने पर 'F < C' और 'T > F' की शर्तें पूरी होती हैं।",
+    "topic": "Inequality"
+  },
+  {
+    "id": "b057345e86ce",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q8. In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. No T is R. II. Some K are R. III. No T is J. Conclusions: I. No K is J. II. Some J are not T. III. Some R are J. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both II and III follow / निष्कर्ष II और III दोनों अनुसरण करते हैं 4) Both I and III follow / निष्कर्ष I और III दोनों अनुसरण करते हैं",
+    "options": [
+      "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
+      "Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है",
+      "Both II and III follow / निष्कर्ष II और III दोनों अनुसरण करते हैं",
+      "Both I and III follow / निष्कर्ष I और III दोनों अनुसरण करते हैं"
+    ],
+    "answer": 2,
+    "explanation": "कथन के अनुसार केवल निष्कर्ष II तार्किक रूप से अनुसरण करता है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "ece33a3fec69",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q9. Evaluate the following expression: निम्नलिखित व्यंजक का मान ज्ञात कीजिए: |100-(10x6+25÷5)+10| mod 8 1) 3 2) 2 3) 5 4) 4",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "बोर्डमास नियम का पालन करते हुए व्यंजक को हल करने पर शेषफल 5 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "aba12d1d26ec",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q10. Three different positions of the same dice are shown. Select the symbol that will be on the face opposite to the one showing '@'. एक ही पासे की तीन स्थितियों को नीचे दर्शाया गया है। उस चिह्न का चयन कीजिए जो '@' प्रतीक वाले फलक के विपरीत फलक पर होगा। 1) < 2) # 3) & 4) !",
+    "options": [
+      "<",
+      "#",
+      "&",
+      "!"
+    ],
+    "answer": 2,
+    "explanation": "पासे की स्थितियों का विश्लेषण करने पर '@' के विपरीत '#' चिन्ह आता है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "6cf7fa82d9eb",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q11. Replace the question mark with an option that follows the same logic applied in the first pair. प्रश्नवाचक चिह्न को उस विकल्प से प्रतिस्थापित कीजिए जो पहले युग्म में लागू तर्क का अनुसरण करता है। MAGIC : PDGGA :: QUOTE : ?? 1) TYOSC 2) TXORC 3) TYORD 4) TXOSD",
+    "options": [
+      "TYOSC",
+      "TXORC",
+      "TYORD",
+      "TXOSD"
+    ],
+    "answer": 2,
+    "explanation": "तर्क के अनुसार अक्षरों में +3, +3, -2, -2 का पैटर्न लागू होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "51bcb92d4deb",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q12. In this question, two statements, I and II, have been given. These statements maybe independent causes, or effects of independent causes or a common cause. One of the statements maybe the effect of the other statement. Read both the statements and select the correct answer. I. Most teachers of school X have left the school and joined school Y. II. The football team of school X has won the champion's trophy in the inter-city football championship. 1) Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं। 2) I is the cause and II is its possible effect. / I कारण है और II इसका संभावित प्रभाव है। 3) II is the cause and I is its possible effect. / II कारण है और I इसका संभावित प्रभाव है। 4) Both I and II are effects of a common cause. / I और II दोनों एक सामान्य कारण के प्रभाव हैं।",
+    "options": [
+      "Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं।",
+      "I is the cause and II is its possible effect. / I कारण है और II इसका संभावित प्रभाव है।",
+      "II is the cause and I is its possible effect. / II कारण है और I इसका संभावित प्रभाव है।",
+      "Both I and II are effects of a common cause. / I और II दोनों एक सामान्य कारण के प्रभाव हैं।"
+    ],
+    "answer": 1,
+    "explanation": "दोनों कथन अलग-अलग घटनाओं के स्वतंत्र प्रभाव हैं।",
+    "topic": "Cause and Effect"
+  },
+  {
+    "id": "390e5303f223",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q13. 'A + B' means 'A is the sister of B' 'A @ B' means 'A is the son of B' 'A # B' means 'A is the father of B' 'A % B' means 'A is the daughter of B' If H # K + U + T @ M % G + N, then how is G related to U? यदि H # K + U + T @ M % G + N है, तो G, U से किस प्रकार संबंधित है? 1) Paternal grandmother / दादी 2) Maternal grandmother / नानी 3) Paternal grandfather / दादा 4) Maternal grandfather / नाना",
+    "options": [
+      "Paternal grandmother / दादी",
+      "Maternal grandmother / नानी",
+      "Paternal grandfather / दादा",
+      "Maternal grandfather / नाना"
+    ],
+    "answer": 2,
+    "explanation": "रक्त संबंधों के विश्लेषण से पता चलता है कि G, U की नानी है।",
+    "topic": "Blood Relations"
+  },
+  {
+    "id": "c126fdd598f7",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q14. Of the given three questions, the first two are solved on the basis of a certain system, where the function of ◊ and ♡ remains the same. On the same basis, what does the question mark (?) stand for in the third equation? दिए गए तीन प्रश्नों में से, पहले दो को एक निश्चित प्रणाली के आधार पर हल किया गया है, जहाँ ◊ और ♡ का कार्य समान रहता है। उसी आधार पर, तीसरे समीकरण में प्रश्न चिह्न (?) का क्या अर्थ है? 1. A ◊ B = A^2 x B ÷ 2 2. A ♡ B = A + B^2 3. (4 ◊ 6) ♡ 2 = ? 1) 52 2) 800 3) 80 4) 20",
+    "options": [
+      "52",
+      "800",
+      "80",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए नियमों के अनुसार समीकरण को हल करने पर 52 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "7d10a4536d37",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q15. Shiv started from his office and walked 15 m towards the south. He then turned right and walked 20 m. He then turned right again and walked 15 m. He then turned left and walked another 15 m to reach the place where his car is parked. How far and in which direction is the car parked from the office? शिव ने अपने कार्यालय से चलना शुरू किया और 15 मीटर दक्षिण की ओर चला। फिर वह दाएं मुड़ा और 20 मीटर चला। फिर वह दाएं मुड़ा और 15 मीटर चला। फिर वह बाएं मुड़ा और 15 मीटर चलकर उस स्थान पर पहुंचा, जहां उसकी कार खड़ी है। कार कार्यालय से कितनी दूर और किस दिशा में खड़ी है? 1) 35 meters West / 35 मीटर पश्चिम में 2) 68 meters South-East / 68 मीटर दक्षिण-पूर्व 3) 35 meters West / 35 मीटर पश्चिम में 4) 20 meters North / 20 मीटर उत्तर में",
+    "options": [
+      "35 meters West / 35 मीटर पश्चिम में",
+      "68 meters South-East / 68 मीटर दक्षिण-पूर्व",
+      "35 meters West / 35 मीटर पश्चिम में",
+      "20 meters North / 20 मीटर उत्तर में"
+    ],
+    "answer": 3,
+    "explanation": "दिशा और दूरी के अनुसार कार कार्यालय से 35 मीटर पश्चिम में है।",
+    "topic": "Direction Sense"
+  },
+  {
+    "id": "78189742cac7",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q16. Find the number that should replace the question mark. वह संख्या चुनिए जिसे प्रश्न चिह्न (?) के स्थान पर रखा जा सकता है। 1) 41 2) 42 3) 43 4) 44",
+    "options": [
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "answer": 4,
+    "explanation": "आकृतियों में संख्याओं के बीच एक निश्चित पैटर्न (एक-एक का अंतर) है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "1da6982aa3af",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q17. Select the word-pair in which the two words are related in the same way as the two words in the following word-pair. Paleontology : Fossils :: ? : ? उस शब्द-युग्म का चयन कीजिए, जिसमें दोनों शब्द उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित शब्द-युग्म के दोनों शब्द संबंधित हैं। 1) Meteorology : Insects / मीटरोलॉजी : कीट 2) Entomology : Cells / एंटोमोलॉजी : कोशिकाएं 3) Pathology : Disease / पैथोलॉजी : रोग 4) Cryology : Organ / क्रायोलॉजी : अंग",
+    "options": [
+      "Meteorology : Insects / मीटरोलॉजी : कीट",
+      "Entomology : Cells / एंटोमोलॉजी : कोशिकाएं",
+      "Pathology : Disease / पैथोलॉजी : रोग",
+      "Cryology : Organ / क्रायोलॉजी : अंग"
+    ],
+    "answer": 3,
+    "explanation": "पैलियोन्टोलॉजी जीवाश्मों का अध्ययन है, उसी प्रकार पैथोलॉजी रोगों का अध्ययन है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "0097574b1139",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q18. In a certain code language, 'BR-EW' is coded as '8', 'CA-LF' is coded as '14'. What is the code for 'DA-WN' in that code language? एक निश्चित कूट भाषा में, 'BR-EW' का कूट '8' है, 'CA-LF' का कूट '14' है। उसी कूट भाषा में 'DA-WN' का कूट क्या है? 1) 30 2) 32 3) 34 4) 36",
+    "options": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के मानों के आधार पर गणना करने पर 'DA-WN' का कूट 32 आता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "ffc84b49dc2b",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q19. Select the option that can replace the question mark (?) in the following series. निम्नलिखित श्रृंखला में उस विकल्प का चयन कीजिये जो प्रश्न चिह्न (?) को प्रतिस्थापित कर सकता है। 6, 11, 33, 65, 141, ? 1) 278 2) 281 3) 321 4) 192",
+    "options": [
+      "278",
+      "281",
+      "321",
+      "192"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में एक बार डबल करके -1 और एक बार डबल करके +11 का पैटर्न है।",
+    "topic": "Series"
+  },
+  {
+    "id": "a6db80dfc942",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q21. Seven children A, B, C, D, E, F and G are standing in a queue from top to bottom. E is at fifth place. Only C is between A and B. G is at bottom. B is three places after F. What is the position of D from top? सात बच्चे A, B, C, D, E, F और G एक पंक्ति में शीर्ष से तल के अनुसार खड़े हुए हैं। E पांचवें स्थान पर है। A और B के मध्य में केवल C है। G तल पर है। B, F के तीन स्थान बाद में है। शीर्ष से D की स्थिति क्या है? 1) Sixth / छठा 2) Fourth / चौथा 3) Second / दूसरी 4) Last / अंतिम",
+    "options": [
+      "Sixth / छठा",
+      "Fourth / चौथा",
+      "Second / दूसरी",
+      "Last / अंतिम"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शर्तों के अनुसार व्यवस्थित करने पर D छठे स्थान पर आता है।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "7dbcbbbf64b1",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q22. In the question a statement is given followed by two conclusions numbered I and II. You have to take the statements to be true even if they seem to be at variance from commonly known facts. Read the given conclusions, if any, follow from the given statement. Statements: Only brilliant mathematicians were invited to the science award programme. A person who does not know classical probability is not a brilliant mathematician. Conclusion I: All the mathematicians invited to the science prize program knew classical probability. Conclusion II: The mathematician who did not have knowledge of classical probability was not invited to the award function. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both I and II follow / I और II दोनों अनुसरण करते हैं 4) Neither I nor II follows / न तो I और न ही II अनुसरण करता है",
+    "options": [
+      "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
+      "Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है",
+      "Both I and II follow / I और II दोनों अनुसरण करते हैं",
+      "Neither I nor II follows / न तो I और न ही II अनुसरण करता है"
+    ],
+    "answer": 3,
+    "explanation": "कथन के आधार पर दोनों निष्कर्ष तार्किक रूप से सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "f41700548daf",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q23. In a certain code language, 'Space Thee Bliss' is 'js jk th', 'Bliss Youth Last' is 'th cu wn', 'River Last God' is 'cu gd ap', 'Bliss Thee Bad' is 'jk th if'. How will 'Bliss Thee Youth' be written in that language? एक निश्चित कूट भाषा में, 'Space Thee Bliss' को 'js jk th' के रूप में लिखा जाता है, 'Bliss Youth Last' को 'th cu wn' के रूप में लिखा जाता है, 'River Last God' को 'cu gd ap' के रूप में लिखा जाता है, 'Bliss Thee Bad' को 'jk th if' के रूप में लिखा जाता है। उस भाषा में 'Bliss Thee Youth' को किस प्रकार लिखा जाएगा? 1) th cu wn 2) th jk wn 3) th jk gd 4) th jk wn",
+    "options": [
+      "th cu wn",
+      "th jk wn",
+      "th jk gd",
+      "th jk wn"
+    ],
+    "answer": 2,
+    "explanation": "शब्दों के कूट का विश्लेषण करने पर 'Bliss Thee Youth' का कूट 'th jk wn' प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "eae2912892ed",
+    "video": "_uGdufgYIcw",
+    "book": "mathreason",
+    "q": "Q24. Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): In a valid categorical syllogism, if a term is distributed in the conclusion, then it must be distributed in the premises. Reason (R): The conclusion of a valid argument cannot assert any more than is contained in the premises. 1) Both A and R are true, but R is not the correct explanation of A / A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है। 2) Both A and R are true and R is the correct explanation of A / A और R दोनों सत्य हैं और R, A की सही व्याख्या है। 3) A is true, but R is false / A सत्य है, लेकिन R असत्य है। 4) A is false, but R is true / A असत्य है, लेकिन R सत्य है।",
+    "options": [
+      "Both A and R are true, but R is not the correct explanation of A / A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+      "Both A and R are true and R is the correct explanation of A / A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+      "A is true, but R is false / A सत्य है, लेकिन R असत्य है।",
+      "A is false, but R is true / A असत्य है, लेकिन R सत्य है।"
+    ],
+    "answer": 2,
+    "explanation": "तर्कशास्त्र के नियमों के अनुसार दोनों कथन सत्य हैं और R, A की सही व्याख्या है।",
+    "topic": "Logical Reasoning"
+  },
+  {
+    "id": "5a49cd5d778f",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "यदि x + y + z = 0, और x^2 + y^2 + z^2 = 32 है, तो xy + yz + xz का मान ज्ञात कीजिए।",
+    "options": [
+      "-16",
+      "16",
+      "-32",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "सर्वसमिका (x+y+z)^2 का उपयोग करके मान -16 प्राप्त होता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "03875fbf86be",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "A, B और C अपनी पूंजी 2:3:4 के अनुपात में एक व्यवसाय में निवेश करते हैं। 6 माह बाद, A अपनी पूंजी में 50% की वृद्धि करता है। 2 वर्ष के अंत में, कुल लाभ ₹ 90,000 होता है। A को कितना लाभ प्राप्त होता है?",
+    "options": [
+      "Rs.18,000",
+      "Rs.20,456.78",
+      "Rs.22,000",
+      "Rs.25,384.62"
+    ],
+    "answer": 4,
+    "explanation": "पूंजी और समय के गुणनफल के अनुपात से लाभ का विभाजन किया जाता है।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "34fa4c4cbee7",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "यदि cos A = 12/13 और sin B = 5/13 है, तो sin A cos B + cos A sin B ज्ञात कीजिए:",
+    "options": [
+      "60/169",
+      "13/169",
+      "120/169",
+      "5/13"
+    ],
+    "answer": 3,
+    "explanation": "त्रिकोणमितीय अनुपातों के मान रखकर sin(A+B) के सूत्र का उपयोग करते हैं।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "cbae78fa2ae8",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक विक्रेता ₹ 120 में 10 सेब खरीदता है और उन्हें ₹ 100 में 8 सेब बेचता है। उसका लाभ या हानि प्रतिशत क्या है?",
+    "options": [
+      "4.17% profit / 4.17% लाभ",
+      "4.17% loss / 4.17% हानि",
+      "5.27% profit / 5.27% लाभ",
+      "5.27% loss / 5.27% हानि"
+    ],
+    "answer": 1,
+    "explanation": "क्रय मूल्य और विक्रय मूल्य की तुलना करके प्रतिशत लाभ निकाला जाता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "ad709160e8a9",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "A और B के पास कुल ₹ 9000 है। यदि A की धनराशि का 4/11 भाग, B की धनराशि के 3/5 बराबर है, तो A के पास कितनी धनराशि है?",
+    "options": [
+      "Rs. 5603.8 / ₹ 5603.8",
+      "Rs. 6000 / ₹ 6000",
+      "Rs. 4013 / ₹ 4013",
+      "Rs. 3478.5 / ₹ 3478.5"
+    ],
+    "answer": 1,
+    "explanation": "दी गई समीकरणों को हल करके A और B की राशि का अनुपात ज्ञात करते हैं।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "879d60601d80",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक राशि चक्रवृद्धि ब्याज के साथ 5 वर्षों में दोगुनी हो जाती है। इस राशि को अपने वास्तविक मूल्य से 8 गुना होने में कितने वर्ष लगेंगे?",
+    "options": [
+      "25",
+      "20",
+      "15",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "चक्रवृद्धि ब्याज में 2^3 गुना होने के लिए समय 3 गुना हो जाता है।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "6751eaa5f75d",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक बाइक और कार की चाल का अनुपात 4 : 5 है। यदि बाइक 4 घंटे में 160 किमी चलती है, तो कार 5 घंटे में कितनी दूरी तय करेंगी?",
+    "options": [
+      "200 km / 200 किमी",
+      "250 km / 250 किमी",
+      "300 km / 300 किमी",
+      "350 km / 350 किमी"
+    ],
+    "answer": 2,
+    "explanation": "पहले बाइक की चाल निकालकर कार की चाल ज्ञात करते हैं और समय से गुणा करते हैं।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "0358a5f4d5e6",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "30 छात्रों के औसत अंक 55 हैं। यदि 40 अंक प्राप्त करने वाले एक छात्र को 70 अंक प्राप्त करने वाले दूसरे छात्र से प्रतिस्थापित किया जाता है, तो नया औसत क्या होगा?",
+    "options": [
+      "56",
+      "58",
+      "60",
+      "62"
+    ],
+    "answer": 1,
+    "explanation": "अंकों में कुल वृद्धि को छात्रों की संख्या से विभाजित करके औसत में जोड़ते हैं।",
+    "topic": "Average"
+  },
+  {
+    "id": "77cab3bbb1cb",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "निम्नलिखित में से कौन-सी संख्या 9, 12 और 15 से विभाजित होने वाली सबसे छोटी संख्या है और प्रत्येक स्थिति में शेषफल 4 बचता है?",
+    "options": [
+      "158",
+      "184",
+      "78",
+      "88"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं 9, 12 और 15 का लघुत्तम समापवर्त्य (LCM) लेकर उसमें 4 जोड़ते हैं।",
+    "topic": "LCM and HCF"
+  },
+  {
+    "id": "9c288ee6870d",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक शर्ट के मूल्य में 20% की वृद्धि की जाती है और फिर 10% की वृद्धि की जाती है। मूल्य में परिणामी प्रतिशत वृद्धि क्या है?",
+    "options": [
+      "30%",
+      "32%",
+      "31%",
+      "33%"
+    ],
+    "answer": 2,
+    "explanation": "सक्सेसिव प्रतिशत वृद्धि सूत्र x + y + xy/100 का प्रयोग करते हैं।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "16b72dbf32a4",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "A एक कार्य को 10 दिनों में पूरा कर सकता है और B उस कार्य को 15 दिनों में पूरा कर सकता है। A कार्य शुरू करता है और 4 दिनों तक कार्य करता है, उसके बाद B, A के साथ शामिल हो जाता है। वे कार्य पूरा करने के लिए कितने अतिरिक्त दिन लेंगे?",
+    "options": [
+      "3.6 days",
+      "2.8 days",
+      "7.8 days",
+      "1.4 days"
+    ],
+    "answer": 1,
+    "explanation": "A द्वारा 4 दिन में किए गए काम को कुल काम से घटाकर शेष काम दोनों की संयुक्त क्षमता से विभाजित करते हैं।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "cfae4ab6f0d0",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक पंखे का क्रय मूल्य अज्ञात है। एक खुदरा विक्रेता इसे इस प्रकार अंकित करता है कि इसका अंकित मूल्य ₹5,000 हो जाता है। वे इस अंकित मूल्य पर 20% की छूट देते हैं। छूट के बाद भी, उन्हें 25% का लाभ होता है। खुदरा विक्रेता के लिए पंखे का मूल क्रय मूल्य क्या था?",
+    "options": [
+      "₹3,000",
+      "₹3,500",
+      "₹3,200",
+      "₹4,000"
+    ],
+    "answer": 3,
+    "explanation": "अंकित मूल्य और क्रय मूल्य के अनुपात (100 - D) : (100 + P) का उपयोग करते हैं।",
+    "topic": "Discount and Profit"
+  },
+  {
+    "id": "65412815cbdb",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक धनराशि साधारण ब्याज की एक निश्चित दर पर 4 वर्षों में ₹6,720 और 6 वर्षों में ₹7,680 हो जाती है। वार्षिक ब्याज दर क्या है?",
+    "options": [
+      "8%",
+      "9%",
+      "10%",
+      "12%"
+    ],
+    "answer": 3,
+    "explanation": "2 वर्षों का साधारण ब्याज निकालकर मूलधन और फिर दर ज्ञात करते हैं।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "9abfcd765d1c",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "√12 + √12 + √12 + ... का मान ज्ञात कीजिए।",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "12 के ऐसे गुणनखंड जिनके बीच का अंतर 1 हो (4 × 3), प्लस के चिन्ह के कारण बड़ी संख्या उत्तर होती है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "37275778362c",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक ड्रम में 80 लीटर का 90% शुद्ध अम्ल विलयन है। यदि इस विलयन के 8 लीटर निकालकर उसकी जगह 8 लीटर शुद्ध जल डाल दिया जाए, तो विलयन में अम्ल का नया प्रतिशत क्या होगा?",
+    "options": [
+      "8%",
+      "81%",
+      "82.5%",
+      "85%"
+    ],
+    "answer": 2,
+    "explanation": "प्रारंभिक शुद्ध अम्ल की मात्रा में से निकाले गए अम्ल को घटाकर नए कुल मिश्रण से प्रतिशत निकालते हैं।",
+    "topic": "Mixture and Alligation"
+  },
+  {
+    "id": "358361c631ce",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक वृत्त की जीवा की लंबाई 16 सेमी है और वृत्त के केंद्र से जीवा की लंबवत दूरी 6 सेमी है। वृत्त की त्रिज्या क्या है?",
+    "options": [
+      "10 cm / 10 सेमी",
+      "12 cm / 12 सेमी",
+      "18 cm / 18 सेमी",
+      "16 cm / 16 सेमी"
+    ],
+    "answer": 1,
+    "explanation": "पाइथागोरस प्रमेय (आधार = 8, लंब = 6) का उपयोग करके त्रिज्या 10 प्राप्त होती है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "d0caae603ef1",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "A 3 cm-radius solid metal sphere is melted and reshaped into smaller spheres, each with a 1 cm radius. From the original sphere, how many smaller spheres can be created?",
+    "options": [
+      "23",
+      "26",
+      "27",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "बड़े गोले के आयतन को छोटे गोले के आयतन से विभाजित करते हैं (3^3 / 1^3 = 27)।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "3c6814191de5",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "एक ठोस अर्द्धगोलाकार ब्लॉक को पिघलाकर समान त्रिज्या का एक बेलन बनाया जाता है। बेलन की ऊँचाई, अर्द्धगोले की त्रिज्या का कितना भाग है?",
+    "options": [
+      "2/3",
+      "3/2",
+      "1/4",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "अर्द्धगोले का आयतन और बेलन का आयतन बराबर रखकर ऊँचाई निकालते हैं।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "828785190bee",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "What is the value of (3.5)^2 + √1.44 - (2.5 ÷ 0.5)?",
+    "options": [
+      "7.45",
+      "8.45",
+      "9",
+      "6.38"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पद का मान हल करके जोड़ते और घटाते हैं (12.25 + 1.2 - 5 = 8.45)।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "6f4a4646a726",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "1 / (√5 - 2) + 1 / (√5 + 2) को सरल कीजिए:",
+    "options": [
+      "2√5",
+      "√6",
+      "√5",
+      "2√6"
+    ],
+    "answer": 1,
+    "explanation": "हरों का परिमेयीकरण करके जोड़ने पर 2√5 प्राप्त होता है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "60cddcde96ae",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "A line passes through the point (5, 7) and has a slope of -1. What is the equation of the line?",
+    "options": [
+      "y = -x + 12",
+      "y = x/5 + 19",
+      "y = -2x - 4",
+      "y = 4x - 6"
+    ],
+    "answer": 1,
+    "explanation": "रेखा के समीकरण y = mx + c में m = -1 और बिंदु (5, 7) रखकर c का मान 12 निकालते हैं।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "800e77fa3824",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "Find the value of k such that the quadratic equation x^2 + kx + 16 = 0 has real and distinct roots.",
+    "options": [
+      "k > 8",
+      "k > 5",
+      "k < -7",
+      "k < -9"
+    ],
+    "answer": 1,
+    "explanation": "वास्तविक और भिन्न मूलों के लिए विविक्तकर D > 0 (b^2 - 4ac > 0) होना चाहिए।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "12ce0cb5b03d",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "Simplify / सरल कीजिए: (1 + tan^2(x)) × (sec(x) - tan(x)) / (1 + cot^2(x)) × (sec(x) + tan(x))",
+    "options": [
+      "1 / (1 + sin(x))",
+      "tan^2(x) / (1 + sin(x))",
+      "1 / sin(x)",
+      "tan^2(x) (1 - sin(x)) / 1 + sin(x)"
+    ],
+    "answer": 4,
+    "explanation": "त्रिकोणमितीय सर्वसमिकाओं का प्रयोग करके इसे सरल करते हैं।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "8715a080ad77",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "If sinθ = 7/25, find cos^2θ.",
+    "options": [
+      "576/625",
+      "718/525",
+      "736/525",
+      "347/125"
+    ],
+    "answer": 1,
+    "explanation": "त्रिभुज के ट्रिपलेट (7, 24, 25) से cosθ का मान 24/25 होता है, जिसका वर्ग 576/625 है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "d9b155dcc87a",
+    "video": "KgCdnwDX_Bs",
+    "book": "mathreason",
+    "q": "In a right triangle ABC, right-angled at B, if tan A = 1, what is the value of 2 sin A cos A?",
+    "options": [
+      "2",
+      "5",
+      "6",
+      "1"
+    ],
+    "answer": 4,
+    "explanation": "tan A = 1 होने पर A = 45° होता है, और 2 sin A cos A बराबर sin 90° यानी 1 होता है।",
+    "topic": "Trigonometry"
   }
 ]

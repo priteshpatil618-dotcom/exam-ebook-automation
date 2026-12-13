@@ -180,21 +180,9 @@
     ]
   },
   {
-    "id": "4763f597540d",
-    "why": "options Hindi me hain",
-    "tries": 3,
-    "q": "Consider the following statements:\nStatement I: The city of Chennai is popularly known as the Detroit of India.\nStatement II: The city is a hub of the petrochemical industry and a leader in petrochemical product manufacturing in India.\nWhich of the following Statements is/are CORRECT?",
-    "options": [
-      "Both Statements are correct, and Statement II is the correct explanation for Statement I.",
-      "Both Statements are correct, and Statement II is not the correct explanation of Statement I.",
-      "Statement I is correct, but Statement II is incorrect.",
-      "Statement I is incorrect, and Statement II is correct."
-    ]
-  },
-  {
     "id": "20030a253399",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "लिन गनोम (Linux GNOME) डेस्कटॉप एनवायरनमेंट में Alt + F2 का क्या कार्य है?",
     "options": [
       "Refreshes the current window / वर्तमान विंडो को रिफ्रेश करता है",
@@ -206,7 +194,7 @@
   {
     "id": "408b35c6c986",
     "why": "akshar/script galat",
-    "tries": 2,
+    "tries": 3,
     "q": "Q10. Which of the following best explains how mineral deposits influence population distribution?",
     "options": [
       "They improve soil fertility",
@@ -216,33 +204,9 @@
     ]
   },
   {
-    "id": "4296cd6afc42",
-    "why": "arth: Bisht Doab pairing in Marathi incorrectly lists Chenab instead of Sutlej.",
-    "tries": 2,
-    "q": "Q9. Which riverine Doab pairing is incorrectly matched?",
-    "options": [
-      "Bari Doab - Beas and Ravi",
-      "Bisht Doab - Beas and Chenab",
-      "Rachna Doab - Ravi and Chenab",
-      "Jech Doab - Chenab and Jhelum"
-    ]
-  },
-  {
-    "id": "905c776db0b2",
-    "why": "arth: Spelling mistake in option 3: भुवनश्वर instead of भुवनेश्वर",
-    "tries": 1,
-    "q": "कागजी शिल्पु सांझी की उत्पत्ति की भारत के निम्नलिखित में से किस स्थान पर हुई?",
-    "options": [
-      "कोयम्बतूर / Coimbatore",
-      "मथुरा / Mathura",
-      "भुवनेश्वर / Bhubaneswar",
-      "इंदौर / Indore"
-    ]
-  },
-  {
     "id": "ace4ec90c707",
-    "why": "arth: Question contains untranslated Hindi word 'कहलाता'.",
-    "tries": 1,
+    "why": "arth: Hindi word कहलाता mixed in Marathi sentence",
+    "tries": 2,
     "q": "गैस, धूल और अरबों का सितारों का एक विशाल संग्रह क्या कहलाता है?",
     "options": [
       "ब्रह्मांड / Universe",
@@ -253,8 +217,8 @@
   },
   {
     "id": "72f4d8430491",
-    "why": "sawal me English shabd",
-    "tries": 1,
+    "why": "arth: अंदर्गामी is incorrect Marathi for आंतरिक; should be अंतर्गत.",
+    "tries": 2,
     "q": "आंतरिक हिमालय की औसत ऊंचाई कितनी है?",
     "options": [
       "6000 m",
@@ -266,7 +230,7 @@
   {
     "id": "3c355089b533",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "चन्द्रगुप्त मौर्य ने किस स्थान पर संलेखना विधि से 43 दुक्नों में जीवन का अंत कर दिया था?",
     "options": [
       "मगध / Magadh",
@@ -278,7 +242,7 @@
   {
     "id": "f012a4f2945d",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "लोकसभा में पद संभालने के लिए न्यूनतम आयु क्या है?",
     "options": [
       "18 Years",
@@ -288,33 +252,9 @@
     ]
   },
   {
-    "id": "e1a27a4637ef",
-    "why": "arth: दाब (Pressure) is a scalar quantity, but its source option alignment is incorrect or physics classification debated. Wait, Pressure is scalar in physics, but let's check translation: बल is Force (vector), दाब is Pressure (scalar), वेग is Velocity (vector), त्वरण is Acceleration (vector). दाब is indeed scalar, so the translation is correct.",
-    "tries": 1,
-    "q": "निम्नलिखित में से कौन सी अदिश राशि है?",
-    "options": [
-      "बल / Force",
-      "दाब / Pressure",
-      "वेग / Velocity",
-      "त्वरण / Acceleration"
-    ]
-  },
-  {
-    "id": "64e62c2ac23f",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "निम्नलिखित में से किस राज्य में सबसे अधिक लोकसभा सीटें हैं?",
-    "options": [
-      "पश्चिम बंगाल",
-      "महाराष्ट्र",
-      "बिहार",
-      "उत्तर प्रदेश"
-    ]
-  },
-  {
     "id": "39fdecf352f6",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "यदि कोई संसद सदस्य संबंधित सदन को सूचित किए बिना 15 दिन की अवधि तक अनुपस्थित रहता है तो उसकी सदस्यता समाप्त की जा सकती है।",
     "options": [
       "60 दिन",
@@ -326,7 +266,7 @@
   {
     "id": "ef96e116b88c",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "निम्नलिखित में से किस वाद्ययंत्र के साथ संगीतकार सिक्किल माला चंद्रशेखर जुड़े हुए हैं?",
     "options": [
       "Swarmandal",
@@ -336,21 +276,9 @@
     ]
   },
   {
-    "id": "71ea822b441d",
-    "why": "arth: Money bill translated as Khadi bill instead of Dhan vidheyak.",
-    "tries": 1,
-    "q": "कोई विधेयक धन विधेयक है या नहीं इसका निर्णय कौन करता है?",
-    "options": [
-      "President of India",
-      "Finance Minister of India",
-      "Chairman of Rajya Sabha",
-      "Speaker of Lok Sabha"
-    ]
-  },
-  {
     "id": "cc336c495a96",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "'आजाद हिंद फौज' का गठन कब हुआ था?",
     "options": [
       "1, October, 1939",
@@ -362,7 +290,7 @@
   {
     "id": "2bdaf076999a",
     "why": "symbols badle",
-    "tries": 1,
+    "tries": 2,
     "q": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
     "options": [
       "22^nd December",

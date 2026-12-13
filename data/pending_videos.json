@@ -7,25 +7,11 @@
     "minutes": 58.0
   },
   {
-    "id": "KkLxC6g6P3I",
-    "title": "SSC CGL/ CHSL 2026 | Top 50 SSC CGL/ CHSL Reasoning PYQs | SSC CGL/ CHSL Reasoning by Vinay Sir",
-    "book": "mathreason",
-    "url": "https://www.youtube.com/watch?v=KkLxC6g6P3I",
-    "minutes": 56.0
-  },
-  {
     "id": "-DwyuShbsiY",
     "title": "SSC CGL/ CHSL 2026 | SSC CGL/ CHSL GK GS 2026 Top 50 MCQs based on PYQs | Sahil Madaan Sir",
     "book": "gkgs",
     "url": "https://www.youtube.com/watch?v=-DwyuShbsiY",
     "minutes": 57.2
-  },
-  {
-    "id": "_tozT1BjxC8",
-    "title": "SSC CGL/CHSL 2025-26 | SSC CGL/CHSL Reasoning PYQ Solution &amp; Reasoning PYQ Series | Ritika Ma&#39;am",
-    "book": "mathreason",
-    "url": "https://www.youtube.com/watch?v=_tozT1BjxC8",
-    "minutes": 55.8
   },
   {
     "id": "ZPK0tYH8498",
@@ -35,25 +21,11 @@
     "minutes": 56.4
   },
   {
-    "id": "_uGdufgYIcw",
-    "title": "SSC CGL/CHSL 2025-26 | SSC CGL/CHSL Reasoning PYQ Solution &amp; Reasoning PYQ Series | Ritika Ma&#39;am",
-    "book": "mathreason",
-    "url": "https://www.youtube.com/watch?v=_uGdufgYIcw",
-    "minutes": 55.0
-  },
-  {
     "id": "Zks6EqGLn-o",
     "title": "SSC CGL/ CHSL 2026 | Top 50 SSC CGL/ CHSL GK GS PYQs | SSC CGL/ CHSL GK GS by Sahil Madaan Sir",
     "book": "gkgs",
     "url": "https://www.youtube.com/watch?v=Zks6EqGLn-o",
     "minutes": 52.2
-  },
-  {
-    "id": "KgCdnwDX_Bs",
-    "title": "SSC CGL/ CHSL Maths Classes 2026 | SSC CGL/ CHSL Maths PYQ | Maths by Abhinandan Sir",
-    "book": "mathreason",
-    "url": "https://www.youtube.com/watch?v=KgCdnwDX_Bs",
-    "minutes": 54.9
   },
   {
     "id": "G1xGhOXT8jE",
@@ -250,5 +222,33 @@
     "book": "mathreason",
     "url": "https://www.youtube.com/watch?v=_xzBsIBliG4",
     "minutes": 50.2
+  },
+  {
+    "id": "RWJB5j7IA_k",
+    "title": "SSC CHSL 2024 | SSC CHSL History Previous Year Questions #25 | By Sahil Madaan Sir",
+    "book": "gkgs",
+    "url": "https://www.youtube.com/watch?v=RWJB5j7IA_k",
+    "minutes": 54.5
+  },
+  {
+    "id": "Zfk_WxWtchA",
+    "title": "SSC CGL/ CHSL 2026 |  TOP 50 PYQ&#39;S for SSC CGL/ CHSL Reasoning | Reasoning by Ritika Tomar Mam",
+    "book": "mathreason",
+    "url": "https://www.youtube.com/watch?v=Zfk_WxWtchA",
+    "minutes": 50.2
+  },
+  {
+    "id": "fu6Zqjir2Sk",
+    "title": "SSC CGL/ CHSL 2026 | Top 50 SSC CGL/ CHSL GK GS PYQs | SSC CGL/ CHSL GK GS by Sahil Madaan Sir",
+    "book": "gkgs",
+    "url": "https://www.youtube.com/watch?v=fu6Zqjir2Sk",
+    "minutes": 47.7
+  },
+  {
+    "id": "rDSeTeVza_o",
+    "title": "SSC CGL/ CHSL Reasoning Classes 2026 | SSC CGL/ CHSL Reasoning PYQ | Reasoning by Vinay Tiwari Sir",
+    "book": "mathreason",
+    "url": "https://www.youtube.com/watch?v=rDSeTeVza_o",
+    "minutes": 49.7
   }
 ]

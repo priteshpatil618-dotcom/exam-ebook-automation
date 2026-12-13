@@ -59,68 +59,44 @@
     "tries": 5,
     "why": "options me English shabd"
   },
-  "4763f597540d": {
-    "tries": 3,
-    "why": "options Hindi me hain"
-  },
   "20030a253399": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "408b35c6c986": {
-    "tries": 2,
+    "tries": 3,
     "why": "akshar/script galat"
   },
-  "4296cd6afc42": {
-    "tries": 2,
-    "why": "arth: Bisht Doab pairing in Marathi incorrectly lists Chenab instead of Sutlej."
-  },
-  "905c776db0b2": {
-    "tries": 1,
-    "why": "arth: Spelling mistake in option 3: भुवनश्वर instead of भुवनेश्वर"
-  },
   "ace4ec90c707": {
-    "tries": 1,
-    "why": "arth: Question contains untranslated Hindi word 'कहलाता'."
+    "tries": 2,
+    "why": "arth: Hindi word कहलाता mixed in Marathi sentence"
   },
   "72f4d8430491": {
-    "tries": 1,
-    "why": "sawal me English shabd"
+    "tries": 2,
+    "why": "arth: अंदर्गामी is incorrect Marathi for आंतरिक; should be अंतर्गत."
   },
   "3c355089b533": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "f012a4f2945d": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
-  "e1a27a4637ef": {
-    "tries": 1,
-    "why": "arth: दाब (Pressure) is a scalar quantity, but its source option alignment is incorrect or physics classification debated. Wait, Pressure is scalar in physics, but let's check translation: बल is Force (vector), दाब is Pressure (scalar), वेग is Velocity (vector), त्वरण is Acceleration (vector). दाब is indeed scalar, so the translation is correct."
-  },
-  "64e62c2ac23f": {
-    "tries": 1,
-    "why": "ajeeb akshar"
-  },
   "39fdecf352f6": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "ef96e116b88c": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
-  "71ea822b441d": {
-    "tries": 1,
-    "why": "arth: Money bill translated as Khadi bill instead of Dhan vidheyak."
-  },
   "cc336c495a96": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "2bdaf076999a": {
-    "tries": 1,
+    "tries": 2,
     "why": "symbols badle"
   }
 }

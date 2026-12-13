@@ -26,7 +26,7 @@
   {
     "id": "1ec02c71ec83",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "In the following question, from the given alternative words, select the word which cannot be formed using the letters of the given word.\nSuperconductors",
     "options": [
       "Sports",
@@ -38,7 +38,7 @@
   {
     "id": "534ea956a108",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Select the option which is related to the third word in the same way as the second word is related to the first word.\nYearn : Crave :: Haste : ?",
     "options": [
       "Alacrity / तत्परता",
@@ -49,8 +49,8 @@
   },
   {
     "id": "bf3b5235c373",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "Doctor : Stethoscope :: Blacksmith : ?",
     "options": [
       "Axe / कुल्हाड़ी",
@@ -60,45 +60,9 @@
     ]
   },
   {
-    "id": "e57a79fd6391",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "The price of petrol shot up by 5%. Before the hike, the price was Rs. 82 per litre. A man travels 3045 km every month and his car gives a mileage of 15 km per litre. What is the increase in the monthly expenditure (to the nearest Rs.) on the man's travel due to the hike in the petrol prices?",
-    "options": [
-      "₹820",
-      "₹832",
-      "₹845",
-      "₹850"
-    ]
-  },
-  {
-    "id": "ff57a8f23170",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "A and B contribute to a business investment in the ratio 3:5. They earn a profit of ₹64,000. A is a working partner and receives 10% of the profit extra. What is A's total share?",
-    "options": [
-      "₹ 26,500",
-      "₹ 28,000",
-      "₹ 38,500",
-      "₹ 36,000"
-    ]
-  },
-  {
-    "id": "f7967d71bcf1",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "A and B invest ₹40,000 and ₹60,000 respectively in a business. What is A's share in a profit of ₹50,000?",
-    "options": [
-      "₹15,000",
-      "₹20,000",
-      "₹25,000",
-      "₹30,000"
-    ]
-  },
-  {
     "id": "5f645e0f9a5d",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "sawal me English shabd",
+    "tries": 3,
     "q": "If secA = 13/5 and A is acute, find sinA",
     "options": [
       "5/13",
@@ -108,27 +72,159 @@
     ]
   },
   {
-    "id": "442fd0cbde49",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "Raju and Ramu have more land than Sonu by 15% and 25%, respectively. What is the ratio of land owned by Raju and Ramu?",
+    "id": "f02341470f84",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "दिए गए समूह को बाएं से दाएं पढ़ने पर, ऐसे कितने व्यंजन हैं जिनके ठीक बाद एक स्वर आता है?\n(Left) ATGH@7DOGKI7#PE41D&GOH4@31KMBUCD (Right)",
     "options": [
-      "21 : 23",
-      "15 : 25",
-      "25 : 23",
-      "23 : 25"
+      "4",
+      "5",
+      "3",
+      "6"
     ]
   },
   {
-    "id": "9cbf832d8c83",
+    "id": "2839b2e93ef2",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In the following question, select the odd word pair from the given alternatives.\nनिम्नलिखित प्रश्न में, दिए गए विकल्पों में से बेजोड़ शब्द युग्म का चयन कीजिए।\n1) Architect - Design / वास्तुकार - डिज़ाइन\n2) Furniture - Wood / फर्नीचर - लकड़ी\n3) Shoes - Leather / जूते - चमड़ा\n4) Clothes - Fiber / कपड़े - फाइबर",
+    "options": [
+      "1) Architect - Design / वास्तुकार - डिज़ाइन",
+      "2) Furniture - Wood / फर्नीचर - लकड़ी",
+      "3) Shoes - Leather / जूते - चमड़ा",
+      "4) Clothes - Fiber / कपड़े - फाइबर"
+    ]
+  },
+  {
+    "id": "3d31853e2755",
+    "why": "sawal Hindi me hai",
+    "tries": 1,
+    "q": "Q1. Find the odd set of letters form the given alternatives. दिए गए विकल्प में बेजोड़ समूह का चुनाव कीजिये। 1) QRS 2) MLK 3) WXY 4) FGH",
+    "options": [
+      "QRS",
+      "MLK",
+      "WXY",
+      "FGH"
+    ]
+  },
+  {
+    "id": "262be43ca334",
     "why": "sawal Devanagari me nahi",
     "tries": 1,
-    "q": "Find out the angle (smaller between the two) between the hour hand and minute hand at 11:00 am.",
+    "q": "Q2. The position of how many letters will change if each of the letters in the word 'CORNFLAKES' is re-arranged in the English alphabetical order from left to right? यदि शब्द 'CORNFLAKES' के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में बाएं से दाएं पुनर्व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति बदल जाएगी? 1) Nine / नौ 2) Seven / सात 3) Eight / आठ 4) Ten / दस",
     "options": [
-      "20°",
-      "30°",
-      "25°",
-      "50°"
+      "Nine / नौ",
+      "Seven / सात",
+      "Eight / आठ",
+      "Ten / दस"
+    ]
+  },
+  {
+    "id": "b057345e86ce",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Q8. In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. No T is R. II. Some K are R. III. No T is J. Conclusions: I. No K is J. II. Some J are not T. III. Some R are J. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both II and III follow / निष्कर्ष II और III दोनों अनुसरण करते हैं 4) Both I and III follow / निष्कर्ष I और III दोनों अनुसरण करते हैं",
+    "options": [
+      "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
+      "Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है",
+      "Both II and III follow / निष्कर्ष II और III दोनों अनुसरण करते हैं",
+      "Both I and III follow / निष्कर्ष I और III दोनों अनुसरण करते हैं"
+    ]
+  },
+  {
+    "id": "51bcb92d4deb",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Q12. In this question, two statements, I and II, have been given. These statements maybe independent causes, or effects of independent causes or a common cause. One of the statements maybe the effect of the other statement. Read both the statements and select the correct answer. I. Most teachers of school X have left the school and joined school Y. II. The football team of school X has won the champion's trophy in the inter-city football championship. 1) Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं। 2) I is the cause and II is its possible effect. / I कारण है और II इसका संभावित प्रभाव है। 3) II is the cause and I is its possible effect. / II कारण है और I इसका संभावित प्रभाव है। 4) Both I and II are effects of a common cause. / I और II दोनों एक सामान्य कारण के प्रभाव हैं।",
+    "options": [
+      "Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं।",
+      "I is the cause and II is its possible effect. / I कारण है और II इसका संभावित प्रभाव है।",
+      "II is the cause and I is its possible effect. / II कारण है और I इसका संभावित प्रभाव है।",
+      "Both I and II are effects of a common cause. / I और II दोनों एक सामान्य कारण के प्रभाव हैं।"
+    ]
+  },
+  {
+    "id": "1da6982aa3af",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Q17. Select the word-pair in which the two words are related in the same way as the two words in the following word-pair. Paleontology : Fossils :: ? : ? उस शब्द-युग्म का चयन कीजिए, जिसमें दोनों शब्द उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित शब्द-युग्म के दोनों शब्द संबंधित हैं। 1) Meteorology : Insects / मीटरोलॉजी : कीट 2) Entomology : Cells / एंटोमोलॉजी : कोशिकाएं 3) Pathology : Disease / पैथोलॉजी : रोग 4) Cryology : Organ / क्रायोलॉजी : अंग",
+    "options": [
+      "Meteorology : Insects / मीटरोलॉजी : कीट",
+      "Entomology : Cells / एंटोमोलॉजी : कोशिकाएं",
+      "Pathology : Disease / पैथोलॉजी : रोग",
+      "Cryology : Organ / क्रायोलॉजी : अंग"
+    ]
+  },
+  {
+    "id": "ffc84b49dc2b",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Q19. Select the option that can replace the question mark (?) in the following series. निम्नलिखित श्रृंखला में उस विकल्प का चयन कीजिये जो प्रश्न चिह्न (?) को प्रतिस्थापित कर सकता है। 6, 11, 33, 65, 141, ? 1) 278 2) 281 3) 321 4) 192",
+    "options": [
+      "278",
+      "281",
+      "321",
+      "192"
+    ]
+  },
+  {
+    "id": "7dbcbbbf64b1",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Q22. In the question a statement is given followed by two conclusions numbered I and II. You have to take the statements to be true even if they seem to be at variance from commonly known facts. Read the given conclusions, if any, follow from the given statement. Statements: Only brilliant mathematicians were invited to the science award programme. A person who does not know classical probability is not a brilliant mathematician. Conclusion I: All the mathematicians invited to the science prize program knew classical probability. Conclusion II: The mathematician who did not have knowledge of classical probability was not invited to the award function. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both I and II follow / I और II दोनों अनुसरण करते हैं 4) Neither I nor II follows / न तो I और न ही II अनुसरण करता है",
+    "options": [
+      "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
+      "Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है",
+      "Both I and II follow / I और II दोनों अनुसरण करते हैं",
+      "Neither I nor II follows / न तो I और न ही II अनुसरण करता है"
+    ]
+  },
+  {
+    "id": "eae2912892ed",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Q24. Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): In a valid categorical syllogism, if a term is distributed in the conclusion, then it must be distributed in the premises. Reason (R): The conclusion of a valid argument cannot assert any more than is contained in the premises. 1) Both A and R are true, but R is not the correct explanation of A / A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है। 2) Both A and R are true and R is the correct explanation of A / A और R दोनों सत्य हैं और R, A की सही व्याख्या है। 3) A is true, but R is false / A सत्य है, लेकिन R असत्य है। 4) A is false, but R is true / A असत्य है, लेकिन R सत्य है।",
+    "options": [
+      "Both A and R are true, but R is not the correct explanation of A / A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+      "Both A and R are true and R is the correct explanation of A / A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+      "A is true, but R is false / A सत्य है, लेकिन R असत्य है।",
+      "A is false, but R is true / A असत्य है, लेकिन R सत्य है।"
+    ]
+  },
+  {
+    "id": "12ce0cb5b03d",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Simplify / सरल कीजिए: (1 + tan^2(x)) × (sec(x) - tan(x)) / (1 + cot^2(x)) × (sec(x) + tan(x))",
+    "options": [
+      "1 / (1 + sin(x))",
+      "tan^2(x) / (1 + sin(x))",
+      "1 / sin(x)",
+      "tan^2(x) (1 - sin(x)) / 1 + sin(x)"
+    ]
+  },
+  {
+    "id": "8715a080ad77",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "If sinθ = 7/25, find cos^2θ.",
+    "options": [
+      "576/625",
+      "718/525",
+      "736/525",
+      "347/125"
+    ]
+  },
+  {
+    "id": "d9b155dcc87a",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In a right triangle ABC, right-angled at B, if tan A = 1, what is the value of 2 sin A cos A?",
+    "options": [
+      "2",
+      "5",
+      "6",
+      "1"
     ]
   }
 ]
