@@ -1,16 +1,19 @@
 {
   "channel_name": "Marathi Exam PYQ",
   "tts": "gemini",
-  "gemini_voice": "Kore",
-  "gemini_tts_models": ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"],
-  "voice": "mr-IN-AarohiNeural",
-  "voice_rate": "+15%",
-  "atempo": 1.0,
-  "max_seconds": 120,
+  "gemini_voice": "Puck",
+  "gemini_tts_models": ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"],
+  "sarvam_speaker": "shubh",
+  "sarvam_model": "bulbul:v3",
+  "sarvam_pace": 1.28,
+  "edge_voice": "mr-IN-ManoharNeural",
+  "edge_rate": "+22%",
+  "atempo": 1.24,
+  "max_seconds": 75,
   "fallback_book": "gkgs",
   "slots": [
-    {"name": "morning", "ist": "08:00", "book": "gkgs"},
-    {"name": "evening", "ist": "17:00", "book": "gkgs"}
+    {"name": "morning", "ist": "08:30", "book": "gkgs"},
+    {"name": "evening", "ist": "17:30", "book": "mathreason"}
   ],
   "books": {
     "gkgs": {
@@ -19,6 +22,13 @@
       "title": "SSC CHSL",
       "sub": "GK / GS",
       "label": "SSC CHSL · GK/GS"
+    },
+    "mathreason": {
+      "state_key": "ssc-chsl-mathreason",
+      "data": "data/book_mathreason.json",
+      "title": "SSC CHSL",
+      "sub": "गणित + बुद्धिमत्ता",
+      "label": "SSC CHSL · Maths Reasoning"
     }
   }
 }
