@@ -8,16 +8,16 @@ W, H = 1080, 1920
 XL, XR = 40, 900            # safe zone (daayein taraf YouTube ke buttons hote hain)
 MIN_Q, MAX_Q = 3, 5
 HARD_MAX = 170
-OUTRO_MIN = 6.0
+OUTRO_MIN = 5.2
 TIMER = 5            # ginti 5 se 1 tak (5 number)
-TIMER_TOTAL = 3.0    # poori ginti itne second me khatam (har number 0.6 sec)
+TIMER_TOTAL = 2.5    # poori ginti 2.5 sec me khatam (tez aur crisp pacing)
 TICK = TIMER_TOTAL / TIMER
 LETTERS = ["A", "B", "C", "D"]
 SAY = ["ए", "बी", "सी", "डी"]
-OUTRO_TEXT = ("याची एक हजार प्रश्नांची संपूर्ण ई बुक डिस्क्रिप्शनमध्ये "
+OUTRO_TEXT = ("याची एक हजार प्रश्नांची संपूर्ण ई-बुक, डिस्क्रिप्शनमध्ये "
               "दिलेल्या लिंकवर मोफत वाचा. चॅनेल प्रोफाईलमध्येही लिंक आहे.")
-GSTYLE = ("Speak in clear, natural, native Marathi like a friendly teacher reading "
-          "an exam question. Crisp pronunciation, brisk and lively pace.")
+GSTYLE = ("Speak in warm, expressive, natural native Marathi like an energetic teacher "
+          "explaining an exam question. Crisp Marathi and English pronunciation, lively fast pace, natural pauses.")
 
 BG = (246, 247, 251)
 CARD = (255, 255, 255)
@@ -40,9 +40,12 @@ BACKEND = "edge"
 GDEAD = set()          # jin Gemini TTS models ka quota khatam / band hai (is run me dobara try nahi)
 GBUDGET = 300          # Gemini TTS par poore run me zyada se zyada itne second, phir edge-tts
 GT = {"t0": None}
-# edge-tts (asli awaaz): saaf aur tez. Badalna ho to shorts.json me "edge_voice" / "edge_rate" likh sakte hain
-EDGE_VOICE = "mr-IN-ManoharNeural"   # mard ki awaaz. Female chahiye to "mr-IN-AarohiNeural"
-EDGE_RATE = "+35%"                  # aur tez chahiye to +45%, zyada saaf/dheema chahiye to +25%
+
+# Natural + Fast Voice Settings (1.20 * 1.24 = ~1.49x effective speed, pehle ke +35% se bhi tez)
+EDGE_VOICE = "mr-IN-AarohiNeural"   # zyada warm aur natural Marathi awaaz (male chahiye to "mr-IN-ManoharNeural")
+EDGE_RATE = "+20%"                  # neural prosody natural rakhne ke liye +20%, baaki speed DEFAULT_ATEMPO se milti hai
+EDGE_PITCH = "-2Hz"                 # halka natural depth (patli/robotic tone hatane ke liye)
+DEFAULT_ATEMPO = 1.24               # aur tez chahiye to 1.30 karein, thoda dheema chahiye to 1.16 karein
 
 NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
       "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
@@ -60,7 +63,7 @@ CAPS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
                 "डब्ल्यू एक्स वाय झेड".split()))
 ABBR = {"ISRO": "इस्रो", "NATO": "नाटो", "UNESCO": "युनेस्को", "UNICEF": "युनिसेफ",
         "NASA": "नासा", "SAARC": "सार्क", "ASEAN": "आसियान", "OPEC": "ओपेक",
-        "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स"}
+        "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स", "RAM": "रॅम", "ROM": "रॉम"}
 
 
 def load(path, default):
@@ -341,7 +344,7 @@ def outro_frame(bk, cfg, host):
     return finish(im)
 
 
-# ---------- text saaf karna (awaaz ke liye) ----------
+# ---------- text saaf karna (natural Marathi awaaz ke liye) ----------
 def nwords(n):
     if len(NW) != 100:
         return str(n)
@@ -380,31 +383,36 @@ def tts_prep(t):
     t = t.replace("%", " टक्के ")
     t = re.sub(r"[()\[\]{}\"“”‘’'*]", " ", t)
     t = re.sub(r"\s*[-–—/]\s*", ", ", t)
+    # Natural Marathi clause pauses
+    t = re.sub(r"\s+(म्हणजेच|तसेच|परंतु|कारण|आणि)\s+", r", \1 ", t)
     t = re.sub(r"\s+", " ", t)
     return t.strip()
 
 
 def sp_q(it, n):
-    return f"प्रश्न क्रमांक {nwords(n)}. " + tts_prep(it["q"])
+    q_clean = tts_prep(it["q"])
+    if not q_clean.endswith(("?", ".", "!", "।")):
+        q_clean += "?"
+    return f"प्रश्न {nwords(n)} — {q_clean}"
 
 
 def sp_o(it):
-    return " ".join(f"{SAY[i]}, {tts_prep(o)}." for i, o in enumerate(it["options"]))
+    return " ".join(f"{SAY[i]} — {tts_prep(o)}." for i, o in enumerate(it["options"]))
 
 
 def sp_opt(it, i):
-    return f"{SAY[i]}, {tts_prep(it['options'][i])}."
+    return f"{SAY[i]} — {tts_prep(it['options'][i])}."
 
 
 def sp_a(it):
     i = it["answer"] - 1
-    return f"बरोबर उत्तर, {SAY[i]}, {tts_prep(it['options'][i])}."
+    return f"बरोबर उत्तर आहे, पर्याय {SAY[i]} — {tts_prep(it['options'][i])}."
 
 
 # ---------- voice ----------
-async def _edge(text, voice, rate, path):
+async def _edge(text, voice, rate, pitch, path):
     import edge_tts
-    await edge_tts.Communicate(text, voice, rate=rate).save(path)
+    await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(path)
 
 
 def write_audio(data, path):
@@ -425,13 +433,40 @@ def _retry_after(text):
     return float(m.group(1)) if m else None
 
 
+def sarvam_tts(text, path, cfg):
+    key = os.environ.get("SARVAM_API_KEY")
+    if not key:
+        raise RuntimeError("SARVAM_API_KEY nahi mila")
+    body = {
+        "text": text[:500],
+        "target_language_code": "mr-IN",
+        "speaker": cfg.get("sarvam_speaker", "shreya"),
+        "model": cfg.get("sarvam_model", "bulbul:v3"),
+        "pace": float(cfg.get("sarvam_pace", 1.25)),
+        "enable_preprocessing": True,
+    }
+    r = requests.post("https://api.sarvam.ai/text-to-speech",
+                      headers={"api-subscription-key": key, "Content-Type": "application/json"},
+                      json=body, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"Sarvam HTTP {r.status_code}: {r.text[:200]}")
+    audios = r.json().get("audios") or []
+    if not audios:
+        raise RuntimeError("Sarvam audio empty")
+    with open(path, "wb") as f:
+        f.write(base64.b64decode(audios[0]))
+
+
 def gemini_tts(text, path, cfg):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY workflow me nahi mila")
     style = cfg.get("gemini_style", GSTYLE)
-    models = [m for m in cfg.get("gemini_tts_models", ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"])
-              if m not in GDEAD]
+    raw_models = list(cfg.get("gemini_tts_models", []))
+    for fb in ["gemini-2.5-flash-preview-tts", "gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]:
+        if fb not in raw_models:
+            raw_models.append(fb)
+    models = [m for m in raw_models if m not in GDEAD]
     if not models:
         raise RuntimeError("Gemini TTS: saare models ka quota khatam/band, edge-tts par ja rahe hain")
     if GT["t0"] is None:
@@ -491,13 +526,26 @@ def gemini_tts(text, path, cfg):
     raise RuntimeError("Gemini TTS fail: " + last)
 
 
+def get_speed(cfg):
+    return max(1.15, float(cfg.get("atempo", DEFAULT_ATEMPO)))
+
+
 def tts(text, path, cfg):
+    if BACKEND == "sarvam":
+        return sarvam_tts(text, path, cfg)
     if BACKEND == "gemini":
         return gemini_tts(text, path, cfg)
+    # Natural prosody: edge-tts ko +20% par natural rakhkar final speed FFmpeg atempo se tez karte hain
+    raw_rate = cfg.get("edge_rate", EDGE_RATE)
+    m = re.match(r"^\+(\d+)%$", str(raw_rate).strip())
+    if m and int(m.group(1)) > 22:
+        raw_rate = "+20%"
+    voice = cfg.get("edge_voice", EDGE_VOICE)
+    pitch = cfg.get("edge_pitch", EDGE_PITCH)
     last = None
     for _ in range(3):
         try:
-            asyncio.run(_edge(text, cfg.get("edge_voice", EDGE_VOICE), cfg.get("edge_rate", EDGE_RATE), path))
+            asyncio.run(_edge(text, voice, raw_rate, pitch, path))
             if os.path.getsize(path) > 1000:
                 return
         except Exception as e:
@@ -524,17 +572,18 @@ def score(it, date):
 
 
 def prep(it, lay, tmp, cfg, n):
+    sp = get_speed(cfg)
     base = f"{tmp}/{it['id']}"
     tts(sp_q(it, n), base + "_q.mp3", cfg)
     for i in range(4):
         tts(sp_opt(it, i), f"{base}_o{i}.mp3", cfg)   # har option alag, taaki bolte hi screen par aaye
     tts(sp_a(it), base + "_a.mp3", cfg)
-    dq = duration(base + "_q.mp3")
-    dos = [duration(f"{base}_o{i}.mp3") for i in range(4)]
-    da = duration(base + "_a.mp3")
-    dur_a = round(dq + 0.45, 2)
-    dur_o = [round(d + 0.3, 2) for d in dos]
-    dur_c = round(max(2.4, da + 0.7), 2)
+    dq = duration(base + "_q.mp3") / sp
+    dos = [duration(f"{base}_o{i}.mp3") / sp for i in range(4)]
+    da = duration(base + "_a.mp3") / sp
+    dur_a = round(dq + 0.25, 2)
+    dur_o = [round(d + 0.18, 2) for d in dos]
+    dur_c = round(max(2.0, da + 0.45), 2)
     return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durO": dur_o,
             "durC": dur_c, "total": dur_a + sum(dur_o) + TIMER_TOTAL + dur_c}
 
@@ -564,7 +613,7 @@ def choose(items, used, cfg, tmp, date):
             try:
                 info = prep(it, lay, tmp, cfg, len(chosen) + 1)
             except Exception as e:
-                if BACKEND == "gemini":
+                if BACKEND in ("gemini", "sarvam"):
                     raise
                 print("  tts fail:", str(e)[:120])
                 continue
@@ -587,16 +636,16 @@ def seg_audio(src, delay, dur, out, sp=1.0):
 
 
 def build(chosen, bk, cfg, host, tmp, out_path):
-    sp = max(1.0, float(cfg.get("atempo", 1.0)))
+    sp = get_speed(cfg)
     seq, aud, total = [], [], len(chosen)
     sh(["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=frequency=1200:duration=0.07",
         "-af", "volume=0.35,apad", "-t", f"{TICK:.2f}", "-ar", "44100", "-ac", "2", f"{tmp}/tick.wav"])
     for n, c in enumerate(chosen, 1):
         it, lay, base = c["it"], c["lay"], c["base"]
-        seg_audio(base + "_q.mp3", 0.15, c["durA"], f"{tmp}/a{n}A.wav", sp)
+        seg_audio(base + "_q.mp3", 0.10, c["durA"], f"{tmp}/a{n}A.wav", sp)
         for i in range(4):
-            seg_audio(f"{base}_o{i}.mp3", 0.1, c["durO"][i], f"{tmp}/a{n}B{i}.wav", sp)
-        seg_audio(base + "_a.mp3", 0.2, c["durC"], f"{tmp}/a{n}C.wav", sp)
+            seg_audio(f"{base}_o{i}.mp3", 0.08, c["durO"][i], f"{tmp}/a{n}B{i}.wav", sp)
+        seg_audio(base + "_a.mp3", 0.12, c["durC"], f"{tmp}/a{n}C.wav", sp)
         aud += [f"a{n}A.wav"] + [f"a{n}B{i}.wav" for i in range(4)] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
         q_frame(it, lay, n, total, "A", None, host, bk, cfg).save(f"{tmp}/q{n}A.png")
         seq.append((f"q{n}A.png", c["durA"]))
@@ -612,8 +661,8 @@ def build(chosen, bk, cfg, host, tmp, out_path):
 
     mp3 = f"{tmp}/outro.mp3"
     tts(OUTRO_TEXT, mp3, cfg)
-    od = round(max(OUTRO_MIN, duration(mp3) + 1.0), 2)
-    seg_audio(mp3, 0.2, od, f"{tmp}/a_out.wav", sp)
+    od = round(max(OUTRO_MIN, duration(mp3) / sp + 0.6), 2)
+    seg_audio(mp3, 0.12, od, f"{tmp}/a_out.wav", sp)
     aud.append("a_out.wav")
     outro_frame(bk, cfg, host).save(f"{tmp}/outro.png")
     seq.append(("outro.png", od))
@@ -628,10 +677,11 @@ def build(chosen, bk, cfg, host, tmp, out_path):
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/alist.txt",
         "-c", "copy", f"{tmp}/all.wav"])
     os.makedirs("out", exist_ok=True)
+    # Warm broadcast EQ: 180Hz warmth + 2.8kHz clarity + 6.5kHz harshness cut
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
         "-i", f"{tmp}/all.wav", "-vf", "fps=30,format=yuv420p",
         "-c:v", "libx264", "-preset", "medium", "-crf", "23",
-        "-af", "highpass=f=70,equalizer=f=3000:t=q:w=1.0:g=2,loudnorm=I=-16:TP=-1.5:LRA=11",
+        "-af", "highpass=f=75,equalizer=f=180:t=q:w=1.2:g=2.5,equalizer=f=2800:t=q:w=1.2:g=1.8,equalizer=f=6500:t=q:w=2.0:g=-2.5,loudnorm=I=-16:TP=-1.5:LRA=11",
         "-c:a", "aac", "-b:a", "128k", "-shortest",
         "-movflags", "+faststart", out_path])
     dur = duration(out_path)
@@ -760,8 +810,13 @@ def main():
         print(f"[{sid}] book={key}")
         tmp = f"tmp/{slot['name']}"
         try:
-            backends = [cfg.get("tts", "edge")]
-            if backends[0] != "edge":
+            backends = []
+            if os.environ.get("SARVAM_API_KEY"):
+                backends.append("sarvam")
+            first = cfg.get("tts", "edge")
+            if first not in backends:
+                backends.append(first)
+            if "edge" not in backends:
                 backends.append("edge")
             out = f"out/{sid}.mp4"
             chosen, last_err = None, None
