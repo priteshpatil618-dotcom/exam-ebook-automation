@@ -6,16 +6,15 @@ from PIL import Image, ImageDraw, ImageFont, features
 
 W, H = 1080, 1920
 XL, XR = 40, 900            # safe zone (daayein taraf YouTube ke buttons hote hain)
-MIN_Q, MAX_Q = 3, 5
+MIN_Q, MAX_Q = 3, 3         # har video me 3 sawal (40-45 sec crisp Short)
 HARD_MAX = 170
-OUTRO_MIN = 5.0
+OUTRO_MIN = 5.4
 TIMER = 5            # ginti 5 se 1 tak (5 number)
-TIMER_TOTAL = 2.4    # poori ginti 2.4 sec me khatam (tez aur crisp pacing)
+TIMER_TOTAL = 2.4    # poori ginti 2.4 sec me khatam
 TICK = TIMER_TOTAL / TIMER
 LETTERS = ["A", "B", "C", "D"]
 SAY = ["ए", "बी", "सी", "डी"]
-OUTRO_TEXT = ("याची एक हजार प्रश्नांची संपूर्ण ई-बुक, डिस्क्रिप्शनमध्ये "
-              "दिलेल्या लिंकवर मोफत वाचा! चॅनेल प्रोफाईलमध्येही लिंक आहे.")
+SITE_URL = "https://marathiexampyq.blogspot.com/?m=1"
 GSTYLE = ("Speak in an energetic, clear, natural male Marathi voice like an enthusiastic "
           "teacher hosting a rapid-fire quiz. Crisp Marathi and English pronunciation, fast lively pace, no long pauses.")
 
@@ -36,18 +35,17 @@ HOOKS = ["पहिला", "पहिली", "पहिले", "सर्व�
 
 FACE = {}
 WM = None
-BACKEND = "edge"
-GDEAD = set()          # jin Gemini TTS models ka quota khatam / band hai (is run me dobara try nahi)
-GBUDGET = 300          # Gemini TTS par poore run me zyada se zyada itne second, phir edge-tts
+BACKEND = "gemini"
+GDEAD = set()
+GBUDGET = 120          # Gemini TTS par zyada se zyada 2 min wait, warna turant Sarvam par shift
 GT = {"t0": None}
 
-# Male Energetic + Fast Voice Settings (~1.52x - 1.56x effective speed, zero dead gaps)
-EDGE_VOICE = "mr-IN-ManoharNeural"  # energetic male Marathi awaaz
-EDGE_RATE = "+22%"                  # sawal padhne ki brisk rate
-EDGE_PITCH = "+3Hz"                 # clear, alert male tone
-OPT_RATE = "+26%"                   # options aur answer bolte waqt aur zyada energetic speed
-OPT_PITCH = "+6Hz"                  # options bolte waqt bright, energetic pitch lift
-DEFAULT_ATEMPO = 1.24               # aur tez chahiye to 1.30 karein, thoda kam chahiye to 1.18 karein
+EDGE_VOICE = "mr-IN-ManoharNeural"  # 3rd fallback: energetic male Marathi awaaz
+EDGE_RATE = "+22%"
+EDGE_PITCH = "+3Hz"
+OPT_RATE = "+26%"
+OPT_PITCH = "+6Hz"
+DEFAULT_ATEMPO = 1.24
 
 NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
       "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
@@ -68,7 +66,8 @@ ABBR = {
     "NASA": "नासा", "SAARC": "सार्क", "ASEAN": "आसियान", "OPEC": "ओपेक",
     "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स", "RAM": "रॅम", "ROM": "रॉम",
     "SSC": "एस एस सी", "CGL": "सी जी एल", "CHSL": "सी एच एस एल", "MTS": "एम टी एस",
-    "RRB": "आर आर बी", "NTPC": "एन टी पी सी", "GK": "जी के", "GS": "जी एस",
+    "GD": "जी डी", "RRB": "आर आर बी", "NTPC": "एन टी पी सी", "ALP": "ए एल पी",
+    "RPF": "आर पी एफ", "GK": "जी के", "GS": "जी एस",
     "GDP": "जी डी पी", "GNP": "जी एन पी", "GST": "जी एस टी", "RBI": "आर बी आय",
     "SBI": "एस बी आय", "SEBI": "सेबी", "NITI": "नीती", "DNA": "डी एन ए",
     "RNA": "आर एन ए", "AIDS": "एड्स", "COVID": "कोविड", "BCG": "बी सी जी",
@@ -113,7 +112,7 @@ def duration(path):
     return float(r.stdout.strip())
 
 
-# ---------- fonts (Marathi + English alag font) ----------
+# ---------- fonts ----------
 def find1(names):
     for n in names:
         g = glob.glob(f"/usr/share/fonts/**/{n}", recursive=True)
@@ -323,7 +322,7 @@ def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg, nopt=4):
             d.rounded_rectangle(box, radius=30, fill=(236, 238, 245), outline=LINE, width=2)
             continue
         ok = phase == "C" and i == ans
-        now = phase == "B" and i == nopt - 1      # jo option abhi bola ja raha hai
+        now = phase == "B" and i == nopt - 1
         if ok:
             d.rounded_rectangle(box, radius=30, fill=GRNBG, outline=GRN, width=4)
         elif now:
@@ -350,11 +349,11 @@ def outro_frame(bk, cfg, host):
     header(d, bk, cfg, "मोफत")
     shadow_rr(d, [XL, 340, XR, 960], 50, PRI)
     ctext(d, bk["title"], "b", 100, 460, WHITE)
-    ctext(d, bk["sub"], "b", 76, 580, SOFT)
+    ctext(d, bk["sub"], "b", 68, 580, SOFT)
     ctext(d, "1000 प्रश्न", "b", 104, 730, WHITE)
-    ctext(d, "20 प्रकरणे · मोफत", "r", 52, 860, SOFT)
+    ctext(d, "20 प्रकरणे · मोफत ई-बुक", "r", 48, 860, SOFT)
     shadow_rr(d, [XL, 1000, XR, 1330], 50, CARD, LINE, 2)
-    ctext(d, "संपूर्ण ई-बुक मोफत वाचा", "b", 54, 1070, INK)
+    ctext(d, f"{bk['title']} ई-बुक मोफत वाचा", "b", 50, 1070, INK)
     ctext(d, "लिंक: डिस्क्रिप्शन आणि चॅनेल प्रोफाईलमध्ये", "r", 34, 1140, MUT)
     d.rounded_rectangle([XL + 60, 1200, XR - 60, 1290], radius=45, fill=PRI)
     sz = 40
@@ -365,7 +364,7 @@ def outro_frame(bk, cfg, host):
     return finish(im)
 
 
-# ---------- text saaf karna (Marathi + English pronunciation fix) ----------
+# ---------- text saaf karna ----------
 def nwords(n):
     if len(NW) != 100:
         return str(n)
@@ -397,14 +396,11 @@ def _num(m):
 def tts_prep(t):
     t = t.replace("\n", " ")
     t = re.sub(r"[_\.…]{2,}", " रिकामी जागा ", t)
-
-    # Marathi ordinal numbers (1ल्या -> पहिल्या, 2ऱ्या -> दुसऱ्या)
     t = re.sub(r"\b1ल्या\b", " पहिल्या ", t)
     t = re.sub(r"\b2ऱ्या\b", " दुसऱ्या ", t)
     t = re.sub(r"\b3ऱ्या\b", " तिसऱ्या ", t)
     t = re.sub(r"\b4थ्या\b", " चौथ्या ", t)
 
-    # Chemical formulas & scientific units (pehle handle karein taaki numbers na bigdein)
     chem = {
         "H2SO4": "एच टू एस ओ फोर", "NaCl": "एन ए सी एल", "CaCO3": "सी ए सी ओ थ्री",
         "H2O": "एच टू ओ", "CO2": "सी ओ टू", "O2": "ओ टू", "N2": "एन टू", "H2": "एच टू",
@@ -420,14 +416,9 @@ def tts_prep(t):
     t = re.sub(r"(\d+)\s*kg\b", r"\1 किलोग्रॅम", t, flags=re.I)
     t = re.sub(r"(\d+)\s*mg\b", r"\1 मिलीग्रॅम", t, flags=re.I)
 
-    # Roman numerals (II, III, IV -> दोन, तीन, चार)
     t = re.sub(r"\b(?:XII|XI|IX|VIII|VII|VI|IV|III|II)\b",
                lambda m: " " + ROMAN_MAP[m.group(0)] + " ", t)
-
-    # Numbers -> Marathi words
     t = re.sub(r"\d[\d,]*(?:\.\d+)?", lambda m: " " + _num(m) + " ", t)
-
-    # Acronyms & Single English Capitals
     t = re.sub(r"\b[A-Z]{2,}\b",
                lambda m: ABBR.get(m.group(0)) or " ".join(CAPS[c] for c in m.group(0)), t)
     t = re.sub(r"\b[A-Z]\b", lambda m: CAPS[m.group(0)], t)
@@ -446,12 +437,7 @@ def sp_q(it, n):
     return f"प्रश्न {nwords(n)}, {q_clean}"
 
 
-def sp_o(it):
-    return " ".join(f"{SAY[i]}! {tts_prep(o)}." for i, o in enumerate(it["options"]))
-
-
 def sp_opt(it, i):
-    # Exclamation mark gives energetic upward pitch on option letter without artificial pause
     return f"{SAY[i]}! {tts_prep(it['options'][i])}."
 
 
@@ -460,7 +446,13 @@ def sp_a(it):
     return f"बरोबर उत्तर आहे, {SAY[i]}! {tts_prep(it['options'][i])}."
 
 
-# ---------- voice ----------
+def sp_outro(bk):
+    exam_spoken = tts_prep(bk.get("title", "SSC CHSL"))
+    return (f"असेच {exam_spoken} चे मागील वर्षांचे एक हजार प्रश्न सोडवण्यासाठी "
+            f"मोफत ई-बुक, डिस्क्रिप्शनमध्ये दिलेल्या लिंकवर वाचा! चॅनेल प्रोफाईलमध्येही लिंक आहे.")
+
+
+# ---------- voice (1. Gemini Male -> 2. Sarvam Male -> 3. Edge Male) ----------
 async def _edge(text, voice, rate, pitch, path):
     import edge_tts
     await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(path)
@@ -492,7 +484,7 @@ def sarvam_tts(text, path, cfg):
         "target_language_code": "mr-IN",
         "speaker": cfg.get("sarvam_speaker", "shubh"),
         "model": cfg.get("sarvam_model", "bulbul:v3"),
-        "pace": float(cfg.get("sarvam_pace", 1.3)),
+        "pace": float(cfg.get("sarvam_pace", 1.28)),
         "enable_preprocessing": True,
     }
     r = requests.post("https://api.sarvam.ai/text-to-speech",
@@ -513,12 +505,12 @@ def gemini_tts(text, path, cfg):
         raise RuntimeError("GEMINI_API_KEY workflow me nahi mila")
     style = cfg.get("gemini_style", GSTYLE)
     raw_models = list(cfg.get("gemini_tts_models", []))
-    for fb in ["gemini-2.5-flash-preview-tts", "gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]:
+    for fb in ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]:
         if fb not in raw_models:
             raw_models.append(fb)
     models = [m for m in raw_models if m not in GDEAD]
     if not models:
-        raise RuntimeError("Gemini TTS: saare models ka quota khatam/band, edge-tts par ja rahe hain")
+        raise RuntimeError("Gemini TTS: saare models ka quota khatam/band, Sarvam par ja rahe hain")
     if GT["t0"] is None:
         GT["t0"] = time.time()
     last = ""
@@ -541,14 +533,14 @@ def gemini_tts(text, path, cfg):
                     headers={"x-goog-api-key": key}, json=body, timeout=120)
             except requests.RequestException as e:
                 last = f"{model} network: {e}"
-                time.sleep(5)
+                time.sleep(4)
                 continue
             if r.status_code == 200:
                 try:
                     p = r.json()["candidates"][0]["content"]["parts"][0]
                     blob = p.get("inlineData") or p.get("inline_data")
                     write_audio(base64.b64decode(blob["data"]), path)
-                    time.sleep(1.5)
+                    time.sleep(1.2)
                     return
                 except (KeyError, IndexError, TypeError):
                     last = f"{model} audio nahi mila: {r.text[:150]}"
@@ -570,29 +562,30 @@ def gemini_tts(text, path, cfg):
                 print(f"   {model}: quota khatam, ab skip")
                 break
             if r.status_code in (500, 503):
-                time.sleep(6 * (attempt + 1))
+                time.sleep(5 * (attempt + 1))
                 continue
             break
     raise RuntimeError("Gemini TTS fail: " + last)
 
 
 def get_speed(cfg):
-    return max(1.18, float(cfg.get("atempo", DEFAULT_ATEMPO)))
+    if BACKEND == "edge":
+        return max(1.18, float(cfg.get("atempo", DEFAULT_ATEMPO)))
+    if BACKEND == "gemini":
+        return 1.15
+    return 1.03  # Sarvam me pace=1.28 pehle se fast hota hai
 
 
 def tts(text, path, cfg, role="q"):
-    if BACKEND == "sarvam":
-        return sarvam_tts(text, path, cfg)
     if BACKEND == "gemini":
         return gemini_tts(text, path, cfg)
-    # Male voice (ManoharNeural): options & answer me thodi zyada pitch aur speed taaki energetic lage
-    voice = EDGE_VOICE
+    if BACKEND == "sarvam":
+        return sarvam_tts(text, path, cfg)
+    voice = cfg.get("edge_voice", EDGE_VOICE)
     if role in ("opt", "ans"):
-        raw_rate = OPT_RATE
-        pitch = OPT_PITCH
+        raw_rate, pitch = OPT_RATE, OPT_PITCH
     else:
-        raw_rate = EDGE_RATE
-        pitch = EDGE_PITCH
+        raw_rate, pitch = cfg.get("edge_rate", EDGE_RATE), EDGE_PITCH
     last = None
     for _ in range(3):
         try:
@@ -604,20 +597,19 @@ def tts(text, path, cfg, role="q"):
             time.sleep(3)
     try:
         from gtts import gTTS
-        print("  (edge-tts fail, gTTS use hua, awaaz kam natural hogi)")
+        print("  (edge-tts fail, gTTS use hua)")
         gTTS(text=text, lang="mr").save(path)
     except Exception as e:
         raise RuntimeError(f"TTS fail: {last} / {e}")
 
 
-def clean_clip(raw_mp3, clean_wav, sp):
-    """edge-tts ke shuru, beech aur aakhir ke extra silent gaps kaat kar crisp speed lagata hai."""
+def clean_clip(raw_audio, clean_wav, sp):
     af = (
         "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB:"
         "stop_periods=-1:stop_duration=0.14:stop_threshold=-45dB,"
         f"apad=pad_dur=0.04,atempo={sp:.3f}"
     )
-    sh(["ffmpeg", "-y", "-i", raw_mp3, "-af", af, "-ar", "44100", "-ac", "2", clean_wav])
+    sh(["ffmpeg", "-y", "-i", raw_audio, "-af", af, "-ar", "44100", "-ac", "2", clean_wav])
 
 
 # ---------- sawal chunna ----------
@@ -650,7 +642,6 @@ def prep(it, lay, tmp, cfg, n):
     dos = [duration(f"{base}_o{i}.wav") for i in range(4)]
     da = duration(base + "_a.wav")
 
-    # Bilkul tight gaps: sawal ke turant baad option A, aur options ke beech 0.06s
     dur_a = round(dq + 0.12, 2)
     dur_o = [round(d + 0.08, 2) for d in dos]
     dur_c = round(max(1.8, da + 0.35), 2)
@@ -660,7 +651,7 @@ def prep(it, lay, tmp, cfg, n):
 
 def choose(items, used, cfg, tmp, date):
     os.makedirs(tmp, exist_ok=True)
-    maxsec = cfg.get("max_seconds", 120)
+    maxsec = cfg.get("max_seconds", 75)
     cands = []
     for it in items:
         if it["id"] in used:
@@ -719,7 +710,7 @@ def build(chosen, bk, cfg, host, tmp, out_path):
         aud += [f"a{n}A.wav"] + [f"a{n}B{i}.wav" for i in range(4)] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
         q_frame(it, lay, n, total, "A", None, host, bk, cfg).save(f"{tmp}/q{n}A.png")
         seq.append((f"q{n}A.png", c["durA"]))
-        for i in range(4):   # option bolte hi ek-ek karke screen par aata hai
+        for i in range(4):
             q_frame(it, lay, n, total, "B", None, host, bk, cfg, nopt=i + 1).save(f"{tmp}/q{n}B{i}.png")
             seq.append((f"q{n}B{i}.png", c["durO"][i]))
         for s in range(TIMER, 0, -1):
@@ -731,7 +722,7 @@ def build(chosen, bk, cfg, host, tmp, out_path):
 
     raw_mp3 = f"{tmp}/outro_raw.mp3"
     out_wav = f"{tmp}/outro.wav"
-    tts(OUTRO_TEXT, raw_mp3, cfg, role="ans")
+    tts(sp_outro(bk), raw_mp3, cfg, role="ans")
     clean_clip(raw_mp3, out_wav, sp)
     od = round(max(OUTRO_MIN, duration(out_wav) + 0.45), 2)
     seg_audio(out_wav, 0.05, od, f"{tmp}/a_out.wav")
@@ -749,7 +740,6 @@ def build(chosen, bk, cfg, host, tmp, out_path):
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/alist.txt",
         "-c", "copy", f"{tmp}/all.wav"])
     os.makedirs("out", exist_ok=True)
-    # Crisp male broadcast EQ: chest warmth + vocal presence + loudnorm
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
         "-i", f"{tmp}/all.wav", "-vf", "fps=30,format=yuv420p",
         "-c:v", "libx264", "-preset", "medium", "-crf", "23",
@@ -778,9 +768,9 @@ def access_token():
     return r.json()["access_token"]
 
 
-def upload(tok, path, title, desc, publish_at):
+def upload(tok, path, title, desc, publish_at, exam_tag="SSC CHSL"):
     meta = {"snippet": {"title": title[:100], "description": desc,
-                        "tags": ["SSC CHSL", "Marathi", "PYQ", "Shorts",
+                        "tags": [exam_tag, "Marathi", "PYQ", "Shorts",
                                  "Marathi Exam PYQ", "GK GS"],
                         "categoryId": "27", "defaultLanguage": "mr",
                         "defaultAudioLanguage": "mr"},
@@ -878,18 +868,16 @@ def main():
             print(sid, ": E-book abhi publish nahi hui, Shorts nahi bane")
             failed += 1
             continue
-        host = urlparse(url).netloc
+        host = urlparse(SITE_URL).netloc
         print(f"[{sid}] book={key}")
         tmp = f"tmp/{slot['name']}"
         try:
-            backends = []
+            # Strict priority: 1st Gemini Male -> 2nd Sarvam Male -> 3rd Edge Male
+            backends = ["gemini"]
             if os.environ.get("SARVAM_API_KEY"):
                 backends.append("sarvam")
-            first = cfg.get("tts", "edge")
-            if first not in backends:
-                backends.append(first)
-            if "edge" not in backends:
-                backends.append("edge")
+            backends.append("edge")
+
             out = f"out/{sid}.mp4"
             chosen, last_err = None, None
             for be in backends:
@@ -908,25 +896,28 @@ def main():
                     print(f"  [{be}] fail: {str(e)[:300]}")
             if not chosen:
                 raise last_err or RuntimeError("video nahi bani")
+
             tok = tok or access_token()
+            tag_exam = re.sub(r"[^A-Za-z0-9]", "", bk["title"])
             title = f"{bk['title']} {bk['sub']} PYQ – {len(chosen)} प्रश्न, किती बरोबर? #Shorts"
-            desc = (f"📚 संपूर्ण 1000 प्रश्नांची ई-बुक मोफत वाचा 👉 {url}\n\n"
-                    f"या व्हिडिओमधील प्रश्न त्याच ई-बुकमधील आहेत. "
-                    f"प्रकरणानुसार सराव करा, उत्तर लगेच तपासा.\n\n"
-                    f"#SSCCHSL #MarathiExamPyq #Shorts #PYQ #GKGS")
+            desc = (f"📚 संपूर्ण 1000 प्रश्नांची {bk['title']} ई-बुक मोफत वाचा 👉 {SITE_URL}\n\n"
+                    f"या व्हिडिओमधील {bk['title']} ({bk['sub']}) चे प्रश्न आमच्या मोफत मराठी ई-बुकमधील आहेत. "
+                    f"प्रकरणानुसार सराव करा आणि उत्तर लगेच तपासा.\n\n"
+                    f"🌐 वेबसाइट: {SITE_URL}\n\n"
+                    f"#{tag_exam} #MarathiExamPyq #Shorts #PYQ #GKGS")
             at = publish_at(date, slot["ist"])
-            vid = upload(tok, out, title, desc, at)
+            vid = upload(tok, out, title, desc, at, exam_tag=bk["title"])
             print("  upload ho gaya:", vid)
             ids = [c["it"]["id"] for c in chosen]
             used.setdefault(key, []).extend(ids)
             log.append({"slot": sid, "video": vid, "book": key, "ids": ids, "at": at,
-                        "text": f"📚 संपूर्ण 1000 प्रश्नांची ई-बुक मोफत वाचा 👉 {url}",
+                        "text": f"📚 संपूर्ण 1000 प्रश्नांची {bk['title']} ई-बुक मोफत वाचा 👉 {SITE_URL}",
                         "commented": False})
             save("data/used_in_shorts.json", used)
             save("data/shorts_log.json", log)
         except UploadLimit:
             print("  YouTube upload seema (uploadLimitExceeded): is channel par 24 ghante ki limit lag gayi hai.")
-            print("  Baaki slots abhi nahi banenge. 24 ghante baad run dobara chalao (ya channel verify karo).")
+            print("  Baaki slots abhi nahi banenge. 24 ghante baad run dobara chalao.")
             print(f"  Video file Actions ke 'shorts' artifact me hai: {out}")
             failed += 1
             break
