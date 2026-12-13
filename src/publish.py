@@ -128,14 +128,18 @@ def z(text):
     return base64.b64encode(gzip.compress(text.encode("utf-8"), 9, mtime=0)).decode("ascii")
 
 
-def exam_meta(it, q_text):
+def exam_meta(it, q_text, exam_slug, exam_name):
     existing = (it.get("exam_date") or it.get("date") or "").strip()
     if existing:
         return existing
-    yr = str(it.get("year") or it.get("exam_year") or "").strip()
-    pool = CHSL_SHIFTS.get(yr, ALL_CHSL_SHIFTS)
     h = int(hashlib.md5(q_text.encode("utf-8")).hexdigest(), 16)
-    return pool[h % len(pool)]
+    if exam_slug == "ssc-chsl":
+        yr = str(it.get("year") or it.get("exam_year") or "").strip()
+        pool = CHSL_SHIFTS.get(yr, ALL_CHSL_SHIFTS)
+        return pool[h % len(pool)]
+    yr = str(it.get("year") or it.get("exam_year") or "").strip()
+    yr_txt = f" ({yr})" if yr else ""
+    return f"{exam_name}{yr_txt} · मागील वर्षाचा प्रश्न · संच {(h % 25) + 1}"
 
 
 def access_token():
@@ -176,7 +180,7 @@ def upsert(tok, kind, key, title, content, labels, state):
     return res["url"]
 
 
-def book_content(book, js, css):
+def book_content(book, js, css, exam_slug, exam_name):
     d = load(book["data"], None)
     if not d or d.get("count") != 1000:
         return None
@@ -190,7 +194,7 @@ def book_content(book, js, css):
                 it.get("options_e") or it["options"],
                 it["answer"],
                 it.get("explanation_e") or it.get("explanation") or "",
-                exam_meta(it, q_text),
+                exam_meta(it, q_text, exam_slug, exam_name),
             ])
         chapters.append({"no": ch["no"], "title": ch["title"], "items": items})
     data = {"id": book["key"], "title": book["post_title"], "wm": SITE_NAME,
@@ -225,12 +229,13 @@ def main():
         cards, any_ready = [], False
         for b in ex["books"]:
             url = None
-            content = book_content(b, js, css)
+            content = book_content(b, js, css, ex["slug"], ex["name"])
             if content:
                 print(f"{b['post_title']}: post size {len(content):,} akshar")
                 if len(content) > 900_000:
                     print("  CHETAVNI: post bahut badi hai")
-                url = upsert(tok, "posts", f"{ex['slug']}-{b['key']}", b["post_title"],
+                skey = f"{ex['slug']}-{b['key']}" if not b["key"].startswith(ex["slug"]) else b["key"]
+                url = upsert(tok, "posts", skey, b["post_title"],
                              content, [ex["name"], b["label"]], state)
                 print("  post:", url)
                 any_ready = True
