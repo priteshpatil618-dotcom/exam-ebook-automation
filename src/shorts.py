@@ -16,7 +16,7 @@ LETTERS = ["A", "B", "C", "D"]
 SAY = ["ए", "बी", "सी", "डी"]
 SITE_URL = "https://marathiexampyq.blogspot.com/?m=1"
 GSTYLE = ("Speak in an energetic, clear, natural male Marathi voice like an enthusiastic "
-          "teacher hosting a rapid-fire quiz. Crisp Marathi and English pronunciation, fast lively pace, no long pauses.")
+          "teacher hosting a rapid-fire quiz with crisp Marathi and English pronunciation and fast lively pace:")
 
 BG = (246, 247, 251)
 CARD = (255, 255, 255)
@@ -37,7 +37,7 @@ FACE = {}
 WM = None
 BACKEND = "gemini"
 GDEAD = set()
-GBUDGET = 120          # Gemini TTS par zyada se zyada 2 min wait, warna turant Sarvam par shift
+GBUDGET = 210          # Gemini TTS par zyada se zyada 3.5 min budget, warna turant Sarvam par shift
 GT = {"t0": None}
 
 EDGE_VOICE = "mr-IN-ManoharNeural"  # 3rd fallback: energetic male Marathi awaaz
@@ -500,12 +500,12 @@ def sarvam_tts(text, path, cfg):
 
 
 def gemini_tts(text, path, cfg):
-    key = os.environ.get("GEMINI_API_KEY")
+    key = os.environ.get("GEMINI_TTS_KEY") or os.environ.get("GEMINI_API_KEY")
     if not key:
-        raise RuntimeError("GEMINI_API_KEY workflow me nahi mila")
+        raise RuntimeError("GEMINI_TTS_KEY / GEMINI_API_KEY workflow me nahi mila")
     style = cfg.get("gemini_style", GSTYLE)
     raw_models = list(cfg.get("gemini_tts_models", []))
-    for fb in ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]:
+    for fb in ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-pro-preview-tts"]:
         if fb not in raw_models:
             raw_models.append(fb)
     models = [m for m in raw_models if m not in GDEAD]
@@ -519,14 +519,20 @@ def gemini_tts(text, path, cfg):
         for attempt in range(2):
             if time.time() - GT["t0"] > GBUDGET:
                 raise RuntimeError("Gemini TTS ka time budget khatam: " + last)
-            part = {"text": text}
-            if use_style:
-                part["speechMetadata"] = {"style": style}
-            body = {"contents": [{"role": "user", "parts": [part]}],
-                    "generationConfig": {
-                        "responseModalities": ["AUDIO"],
-                        "speechConfig": {"voiceConfig": {
-                            "voice": cfg.get("gemini_voice", "Puck")}}}}
+            prompt_text = f"{style} {text}" if use_style else text
+            body = {
+                "contents": [{"role": "user", "parts": [{"text": prompt_text}]}],
+                "generationConfig": {
+                    "responseModalities": ["AUDIO"],
+                    "speechConfig": {
+                        "voiceConfig": {
+                            "prebuiltVoiceConfig": {
+                                "voiceName": cfg.get("gemini_voice", "Puck")
+                            }
+                        }
+                    },
+                },
+            }
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -540,7 +546,7 @@ def gemini_tts(text, path, cfg):
                     p = r.json()["candidates"][0]["content"]["parts"][0]
                     blob = p.get("inlineData") or p.get("inline_data")
                     write_audio(base64.b64decode(blob["data"]), path)
-                    time.sleep(1.2)
+                    time.sleep(2.2)
                     return
                 except (KeyError, IndexError, TypeError):
                     last = f"{model} audio nahi mila: {r.text[:150]}"
@@ -555,7 +561,7 @@ def gemini_tts(text, path, cfg):
                 break
             if r.status_code == 429:
                 wait = _retry_after(r.text)
-                if wait is not None and wait <= 25 and attempt == 0:
+                if wait is not None and wait <= 35 and attempt == 0:
                     time.sleep(wait + 1)
                     continue
                 GDEAD.add(model)
