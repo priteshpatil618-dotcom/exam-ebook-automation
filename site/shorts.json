@@ -2,7 +2,10 @@
   "channel_name": "Marathi Exam PYQ",
   "tts": "gemini",
   "gemini_voice": "Puck",
-  "gemini_tts_models": ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"],
+  "gemini_tts_models": [
+    "gemini-2.5-flash-preview-tts",
+    "gemini-2.5-pro-preview-tts"
+  ],
   "sarvam_speaker": "shubh",
   "sarvam_model": "bulbul:v3",
   "sarvam_pace": 1.28,
@@ -12,8 +15,16 @@
   "max_seconds": 75,
   "fallback_book": "gkgs",
   "slots": [
-    {"name": "morning", "ist": "08:30", "book": "gkgs"},
-    {"name": "evening", "ist": "17:30", "book": "mathreason"}
+    {
+      "name": "morning",
+      "ist": "08:30",
+      "book": "gkgs"
+    },
+    {
+      "name": "evening",
+      "ist": "17:30",
+      "book": "gkgs"
+    }
   ],
   "books": {
     "gkgs": {
@@ -21,7 +32,7 @@
       "data": "data/book_gkgs.json",
       "title": "SSC CHSL",
       "sub": "GK / GS",
-      "label": "SSC CHSL · GK/GS"
+      "label": "SSC CHSL · GK GS"
     },
     "mathreason": {
       "state_key": "ssc-chsl-mathreason",
@@ -29,6 +40,76 @@
       "title": "SSC CHSL",
       "sub": "गणित + बुद्धिमत्ता",
       "label": "SSC CHSL · Maths Reasoning"
+    },
+    "ssc-gd-gkgs": {
+      "state_key": "ssc-gd-gkgs",
+      "data": "data/book_ssc-gd-gkgs.json",
+      "title": "SSC GD",
+      "sub": "GK / GS",
+      "label": "SSC GD · GK GS"
+    },
+    "ssc-gd-mathreason": {
+      "state_key": "ssc-gd-mathreason",
+      "data": "data/book_ssc-gd-mathreason.json",
+      "title": "SSC GD",
+      "sub": "गणित + बुद्धिमत्ता",
+      "label": "SSC GD · Maths Reasoning"
+    },
+    "rrb-ntpc-gkgs": {
+      "state_key": "rrb-ntpc-gkgs",
+      "data": "data/book_rrb-ntpc-gkgs.json",
+      "title": "RRB NTPC",
+      "sub": "GK / GS",
+      "label": "RRB NTPC · GK GS"
+    },
+    "rrb-ntpc-mathreason": {
+      "state_key": "rrb-ntpc-mathreason",
+      "data": "data/book_rrb-ntpc-mathreason.json",
+      "title": "RRB NTPC",
+      "sub": "गणित + बुद्धिमत्ता",
+      "label": "RRB NTPC · Maths Reasoning"
+    },
+    "rrb-group-d-gkgs": {
+      "state_key": "rrb-group-d-gkgs",
+      "data": "data/book_rrb-group-d-gkgs.json",
+      "title": "RRB Group D",
+      "sub": "GK / GS",
+      "label": "RRB Group D · GK GS"
+    },
+    "rrb-group-d-mathreason": {
+      "state_key": "rrb-group-d-mathreason",
+      "data": "data/book_rrb-group-d-mathreason.json",
+      "title": "RRB Group D",
+      "sub": "गणित + बुद्धिमत्ता",
+      "label": "RRB Group D · Maths Reasoning"
+    },
+    "ssc-mts-gkgs": {
+      "state_key": "ssc-mts-gkgs",
+      "data": "data/book_ssc-mts-gkgs.json",
+      "title": "SSC MTS",
+      "sub": "GK / GS",
+      "label": "SSC MTS · GK GS"
+    },
+    "ssc-mts-mathreason": {
+      "state_key": "ssc-mts-mathreason",
+      "data": "data/book_ssc-mts-mathreason.json",
+      "title": "SSC MTS",
+      "sub": "गणित + बुद्धिमत्ता",
+      "label": "SSC MTS · Maths Reasoning"
+    },
+    "ssc-cgl-gkgs": {
+      "state_key": "ssc-cgl-gkgs",
+      "data": "data/book_ssc-cgl-gkgs.json",
+      "title": "SSC CGL",
+      "sub": "GK / GS",
+      "label": "SSC CGL · GK GS"
+    },
+    "ssc-cgl-mathreason": {
+      "state_key": "ssc-cgl-mathreason",
+      "data": "data/book_ssc-cgl-mathreason.json",
+      "title": "SSC CGL",
+      "sub": "गणित + बुद्धिमत्ता",
+      "label": "SSC CGL · Maths Reasoning"
     }
   }
 }

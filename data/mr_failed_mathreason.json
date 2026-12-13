@@ -8,71 +8,119 @@
     "why": "options me English shabd"
   },
   "1ec02c71ec83": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "534ea956a108": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "bf3b5235c373": {
-    "tries": 3,
-    "why": "options me English shabd"
+    "tries": 4,
+    "why": "sawal Devanagari me nahi"
   },
   "5f645e0f9a5d": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "f02341470f84": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "2839b2e93ef2": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
-  "3d31853e2755": {
-    "tries": 1,
-    "why": "sawal Hindi me hai"
-  },
   "262be43ca334": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
+    "tries": 2,
+    "why": "sawal me English shabd"
   },
   "b057345e86ce": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
+    "tries": 2,
+    "why": "options me English shabd"
   },
   "51bcb92d4deb": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
+    "tries": 2,
+    "why": "options me English shabd"
   },
   "1da6982aa3af": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "ffc84b49dc2b": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
+    "tries": 2,
+    "why": "sawal me English shabd"
   },
   "7dbcbbbf64b1": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "eae2912892ed": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
+    "tries": 2,
+    "why": "arth: Option 4 translation changed Neither nor into Either or."
   },
   "12ce0cb5b03d": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "8715a080ad77": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "d9b155dcc87a": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "de49c01be960": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "32128080a2cf": {
     "tries": 1,
     "why": "sawal me English shabd"
   },
-  "d9b155dcc87a": {
+  "6bd9ba3f3b48": {
     "tries": 1,
     "why": "sawal me English shabd"
+  },
+  "49818650ea3f": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "ee81b7d31010": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "3495095e31fe": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "601581bf57a8": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "6b4213838540": {
+    "tries": 1,
+    "why": "akshar/script galat"
+  },
+  "cead6a15cc71": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "3eb8e2c0912c": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "968afe53119e": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "6e244ef90aca": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "8327bd12cbdd": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "494a37712424": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "c809be9decc5": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
   }
 }

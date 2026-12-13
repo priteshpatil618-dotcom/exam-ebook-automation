@@ -2052,5 +2052,832 @@
       "video_answer": 1,
       "note": "Roots are real and distinct when k < -8 or k > 8, options only have one inequality."
     }
+  },
+  {
+    "id": "2d22f9c17517",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Which numbers should be interchanged to make the given equation correct?\n23 - 4 + 6 - √289 x 2 = 87 x 5 - 60\nदिए गए समीकरण को सही करने के लिए किन दो संख्याओं को परस्पर बदलना चाहिए?\n23 - 4 + 6 - √289 x 2 = 87 x 5 - 60",
+    "options": [
+      "289 और 4 / 289 और 4",
+      "87 और 23 / 87 और 23",
+      "2 और 4 / 2 और 4",
+      "23 और 2 / 23 और 2"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं को परस्पर बदलकर समीकरण को हल किया गया है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "0445c2517efa",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Statements:\nSome Black are White.\nSome White are Orange.\nConclusion:\nI. Some Orange are White.\nII. Some Black are Orange.\nकथन:\nकुछ काले सफेद हैं।\nकुछ सफेद नारंगी हैं।\nनिष्कर्ष:\nI. कुछ नारंगी सफेद हैं।\nII. कुछ काले नारंगी हैं।",
+    "options": [
+      "Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है",
+      "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
+      "Both conclusion I and II follows / निष्कर्ष I और II दोनों अनुसरण करते हैं",
+      "None follows / कोई अनुसरण नहीं करता है"
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार केवल निष्कर्ष I सही है।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "5018e28de882",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.\nQHD, MNV, ITN, EZF, AFX, ?\nदिए गए विकल्पों में से उस अक्षर-समूह का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित कर सकता है।\nQHD, MNV, ITN, EZF, AFX, ?",
+    "options": [
+      "WJP",
+      "XJQ",
+      "WLP",
+      "XLQ"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों में -4, +6, -8 का पैटर्न चल रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "3c3884692906",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Select the option in which the numbers share the same relationship as that shared by the numbers in the given set. (NOTE: Operations should be performed on the whole numbers, without breaking the numbers into its constituent digits. E.g., - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)\n(36, 99, 106)\n(72, 207, 214)\nउस विकल्प का चयन करें जिसमें संख्याएं, समुच्चय में वही संबंध साझा करती है जो दिए गए समुच्चय में संख्याओं द्वारा साझा किया जाता है।\n(36, 99, 106)\n(72, 207, 214)",
+    "options": [
+      "(64, 193, 200)",
+      "(48, 125, 132)",
+      "(24, 63, 70)",
+      "(52, 157, 164)"
+    ],
+    "answer": 3,
+    "explanation": "पहली संख्या में 3 से गुणा करके 9 घटाने पर दूसरी संख्या प्राप्त होती है।",
+    "topic": "Number Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "10269db28005",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "If A & B means 'A is the father of B'\n'A $ B' means 'A is the son of B'\n'A # B' means 'A is the brother of B'\n'A @ B' means 'A is the wife of B'\n'A % B' means 'A is the mother of B'\nHow is G related to K in the following expression? 'G ^ H # I @ J & K'\n'A & B' का अर्थ है, 'A, B का पिता है'\n'A $ B' का अर्थ है, 'A, B का पुत्र है'\n'A # B' का अर्थ है, 'A, B का भाई है'\n'A @ B' का अर्थ है, 'A, B की पत्नी है'\n'A % B' का अर्थ है, 'A, B की माता है'\nतो निम्नलिखित व्यंजक में G, K से किस प्रकार संबंधित है? 'G ^ H # I @ J & K'",
+    "options": [
+      "Father's father / पिता का पिता",
+      "Son / पुत्र",
+      "Father's brother / पिता का भाई",
+      "Brother's son / भतीजा"
+    ],
+    "answer": 3,
+    "explanation": "वंश वृक्ष बनाने पर G, K के पिता का भाई (चाचा) निकलता है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The symbol ^ is undefined in the provided legend."
+    }
+  },
+  {
+    "id": "127be8a36b22",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number pairs except one. Find that odd number pair.\n1) 14 : 77\n2) 25 : 86\n3) 31 : 94\n4) 22 : 85\nदिए गए संख्या युग्मों में दूसरी संख्या पहली संख्या पर कुछ गणितीय संक्रियाएं निष्पादित करके प्राप्त की जाती है। एक को छोड़कर सभी संख्या युग्मों में समान संक्रियाओं का पालन किया जाता है। विषम संख्या युग्म ज्ञात कीजिए।\n1) 14 : 77\n2) 25 : 86\n3) 31 : 94\n4) 22 : 85",
+    "options": [
+      "14 : 77",
+      "25 : 86",
+      "31 : 94",
+      "22 : 85"
+    ],
+    "answer": 2,
+    "explanation": "बाकी सभी विकल्पों में 63 का अंतर है, लेकिन दूसरे विकल्प में नहीं।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "4634c6ad6a6d",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "The two terms on the left side of the symbol are related to each other in a certain way. Similarly, the pair of terms on the right side of the symbol are also related, out of which one term is missing. Find the missing term from the options.\nFHKO : UQNL :: BCEH : ?\nचिह्न के बाईं ओर के दोनों पद आपस में एक निश्चित प्रकार से संबंधित हैं। इसी प्रकार से चिह्न के दाईं ओर के पदों का जोड़ा भी आपस में संबंधित है जिसमें से एक पद लुप्त है विकल्पों में से लुप्त पद ज्ञात कीजिए।\nFHKO : UQNL :: BCEH : ?",
+    "options": [
+      "WTRP",
+      "YURP",
+      "YVTS",
+      "YXVG"
+    ],
+    "answer": 3,
+    "explanation": "विपरीत अक्षरों में से -2 घटाया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e79559427640",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Which of the following interchanges of signs would make the given equation correct?\n5 x 4 + 10 - 8 + 2 = 8\nनिम्नलिखित में से कौन सा चिह्न परिवर्तन दिए गए समीकरण को सही बना देगा?\n5 x 4 + 10 - 8 + 2 = 8",
+    "options": [
+      "+, ÷",
+      "x, ÷",
+      "+, x",
+      "+, -"
+    ],
+    "answer": 4,
+    "explanation": "प्लस और माइनस को आपस में बदलने पर समीकरण संतुलित हो जाती है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "23490afdbd23",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Which number will replace the question mark (?) in the given series?\n61, 73, 99, 141, 201, ?\nदी गई श्रृंखला में कौन-सी संख्या प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगी?\n61, 73, 99, 141, 201, ?",
+    "options": [
+      "269",
+      "261",
+      "244",
+      "281"
+    ],
+    "answer": 4,
+    "explanation": "यह डबल डिफरेंस श्रृंखला है जिसमें 12, 16, 20 आदि का अंतर जुड़ता है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "04d835651af7",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter-cluster that is different.\n1) VQE\n2) OMB\n3) HCE\n4) PKF\nचार अक्षर-समूह दिए गए हैं, जिनमें से तीन किसी प्रकार से समान हैं और एक भिन्न है। उस अक्षर-समूह का चयन कीजिए जो भिन्न है।\n1) VQE\n2) OMB\n3) HCE\n4) PKF",
+    "options": [
+      "VQE",
+      "OMB",
+      "HCE",
+      "PKF"
+    ],
+    "answer": 4,
+    "explanation": "पहले और तीसरे अक्षर का अंतर दूसरे अक्षर के बराबर नहीं है।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "06d87f327b54",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\n9, 7, 33, 50, 69, 92, 121\nनिम्नलिखित में से कौन-सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी?\n9, 7, 33, 50, 69, 92, 121",
+    "options": [
+      "20",
+      "14",
+      "22",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "अभाज्य संख्याओं का अंतर श्रृंखला में जोड़ा गया है।",
+    "topic": "Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The series logic is inconsistent and the question is flawed."
+    }
+  },
+  {
+    "id": "98c91daf5f1c",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series.\n33, ?, 54, 75, 103, 138\nदिए गए विकल्पों में से उस संख्या का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) को प्रतिस्थापित कर सकती है।\n33, ?, 54, 75, 103, 138",
+    "options": [
+      "36",
+      "38",
+      "47",
+      "40"
+    ],
+    "answer": 4,
+    "explanation": "7 की टेबल (पहाड़ा) का अंतर जोड़ा जा रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e5f5d962aaa9",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Three views of cube following a particular motion are given below:\nWhat is the letter opposite to A?\nएक विशेष उछाल के बाद घन के तीन दृश्य नीचे दिए गए हैं:\nA के विपरीत कौन-सा अक्षर है?",
+    "options": [
+      "M",
+      "P",
+      "B",
+      "H"
+    ],
+    "answer": 4,
+    "explanation": "घनों की तुलना करने पर A के विपरीत H आता है।",
+    "topic": "Dice and Cube",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The cube images are missing from the prompt."
+    }
+  },
+  {
+    "id": "293f69f1ac9e",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "'BELATED' is related to 'LLEEDBA' and 'STOREY' is related to 'YTSROE' in the same way as 'DOUBLE' is related to '______'.\n'BELATED', 'LLEEDBA' से और 'STOREY', 'YTSROE' से उसी प्रकार संबंधित है जिस प्रकार 'DOUBLE', '______' से संबंधित है।",
+    "options": [
+      "OUELDBI",
+      "OUELDBBC",
+      "OUELDBCC",
+      "UOELDBB"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों को घटते हुए क्रम (डिसेंडिंग ऑर्डर) में लिखा गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The pattern does not match the provided options."
+    }
+  },
+  {
+    "id": "2e6e712f96cd",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "In a certain code language, 'SHELF' is coded as '110', and 'TABLE' is coded as '120'. How will 'DESK' be coded in that language?\nएक निश्चित कूट भाषा में, 'SHELF' को '110' के रूप में कूटबद्ध किया जाता है, और 'TABLE' को '120' के रूप में कूटबद्ध किया जाता है। इस भाषा में 'DESK' को किस प्रकार कूटबद्ध किया जाएगा?",
+    "options": [
+      "85",
+      "10",
+      "69",
+      "73"
+    ],
+    "answer": 1,
+    "explanation": "विपरीत अक्षरों के मानों के योग में अक्षरों की संख्या का वर्ग जोड़ा गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9e8ae5bf4183",
+    "video": "oL6XFMYqlTI",
+    "book": "mathreason",
+    "q": "Three statements are given followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\nStatements:\nAll bricks are wall.\nSome roads are wall.\nAll stones are wall.\nConclusions:\nI. Some stones are walls.\nII. Some walls are bricks.\nतीन कथन और उसके बाद दो निष्कर्ष दिए गए हैं। कथनों को सत्य मानते हुए, भले ही वे सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होते हों, निर्णय कीजिए कि कौन-सा निष्कर्ष तार्किक रूप से कथनों का अनुसरण करता है।\nkथन:\nसभी ईंटें, दीवारें हैं।\nकुछ सड़कें, दीवारें हैं।\nसभी पत्थर, दीवारें हैं।\nनिष्कर्ष:\nI. कुछ पत्थर, दीवारें हैं।\nII. कुछ दीवारें, ईंटें हैं।",
+    "options": [
+      "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
+      "Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है",
+      "Both conclusion I and II follows / निष्कर्ष I और II दोनों अनुसरण करते हैं",
+      "None follows / कोई अनुसरण नहीं करता है"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष अनुसरण करते हैं।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "e2e307d38e7f",
+    "video": "KTr2BI8mHak",
+    "book": "mathreason",
+    "q": "Q2. In a row of 38 children, all facing the East, Ritvik is 15th from the right end. If Kavya is sitting 6th to the left of Ritvik, then what is the position of Kavya from the left end of the row?\n38 बच्चों की एक पंक्ति में, सभी पूर्व की ओर सम्मुख हैं, ऋत्विक दायें छोर से 15वें स्थान पर है। यदि काव्या, ऋत्विक के बायें से 6ठवें स्थान पर बैठी है, तो पंक्ति के बायें छोर से काव्या का स्थान कौन सा है?\nA. 18वाँ\nB. 17वाँ\nC. 16वाँ\nD. 19वाँ",
+    "options": [
+      "18वाँ",
+      "17वाँ",
+      "16वाँ",
+      "19वाँ"
+    ],
+    "answer": 1,
+    "explanation": "ऋत्विक की दायीं स्थिति 15 है, काव्या की दायीं स्थिति 15+6=21 है। कुल 38 बच्चों में काव्या की बायीं स्थिति (38-21)+1=18 होगी।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "768133b7b44c",
+    "video": "KTr2BI8mHak",
+    "book": "mathreason",
+    "q": "Q10. If 28 February 2020 was Friday, then what was the day of the week on 30 December 2015?\nयदि 28 फरवरी 2020 को शुक्रवार था, तो 30 दिसंबर 2015 को सप्ताह का कौन-सा दिन था?\nA. Wednesday (बुधवार)\nB. Tuesday (मंगलवार)\nC. Sunday (रविवार)\nD. Monday (सोमवार)",
+    "options": [
+      "Wednesday (बुधवार)",
+      "Tuesday (मंगलवार)",
+      "Sunday (रविवार)",
+      "Monday (सोमवार)"
+    ],
+    "answer": 1,
+    "explanation": "दिनों की गणना करने पर 30 दिसंबर 2015 को बुधवार था।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "fb93856cf70e",
+    "video": "KTr2BI8mHak",
+    "book": "mathreason",
+    "q": "Q17. This question is based on the five, three-digit numbers given below.\n(138 436 253 173 752) (RIGHT)\n(Example- 697 - First digit = 6, second digit = 9 and third digit = 7)\n(NOTE: ALL operations to be done from left to right.)\nWhat will be the resultant if the third digit of the lowest number is added to the second digit of the highest number?\nयह प्रश्न नीचे दिए गए पाँच, तीन-अंक वाली संख्याओं पर आधारित है।\n(138 436 253 173 752) (दाएँ)\n(उदाहरण- 697 - पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7) (नोट: सभी ऑपरेशन बाएँ से दाएँ की ओर की जानी है।)\nयदि सबसे छोटी संख्या के तीसरे अंक को सबसे बड़ी संख्या के दूसरे अंक में जोड़ा जाए तो परिणाम कितना होगा?\nA. 13\nB. 10\nC. 8\nD. 11",
+    "options": [
+      "13",
+      "10",
+      "8",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "सबसे छोटी संख्या 138 का तीसरा अंक 8 है और सबसे बड़ी संख्या 752 का दूसरा अंक 5 है। 8+5=13।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "b63a7ff379b1",
+    "video": "KTr2BI8mHak",
+    "book": "mathreason",
+    "q": "Q22. In a certain code language, \"CAUTIOUS\" is written as \"CUAITUOS\" and \"DEADLINE\" is written as \"DAELDNIE\". How will \"ECONOMIC\" be written in that language?\nएक निश्चित कूट भाषा में, \"CAUTIOUS\" को \"CUAITUOS\" और \"DEADLINE\" को \"DAELDNIE\" के रूप में लिखा जाता है। उसी कूट भाषा में \"ECONOMIC\" को कैसे लिखा जाएगा?\nA. ECOONIMC\nB. EOOCNIMC\nC. EOOCINMC\nD. EOOCONIMC",
+    "options": [
+      "ECOONIMC",
+      "EOOCNIMC",
+      "EOOCINMC",
+      "EOOCONIMC"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के जोड़ों को आपस में बदलने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "4cdd3b297d0a",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "₹18,000 की धनराशि पर 2 वर्ष और 3 माह में ₹3,240 का साधारण ब्याज प्राप्त होता है। वार्षिक ब्याज दर कितनी है?",
+    "options": [
+      "12%",
+      "7%",
+      "8%",
+      "10%"
+    ],
+    "answer": 3,
+    "explanation": "साधारण ब्याज के सूत्र SI = (P * R * T) / 100 में मान रखकर हल करने पर दर 8% आती है।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "8a2f215b0e89",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "निम्नलिखित व्यंजक को सरल कीजिए। 99 - [169 ÷ (13 × 13) - (-4) - {3 - 17 + 10}]",
+    "options": [
+      "90",
+      "87",
+      "107",
+      "80"
+    ],
+    "answer": 1,
+    "explanation": "कोष्ठकों को BODMAS नियम के अनुसार हल करने पर मान 90 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "110b1b269eb8",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "यदि 3c2933k, 5 और 11 दोनों से विभाज्य है जहां c और k एक अंक वाली प्राकृतिक संख्याएं हैं, तो c + k = ______.",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "अंतिम अंक 5 होने पर k = 5 होगा और 11 के विभाज्यता नियम से c = 1 प्राप्त होता है, जिससे c + k = 6 होता है।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "a5ed5b477583",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "राजू के पास ₹11,000 है और वह नया लैपटॉप खरीदने के लिए प्रति सप्ताह ₹5,000 की बचत करना शुरू करता है। उसी समय, रमेश के पास ₹60,000 है और वह अपनी कला कक्षा के लिए सामग्री पर प्रति सप्ताह ₹2,000 खर्च करना शुरू करता है। क्या कोई ऐसा सप्ताह होगा जब उनके पास समान धनराशि होगी?",
+    "options": [
+      "हाँ, 6 सप्ताह के बाद",
+      "हाँ, 5 सप्ताह के बाद",
+      "हाँ, 7 सप्ताह के बाद",
+      "नहीं, उनके पास कभी भी समान धनराशि नहीं होगी"
+    ],
+    "answer": 3,
+    "explanation": "7वें सप्ताह में दोनों की कुल राशि ₹46,000 हो जाती है, अतः 7 सप्ताह के बाद समान धनराशि होगी।",
+    "topic": "Linear Equations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "7e3abd8f6721",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "Monthly salary of Jitvik in the month of December 2020 was ₹24,800. Every year his salary increases by 5% from the month of January. What was his salary (in ₹) in the month of February 2022?",
+    "options": [
+      "27342",
+      "27180",
+      "27486",
+      "26485"
+    ],
+    "answer": 1,
+    "explanation": "दो बार 5% वेतन वृद्धि लगाने पर और इकाई अंक विधि से हल करने पर ₹27,342 प्राप्त होता है।",
+    "topic": "Percentage",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "36522b3dedb3",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "An equal sum of money was lent to P and Q at 8.6% per annum for a period of 7 years and 8 years, respectively. If the difference in interest paid by them was ₹172, then the sum lent to each was:",
+    "options": [
+      "₹3,000",
+      "₹2,150",
+      "₹185",
+      "₹2,000"
+    ],
+    "answer": 4,
+    "explanation": "ब्याज का अंतर 1 वर्ष के 8.6% के बराबर है, जिसे 172 के बराबर रखकर मूलधन ₹2,000 ज्ञात किया जाता है।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "ec27106228b2",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "Raju spends 80% of his income. His income increased by 20%, while his spending rise by 10%. The percentage of increase in his savings is:",
+    "options": [
+      "30%",
+      "48%",
+      "40%",
+      "60%"
+    ],
+    "answer": 4,
+    "explanation": "आय और खर्च में वृद्धि के बाद बचत की वृद्धि निकालने पर 60% प्राप्त होता है।",
+    "topic": "Percentage",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "bf7eff3eddb0",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "The distance between the centres of two circles of radii 7 cm and 5 cm is 15 cm. Find the length of the transverse common tangent to these circles.",
+    "options": [
+      "9 cm",
+      "13 cm",
+      "7 cm",
+      "11 cm"
+    ],
+    "answer": 1,
+    "explanation": "अनुप्रस्थ उभयनिष्ठ स्पर्श रेखा का सूत्र √(d² - (R1 + R2)²) का प्रयोग करने पर 9 cm प्राप्त होता है।",
+    "topic": "Geometry",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "6e78e7010df3",
+    "video": "Vtt1X3kzdro",
+    "book": "mathreason",
+    "q": "Abhishek's marks in Mathematics were incorrectly entered as 93 instead of 63. Due to this the average marks of the class in Mathematics got increased by 0.5. How many students were there in the class?",
+    "options": [
+      "55",
+      "50",
+      "60",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "अंकों का कुल अंतर 30 है और औसत में वृद्धि 0.5 है, जिससे कुल छात्रों की संख्या 60 आती है।",
+    "topic": "Averages",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "cc97aa9c37bd",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "99 5/9 * 9",
+    "options": [
+      "891",
+      "896",
+      "986",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "99 को (100 - 1) लिखकर 9 से गुणा करने और 5 जोड़ने पर 896 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "cccb05884b47",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "Two number are in the ratio of 3:4 and the product of their LCM and HCF is 10800.Find the sum of the numbers?",
+    "options": [
+      "144",
+      "180",
+      "210",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं 3x और 4x का LCM 12x तथा HCF x है, जिनका गुणनफल 10800 से x = 30 प्राप्त होता है और योग 210 है।",
+    "topic": "LCM and HCF",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "1c914a33f0cf",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "567 in the form p/q where p and q are integers, and q ≠ 0.",
+    "options": [
+      "4 281/495",
+      "4 110/94",
+      "4 165/283",
+      "4 इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "दशमलव संख्या को भिन्न रूप में बदलने के लिए बार नियम का प्रयोग किया गया है।",
+    "topic": "Number System",
+    "why": {
+      "status": "broken",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "Question text is incomplete or ambiguous."
+    }
+  },
+  {
+    "id": "57eef4261538",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "A and B do a work in 72 days, B and C do it in 120 days while C and A, in 90 days . In how many days A, B and C all working together can finish the same work?",
+    "options": [
+      "40 days",
+      "45 days",
+      "60 days",
+      "48 days"
+    ],
+    "answer": 3,
+    "explanation": "कुल कार्य 360 मानकर सभी की कार्यक्षमता का योग निकालकर 2 से भाग देने पर 60 दिन प्राप्त होता है।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "04c91256e2fa",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "Calculate the total numbers of prime factors in the expression. (9)^11 * (5)^7 * (7)^5 * (3)^2 * (17)^2",
+    "options": [
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "answer": 4,
+    "explanation": "सभी आधारों को अभाज्य संख्याओं में तोड़कर उनकी घातों को जोड़ने पर कुल 38 अभाज्य गुणनखंड मिलते हैं।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "46629538ba05",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "Two vessels A and B contain spirit and water in the ratio 3 : 8 and 6 : 5. In what ratio should their ingredients be mixed to obtain a solution of spirit and water in the ratio 5 : 6?",
+    "options": [
+      "1:2",
+      "6:7",
+      "2:3",
+      "4:5"
+    ],
+    "answer": 1,
+    "explanation": "एलिगेशन विधि का प्रयोग करके दोनों बर्तनों को 1:2 के अनुपात में मिलाया जाता है।",
+    "topic": "Alligation and Mixture",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "d091e628bf8b",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "If a : (b+c) = 1 : 3 and c : (a+b) = 5 : 7, find the value of A : B : C.",
+    "options": [
+      "1:2:3",
+      "3:4:2",
+      "2:5:3",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 4,
+    "explanation": "दोनों अनुपातों का योग समान करके A, B और C के मान 3:4:5 निकाले जाते हैं।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "7ffc5a648dcb",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "Price of rice is decreased by 25% and therefore a person can purchase 30 kg more rice in the same expenditure. If expenditure is Rs.5400, then what was the original price of rice per kg?",
+    "options": [
+      "Rs.90/kg",
+      "Rs.60/kg",
+      "Rs.50/kg",
+      "Rs.75/kg"
+    ],
+    "answer": 2,
+    "explanation": "मूल्य में 25% की कमी होने पर खपत का अनुपात व्युत्क्रमानुपाती होता है, जिससे वास्तविक मूल्य 60 रुपये प्रति किग्रा आता है।",
+    "topic": "Percentage",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "c2c1a678cfe0",
+    "video": "RPQp5k0QsaU",
+    "book": "mathreason",
+    "q": "If x + 1/x = 5, then what is the value of x^6 + 1/x^6?",
+    "options": [
+      "623",
+      "627",
+      "12098",
+      "12012"
+    ],
+    "answer": 3,
+    "explanation": "पहले x^3 + 1/x^3 का मान निकालकर उसका वर्ग करके 2 घटाने पर 12098 प्राप्त होता है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
   }
 ]

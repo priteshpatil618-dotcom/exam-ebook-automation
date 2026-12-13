@@ -60,43 +60,39 @@
     "why": "options me English shabd"
   },
   "20030a253399": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "408b35c6c986": {
-    "tries": 3,
+    "tries": 4,
     "why": "akshar/script galat"
   },
   "ace4ec90c707": {
-    "tries": 2,
-    "why": "arth: Hindi word कहलाता mixed in Marathi sentence"
-  },
-  "72f4d8430491": {
-    "tries": 2,
-    "why": "arth: अंदर्गामी is incorrect Marathi for आंतरिक; should be अंतर्गत."
+    "tries": 3,
+    "why": "sawal Hindi me hai"
   },
   "3c355089b533": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "f012a4f2945d": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "39fdecf352f6": {
-    "tries": 2,
-    "why": "numbers badle"
+    "tries": 3,
+    "why": "arth: Question says 15 days instead of 60 days from source."
   },
   "ef96e116b88c": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "cc336c495a96": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "2bdaf076999a": {
-    "tries": 2,
-    "why": "symbols badle"
+    "tries": 3,
+    "why": "th/st bacha hai"
   }
 }
