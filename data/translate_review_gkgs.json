@@ -182,7 +182,7 @@
   {
     "id": "20030a253399",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "लिन गनोम (Linux GNOME) डेस्कटॉप एनवायरनमेंट में Alt + F2 का क्या कार्य है?",
     "options": [
       "Refreshes the current window / वर्तमान विंडो को रिफ्रेश करता है",
@@ -194,7 +194,7 @@
   {
     "id": "408b35c6c986",
     "why": "akshar/script galat",
-    "tries": 4,
+    "tries": 5,
     "q": "Q10. Which of the following best explains how mineral deposits influence population distribution?",
     "options": [
       "They improve soil fertility",
@@ -206,7 +206,7 @@
   {
     "id": "ace4ec90c707",
     "why": "sawal Hindi me hai",
-    "tries": 3,
+    "tries": 4,
     "q": "गैस, धूल और अरबों का सितारों का एक विशाल संग्रह क्या कहलाता है?",
     "options": [
       "ब्रह्मांड / Universe",
@@ -216,33 +216,9 @@
     ]
   },
   {
-    "id": "3c355089b533",
-    "why": "numbers badle",
-    "tries": 3,
-    "q": "चन्द्रगुप्त मौर्य ने किस स्थान पर संलेखना विधि से 43 दुक्नों में जीवन का अंत कर दिया था?",
-    "options": [
-      "मगध / Magadh",
-      "कलिंग / Kalingag",
-      "श्रवणबेलगोला / Shravanbelgola",
-      "बोधगया / Bodhgaya"
-    ]
-  },
-  {
-    "id": "f012a4f2945d",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "लोकसभा में पद संभालने के लिए न्यूनतम आयु क्या है?",
-    "options": [
-      "18 Years",
-      "21 Years",
-      "25 Years",
-      "30 Years"
-    ]
-  },
-  {
     "id": "39fdecf352f6",
-    "why": "arth: Question says 15 days instead of 60 days from source.",
-    "tries": 3,
+    "why": "arth: Source specifies 60 days in options, but question text says 15.",
+    "tries": 4,
     "q": "यदि कोई संसद सदस्य संबंधित सदन को सूचित किए बिना 15 दिन की अवधि तक अनुपस्थित रहता है तो उसकी सदस्यता समाप्त की जा सकती है।",
     "options": [
       "60 दिन",
@@ -254,7 +230,7 @@
   {
     "id": "ef96e116b88c",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "निम्नलिखित में से किस वाद्ययंत्र के साथ संगीतकार सिक्किल माला चंद्रशेखर जुड़े हुए हैं?",
     "options": [
       "Swarmandal",
@@ -266,7 +242,7 @@
   {
     "id": "cc336c495a96",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "'आजाद हिंद फौज' का गठन कब हुआ था?",
     "options": [
       "1, October, 1939",
@@ -277,8 +253,8 @@
   },
   {
     "id": "2bdaf076999a",
-    "why": "th/st bacha hai",
-    "tries": 3,
+    "why": "options me English shabd",
+    "tries": 4,
     "q": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
     "options": [
       "22^nd December",

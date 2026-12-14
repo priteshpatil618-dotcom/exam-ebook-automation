@@ -1755,5 +1755,576 @@
     "model_answer": 3,
     "video_answer": 3,
     "note": ""
+  },
+  "ead64c457066": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "2531205719ae": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "d812d2eccde5": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "d0f6ac2d5e6b": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "ffd69a57adbc": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "d832ff46492d": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "daf50f8b4981": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "f19e2c9de376": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Series and options lack sufficient data to determine sequence."
+  },
+  "b243b5b44b3e": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "cfa2f928f65a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "73bcca993154": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "800116662a22": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "803351b240df": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "1b2e121d9f10": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Options format is decimal instead of integer."
+  },
+  "a06799ffd9a5": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "1c79203c26b2": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Numbers set is missing from the question."
+  },
+  "91816d55acc3": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "ff2faa635de7": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Numbers set is missing from the question."
+  },
+  "8dae14fb0895": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Options format is incorrect."
+  },
+  "e20354793290": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "ec028b99231d": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "f7c3032d78f9": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "23489e435b27": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "61d96d52927b": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "8df026efdfce": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "492d8e9ca910": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "10d858865880": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "0073670de2b6": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "16b7182b0138": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "5ebe0cc197fb": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "f98a15ee8d18": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "04139904dc0f": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "cd1853b9ca1f": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "33c17e14362f": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 3
+  },
+  "dae2650b0767": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Letter analogy logic does not match any option properly"
+  },
+  "9d219ecbcb8f": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Image is missing to solve the question"
+  },
+  "99ca8070fec3": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "94a8918ab575": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "abb5956ada76": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "eae1139d3808": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "c6732b6f90a9": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "d43336a5cd0f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "f74194ba1bc2": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "4cce3e6ec567": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Venn diagram images are missing from options."
+  },
+  "514f22c1a605": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "3e1baddced6f": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "1c087be8505a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "0b1d3e588daf": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "471cbf06689c": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "e3c2e931c6c2": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "a35f7a4c87cd": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "d5f6d9a6a466": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "becaffc9c226": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "a07da74237b5": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The referenced picture is missing."
+  },
+  "0731c077eb1e": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "5b1d74958b71": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The words to be arranged in dictionary sequence are missing."
+  },
+  "16d8a940c1ac": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "7d5f955030c3": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "ef808b568e66": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "19025f74578f": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "The question is incomplete and missing the actual query."
+  },
+  "c4210f1f0866": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "Incomplete question text missing the main instruction."
+  },
+  "8e7ea33a6ccb": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "790d8b2c0af2": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Incomplete question text missing the puzzle conditions."
+  },
+  "80ebdef08606": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "88393eb00b12": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "6c18ef6fef60": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "e0e03cf40213": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing question image."
+  },
+  "e0485c112a74": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "e0ca80c326ff": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing question image."
+  },
+  "95338b400d71": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Missing Venn diagram images."
+  },
+  "5225efa1fb88": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "be0f6fa704ac": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "f43abcfb6558": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "a67a5dad0acc": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "97b45cdf5557": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "0048611ba51a": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "2685338f8963": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "db13fffe5308": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "407c3bb35181": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "db79ac79d77d": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "28a44b744d1c": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "9119d155ef7e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "af5f389c4c1b": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "4025d9fbd636": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "cd892635d098": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "2c4a46b20e62": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "7bcd6e3abe11": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "85e204527dbd": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "4ec39ac1b4fa": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "e6c7021f135d": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "7d2e6e15a84e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
   }
 }

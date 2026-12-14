@@ -2879,5 +2879,869 @@
       "note": "",
       "exp_answer": 3
     }
+  },
+  {
+    "id": "2531205719ae",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "DMQH is related to BOSF in a certain way based on the English alphabetical order. In the same way, WARU is related to UCTS. To which of the following is FTYB related, following the same logic?\nDMQH अंग्रेजी वर्णमाला क्रम के आधार पर BOSF से एक निश्चित तरीके से संबंधित है। उसी तरह, WARU UCTS से संबंधित है। उसी तर्क का पालन करते हुए, FTYB निम्नलिखित में से किससे संबंधित है ?",
+    "options": [
+      "CWBA",
+      "DVAZ",
+      "BVXY",
+      "BUCX"
+    ],
+    "answer": 2,
+    "explanation": "सभी अक्षरों में -2, +2, +2, -2 का पैटर्न लागू हो रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d0f6ac2d5e6b",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "In a certain code language, 'YAXV' is coded as '@%93' and 'ABXY' is coded as '9@%5'. What is the code for 'B' in the given code language?\nएक निश्चित कोड भाषा में, 'YAXV' को कोड as '@%93' और 'ABXY' को कोड as '9@%5' के रूप में कोडित किया जाता है। दी गई कोड भाषा में 'B' के लिए कोड क्या है ?",
+    "options": [
+      "%",
+      "5",
+      "9",
+      "@"
+    ],
+    "answer": 2,
+    "explanation": "दोनों शब्दों की तुलना करने पर B का कोड 5 प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "ffd69a57adbc",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group?\nअंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन सा अक्षर-समूह उस समूह से संबंधित नहीं है ?",
+    "options": [
+      "DTI",
+      "AQG",
+      "HXN",
+      "SIY"
+    ],
+    "answer": 1,
+    "explanation": "विकल्प 1 में +5 और +6 का अंतर है जबकि बाकी में अलग नियम है।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "daf50f8b4981",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "In three of the following four number pairs, the numbers are related in the same way and thus form a group. Which number pair DOES NOT belong to that group?\nनिम्नलिखित चार संख्या युग्मों में से तीन में संख्याएं एक ही तरह से संबंधित हैं और इस प्रकार एक समूह बनाती हैं। कौन सा संख्या युग्म उस समूह से संबंधित नहीं है ?",
+    "options": [
+      "302 : 110",
+      "10 : 110",
+      "8 : 70",
+      "3 : 12"
+    ],
+    "answer": 3,
+    "explanation": "संख्या का वर्ग + वही संख्या का नियम सभी में है सिवाय 8 और 70 के।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "f19e2c9de376",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nनिम्नलिखित में से कौन सा अक्षर-संख्या समूह दी गई श्रृंखला को तार्किक रूप से पूर्ण बनाने के लिए प्रश्न चिह्न (?) के स्थान पर आएगा ?",
+    "options": [
+      "IT -6",
+      "PTI -8",
+      "QRT -9",
+      "TOR -7"
+    ],
+    "answer": 2,
+    "explanation": "संख्याएं गुना 2 होती जा रही हैं और ऋणात्मक चिह्न के साथ हैं।",
+    "topic": "Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Series and options lack sufficient data to determine sequence."
+    }
+  },
+  {
+    "id": "800116662a22",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "Each of D, E, F, H, I, J and K has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. K has the exam on Thursday and E has the exam on Saturday. H has the exam immediately before I. F has the exam on one of the days after J. D has the exam immediately after I. How many people have the exam between F and D?\nD, E, F, H, I, J और K में से प्रत्येक की परीक्षा एक ही सप्ताह के अलग-अलग दिन सोमवार से शुरू होकर रविवार को समाप्त होती है। K की परीक्षा गुरुवार को और E की परीक्षा शनिवार को है। H की परीक्षा I के ठीक पहले है। F की परीक्षा J के बाद किसी दिन है। D की परीक्षा I के ठीक बाद है। तो F और D के बीच कितने लोगों की परीक्षा है?",
+    "options": [
+      "Two / दो",
+      "One / एक",
+      "Four / चार",
+      "Three / तीन"
+    ],
+    "answer": 4,
+    "explanation": "क्रम व्यवस्थित करने पर F और D के बीच 3 लोग आते हैं।",
+    "topic": "Puzzle",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "1b2e121d9f10",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "If 2 is added to each odd digit and 1 is subtracted from each even digit in the number 62478324, then what will be the difference between the highest and the lowest digits in the number thus formed?\nयदि संख्या 62478324 में प्रत्येक विषम अंक में 2 जोड़ा जाए तथा प्रत्येक सम अंक में से 1 घटाया जाए, तो इस प्रकार बनी संख्या में सबसे बड़े तथा सबसे छोटे अंकों के बीच का अंतर क्या होगा?",
+    "options": [
+      "1.8",
+      "2.6",
+      "3.2",
+      "4.4"
+    ],
+    "answer": 1,
+    "explanation": "नया नंबर बनने के बाद सबसे बड़ा अंक 9 और सबसे छोटा अंक 1 होता है, जिनका अंतर 8 है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Options format is decimal instead of integer."
+    }
+  },
+  {
+    "id": "1c79203c26b2",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "What will be the resultant if the third digit of the lowest number is multiplied with the second digit of the highest number?\nयदि सबसे छोटी संख्या के तीसरे अंक को सबसे बड़ी संख्या के दूसरे अंक से गुणा किया जाए तो परिणाम क्या होगा?",
+    "options": [
+      "1.9",
+      "2.7",
+      "3.8",
+      "4.6"
+    ],
+    "answer": 1,
+    "explanation": "सबसे छोटी संख्या 136 का तीसरा अंक 6 और सबसे बड़ी संख्या 748 का दूसरा अंक 4 है, 6 और 1 का गुणनफल 8 होता है।",
+    "topic": "Number Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Numbers set is missing from the question."
+    }
+  },
+  {
+    "id": "ff2faa635de7",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "What will be the resultant if the third digit of the highest number is multiplied with the third digit of the lowest number?\nयदि सबसे बड़ी संख्या के तीसरे अंक को सबसे छोटी संख्या के तीसरे अंक से गुणा किया जाए तो परिणाम क्या होगा?",
+    "options": [
+      "1.8",
+      "2.7",
+      "3.9",
+      "4.5"
+    ],
+    "answer": 1,
+    "explanation": "सबसे बड़ी संख्या का तीसरा अंक 8 और सबसे छोटी संख्या का तीसरा अंक 1 है, गुणनफल 8 है।",
+    "topic": "Number Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Numbers set is missing from the question."
+    }
+  },
+  {
+    "id": "8dae14fb0895",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "Mridul starts from Point A and drives 17 km towards the west. He then takes a left turn, drives 15 km, turns left and drives 20 km. He then takes a left turn and drives 22 km. He takes a final left turn, drives 3 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90° turns only unless specified.)\nमृदुल बिंदु A से चलना शुरू करता है और पश्चिम की ओर 17 किमी ड्राइव करता है। फिर वह बाएं मुड़ता है, 15 किमी ड्राइव करता है, बाएं मुड़ता है और 20 किमी ड्राइव करता है। फिर वह बाएं मुड़ता है और 22 किमी ड्राइव करता है। वह अंतिम बार बाएं मुड़ता है, 3 किमी ड्राइव करता है और बिंदु P पर रुकता है। बिंदु A पर फिर से पहुंचने के लिए उसे कितनी दूरी (सबसे छोटी दूरी) और किस दिशा में ड्राइव करना चाहिए ? (जब तक निर्दिष्ट न किया जाए, सभी मोड़ केवल 90° के मोड़ हैं।)",
+    "options": [
+      "1.6 km to the south / 6 किमी दक्षिण में",
+      "1.7 km to the south / 7 किमी दक्षिण में",
+      "1.8 km to the south / 8 किमी दक्षिण में",
+      "1.5 km to the south / 5 किमी दक्षिण में"
+    ],
+    "answer": 2,
+    "explanation": "दिशा और दूरी की गणना करने पर 7 किमी दक्षिण आता है।",
+    "topic": "Direction and Distance",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Options format is incorrect."
+    }
+  },
+  {
+    "id": "e20354793290",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "What should come in place of the question mark (?) in the given series?\nदी गई श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आना चाहिए ?\n6, 4, 5, 11, 39, ?",
+    "options": [
+      "189",
+      "188",
+      "187",
+      "186"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में गुना 1 - 2, गुना 2 - 3, गुना 3 - 4 इस तरह से पैटर्न चल रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ec028b99231d",
+    "video": "CMbonDYP7g0",
+    "book": "mathreason",
+    "q": "Statements / कथन:\nSome belts are socks. / कुछ बेल्ट मोजे हैं।\nSome socks are pants. / कुछ मोजे पैंट हैं।\nConclusions / निष्कर्ष:\n(I) All pants are belts. / सभी पैंट बेल्ट हैं।\n(II) Some socks are belts. / कुछ मोजे बेल्ट हैं।",
+    "options": [
+      "Only conclusion (I) follows. / केवल निष्कर्ष (I) अनुसरण करता है।",
+      "Neither conclusion (I) nor (II) follows. / न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है।",
+      "Only conclusion (II) follows. / केवल निष्कर्ष (II) अनुसरण करता है।",
+      "Both conclusions (I) and (II) follow. / दोनों निष्कर्ष (I) और (II) अनुसरण करते हैं।"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के आधार पर केवल दूसरा निष्कर्ष सत्य है।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "8df026efdfce",
+    "video": "KMbFj7t4tAo",
+    "book": "mathreason",
+    "q": "A word with letters jumbled has been given. Choose the correct order of letters which are required to form the correct word.\nJumbled word : IMNFRO\nअवस्थित अक्षरों वाला एक शब्द दिया गया है। अक्षरों का सही क्रम चुनिए जो सही शब्द बनाने के लिए आवश्यक है।\nअवस्थित शब्द : IMNFRO\n1) 2, 5, 4, 1, 3, 6\n2) 6, 1, 3, 2, 5, 4\n3) 1, 3, 4, 6, 5, 2\n4) 4, 3, 6, 2, 1, 5",
+    "options": [
+      "1) 2, 5, 4, 1, 3, 6",
+      "2) 6, 1, 3, 2, 5, 4",
+      "3) 1, 3, 4, 6, 5, 2",
+      "4) 4, 3, 6, 2, 1, 5"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए अक्षरों को सही क्रम में व्यवस्थित करने पर 'INFORM' शब्द बनता है।",
+    "topic": "Jumbled Words",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "cd1853b9ca1f",
+    "video": "KMbFj7t4tAo",
+    "book": "mathreason",
+    "q": "Find out the wrong number in the following number series?\nनिर्देश : निम्नलिखित संख्या श्रृंखला में गलत संख्या ज्ञात कीजिए?\n1, 16, 36, 64, 111, 176\n1) 16\n2) 111\n3) 64\n4) 176",
+    "options": [
+      "1) 16",
+      "2) 111",
+      "3) 64",
+      "4) 176"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अंतर 15, 20, 30, 45, 65 के रूप में बढ़ रहा है, जिसके अनुसार 64 की जगह 66 होना चाहिए था।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "dae2650b0767",
+    "video": "KMbFj7t4tAo",
+    "book": "mathreason",
+    "q": "Select the option which is related to the third term in the same way as the second term is related to the first term.\nEDBF : GCEF :: VYVW : ?\nउस विकल्प का चयन कीजीए जो तीसरे पद से उसी प्रकार संबंधित है, जिस प्रकार दूसरा पद पहले पद से संबंधित है।\nEDBF : GCEF :: VYVW : ?\n1) VYYZ\n2) XYZW\n3) YXZV\n4) XYVZ",
+    "options": [
+      "1) VYYZ",
+      "2) XYZW",
+      "3) YXZV",
+      "4) XYVZ"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में (+1) का क्रिस्स-क्रॉस पैटर्न लागू हो रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Letter analogy logic does not match any option properly"
+    }
+  },
+  {
+    "id": "9d219ecbcb8f",
+    "video": "KMbFj7t4tAo",
+    "book": "mathreason",
+    "q": "Which number is common to all the geometrical figures in the diagram below?\nनीचे दिए गए आकृति में सभी ज्यामितीय आकृतियों में कौन सी संख्या समान है?\n1) 7\n2) 4\n3) 2\n4) 5",
+    "options": [
+      "1) 7",
+      "2) 4",
+      "3) 2",
+      "4) 5"
+    ],
+    "answer": 4,
+    "explanation": "संख्या 5 ऐसी संख्या है जो सभी दिए गए ज्यामितीय आकारों के भीतर आती है।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Image is missing to solve the question"
+    }
+  },
+  {
+    "id": "c6732b6f90a9",
+    "video": "KMbFj7t4tAo",
+    "book": "mathreason",
+    "q": "Consider the following question and statements and decide which of the statements is/sufficient/necessary to answer the question.\nQuestion:\nHow many players are there between Suresh and Keerthi in a row of players?\nStatements:\nI. Suresh is 15th from the left in the row.\nII. Keerthi is exactly in the middle and there are ten students towards his right.\n1) Data in statement I alone is sufficient / केवल कथन I पर्याप्त है।\n2) Data in statement II alone is sufficient / केवल कथन II पर्याप्त है।\n3) Data in statement I and II together are necessary / कथन I और II दोनों एक साथ आवश्यक हैं।\n4) Data in both I and II together are not sufficient / दोनों दी गई जानकारी पर्याप्त नहीं है।",
+    "options": [
+      "1) Data in statement I alone is sufficient / केवल कथन I पर्याप्त है।",
+      "2) Data in statement II alone is sufficient / केवल कथन II पर्याप्त है।",
+      "3) Data in statement I and II together are necessary / कथन I और II दोनों एक साथ आवश्यक हैं।",
+      "4) Data in both I and II together are not sufficient / दोनों दी गई जानकारी पर्याप्त नहीं है।"
+    ],
+    "answer": 3,
+    "explanation": "सुरेश और कीर्ति के बीच के खिलाड़ियों की संख्या निकालने के लिए दोनों कथनों की जानकारी एक साथ आवश्यक है।",
+    "topic": "Data Sufficiency",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "4cce3e6ec567",
+    "video": "KMbFj7t4tAo",
+    "book": "mathreason",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes.\nJudge, Pickpocket, Thieves\nउस वेन आरेख का चयन कीजीए जो निम्नलिखित वर्गों के बीच के संबंध को सबसे बेहतर रूप से दर्शाता है?\nन्यायाधीश, पॉकेटमार, चोर\n1)\n2)\n3)\n4)",
+    "options": [
+      "1)",
+      "2)",
+      "3)",
+      "4)"
+    ],
+    "answer": 1,
+    "explanation": "सभी पॉकेटमार चोर होते हैं, लेकिन न्यायाधीश इनसे पूरी तरह अलग होता है।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Venn diagram images are missing from options."
+    }
+  },
+  {
+    "id": "471cbf06689c",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "शृंखला में अगली संख्या ज्ञात कीजिए\nXJ, AG, DD, GA, ?",
+    "options": [
+      "KX",
+      "JX",
+      "KY",
+      "JY"
+    ],
+    "answer": 2,
+    "explanation": "पहले अक्षर में +3 और दूसरे अक्षर में -3 की शृंखला चल रही है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "a35f7a4c87cd",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series\nP_RR_PQ__S_QR_SP_RRS",
+    "options": [
+      "RQPQRSQ",
+      "SQRRQPR",
+      "SQQRRPQ",
+      "QSRRPRQ"
+    ],
+    "answer": 4,
+    "explanation": "5-5 अक्षरों के समूह में शृंखला को विभाजित करने पर विकल्प 4 सही बैठता है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "d5f6d9a6a466",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "सादृश्यता को पूर्ण कीजिए।\nCKM : NNH :: RVY : ZYW :: HQT : ?",
+    "options": [
+      "MTW",
+      "YTI",
+      "UTM",
+      "TIS"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर में +1 का संबंध है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "a07da74237b5",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "According to the given picture, 6 letters B, C, D, E, F and G are marked on each surface of the dice. Which letter is marked on the surface opposite to the letter G?",
+    "options": [
+      "C",
+      "D",
+      "F",
+      "B"
+    ],
+    "answer": 2,
+    "explanation": "दोनों पासों में जो अक्षर नहीं दिखाई देता (मिसिंग) वह कॉमन अक्षर के विपरीत होता है, यहाँ D लुप्त है जो G के विपरीत होगा।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The referenced picture is missing."
+    }
+  },
+  {
+    "id": "5b1d74958b71",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur the dictionary.",
+    "options": [
+      "4, 3, 2, 5, 1, 7, 6",
+      "4, 3, 2, 1, 6, 7, 5",
+      "4, 3, 1, 5, 2, 6, 7",
+      "4, 2, 3, 1, 5, 6, 7"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश (Dictionary) के वर्णमाला क्रम के अनुसार व्यवस्थित करने पर विकल्प 3 सही है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The words to be arranged in dictionary sequence are missing."
+    }
+  },
+  {
+    "id": "16d8a940c1ac",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "All 24 students of a class are standing in a straight row facing north. Amit is 3rd from the right end, while Maria is 3rd from the left end. How many students stand between Maria and Amit?\nएक कक्षा के सभी 24 विद्यार्थी उत्तर की ओर उन्मुख एक सीधी पंक्ति में खड़े हैं। अमित, दाएँ छोर से तीसरे स्थान पर है जबकि मारिया, बाएं छोर से तीसरे स्थान पर है। मारिया और अमित के बीच कितने विद्यार्थी खड़े हैं?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "कुल 24 में से दोनों सिरों से 3-3 यानी 6 घटाने पर बीच के छात्रों की संख्या 18 प्राप्त होती है।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "19025f74578f",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Seven persons - G, M, R, K, L, P and C - are sitting around a circular table facing the centre.",
+    "options": [
+      "C",
+      "L",
+      "R",
+      "G"
+    ],
+    "answer": 1,
+    "explanation": "वृत्ताकार मेज पर बैठने की व्यवस्था के नियमों के अनुसार M के बाएं से तीसरा C होगा।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The question is incomplete and missing the actual query."
+    }
+  },
+  {
+    "id": "c4210f1f0866",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Each of the letters in the word 'KEYBOARD' are arranged in the English alphabetical order.",
+    "options": [
+      "Four",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 3,
+    "explanation": "KEYBOARD को वर्णमाला क्रम में व्यवस्थित करने के बाद दाहिने से तीसरे (O) और दाहिने से दूसरे (R) के बीच अंग्रेजी वर्णमाला में केवल दो अक्षर आते हैं।",
+    "topic": "Alphabet Test",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Incomplete question text missing the main instruction."
+    }
+  },
+  {
+    "id": "790d8b2c0af2",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Six students, L, M, N, O, P and Q, are standing facing north, but not necessarily in the same sequence.",
+    "options": [
+      "P",
+      "L",
+      "M",
+      "O"
+    ],
+    "answer": 4,
+    "explanation": "दी गई शर्तों के आधार पर पंक्ति में व्यवस्थित करने पर Q के ठीक दाएं हाथ की ओर O बैठा है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Incomplete question text missing the puzzle conditions."
+    }
+  },
+  {
+    "id": "80ebdef08606",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Ankita introduces a girl as the second daughter of her father's only sister. The girl is ________ of Ankita's father-\nअंकिता एक लड़की का परिचय अपने पिता की इकलौती बहन की दूसरी पुत्री के रूप में कराती है। वह लड़की अंकिता के पिता की ________ है।",
+    "options": [
+      "Niece",
+      "Nephew",
+      "Cousin",
+      "Daughter"
+    ],
+    "answer": 1,
+    "explanation": "अंकिता के पिता की इकलौती बहन अंकिता की बुआ हुई और बुआ की बेटी अंकिता के पिता की भतीजी या भांजी (Niece) होगी।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "88393eb00b12",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question marks (?) in the given series?\n156, 144, 133, 123, 114, ?, 99, ?, 88, 84",
+    "options": [
+      "110, 90",
+      "109, 91",
+      "107, 94",
+      "106, 93"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में -12, -11, -10, -9, -8, -7, -6 का अंतर घट रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6c18ef6fef60",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Which two signs should be interchanged to make the given equation correct?\n14 + 4 ÷ 5 - 18 x 2 = 25",
+    "options": [
+      "÷ and +",
+      "x and +",
+      "x and -",
+      "÷ and x"
+    ],
+    "answer": 4,
+    "explanation": "÷ और x चिह्नों को आपस में बदलने पर समीकरण सही हो जाता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "e0e03cf40213",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "If a mirror is placed on the line AB, then which of the answer figures is the right image of the given figure?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "दर्पण प्रतिबिंब में आकृति का बायां और दायां हिस्सा आपस में बदल जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing question image."
+    }
+  },
+  {
+    "id": "e0ca80c326ff",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Find the mirror image of the following question figure.\nP6Z4D5K",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए शब्दों और अंकों का सही दर्पण प्रतिबिंब विकल्प 1 में दर्शाया गया है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing question image."
+    }
+  },
+  {
+    "id": "95338b400d71",
+    "video": "iiKlBuH2qqM",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Indians, Males, Doctors\nनिम्नलिखित में से कौन सा आरेख \"भारतीय, पुरुष, डॉक्टर\" के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय, पुरुष और डॉक्टर तीनों आंशिक रूप से एक दूसरे से संबंधित हो सकते हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing Venn diagram images."
+    }
+  },
+  {
+    "id": "f43abcfb6558",
+    "video": "rBFwMveJFSs",
+    "book": "mathreason",
+    "q": "एक क्रिकेटर का 10 पारियों में औसत 58 है। यदि उसका उच्चतम स्कोर निकाल दिया जाए, तो औसत 54 हो जाता है। उसका उच्चतम स्कोर क्या है?",
+    "options": [
+      "93",
+      "92",
+      "94",
+      "95"
+    ],
+    "answer": 3,
+    "explanation": "उच्चतम स्कोर 58 + (4 × 9) = 94 होगा।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "a67a5dad0acc",
+    "video": "rBFwMveJFSs",
+    "book": "mathreason",
+    "q": "एक त्रिज्यखंड का केंद्रीय कोण 135° और त्रिज्या 8 सेमी है। उसी वृत्त के एक अन्य त्रिज्यखंड का केंद्रीय कोण 3π रेडियन है। पहले त्रिज्यखंड के क्षेत्रफल का दूसरे त्रिज्यखंड के क्षेत्रफल से अनुपात क्या है?",
+    "options": [
+      "1 : 1",
+      "3 : 4",
+      "2 : 3",
+      "5 : 6"
+    ],
+    "answer": 1,
+    "explanation": "दोनों त्रिज्यखंडों के कोण और क्षेत्रफल समान अनुपात में आते हैं, अतः अनुपात 1:1 है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "db13fffe5308",
+    "video": "rBFwMveJFSs",
+    "book": "mathreason",
+    "q": "एक शंकु और एक अर्गोले का आयतन और आधार की त्रिज्या समान है। शंकु की ऊंचाई और उसकी त्रिज्या का अनुपात ज्ञात कीजिए।",
+    "options": [
+      "2 : 1",
+      "3 : 1",
+      "5 : 1",
+      "6 : 1"
+    ],
+    "answer": 1,
+    "explanation": "शंकु का आयतन 1/3 πr²h और अर्धगोले का 2/3 πr³ को बराबर रखने पर h/R = 2/1 प्राप्त होता है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "407c3bb35181",
+    "video": "rBFwMveJFSs",
+    "book": "mathreason",
+    "q": "5 सेमी त्रिज्या वाले एक ठोस बेलन में चार बेलनाकार छेद किए गए हैं, जिनमें से प्रत्येक की त्रिज्या 1 सेमी है और लंबाई पूरी ऊंचाई के बराबर है। निकाला गया आयतन लगभग कितने प्रतिशत है?",
+    "options": [
+      "16%",
+      "20%",
+      "32%",
+      "48%"
+    ],
+    "answer": 2,
+    "explanation": "क्षेत्रफल और आयतन के अनुपात से निकाले गए भाग का प्रतिशत लगभग 20% आता है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "28a44b744d1c",
+    "video": "rBFwMveJFSs",
+    "book": "mathreason",
+    "q": "दो प्रकार की चीनी, जिनमें से एक की कीमत ₹45/किग्रा और दूसरी की कीमत ₹60/किग्रा है, को 1:2:3 के अनुपात में तीसरी किस्म के साथ मिलाया जाता है। यदि मिश्रण की कीमत ₹55/किग्रा है, तो तीसरी किस्म की चीनी का प्रति किग्रा मूल्य क्या है?",
+    "options": [
+      "55.00",
+      "57.50",
+      "60.00",
+      "62.50"
+    ],
+    "answer": 1,
+    "explanation": "समीकरण को हल करने पर तीसरी किस्म की चीनी का मूल्य ₹55 प्राप्त होता है।",
+    "topic": "Mixture & Alligation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "af5f389c4c1b",
+    "video": "rBFwMveJFSs",
+    "book": "mathreason",
+    "q": "यदि B, A से 25% अधिक है, और C, B से 20% अधिक है, तो A : C क्या है?",
+    "options": [
+      "3 : 2",
+      "2 : 3",
+      "5 : 4",
+      "4 : 5"
+    ],
+    "answer": 2,
+    "explanation": "A=100, B=125 और C=150 मानकर A और C का अनुपात निकालने पर 2:3 आता है।",
+    "topic": "Percentages",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "e6c7021f135d",
+    "video": "rBFwMveJFSs",
+    "book": "mathreason",
+    "q": "A और B एक व्यवसाय शुरू करते हैं। A, B से 2 गुना अधिक निवेश करता है। 8 महीने बाद, A अपनी पूंजी का आधा हिस्सा निकाल लेता है और B अपनी पूंजी को तीन गुना बढ़ा देता है। यदि एक वर्ष के बाद कुल लाभ ₹75,000 है, तो A का हिस्सा ज्ञात कीजिए।",
+    "options": [
+      "₹40,000",
+      "₹50,000",
+      "₹60,000",
+      "₹45,000"
+    ],
+    "answer": 4,
+    "explanation": "लाभांश का अनुपात 3:2 प्राप्त होता है, जिससे A का हिस्सा ₹45,000 आता है।",
+    "topic": "Partnership",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
   }
 ]
