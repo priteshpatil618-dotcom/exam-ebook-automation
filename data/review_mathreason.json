@@ -3743,5 +3743,478 @@
       "note": "",
       "exp_answer": 4
     }
+  },
+  {
+    "id": "e34bbad5b83e",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "In a certain code language, 'CASE' is written as 'FTBD' and 'CAKE' is written as 'FLBD'. How will 'CALF' be written in that language?",
+    "options": [
+      "GMDB",
+      "GMBD",
+      "GMBD",
+      "GBDM"
+    ],
+    "answer": 2,
+    "explanation": "इस कोड भाषा में अक्षरों को तिरछा करके उनमें +1 जोड़ा गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "d9261c1781c5",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "What will come in place of the question mark (?) in the following equation if '+' and '-' are interchanged and 'x' and '+' are interchanged?\n2 x 16 + 36 ÷ 42 - 6 = ?",
+    "options": [
+      "-234",
+      "-246",
+      "-216",
+      "-280"
+    ],
+    "answer": 1,
+    "explanation": "चिन्हों को आपस में बदलने के बाद बोर्डमास नियम से हल करने पर -234 उत्तर आता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "6303ecd7c749",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question marks (?) in the given series?\n88, 78, 70, 64, 60, ?",
+    "options": [
+      "56, 56",
+      "56, 54",
+      "58, 56",
+      "58, 58"
+    ],
+    "answer": 4,
+    "explanation": "श्रेणी में घटते क्रम में अंतर 10, 8, 6, 4, 2 का है। अतः अगली संख्या 58, 58 आएगी।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "b24348305bd3",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "In a certain code language, 'LISP' is related to 'ORHK' in a certain way based on the English alphabetical order. In the same way, 'WAND' is related to 'DZMW'. To which of the following is 'BOTE' related, following the same logic?",
+    "options": [
+      "YKFU",
+      "YMHV",
+      "YKFV",
+      "YLGV"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के अंग्रेजी वर्णमाला के विपरीत अक्षर लिखे गए हैं।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c289e0540206",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "61 - 42 x 6 ÷ 9 + 27 = ?",
+    "options": [
+      "89",
+      "84",
+      "101",
+      "97"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को परस्पर बदलने के पश्चात बोर्डमास नियम से हल करने पर 97 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "55cb694aea77",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "In a certain code language, A + B means 'A is the husband of B',\nA - B means 'A is the mother of B',\nA × B means 'A is the sister of A' and\nA + B means 'A is the daughter of B'.\nBased on the above, how is Q related to T if 'P + Q × R - S + T'?",
+    "options": [
+      "Daughter's husband / पुत्री का पति",
+      "Daughter's daughter / पुत्री की पुत्री",
+      "Sister / बहन",
+      "Mother's mother / माता की माता"
+    ],
+    "answer": 2,
+    "explanation": "समीकरण को हल करने पर Q, T की पुत्री की पुत्री (नातिन) निकलती है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question contains contradictory definitions for symbols + and ×."
+    }
+  },
+  {
+    "id": "1b5851627daf",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "Select the option that can replace the question mark (?) in the following series.\nOA33, RD36, UG39, XJ42, ?",
+    "options": [
+      "CN41",
+      "AM45",
+      "BO43",
+      "BN44"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों और संख्याओं दोनों में +3 की वृद्धि हो रही है, जिससे AM45 प्राप्त होता है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "7280b2424918",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "उपरोक्त के आधार पर, यदि 'P x Q - R + S ÷ T' हो, Q, T से किस प्रकार संबंधित है?\n1. Father's brother's son / पिता के भाई का बेटा\n2. Mother's mother's brother / माँ की माँ का भाई\n3. Father's mother's brother / पिता की माँ का भाई\n4. Sister's husband's father / बहन के पति के पिता",
+    "options": [
+      "Father's brother's son / पिता के भाई का बेटा",
+      "Mother's mother's brother / माँ की माँ का भाई",
+      "Father's mother's brother / पिता की माँ का भाई",
+      "Sister's husband's father / बहन के पति के पिता"
+    ],
+    "answer": 3,
+    "explanation": "Q पिता की माँ का भाई है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing definitions for symbols in the provided question text."
+    }
+  },
+  {
+    "id": "b8a7a9d2d39e",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "उस विकल्प का चयन कीजिए जो पाँचवीं संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है और चौथी संख्या तीसरी संख्या से संबंधित है।\n15 : 256 :: 16 : 289 :: 18 : ?\n1) 336\n2) 342\n3) 441\n4) 361",
+    "options": [
+      "336",
+      "342",
+      "441",
+      "361"
+    ],
+    "answer": 4,
+    "explanation": "संख्या में 1 जोड़कर उसका वर्ग किया गया है, जैसे 18+1=19 और 19 का वर्ग 361 होता है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "156648c586d6",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "कौन सा अक्षर-समूह युग्म उस समूह से संबंधित नहीं है?\n1. TL – BV\n2. PH – XR\n3. GY – OJ\n4. ZR – HB",
+    "options": [
+      "TL – BV",
+      "PH – XR",
+      "GY – OJ",
+      "ZR – HB"
+    ],
+    "answer": 3,
+    "explanation": "बाकी सभी विकल्पों में अक्षरों के बीच का अंतर समान है, सिवाय तीसरे विकल्प के।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "c218a722b3da",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "निम्नलिखित समीकरण में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा, यदि '+' और '-' को परस्पर बदल दिया जाए तथा '×' और '÷' को परस्पर बदल दिया जाए?\n122 ÷ 4 + 65 × 5 - 41 = ?\n1. 516\n2. 518\n3. 512\n4. 522",
+    "options": [
+      "516",
+      "518",
+      "512",
+      "522"
+    ],
+    "answer": 1,
+    "explanation": "चिह्नों को आपस में बदलने के बाद बॉडमोस (BODMAS) नियम का पालन करने पर 516 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "5e1624962a9b",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "निम्न प्रश्न में, दिए गए विकल्पों में से वह संख्या चुनिए जिसे प्रश्न चिह्न (?) के स्थान पर रखा जा सकता है।\n1) 13\n2) 15\n3) 14\n4) 17",
+    "options": [
+      "13",
+      "15",
+      "14",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं में 3 से गुना करने का पैटर्न है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Question text is missing the actual problem or series."
+    }
+  },
+  {
+    "id": "2ecbed925d3d",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "समरथ अपनी कक्षा में ऊपर से 31वें और नीचे से 13वें स्थान पर है। उसकी कक्षा में कितने छात्र हैं ?\n1. 44\n2. 42\n3. 41\n4. 43",
+    "options": [
+      "44",
+      "42",
+      "41",
+      "43"
+    ],
+    "answer": 4,
+    "explanation": "कुल छात्र = (ऊपर से स्थान + नीचे से स्थान) - 1 होता है, जिससे 43 उत्तर आता है।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "b89537e69159",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "यदि '+' का अर्थ 'घटाना', '-' का अर्थ 'गुणा', '×' का अर्थ 'भाग' और '÷' का अर्थ 'जोड़' है, तो निम्नलिखित समीकरण में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा?\n96 × 8 - 11 ÷ 83 + 22 = ?\n1. 204\n2. 193\n3. 199\n4. 186",
+    "options": [
+      "204",
+      "193",
+      "199",
+      "186"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए चिह्नों को बदलकर बॉडमोस नियम से हल करने पर 193 उत्तर आता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "ae3f98cc918b",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "Statements / कथन:\nAll bears are cats. / सभी भालू बिल्लियाँ हैं।\nAll cats are pandas. / सभी बिल्लियाँ पांडा हैं।\nSome bears are tigers. / कुछ भालू बाघ हैं।\nConclusions / निष्कर्ष:\n(I) Some tigers are cats. / कुछ बाघ बिल्लियाँ हैं।\n(II) Some pandas are bears. / कुछ पांडा भालू हैं।\n1. Neither conclusion (I) nor (II) follows\n2. Only conclusion (II) follows\n3. Only conclusion (I) follows\n4. Both conclusions (I) and (II) follow",
+    "options": [
+      "Neither conclusion (I) nor (II) follows",
+      "Only conclusion (II) follows",
+      "Only conclusion (I) follows",
+      "Both conclusions (I) and (II) follow"
+    ],
+    "answer": 4,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष सही निकलते हैं।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "49c693027168",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "How many such numbers are there each of which is immediately preceded by a number and also immediately followed by a symbol?\n(Left/बाएँ) @ # * % 8 1 4 2 2 & 4 8 9 8 8 # 6 $ $ * 3 (Right/दाएँ)\n1. 1\n2. 2\n3. 3\n4. 4",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "ऐसी दो संख्याएँ हैं जिनके ठीक पहले एक संख्या और ठीक बाद प्रतीक है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "8fe9525d2e1c",
+    "video": "d3NMtUFQ7kY",
+    "book": "mathreason",
+    "q": "पाँच व्यक्ति M1, M2, M3, M4 और M5 एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं (लेकिन जरूरी नहीं कि इसी क्रम में हो)। M3 और M4 के बीच केवल एक व्यक्ति बैठा है। M2, M4 के बायें से दूसरे स्थान पर बैठा है। M1, M2 के बायें से गिनने पर M2 और M1 के बीच कितने व्यक्ति बैठे हैं?",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "M2 के बायें से गिनने पर M2 और M1 के बीच तीन व्यक्ति बैठे हैं।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Insufficient information provided to determine the position of M1."
+    }
+  },
+  {
+    "id": "ef8cd25ed059",
+    "video": "d3NMtUFQ7kY",
+    "book": "mathreason",
+    "q": "आठ मित्र A, B, C, D, E, F, G और H मध्याह्न भोजन के लिए एक दूसरे के सम्मुख गोलाकार मेज पर बैठे हैं। A, F के सम्मुख है और B के दायें तीसरे स्थान पर बैठा है। G, F और D के मध्य में बैठा है। H, D के बायें बैठा है। E, C और A के मध्य में है। C के बायें दूसरे स्थान पर कौन बैठा है?",
+    "options": [
+      "D",
+      "F",
+      "B",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "C के बायें दूसरे स्थान पर F बैठा है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The seating arrangement is contradictory or incomplete."
+    }
+  },
+  {
+    "id": "8ffb09fbe2df",
+    "video": "d3NMtUFQ7kY",
+    "book": "mathreason",
+    "q": "छह व्यक्ति वृत्ताकार मेज के चारों ओर केंद्रोन्मुख बैठे हैं। P, S के दायें से दूसरे स्थान पर बैठा है। U, R के सम्मुख बैठा है; R, S के निकटस्थ नहीं है। T, P के निकटस्थ बैठा है। यदि Q, S के निकटस्थ बैठा है, तो P के दायें से दूसरे स्थान पर कौन बैठा है?",
+    "options": [
+      "R",
+      "T",
+      "Q",
+      "U"
+    ],
+    "answer": 1,
+    "explanation": "P के दायें से दूसरे स्थान पर R बैठा है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The question asks for P's right, but P is already defined."
+    }
+  },
+  {
+    "id": "9773d0c816d5",
+    "video": "oJ69bTv5p9U",
+    "book": "mathreason",
+    "q": "10 x 20 x 30 x 40 x 50 x .......... x 150 Number of zero.",
+    "options": [
+      "20",
+      "18",
+      "24",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "10 की घात 15 अलग होगी और 1 से 15 तक के गुणनफल में 3 शून्य और मिलेंगे, कुल 18 शून्य होंगे।",
+    "topic": "Number System",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Correct answer is not present in the options."
+    }
+  },
+  {
+    "id": "837a8e79b83c",
+    "video": "oJ69bTv5p9U",
+    "book": "mathreason",
+    "q": "10 x 20 x 30 x ............ x 790 Number of zero.",
+    "options": [
+      "95",
+      "96",
+      "97",
+      "99."
+    ],
+    "answer": 3,
+    "explanation": "79 की घात 10 और 1 से 79 तक के गुणनखंडों के शून्य जोड़कर कुल 97 शून्य प्राप्त होते हैं।",
+    "topic": "Number System",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Option has trailing punctuation and correct answer is missing."
+    }
+  },
+  {
+    "id": "55cd1d06439f",
+    "video": "oJ69bTv5p9U",
+    "book": "mathreason",
+    "q": "10 x 20 x 30 x ............ x 1000 Number of zero.",
+    "options": [
+      "84",
+      "124",
+      "130",
+      "190"
+    ],
+    "answer": 2,
+    "explanation": "10 की घात 100 और 1 से 100 तक के शून्य (24) मिलकर कुल 124 शून्य बनाते हैं।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
   }
 ]

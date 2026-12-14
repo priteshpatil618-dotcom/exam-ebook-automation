@@ -3012,5 +3012,336 @@
     "answer": 1,
     "explanation": "अनुपात को सरल करने पर 4:3:5 मिलता है, जिससे सबसे छोटा टुकड़ा 1.5 मीटर आता है।",
     "topic": "Ratio & Proportion"
+  },
+  {
+    "id": "ac442fdd5e89",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "In a certain code language, 'BREAK' is coded as '57123' and 'BROKE' is coded as '91753'. What is the code for 'A' in that language?",
+    "options": [
+      "2",
+      "9",
+      "5",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए शब्दों में कॉमन अंकों और अक्षरों की तुलना करने पर 'A' का कोड 2 प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "01a608f79fe0",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "14 is related to 42 following a certain logic. Following the same logic, 26 is related to 78. To which of the following is 47 related, following the same logic?",
+    "options": [
+      "137",
+      "135",
+      "143",
+      "141"
+    ],
+    "answer": 4,
+    "explanation": "संख्या को सीधे 3 से गुणा किया गया है, जैसे 14 गुना 3 बराबर 42। इसी प्रकार 47 गुना 3 बराबर 141 है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "5721e22ae25e",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "'Tame' is related to 'Wild' in the same way as 'Adjacent' is related to '____'.",
+    "options": [
+      "Close / बंद",
+      "Distant / दूरस्थ",
+      "Accommodating / मिलनसार",
+      "Neighbouring / पड़ोसी"
+    ],
+    "answer": 2,
+    "explanation": "पालतू और जंगली एक दूसरे के विपरीतार्थक हैं, इसी प्रकार आसन्न का विलोम दूरस्थ होगा।",
+    "topic": "Word Analogy"
+  },
+  {
+    "id": "8113aa100a5a",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "45 : 56 :: 62 : 73 :: 19 : ?",
+    "options": [
+      "31",
+      "30",
+      "28",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक पद में 11 का अंतर जोड़ा जा रहा है, जैसे 45 में 11 जोड़ने पर 56 आता है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "f1fa75eace9d",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "Select the triad in which the numbers are related in the same way as are the numbers of the given triads.\n(3, 5, 32)\n(9, 1, 26)",
+    "options": [
+      "(5, 6, 33)",
+      "(2, 6, 30)",
+      "(6, 1, 23)",
+      "(4, 2, 28)"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए समुच्चयों में पहली और दूसरी संख्या में गुणा का पैटर्न लागू हो रहा है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "d5c69dc1a065",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "'Simple' is related to 'Basic' in the same way as 'Difficult' is related to '____'.",
+    "options": [
+      "Trivial / तुच्छ",
+      "Wrong / गलत",
+      "Imaginary / काल्पनिक",
+      "Complex / जटिल"
+    ],
+    "answer": 4,
+    "explanation": "सरल और मूल समानार्थक हैं, इसी प्रकार कठिन का समानार्थी जटिल (Complex) होगा।",
+    "topic": "Word Analogy"
+  },
+  {
+    "id": "1cb542fd9908",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "In a certain code language, FIGURE is coded as 'VSUGJW' and COPIED is coded as 'YMLSWX'. What will be the code for BLANKET?",
+    "options": [
+      "ZPANQWH",
+      "ZPMNQHW",
+      "ZPANQHW",
+      "ZPNAQWH"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए शब्दों के अक्षरों का विपरीत लिखकर उनमें +1 जोड़ा गया है।",
+    "topic": "Coding-Decoding",
+    "fixed": true
+  },
+  {
+    "id": "81c922dc7855",
+    "video": "zI_whm5MIS0",
+    "book": "mathreason",
+    "q": "In a certain code language, 'FRAMED' is coded as '497621' and 'DREAMT' is coded as '769542'. What is the code for 'T' in that language?",
+    "options": [
+      "5",
+      "1",
+      "4",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए कूट शब्दों में 'T' के लिए केवल अंक 5 ही शेष बचता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "16924e79182e",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "निम्नलिखित में से कौन सा अक्षर-समूह दी गई श्रृंखला को तार्किक रूप से पूर्ण बनाने के लिए प्रश्नवाचक चिह्न (?) के स्थान पर आएगा?\nEJM 13, FKN 15, GLO 17, HMP 19, ?\n1. JNP 22\n2. INQ 21\n3. JRN 22\n4. IOP 21",
+    "options": [
+      "JNP 22",
+      "INQ 21",
+      "JRN 22",
+      "IOP 21"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +1 और संख्याओं में +2 का पैटर्न चल रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "277387fa7c15",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "यदि सबसे बड़ी संख्या के पहले अंक को सबसे छोटी संख्या के तीसरे अंक में जोड़ा जाए तो परिणाम क्या होगा?\n107 788 634 346 488\n1. 13\n2. 14\n3. 17\n4. 15",
+    "options": [
+      "13",
+      "14",
+      "17",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "सबसे बड़ी संख्या 788 का पहला अंक 7 और सबसे छोटी संख्या 107 का तीसरा अंक 7 है, दोनों का योग 14 है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "f025ceffd05b",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "निम्न प्रश्न में, इस विकल्प का चयन कीजिए, जो उसी प्रकार तीसरी संख्या से संबंधित है, जैसे पहली और दूसरी संख्या एक-दूसरे से संबंधित हैं।\n372 : 144 :: 285 : ?\n1) 254\n2) 325\n3) 101\n4) 225",
+    "options": [
+      "254",
+      "325",
+      "101",
+      "225"
+    ],
+    "answer": 4,
+    "explanation": "अंकों के योग का वर्ग किया गया है जैसे (3+7+2)^2 = 144।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "07d75397d62f",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'DEAF' को '6458' और 'FLIP' को '4723' लिखा जाता है। दी गई कूट भाषा में 'F' का कूट क्या है?\n1. 2\n2. 7\n3. 8\n4. 4",
+    "options": [
+      "2",
+      "7",
+      "8",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "दोनों शब्दों में 'F' कॉमन है और उनके कोड में '4' कॉमन है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "16026dcb2267",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of :: :\n# : ACG :: CEI : %\n1. # = WYC, % = GIK\n2. # = WYC, % = KIM\n3. # = XYC, % = GIM\n4. # = WYC, % = GIM",
+    "options": [
+      "# = WYC, % = GIK",
+      "# = WYC, % = KIM",
+      "# = XYC, % = GIM",
+      "# = WYC, % = GIM"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के बीच का निश्चित पैटर्न लागू होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "5ef5c8641996",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nLEJ21 MFK32 NGL43 OHM54 ?\n1. PIM65\n2. PIN65\n3. PIM66\n4. PIN66",
+    "options": [
+      "PIM65",
+      "PIN65",
+      "PIM66",
+      "PIN66"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक पद में अक्षरों और संख्याओं का क्रमिक पैटर्न बढ़ रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "58e44661b237",
+    "video": "xg8ISVOLqks",
+    "book": "mathreason",
+    "q": "In a certain code language, 'RATS' is coded as '3571' and 'TUBE' is coded as '2146'. What is the code for 'T' in the given code language?\n1. 2\n2. 1\n3. 7\n4. 6",
+    "options": [
+      "2",
+      "1",
+      "7",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "दोनों शब्दों में 'T' कॉमन है और उसके कोड में '1' कॉमन है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b639590f2248",
+    "video": "d3NMtUFQ7kY",
+    "book": "mathreason",
+    "q": "छः व्यक्ति P, R, U, Q, S और T एक वृत्ताकार मेज के चारों ओर केंद्रोन्मुख बैठे हैं। P, U के बायें से दूसरे स्थान पर बैठा है जो S के बायें से दूसरे स्थान पर बैठा है। S को मुख R की ओर है। Q, R के दायें से दूसरे स्थान पर बैठा है। उनमें से कौन S के सम्मुख है?",
+    "options": [
+      "Q",
+      "R",
+      "T",
+      "U"
+    ],
+    "answer": 2,
+    "explanation": "S के सम्मुख R बैठा है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "c961f22338be",
+    "video": "d3NMtUFQ7kY",
+    "book": "mathreason",
+    "q": "पाँच मित्र M, N, O, P और Q एक वृत्ताकार मेज के चारों ओर केंद्र से विपरीत दिशा की ओर सम्मुख होकर बैठे हैं। O, P के निकटस्थ बायें और बैठा है जो Q के दायें और तीसरे स्थान पर बैठा है। M, P के निकट नहीं बैठा है। P के निकटस्थ दायें और कौन बैठा है?",
+    "options": [
+      "N",
+      "Q",
+      "O",
+      "M"
+    ],
+    "answer": 1,
+    "explanation": "P के निकटस्थ दायें N बैठा है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "f8ded53c6ba2",
+    "video": "d3NMtUFQ7kY",
+    "book": "mathreason",
+    "q": "आठ मित्र J, K, L, M, N, O, P और Q एक वृत्त के चारों ओर केंद्र के सम्मुख बैठे हैं। J, P के दायें से दूसरे स्थान पर है जो K के दायें तीसरे स्थान पर है। M, O के बायें दूसरे स्थान पर है जो P और J के बीच में बैठा है। L, K या N का पड़ोसी नहीं है। व्यक्तियों के निम्न में से कौन-से समूह में पहला व्यक्ति अन्य दो के बीच में बैठा है?",
+    "options": [
+      "PJO",
+      "OPM",
+      "MPO",
+      "OPJ"
+    ],
+    "answer": 4,
+    "explanation": "O, P और J के बीच में बैठा है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "03a104dca07e",
+    "video": "oJ69bTv5p9U",
+    "book": "mathreason",
+    "q": "1 x 3 x 5 x 7 x 9 x 11 x 13 x ................. x 47 शून्य की संख्या",
+    "options": [
+      "9",
+      "10",
+      "15",
+      "Not."
+    ],
+    "answer": 4,
+    "explanation": "इस श्रृंखला में कोई सम संख्या (2) नहीं है, इसलिए कोई जोड़ा नहीं बनेगा और शून्यों की संख्या शून्य होगी।",
+    "topic": "Number System"
+  },
+  {
+    "id": "df8dde42b759",
+    "video": "oJ69bTv5p9U",
+    "book": "mathreason",
+    "q": "1 x 3 x 5 x 9 x 11 x 13 x ............. x 47 x 1024 शून्यों की संख्या",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "5 की कुल घात 6 है और 2 की घात 10 है, इसलिए छोटी घात 6 होने के कारण शून्यों की संख्या 6 होगी।",
+    "topic": "Number System"
+  },
+  {
+    "id": "e151e68ad6c7",
+    "video": "oJ69bTv5p9U",
+    "book": "mathreason",
+    "q": "1200 x 7000 Number of zero.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "गुणा में शून्य जुड़ जाते हैं, 1200 में 2 और 7000 में 3 शून्य हैं, कुल 5 शून्य होंगे।",
+    "topic": "Number System"
+  },
+  {
+    "id": "3cd3f36bad98",
+    "video": "oJ69bTv5p9U",
+    "book": "mathreason",
+    "q": "1200 + 7000 Number of zero.",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "योग में छोटी संख्या वाले शून्य गिने जाते हैं, 1200 में कम से कम 2 शून्य हैं।",
+    "topic": "Number System"
   }
 ]

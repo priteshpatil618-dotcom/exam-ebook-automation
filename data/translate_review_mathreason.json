@@ -74,7 +74,7 @@
   {
     "id": "f02341470f84",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "दिए गए समूह को बाएं से दाएं पढ़ने पर, ऐसे कितने व्यंजन हैं जिनके ठीक बाद एक स्वर आता है?\n(Left) ATGH@7DOGKI7#PE41D&GOH4@31KMBUCD (Right)",
     "options": [
       "4",
@@ -85,8 +85,8 @@
   },
   {
     "id": "2839b2e93ef2",
-    "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "why": "sawal me English shabd",
+    "tries": 4,
     "q": "In the following question, select the odd word pair from the given alternatives.\nनिम्नलिखित प्रश्न में, दिए गए विकल्पों में से बेजोड़ शब्द युग्म का चयन कीजिए।\n1) Architect - Design / वास्तुकार - डिज़ाइन\n2) Furniture - Wood / फर्नीचर - लकड़ी\n3) Shoes - Leather / जूते - चमड़ा\n4) Clothes - Fiber / कपड़े - फाइबर",
     "options": [
       "1) Architect - Design / वास्तुकार - डिज़ाइन",
@@ -97,8 +97,8 @@
   },
   {
     "id": "262be43ca334",
-    "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "why": "sawal me English shabd",
+    "tries": 4,
     "q": "Q2. The position of how many letters will change if each of the letters in the word 'CORNFLAKES' is re-arranged in the English alphabetical order from left to right? यदि शब्द 'CORNFLAKES' के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में बाएं से दाएं पुनर्व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति बदल जाएगी? 1) Nine / नौ 2) Seven / सात 3) Eight / आठ 4) Ten / दस",
     "options": [
       "Nine / नौ",
@@ -109,8 +109,8 @@
   },
   {
     "id": "b057345e86ce",
-    "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "why": "options me English shabd",
+    "tries": 4,
     "q": "Q8. In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. No T is R. II. Some K are R. III. No T is J. Conclusions: I. No K is J. II. Some J are not T. III. Some R are J. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both II and III follow / निष्कर्ष II और III दोनों अनुसरण करते हैं 4) Both I and III follow / निष्कर्ष I और III दोनों अनुसरण करते हैं",
     "options": [
       "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
@@ -121,8 +121,8 @@
   },
   {
     "id": "51bcb92d4deb",
-    "why": "akshar/script galat",
-    "tries": 3,
+    "why": "options me English shabd",
+    "tries": 4,
     "q": "Q12. In this question, two statements, I and II, have been given. These statements maybe independent causes, or effects of independent causes or a common cause. One of the statements maybe the effect of the other statement. Read both the statements and select the correct answer. I. Most teachers of school X have left the school and joined school Y. II. The football team of school X has won the champion's trophy in the inter-city football championship. 1) Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं। 2) I is the cause and II is its possible effect. / I कारण है और II इसका संभावित प्रभाव है। 3) II is the cause and I is its possible effect. / II कारण है और I इसका संभावित प्रभाव है। 4) Both I and II are effects of a common cause. / I और II दोनों एक सामान्य कारण के प्रभाव हैं।",
     "options": [
       "Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं।",
@@ -134,7 +134,7 @@
   {
     "id": "1da6982aa3af",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q17. Select the word-pair in which the two words are related in the same way as the two words in the following word-pair. Paleontology : Fossils :: ? : ? उस शब्द-युग्म का चयन कीजिए, जिसमें दोनों शब्द उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित शब्द-युग्म के दोनों शब्द संबंधित हैं। 1) Meteorology : Insects / मीटरोलॉजी : कीट 2) Entomology : Cells / एंटोमोलॉजी : कोशिकाएं 3) Pathology : Disease / पैथोलॉजी : रोग 4) Cryology : Organ / क्रायोलॉजी : अंग",
     "options": [
       "Meteorology : Insects / मीटरोलॉजी : कीट",
@@ -146,7 +146,7 @@
   {
     "id": "7dbcbbbf64b1",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q22. In the question a statement is given followed by two conclusions numbered I and II. You have to take the statements to be true even if they seem to be at variance from commonly known facts. Read the given conclusions, if any, follow from the given statement. Statements: Only brilliant mathematicians were invited to the science award programme. A person who does not know classical probability is not a brilliant mathematician. Conclusion I: All the mathematicians invited to the science prize program knew classical probability. Conclusion II: The mathematician who did not have knowledge of classical probability was not invited to the award function. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both I and II follow / I और II दोनों अनुसरण करते हैं 4) Neither I nor II follows / न तो I और न ही II अनुसरण करता है",
     "options": [
       "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
@@ -158,7 +158,7 @@
   {
     "id": "12ce0cb5b03d",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Simplify / सरल कीजिए: (1 + tan^2(x)) × (sec(x) - tan(x)) / (1 + cot^2(x)) × (sec(x) + tan(x))",
     "options": [
       "1 / (1 + sin(x))",
@@ -170,7 +170,7 @@
   {
     "id": "8715a080ad77",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "If sinθ = 7/25, find cos^2θ.",
     "options": [
       "576/625",
@@ -182,7 +182,7 @@
   {
     "id": "d9b155dcc87a",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "In a right triangle ABC, right-angled at B, if tan A = 1, what is the value of 2 sin A cos A?",
     "options": [
       "2",
@@ -192,21 +192,9 @@
     ]
   },
   {
-    "id": "32128080a2cf",
-    "why": "sawal me English shabd",
-    "tries": 2,
-    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word.\n(The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.)\nMovie : Director :: Orchestra : ?\nउस विकल्प का चयन कीजिए, जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द, पहले शब्द से संबंधित है।\nफिल्म : निर्देशक :: ऑर्केस्ट्रा : ?",
-    "options": [
-      "Choreographer / नृत्य निर्देशक",
-      "Conductor / संचालक",
-      "Dancer / नर्तकी",
-      "Audience / दर्शक"
-    ]
-  },
-  {
     "id": "6bd9ba3f3b48",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q4. Directions: Select the related word from the given alternatives.\nFan : Wings :: Wheel : ?\nनिर्देश: दिए गए विकल्पों में से संबंधित शब्द चुनिए।\nFan : Wings :: Wheel : ?",
     "options": [
       "Air",
@@ -217,8 +205,8 @@
   },
   {
     "id": "cead6a15cc71",
-    "why": "numbers badle",
-    "tries": 2,
+    "why": "sawal me English shabd",
+    "tries": 3,
     "q": "The length, breadth and height of a cuboid are in ratio of 3 : 4 : 5. If the volume of the cuboid is 1620 m3, find the total surface area of the cuboid.",
     "options": [
       "423 m²",
@@ -229,8 +217,8 @@
   },
   {
     "id": "ead64c457066",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
+    "why": "sawal me English shabd",
+    "tries": 2,
     "q": "How many such symbols are there each of which is immediately preceded by an odd number and also immediately followed by an even number?\nऐसे कितने प्रतीक हैं जिनमें से प्रत्येक के ठीक पहले एक विषम संख्या और ठीक बाद एक सम संख्या है?\n(Left / बाएं) 9 7 * 8 6 4 = 3 1 4 @ 5 8 @ 2 9 % 3 6 8 7 & 1 3 + 4 5 (Right / दाएं)",
     "options": [
       "3",
@@ -240,21 +228,9 @@
     ]
   },
   {
-    "id": "d812d2eccde5",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
-    "q": "What should come in place of the question mark (?) in the given series?\nदी गई श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आना चाहिए ?\n4, 9, 20, 43, 90, ?",
-    "options": [
-      "185",
-      "190",
-      "158",
-      "175"
-    ]
-  },
-  {
     "id": "d832ff46492d",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
+    "why": "sawal me English shabd",
+    "tries": 2,
     "q": "In a certain code language, 'finish the water' is coded as 'mb tk zb' and 'water or juice' is coded as 'kj zb mb'. How is 'water' coded in the given language?\nएक निश्चित कोड भाषा में, 'finish the water' को 'mb tk zb' के रूप में कोडित किया जाता है और 'water or juice' को 'kj zb mb' के रूप में कोडित किया जाता है। दी गई कोड भाषा में 'water' को कैसे कोडित किया जाएगा ?",
     "options": [
       "zb",
@@ -264,57 +240,9 @@
     ]
   },
   {
-    "id": "b243b5b44b3e",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "A = B means 'A is the brother of B', A \\ B means 'A is the father of B', A ~ B means 'A is the wife of B', A - B means 'A is the mother of B'.\nBased on the above, how is S related to H if 'S = M + I ~ T - H'?\nउपरोक्त के आधार पर, यदि 'S = M + I ~ T - H' तो S, H से किस प्रकार संबंधित है?",
-    "options": [
-      "Mother's sister's mother / माँ की बहन की माँ",
-      "Mother's father's sister / माँ के पिता की बहन",
-      "Mother's mother's son / माँ की माँ का बेटा",
-      "Mother's mother's brother / माँ की माँ का भाई"
-    ]
-  },
-  {
-    "id": "cfa2f928f65a",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "What should come in place of the question mark (?) in the given series based on the English alphabetical order?\nअंग्रेजी वर्णमाला क्रम के आधार पर दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर क्या आना चाहिए ?\nTYH, RVG, PSF, ?, LMD",
-    "options": [
-      "MGN",
-      "NPE",
-      "NQF",
-      "MQE"
-    ]
-  },
-  {
-    "id": "73bcca993154",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "What should come in place of the question mark (?) in the given series based on the English alphabetical order?\nअंग्रेजी वर्णमाला क्रम के आधार पर दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर क्या आना चाहिए ?\nEON, HMO, KKP, NIQ, ?",
-    "options": [
-      "QFR",
-      "PGT",
-      "QGR",
-      "PGS"
-    ]
-  },
-  {
-    "id": "803351b240df",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "If 1 is added to each odd digit and 1 is subtracted from each even digit in the number 7873262, what will be the sum of the digits that are third and fourth from the left in the new number thus formed ?\nयदि संख्या 7873262 में प्रत्येक विषम अंक में 1 जोड़ा जाए तथा प्रत्येक सम अंक में से 1 घटाया जाए, तो इस प्रकार बनी नई संख्या में बाईं ओर से तीसरे और चौथे अंकों का योग क्या होगा ?",
-    "options": [
-      "12",
-      "18",
-      "10",
-      "16"
-    ]
-  },
-  {
     "id": "a06799ffd9a5",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Statements / कथन:\nSome peanuts are engines. / कुछ मूंगफली इंजन हैं।\nAll coats are shoes. / सभी कोट जूते हैं।\nAll shoes are engines. / सभी जूते इंजन हैं।\nConclusions / निष्कर्ष:\n(I) All coats are engines. / सभी कोट इंजन हैं।\n(II) Some peanuts are coats. / कुछ मूंगफली कोट हैं।",
     "options": [
       "Both conclusions (I) and (II) follow. / दोनों निष्कर्ष (I) और (II) अनुसरण करते हैं।",
@@ -324,21 +252,9 @@
     ]
   },
   {
-    "id": "91816d55acc3",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "7A is related to 6B in a certain way. In the same way, 5C is related to 4D. To which of the following is 3E related, following the same logic ?\n7A एक निश्चित तरीके से 6B से संबंधित है। उसी तरह, 5C 4D से संबंधित है। समान तर्क का पालन करते हुए, 3E निम्नलिखित में से किससे संबंधित है ?",
-    "options": [
-      "1E",
-      "2F",
-      "3F",
-      "4F"
-    ]
-  },
-  {
     "id": "23489e435b27",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Statements / कथन:\nAll cakes are breads. / सभी केक ब्रेड हैं।\nAll cakes are pastries. / सभी केक पेस्ट्री हैं।\nConclusions / निष्कर्ष:\n(I) Some breads are pastries. / कुछ ब्रेड पेस्ट्री हैं।\n(II) All pastries are cakes. / सभी पेस्ट्री केक हैं।",
     "options": [
       "Both conclusions (I) and (II) follow. / दोनों निष्कर्ष (I) और (II) अनुसरण करते हैं।",
@@ -348,33 +264,9 @@
     ]
   },
   {
-    "id": "61d96d52927b",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "Identify the number- pair that is different from the rest?\nउस संख्या- युग्म की पहचान कीजिये जो बाकीयों से भिन्न है?\n1) 16 - 31\n2) 19 - 37\n3) 21 - 40\n4) 23 - 45",
-    "options": [
-      "1) 16 - 31",
-      "2) 19 - 37",
-      "3) 21 - 40",
-      "4) 23 - 45"
-    ]
-  },
-  {
-    "id": "492d8e9ca910",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "Each of M, N, O, P, Q, R and S has an exam on a different day of the week, starting from Monday and ending on Sunday of the same week. S has an exam on Friday. Only two people have exams between S and R. O has an exam immediately before N. M has an exam immediately after P. S has an exam on one of the days after M. On which day does Q have an exam?\nM, N, O, P, Q, R और S में से प्रत्येक की परीक्षा सप्ताह के अलग-अलग दिन है, जो सोमवार से शुरू होकर रविवार को समाप्त होती है। S की परीक्षा शुक्रवार को है। S और R के बीच केवल दो व्यक्तियों की परीक्षा हैं। O की परीक्षा N से ठीक पहले है। M की परीक्षा P के ठीक बाद है। S की परीक्षा M के बाद किसी दिन है। Q की परीक्षा किस दिन है?\n1) Sunday / रविवार\n2) Monday / सोमवार\n3) Wednesday / बुधवार\n4) Friday / शुक्रवार",
-    "options": [
-      "1) Sunday / रविवार",
-      "2) Monday / सोमवार",
-      "3) Wednesday / बुधवार",
-      "4) Friday / शुक्रवार"
-    ]
-  },
-  {
     "id": "0073670de2b6",
-    "why": "sawal me English shabd",
-    "tries": 1,
+    "why": "numbers badle",
+    "tries": 2,
     "q": "A jogger jogs 130 m East, then turns South and jogs 75 m, then turns East and jogs 25 m, then turns to his left and jogs 75 m. What is the distance between starting and ending position.\nएक धावक 130 मीटर पूर्व की ओर दौड़ता है, फिर दक्षिण की ओर मुड़ता है और 75 मीटर दौड़ता है, फिर पूर्व की ओर मुड़ता है और 25 मीटर दौड़ता है, फिर अपनी बाईं ओर मुड़ता है और 75 मीटर दौड़ता है। शुरू और अंत की स्थिति के बीच की दूरी क्या है?\n1) 154 East / 154 पूर्व\n2) 155 East / 155 पूर्व\n3) 135 West / 135 पश्चिम\n4) 165 West / 165 पश्चिम",
     "options": [
       "1) 154 East / 154 पूर्व",
@@ -386,7 +278,7 @@
   {
     "id": "f98a15ee8d18",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Read the given question and decide which of the following statements is/are sufficient to answer the question.\nQuestion: Which word represents 'Give' in the code language?\nStatements:\n1. Give me some tea is written as 'De min to te'\n2. 'Please Give' is written as 'plea De'\n1) Statement 1 alone is sufficient. / केवल कथन 1 पर्याप्त है।\n2) Statement 2 alone is sufficient. / केवल कथन 2 पर्याप्त है।\n3) Statement 1 and 2 together are sufficient. / कथन 1 और 2 दोनों एक साथ पर्याप्त हैं।\n4) Statements 1 and 2 together are insufficient. / कथन 1 और 2 एक साथ अपर्याप्त हैं।",
     "options": [
       "1) Statement 1 alone is sufficient. / केवल कथन 1 पर्याप्त है।",
@@ -396,33 +288,9 @@
     ]
   },
   {
-    "id": "94a8918ab575",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "Shah Jahan: Mughal Dynasty :: Iitutmish:?\nदिए गए विकल्प में से संबंधित अक्षरों का चयन कीजिये।\nशाहजहांँ : मुगल वंश :: इल्तुतमिश : ?\n1) Lodhi Dynasty / लोधी वंश\n2) Gupta Dynasty / गुप्त वंश\n3) Tughlaq Dynasty / तुगलक वंश\n4) Slave Dynasty / गुलाम वंश",
-    "options": [
-      "1) Lodhi Dynasty / लोधी वंश",
-      "2) Gupta Dynasty / गुप्त वंश",
-      "3) Tughlaq Dynasty / तुगलक वंश",
-      "4) Slave Dynasty / गुलाम वंश"
-    ]
-  },
-  {
-    "id": "abb5956ada76",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Select that missing pair (Fifth letter cluster : Sixth letter cluster) which is related in the same way as the first letter cluster is related to the second letter cluster and third letter cluster is related to fourth letter cluster.\nACE : XAD :: PST : MQS :: ?\nवह लुप्त युग्म (पाँचवाँ अक्षर समूह : छठा अक्षर समूह) चुनिए जो उसी प्रकार संबंधित है जिस प्रकार पहला अक्षर समूह दूसरे अक्षर समूह से संबंधित है और तीसरा अक्षर समूह, चौथे अक्षर समूह से संबंधित है।\nACE : XAD :: PST : MQS :: ?\n1) DSG : BTP\n2) XVT : UXS\n3) JMO : GKN\n4) GLO : JNR",
-    "options": [
-      "1) DSG : BTP",
-      "2) XVT : UXS",
-      "3) JMO : GKN",
-      "4) GLO : JNR"
-    ]
-  },
-  {
     "id": "eae1139d3808",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "If in a particular code, 'hin fin bin' means 'mangoes are sweet', 'din cin' means 'fresh fruits' and 'bin gin cin' means 'fruits are eatables' in the same code. How will 'eatables are fresh fruits' be written?\nयदि किसी विशेष कोड में, 'hin fin bin' से तात्पर्य है 'mangoes are sweet', 'din cin' से तात्पर्य है 'fresh fruits' और 'bin gin cin' से तात्पर्य है 'fruits are eatables' उसी कोड में 'eatables are fresh fruits' को कैसे लिखा जाएगा?\n1) gin bin din cin\n2) din cin bin cin\n3) din cin din fin\n4) din cin din cin",
     "options": [
       "1) gin bin din cin",
@@ -434,7 +302,7 @@
   {
     "id": "d43336a5cd0f",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Pointing to a girl, a man said \"She is the only daughter of my father-in-law's only daughter\". How is the man related to that girl?\nएक लड़की की ओर इशारा करते हुए, एक व्यक्ति ने कहा \"वह मेरे ससुर की एकमात्र पुत्री की एकमात्र पुत्री है\"। व्यक्ति उस लड़की से किस प्रकार से संबंधित है?\n1) Brother / भाई\n2) Father / पिता\n3) Son / पुत्र\n4) Son-in-law / दामाद",
     "options": [
       "1) Brother / भाई",
@@ -444,69 +312,9 @@
     ]
   },
   {
-    "id": "f74194ba1bc2",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Select the number that will come next in the following series\n1, 8, 9, 64, 25, 216, 49, 512, 81, ?\nनिम्नलिखित श्रृंखला में अगली आने वाली संख्या का चयन कीजिए।\n1, 8, 9, 64, 25, 216, 49, 512, 81, ?\n1) 1000\n2) 100\n3) 1331\n4) 121",
-    "options": [
-      "1) 1000",
-      "2) 100",
-      "3) 1331",
-      "4) 121"
-    ]
-  },
-  {
-    "id": "514f22c1a605",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Select the missing number from the given series?\nदी गई श्रृंखला से लुप्त संख्या का चयन करें?\n54, 61, 70, 81, 94, ?\n1) 109\n2) 112\n3) 102\n4) 95",
-    "options": [
-      "1) 109",
-      "2) 112",
-      "3) 102",
-      "4) 95"
-    ]
-  },
-  {
-    "id": "0b1d3e588daf",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Statements:\n1. All cashews are jaggery.\n2. No food is jaggery.\n3. Some walnuts are food..\nConclusion\nI. Some walnuts are cashews.\nII. Some walnuts are jaggery.\nIII. No food is cashew..\nकथन:\n1. सभी काजू गुड़ हैं।\n2. कोई भोजन गुड़ नहीं है।\n3. कुछ अखरोट भोजन हैं।\nनिष्कर्ष\nI. कुछ अखरोट काजू हैं।\nII. कुछ अखरोट गुड़ हैं।\nIII. कोई भोजन काजू नहीं है।",
-    "options": [
-      "Only conclusion III follows",
-      "All conclusions follow",
-      "Only conclusions II and III follow",
-      "Only conclusions I and II follow"
-    ]
-  },
-  {
-    "id": "e3c2e931c6c2",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "If C means cube, A means '+', B means '-', D means 'x' and E means '÷', then solve the following\n{((3A6)D(6B3)) E ((6B4)A(3B2))}C=?",
-    "options": [
-      "9",
-      "27",
-      "729",
-      "927"
-    ]
-  },
-  {
-    "id": "becaffc9c226",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Puja walked 4km towards North and took a right turn and walked 7 km. She walked 4km towards North and 2 km towards West. She then finally walked 8 km towards South. How far is she from the starting point?\nपूजा उत्तर की ओर 4 किमी चलती है और दाएं मुड़ती है और 7 किमी चलती है। वह उत्तर की ओर 4 किमी और पश्चिम की ओर 2 किमी चलती है। फिर वह अंत में दक्षिण की ओर 8 किमी चलती है। वह आरंभिक बिंदु से कितनी दूरी पर है?",
-    "options": [
-      "6 km",
-      "5 km",
-      "7 km",
-      "8 km"
-    ]
-  },
-  {
     "id": "0731c077eb1e",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "why": "ajeeb akshar",
+    "tries": 2,
     "q": "A is D's father's father. C is sister of E who is only son of A. D and B are sisters. F is B's mother. What is the relation of B to A?\nA, D के पिता के पिता हैं। C, E की बहन है, जो A का इकलौता पुत्र है। D और B बहने हैं, F, B की माता है। B का A से क्या संबंध है?",
     "options": [
       "COUSIN",
@@ -518,7 +326,7 @@
   {
     "id": "7d5f955030c3",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "In a certain code language, 'They play Football' is written as 'po la ta', 'they like playing' is written as 'la to zu', 'Football is best game' is written as 'xu po ba cu'. How will 'Football' be written in that language?",
     "options": [
       "po",
@@ -528,39 +336,51 @@
     ]
   },
   {
-    "id": "97b45cdf5557",
-    "why": "ajeeb akshar",
-    "tries": 1,
-    "q": "एक व्यक्ति ने दो योजनाओं में से ₹18,000 का निवेश किया - योजना X 15% प्रति वर्ष और योजना Y 10% प्रति वर्ष, दोनों साधारण ब्याज पर। 1 वर्ष के बाद, दोनों योजनाओं से कुल ब्याज ₹2,160 था। योजना X में कितना निवेश किया गया था?",
-    "options": [
-      "₹6,000",
-      "₹7,000",
-      "₹7,200",
-      "₹6,200"
-    ]
-  },
-  {
-    "id": "0048611ba51a",
+    "id": "5721e22ae25e",
     "why": "sawal me English shabd",
     "tries": 1,
-    "q": "₹1,00,000 का मूलधन 10% वार्षिक चक्रवृद्धि ब्याज पर निवेश किया जाता है, जो वार्षिक रूप से संयोजित होता है। कितने वर्षों के बाद यह राशि बढ़कर ₹1,33,100 हो जाएगी?",
+    "q": "'Tame' is related to 'Wild' in the same way as 'Adjacent' is related to '____'.",
     "options": [
-      "3",
-      "4",
-      "5",
-      "6"
+      "Close / बंद",
+      "Distant / दूरस्थ",
+      "Accommodating / मिलनसार",
+      "Neighbouring / पड़ोसी"
     ]
   },
   {
-    "id": "85e204527dbd",
+    "id": "d5c69dc1a065",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "'Simple' is related to 'Basic' in the same way as 'Difficult' is related to '____'.",
+    "options": [
+      "Trivial / तुच्छ",
+      "Wrong / गलत",
+      "Imaginary / काल्पनिक",
+      "Complex / जटिल"
+    ]
+  },
+  {
+    "id": "16026dcb2267",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of :: :\n# : ACG :: CEI : %\n1. # = WYC, % = GIK\n2. # = WYC, % = KIM\n3. # = XYC, % = GIM\n4. # = WYC, % = GIM",
+    "options": [
+      "# = WYC, % = GIK",
+      "# = WYC, % = KIM",
+      "# = XYC, % = GIM",
+      "# = WYC, % = GIM"
+    ]
+  },
+  {
+    "id": "03a104dca07e",
     "why": "options me English shabd",
     "tries": 1,
-    "q": "एक विक्रेता दो प्रकार की कॉफी बीन्स को मिलाता है - एक की कीमत ₹120 प्रति किग्रा और दूसरी की कीमत ₹180 प्रति किग्रा है, अनुपात 1 : 2। यदि वह मिश्रित किस्म को ₹152 प्रति किग्रा पर बेचता है, तो उसका लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+    "q": "1 x 3 x 5 x 7 x 9 x 11 x 13 x ................. x 47 शून्य की संख्या",
     "options": [
-      "5% Gain / 5% लाभ",
-      "8% Loss / 8% हानि",
-      "5% Loss / 5% हानि",
-      "8% Gain / 8% लाभ"
+      "9",
+      "10",
+      "15",
+      "Not."
     ]
   }
 ]

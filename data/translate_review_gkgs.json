@@ -205,8 +205,8 @@
   },
   {
     "id": "ace4ec90c707",
-    "why": "sawal Hindi me hai",
-    "tries": 4,
+    "why": "arth: Marathi options order does not match source options order.",
+    "tries": 5,
     "q": "गैस, धूल और अरबों का सितारों का एक विशाल संग्रह क्या कहलाता है?",
     "options": [
       "ब्रह्मांड / Universe",
@@ -217,8 +217,8 @@
   },
   {
     "id": "39fdecf352f6",
-    "why": "arth: Source specifies 60 days in options, but question text says 15.",
-    "tries": 4,
+    "why": "arth: Marathi question has wrong number 15 instead of 60.",
+    "tries": 5,
     "q": "यदि कोई संसद सदस्य संबंधित सदन को सूचित किए बिना 15 दिन की अवधि तक अनुपस्थित रहता है तो उसकी सदस्यता समाप्त की जा सकती है।",
     "options": [
       "60 दिन",
@@ -230,7 +230,7 @@
   {
     "id": "ef96e116b88c",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "निम्नलिखित में से किस वाद्ययंत्र के साथ संगीतकार सिक्किल माला चंद्रशेखर जुड़े हुए हैं?",
     "options": [
       "Swarmandal",
@@ -242,7 +242,7 @@
   {
     "id": "cc336c495a96",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "'आजाद हिंद फौज' का गठन कब हुआ था?",
     "options": [
       "1, October, 1939",
@@ -253,8 +253,8 @@
   },
   {
     "id": "2bdaf076999a",
-    "why": "options me English shabd",
-    "tries": 4,
+    "why": "th/st bacha hai",
+    "tries": 5,
     "q": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
     "options": [
       "22^nd December",

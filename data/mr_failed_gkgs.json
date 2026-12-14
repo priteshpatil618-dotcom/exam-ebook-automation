@@ -68,23 +68,23 @@
     "why": "akshar/script galat"
   },
   "ace4ec90c707": {
-    "tries": 4,
-    "why": "sawal Hindi me hai"
+    "tries": 5,
+    "why": "arth: Marathi options order does not match source options order."
   },
   "39fdecf352f6": {
-    "tries": 4,
-    "why": "arth: Source specifies 60 days in options, but question text says 15."
+    "tries": 5,
+    "why": "arth: Marathi question has wrong number 15 instead of 60."
   },
   "ef96e116b88c": {
-    "tries": 4,
+    "tries": 5,
     "why": "options me English shabd"
   },
   "cc336c495a96": {
-    "tries": 4,
+    "tries": 5,
     "why": "options me English shabd"
   },
   "2bdaf076999a": {
-    "tries": 4,
-    "why": "options me English shabd"
+    "tries": 5,
+    "why": "th/st bacha hai"
   }
 }
