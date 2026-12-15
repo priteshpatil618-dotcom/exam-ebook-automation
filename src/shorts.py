@@ -1,25 +1,44 @@
 import asyncio, base64, datetime, functools, glob, hashlib, json, math, os, re
 import shutil, subprocess, sys, time, traceback, wave
+from array import array
 from urllib.parse import urlparse
 import requests
 from PIL import Image, ImageDraw, ImageFont, features
 
 W, H = 1080, 1920
 XL, XR = 40, 900            # safe zone (daayein taraf YouTube ke buttons hote hain)
-MIN_Q, MAX_Q = 3, 3
-HARD_MAX = 170
-OUTRO_MIN = 6.0
+N_Q = 3
 TIMER = 5
+TICK_STEP = 0.6             # 5 number x 0.6 = 3 second
+TIMER_SEC = TIMER * TICK_STEP
+MAXV = 49.0                 # video isse chhota rahegi (hard limit 50)
 LETTERS = ["A", "B", "C", "D"]
 SAY = ["ए", "बी", "सी", "डी"]
-OUTRO_TEXT = ("अशाच संपूर्ण 1000 PYQ प्रश्नसंच मोफत वाचण्यासाठी चॅनेल प्रोफाईलमधील "
-              "लिंकवर क्लिक करा. लिंक डिस्क्रिप्शनमध्येही आहे.")
-HOOK_REP = ("SSC CHSL च्या मागील पेपर्समध्ये वारंवार रिपीट होणारे 3 GK प्रश्न. "
-            "तुम्हाला यापैकी किती येतात ते तपासा!")
-HOOK_NORM = ("SSC CHSL च्या मागील पेपर्समधील 3 GK प्रश्न. "
-             "तुम्हाला यापैकी किती येतात ते तपासा!")
-GSTYLE = ("Speak in clear, natural, native Marathi like a friendly teacher reading "
-          "an exam question. Crisp pronunciation, brisk and lively pace.")
+
+# ---- awaaz ki settings (aapke doosre automation jaisi) ----
+EDGE_VOICE = "mr-IN-ManoharNeural"
+EDGE_RATE = "+25%"
+EDGE_PITCH = "-3Hz"
+GEMINI_TTS_MODEL = "gemini-2.5-flash-preview-tts"
+GEMINI_VOICE = "Charon"
+GEMINI_TEMPO = 1.12
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
+RATE = 24000
+PAUSE_SEC = 0.25
+END_PAD = 0.5
+AUDIO_FX = ("volume=0.8,highpass=f=70,acompressor=threshold=0.089:ratio=3:attack=5:release=60,"
+            "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000")
+STYLE = ("You are a professional Marathi television news anchor delivering a quick bulletin. "
+         "Everything below is written in simple, everyday Marathi, so read EVERY word with Marathi "
+         "pronunciation and Marathi intonation. Never switch to Hindi and never use Hindi words or "
+         "Hindi pronunciation. Use a confident, friendly, energetic tone and a brisk, fluent pace, "
+         "like a prime-time news bulletin. Emphasise numbers, dates and key names slightly. Keep "
+         "pauses short and natural: a very brief pause at commas and a short pause at full stops. "
+         "Do not add or change anything:\n\n")
+
+HOOK_REP = "SSC CHSL चे वारंवार रिपीट होणारे 3 GK प्रश्न. किती येतात ते तपासा!"
+HOOK_NORM = "SSC CHSL चे मागील पेपरमधील 3 GK प्रश्न. किती येतात ते तपासा!"
+OUTRO_TEXT = "संपूर्ण 1000 प्रश्न मोफत वाचण्यासाठी चॅनेल प्रोफाईलमधील लिंकवर क्लिक करा."
 
 BG = (246, 247, 251)
 CARD = (255, 255, 255)
@@ -38,24 +57,27 @@ HOOKS = ["पहिला", "पहिली", "पहिले", "सर्व�
 
 FACE = {}
 WM = None
-BACKEND = "edge"
-GDEAD = set()
 
-NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
-      "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
-      "एकतीस बत्तीस तेहतीस चौतीस पस्तीस छत्तीस सदतीस अडतीस एकोणचाळीस चाळीस "
-      "एक्केचाळीस बेचाळीस त्रेचाळीस चव्वेचाळीस पंचेचाळीस सेहेचाळीस सत्तेचाळीस अठ्ठेचाळीस "
-      "एकोणपन्नास पन्नास एक्कावन्न बावन्न त्रेपन्न चौपन्न पंचावन्न छप्पन्न सत्तावन्न "
-      "अठ्ठावन्न एकोणसाठ साठ एकसष्ठ बासष्ठ त्रेसष्ठ चौसष्ठ पासष्ठ सहासष्ठ सदुसष्ठ "
-      "अडुसष्ठ एकोणसत्तर सत्तर एक्काहत्तर बाहत्तर त्र्याहत्तर चौऱ्याहत्तर पंचाहत्तर "
-      "शहात्तर सत्त्याहत्तर अठ्ठ्याहत्तर एकोणऐंशी ऐंशी एक्याऐंशी ब्याऐंशी त्र्याऐंशी "
-      "चौऱ्याऐंशी पंच्याऐंशी शहाऐंशी सत्त्याऐंशी अठ्ठ्याऐंशी एकोणनव्वद नव्वद एक्याण्णव "
-      "ब्याण्णव त्र्याण्णव चौऱ्याण्णव पंच्याण्णव शहाण्णव सत्त्याण्णव अठ्ठ्याण्णव "
-      "नव्व्याण्णव").split()
+ONES = ["शून्य", "एक", "दोन", "तीन", "चार", "पाच", "सहा", "सात", "आठ", "नऊ",
+        "दहा", "अकरा", "बारा", "तेरा", "चौदा", "पंधरा", "सोळा", "सतरा", "अठरा", "एकोणीस",
+        "वीस", "एकवीस", "बावीस", "तेवीस", "चोवीस", "पंचवीस", "सव्वीस", "सत्तावीस", "अठ्ठावीस", "एकोणतीस",
+        "तीस", "एकतीस", "बत्तीस", "तेहतीस", "चौतीस", "पस्तीस", "छत्तीस", "सदतीस", "अडतीस", "एकोणचाळीस",
+        "चाळीस", "एक्केचाळीस", "बेचाळीस", "त्रेचाळीस", "चव्वेचाळीस", "पंचेचाळीस", "सेहेचाळीस", "सत्तेचाळीस",
+        "अठ्ठेचाळीस", "एकोणपन्नास",
+        "पन्नास", "एक्कावन्न", "बावन्न", "त्रेपन्न", "चौपन्न", "पंचावन्न", "छप्पन्न", "सत्तावन्न",
+        "अठ्ठावन्न", "एकोणसाठ",
+        "साठ", "एकसष्ट", "बासष्ट", "त्रेसष्ट", "चौसष्ट", "पासष्ट", "सहासष्ट", "सदुसष्ट", "अडुसष्ट", "एकोणसत्तर",
+        "सत्तर", "एकाहत्तर", "बहात्तर", "त्र्याहत्तर", "चौऱ्याहत्तर", "पंच्याहत्तर", "शहात्तर", "सत्त्याहत्तर",
+        "अठ्ठ्याहत्तर", "एकोणऐंशी",
+        "ऐंशी", "एक्क्याऐंशी", "ब्याऐंशी", "त्र्याऐंशी", "चौऱ्याऐंशी", "पंच्याऐंशी", "शहाऐंशी", "सत्त्याऐंशी",
+        "अठ्ठ्याऐंशी", "एकोणनव्वद",
+        "नव्वद", "एक्क्याण्णव", "ब्याण्णव", "त्र्याण्णव", "चौऱ्याण्णव", "पंच्याण्णव", "शहाण्णव",
+        "सत्त्याण्णव", "अठ्ठ्याण्णव", "नव्व्याण्णव"]
 CAPS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
                 "ए बी सी डी ई एफ जी एच आय जे के एल एम एन ओ पी क्यू आर एस टी यू व्ही "
                 "डब्ल्यू एक्स वाय झेड".split()))
-ABBR = {"ISRO": "इस्रो", "NATO": "नाटो", "UNESCO": "युनेस्को", "UNICEF": "युनिसेफ",
+ABBR = {"SSC": "एसएससी", "CHSL": "सीएचएसएल", "GK": "जीके", "GS": "जीएस", "PYQ": "पीवायक्यू",
+        "ISRO": "इस्रो", "NATO": "नाटो", "UNESCO": "युनेस्को", "UNICEF": "युनिसेफ",
         "NASA": "नासा", "SAARC": "सार्क", "ASEAN": "आसियान", "OPEC": "ओपेक",
         "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स"}
 
@@ -282,7 +304,7 @@ def hook_frame(bk, cfg, host, repeated):
     line_a = "मागील पेपर्समध्ये वारंवार रिपीट होणारे" if repeated else "मागील पेपर्समधील GK प्रश्न"
     cfit(d, line_a, "b", [52, 46, 40, 36], 925, SOFT)
     cfit(d, "यापैकी किती येतात ते तपासा!", "b", [58, 52, 46, 40], 1015, WHITE)
-    ctext(d, "प्रत्येक प्रश्नाला 5 सेकंद", "r", 40, 1110, SOFT)
+    ctext(d, "प्रत्येक प्रश्नाला 3 सेकंद", "r", 40, 1110, SOFT)
     cta_bar(d, host)
     return finish(im)
 
@@ -382,39 +404,39 @@ def outro_frame(bk, cfg, host):
 
 # ---------- text saaf karna (awaaz ke liye) ----------
 def nwords(n):
-    if len(NW) != 100:
+    if len(ONES) != 100:
         return str(n)
     if n < 100:
-        return NW[n]
+        return ONES[n]
     if n < 1000:
         h, r = divmod(n, 100)
         if h == 1:
-            return "शंभर" if r == 0 else "एकशे " + NW[r]
-        return NW[h] + "शे" + (" " + NW[r] if r else "")
+            return "शंभर" if r == 0 else "एकशे " + ONES[r]
+        return ONES[h] + "शे" + (" " + ONES[r] if r else "")
     if n < 10000 and 1100 <= n <= 1999:
         h, r = divmod(n, 100)
-        return NW[h] + "शे" + (" " + NW[r] if r else "")
+        return ONES[h] + "शे" + (" " + ONES[r] if r else "")
     if n < 100000:
         t, r = divmod(n, 1000)
-        return NW[t] + " हजार" + (" " + nwords(r) if r else "")
-    return " ".join(NW[int(c)] if len(NW) == 100 else c for c in str(n))
+        return ONES[t] + " हजार" + (" " + nwords(r) if r else "")
+    return " ".join(ONES[int(c)] for c in str(n))
 
 
 def _num(m):
     s = m.group(0).replace(",", "")
     if "." in s:
         a, b = s.split(".", 1)
-        return (nwords(int(a)) + " पूर्णांक " +
-                " ".join(NW[int(c)] if len(NW) == 100 else c for c in b))
+        return nwords(int(a)) + " पूर्णांक " + " ".join(ONES[int(c)] for c in b)
     return nwords(int(s))
 
 
 def tts_prep(t):
     t = t.replace("\n", ". ")
     t = re.sub(r"[_\.…]{2,}", " रिकामी जागा ", t)
-    t = re.sub(r"\d[\d,]*(?:\.\d+)?", lambda m: " " + _num(m) + " ", t)
+    if len(ONES) == 100:
+        t = re.sub(r"\d[\d,]*(?:\.\d+)?", lambda m: " " + _num(m) + " ", t)
     t = re.sub(r"\b[A-Z]{2,}\b",
-               lambda m: ABBR.get(m.group(0)) or " ".join(CAPS[c] for c in m.group(0)), t)
+               lambda m: ABBR.get(m.group(0)) or "".join(CAPS[c] for c in m.group(0)), t)
     t = re.sub(r"\b[A-Z]\b", lambda m: CAPS[m.group(0)], t)
     t = t.replace("%", " टक्के ")
     t = re.sub(r"[()\[\]{}\"“”‘’'*]", " ", t)
@@ -423,109 +445,169 @@ def tts_prep(t):
     return t.strip()
 
 
-def sp_q(it, n):
-    return f"प्रश्न क्रमांक {nwords(n)}. " + tts_prep(it["q"])
+def end_dot(t, keep=".?!"):
+    t = t.strip()
+    return t if (t and t[-1] in keep) else t.rstrip(" ,;:") + "."
 
 
-def sp_o(it):
-    return " ".join(f"{SAY[i]}, {tts_prep(o)}." for i, o in enumerate(it["options"]))
+def spoken_parts(it):
+    q = end_dot(tts_prep(it["q"]))
+    o = " ".join(f"{SAY[i]}, {end_dot(tts_prep(x), '.')}" for i, x in enumerate(it["options"]))
+    ans = it["answer"] - 1
+    fact = end_dot(tts_prep((it.get("explanation") or "").strip()))
+    a = f"बरोबर उत्तर, {SAY[ans]}, {end_dot(tts_prep(it['options'][ans]), '.')} {fact}"
+    return q, o, a
 
 
-def sp_a(it):
-    i = it["answer"] - 1
-    return (f"बरोबर उत्तर, {SAY[i]}, {tts_prep(it['options'][i])}. "
-            f"परीक्षेसाठी महत्त्वाचे. {tts_prep(it.get('explanation') or '')}")
+# ---------- awaaz (1 Gemini call) ----------
+def silence(sec):
+    return b"\x00\x00" * int(RATE * sec)
 
 
-# ---------- voice ----------
-async def _edge(text, voice, rate, path):
-    import edge_tts
-    await edge_tts.Communicate(text, voice, rate=rate).save(path)
+def clean_pcm(pcm, tempo):
+    trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05"
+    af = f"atempo={tempo},{trim},areverse,{trim},areverse"
+    return subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(RATE), "-ac", "1",
+         "-i", "-", "-af", af, "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-"],
+        input=pcm, capture_output=True, check=True).stdout
 
 
-def write_audio(data, path):
-    if data[:4] == b"RIFF":
-        with open(path, "wb") as f:
-            f.write(data)
-        return
-    with wave.open(path, "wb") as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(24000)
-        w.writeframes(data)
+def atempo_pcm(pcm, f):
+    return subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(RATE), "-ac", "1",
+         "-i", "-", "-af", f"atempo={f:.4f}", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-"],
+        input=pcm, capture_output=True, check=True).stdout
 
 
-def gemini_tts(text, path, cfg):
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise RuntimeError("GEMINI_API_KEY workflow me nahi mila")
-    style = cfg.get("gemini_style", GSTYLE)
-    models = cfg.get("gemini_tts_models", ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"])
-    last = ""
-    for model in models:
-        if model in GDEAD:
-            continue
-        use_style = True
-        for attempt in range(3):
-            part = {"text": text}
-            if use_style:
-                part["speechMetadata"] = {"style": style}
-            body = {"contents": [{"role": "user", "parts": [part]}],
-                    "generationConfig": {
-                        "responseModalities": ["AUDIO"],
-                        "speechConfig": {"voiceConfig": {
-                            "voice": cfg.get("gemini_voice", "Kore")}}}}
-            try:
-                r = requests.post(
-                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                    headers={"x-goog-api-key": key}, json=body, timeout=180)
-            except requests.RequestException as e:
-                last = f"{model} network: {e}"
-                time.sleep(10)
-                continue
-            if r.status_code == 200:
-                try:
-                    p = r.json()["candidates"][0]["content"]["parts"][0]
-                    blob = p.get("inlineData") or p.get("inline_data")
-                    write_audio(base64.b64decode(blob["data"]), path)
-                    time.sleep(1.5)
-                    return
-                except (KeyError, IndexError, TypeError):
-                    last = f"{model} audio nahi mila: {r.text[:150]}"
-                    break
-            last = f"{model} HTTP {r.status_code}: {r.text[:200]}"
-            print("  ", last)
-            if r.status_code == 400 and use_style:
-                use_style = False
-                continue
-            if r.status_code in (403, 404):
-                GDEAD.add(model)
-                break
-            if r.status_code in (429, 500, 503):
-                time.sleep(20 * (attempt + 1))
-                continue
-            break
-    raise RuntimeError("Gemini TTS fail: " + last)
-
-
-def tts(text, path, cfg):
-    if BACKEND == "gemini":
-        return gemini_tts(text, path, cfg)
-    last = None
-    for _ in range(3):
+def gemini_pcm(text, key):
+    prompt = STYLE + text
+    for attempt in range(3):
         try:
-            asyncio.run(_edge(text, cfg["voice"], cfg.get("voice_rate", "+15%"), path))
-            if os.path.getsize(path) > 1000:
-                return
+            r = requests.post(
+                f"{GEMINI_API}/models/{GEMINI_TTS_MODEL}:generateContent",
+                headers={"x-goog-api-key": key},
+                json={"contents": [{"parts": [{"text": prompt}]}],
+                      "generationConfig": {
+                          "responseModalities": ["AUDIO"],
+                          "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {
+                              "voiceName": GEMINI_VOICE}}}}},
+                timeout=180)
+            data = r.json()
+            if "candidates" in data:
+                p = data["candidates"][0]["content"]["parts"][0]
+                blob = p.get("inlineData") or p.get("inline_data")
+                raw = base64.b64decode(blob["data"])
+                if raw[:4] == b"RIFF":
+                    i = raw.find(b"data")
+                    raw = raw[i + 8:] if i > 0 else raw[44:]
+                return raw
+            print("GEMINI TTS ERROR:", r.status_code, str(r.text)[:160])
+            if r.status_code == 429:
+                return None
         except Exception as e:
-            last = e
-            time.sleep(3)
+            print("GEMINI TTS RETRY", attempt + 1, type(e).__name__)
+        time.sleep(5 * (attempt + 1))
+    return None
+
+
+def find_silences(pcm):
+    r = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-nostats", "-f", "s16le", "-ar", str(RATE), "-ac", "1",
+         "-i", "-", "-af", "silencedetect=noise=-35dB:d=0.15", "-f", "null", "-"],
+        input=pcm, capture_output=True)
+    txt = r.stderr.decode("utf-8", "ignore")
+    st = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", txt)]
+    en = [float(x) for x in re.findall(r"silence_end: (-?[\d.]+)", txt)]
+    return list(zip(st, en))
+
+
+def seg_weight(text):
+    return len(text) + 6 * len(re.findall(r"[.?!]", text))
+
+
+def cut_slices(pcm, segs):
+    dur = len(pcm) / (2 * RATE)
+    sil = find_silences(pcm)
+    w = [seg_weight(s["text"]) for s in segs]
+    cuts, snapped = [0.0], 0
+    for k in range(len(segs) - 1):
+        est = cuts[-1] + (dur - cuts[-1]) * w[k] / sum(w[k:])
+        best, bs = None, 9e9
+        for a, b in sil:
+            mid = (a + b) / 2
+            if abs(mid - est) > 1.5 or mid < cuts[-1] + 0.5 or mid > dur - 0.4:
+                continue
+            sc = abs(mid - est) - 1.2 * min(b - a, 0.7)
+            if sc < bs:
+                best, bs = mid, sc
+        if best is not None:
+            snapped += 1
+            cuts.append(best)
+        else:
+            cuts.append(min(max(est, cuts[-1] + 0.5), dur - 0.4))
+    cuts.append(dur)
+    out = []
+    for c0, c1 in zip(cuts, cuts[1:]):
+        out.append(pcm[int(c0 * RATE) * 2:int(c1 * RATE) * 2])
+    return out, snapped, dur
+
+
+async def edge_save(text, path):
+    import edge_tts
+    await edge_tts.Communicate(text, EDGE_VOICE, rate=EDGE_RATE, pitch=EDGE_PITCH).save(path)
+
+
+def mp3_to_pcm(path):
+    return subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-y", "-i", path,
+         "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-"],
+        capture_output=True, check=True).stdout
+
+
+def edge_slices(texts, tmp):
+    out = []
+    for t in texts:
+        p = f"{tmp}/e.mp3"
+        asyncio.run(edge_save(t, p))
+        out.append(clean_pcm(mp3_to_pcm(p), 1.0) + silence(PAUSE_SEC))
+    return out
+
+
+def gtts_slices(texts, tmp):
+    from gtts import gTTS
+    out = []
+    for t in texts:
+        p = f"{tmp}/g.mp3"
+        gTTS(text=t, lang="mr").save(p)
+        out.append(clean_pcm(mp3_to_pcm(p), 1.12) + silence(PAUSE_SEC))
+    return out
+
+
+def make_voice(segs, cfg, tmp):
+    texts = [s["text"] for s in segs]
+    key = os.environ.get("GEMINI_API_KEY")
+    if key:
+        raw = gemini_pcm(" ".join(texts), key)
+        if raw:
+            pcm = clean_pcm(raw, GEMINI_TEMPO)
+            sl, snapped, dur = cut_slices(pcm, segs)
+            chars = sum(len(t) for t in texts)
+            print(f"  Voice: Gemini | audio {dur:.1f}s | {chars/dur:.1f} akshar/sec | "
+                  f"pause par kate: {snapped}/{len(segs) - 1}")
+            return sl, "gemini"
+    print("  Gemini nahi chala, edge-tts try ho raha hai")
     try:
-        from gtts import gTTS
-        print("  (edge-tts fail, gTTS use hua, awaaz kam natural hogi)")
-        gTTS(text=text, lang="mr").save(path)
+        sl = edge_slices(texts, tmp)
+        print("  Voice: edge-tts")
+        return sl, "edge"
     except Exception as e:
-        raise RuntimeError(f"TTS fail: {last} / {e}")
+        print("  edge-tts fail:", type(e).__name__, str(e)[:200])
+    if cfg.get("allow_gtts"):
+        print("  Voice: gTTS (kharab awaaz)")
+        return gtts_slices(texts, tmp), "gtts"
+    raise RuntimeError("Gemini aur edge-tts dono fail. Kharab awaaz wali video nahi banayi. "
+                       "Quota reset hone par dobara chalegi.")
 
 
 # ---------- sawal chunna ----------
@@ -543,141 +625,130 @@ def repeat_ids():
 def rapid_ok(it):
     q = it["q"]
     e = (it.get("explanation") or "").strip()
-    return ("\n" not in q and len(q) <= 90
-            and all(len(o) <= 40 for o in it["options"])
-            and 20 <= len(e) <= 200)
+    return ("\n" not in q and len(q) <= 70
+            and all(len(o) <= 28 for o in it["options"])
+            and 20 <= len(e) <= 110)
 
 
 def score(it, date):
     s = sum(2 for w in HOOKS if w in it["q"])
-    n = len(it["q"])
-    if 20 <= n <= 90:
+    if 15 <= len(it["q"]) <= 70:
         s += 2
     s += int(hashlib.md5((it["id"] + date).encode()).hexdigest()[:4], 16) / 65535 * 3
     return s
 
 
-def prep(it, lay, tmp, cfg, n):
-    base = f"{tmp}/{it['id']}"
-    tts(sp_q(it, n), base + "_q.mp3", cfg)
-    tts(sp_o(it), base + "_o.mp3", cfg)
-    tts(sp_a(it), base + "_a.mp3", cfg)
-    dq, do, da = (duration(base + k) for k in ("_q.mp3", "_o.mp3", "_a.mp3"))
-    dur_a = round(dq + 0.7, 2)
-    dur_b = round(do + 0.6, 2)
-    dur_c = round(max(3.0, da + 1.0), 2)
-    return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durB": dur_b,
-            "durC": dur_c, "total": dur_a + dur_b + TIMER + dur_c}
-
-
-def choose(items, used, cfg, tmp, date):
-    os.makedirs(tmp, exist_ok=True)
-    maxsec = cfg.get("max_seconds", 120)
+def choose(items, used, cfg, date):
     rep = repeat_ids()
     cands = []
     for it in items:
         if it["id"] in used or not rapid_ok(it):
             continue
         lay = layout(it)
-        if lay:
-            cands.append((score(it, date), it, lay))
+        if not lay:
+            continue
+        parts = spoken_parts(it)
+        n = sum(len(p) for p in parts)
+        if n <= 210:
+            cands.append((score(it, date), it, lay, parts, n))
     cands.sort(key=lambda x: (-(x[1]["id"] in rep), -x[0]))
     n_rep = sum(1 for c in cands if c[1]["id"] in rep)
     print(f"  rapid-fire layak sawal: {len(cands)} | un me repeat wale: {n_rep}")
-    chosen, subjects, total, tries = [], set(), OUTRO_MIN + 7, 0
-    for diverse in (True, False):
-        for sc, it, lay in cands:
-            if len(chosen) >= MAX_Q or tries >= 14:
-                break
-            if any(c["it"]["id"] == it["id"] for c in chosen):
-                continue
-            if diverse and it.get("subject") in subjects:
-                continue
-            tries += 1
-            try:
-                info = prep(it, lay, tmp, cfg, len(chosen) + 1)
-            except Exception as e:
-                if BACKEND == "gemini":
-                    raise
-                print("  tts fail:", str(e)[:120])
-                continue
-            limit = HARD_MAX if len(chosen) < MIN_Q else maxsec
-            if total + info["total"] > limit:
-                continue
-            chosen.append(info)
-            subjects.add(it.get("subject"))
-            total += info["total"]
-    all_rep = bool(chosen) and all(c["it"]["id"] in rep for c in chosen)
-    print(f"  {len(chosen)} sawal chune | repeat-hook: {all_rep} | andaaza {total:.0f} sec")
-    return chosen, all_rep
+    b0 = cfg.get("q_char_budget", 460)
+    for budget in (b0, b0 + 70, b0 + 140):
+        for mode in ("rep", "div", "any"):
+            chosen, total = [], 0
+            for sc, it, lay, parts, n in cands[:200]:
+                if len(chosen) >= N_Q:
+                    break
+                if mode == "rep" and it["id"] not in rep:
+                    continue
+                if mode == "div" and any(c["it"].get("subject") == it.get("subject")
+                                         for c in chosen):
+                    continue
+                left = N_Q - len(chosen) - 1
+                if total + n + left * 90 > budget:
+                    continue
+                chosen.append({"it": it, "lay": lay, "parts": parts})
+                total += n
+            if len(chosen) == N_Q:
+                all_rep = all(c["it"]["id"] in rep for c in chosen)
+                print(f"  {N_Q} sawal chune | repeat-hook: {all_rep} | bole jane wale akshar: {total}")
+                return chosen, all_rep
+    raise RuntimeError("chhote budget me 3 sawal nahi mile")
+
+
+def build_segments(chosen, repeated):
+    segs = [{"kind": "hook", "text": end_dot(tts_prep(HOOK_REP if repeated else HOOK_NORM))}]
+    for c in chosen:
+        q, o, a = c["parts"]
+        segs += [{"kind": "q", "text": q}, {"kind": "o", "text": o}, {"kind": "a", "text": a}]
+    segs.append({"kind": "outro", "text": end_dot(tts_prep(OUTRO_TEXT))})
+    return segs
 
 
 # ---------- video ----------
-def seg_audio(src, delay, dur, out, sp=1.0):
-    ms = int(delay * 1000)
-    f = (f"atempo={sp:.3f}," if abs(sp - 1) > 0.01 else "") + f"adelay={ms}|{ms},apad"
-    sh(["ffmpeg", "-y", "-i", src, "-af", f, "-t", str(dur),
-        "-ar", "44100", "-ac", "2", out])
+def tick_chunk():
+    n = int(RATE * TICK_STEP)
+    buf = array("h", [0]) * n
+    L = int(RATE * 0.07)
+    for j in range(min(L, n)):
+        env = 1 - j / L
+        buf[j] = int(9000 * env * math.sin(2 * math.pi * 1300 * j / RATE))
+    return buf.tobytes()
 
 
-def build(chosen, repeated, bk, cfg, host, tmp, out_path):
-    sp = max(1.0, float(cfg.get("atempo", 1.0)))
-    seq, aud, total = [], [], len(chosen)
-    sh(["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=frequency=1200:duration=0.07",
-        "-af", "volume=0.35,apad", "-t", "1", "-ar", "44100", "-ac", "2", f"{tmp}/tick.wav"])
+def build(chosen, repeated, slices, bk, cfg, host, tmp, out_path):
+    nq = len(chosen)
+    vtot = sum(len(s) for s in slices) / (2 * RATE)
+    fixed = TIMER_SEC * nq + 0.15 + 0.25 * nq + END_PAD
+    print(f"  awaaz {vtot:.1f}s + timer/pad {fixed:.1f}s = {vtot + fixed:.1f}s")
+    if vtot + fixed > MAXV:
+        f = vtot / (MAXV - fixed)
+        if f > 1.15:
+            raise RuntimeError(f"awaaz bahut lambi hai ({vtot:.1f}s), {f:.2f}x tez karni padegi")
+        print(f"  video lambi thi, awaaz {f:.2f}x tez ki gayi")
+        slices = [atempo_pcm(s, f) for s in slices]
 
-    mph = f"{tmp}/hook.mp3"
-    tts(tts_prep(HOOK_REP if repeated else HOOK_NORM), mph, cfg)
-    dh = round(duration(mph) + 0.8, 2)
-    seg_audio(mph, 0.2, dh, f"{tmp}/a_hook.wav", sp)
-    hook_frame(bk, cfg, host, repeated).save(f"{tmp}/hook.png")
-    seq.append(("hook.png", dh))
-    aud.append("a_hook.wav")
-
-    for n, c in enumerate(chosen, 1):
-        it, lay, base = c["it"], c["lay"], c["base"]
-        seg_audio(base + "_q.mp3", 0.15, c["durA"], f"{tmp}/a{n}A.wav", sp)
-        seg_audio(base + "_o.mp3", 0.2, c["durB"], f"{tmp}/a{n}B.wav", sp)
-        seg_audio(base + "_a.mp3", 0.2, c["durC"], f"{tmp}/a{n}C.wav", sp)
-        aud += [f"a{n}A.wav", f"a{n}B.wav"] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
-        q_frame(it, lay, n, total, "A", None, host, bk, cfg).save(f"{tmp}/q{n}A.png")
-        seq.append((f"q{n}A.png", c["durA"]))
-        q_frame(it, lay, n, total, "B", None, host, bk, cfg).save(f"{tmp}/q{n}B.png")
-        seq.append((f"q{n}B.png", c["durB"]))
+    tick = tick_chunk()
+    plan = [("hook", slices[0] + silence(0.15))]
+    for n in range(1, nq + 1):
+        q, o, a = slices[1 + 3 * (n - 1): 4 + 3 * (n - 1)]
+        plan += [(f"q{n}A", q), (f"q{n}B", o)]
         for s in range(TIMER, 0, -1):
-            name = f"q{n}T{s}.png"
-            q_frame(it, lay, n, total, "T", s, host, bk, cfg).save(f"{tmp}/{name}")
-            seq.append((name, 1.0))
-        q_frame(it, lay, n, total, "C", None, host, bk, cfg).save(f"{tmp}/q{n}C.png")
-        seq.append((f"q{n}C.png", c["durC"]))
+            plan.append((f"q{n}T{s}", tick))
+        plan.append((f"q{n}C", a + silence(0.25)))
+    plan.append(("outro", slices[-1] + silence(END_PAD)))
 
-    mp3 = f"{tmp}/outro.mp3"
-    tts(tts_prep(OUTRO_TEXT), mp3, cfg)
-    od = round(max(OUTRO_MIN, duration(mp3) + 1.0), 2)
-    seg_audio(mp3, 0.2, od, f"{tmp}/a_out.wav", sp)
-    aud.append("a_out.wav")
+    os.makedirs(tmp, exist_ok=True)
+    hook_frame(bk, cfg, host, repeated).save(f"{tmp}/hook.png")
+    for n, c in enumerate(chosen, 1):
+        it, lay = c["it"], c["lay"]
+        for ph in ("A", "B", "C"):
+            q_frame(it, lay, n, nq, ph, None, host, bk, cfg).save(f"{tmp}/q{n}{ph}.png")
+        for s in range(TIMER, 0, -1):
+            q_frame(it, lay, n, nq, "T", s, host, bk, cfg).save(f"{tmp}/q{n}T{s}.png")
     outro_frame(bk, cfg, host).save(f"{tmp}/outro.png")
-    seq.append(("outro.png", od))
 
     with open(f"{tmp}/list.txt", "w") as f:
-        for name, sec in seq:
-            f.write(f"file '{name}'\nduration {sec}\n")
-        f.write(f"file '{seq[-1][0]}'\n")
-    with open(f"{tmp}/alist.txt", "w") as f:
-        for name in aud:
-            f.write(f"file '{name}'\n")
-    sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/alist.txt",
-        "-c", "copy", f"{tmp}/all.wav"])
+        for key, pcm in plan:
+            f.write(f"file '{key}.png'\nduration {len(pcm) / (2 * RATE):.3f}\n")
+        f.write(f"file '{plan[-1][0]}.png'\n")
+    with wave.open(f"{tmp}/voice.wav", "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(RATE)
+        w.writeframes(b"".join(p for _, p in plan))
+
     os.makedirs("out", exist_ok=True)
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
-        "-i", f"{tmp}/all.wav", "-vf", "fps=30,format=yuv420p",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "23",
-        "-c:a", "aac", "-b:a", "128k", "-shortest",
-        "-movflags", "+faststart", out_path])
+        "-i", f"{tmp}/voice.wav", "-vf", "fps=30,format=yuv420p", "-af", AUDIO_FX,
+        "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
+        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out_path])
     dur = duration(out_path)
     print(f"  video taiyaar: {out_path} ({dur:.1f} sec)")
-    if dur >= 178:
-        raise RuntimeError(f"video {dur:.1f} sec ka hai, Shorts 3 minute se kam chahiye")
+    if dur > 50.0:
+        raise RuntimeError(f"video {dur:.1f} sec ki hai, 50 se kam chahiye")
 
 
 # ---------- YouTube ----------
@@ -763,7 +834,6 @@ def book_items(path):
 
 
 def main():
-    global BACKEND
     if not features.check("raqm"):
         raise SystemExit("Pillow me raqm nahi hai, Marathi akshar bigdenge")
     load_faces()
@@ -794,27 +864,14 @@ def main():
         print(f"[{sid}] book={key}")
         tmp = f"tmp/{slot['name']}"
         try:
-            backends = [cfg.get("tts", "edge")]
-            if backends[0] != "edge":
-                backends.append("edge")
+            shutil.rmtree(tmp, ignore_errors=True)
+            os.makedirs(tmp, exist_ok=True)
+            chosen, repeated = choose(book_items(bk["data"]), set(used.get(key, [])), cfg, date)
+            segs = build_segments(chosen, repeated)
+            slices, how = make_voice(segs, cfg, tmp)
             out = f"out/{sid}.mp4"
-            chosen, repeated, last_err = None, False, None
-            for be in backends:
-                BACKEND = be
-                try:
-                    shutil.rmtree(tmp, ignore_errors=True)
-                    chosen, repeated = choose(book_items(bk["data"]),
-                                              set(used.get(key, [])), cfg, tmp, date)
-                    if len(chosen) < MIN_Q:
-                        raise RuntimeError("3 sawal nahi mile (explanation wale chhote sawal kam hain)")
-                    build(chosen, repeated, bk, cfg, host, tmp, out)
-                    print(f"  awaaz: {be}")
-                    break
-                except Exception as e:
-                    last_err, chosen = e, None
-                    print(f"  [{be}] fail: {str(e)[:300]}")
-            if not chosen:
-                raise last_err or RuntimeError("video nahi bani")
+            build(chosen, repeated, slices, bk, cfg, host, tmp, out)
+            print(f"  awaaz: {how}")
             tok = tok or access_token()
             if repeated:
                 title = f"{bk['title']} GK – वारंवार रिपीट होणारे 3 प्रश्न, किती येतात? #Shorts"
