@@ -206,7 +206,7 @@
   {
     "id": "d832ff46492d",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "In a certain code language, 'finish the water' is coded as 'mb tk zb' and 'water or juice' is coded as 'kj zb mb'. How is 'water' coded in the given language?\nएक निश्चित कोड भाषा में, 'finish the water' को 'mb tk zb' के रूप में कोडित किया जाता है और 'water or juice' को 'kj zb mb' के रूप में कोडित किया जाता है। दी गई कोड भाषा में 'water' को कैसे कोडित किया जाएगा ?",
     "options": [
       "zb",
@@ -218,7 +218,7 @@
   {
     "id": "a06799ffd9a5",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Statements / कथन:\nSome peanuts are engines. / कुछ मूंगफली इंजन हैं।\nAll coats are shoes. / सभी कोट जूते हैं।\nAll shoes are engines. / सभी जूते इंजन हैं।\nConclusions / निष्कर्ष:\n(I) All coats are engines. / सभी कोट इंजन हैं।\n(II) Some peanuts are coats. / कुछ मूंगफली कोट हैं।",
     "options": [
       "Both conclusions (I) and (II) follow. / दोनों निष्कर्ष (I) और (II) अनुसरण करते हैं।",
@@ -230,7 +230,7 @@
   {
     "id": "f98a15ee8d18",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Read the given question and decide which of the following statements is/are sufficient to answer the question.\nQuestion: Which word represents 'Give' in the code language?\nStatements:\n1. Give me some tea is written as 'De min to te'\n2. 'Please Give' is written as 'plea De'\n1) Statement 1 alone is sufficient. / केवल कथन 1 पर्याप्त है।\n2) Statement 2 alone is sufficient. / केवल कथन 2 पर्याप्त है।\n3) Statement 1 and 2 together are sufficient. / कथन 1 और 2 दोनों एक साथ पर्याप्त हैं।\n4) Statements 1 and 2 together are insufficient. / कथन 1 और 2 एक साथ अपर्याप्त हैं।",
     "options": [
       "1) Statement 1 alone is sufficient. / केवल कथन 1 पर्याप्त है।",
@@ -242,7 +242,7 @@
   {
     "id": "eae1139d3808",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "If in a particular code, 'hin fin bin' means 'mangoes are sweet', 'din cin' means 'fresh fruits' and 'bin gin cin' means 'fruits are eatables' in the same code. How will 'eatables are fresh fruits' be written?\nयदि किसी विशेष कोड में, 'hin fin bin' से तात्पर्य है 'mangoes are sweet', 'din cin' से तात्पर्य है 'fresh fruits' और 'bin gin cin' से तात्पर्य है 'fruits are eatables' उसी कोड में 'eatables are fresh fruits' को कैसे लिखा जाएगा?\n1) gin bin din cin\n2) din cin bin cin\n3) din cin din fin\n4) din cin din cin",
     "options": [
       "1) gin bin din cin",
@@ -253,8 +253,8 @@
   },
   {
     "id": "d43336a5cd0f",
-    "why": "numbers badle",
-    "tries": 4,
+    "why": "sawal me English shabd",
+    "tries": 5,
     "q": "Pointing to a girl, a man said \"She is the only daughter of my father-in-law's only daughter\". How is the man related to that girl?\nएक लड़की की ओर इशारा करते हुए, एक व्यक्ति ने कहा \"वह मेरे ससुर की एकमात्र पुत्री की एकमात्र पुत्री है\"। व्यक्ति उस लड़की से किस प्रकार से संबंधित है?\n1) Brother / भाई\n2) Father / पिता\n3) Son / पुत्र\n4) Son-in-law / दामाद",
     "options": [
       "1) Brother / भाई",
@@ -266,7 +266,7 @@
   {
     "id": "7d5f955030c3",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "In a certain code language, 'They play Football' is written as 'po la ta', 'they like playing' is written as 'la to zu', 'Football is best game' is written as 'xu po ba cu'. How will 'Football' be written in that language?",
     "options": [
       "po",
@@ -278,7 +278,7 @@
   {
     "id": "d5c69dc1a065",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "'Simple' is related to 'Basic' in the same way as 'Difficult' is related to '____'.",
     "options": [
       "Trivial / तुच्छ",
@@ -289,8 +289,8 @@
   },
   {
     "id": "3a3ad48f5456",
-    "why": "arth: Marathi options use Hindi word दिन instead of दिवस.",
-    "tries": 2,
+    "why": "ajeeb akshar",
+    "tries": 3,
     "q": "A और B मिलकर एक कार्य को 30 दिनों में पूरा कर सकते हैं। C के साथ मिलकर वे उसी कार्य को 24 दिनों में पूरा कर सकते हैं। C अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
     "options": [
       "150 दिन",
@@ -301,8 +301,8 @@
   },
   {
     "id": "355dd3d9ad55",
-    "why": "arth: Source asks when A left, Marathi asks when A left but source says B left.",
-    "tries": 2,
+    "why": "akshar/script galat",
+    "tries": 3,
     "q": "A तथा B किसी काम को क्रमशः 10 तथा 15 दिन में पूरा करते हैं। A तथा B काम को एक साथ शुरू करते हैं किन्तु कुछ समय बाद B काम छोड़ देता है और पूरा काम 9 दिनों में समाप्त हो जाता है। ज्ञात करें A ने काम को कितने दिन बाद छोड़ा?",
     "options": [
       "12 दिन",
@@ -314,7 +314,7 @@
   {
     "id": "df9a1525d96e",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "A व B किसी काम को 10 दिन और 15 दिन में कर सकते हैं दोनों बारी - 2 से कार्य करते हैं यदि कार्य की शुरुआत B करता है तो ज्ञात करें कार्य समाप्त होने में कितना समय लगेगा?",
     "options": [
       "12",
@@ -326,7 +326,7 @@
   {
     "id": "015d140e9651",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "Statements: Some kites are rocks. All rocks are stones. Conclusion: Itleast some kites are stones. All stones are rocks.",
     "options": [
       "Both conclusions (I) and (II) follow.",
@@ -336,21 +336,9 @@
     ]
   },
   {
-    "id": "5adb1ac8872c",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "In this question which one set of letters when sequentially placed at the gaps in the given letter series shall complete it? _ _ AZ _ N _ MA _ O _ AM _ _ O _ _ A _ O",
-    "options": [
-      "OANMNMAZAZO",
-      "MOAZNAZNMZN",
-      "OANZAMANNZM",
-      "MOAANZMANNZ"
-    ]
-  },
-  {
     "id": "54176cca5ecd",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "Complete the analogy. Canberra : Australia :: Nairobi : ?",
     "options": [
       "Lagos",
@@ -361,8 +349,8 @@
   },
   {
     "id": "dc8b2c636979",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "sawal me English shabd",
+    "tries": 3,
     "q": "Select the option that is related to the third term in the same way as the second term is related to the first term.\nTouch : Push :: Speak : ?",
     "options": [
       "Shout",
@@ -374,7 +362,7 @@
   {
     "id": "2eeac36581be",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "FLUIDITY : YUTLIIFD :: IMPROVISE : ?",
     "options": [
       "ORPMIESIV",
@@ -385,8 +373,8 @@
   },
   {
     "id": "719c3c537c97",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "sawal me English shabd",
+    "tries": 3,
     "q": "In the following question, select the odd word from the given alternatives.\n1) Volume / आयतन : लीटर\n2) Time / समय : सेकण्ड\n3) Resistance / प्रतिरोध : ओम\n4) Pressure / दाब : बैरोमीटर",
     "options": [
       "1",
@@ -397,8 +385,8 @@
   },
   {
     "id": "ca1260634c7d",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "sawal Hindi me hai",
+    "tries": 3,
     "q": "Find the next element that replace the ? Logically\n9, 28, 66, 142, ?\nउस अगले तत्व को ज्ञात करें जो तार्किक रूप से ? को प्रतिस्थापित करता है।\n9, 28, 66, 142, ?",
     "options": [
       "309",
@@ -409,8 +397,8 @@
   },
   {
     "id": "cd412995b380",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "sawal Hindi me hai",
+    "tries": 3,
     "q": "In three of the following pairs are same by same pattern except one pair. Which pair does not follow this pattern?\nनिम्नलिखित तीन युग्मों में से एक युग्म को छोड़कर शेष सभी युग्म समान पैटर्न का अनुसरण करते हैं। कौन-सा युग्म इस पैटर्न का अनुसरण नहीं करता है?\n18 : 13",
     "options": [
       "18 : 13",
@@ -420,57 +408,9 @@
     ]
   },
   {
-    "id": "56c53d9bf5a6",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "You notice your co-worker is unusually quiet and withdrawn during meetings, after being very active previously. What is the most socially intelligent approach?\nआप देखते हैं कि आपका सहकर्मी, जो पहले बहुत सक्रिय था, अब मीटिंग्स में असामान्य रूप से चुप और अलग-थलग रहता है। सबसे सामाजिक रूप से समझदारी भरा तरीका क्या होगा?",
-    "options": [
-      "Privately check in with them asking if they're okay and offering support",
-      "Publicly ask why they are not contributing like before",
-      "Ignore it; they will open up if ready",
-      "Tell the manager they are underperforming"
-    ]
-  },
-  {
-    "id": "0efae9cd2637",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
-    "q": "यदि x + 1 / x = 3√2 है, तो x / (x^2 - 1) का मान ज्ञात कीजिए",
-    "options": [
-      "1 / √14",
-      "1 / 14",
-      "√14",
-      "14"
-    ]
-  },
-  {
-    "id": "efc6dbd23c06",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
-    "q": "यदि 2x = 0.5y है, तो (y^2 - x^2) / (y^2 + 2xy + x^2) का मान ज्ञात कीजिए",
-    "options": [
-      "(2/5)^2",
-      "4/5",
-      "3/5",
-      "7/5"
-    ]
-  },
-  {
-    "id": "7dad406ac150",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
-    "q": "एक कॉर्पोरेट शेयरधारक चुनाव में, 60% मतदाता पुरुष थे और शेष महिलाएं थीं। यदि 40% पुरुष मतदाताओं और 70% महिला मतदाताओं ने प्रस्ताव A के पक्ष में मतदान किया यदि प्रस्ताव A के पक्ष में मतदान न करने वाले मतदाताओं की कुल संख्या 1,200 है, तो मतदान करने वाले शेयरधारकों की कुल संख्या ज्ञात कीजिए।",
-    "options": [
-      "2,400",
-      "2,500",
-      "2,600",
-      "2,800"
-    ]
-  },
-  {
     "id": "0010246d9075",
     "why": "ajeeb akshar",
-    "tries": 1,
+    "tries": 2,
     "q": "7 के पहले 20 धनात्मक गुणजों का औसत क्या है?",
     "options": [
       "70.5",
@@ -482,7 +422,7 @@
   {
     "id": "13d819b2b9b4",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "एक वाहन की चलने की गति 88 km/h है, लेकिन बार-बार रुकने के कारण उसकी औसत गति घटकर 66 km/h हो जाती है। ज्ञात कीजिए कि वह एक घंटे में कितनी देर रुकता है।",
     "options": [
       "8 minutes",
@@ -492,81 +432,9 @@
     ]
   },
   {
-    "id": "6703588020c3",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "Penguin : Chick :: Duck : ?",
-    "options": [
-      "Duckling",
-      "Joey",
-      "Cub",
-      "Kitten"
-    ]
-  },
-  {
-    "id": "a3169132cca3",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "Geology is related to Rocks in the same way Cytology is related to...",
-    "options": [
-      "Organism",
-      "Cells",
-      "Plants",
-      "Life"
-    ]
-  },
-  {
-    "id": "56a3b2b45435",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Anemia : Blood :: Anarchy : ?",
-    "options": [
-      "Disturbance",
-      "Monarchy",
-      "Government",
-      "Chaos"
-    ]
-  },
-  {
-    "id": "149a0a684791",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Which of the following numbers will replace the question mark (?) in the given series? 49,?,82,101,115,134",
-    "options": [
-      "68",
-      "71",
-      "69",
-      "62"
-    ]
-  },
-  {
-    "id": "fe7bdd227aa5",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Find the odd one out.",
-    "options": [
-      "Sandalwood",
-      "Olive",
-      "Pine",
-      "Wood"
-    ]
-  },
-  {
-    "id": "5f1466a54781",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "The position of how many letters will remain unchanged if each of the letter in the word 'BITUMEN' is arranged in alphabetical order?",
-    "options": [
-      "One",
-      "Two",
-      "Four",
-      "Three"
-    ]
-  },
-  {
     "id": "9126f3222619",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "why": "akshar/script galat",
+    "tries": 2,
     "q": "Ganesh was walking with the granddaughter of his mother's brother's father. Who was he walking with?",
     "options": [
       "Mother",
@@ -576,21 +444,9 @@
     ]
   },
   {
-    "id": "8798b72797ff",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Statements: All triangles are squares. Some squares are circles. Some triangles are pyramids. Conclusions: (i) Some circles are pyramids. (ii) All pyramids are triangles.",
-    "options": [
-      "Only conclusion (I) is true.",
-      "Both conclusions (I) and (II) are true.",
-      "Neither conclusion (I) nor (II) is true.",
-      "Only conclusion (II) is true."
-    ]
-  },
-  {
     "id": "a7121c69faad",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Select the related word/letters/number/figure from the given alternatives. Absence : Existence",
     "options": [
       "Blunt : Sharp",
@@ -600,129 +456,9 @@
     ]
   },
   {
-    "id": "63a5c1cdc011",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "If 14 March 2007 is Wednesday, then what will be the day of the week on 12 April 2013?",
-    "options": [
-      "Tuesday",
-      "Friday",
-      "Monday",
-      "Sunday"
-    ]
-  },
-  {
-    "id": "758e483f6494",
-    "why": "arth: Broken Marathi grammar in option 3 translation.",
-    "tries": 1,
-    "q": "Statements: All bottles are medicines. Some doctors are bottles. Some medicines are capsules. Assumptions: (I) Some doctors are medicines. (II) Some bottles are capsules.",
-    "options": [
-      "Only conclusion (I) is true.",
-      "Both conclusions (I) and (II) are true.",
-      "Neither conclusion (I) nor (II) is true.",
-      "Only conclusion (II) is true."
-    ]
-  },
-  {
-    "id": "30ee732f5619",
-    "why": "arth: Broken Marathi grammar in option 4 translation.",
-    "tries": 1,
-    "q": "All fields are gardens. All gardens are parks. Some gardens are apartments. Conclusions: (I) Some apartments are parks. (II) All fields are parks.",
-    "options": [
-      "Only conclusion II follows.",
-      "Both conclusions I and II true.",
-      "Only conclusion I follows.",
-      "Neither conclusion I nor II follows."
-    ]
-  },
-  {
-    "id": "31b40ff6f5a5",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Find the missing term in the following series? QCT, NHP, KML, HRH, ?",
-    "options": [
-      "EWD",
-      "IVD",
-      "FVF",
-      "JWE"
-    ]
-  },
-  {
-    "id": "2fdf5504574e",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Find the odd one out from the given alternatives.दिए गए विकल्पों में से विषम का पता लगाएं।\n1. (4:16:12)\n2. (15:225:210)\n3. (11:121:110)\n4. (7:49:40)",
-    "options": [
-      "(4:16:12)",
-      "(15:225:210)",
-      "(11:121:110)",
-      "(7:49:40)"
-    ]
-  },
-  {
-    "id": "443419416179",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप्त पद क्या है?\n18, 72, ?, 1152, 4608",
-    "options": [
-      "274",
-      "218",
-      "304",
-      "288"
-    ]
-  },
-  {
-    "id": "54c98a24fcc1",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Select the number that will come next in the following series.वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी।\nA 26 Z, B 50 Y, C 72 X, D 92 W, ?.",
-    "options": [
-      "V 102 E",
-      "E 110 U",
-      "U 110 E",
-      "E 110 V"
-    ]
-  },
-  {
-    "id": "2a87eb3c6f03",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Find the missing number from the given responses.\nदिए गए उत्तरों में से लुप्त संख्या ज्ञात कीजिए।\n7  21  6\n9  18  4\n12  ?  5",
-    "options": [
-      "24",
-      "32",
-      "30",
-      "36"
-    ]
-  },
-  {
-    "id": "c4d3ccd1bfbc",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Select the number that will come next in the following series.वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी।\nPQR : UTS :: LMN : ?",
-    "options": [
-      "OPQ",
-      "QPO",
-      "NML",
-      "PQO"
-    ]
-  },
-  {
-    "id": "9d556bfe995a",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Find the missing number from the given responses.\nदिए गए उत्तरों में से लुप्त संख्या ज्ञात कीजिए।\n14  79  18\n20  56  24\n36  ?  48",
-    "options": [
-      "62",
-      "58",
-      "68",
-      "66"
-    ]
-  },
-  {
     "id": "76a2f79e2554",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Statements:\nM < K ≤ N = P = J > O ≥ L\nConclusion:\nI: N > L\nII: O = M",
     "options": [
       "Only Conclusion II is true",
@@ -733,14 +469,86 @@
   },
   {
     "id": "25b45d472ce8",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "why": "ajeeb akshar",
+    "tries": 2,
     "q": "Select the number that will come next in the following series.वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी।\n337, 354, 373, 394, 417, ?",
     "options": [
       "446",
       "444",
       "440",
       "442"
+    ]
+  },
+  {
+    "id": "81f0de202237",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "एक टैंक को भरने के लिए दो नल लगातार चल रहे हैं। पहला नल अकेले इसे 5 घंटे में भर सकता था और दूसरा नल अकेले इसे 20 घंटे में भर सकता था। लेकिन ऑपरेटर यह समझ नहीं पाया कि टैंक में शुरू से ही एक रिसाव था, जिसके कारण टैंक भरने में एक घंटे की देरी हो गई। वह समय ज्ञात कीजिए, जिसमें वह रिसाव एक भरे हुए टैंक को खाली कर देगा?",
+    "options": [
+      "15 hours",
+      "20 hours",
+      "4 hours",
+      "3 hours"
+    ]
+  },
+  {
+    "id": "f13d1824a119",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "1/(a-b) - 1/(a+b) - 2b/(a^2+b^2) - 4b^3/(a^4+b^4) - 8b^7/(a^8-b^8) = ?",
+    "options": [
+      "a+b",
+      "a-b",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "id": "912b9b5e4094",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "sinθ + sinφ = a, cosθ + cosφ = b then cot(θ-φ)/2 = ?",
+    "options": [
+      "√((a^2+b^2)/(4-a^2-b^2))",
+      "√((a^2-b^2)/(4-a^2-b^2))",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "id": "e355a9ba0723",
+    "why": "arth: Translation error in age relation for three years later.",
+    "tries": 1,
+    "q": "A की आयु B की आयु के तीन गुना से 6 वर्ष अधिक है। तीन वर्षों के बाद, A की आयु B की आयु के दोगुने से 8 वर्ष अधिक होगी। A और B की वर्तमान आयु (वर्षों में) का औसत क्या है?",
+    "options": [
+      "12",
+      "11",
+      "14",
+      "13"
+    ]
+  },
+  {
+    "id": "0c50c5052673",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Arrange the given words in the sequence in which they occur the dictionary.\n1. Galaxy\n2. Garden\n3. Garage\n4. General\n5. Gentle\n6. Golden",
+    "options": [
+      "1, 3, 2, 4, 5, 6",
+      "1, 2, 3, 4, 5, 6",
+      "1, 3, 2, 4, 6, 5",
+      "1, 2, 3, 4, 6, 5"
+    ]
+  },
+  {
+    "id": "76c9934b8a7c",
+    "why": "arth: First option has a spelling mistake (मुगा instead of मुलगा).",
+    "tries": 1,
+    "q": "Pointing to a man in a photograph, Anjali said, 'His mother is the only daughter of my mother's father.' How is the man in the photograph related to Anjali?",
+    "options": [
+      "Son",
+      "Brother",
+      "Cousin",
+      "Uncle"
     ]
   }
 ]

@@ -8398,5 +8398,830 @@
     "answer": 4,
     "explanation": "संख्याओं में +17, +19, +21, +23, +25 का अंतर जुड़ रहा है।",
     "topic": "Number Series"
+  },
+  {
+    "id": "4bf4136a7421",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "एक किले में 150 पुरुषों के लिए 85 दिनों के भोजन का प्रबंध था। 15 दिनों के बाद, 25 पुरुष किले से चले गए। बचा हुआ भोजन कितने दिनों तक चलेगा?",
+    "options": [
+      "(a) 88",
+      "(b) 80",
+      "(c) 84",
+      "(d) 82"
+    ],
+    "answer": 3,
+    "explanation": "150 आदमियों का 70 दिन का खाना बचा था, जिसे अब 125 आदमी खाएंगे। (150 * 70) / 125 = 84 दिन।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "81f0de202237",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "एक टैंक को भरने के लिए दो नल लगातार चल रहे हैं। पहला नल अकेले इसे 5 घंटे में भर सकता था और दूसरा नल अकेले इसे 20 घंटे में भर सकता था। लेकिन ऑपरेटर यह समझ नहीं पाया कि टैंक में शुरू से ही एक रिसाव था, जिसके कारण टैंक भरने में एक घंटे की देरी हो गई। वह समय ज्ञात कीजिए, जिसमें वह रिसाव एक भरे हुए टैंक को खाली कर देगा?",
+    "options": [
+      "(A) 15 hours",
+      "(B) 20 hours",
+      "(C) 4 hours",
+      "(D) 3 hours"
+    ],
+    "answer": 2,
+    "explanation": "दोनों नलों का समय 4 घंटे है, रिसाव के कारण 5 घंटे लगे। रिसाव की दक्षता -1 आई, जिससे खाली करने का समय 20/1 = 20 घंटे होगा।",
+    "topic": "Pipes and Cisterns"
+  },
+  {
+    "id": "612a0b1047da",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "राहुल और मिथुन 30 km की दूरी तय करते हैं। उनकी चालों का योग 70 km/h है और इस दूरी को तय करने में दोनों को कुल 2 घंटे 6 मिनट का समय लगता है। उनकी चालों का अंतर है:",
+    "options": [
+      "(A) 30 km/h",
+      "(B) 25 km/h",
+      "(C) 20 km/h",
+      "(D) 35 km/h"
+    ],
+    "answer": 1,
+    "explanation": "चालों का योग 70 है। समीकरण 30/x + 30/(70-x) = 2.1 को हल करने पर x=20 और दूसरी चाल 50 आती है, अंतर 30 है।",
+    "topic": "Time Speed and Distance"
+  },
+  {
+    "id": "360b4be13ba5",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "210 m और 140 m लंबाई वाली दो रेलगाड़ियाँ एक ही दिशा में क्रमशः 80 km/h और 150 km/h की चाल से गतिमान हैं। पीछे से आ रही तेज चाल वाली रेलगाड़ी द्वारा दूसरी रेलगाड़ी को पूरी तरह से पार करने में कितना समय (मिनटों में) लगेगा?",
+    "options": [
+      "(a) 0.3",
+      "(b) 0.2",
+      "(c) 0.5",
+      "(d) 1"
+    ],
+    "answer": 1,
+    "explanation": "सापेक्ष चाल 70 km/h है और कुल दूरी 350 m है। समय = 350 / (70 * 5/18) = 18 सेकंड, जो 0.3 मिनट के बराबर है।",
+    "topic": "Time Speed and Distance"
+  },
+  {
+    "id": "4bf3ee2c7793",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "1170 मीटर की दौड़ में, राहुल 65 सेकंड में अंतिम बिंदु पर पहुँचता है और मदन 90 सेकंड में अंतिम बिंदु पर पहुँचता है। राहुल ने मदन को कितनी दूरी से हराया?",
+    "options": [
+      "(A) 375 m",
+      "(B) 325 m",
+      "(C) 350 m",
+      "(D) 370 m"
+    ],
+    "answer": 2,
+    "explanation": "मदन 25 सेकंड से हारता है। मदन की चाल 1170/90 = 13 m/s है, तो 25 सेकंड में वह 13 * 25 = 325 मीटर पीछे रहेगा।",
+    "topic": "Race"
+  },
+  {
+    "id": "53e639059d3f",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "एक बॉल की कीमत 24 रूपया है जबकि उसी तरह की 4 बॉल का मूल्य 84 रूपया है। प्रभावी छूट प्रतिशत में ज्ञात करें?",
+    "options": [
+      "(A) 8",
+      "(B) 7.5",
+      "(C) 10",
+      "(D) 12.5"
+    ],
+    "answer": 4,
+    "explanation": "4 बॉल की वास्तविक कीमत 96 होनी चाहिए थी, पर 84 है। छूट = 12/96 * 100 = 12.5%।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "2944dad3fb1c",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "एक निश्चित राशि को 3 & 1/2 वर्षों के लिए y% प्रति वर्ष की दर से साधारण ब्याज पर निवेश किया जाता है। यदि इसे (y + 4)% प्रति वर्ष की दर से साधारण ब्याज पर निवेश किया जाता, तो ब्याज के रूप में 4,452 रुपये अधिक मिलते। राशि क्या है?",
+    "options": [
+      "(a) 30,400",
+      "(b) 31,800",
+      "(c) 42,800",
+      "(d) 42,400"
+    ],
+    "answer": 2,
+    "explanation": "4% अतिरिक्त ब्याज 3.5 साल के लिए 14% के बराबर है। 14% = 4452, तो 100% = 31800।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "b0a5b4676500",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "एक निश्चित धनराशि पर 3 वर्षों में 16% की वार्षिक चक्रवृद्धि ब्याज दर पर, चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर 3792 रू है, तो मूलधन ज्ञात कीजिए?",
+    "options": [
+      "(a) Rs.31250",
+      "(b) Rs.39062.50",
+      "(c) Rs.62500",
+      "(d) Rs.46875"
+    ],
+    "answer": 4,
+    "explanation": "3 साल के CI और SI के अंतर का सूत्र D = P(r/100)^2 * (300+r)/100 का उपयोग करके P निकाला गया।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "d189659e51ca",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "A और B के पास कुछ टॉफियाँ हैं। यदि A, B को एक टॉफी देता है, तो उनके पास बराबर संख्या में टॉफी हो जाती हैं। यदि B, A को एक टॉफी देता है, तो A के पास वाली टॉफी B से दोगुनी है। A और B के पास टॉफी की कुल संख्या है:",
+    "options": [
+      "(a) 12",
+      "(b) 10",
+      "(c) 14",
+      "(d) 15"
+    ],
+    "answer": 1,
+    "explanation": "विकल्पों से जाँच करने पर, यदि कुल 12 हैं (7 और 5), तो पहली स्थिति में 6=6 और दूसरी में 8=2*4 सही बैठता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "e355a9ba0723",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "A की आयु B की आयु के तीन गुना से 6 वर्ष अधिक है। तीन वर्षों के बाद, A की आयु B की आयु के दोगुने से 8 वर्ष अधिक होगी। A और B की वर्तमान आयु (वर्षों में) का औसत क्या है?",
+    "options": [
+      "(a) 12",
+      "(b) 11",
+      "(c) 14",
+      "(d) 13"
+    ],
+    "answer": 4,
+    "explanation": "समीकरणों A = 3B + 6 और A + 3 = 2(B + 3) + 8 को हल करने पर B = 5 और A = 21 आता है। औसत (21+5)/2 = 13 है।",
+    "topic": "Age"
+  },
+  {
+    "id": "49e3e7d4a7ef",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "दो प्रकार की चीनी के मिश्रण को 450 रूपये प्रति किलो की दर से बेचने पर 25% का लाभ प्राप्त होता है। यदि 560 रूपये प्रति किलो की कीमत वाली एक प्रकार की चीनी को 185 किलोग्राम अन्य प्रकार की चीनी के साथ मिलाया जाता है, जिसकी कीमत 280 रूपये प्रति किलो है, तो पहले वाले के कितने किलोग्राम को मिलाया जाता है?",
+    "options": [
+      "(a) 76 kg",
+      "(b) 75 kg",
+      "(c) 74 kg",
+      "(d) 70 kg"
+    ],
+    "answer": 3,
+    "explanation": "मिश्रण का क्रय मूल्य 360 है। एलिगेशन लगाने पर अनुपात 2:5 आता है, जहाँ 5 यूनिट = 185 kg है, तो 2 यूनिट = 74 kg होगा।",
+    "topic": "Mixture and Alligation"
+  },
+  {
+    "id": "5def0ba3641e",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "एक गोदाम में ईंटों के 3 ढेर हैं। ढेर A में ईंटों का औसत वजन 112.5 किलोग्राम, ढेर B में 118.75 किलोग्राम और ढेर C में 107.25 किलोग्राम है। अगर ढेर A में 12 ईंटें, ढेर B में 8 ईंटें, और ढेर C में 16 ईंटें हैं, तो गोदाम में सभी ईंटों का कुल औसत वजन ज्ञात कीजिए।",
+    "options": [
+      "(A) 111.55 kg",
+      "(B) 110.25 kg",
+      "(C) 113.75 kg",
+      "(D) 109.85 kg"
+    ],
+    "answer": 1,
+    "explanation": "वेटेड एवरेज मेथड का उपयोग करके कुल औसत निकाला गया।",
+    "topic": "Average"
+  },
+  {
+    "id": "ef119d2b66aa",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "120 अवलोकनों के एक सेट का माध्य 80 है। प्रत्येक अवलोकन से 10 घटाया जाता है और प्रत्येक संबंधित परिणाम को 7 से विभाजित किया जाता है। नए सेट का माध्य क्या है?",
+    "options": [
+      "(a) 7",
+      "(b) 10",
+      "(c) 5 5/6",
+      "(d) 7 1/12"
+    ],
+    "answer": 2,
+    "explanation": "नया माध्य = (पुराना माध्य - 10) / 7 = (80 - 10) / 7 = 10।",
+    "topic": "Average"
+  },
+  {
+    "id": "f13d1824a119",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "1/(a-b) - 1/(a+b) - 2b/(a^2+b^2) - 4b^3/(a^4+b^4) - 8b^7/(a^8-b^8) = ?",
+    "options": [
+      "(a) a+b",
+      "(b) a-b",
+      "(c) 1",
+      "(d) 0"
+    ],
+    "answer": 4,
+    "explanation": "b=0 और a=1 रखने पर व्यंजक का मान 0 आता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "912b9b5e4094",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "sinθ + sinφ = a, cosθ + cosφ = b then cot(θ-φ)/2 = ?",
+    "options": [
+      "(a) √((a^2+b^2)/(4-a^2-b^2))",
+      "(b) √((a^2-b^2)/(4-a^2-b^2))",
+      "(c) 1",
+      "(d) 0"
+    ],
+    "answer": 1,
+    "explanation": "θ=90 और φ=0 रखने पर a=1, b=1 आता है। cot(45)=1, और विकल्प (a) में मान रखने पर भी 1 आता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "347b20488c25",
+    "video": "nnzpKzxd-zA",
+    "book": "mathreason",
+    "q": "एक न्यून कोण त्रिभुज XYZ में, XP, भुजा YZ पर खींचा गया शीर्षलम्ब है। O, XP पर एक बिंदु है जिससे XY = 12 सेमी, OY = 5 सेमी, तथा OZ = 9 सेमी है, तो XZ की लंबाई ज्ञात कीजिए।",
+    "options": [
+      "[A] 12√5 cm",
+      "[B] 20 cm",
+      "[C] 10√2 cm",
+      "[D] 15 cm"
+    ],
+    "answer": 3,
+    "explanation": "पाइथागोरस प्रमेय का उपयोग करके, XY^2 - OY^2 = XZ^2 - OZ^2. 144 - 25 = XZ^2 - 81 => XZ^2 = 200 => XZ = 10√2.",
+    "topic": "Geometry"
+  },
+  {
+    "id": "329ece7aa7b1",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "In a particular code language, if TELESCOPE is coded as 20-5-12-5-19-3-15-16-5 and MICROSCOPE is coded as 13-9-3-18-15-19-3-15-16-5, then what is the code for STETHOSCOPE?",
+    "options": [
+      "19-20-5-20-8-16-19-3-15-16-5",
+      "19-20-5-20-8-16-19-3-15-16-5",
+      "19-20-4-20-8-16-19-3-15-16-5",
+      "19-19-5-20-8-16-19-3-15-16-5"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थानीय मान (place value) को सीधे कूटबद्ध किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "4709a292009c",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "35 students are arranged in a row. Karan is 9th from left and Arjun is 15th from right. Find the number of students between Karan and Arjun.",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "कुल छात्र = बाएं से स्थान + दाएं से स्थान + बीच के छात्र, जिससे बीच के छात्र 11 प्राप्त होते हैं।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "50811c1332e1",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "During Navratri, Priya arranges 30 diyas in a row. A golden diya is 8th from the left, and a silver diya is 10th from the right. How many diyas are between them?",
+    "options": [
+      "11",
+      "15",
+      "13",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "कुल दीयों में से बाएं और दाएं से दिए गए स्थानों को घटाकर बीच के दीये निकाले जाते हैं।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "1d0a7dc939ed",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Four meaningful words are given in the options. Which of the following words CANNOT be formed using the letters of the given word? COMMUNICATION",
+    "options": [
+      "NATION",
+      "UNISON",
+      "ACTION",
+      "UNION"
+    ],
+    "answer": 2,
+    "explanation": "UNISON शब्द में 'S' अक्षर का प्रयोग हुआ है जो COMMUNICATION में नहीं है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "0c50c5052673",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur the dictionary.\n1. Galaxy\n2. Garden\n3. Garage\n4. General\n5. Gentle\n6. Golden",
+    "options": [
+      "1, 3, 2, 4, 5, 6",
+      "1, 2, 3, 4, 5, 6",
+      "1, 3, 2, 4, 6, 5",
+      "1, 2, 3, 4, 6, 5"
+    ],
+    "answer": 1,
+    "explanation": "शब्दकोश के वर्णमाला क्रम के अनुसार शब्दों को व्यवस्थित किया गया है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "fb5733a83244",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. BA : EZ :: CO : ?",
+    "options": [
+      "GM",
+      "FN",
+      "EN",
+      "FO"
+    ],
+    "answer": 2,
+    "explanation": "पहले अक्षर में +3 और दूसरे अक्षर में +1 का पैटर्न लगाया गया है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "79711abf2686",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? 24, 61, 122, 213, ?",
+    "options": [
+      "341",
+      "340",
+      "330",
+      "359"
+    ],
+    "answer": 2,
+    "explanation": "दो क्रमिक पदों के अंतर में +24, +30, +36 का समांतर क्रम चल रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "4f5162732868",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. 20, 24, 28, 32, ......",
+    "options": [
+      "216",
+      "226",
+      "206",
+      "236"
+    ],
+    "answer": 1,
+    "explanation": "समांतर श्रेणी के सूत्र a + (n-1)d के आधार पर 50वां पद निकाला गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "dde85052d733",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Complete the analogy. CGK :: MQU :: WAE : ?",
+    "options": [
+      "GKO",
+      "FJP",
+      "HLN",
+      "MOP"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर के मान में +10 की वृद्धि की गई है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7fd2a5da7227",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "If '@' stands for '-', '*' stands for 'x', '%' stands for '+', '~' stands for '÷', then find the value of: 8 @ 4 ~ 2 ÷ 6 = ?",
+    "options": [
+      "23/3",
+      "1/3",
+      "26/3",
+      "20/3"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए प्रतीकों को गणितीय चिन्हों में बदलकर सरलीकरण किया गया है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "4324a37de0ac",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? 10, 24, 52, 108, ?",
+    "options": [
+      "220",
+      "226",
+      "214",
+      "233"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक संख्या को 2 से गुणा करके उसमें 4 जोड़ा गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "72c275ea847b",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "If in a specific coding system, DOG is coded as 231220, CAT is coded as 24267, and BIRD is coded as 2518923, then following this numerical coding pattern, what would FISH be coded as?",
+    "options": [
+      "2118819",
+      "2018819",
+      "1918819",
+      "2118821"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के विपरीत (opposite) अक्षरों के स्थानीय मान लिखे गए हैं।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "76c9934b8a7c",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Pointing to a man in a photograph, Anjali said, 'His mother is the only daughter of my mother's father.' How is the man in the photograph related to Anjali?",
+    "options": [
+      "Son",
+      "Brother",
+      "Cousin",
+      "Uncle"
+    ],
+    "answer": 2,
+    "explanation": "अंजली की माँ के पिता की इकलौती बेटी अंजली की माँ है, जिससे वह आदमी अंजली का भाई बनता है।",
+    "topic": "Blood Relations"
+  },
+  {
+    "id": "665a47cb59e3",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "P started walking towards south. He turned 3 times right and 3 times left during his journey. In which direction will he be facing finally?",
+    "options": [
+      "West",
+      "North",
+      "South",
+      "East"
+    ],
+    "answer": 3,
+    "explanation": "समान संख्या में बाएं और दाएं घूमने पर दिशा अपरिवर्तित रहती है।",
+    "topic": "Direction Sense"
+  },
+  {
+    "id": "5a3af7eea41c",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "From the given alternatives, select the word that CANNOT be formed by using the letters of the given word. MANUFACTURING",
+    "options": [
+      "FACING",
+      "MARGIN",
+      "CRAFTING",
+      "COMING"
+    ],
+    "answer": 4,
+    "explanation": "COMNG शब्द में 'O' अक्षर का प्रयोग हुआ है जो MANUFACTURING में नहीं है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "05a6767dd853",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. 11, 14, 19, 26, 35, ?",
+    "options": [
+      "25",
+      "30",
+      "45",
+      "46"
+    ],
+    "answer": 4,
+    "explanation": "अंतर में +3, +5, +7, +9, +11 की क्रमिक वृद्धि हो रही है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "da17b8819c30",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "What should come in place of the question mark (?) in the given series? 673 670 664 655 643 ?",
+    "options": [
+      "630",
+      "625",
+      "632",
+      "628"
+    ],
+    "answer": 4,
+    "explanation": "घटाने के क्रम में -3, -6, -9, -12, -15 की संख्याएँ घटाई गई हैं।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "cd1feb56c62a",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Statements:\nI. All tops are bags.\nII. Some bags are cats.\nIII. No cat is a dog.\nConclusion:\n(I). No top is a dog.\n(II). Some cats are tops.",
+    "options": [
+      "Only conclusion (I) follows.",
+      "Neither conclusion (I) nor (II) follows.",
+      "Both conclusions (I) and (II) follow.",
+      "Only conclusion (II) follows."
+    ],
+    "answer": 2,
+    "explanation": "दिए गए कथनों से निष्कर्ष सीधे तौर पर सिद्ध नहीं होते हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "a8f29947d005",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '+' and 'x' are interchanged? 11 ÷ 4 + 3 x 3 - 1 = ?",
+    "options": [
+      "36",
+      "42",
+      "56",
+      "44"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को आपस में बदलने के बाद समीकरण को हल करने पर 44 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "ee5f2edc32de",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "In a certain code language, 'ZIYJ' is coded as '38' and 'PXBO' is coded as '51'. What is the code for 'VTUC' in the given code language?",
+    "options": [
+      "42",
+      "49",
+      "56",
+      "51"
+    ],
+    "answer": 3,
+    "explanation": "विपरीत अक्षरों के स्थानीय मानों का योग किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "e09f9f3abea2",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Grapes, Green, Table",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "कुछ अंगूर हरे होते हैं और मेज का इनसे कोई संबंध नहीं है।",
+    "topic": "Venn Diagrams"
+  },
+  {
+    "id": "1de64516efd9",
+    "video": "OqnwBzUuaGk",
+    "book": "mathreason",
+    "q": "Which face is opposite to face B?",
+    "options": [
+      "T",
+      "U",
+      "E",
+      "C"
+    ],
+    "answer": 3,
+    "explanation": "दो पासों में अनुपस्थित फलक हमेशा उभयनिष्ठ फलक के पीछे होता है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "cedd6c42781e",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "आवर्ती दशमलव 0.416 (यानी 0.41666...) को उसके न्यूनतम रूप में एक भिन्न के रूप में व्यक्त कीजिए।",
+    "options": [
+      "41/99",
+      "5/12",
+      "41/90",
+      "41/100"
+    ],
+    "answer": 2,
+    "explanation": "दी गई संख्या को (416 - 41) / 900 रूप से हल करने पर 5/12 प्राप्त होता है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "b7c7c8d7465e",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "एक संख्या x = 0.363636... + 5/12 को एक सरल भिन्न p/q के रूप में व्यक्त किया जाता है। p + q का मान क्या है?",
+    "options": [
+      "230",
+      "235",
+      "240",
+      "220"
+    ],
+    "answer": 2,
+    "explanation": "x का मान हल करने पर p = 103 और q = 132 प्राप्त होते हैं, जिनका योग 235 है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "71a4fc2434cf",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "निम्नलिखित व्यंजक को पूर्णतः सरल कीजिए: (2√3 - √2)(2√3 + √2)",
+    "options": [
+      "14",
+      "10",
+      "12",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "(a-b)(a+b) = a^2 - b^2 सर्वसमिका का उपयोग करके मान 10 प्राप्त होता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "8d03fdbfcb36",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "सरल कीजिए: √(0.09) + √(0.49) + √(1.21) + √(0.0004)",
+    "options": [
+      "1.84",
+      "4.06",
+      "3.26",
+      "2.12"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक संख्या का वर्गमूल लेकर जोड़ने पर 0.3 + 0.7 + 1.1 + 0.02 = 2.12 प्राप्त होता है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "f41c159bb5ec",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "यदि ₹12,000 को 15% वार्षिक चक्रवृद्धि ब्याज पर निवेश किया जाए, तो 3 वर्षों बाद मिश्रधन ज्ञात कीजिए।",
+    "options": [
+      "₹18250.50",
+      "₹17250.50",
+      "₹19250.50",
+      "₹16250.50"
+    ],
+    "answer": 1,
+    "explanation": "चक्रवृद्धि ब्याज के सूत्र से मिश्रधन ज्ञात करने पर सही विकल्प 18250.50 आता है।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "dfdd68da966d",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "4% वार्षिक चक्रवृद्धि ब्याज की दर पर 1200 रुपये कितने वर्षों में दो गुना हो जाएंगे?",
+    "options": [
+      "20",
+      "18.5",
+      "19.33",
+      "17.67"
+    ],
+    "answer": 4,
+    "explanation": "नियम t = 69/r + 0.35 का उपयोग करके समय लगभग 17.67 वर्ष प्राप्त होता है।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "f60fbdf2a192",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "एक धनराशि साधारण ब्याज की किसी दर पर 3 वर्षों में ₹825 और 4 वर्षों में ₹950 हो जाती है। धनराशिए है:",
+    "options": [
+      "400/-",
+      "410/-",
+      "450/-",
+      "550/-"
+    ],
+    "answer": 3,
+    "explanation": "1 वर्ष का साधारण ब्याज ₹125 है, जिससे 3 वर्ष का ब्याज ₹375 घटाकर मूलधन ₹450 प्राप्त होता है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "410c3cff51bf",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "एक इंजीनियर ₹6,00,000 के निवेश को दो बराबर हिस्सों में बांटता है। पहला हिस्सा उसे 8% वार्षिक साधारण ब्याज दर पर निवेश किया जाता है, और दूसरे हिस्से को 11% वार्षिक साधारण ब्याज दर पर निवेश किया जाता है, यदि दोनों हिस्सों को 5 साल के लिए निवेश किया जाता है, तो दोनों निवेशों से मिलने वाले कुल साधारण ब्याज की गणना करें।",
+    "options": [
+      "2,00,000",
+      "2,22,000",
+      "2,25,000",
+      "2,85,000"
+    ],
+    "answer": 4,
+    "explanation": "दोनों हिस्सों पर अलग-अलग ब्याज निकालकर जोड़ने पर कुल ब्याज ₹2,85,000 प्राप्त होता है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "c012f364b006",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "अगर एक रेलगाड़ी 180 मीटर लंबे प्लेटफॉर्म को पार करने में 20 सेकंड का समय लेती है और रेलगाड़ी की लंबाई 120 मीटर है, तो इसकी गति क्या है?",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "60 km/h",
+      "54 km/h"
+    ],
+    "answer": 4,
+    "explanation": "कुल दूरी 300 मीटर और समय 20 सेकंड से गति मीटर/सेकंड में निकालकर 18/5 से गुणा करने पर 54 किमी/घंटा आता है।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "a7fa9da55d97",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "एक व्यक्ति 5 km/h की गति से एक निश्चित दूरी तय करता है और यात्रा को 6 घंटे में पूरा करता है। यदि गति बढ़ाकर 10 km/h कर दी जाए, तो समान दूरी तय करने में कितना समय लगेगा?",
+    "options": [
+      "2 hours",
+      "5 hours",
+      "3 hours",
+      "6 hours"
+    ],
+    "answer": 3,
+    "explanation": "चाल का अनुपात 1:2 होने पर समय का अनुपात 2:1 होगा, जिससे 3 घंटे समय प्राप्त होता है।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "149d7ca76340",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "यदि सोमवार, मंगलवार और बुधवार का औसत तापमान 40°C था तथा मंगलवार, बुधवार और गुरुवार का औसत तापमान भी 40°C था, यदि गुरुवार का तापमान 40°C था, तो सोमवार का तापमान क्या था?",
+    "options": [
+      "50°C",
+      "40°C",
+      "30°C",
+      "20°C"
+    ],
+    "answer": 2,
+    "explanation": "दोनों समीकरणों से गणना करने पर सोमवार और गुरुवार का तापमान समान 40°C प्राप्त होता है।",
+    "topic": "Average"
+  },
+  {
+    "id": "fa66bf4a21a7",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "दिया गया है कि पांच संख्याओं का औसत 27 है, और एक संख्या को छोड़ देने पर औसत 25 हो जाता है। छोड़ी गई संख्या का मान ज्ञात कीजिए।",
+    "options": [
+      "45",
+      "35",
+      "55",
+      "65"
+    ],
+    "answer": 2,
+    "explanation": "औसत में कमी 2 की है जो 5 संख्याओं पर -10 है, अतः छोड़ी गई संख्या 25 + 10 = 35 है।",
+    "topic": "Average"
+  },
+  {
+    "id": "7efbc3415ba7",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "11 kg वजन वाले सोने के एक बिस्कुट में केवल 82% सोना था और शेष तांबा था। यदि इसे सोने के अन्य बिस्कुट के साथ मिश्रित किया गया और परिणामी मिश्र धातु का द्रव्यमान 28 kg था तथा उसमें 90% सोना था, तो दूसरे बिस्कुट में सोने का अनुमानित प्रतिशत ज्ञात कीजिए?",
+    "options": [
+      "90.5%",
+      "92.7%",
+      "94.8%",
+      "95.2%"
+    ],
+    "answer": 3,
+    "explanation": "मिश्रण और एलिगेशन के नियम से दूसरे बिस्कुट में सोने का प्रतिशत लगभग 94.8% प्राप्त होता है।",
+    "topic": "Alligation and Mixture"
+  },
+  {
+    "id": "4895d927aa04",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "If x (x - 4) = 2, then x^6 - 88x^3 - 13 = ?",
+    "options": [
+      "-6",
+      "-4",
+      "-5",
+      "none"
+    ],
+    "answer": 3,
+    "explanation": "समीकरण को हल करके दोनों तरफ घन करने पर x^6 - 88x^3 का मान 8 प्राप्त होता है, जिससे उत्तर -5 आता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "e5e97019eb23",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "If the distance between (4, 8) and (x, -4) is 13 units. Find value of x.",
+    "options": [
+      "-1",
+      "9",
+      "both",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "दूरी सूत्र का उपयोग करने पर x के दो मान 9 और -1 दोनों प्राप्त होते हैं।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "82d6710cfa0b",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "A scholar was asked to find the arithmetic mean of the numbers 4, 11, 7, 9, 16, 13, 8, 19, 18, 21, 12 and x. He found the mean to be 12. What should be the number in place of x?",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "None of these"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं के विचलन विधि से हल करने पर x का मान 6 प्राप्त होता है।",
+    "topic": "Average"
+  },
+  {
+    "id": "0cf2ee32932a",
+    "video": "3PE64UwgcNs",
+    "book": "mathreason",
+    "q": "एक शंकु की ऊँचाई 8 सेंटीमीटर और तिर्यक ऊँचाई 10 सेमी है। शंकु का आयतन क्या है?",
+    "options": [
+      "301.71cm^3",
+      "304cm^3",
+      "305.75cm^3",
+      "308.76cm^3"
+    ],
+    "answer": 4,
+    "explanation": "पाइथागोरस प्रमेय से त्रिज्या 6 सेमी प्राप्त होती है, और आयतन 1/3 * π * r^2 * h सूत्र से 308.76 cm^3 आता है।",
+    "topic": "Mensuration"
   }
 ]

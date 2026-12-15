@@ -68,183 +68,119 @@
     "why": "sawal me English shabd"
   },
   "d832ff46492d": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "a06799ffd9a5": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "f98a15ee8d18": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "eae1139d3808": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "d43336a5cd0f": {
-    "tries": 4,
-    "why": "numbers badle"
+    "tries": 5,
+    "why": "sawal me English shabd"
   },
   "7d5f955030c3": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "d5c69dc1a065": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "3a3ad48f5456": {
-    "tries": 2,
-    "why": "arth: Marathi options use Hindi word दिन instead of दिवस."
+    "tries": 3,
+    "why": "ajeeb akshar"
   },
   "355dd3d9ad55": {
-    "tries": 2,
-    "why": "arth: Source asks when A left, Marathi asks when A left but source says B left."
+    "tries": 3,
+    "why": "akshar/script galat"
   },
   "df9a1525d96e": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "015d140e9651": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "5adb1ac8872c": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "54176cca5ecd": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "dc8b2c636979": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "sawal me English shabd"
   },
   "2eeac36581be": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "719c3c537c97": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "sawal me English shabd"
   },
   "ca1260634c7d": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "sawal Hindi me hai"
   },
   "cd412995b380": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "56c53d9bf5a6": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "0efae9cd2637": {
-    "tries": 1,
-    "why": "sawal Hindi me hai"
-  },
-  "efc6dbd23c06": {
-    "tries": 1,
-    "why": "sawal Hindi me hai"
-  },
-  "7dad406ac150": {
-    "tries": 1,
+    "tries": 3,
     "why": "sawal Hindi me hai"
   },
   "0010246d9075": {
-    "tries": 1,
+    "tries": 2,
     "why": "ajeeb akshar"
   },
   "13d819b2b9b4": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
-  },
-  "6703588020c3": {
-    "tries": 1,
-    "why": "sawal me English shabd"
-  },
-  "a3169132cca3": {
-    "tries": 1,
-    "why": "sawal me English shabd"
-  },
-  "56a3b2b45435": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "149a0a684791": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "fe7bdd227aa5": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "5f1466a54781": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
   },
   "9126f3222619": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "8798b72797ff": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
+    "tries": 2,
+    "why": "akshar/script galat"
   },
   "a7121c69faad": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
-  "63a5c1cdc011": {
-    "tries": 1,
-    "why": "options me English shabd"
-  },
-  "758e483f6494": {
-    "tries": 1,
-    "why": "arth: Broken Marathi grammar in option 3 translation."
-  },
-  "30ee732f5619": {
-    "tries": 1,
-    "why": "arth: Broken Marathi grammar in option 4 translation."
-  },
-  "31b40ff6f5a5": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "2fdf5504574e": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "443419416179": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "54c98a24fcc1": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "2a87eb3c6f03": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "c4d3ccd1bfbc": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
-  "9d556bfe995a": {
-    "tries": 1,
-    "why": "sawal Devanagari me nahi"
-  },
   "76a2f79e2554": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "25b45d472ce8": {
+    "tries": 2,
+    "why": "ajeeb akshar"
+  },
+  "81f0de202237": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "f13d1824a119": {
     "tries": 1,
     "why": "sawal Devanagari me nahi"
+  },
+  "912b9b5e4094": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "e355a9ba0723": {
+    "tries": 1,
+    "why": "arth: Translation error in age relation for three years later."
+  },
+  "0c50c5052673": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "76c9934b8a7c": {
+    "tries": 1,
+    "why": "arth: First option has a spelling mistake (मुगा instead of मुलगा)."
   }
 }
