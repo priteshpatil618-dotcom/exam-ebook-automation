@@ -6,17 +6,20 @@ from PIL import Image, ImageDraw, ImageFont, features
 
 W, H = 1080, 1920
 XL, XR = 40, 900            # safe zone (daayein taraf YouTube ke buttons hote hain)
-MIN_Q, MAX_Q = 3, 3         # har video me 3 sawal (40-45 sec crisp Short)
+MIN_Q, MAX_Q = 3, 3
 HARD_MAX = 170
-OUTRO_MIN = 5.4
-TIMER = 5            # ginti 5 se 1 tak (5 number)
-TIMER_TOTAL = 2.4    # poori ginti 2.4 sec me khatam
-TICK = TIMER_TOTAL / TIMER
+OUTRO_MIN = 6.0
+TIMER = 5
 LETTERS = ["A", "B", "C", "D"]
 SAY = ["ए", "बी", "सी", "डी"]
-SITE_URL = "https://marathiexampyq.blogspot.com/?m=1"
-GSTYLE = ("Speak in an energetic, clear, natural male Marathi voice like an enthusiastic "
-          "teacher hosting a rapid-fire quiz with crisp Marathi and English pronunciation and fast lively pace:")
+OUTRO_TEXT = ("अशाच संपूर्ण 1000 PYQ प्रश्नसंच मोफत वाचण्यासाठी चॅनेल प्रोफाईलमधील "
+              "लिंकवर क्लिक करा. लिंक डिस्क्रिप्शनमध्येही आहे.")
+HOOK_REP = ("SSC CHSL च्या मागील पेपर्समध्ये वारंवार रिपीट होणारे 3 GK प्रश्न. "
+            "तुम्हाला यापैकी किती येतात ते तपासा!")
+HOOK_NORM = ("SSC CHSL च्या मागील पेपर्समधील 3 GK प्रश्न. "
+             "तुम्हाला यापैकी किती येतात ते तपासा!")
+GSTYLE = ("Speak in clear, natural, native Marathi like a friendly teacher reading "
+          "an exam question. Crisp pronunciation, brisk and lively pace.")
 
 BG = (246, 247, 251)
 CARD = (255, 255, 255)
@@ -35,17 +38,8 @@ HOOKS = ["पहिला", "पहिली", "पहिले", "सर्व�
 
 FACE = {}
 WM = None
-BACKEND = "gemini"
+BACKEND = "edge"
 GDEAD = set()
-GBUDGET = 210          # Gemini TTS par zyada se zyada 3.5 min budget, warna turant Sarvam par shift
-GT = {"t0": None}
-
-EDGE_VOICE = "mr-IN-ManoharNeural"  # 3rd fallback: energetic male Marathi awaaz
-EDGE_RATE = "+22%"
-EDGE_PITCH = "+3Hz"
-OPT_RATE = "+26%"
-OPT_PITCH = "+6Hz"
-DEFAULT_ATEMPO = 1.24
 
 NW = ("शून्य एक दोन तीन चार पाच सहा सात आठ नऊ दहा अकरा बारा तेरा चौदा पंधरा सोळा सतरा अठरा "
       "एकोणीस वीस एकवीस बावीस तेवीस चोवीस पंचवीस सव्वीस सत्तावीस अठ्ठावीस एकोणतीस तीस "
@@ -61,29 +55,9 @@ NW = ("शून्य एक दोन तीन चार पाच सहा 
 CAPS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
                 "ए बी सी डी ई एफ जी एच आय जे के एल एम एन ओ पी क्यू आर एस टी यू व्ही "
                 "डब्ल्यू एक्स वाय झेड".split()))
-ABBR = {
-    "ISRO": "इस्रो", "NATO": "नाटो", "UNESCO": "युनेस्को", "UNICEF": "युनिसेफ",
-    "NASA": "नासा", "SAARC": "सार्क", "ASEAN": "आसियान", "OPEC": "ओपेक",
-    "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स", "RAM": "रॅम", "ROM": "रॉम",
-    "SSC": "एस एस सी", "CGL": "सी जी एल", "CHSL": "सी एच एस एल", "MTS": "एम टी एस",
-    "GD": "जी डी", "RRB": "आर आर बी", "NTPC": "एन टी पी सी", "ALP": "ए एल पी",
-    "RPF": "आर पी एफ", "GK": "जी के", "GS": "जी एस",
-    "GDP": "जी डी पी", "GNP": "जी एन पी", "GST": "जी एस टी", "RBI": "आर बी आय",
-    "SBI": "एस बी आय", "SEBI": "सेबी", "NITI": "नीती", "DNA": "डी एन ए",
-    "RNA": "आर एन ए", "AIDS": "एड्स", "COVID": "कोविड", "BCG": "बी सी जी",
-    "ECG": "ई सी जी", "EEG": "ई ई जी", "MRI": "एम आर आय", "LED": "एल ई डी",
-    "LCD": "एल सी डी", "CPU": "सी पी यू", "GPU": "जी पी यू", "USB": "यू एस बी",
-    "URL": "यू आर एल", "HTML": "एच टी एम एल", "PDF": "पी डी एफ", "SIM": "सिम",
-    "GPS": "जी पी एस", "ATM": "ए टी एम", "UPI": "यू पी आय", "PAN": "पॅन",
-    "PIN": "पिन", "OTP": "ओ टी पी", "FIR": "एफ आय आर", "IPC": "आय पी सी",
-    "CBI": "सी बी आय", "CAG": "कॅग", "UPSC": "यू पी एस सी", "MPSC": "एम पी एस सी",
-    "BCCI": "बी सी सी आय", "ICC": "आय सी सी", "IPL": "आय पी एल", "WPL": "डब्ल्यू पी एल",
-    "WHO": "डब्ल्यू एच ओ", "WTO": "डब्ल्यू टी ओ", "IMF": "आय एम एफ", "UNO": "यु नो",
-}
-ROMAN_MAP = {
-    "II": "दोन", "III": "तीन", "IV": "चार", "VI": "सहा",
-    "VII": "सात", "VIII": "आठ", "IX": "नऊ", "XI": "अकरा", "XII": "बारा",
-}
+ABBR = {"ISRO": "इस्रो", "NATO": "नाटो", "UNESCO": "युनेस्को", "UNICEF": "युनिसेफ",
+        "NASA": "नासा", "SAARC": "सार्क", "ASEAN": "आसियान", "OPEC": "ओपेक",
+        "BRICS": "ब्रिक्स", "FIFA": "फिफा", "AIIMS": "एम्स"}
 
 
 def load(path, default):
@@ -112,7 +86,7 @@ def duration(path):
     return float(r.stdout.strip())
 
 
-# ---------- fonts ----------
+# ---------- fonts (Marathi + English alag font) ----------
 def find1(names):
     for n in names:
         g = glob.glob(f"/usr/share/fonts/**/{n}", recursive=True)
@@ -189,6 +163,14 @@ def ctext(d, text, face, size, cy, fill, x0=XL, x1=XR):
     dtext(d, x0 + (x1 - x0 - w) / 2, mid_base(cy, size), text, face, size, fill)
 
 
+def cfit(d, text, face, sizes, cy, fill, maxw=XR - XL - 60):
+    sz = sizes[-1]
+    for sz in sizes:
+        if tlen(text, face, sz) <= maxw:
+            break
+    ctext(d, text, face, sz, cy, fill)
+
+
 def wrap(text, face, size, maxw):
     lines = []
     for para in text.split("\n"):
@@ -209,6 +191,14 @@ QW = XR - XL - 80
 OW = XR - 24 - (XL + 24 + 64 + 22)
 
 
+def fact_layout(text):
+    for s, maxl in [(40, 4), (36, 4), (32, 5)]:
+        lines = wrap(text, "r", s, QW)
+        if len(lines) <= maxl and all(tlen(l, "r", s) <= QW for l in lines):
+            return (s, lines)
+    return None
+
+
 def layout(it):
     for s in [54, 50, 46, 42, 38, 34, 32]:
         lh = int(s * 1.4)
@@ -226,7 +216,10 @@ def layout(it):
                 break
         else:
             return None
-    return {"qs": s, "qlh": lh, "qlines": lines, "opts": opts}
+    fl = fact_layout((it.get("explanation") or "").strip())
+    if not fl:
+        return None
+    return {"qs": s, "qlh": lh, "qlines": lines, "opts": opts, "fact": fl}
 
 
 # ---------- drawing ----------
@@ -278,7 +271,23 @@ def cta_bar(d, host):
     ctext(d, host, "b", 30, 1405, SOFT)
 
 
-def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg, nopt=4):
+def hook_frame(bk, cfg, host, repeated):
+    im = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(im)
+    header(d, bk, cfg, "3 प्रश्न")
+    shadow_rr(d, [XL, 340, XR, 1180], 50, PRI)
+    ctext(d, bk["title"], "b", 104, 470, WHITE)
+    ctext(d, "GK रॅपिड-फायर", "b", 70, 590, SOFT)
+    ctext(d, "3 प्रश्न", "b", 130, 770, WHITE)
+    line_a = "मागील पेपर्समध्ये वारंवार रिपीट होणारे" if repeated else "मागील पेपर्समधील GK प्रश्न"
+    cfit(d, line_a, "b", [52, 46, 40, 36], 925, SOFT)
+    cfit(d, "यापैकी किती येतात ते तपासा!", "b", [58, 52, 46, 40], 1015, WHITE)
+    ctext(d, "प्रत्येक प्रश्नाला 5 सेकंद", "r", 40, 1110, SOFT)
+    cta_bar(d, host)
+    return finish(im)
+
+
+def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     header(d, bk, cfg, f"{n}/{total}")
@@ -315,18 +324,16 @@ def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg, nopt=4):
         ctext(d, f"बरोबर उत्तर: {LETTERS[ans]}", "b", 42, sy + 44, GRN)
 
     oy0 = sy + 88 + 12
-    for i in range(4):
-        t = oy0 + i * 122
+    order = [ans] if phase == "C" else range(4)
+    for k, i in enumerate(order):
+        t = oy0 + k * 122
         box = [XL, t, XR, t + 112]
-        if phase == "A" or (phase == "B" and i >= nopt):
+        if phase == "A":
             d.rounded_rectangle(box, radius=30, fill=(236, 238, 245), outline=LINE, width=2)
             continue
-        ok = phase == "C" and i == ans
-        now = phase == "B" and i == nopt - 1
+        ok = phase == "C"
         if ok:
             d.rounded_rectangle(box, radius=30, fill=GRNBG, outline=GRN, width=4)
-        elif now:
-            d.rounded_rectangle(box, radius=30, fill=(255, 243, 232), outline=PRI, width=4)
         else:
             d.rounded_rectangle(box, radius=30, fill=CARD, outline=LINE, width=3)
         cx0 = XL + 24
@@ -335,9 +342,18 @@ def q_frame(it, lay, n, total, phase, tnum, host, bk, cfg, nopt=4):
         s2, ls = lay["opts"][i]
         lh2 = int(s2 * 1.3)
         ty = t + 56 - len(ls) * lh2 / 2
-        col = MUT if (phase == "C" and not ok) else INK
         for j, l in enumerate(ls):
-            dtext(d, cx0 + 64 + 22, line_base(ty + j * lh2, lh2, s2), l, "r", s2, col)
+            dtext(d, cx0 + 64 + 22, line_base(ty + j * lh2, lh2, s2), l, "r", s2, INK)
+
+    if phase == "C":
+        fs, fl = lay["fact"]
+        flh = int(fs * 1.45)
+        fy = oy0 + 112 + 22
+        fh = 70 + len(fl) * flh + 30
+        shadow_rr(d, [XL, fy, XR, fy + fh], 30, (255, 247, 237), PRI, 3)
+        dtext(d, XL + 36, mid_base(fy + 38, 34), "परीक्षेसाठी महत्त्वाचे", "b", 34, PRI)
+        for j, l in enumerate(fl):
+            dtext(d, XL + 36, line_base(fy + 70 + j * flh, flh, fs), l, "r", fs, INK)
 
     cta_bar(d, host)
     return finish(im)
@@ -349,12 +365,12 @@ def outro_frame(bk, cfg, host):
     header(d, bk, cfg, "मोफत")
     shadow_rr(d, [XL, 340, XR, 960], 50, PRI)
     ctext(d, bk["title"], "b", 100, 460, WHITE)
-    ctext(d, bk["sub"], "b", 68, 580, SOFT)
+    ctext(d, bk["sub"], "b", 76, 580, SOFT)
     ctext(d, "1000 प्रश्न", "b", 104, 730, WHITE)
-    ctext(d, "20 प्रकरणे · मोफत ई-बुक", "r", 48, 860, SOFT)
+    ctext(d, "20 प्रकरणे · मोफत", "r", 52, 860, SOFT)
     shadow_rr(d, [XL, 1000, XR, 1330], 50, CARD, LINE, 2)
-    ctext(d, f"{bk['title']} ई-बुक मोफत वाचा", "b", 50, 1070, INK)
-    ctext(d, "लिंक: डिस्क्रिप्शन आणि चॅनेल प्रोफाईलमध्ये", "r", 34, 1140, MUT)
+    ctext(d, "संपूर्ण प्रश्नसंच मोफत वाचा", "b", 54, 1070, INK)
+    ctext(d, "लिंक: चॅनेल प्रोफाईल आणि डिस्क्रिप्शनमध्ये", "r", 34, 1140, MUT)
     d.rounded_rectangle([XL + 60, 1200, XR - 60, 1290], radius=45, fill=PRI)
     sz = 40
     for sz in [40, 36, 32, 28, 24]:
@@ -364,7 +380,7 @@ def outro_frame(bk, cfg, host):
     return finish(im)
 
 
-# ---------- text saaf karna ----------
+# ---------- text saaf karna (awaaz ke liye) ----------
 def nwords(n):
     if len(NW) != 100:
         return str(n)
@@ -394,35 +410,12 @@ def _num(m):
 
 
 def tts_prep(t):
-    t = t.replace("\n", " ")
+    t = t.replace("\n", ". ")
     t = re.sub(r"[_\.…]{2,}", " रिकामी जागा ", t)
-    t = re.sub(r"\b1ल्या\b", " पहिल्या ", t)
-    t = re.sub(r"\b2ऱ्या\b", " दुसऱ्या ", t)
-    t = re.sub(r"\b3ऱ्या\b", " तिसऱ्या ", t)
-    t = re.sub(r"\b4थ्या\b", " चौथ्या ", t)
-
-    chem = {
-        "H2SO4": "एच टू एस ओ फोर", "NaCl": "एन ए सी एल", "CaCO3": "सी ए सी ओ थ्री",
-        "H2O": "एच टू ओ", "CO2": "सी ओ टू", "O2": "ओ टू", "N2": "एन टू", "H2": "एच टू",
-    }
-    for k, v in chem.items():
-        t = re.sub(rf"\b{k}\b", f" {v} ", t)
-    t = re.sub(r"\bpH\b", " पी एच ", t)
-    t = t.replace("°C", " अंश सेल्सिअस ").replace("°F", " अंश फॅरेनहाइट ")
-    t = re.sub(r"(\d+)\s*km/h\b", r"\1 किलोमीटर प्रति तास", t, flags=re.I)
-    t = re.sub(r"(\d+)\s*km\b", r"\1 किलोमीटर", t, flags=re.I)
-    t = re.sub(r"(\d+)\s*cm\b", r"\1 सेंटीमीटर", t, flags=re.I)
-    t = re.sub(r"(\d+)\s*mm\b", r"\1 मिलीमीटर", t, flags=re.I)
-    t = re.sub(r"(\d+)\s*kg\b", r"\1 किलोग्रॅम", t, flags=re.I)
-    t = re.sub(r"(\d+)\s*mg\b", r"\1 मिलीग्रॅम", t, flags=re.I)
-
-    t = re.sub(r"\b(?:XII|XI|IX|VIII|VII|VI|IV|III|II)\b",
-               lambda m: " " + ROMAN_MAP[m.group(0)] + " ", t)
     t = re.sub(r"\d[\d,]*(?:\.\d+)?", lambda m: " " + _num(m) + " ", t)
     t = re.sub(r"\b[A-Z]{2,}\b",
                lambda m: ABBR.get(m.group(0)) or " ".join(CAPS[c] for c in m.group(0)), t)
     t = re.sub(r"\b[A-Z]\b", lambda m: CAPS[m.group(0)], t)
-
     t = t.replace("%", " टक्के ")
     t = re.sub(r"[()\[\]{}\"“”‘’'*]", " ", t)
     t = re.sub(r"\s*[-–—/]\s*", ", ", t)
@@ -431,31 +424,23 @@ def tts_prep(t):
 
 
 def sp_q(it, n):
-    q_clean = tts_prep(it["q"])
-    if not q_clean.endswith(("?", ".", "!", "।")):
-        q_clean += "?"
-    return f"प्रश्न {nwords(n)}, {q_clean}"
+    return f"प्रश्न क्रमांक {nwords(n)}. " + tts_prep(it["q"])
 
 
-def sp_opt(it, i):
-    return f"{SAY[i]}! {tts_prep(it['options'][i])}."
+def sp_o(it):
+    return " ".join(f"{SAY[i]}, {tts_prep(o)}." for i, o in enumerate(it["options"]))
 
 
 def sp_a(it):
     i = it["answer"] - 1
-    return f"बरोबर उत्तर आहे, {SAY[i]}! {tts_prep(it['options'][i])}."
+    return (f"बरोबर उत्तर, {SAY[i]}, {tts_prep(it['options'][i])}. "
+            f"परीक्षेसाठी महत्त्वाचे. {tts_prep(it.get('explanation') or '')}")
 
 
-def sp_outro(bk):
-    exam_spoken = tts_prep(bk.get("title", "SSC CHSL"))
-    return (f"असेच {exam_spoken} चे मागील वर्षांचे एक हजार प्रश्न सोडवण्यासाठी "
-            f"मोफत ई-बुक, डिस्क्रिप्शनमध्ये दिलेल्या लिंकवर वाचा! चॅनेल प्रोफाईलमध्येही लिंक आहे.")
-
-
-# ---------- voice (1. Gemini Male -> 2. Sarvam Male -> 3. Edge Male) ----------
-async def _edge(text, voice, rate, pitch, path):
+# ---------- voice ----------
+async def _edge(text, voice, rate, path):
     import edge_tts
-    await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(path)
+    await edge_tts.Communicate(text, voice, rate=rate).save(path)
 
 
 def write_audio(data, path):
@@ -470,83 +455,40 @@ def write_audio(data, path):
         w.writeframes(data)
 
 
-def _retry_after(text):
-    m = re.search(r"retry in ([\d.]+)s", text) or re.search(r'"retryDelay":\s*"(\d+)s"', text)
-    return float(m.group(1)) if m else None
-
-
-def sarvam_tts(text, path, cfg):
-    key = os.environ.get("SARVAM_API_KEY")
-    if not key:
-        raise RuntimeError("SARVAM_API_KEY nahi mila")
-    body = {
-        "text": text[:500],
-        "target_language_code": "mr-IN",
-        "speaker": cfg.get("sarvam_speaker", "shubh"),
-        "model": cfg.get("sarvam_model", "bulbul:v3"),
-        "pace": float(cfg.get("sarvam_pace", 1.28)),
-        "enable_preprocessing": True,
-    }
-    r = requests.post("https://api.sarvam.ai/text-to-speech",
-                      headers={"api-subscription-key": key, "Content-Type": "application/json"},
-                      json=body, timeout=60)
-    if r.status_code != 200:
-        raise RuntimeError(f"Sarvam HTTP {r.status_code}: {r.text[:200]}")
-    audios = r.json().get("audios") or []
-    if not audios:
-        raise RuntimeError("Sarvam audio empty")
-    with open(path, "wb") as f:
-        f.write(base64.b64decode(audios[0]))
-
-
 def gemini_tts(text, path, cfg):
-    key = os.environ.get("GEMINI_TTS_KEY") or os.environ.get("GEMINI_API_KEY")
+    key = os.environ.get("GEMINI_API_KEY")
     if not key:
-        raise RuntimeError("GEMINI_TTS_KEY / GEMINI_API_KEY workflow me nahi mila")
+        raise RuntimeError("GEMINI_API_KEY workflow me nahi mila")
     style = cfg.get("gemini_style", GSTYLE)
-    raw_models = list(cfg.get("gemini_tts_models", []))
-    for fb in ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-pro-preview-tts"]:
-        if fb not in raw_models:
-            raw_models.append(fb)
-    models = [m for m in raw_models if m not in GDEAD]
-    if not models:
-        raise RuntimeError("Gemini TTS: saare models ka quota khatam/band, Sarvam par ja rahe hain")
-    if GT["t0"] is None:
-        GT["t0"] = time.time()
+    models = cfg.get("gemini_tts_models", ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"])
     last = ""
     for model in models:
+        if model in GDEAD:
+            continue
         use_style = True
-        for attempt in range(2):
-            if time.time() - GT["t0"] > GBUDGET:
-                raise RuntimeError("Gemini TTS ka time budget khatam: " + last)
-            prompt_text = f"{style} {text}" if use_style else text
-            body = {
-                "contents": [{"role": "user", "parts": [{"text": prompt_text}]}],
-                "generationConfig": {
-                    "responseModalities": ["AUDIO"],
-                    "speechConfig": {
-                        "voiceConfig": {
-                            "prebuiltVoiceConfig": {
-                                "voiceName": cfg.get("gemini_voice", "Puck")
-                            }
-                        }
-                    },
-                },
-            }
+        for attempt in range(3):
+            part = {"text": text}
+            if use_style:
+                part["speechMetadata"] = {"style": style}
+            body = {"contents": [{"role": "user", "parts": [part]}],
+                    "generationConfig": {
+                        "responseModalities": ["AUDIO"],
+                        "speechConfig": {"voiceConfig": {
+                            "voice": cfg.get("gemini_voice", "Kore")}}}}
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                    headers={"x-goog-api-key": key}, json=body, timeout=120)
+                    headers={"x-goog-api-key": key}, json=body, timeout=180)
             except requests.RequestException as e:
                 last = f"{model} network: {e}"
-                time.sleep(4)
+                time.sleep(10)
                 continue
             if r.status_code == 200:
                 try:
                     p = r.json()["candidates"][0]["content"]["parts"][0]
                     blob = p.get("inlineData") or p.get("inline_data")
                     write_audio(base64.b64decode(blob["data"]), path)
-                    time.sleep(2.2)
+                    time.sleep(1.5)
                     return
                 except (KeyError, IndexError, TypeError):
                     last = f"{model} audio nahi mila: {r.text[:150]}"
@@ -559,43 +501,20 @@ def gemini_tts(text, path, cfg):
             if r.status_code in (403, 404):
                 GDEAD.add(model)
                 break
-            if r.status_code == 429:
-                wait = _retry_after(r.text)
-                if wait is not None and wait <= 35 and attempt == 0:
-                    time.sleep(wait + 1)
-                    continue
-                GDEAD.add(model)
-                print(f"   {model}: quota khatam, ab skip")
-                break
-            if r.status_code in (500, 503):
-                time.sleep(5 * (attempt + 1))
+            if r.status_code in (429, 500, 503):
+                time.sleep(20 * (attempt + 1))
                 continue
             break
     raise RuntimeError("Gemini TTS fail: " + last)
 
 
-def get_speed(cfg):
-    if BACKEND == "edge":
-        return max(1.18, float(cfg.get("atempo", DEFAULT_ATEMPO)))
-    if BACKEND == "gemini":
-        return 1.15
-    return 1.03  # Sarvam me pace=1.28 pehle se fast hota hai
-
-
-def tts(text, path, cfg, role="q"):
+def tts(text, path, cfg):
     if BACKEND == "gemini":
         return gemini_tts(text, path, cfg)
-    if BACKEND == "sarvam":
-        return sarvam_tts(text, path, cfg)
-    voice = cfg.get("edge_voice", EDGE_VOICE)
-    if role in ("opt", "ans"):
-        raw_rate, pitch = OPT_RATE, OPT_PITCH
-    else:
-        raw_rate, pitch = cfg.get("edge_rate", EDGE_RATE), EDGE_PITCH
     last = None
     for _ in range(3):
         try:
-            asyncio.run(_edge(text, voice, raw_rate, pitch, path))
+            asyncio.run(_edge(text, cfg["voice"], cfg.get("voice_rate", "+15%"), path))
             if os.path.getsize(path) > 1000:
                 return
         except Exception as e:
@@ -603,74 +522,72 @@ def tts(text, path, cfg, role="q"):
             time.sleep(3)
     try:
         from gtts import gTTS
-        print("  (edge-tts fail, gTTS use hua)")
+        print("  (edge-tts fail, gTTS use hua, awaaz kam natural hogi)")
         gTTS(text=text, lang="mr").save(path)
     except Exception as e:
         raise RuntimeError(f"TTS fail: {last} / {e}")
 
 
-def clean_clip(raw_audio, clean_wav, sp):
-    af = (
-        "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB:"
-        "stop_periods=-1:stop_duration=0.14:stop_threshold=-45dB,"
-        f"apad=pad_dur=0.04,atempo={sp:.3f}"
-    )
-    sh(["ffmpeg", "-y", "-i", raw_audio, "-af", af, "-ar", "44100", "-ac", "2", clean_wav])
-
-
 # ---------- sawal chunna ----------
+def repeat_ids():
+    rep = load("data/book_report.json", {}).get("duplicates_removed", [])
+    vid = {x["id"]: x.get("video") for x in load("data/final_gkgs.json", [])}
+    out = set()
+    for r in rep:
+        a, b = vid.get(r.get("removed")), vid.get(r.get("kept"))
+        if a and b and a != b:
+            out.add(r["kept"])
+    return out
+
+
+def rapid_ok(it):
+    q = it["q"]
+    e = (it.get("explanation") or "").strip()
+    return ("\n" not in q and len(q) <= 90
+            and all(len(o) <= 40 for o in it["options"])
+            and 20 <= len(e) <= 200)
+
+
 def score(it, date):
     s = sum(2 for w in HOOKS if w in it["q"])
     n = len(it["q"])
-    if 30 <= n <= 150:
+    if 20 <= n <= 90:
         s += 2
-    if "\n" in it["q"]:
-        s -= 2
     s += int(hashlib.md5((it["id"] + date).encode()).hexdigest()[:4], 16) / 65535 * 3
     return s
 
 
 def prep(it, lay, tmp, cfg, n):
-    sp = get_speed(cfg)
     base = f"{tmp}/{it['id']}"
-
-    tts(sp_q(it, n), base + "_q_raw.mp3", cfg, role="q")
-    clean_clip(base + "_q_raw.mp3", base + "_q.wav", sp)
-
-    for i in range(4):
-        tts(sp_opt(it, i), f"{base}_o{i}_raw.mp3", cfg, role="opt")
-        clean_clip(f"{base}_o{i}_raw.mp3", f"{base}_o{i}.wav", sp)
-
-    tts(sp_a(it), base + "_a_raw.mp3", cfg, role="ans")
-    clean_clip(base + "_a_raw.mp3", base + "_a.wav", sp)
-
-    dq = duration(base + "_q.wav")
-    dos = [duration(f"{base}_o{i}.wav") for i in range(4)]
-    da = duration(base + "_a.wav")
-
-    dur_a = round(dq + 0.12, 2)
-    dur_o = [round(d + 0.08, 2) for d in dos]
-    dur_c = round(max(1.8, da + 0.35), 2)
-    return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durO": dur_o,
-            "durC": dur_c, "total": dur_a + sum(dur_o) + TIMER_TOTAL + dur_c}
+    tts(sp_q(it, n), base + "_q.mp3", cfg)
+    tts(sp_o(it), base + "_o.mp3", cfg)
+    tts(sp_a(it), base + "_a.mp3", cfg)
+    dq, do, da = (duration(base + k) for k in ("_q.mp3", "_o.mp3", "_a.mp3"))
+    dur_a = round(dq + 0.7, 2)
+    dur_b = round(do + 0.6, 2)
+    dur_c = round(max(3.0, da + 1.0), 2)
+    return {"it": it, "lay": lay, "base": base, "durA": dur_a, "durB": dur_b,
+            "durC": dur_c, "total": dur_a + dur_b + TIMER + dur_c}
 
 
 def choose(items, used, cfg, tmp, date):
     os.makedirs(tmp, exist_ok=True)
-    maxsec = cfg.get("max_seconds", 75)
+    maxsec = cfg.get("max_seconds", 120)
+    rep = repeat_ids()
     cands = []
     for it in items:
-        if it["id"] in used:
+        if it["id"] in used or not rapid_ok(it):
             continue
         lay = layout(it)
         if lay:
             cands.append((score(it, date), it, lay))
-    cands.sort(key=lambda x: -x[0])
-    print(f"  screen par fit hone wale sawal: {len(cands)}")
-    chosen, subjects, total, tries = [], set(), OUTRO_MIN, 0
+    cands.sort(key=lambda x: (-(x[1]["id"] in rep), -x[0]))
+    n_rep = sum(1 for c in cands if c[1]["id"] in rep)
+    print(f"  rapid-fire layak sawal: {len(cands)} | un me repeat wale: {n_rep}")
+    chosen, subjects, total, tries = [], set(), OUTRO_MIN + 7, 0
     for diverse in (True, False):
         for sc, it, lay in cands:
-            if len(chosen) >= MAX_Q or tries >= 16:
+            if len(chosen) >= MAX_Q or tries >= 14:
                 break
             if any(c["it"]["id"] == it["id"] for c in chosen):
                 continue
@@ -680,7 +597,7 @@ def choose(items, used, cfg, tmp, date):
             try:
                 info = prep(it, lay, tmp, cfg, len(chosen) + 1)
             except Exception as e:
-                if BACKEND in ("gemini", "sarvam"):
+                if BACKEND == "gemini":
                     raise
                 print("  tts fail:", str(e)[:120])
                 continue
@@ -690,48 +607,54 @@ def choose(items, used, cfg, tmp, date):
             chosen.append(info)
             subjects.add(it.get("subject"))
             total += info["total"]
-    print(f"  {len(chosen)} sawal chune | andaaza {total:.0f} sec")
-    return chosen
+    all_rep = bool(chosen) and all(c["it"]["id"] in rep for c in chosen)
+    print(f"  {len(chosen)} sawal chune | repeat-hook: {all_rep} | andaaza {total:.0f} sec")
+    return chosen, all_rep
 
 
 # ---------- video ----------
-def seg_audio(src, delay, dur, out):
+def seg_audio(src, delay, dur, out, sp=1.0):
     ms = int(delay * 1000)
-    f = f"adelay={ms}|{ms},apad"
+    f = (f"atempo={sp:.3f}," if abs(sp - 1) > 0.01 else "") + f"adelay={ms}|{ms},apad"
     sh(["ffmpeg", "-y", "-i", src, "-af", f, "-t", str(dur),
         "-ar", "44100", "-ac", "2", out])
 
 
-def build(chosen, bk, cfg, host, tmp, out_path):
-    sp = get_speed(cfg)
+def build(chosen, repeated, bk, cfg, host, tmp, out_path):
+    sp = max(1.0, float(cfg.get("atempo", 1.0)))
     seq, aud, total = [], [], len(chosen)
     sh(["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=frequency=1200:duration=0.07",
-        "-af", "volume=0.35,apad", "-t", f"{TICK:.2f}", "-ar", "44100", "-ac", "2", f"{tmp}/tick.wav"])
+        "-af", "volume=0.35,apad", "-t", "1", "-ar", "44100", "-ac", "2", f"{tmp}/tick.wav"])
+
+    mph = f"{tmp}/hook.mp3"
+    tts(tts_prep(HOOK_REP if repeated else HOOK_NORM), mph, cfg)
+    dh = round(duration(mph) + 0.8, 2)
+    seg_audio(mph, 0.2, dh, f"{tmp}/a_hook.wav", sp)
+    hook_frame(bk, cfg, host, repeated).save(f"{tmp}/hook.png")
+    seq.append(("hook.png", dh))
+    aud.append("a_hook.wav")
+
     for n, c in enumerate(chosen, 1):
         it, lay, base = c["it"], c["lay"], c["base"]
-        seg_audio(base + "_q.wav", 0.03, c["durA"], f"{tmp}/a{n}A.wav")
-        for i in range(4):
-            seg_audio(f"{base}_o{i}.wav", 0.02, c["durO"][i], f"{tmp}/a{n}B{i}.wav")
-        seg_audio(base + "_a.wav", 0.05, c["durC"], f"{tmp}/a{n}C.wav")
-        aud += [f"a{n}A.wav"] + [f"a{n}B{i}.wav" for i in range(4)] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
+        seg_audio(base + "_q.mp3", 0.15, c["durA"], f"{tmp}/a{n}A.wav", sp)
+        seg_audio(base + "_o.mp3", 0.2, c["durB"], f"{tmp}/a{n}B.wav", sp)
+        seg_audio(base + "_a.mp3", 0.2, c["durC"], f"{tmp}/a{n}C.wav", sp)
+        aud += [f"a{n}A.wav", f"a{n}B.wav"] + ["tick.wav"] * TIMER + [f"a{n}C.wav"]
         q_frame(it, lay, n, total, "A", None, host, bk, cfg).save(f"{tmp}/q{n}A.png")
         seq.append((f"q{n}A.png", c["durA"]))
-        for i in range(4):
-            q_frame(it, lay, n, total, "B", None, host, bk, cfg, nopt=i + 1).save(f"{tmp}/q{n}B{i}.png")
-            seq.append((f"q{n}B{i}.png", c["durO"][i]))
+        q_frame(it, lay, n, total, "B", None, host, bk, cfg).save(f"{tmp}/q{n}B.png")
+        seq.append((f"q{n}B.png", c["durB"]))
         for s in range(TIMER, 0, -1):
             name = f"q{n}T{s}.png"
             q_frame(it, lay, n, total, "T", s, host, bk, cfg).save(f"{tmp}/{name}")
-            seq.append((name, round(TICK, 2)))
+            seq.append((name, 1.0))
         q_frame(it, lay, n, total, "C", None, host, bk, cfg).save(f"{tmp}/q{n}C.png")
         seq.append((f"q{n}C.png", c["durC"]))
 
-    raw_mp3 = f"{tmp}/outro_raw.mp3"
-    out_wav = f"{tmp}/outro.wav"
-    tts(sp_outro(bk), raw_mp3, cfg, role="ans")
-    clean_clip(raw_mp3, out_wav, sp)
-    od = round(max(OUTRO_MIN, duration(out_wav) + 0.45), 2)
-    seg_audio(out_wav, 0.05, od, f"{tmp}/a_out.wav")
+    mp3 = f"{tmp}/outro.mp3"
+    tts(tts_prep(OUTRO_TEXT), mp3, cfg)
+    od = round(max(OUTRO_MIN, duration(mp3) + 1.0), 2)
+    seg_audio(mp3, 0.2, od, f"{tmp}/a_out.wav", sp)
     aud.append("a_out.wav")
     outro_frame(bk, cfg, host).save(f"{tmp}/outro.png")
     seq.append(("outro.png", od))
@@ -749,7 +672,6 @@ def build(chosen, bk, cfg, host, tmp, out_path):
     sh(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
         "-i", f"{tmp}/all.wav", "-vf", "fps=30,format=yuv420p",
         "-c:v", "libx264", "-preset", "medium", "-crf", "23",
-        "-af", "highpass=f=80,equalizer=f=160:t=q:w=1.2:g=2.5,equalizer=f=3000:t=q:w=1.2:g=2.2,equalizer=f=6500:t=q:w=2.0:g=-2.0,loudnorm=I=-16:TP=-1.5:LRA=11",
         "-c:a", "aac", "-b:a", "128k", "-shortest",
         "-movflags", "+faststart", out_path])
     dur = duration(out_path)
@@ -759,10 +681,6 @@ def build(chosen, bk, cfg, host, tmp, out_path):
 
 
 # ---------- YouTube ----------
-class UploadLimit(Exception):
-    """YouTube ne channel ki 24 ghante ki upload seema laga di (uploadLimitExceeded)."""
-
-
 def access_token():
     r = requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": os.environ["GOOGLE_CLIENT_ID"],
@@ -774,9 +692,9 @@ def access_token():
     return r.json()["access_token"]
 
 
-def upload(tok, path, title, desc, publish_at, exam_tag="SSC CHSL"):
+def upload(tok, path, title, desc, publish_at):
     meta = {"snippet": {"title": title[:100], "description": desc,
-                        "tags": [exam_tag, "Marathi", "PYQ", "Shorts",
+                        "tags": ["SSC CHSL", "Marathi", "PYQ", "Shorts",
                                  "Marathi Exam PYQ", "GK GS"],
                         "categoryId": "27", "defaultLanguage": "mr",
                         "defaultAudioLanguage": "mr"},
@@ -789,8 +707,6 @@ def upload(tok, path, title, desc, publish_at, exam_tag="SSC CHSL"):
                                "Content-Type": "application/json; charset=UTF-8"},
                       data=json.dumps(meta, ensure_ascii=False).encode("utf-8"), timeout=60)
     if r.status_code != 200:
-        if "uploadLimitExceeded" in r.text:
-            raise UploadLimit(r.text[:200])
         raise RuntimeError(f"upload start {r.status_code}: {r.text[:400]}")
     with open(path, "rb") as f:
         r2 = requests.put(r.headers["Location"], data=f,
@@ -874,27 +790,24 @@ def main():
             print(sid, ": E-book abhi publish nahi hui, Shorts nahi bane")
             failed += 1
             continue
-        host = urlparse(SITE_URL).netloc
+        host = urlparse(url).netloc
         print(f"[{sid}] book={key}")
         tmp = f"tmp/{slot['name']}"
         try:
-            # Strict priority: 1st Gemini Male -> 2nd Sarvam Male -> 3rd Edge Male
-            backends = ["gemini"]
-            if os.environ.get("SARVAM_API_KEY"):
-                backends.append("sarvam")
-            backends.append("edge")
-
+            backends = [cfg.get("tts", "edge")]
+            if backends[0] != "edge":
+                backends.append("edge")
             out = f"out/{sid}.mp4"
-            chosen, last_err = None, None
+            chosen, repeated, last_err = None, False, None
             for be in backends:
                 BACKEND = be
                 try:
                     shutil.rmtree(tmp, ignore_errors=True)
-                    chosen = choose(book_items(bk["data"]), set(used.get(key, [])),
-                                    cfg, tmp, date)
+                    chosen, repeated = choose(book_items(bk["data"]),
+                                              set(used.get(key, [])), cfg, tmp, date)
                     if len(chosen) < MIN_Q:
-                        raise RuntimeError("3 sawal bhi nahi mile")
-                    build(chosen, bk, cfg, host, tmp, out)
+                        raise RuntimeError("3 sawal nahi mile (explanation wale chhote sawal kam hain)")
+                    build(chosen, repeated, bk, cfg, host, tmp, out)
                     print(f"  awaaz: {be}")
                     break
                 except Exception as e:
@@ -902,31 +815,25 @@ def main():
                     print(f"  [{be}] fail: {str(e)[:300]}")
             if not chosen:
                 raise last_err or RuntimeError("video nahi bani")
-
             tok = tok or access_token()
-            tag_exam = re.sub(r"[^A-Za-z0-9]", "", bk["title"])
-            title = f"{bk['title']} {bk['sub']} PYQ – {len(chosen)} प्रश्न, किती बरोबर? #Shorts"
-            desc = (f"📚 संपूर्ण 1000 प्रश्नांची {bk['title']} ई-बुक मोफत वाचा 👉 {SITE_URL}\n\n"
-                    f"या व्हिडिओमधील {bk['title']} ({bk['sub']}) चे प्रश्न आमच्या मोफत मराठी ई-बुकमधील आहेत. "
-                    f"प्रकरणानुसार सराव करा आणि उत्तर लगेच तपासा.\n\n"
-                    f"🌐 वेबसाइट: {SITE_URL}\n\n"
-                    f"#{tag_exam} #MarathiExamPyq #Shorts #PYQ #GKGS")
+            if repeated:
+                title = f"{bk['title']} GK – वारंवार रिपीट होणारे 3 प्रश्न, किती येतात? #Shorts"
+            else:
+                title = f"{bk['title']} GK – मागील पेपरमधील 3 प्रश्न, किती येतात? #Shorts"
+            desc = (f"📚 संपूर्ण 1000 PYQ प्रश्नसंच मोफत वाचा 👉 {url}\n\n"
+                    f"या व्हिडिओमधील प्रश्न त्याच प्रश्नसंचातील आहेत. "
+                    f"प्रकरणानुसार सराव करा, उत्तर लगेच तपासा.\n\n"
+                    f"#SSCCHSL #MarathiExamPyq #Shorts #PYQ #GKGS")
             at = publish_at(date, slot["ist"])
-            vid = upload(tok, out, title, desc, at, exam_tag=bk["title"])
+            vid = upload(tok, out, title, desc, at)
             print("  upload ho gaya:", vid)
             ids = [c["it"]["id"] for c in chosen]
             used.setdefault(key, []).extend(ids)
             log.append({"slot": sid, "video": vid, "book": key, "ids": ids, "at": at,
-                        "text": f"📚 संपूर्ण 1000 प्रश्नांची {bk['title']} ई-बुक मोफत वाचा 👉 {SITE_URL}",
+                        "text": f"📚 संपूर्ण 1000 PYQ प्रश्नसंच मोफत वाचा 👉 {url}",
                         "commented": False})
             save("data/used_in_shorts.json", used)
             save("data/shorts_log.json", log)
-        except UploadLimit:
-            print("  YouTube upload seema (uploadLimitExceeded): is channel par 24 ghante ki limit lag gayi hai.")
-            print("  Baaki slots abhi nahi banenge. 24 ghante baad run dobara chalao.")
-            print(f"  Video file Actions ke 'shorts' artifact me hai: {out}")
-            failed += 1
-            break
         except Exception:
             traceback.print_exc()
             failed += 1
