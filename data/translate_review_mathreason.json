@@ -74,7 +74,7 @@
   {
     "id": "f02341470f84",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "दिए गए समूह को बाएं से दाएं पढ़ने पर, ऐसे कितने व्यंजन हैं जिनके ठीक बाद एक स्वर आता है?\n(Left) ATGH@7DOGKI7#PE41D&GOH4@31KMBUCD (Right)",
     "options": [
       "4",
@@ -86,7 +86,7 @@
   {
     "id": "2839b2e93ef2",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "In the following question, select the odd word pair from the given alternatives.\nनिम्नलिखित प्रश्न में, दिए गए विकल्पों में से बेजोड़ शब्द युग्म का चयन कीजिए।\n1) Architect - Design / वास्तुकार - डिज़ाइन\n2) Furniture - Wood / फर्नीचर - लकड़ी\n3) Shoes - Leather / जूते - चमड़ा\n4) Clothes - Fiber / कपड़े - फाइबर",
     "options": [
       "1) Architect - Design / वास्तुकार - डिज़ाइन",
@@ -98,7 +98,7 @@
   {
     "id": "262be43ca334",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Q2. The position of how many letters will change if each of the letters in the word 'CORNFLAKES' is re-arranged in the English alphabetical order from left to right? यदि शब्द 'CORNFLAKES' के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में बाएं से दाएं पुनर्व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति बदल जाएगी? 1) Nine / नौ 2) Seven / सात 3) Eight / आठ 4) Ten / दस",
     "options": [
       "Nine / नौ",
@@ -109,8 +109,8 @@
   },
   {
     "id": "b057345e86ce",
-    "why": "options me English shabd",
-    "tries": 4,
+    "why": "sawal me English shabd",
+    "tries": 5,
     "q": "Q8. In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. No T is R. II. Some K are R. III. No T is J. Conclusions: I. No K is J. II. Some J are not T. III. Some R are J. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both II and III follow / निष्कर्ष II और III दोनों अनुसरण करते हैं 4) Both I and III follow / निष्कर्ष I और III दोनों अनुसरण करते हैं",
     "options": [
       "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
@@ -121,8 +121,8 @@
   },
   {
     "id": "51bcb92d4deb",
-    "why": "options me English shabd",
-    "tries": 4,
+    "why": "sawal me English shabd",
+    "tries": 5,
     "q": "Q12. In this question, two statements, I and II, have been given. These statements maybe independent causes, or effects of independent causes or a common cause. One of the statements maybe the effect of the other statement. Read both the statements and select the correct answer. I. Most teachers of school X have left the school and joined school Y. II. The football team of school X has won the champion's trophy in the inter-city football championship. 1) Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं। 2) I is the cause and II is its possible effect. / I कारण है और II इसका संभावित प्रभाव है। 3) II is the cause and I is its possible effect. / II कारण है और I इसका संभावित प्रभाव है। 4) Both I and II are effects of a common cause. / I और II दोनों एक सामान्य कारण के प्रभाव हैं।",
     "options": [
       "Both I and II are effects of independent causes. / I और II दोनों स्वतंत्र कारण के प्रभाव हैं।",
@@ -134,7 +134,7 @@
   {
     "id": "1da6982aa3af",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Q17. Select the word-pair in which the two words are related in the same way as the two words in the following word-pair. Paleontology : Fossils :: ? : ? उस शब्द-युग्म का चयन कीजिए, जिसमें दोनों शब्द उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित शब्द-युग्म के दोनों शब्द संबंधित हैं। 1) Meteorology : Insects / मीटरोलॉजी : कीट 2) Entomology : Cells / एंटोमोलॉजी : कोशिकाएं 3) Pathology : Disease / पैथोलॉजी : रोग 4) Cryology : Organ / क्रायोलॉजी : अंग",
     "options": [
       "Meteorology : Insects / मीटरोलॉजी : कीट",
@@ -145,8 +145,8 @@
   },
   {
     "id": "7dbcbbbf64b1",
-    "why": "numbers badle",
-    "tries": 4,
+    "why": "sawal Devanagari me nahi",
+    "tries": 5,
     "q": "Q22. In the question a statement is given followed by two conclusions numbered I and II. You have to take the statements to be true even if they seem to be at variance from commonly known facts. Read the given conclusions, if any, follow from the given statement. Statements: Only brilliant mathematicians were invited to the science award programme. A person who does not know classical probability is not a brilliant mathematician. Conclusion I: All the mathematicians invited to the science prize program knew classical probability. Conclusion II: The mathematician who did not have knowledge of classical probability was not invited to the award function. 1) Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है 2) Only conclusion II follows / केवल निष्कर्ष II अनुसरण करता है 3) Both I and II follow / I और II दोनों अनुसरण करते हैं 4) Neither I nor II follows / न तो I और न ही II अनुसरण करता है",
     "options": [
       "Only conclusion I follows / केवल निष्कर्ष I अनुसरण करता है",
@@ -158,7 +158,7 @@
   {
     "id": "12ce0cb5b03d",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Simplify / सरल कीजिए: (1 + tan^2(x)) × (sec(x) - tan(x)) / (1 + cot^2(x)) × (sec(x) + tan(x))",
     "options": [
       "1 / (1 + sin(x))",
@@ -169,8 +169,8 @@
   },
   {
     "id": "8715a080ad77",
-    "why": "sawal me English shabd",
-    "tries": 4,
+    "why": "sawal Devanagari me nahi",
+    "tries": 5,
     "q": "If sinθ = 7/25, find cos^2θ.",
     "options": [
       "576/625",
@@ -181,8 +181,8 @@
   },
   {
     "id": "d9b155dcc87a",
-    "why": "sawal me English shabd",
-    "tries": 4,
+    "why": "sawal Devanagari me nahi",
+    "tries": 5,
     "q": "In a right triangle ABC, right-angled at B, if tan A = 1, what is the value of 2 sin A cos A?",
     "options": [
       "2",
@@ -193,8 +193,8 @@
   },
   {
     "id": "6bd9ba3f3b48",
-    "why": "sawal me English shabd",
-    "tries": 3,
+    "why": "sawal Devanagari me nahi",
+    "tries": 4,
     "q": "Q4. Directions: Select the related word from the given alternatives.\nFan : Wings :: Wheel : ?\nनिर्देश: दिए गए विकल्पों में से संबंधित शब्द चुनिए।\nFan : Wings :: Wheel : ?",
     "options": [
       "Air",
@@ -205,8 +205,8 @@
   },
   {
     "id": "cead6a15cc71",
-    "why": "sawal me English shabd",
-    "tries": 3,
+    "why": "sawal Devanagari me nahi",
+    "tries": 4,
     "q": "The length, breadth and height of a cuboid are in ratio of 3 : 4 : 5. If the volume of the cuboid is 1620 m3, find the total surface area of the cuboid.",
     "options": [
       "423 m²",
@@ -216,21 +216,9 @@
     ]
   },
   {
-    "id": "ead64c457066",
-    "why": "sawal me English shabd",
-    "tries": 2,
-    "q": "How many such symbols are there each of which is immediately preceded by an odd number and also immediately followed by an even number?\nऐसे कितने प्रतीक हैं जिनमें से प्रत्येक के ठीक पहले एक विषम संख्या और ठीक बाद एक सम संख्या है?\n(Left / बाएं) 9 7 * 8 6 4 = 3 1 4 @ 5 8 @ 2 9 % 3 6 8 7 & 1 3 + 4 5 (Right / दाएं)",
-    "options": [
-      "3",
-      "1",
-      "None",
-      "2"
-    ]
-  },
-  {
     "id": "d832ff46492d",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "In a certain code language, 'finish the water' is coded as 'mb tk zb' and 'water or juice' is coded as 'kj zb mb'. How is 'water' coded in the given language?\nएक निश्चित कोड भाषा में, 'finish the water' को 'mb tk zb' के रूप में कोडित किया जाता है और 'water or juice' को 'kj zb mb' के रूप में कोडित किया जाता है। दी गई कोड भाषा में 'water' को कैसे कोडित किया जाएगा ?",
     "options": [
       "zb",
@@ -241,8 +229,8 @@
   },
   {
     "id": "a06799ffd9a5",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "arth: Shoes translated as old (जुने) instead of shoes (बूट).",
+    "tries": 3,
     "q": "Statements / कथन:\nSome peanuts are engines. / कुछ मूंगफली इंजन हैं।\nAll coats are shoes. / सभी कोट जूते हैं।\nAll shoes are engines. / सभी जूते इंजन हैं।\nConclusions / निष्कर्ष:\n(I) All coats are engines. / सभी कोट इंजन हैं।\n(II) Some peanuts are coats. / कुछ मूंगफली कोट हैं।",
     "options": [
       "Both conclusions (I) and (II) follow. / दोनों निष्कर्ष (I) और (II) अनुसरण करते हैं।",
@@ -252,33 +240,9 @@
     ]
   },
   {
-    "id": "23489e435b27",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
-    "q": "Statements / कथन:\nAll cakes are breads. / सभी केक ब्रेड हैं।\nAll cakes are pastries. / सभी केक पेस्ट्री हैं।\nConclusions / निष्कर्ष:\n(I) Some breads are pastries. / कुछ ब्रेड पेस्ट्री हैं।\n(II) All pastries are cakes. / सभी पेस्ट्री केक हैं।",
-    "options": [
-      "Both conclusions (I) and (II) follow. / दोनों निष्कर्ष (I) और (II) अनुसरण करते हैं।",
-      "Only conclusion (I) follows. / केवल निष्कर्ष (I) अनुसरण करता है।",
-      "Only conclusion (II) follows. / केवल निष्कर्ष (II) अनुसरण करता है।",
-      "Neither conclusion (I) nor (II) follows. / न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है।"
-    ]
-  },
-  {
-    "id": "0073670de2b6",
-    "why": "numbers badle",
-    "tries": 2,
-    "q": "A jogger jogs 130 m East, then turns South and jogs 75 m, then turns East and jogs 25 m, then turns to his left and jogs 75 m. What is the distance between starting and ending position.\nएक धावक 130 मीटर पूर्व की ओर दौड़ता है, फिर दक्षिण की ओर मुड़ता है और 75 मीटर दौड़ता है, फिर पूर्व की ओर मुड़ता है और 25 मीटर दौड़ता है, फिर अपनी बाईं ओर मुड़ता है और 75 मीटर दौड़ता है। शुरू और अंत की स्थिति के बीच की दूरी क्या है?\n1) 154 East / 154 पूर्व\n2) 155 East / 155 पूर्व\n3) 135 West / 135 पश्चिम\n4) 165 West / 165 पश्चिम",
-    "options": [
-      "1) 154 East / 154 पूर्व",
-      "2) 155 East / 155 पूर्व",
-      "3) 135 West / 135 पश्चिम",
-      "4) 165 West / 165 पश्चिम"
-    ]
-  },
-  {
     "id": "f98a15ee8d18",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Read the given question and decide which of the following statements is/are sufficient to answer the question.\nQuestion: Which word represents 'Give' in the code language?\nStatements:\n1. Give me some tea is written as 'De min to te'\n2. 'Please Give' is written as 'plea De'\n1) Statement 1 alone is sufficient. / केवल कथन 1 पर्याप्त है।\n2) Statement 2 alone is sufficient. / केवल कथन 2 पर्याप्त है।\n3) Statement 1 and 2 together are sufficient. / कथन 1 और 2 दोनों एक साथ पर्याप्त हैं।\n4) Statements 1 and 2 together are insufficient. / कथन 1 और 2 एक साथ अपर्याप्त हैं।",
     "options": [
       "1) Statement 1 alone is sufficient. / केवल कथन 1 पर्याप्त है।",
@@ -290,7 +254,7 @@
   {
     "id": "eae1139d3808",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "If in a particular code, 'hin fin bin' means 'mangoes are sweet', 'din cin' means 'fresh fruits' and 'bin gin cin' means 'fruits are eatables' in the same code. How will 'eatables are fresh fruits' be written?\nयदि किसी विशेष कोड में, 'hin fin bin' से तात्पर्य है 'mangoes are sweet', 'din cin' से तात्पर्य है 'fresh fruits' और 'bin gin cin' से तात्पर्य है 'fruits are eatables' उसी कोड में 'eatables are fresh fruits' को कैसे लिखा जाएगा?\n1) gin bin din cin\n2) din cin bin cin\n3) din cin din fin\n4) din cin din cin",
     "options": [
       "1) gin bin din cin",
@@ -301,8 +265,8 @@
   },
   {
     "id": "d43336a5cd0f",
-    "why": "sawal me English shabd",
-    "tries": 2,
+    "why": "sawal Devanagari me nahi",
+    "tries": 3,
     "q": "Pointing to a girl, a man said \"She is the only daughter of my father-in-law's only daughter\". How is the man related to that girl?\nएक लड़की की ओर इशारा करते हुए, एक व्यक्ति ने कहा \"वह मेरे ससुर की एकमात्र पुत्री की एकमात्र पुत्री है\"। व्यक्ति उस लड़की से किस प्रकार से संबंधित है?\n1) Brother / भाई\n2) Father / पिता\n3) Son / पुत्र\n4) Son-in-law / दामाद",
     "options": [
       "1) Brother / भाई",
@@ -313,8 +277,8 @@
   },
   {
     "id": "0731c077eb1e",
-    "why": "ajeeb akshar",
-    "tries": 2,
+    "why": "sawal Devanagari me nahi",
+    "tries": 3,
     "q": "A is D's father's father. C is sister of E who is only son of A. D and B are sisters. F is B's mother. What is the relation of B to A?\nA, D के पिता के पिता हैं। C, E की बहन है, जो A का इकलौता पुत्र है। D और B बहने हैं, F, B की माता है। B का A से क्या संबंध है?",
     "options": [
       "COUSIN",
@@ -326,7 +290,7 @@
   {
     "id": "7d5f955030c3",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "In a certain code language, 'They play Football' is written as 'po la ta', 'they like playing' is written as 'la to zu', 'Football is best game' is written as 'xu po ba cu'. How will 'Football' be written in that language?",
     "options": [
       "po",
@@ -337,8 +301,8 @@
   },
   {
     "id": "5721e22ae25e",
-    "why": "sawal me English shabd",
-    "tries": 1,
+    "why": "sawal Devanagari me nahi",
+    "tries": 2,
     "q": "'Tame' is related to 'Wild' in the same way as 'Adjacent' is related to '____'.",
     "options": [
       "Close / बंद",
@@ -349,8 +313,8 @@
   },
   {
     "id": "d5c69dc1a065",
-    "why": "sawal me English shabd",
-    "tries": 1,
+    "why": "sawal Devanagari me nahi",
+    "tries": 2,
     "q": "'Simple' is related to 'Basic' in the same way as 'Difficult' is related to '____'.",
     "options": [
       "Trivial / तुच्छ",
@@ -360,27 +324,267 @@
     ]
   },
   {
-    "id": "16026dcb2267",
-    "why": "sawal Devanagari me nahi",
+    "id": "3a3ad48f5456",
+    "why": "arth: Grammatically incorrect Marathi phrasing in question ('त्या कार्य')",
     "tries": 1,
-    "q": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of :: :\n# : ACG :: CEI : %\n1. # = WYC, % = GIK\n2. # = WYC, % = KIM\n3. # = XYC, % = GIM\n4. # = WYC, % = GIM",
+    "q": "A और B मिलकर एक कार्य को 30 दिनों में पूरा कर सकते हैं। C के साथ मिलकर वे उसी कार्य को 24 दिनों में पूरा कर सकते हैं। C अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
     "options": [
-      "# = WYC, % = GIK",
-      "# = WYC, % = KIM",
-      "# = XYC, % = GIM",
-      "# = WYC, % = GIM"
+      "150 दिन",
+      "120 दिन",
+      "96 दिन",
+      "90 दिन"
     ]
   },
   {
-    "id": "03a104dca07e",
-    "why": "options me English shabd",
+    "id": "355dd3d9ad55",
+    "why": "arth: Source asks when B left, Marathi asks when A left",
     "tries": 1,
-    "q": "1 x 3 x 5 x 7 x 9 x 11 x 13 x ................. x 47 शून्य की संख्या",
+    "q": "A तथा B किसी काम को क्रमशः 10 तथा 15 दिन में पूरा करते हैं। A तथा B काम को एक साथ शुरू करते हैं किन्तु कुछ समय बाद B काम छोड़ देता है और पूरा काम 9 दिनों में समाप्त हो जाता है। ज्ञात करें A ने काम को कितने दिन बाद छोड़ा?",
     "options": [
+      "12 दिन",
+      "4 दिन",
+      "15 दिन",
+      "10 दिन"
+    ]
+  },
+  {
+    "id": "df9a1525d96e",
+    "why": "sawal Hindi me hai",
+    "tries": 1,
+    "q": "A व B किसी काम को 10 दिन और 15 दिन में कर सकते हैं दोनों बारी - 2 से कार्य करते हैं यदि कार्य की शुरुआत B करता है तो ज्ञात करें कार्य समाप्त होने में कितना समय लगेगा?",
+    "options": [
+      "12",
+      "15",
+      "20",
+      "25"
+    ]
+  },
+  {
+    "id": "d21b277188c5",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "What is missing term in the following series? 2,22,32,42,57,87,162,?",
+    "options": [
+      "387",
+      "356",
+      "365",
+      "378"
+    ]
+  },
+  {
+    "id": "a46fb9184c77",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Complete the analogy. AGHL : CIJN :: DQMZ : ?",
+    "options": [
+      "ESOB",
+      "XSOP",
+      "FSOB",
+      "FSBO"
+    ]
+  },
+  {
+    "id": "a8101815c316",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Statements: I. Some namkeen are pizza. II. No pizza is biscuit. Conclusion: I. No biscuit is namkeen. II. No biscuit is pizza. III. Some pizza are not biscuit.",
+    "options": [
+      "Only conclusion III follows",
+      "Both conclusions II and III follow",
+      "Both conclusions I and III follow",
+      "All conclusion follows"
+    ]
+  },
+  {
+    "id": "20e5e053f3bb",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "If in a code A = 26, B = 25, ..., Z = 1, what is the code for PEN?",
+    "options": [
+      "11, 22, 13",
+      "10, 22, 13",
+      "11, 21, 12",
+      "11, 22, 12"
+    ]
+  },
+  {
+    "id": "015d140e9651",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Statements: Some kites are rocks. All rocks are stones. Conclusion: Itleast some kites are stones. All stones are rocks.",
+    "options": [
+      "Both conclusions (I) and (II) follow.",
+      "Neither conclusion (I) nor (II) follows.",
+      "Only conclusion (II) follows.",
+      "Only conclusion (I) follows."
+    ]
+  },
+  {
+    "id": "5adb1ac8872c",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In this question which one set of letters when sequentially placed at the gaps in the given letter series shall complete it? _ _ AZ _ N _ MA _ O _ AM _ _ O _ _ A _ O",
+    "options": [
+      "OANMNMAZAZO",
+      "MOAZNAZNMZN",
+      "OANZAMANNZM",
+      "MOAANZMANNZ"
+    ]
+  },
+  {
+    "id": "54176cca5ecd",
+    "why": "arth: Canberra was mistranslated as Canada",
+    "tries": 1,
+    "q": "Complete the analogy. Canberra : Australia :: Nairobi : ?",
+    "options": [
+      "Lagos",
+      "Nigeria",
+      "Kuwait",
+      "Kenya"
+    ]
+  },
+  {
+    "id": "dc8b2c636979",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term.\nTouch : Push :: Speak : ?",
+    "options": [
+      "Shout",
+      "Crime",
+      "Error",
+      "Sad"
+    ]
+  },
+  {
+    "id": "2eeac36581be",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "FLUIDITY : YUTLIIFD :: IMPROVISE : ?",
+    "options": [
+      "ORPMIESIV",
+      "VSRPOMIIE",
+      "VRPSOIIIME",
+      "PMIVORESI"
+    ]
+  },
+  {
+    "id": "719c3c537c97",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In the following question, select the odd word from the given alternatives.\n1) Volume / आयतन : लीटर\n2) Time / समय : सेकण्ड\n3) Resistance / प्रतिरोध : ओम\n4) Pressure / दाब : बैरोमीटर",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "7279cd2e1a43",
+    "why": "akshar/script galat",
+    "tries": 1,
+    "q": "Here some problem or solution of the problem is given in the statement you have to choose the appropriate logical deduction for given statement.\nStatement:\nUrban areas have expanded rapidly, but public transport has not kept pace. As a result, traffic congestion and air pollution have increased. Experts recommend massive investments in metro lines, electric buses, and last-mile connectivity to address urban mobility challenges.\nConclusions:\nI. The lack of adequate public transport contributes to pollution in cities.\nII. Improving public transport can reduce urban mobility problems.\nIII. Urban growth is always a negative phenomenon.\nWhich conclusion necessarily follows?\nयहाँ आपको कथन में किसी समस्या या उसके समाधान के बारे में दिया गया है, आपको दिए गए कथन के लिए उपयुक्त तार्किक निष्कर्ष चुनना है।\nकथन:\nशहरी क्षेत्रों का तेजी से विस्तार हुआ है, लेकिन सार्वजनिक परिवहन उस गति से विकसित नहीं हुआ है। परिणामस्वरूप, ट्रैफिक जाम और वायु प्रदूषण बढ़ गया है। विशेषज्ञों ने शहरी गतिशीलता की चुनौतियों से निपटने के लिए मेट्रो लाइन, इलेक्ट्रिक बसें और अंतिम-मील कनेक्टिविटी में बड़े निवेश की सिफारिश की है।\nनिष्कर्ष:\nI. शहरों में अपर्याप्त सार्वजनिक परिवहन प्रदूषण में योगदान देता है।\nII. सार्वजनिक परिवहन को बेहतर बनाकर शहरी गतिशीलता की समस्याओं को कम किया जा सकता है।\nIII. शहरी विकास हमेशा नकारात्मक होता है।\nकौन-सा निष्कर्ष आवश्यक रूप से अनुसरण करता है?",
+    "options": [
+      "Only I follows",
+      "I and II follow",
+      "Only III follows",
+      "All follow"
+    ]
+  },
+  {
+    "id": "0d95856cc721",
+    "why": "arth: Option 4 contains Hindi word दोनों instead of Marathi दोनों/दोघे",
+    "tries": 1,
+    "q": "Each item describes a situation and is followed by four possible responses. Indicate the response you find most appropriate. Choose only one response for each item. The responses will be evaluated based on the level of appropriateness for the given situation.\nNisha is choosing between two job offers. One offers a high salary but requires frequent travel and overtime. The other offers flexible hours, remote work, and a moderate salary. Nisha values work-life balance and spends weekends with her family. Which job should she take?\nप्रत्येक वस्तु में एक स्थिति का वर्णन किया गया है और उसके बाद चार संभावित उत्तर दिए गए हैं। उस उत्तर का संकेत करें जिसे आप सबसे उपयुक्त पाते हैं। प्रत्येक वस्तु के लिए केवल एक उत्तर चुनें। प्रतिक्रियाओं का मूल्यांकन दी गई स्थिति के लिए उपयुक्तता के स्तर के आधार पर किया जाएगा।\nनिशा दो नौकरी प्रस्तावों के बीच चयन कर रही है। एक उच्च वेतन प्रदान करता है लेकिन बार-बार यात्रा और ओवरटाइम की आवश्यकता है। दूसरा लचीले घंटे, दूरस्थ कार्य और एक मध्यम वेतन प्रदान करता है। निशा कार्य-जीवन संतुलन को महत्व देती है और सप्ताहांत अपने परिवार के साथ बिताती है। उसे कौन सी नौकरी लेनी चाहिए?",
+    "options": [
+      "High-salary job with travel",
+      "Moderate-salary job with flexibility",
+      "Take both jobs part-time",
+      "Reject both and wait for another offer"
+    ]
+  },
+  {
+    "id": "bbf74fbaefd6",
+    "why": "arth: Contains Hindi/English mix word 'बीच' instead of Marathi 'दरम्यान'",
+    "tries": 1,
+    "q": "In a row of 30 students, Ravi is 12th from the left and Priya is 8th from the right. How many students are sitting between Ravi and Priya?\n30 छात्रों की एक पंक्ति में, रवि बाएं से 12वें स्थान पर है और प्रिया दाएं से 8वें स्थान पर है। रवि और प्रिया के बीच कितने छात्र हैं?",
+    "options": [
+      "8",
       "9",
       "10",
-      "15",
-      "Not."
+      "11"
+    ]
+  },
+  {
+    "id": "998a591c070e",
+    "why": "arth: Contains Hindi/English mix word 'बीच' instead of Marathi 'दरम्यान'",
+    "tries": 1,
+    "q": "In a row of 80 students, if Arun is 23rd from the left and there are 18 students between Arun and Bharat, what is Bharat's position from the right end? (Bharat is to the right of Arun)\n80 छात्रों की एक पंक्ति में, यदि अरुण बाएं से 23वें स्थान पर है तथा अरुण और भारत के बीच 18 छात्र हैं, तो दाएं छोर से भारत का स्थान क्या है? (भरत, अरुण के दाएं हैं)",
+    "options": [
+      "38",
+      "39",
+      "40",
+      "41"
+    ]
+  },
+  {
+    "id": "5d9d463e09ec",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "In this question some conditions or circumstances is provided to you, you have to make logical judgement according to mentioned circumstances and mark the correct judgement for question.\nAn IT company discovers a minor security breach in one of its user databases. No major data has been compromised, but it could become serious if not handled properly. The management must decide how to proceed without causing unnecessary panic among users.",
+    "options": [
+      "Hide the issue and hope it doesn't escalate.",
+      "Publicly announce a major crisis to alert all users.",
+      "Quietly patch the vulnerability and release a generic security update.",
+      "Inform users transparently about the breach and the steps taken to fix it."
+    ]
+  },
+  {
+    "id": "13586e14a1a7",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Find the next element that replace the ? Logically\n7, 24, 58, 126, ?\nउस अगले तत्व को ज्ञात करें जो तार्किक रूप से ? को प्रतिस्थापित करता है।\n7, 24, 58, 126, ?",
+    "options": [
+      "252",
+      "262",
+      "273",
+      "264"
+    ]
+  },
+  {
+    "id": "ca1260634c7d",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Find the next element that replace the ? Logically\n9, 28, 66, 142, ?\nउस अगले तत्व को ज्ञात करें जो तार्किक रूप से ? को प्रतिस्थापित करता है।\n9, 28, 66, 142, ?",
+    "options": [
+      "309",
+      "294",
+      "289",
+      "301"
+    ]
+  },
+  {
+    "id": "cd412995b380",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In three of the following pairs are same by same pattern except one pair. Which pair does not follow this pattern?\nनिम्नलिखित तीन युग्मों में से एक युग्म को छोड़कर शेष सभी युग्म समान पैटर्न का अनुसरण करते हैं। कौन-सा युग्म इस पैटर्न का अनुसरण नहीं करता है?\n18 : 13",
+    "options": [
+      "18 : 13",
+      "30 : 24",
+      "34 : 29",
+      "27 : 22"
+    ]
+  },
+  {
+    "id": "56c53d9bf5a6",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "You notice your co-worker is unusually quiet and withdrawn during meetings, after being very active previously. What is the most socially intelligent approach?\nआप देखते हैं कि आपका सहकर्मी, जो पहले बहुत सक्रिय था, अब मीटिंग्स में असामान्य रूप से चुप और अलग-थलग रहता है। सबसे सामाजिक रूप से समझदारी भरा तरीका क्या होगा?",
+    "options": [
+      "Privately check in with them asking if they're okay and offering support",
+      "Publicly ask why they are not contributing like before",
+      "Ignore it; they will open up if ready",
+      "Tell the manager they are underperforming"
     ]
   }
 ]

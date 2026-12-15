@@ -3343,5 +3343,755 @@
     "answer": 4,
     "explanation": "योग में छोटी संख्या वाले शून्य गिने जाते हैं, 1200 में कम से कम 2 शून्य हैं।",
     "topic": "Number System"
+  },
+  {
+    "id": "b4d107fd6e60",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A एक काम को 5 दिनों में कर सकता है और B उसी काम को 10 दिनों में पूरा करता है। दोनों मिलकर उस काम को कितने दिनों में पूरा करेंगे?",
+    "options": [
+      "5 दिन",
+      "3 सही 1/3 दिन",
+      "3 दिन",
+      "6 दिन"
+    ],
+    "answer": 2,
+    "explanation": "LCM विधि द्वारा दोनों की क्षमता निकालकर कुल काम में भाग दिया जाता है।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "1c6b357a7ce4",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A एक काम 10 दिन में करता है और B वही काम 15 दिन में करता है। दोनों मिलकर वही काम कितने दिन में करेंगे?",
+    "options": [
+      "5 दिन",
+      "6 दिन",
+      "8 दिन",
+      "9 दिन"
+    ],
+    "answer": 2,
+    "explanation": "LCM निकालकर क्षमता से भाग देने पर 6 दिन उत्तर आता है।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "0cbf5c519c8f",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A और B दोनों मिलकर किसी काम को 72 दिनों में करता है, B और C मिलकर उसी काम को 120 दिनों में करता है एवं A और C मिलकर उसी काम को 90 दिनों में करता है तो A अकेला उस काम को कितने दिन में करेगा?",
+    "options": [
+      "120",
+      "90",
+      "220",
+      "125"
+    ],
+    "answer": 1,
+    "explanation": "सभी की सम्मिलित क्षमता में से B और C की क्षमता घटाकर A की क्षमता निकालते हैं।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "8762dbb83ecc",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A, B और C किसी कार्य को क्रमशः 20, 24 और 30 दिन में पूरा कर सकते हैं। यदि वे एक साथ मिलकर कार्य करते हैं, तो उन्हें उस कार्य को पूरा करने में कितने दिन लगेंगे?",
+    "options": [
+      "8 दिन",
+      "5 दिन",
+      "6 दिन",
+      "7 दिन"
+    ],
+    "answer": 3,
+    "explanation": "LCM लेकर तीनों की क्षमताओं के योग से कुल कार्य में भाग देने पर 8 दिन प्राप्त होता है।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "5a79b11dbd25",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "यदि A किसी काम को 8 दिन में कर सकता है, B उसे 10 दिन में कर सकता है और C उसे 20 दिन में कर सकता है, तो A, B और C मिलकर उसी काम को कितने दिन में कर सकते हैं?",
+    "options": [
+      "2 सही 7/11 दिन",
+      "3 दिन",
+      "3 सही 7/11 दिन",
+      "4 दिन"
+    ],
+    "answer": 3,
+    "explanation": "LCM निकालकर क्षमताओं के योग से भाग देने पर 3 सही 7/11 दिन प्राप्त होता है।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "3a3ad48f5456",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A और B मिलकर एक कार्य को 30 दिनों में पूरा कर सकते हैं। C के साथ मिलकर वे उसी कार्य को 24 दिनों में पूरा कर सकते हैं। C अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
+    "options": [
+      "150 दिन",
+      "120 दिन",
+      "96 दिन",
+      "90 दिन"
+    ],
+    "answer": 2,
+    "explanation": "A, B और C की कुल क्षमता में से A और B की क्षमता घटाने पर C की क्षमता 1 आती है।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "70be13df85c4",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A तथा B किसी काम को क्रमशः 10 तथा 12 दिन में पूरा करते हैं। दोनों उसी काम को एक साथ शुरू करते हैं तथा 3 दिन बाद A काम छोड़कर चला जाता है, तो काम कितने दिनों में पूरा होगा?",
+    "options": [
+      "8 सही 2/5 दिन",
+      "5 दिन",
+      "15 दिन",
+      "10 दिन"
+    ],
+    "answer": 1,
+    "explanation": "A द्वारा 3 दिन में किए गए कार्य को कुल कार्य से घटाकर शेष कार्य B से करवाते हैं।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "d6bf1c0e70f1",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A तथा B किसी काम को क्रमशः 10 तथा 15 दिन में पूरा करते हैं। दोनों उसी काम को एक साथ शुरू करते हैं तथा 2 दिन बाद A काम छोड़कर चला जाता है, तो काम कितने दिन में पूरा होगा?",
+    "options": [
+      "12 दिन",
+      "5 दिन",
+      "15 दिन",
+      "10 दिन"
+    ],
+    "answer": 1,
+    "explanation": "A का 2 दिन का काम घटाने के बाद शेष कार्य B द्वारा 12 दिन में पूरा किया जाता है।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "355dd3d9ad55",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A तथा B किसी काम को क्रमशः 10 तथा 15 दिन में पूरा करते हैं। A तथा B काम को एक साथ शुरू करते हैं किन्तु कुछ समय बाद B काम छोड़ देता है और पूरा काम 9 दिनों में समाप्त हो जाता है। ज्ञात करें A ने काम को कितने दिन बाद छोड़ा?",
+    "options": [
+      "12 दिन",
+      "4 दिन",
+      "15 दिन",
+      "10 दिन"
+    ],
+    "answer": 2,
+    "explanation": "B ने पूरे 9 दिन काम किया, शेष कार्य A द्वारा निकाला गया।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "d35a4c1ef175",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A तथा B क्रमशः एक काम को 20 दिन तथा 30 दिन में पूरा करते हैं। A तथा B काम को एक साथ शुरू करते हैं किन्तु कुछ समय के बाद B काम छोड़ देता है और पूरा काम 16 दिनों में समाप्त हो जाता है। B ने काम को कितने दिन बाद छोड़ा?",
+    "options": [
+      "12",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "A ने पूरे 16 दिन काम किया, शेष कार्य B की क्षमता से हल किया।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "df9a1525d96e",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A व B किसी काम को 10 दिन और 15 दिन में कर सकते हैं दोनों बारी - 2 से कार्य करते हैं यदि कार्य की शुरुआत B करता है तो ज्ञात करें कार्य समाप्त होने में कितना समय लगेगा?",
+    "options": [
+      "12",
+      "15",
+      "20",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "बारी-बारी से काम करने पर 2 दिन में 5 काम होता है, जिससे 12 दिन उत्तर आता है।",
+    "topic": "Time & Work"
+  },
+  {
+    "id": "d21b277188c5",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? 2,22,32,42,57,87,162,?",
+    "options": [
+      "387",
+      "356",
+      "365",
+      "378"
+    ],
+    "answer": 1,
+    "explanation": "इस श्रृंखला में गुणा और जोड़ की श्रृंखला का पैटर्न उपयोग किया गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a46fb9184c77",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Complete the analogy. AGHL : CIJN :: DQMZ : ?",
+    "options": [
+      "ESOB",
+      "XSOP",
+      "FSOB",
+      "FSBO"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के बीच +2 का नियम लगाया गया है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "a8101815c316",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Statements: I. Some namkeen are pizza. II. No pizza is biscuit. Conclusion: I. No biscuit is namkeen. II. No biscuit is pizza. III. Some pizza are not biscuit.",
+    "options": [
+      "Only conclusion III follows",
+      "Both conclusions II and III follow",
+      "Both conclusions I and III follow",
+      "All conclusion follows"
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार निष्कर्ष II और III सत्य हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "20e5e053f3bb",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "If in a code A = 26, B = 25, ..., Z = 1, what is the code for PEN?",
+    "options": [
+      "11, 22, 13",
+      "10, 22, 13",
+      "11, 21, 12",
+      "11, 22, 12"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर का विपरीत मान दिया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "015d140e9651",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Statements: Some kites are rocks. All rocks are stones. Conclusion: Itleast some kites are stones. All stones are rocks.",
+    "options": [
+      "Both conclusions (I) and (II) follow.",
+      "Neither conclusion (I) nor (II) follows.",
+      "Only conclusion (II) follows.",
+      "Only conclusion (I) follows."
+    ],
+    "answer": 4,
+    "explanation": "वेन आरेख के आधार पर केवल निष्कर्ष (I) सत्य है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "f1bacb91447c",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Find the odd pair of words:",
+    "options": [
+      "Neurologist",
+      "Dentist",
+      "Architect",
+      "Paediatrician"
+    ],
+    "answer": 3,
+    "explanation": "आर्किटेक्ट एक इंजीनियर है जबकि बाकी चिकित्सक हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "54176cca5ecd",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Complete the analogy. Canberra : Australia :: Nairobi : ?",
+    "options": [
+      "Lagos",
+      "Nigeria",
+      "Kuwait",
+      "Kenya"
+    ],
+    "answer": 4,
+    "explanation": "कैनबरा ऑस्ट्रेलिया की राजधानी है और नैरोबी केन्या की राजधानी है।",
+    "topic": "General Knowledge Analogy"
+  },
+  {
+    "id": "01df3aee5324",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "The position of how many letters will remain unchanged if each of the letters in the word 'SHIRT' is arranged in alphabetical order?",
+    "options": [
+      "Three",
+      "Two",
+      "One",
+      "Four"
+    ],
+    "answer": 3,
+    "explanation": "वर्णमाला क्रम में व्यवस्थित करने पर केवल T अपनी मूल स्थिति पर रहता है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "05ecfa2545b6",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "If 5 @ 1 = 60; 12 @ 8 = 200; 16 @ 2 = 180; then what is the value of 16 @ 10 = ?",
+    "options": [
+      "26",
+      "60",
+      "160",
+      "260"
+    ],
+    "answer": 4,
+    "explanation": "दोनों संख्याओं का योग करके 10 से गुणा किया गया है (16+10)*10 = 260।",
+    "topic": "Mathematical Reasoning"
+  },
+  {
+    "id": "5adb1ac8872c",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "In this question which one set of letters when sequentially placed at the gaps in the given letter series shall complete it? _ _ AZ _ N _ MA _ O _ AM _ _ O _ _ A _ O",
+    "options": [
+      "OANMNMAZAZO",
+      "MOAZNAZNMZN",
+      "OANZAMANNZM",
+      "MOAANZMANNZ"
+    ],
+    "answer": 2,
+    "explanation": "AMAZON शब्द के पुनरावृत्ति पैटर्न के आधार पर विकल्प 2 सही है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "3206ad9cdddf",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "There are five persons in which Ajay is elder than Sanjeev. Mahesh is elder than Ajay but younger than Kumar. Kumar is elder than Sanjeev. Gaurav is the eldest. Who is the youngest?",
+    "options": [
+      "Ajay",
+      "Sanjeev",
+      "Mahesh",
+      "Kumar"
+    ],
+    "answer": 2,
+    "explanation": "दी गई जानकारी के अनुसार संजीव सबसे छोटा है।",
+    "topic": "Ranking and Order"
+  },
+  {
+    "id": "9e5ea6aa221e",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class. 145 : 170 :: 290 : ? :: 442 : 485",
+    "options": [
+      "330",
+      "320",
+      "335",
+      "325"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं के वर्गों के समीप की श्रृंखला (n^2 + n) का नियम है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "dc8b2c636979",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term.\nTouch : Push :: Speak : ?",
+    "options": [
+      "Shout",
+      "Crime",
+      "Error",
+      "Sad"
+    ],
+    "answer": 1,
+    "explanation": "स्पर्श करने का तीव्र रूप धक्का है, वैसे ही बोलने का तीव्र रूप चिल्लाना है।",
+    "topic": "Analogies"
+  },
+  {
+    "id": "2eeac36581be",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "FLUIDITY : YUTLIIFD :: IMPROVISE : ?",
+    "options": [
+      "ORPMIESIV",
+      "VSRPOMIIE",
+      "VRPSOIIIME",
+      "PMIVORESI"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों को घटते हुए (decreasing) क्रम में व्यवस्थित किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "f0f75072cddb",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Which letter-cluster will replace the question mark (?) in the following series?\nFKP, HNT, JQX, LTB, ?",
+    "options": [
+      "NWF",
+      "NWG",
+      "MWF",
+      "NXF"
+    ],
+    "answer": 1,
+    "explanation": "+2, +3, +4 का पैटर्न चल रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "26e42dd7c543",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set.\n(4, 3, 35)",
+    "options": [
+      "(8, 13, 110)",
+      "(6, 9, 65)",
+      "(7, 12, 95)",
+      "(9, 18, 153)"
+    ],
+    "answer": 3,
+    "explanation": "(पहली संख्या + दूसरी संख्या) × 5 = तीसरी संख्या।",
+    "topic": "Number Set"
+  },
+  {
+    "id": "38d246078187",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "In a certain code language, \"CODE\" is written as \"DCEO\", and \"MAKE\" is written as \"KMEA\". How will \"HEAD\" be written in that language?",
+    "options": [
+      "AHDE",
+      "ADHE",
+      "AEHD",
+      "AHED"
+    ],
+    "answer": 1,
+    "explanation": "तीसरा, पहला, चौथा और दूसरा अक्षर लिखा गया है (3142)।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "8220f6fee6b5",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Choose the word which does not hold the same relation as the words that are given among the option",
+    "options": [
+      "Ohmmeter",
+      "Ammeter",
+      "Voltmeter",
+      "Diameter"
+    ],
+    "answer": 4,
+    "explanation": "बाकी सभी मापन यंत्र (instruments) हैं, जबकि व्यास (Diameter) एक माप है यंत्र नहीं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "932a8d9d6af9",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "First two numbers have a certain relationship to each other, select the correct option which has the same relationship as the original pair of numbers with third number.\n84 : 40 :: 138 : ?",
+    "options": [
+      "70",
+      "67",
+      "69",
+      "74"
+    ],
+    "answer": 2,
+    "explanation": "संख्या का आधा करके दो घटाने पर दूसरी संख्या प्राप्त होती है।",
+    "topic": "Analogies"
+  },
+  {
+    "id": "a8cba67c8d35",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.\n1053, 351, 117, 39, 13, ?",
+    "options": [
+      "3.33",
+      "3.67",
+      "4.67",
+      "4.33"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक पद को 3 से भाग दिया जा रहा है। 13 ÷ 3 = 4.33।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "719c3c537c97",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "In the following question, select the odd word from the given alternatives.\n1) Volume / आयतन : लीटर\n2) Time / समय : सेकण्ड\n3) Resistance / प्रतिरोध : ओम\n4) Pressure / दाब : बैरोमीटर",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "दाब की इकाई पास्कल होती है, जबकि बैरोमीटर दाब मापने का यंत्र है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "b387d1878358",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In a particular code language where CHAIR is written as DIBJS, TABLE is written as UBCMF, and WINDOW is written as XJOEPX, then using this systematic encoding method, how would KEYBOARD be written?\nएक विशेष कूट भाषा में जहाँ CHAIR को DIBJS, TABLE को UBCMF, और WINDOW को XJOEPX के रूप में लिखा जाता है, तो इस व्यवस्थित विकृत विधि का उपयोग करके KEYBOARD को कैसे लिखा जाएगा?",
+    "options": [
+      "LFZCPBSE",
+      "LFZCPASE",
+      "LFZCOARD",
+      "KFZCPBSE"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर में +1 जोड़ने का नियम है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "7b2f1d81be6d",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In a certain code system, if SPECTACULAR is coded as TQFDUBDVMBS and MAGNIFICENT is coded as NBHOJGJDFOU, then what is the code for WONDERFUL?\nएक निश्चित कूट प्रणाली में, यदि SPECTACULAR को TQFDUBDVMBS और MAGNIFICENT को NBHOJGJDFOU के रूप में कूटबद्ध किया जाता है, तो WONDERFUL का कूट क्या होगा?",
+    "options": [
+      "XPOEFSGVM",
+      "XPN EFSGVM",
+      "XPOEFEHSVM",
+      "XPOEFSGVN"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर में +1 का पैटर्न है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "7279cd2e1a43",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Here some problem or solution of the problem is given in the statement you have to choose the appropriate logical deduction for given statement.\nStatement:\nUrban areas have expanded rapidly, but public transport has not kept pace. As a result, traffic congestion and air pollution have increased. Experts recommend massive investments in metro lines, electric buses, and last-mile connectivity to address urban mobility challenges.\nConclusions:\nI. The lack of adequate public transport contributes to pollution in cities.\nII. Improving public transport can reduce urban mobility problems.\nIII. Urban growth is always a negative phenomenon.\nWhich conclusion necessarily follows?\nयहाँ आपको कथन में किसी समस्या या उसके समाधान के बारे में दिया गया है, आपको दिए गए कथन के लिए उपयुक्त तार्किक निष्कर्ष चुनना है।\nकथन:\nशहरी क्षेत्रों का तेजी से विस्तार हुआ है, लेकिन सार्वजनिक परिवहन उस गति से विकसित नहीं हुआ है। परिणामस्वरूप, ट्रैफिक जाम और वायु प्रदूषण बढ़ गया है। विशेषज्ञों ने शहरी गतिशीलता की चुनौतियों से निपटने के लिए मेट्रो लाइन, इलेक्ट्रिक बसें और अंतिम-मील कनेक्टिविटी में बड़े निवेश की सिफारिश की है।\nनिष्कर्ष:\nI. शहरों में अपर्याप्त सार्वजनिक परिवहन प्रदूषण में योगदान देता है।\nII. सार्वजनिक परिवहन को बेहतर बनाकर शहरी गतिशीलता की समस्याओं को कम किया जा सकता है।\nIII. शहरी विकास हमेशा नकारात्मक होता है।\nकौन-सा निष्कर्ष आवश्यक रूप से अनुसरण करता है?",
+    "options": [
+      "Only I follows",
+      "I and II follow",
+      "Only III follows",
+      "All follow"
+    ],
+    "answer": 2,
+    "explanation": "कथन के आधार पर पहला और दूसरा निष्कर्ष तार्किक रूप से सत्य हैं।",
+    "topic": "Statement and Conclusion"
+  },
+  {
+    "id": "0d95856cc721",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Each item describes a situation and is followed by four possible responses. Indicate the response you find most appropriate. Choose only one response for each item. The responses will be evaluated based on the level of appropriateness for the given situation.\nNisha is choosing between two job offers. One offers a high salary but requires frequent travel and overtime. The other offers flexible hours, remote work, and a moderate salary. Nisha values work-life balance and spends weekends with her family. Which job should she take?\nप्रत्येक वस्तु में एक स्थिति का वर्णन किया गया है और उसके बाद चार संभावित उत्तर दिए गए हैं। उस उत्तर का संकेत करें जिसे आप सबसे उपयुक्त पाते हैं। प्रत्येक वस्तु के लिए केवल एक उत्तर चुनें। प्रतिक्रियाओं का मूल्यांकन दी गई स्थिति के लिए उपयुक्तता के स्तर के आधार पर किया जाएगा।\nनिशा दो नौकरी प्रस्तावों के बीच चयन कर रही है। एक उच्च वेतन प्रदान करता है लेकिन बार-बार यात्रा और ओवरटाइम की आवश्यकता है। दूसरा लचीले घंटे, दूरस्थ कार्य और एक मध्यम वेतन प्रदान करता है। निशा कार्य-जीवन संतुलन को महत्व देती है और सप्ताहांत अपने परिवार के साथ बिताती है। उसे कौन सी नौकरी लेनी चाहिए?",
+    "options": [
+      "High-salary job with travel",
+      "Moderate-salary job with flexibility",
+      "Take both jobs part-time",
+      "Reject both and wait for another offer"
+    ],
+    "answer": 2,
+    "explanation": "निशा कार्य-जीवन संतुलन चाहती है इसलिए उसे लचीले घंटों वाली मध्यम वेतन की नौकरी चुननी चाहिए।",
+    "topic": "Situation Reaction Test"
+  },
+  {
+    "id": "bbf74fbaefd6",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In a row of 30 students, Ravi is 12th from the left and Priya is 8th from the right. How many students are sitting between Ravi and Priya?\n30 छात्रों की एक पंक्ति में, रवि बाएं से 12वें स्थान पर है और प्रिया दाएं से 8वें स्थान पर है। रवि और प्रिया के बीच कितने छात्र हैं?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "कुल छात्र 30 में से दोनों की स्थितियों का योग घटाकर मध्य की संख्या 10 प्राप्त होती है।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "998a591c070e",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In a row of 80 students, if Arun is 23rd from the left and there are 18 students between Arun and Bharat, what is Bharat's position from the right end? (Bharat is to the right of Arun)\n80 छात्रों की एक पंक्ति में, यदि अरुण बाएं से 23वें स्थान पर है तथा अरुण और भारत के बीच 18 छात्र हैं, तो दाएं छोर से भारत का स्थान क्या है? (भरत, अरुण के दाएं हैं)",
+    "options": [
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "answer": 2,
+    "explanation": "भारत की बाएं से स्थिति 42 है, जिससे दाएं से स्थिति 39 होगी।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "92389d899253",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Each question given below consists of a statement, followed by two arguments numbered I and II. You have to decide which of the arguments is a 'strong' argument and which is a 'weak' argument.\nStatement : Should free healthcare be provided to all citizens regardless of income?\nArgument I : Yes, healthcare is a basic right and should be accessible to all.\nArgument II : No, it will put excessive financial pressure on the government.\nप्रत्येक प्रश्न के नीचे एक कथन दिया गया है, जिसके बाद दो तर्क दिए गए हैं। आपको यह तय करना है कि कौन-सा तर्क 'प्रबल' तर्क है और कौन-सा 'दुर्बल' तर्क है।\nकथन: क्या सभी नागरिकों को उनकी आय की परवाह किए बिना मुफ्त स्वास्थ्य सेवा प्रदान की जानी चाहिए?\nतर्क I: हाँ, स्वास्थ्य सेवा एक बुनियादी अधिकार है और सभी के लिए सुलभ होनी चाहिए।\nतर्क II: नहीं, इससे सरकार पर अत्यधिक वित्तीय दबाव पड़ेगा।",
+    "options": [
+      "Only I is strong",
+      "Only II is strong",
+      "Both I and II are strong",
+      "Neither I nor II is strong"
+    ],
+    "answer": 3,
+    "explanation": "दोनों तर्क अपने दृष्टिकोण से मजबूत और प्रासंगिक हैं।",
+    "topic": "Arguments"
+  },
+  {
+    "id": "4fb69162386c",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In each question below is given a statement followed by two courses of action numbered I and II. You have to assume everything in the statement to be true and on the basis of the information given in the statement, decide which of the suggested courses of action logically follow(s) for pursuing.\nStatement : Many people are complaining about adulterated milk being sold in the market, causing health issues.\nCourse of action I : Conduct regular inspections and impose strict penalties on offenders.\nCourse of action II : Ban the sale of milk in the market for six months.\nप्रत्येक प्रश्न के नीचे एक कथन दिया गया है जिसके बाद दो कार्यवाहीयां क्रमांक I और II दी गई हैं। आपको कथन में दी गई हर बात को सत्य मानना है और कथन में दी गई जानकारी के आधार पर यह तय करना है कि दी गई कौन सी कार्यवाही तार्किक रूप से अनुसरण करती है।\nकथन: बहुत से लोग बाजार में मिलावटी दूध बिकने की शिकायत कर रहे हैं, जिससे स्वास्थ्य संबंधी समस्याएं पैदा हो रही हैं।\nकार्यवाही I: नियमित निरीक्षण करें और उल्लंघन करने वालों पर कठोर दंड लगाएं।\nकार्यवाही II: बाजार में दूध की बिक्री पर छह महीने के लिए प्रतिबंध लगाएं।",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Either I or II follows"
+    ],
+    "answer": 1,
+    "explanation": "मिलावट रोकने के लिए नियमित निरीक्षण और जुर्माना एक उचित कदम है।",
+    "topic": "Course of Action"
+  },
+  {
+    "id": "22344bc593f2",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Few of the letters are given followed by a question mark (?) these letters are following a specific pattern you have to give the correct option which can replace question mark.\nFind the next letter: B, E, I, N, ?\nकुछ अक्षर दिए गए हैं जिनके बाद प्रश्नवाचक चिह्न (?) है, ये अक्षर किसी विशिष्ट क्रम का पालन कर रहे हैं, आपको सही विकल्प देना है जो प्रश्नवाचक चिह्न को प्रतिस्थापित कर सके।\nअगला अक्षर ज्ञात कीजिए: B, E, I, N, ?",
+    "options": [
+      "T",
+      "U",
+      "V",
+      "W"
+    ],
+    "answer": 1,
+    "explanation": "क्रम में +3, +4, +5 और फिर +6 जोड़ा गया है जिससे 'T' प्राप्त होता है।",
+    "topic": "Series"
+  },
+  {
+    "id": "d9fd31caba1d",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Few of the letters are given followed by a question mark (?) these letters are following a specific pattern you have to give the correct option which can replace question mark.\nWhat continues: S, O, K, G, ?\nकुछ अक्षर दिए गए हैं जिनके बाद प्रश्नवाचक चिह्न (?) है, ये अक्षर किसी विशिष्ट क्रम का पालन कर रहे हैं, आपको सही विकल्प देना है जो प्रश्नवाचक चिह्न को प्रतिस्थापित कर सके।\nअनुक्रम जारी रखें: S, O, K, G, ?",
+    "options": [
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक पद में -4 की कमी हो रही है जिससे C प्राप्त होता है।",
+    "topic": "Series"
+  },
+  {
+    "id": "5d9d463e09ec",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In this question some conditions or circumstances is provided to you, you have to make logical judgement according to mentioned circumstances and mark the correct judgement for question.\nAn IT company discovers a minor security breach in one of its user databases. No major data has been compromised, but it could become serious if not handled properly. The management must decide how to proceed without causing unnecessary panic among users.",
+    "options": [
+      "Hide the issue and hope it doesn't escalate.",
+      "Publicly announce a major crisis to alert all users.",
+      "Quietly patch the vulnerability and release a generic security update.",
+      "Inform users transparently about the breach and the steps taken to fix it."
+    ],
+    "answer": 4,
+    "explanation": "उपयोगकर्ताओं को पारदर्शी तरीके से सूचित करना सबसे सही निर्णय है।",
+    "topic": "Situation Reaction Test"
+  },
+  {
+    "id": "e38ee43621a8",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Four meaningful words are given in the options you have to check that which of the following words cannot be formed from the letters.\n'REASONABLE'\nविकल्पों में चार सार्थक शब्द दिए हैं, आपको ज्ञात करना है कि निम्नलिखित में से कौन-सा शब्द अक्षरों से नहीं बनाया जा सकता है।\n'REASONABLE'",
+    "options": [
+      "ARSON",
+      "NOBLE",
+      "BOES",
+      "BRAIN"
+    ],
+    "answer": 4,
+    "explanation": "'BRAIN' शब्द में 'I' अक्षर का प्रयोग हुआ है जो मुख्य शब्द में नहीं है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "928953469047",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In this type of questions, question is provided with some issues/disputes/problem, followed by few methods to resolve the problem in statement choosing the appropriate problem solving method that can be implemented.\nA teacher notices that some students copy from each other during tests. Best preventive measure?\nइस प्रकार के प्रश्न में, कथन के साथ कुछ मुद्दे/विवाद/समस्या प्रदान की जाती है, जिसके बाद समस्या को हल करने के लिए कुछ विधियों दी जाती है, उस उचित समस्या-समाधान विधि का चयन करें जिसे लागु किया जा सकता है।\nएक शिक्षक ने देखा कि कुछ छात्र परीक्षा के दौरान एक-दूसरे से नकल करते हैं। सबसे अच्छा निवारक उपाय क्या है?",
+    "options": [
+      "Seating arrangement change and multiple versions of question paper",
+      "Ignore it as minor",
+      "Publicly shame the students caught",
+      "Cancel all future tests"
+    ],
+    "answer": 1,
+    "explanation": "बैठक व्यवस्था बदलना और अलग-अलग प्रश्न पत्र देना नकल रोकने का सबसे प्रभावी तरीका है।",
+    "topic": "Situation Reaction Test"
+  },
+  {
+    "id": "96b31f67b647",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In each of the following questions, there is a certain relationship between two given letter pairs on side of (: ;) and pair is given on another side of (::) where another pair is to be found from the given alternatives, having the same relationship with this pair as the pairs of the given pair bear. Choose the best alternative.\nAB : DC :: CD : ?\nनिम्नलिखित प्रत्येक प्रश्न में, (:) के एक तरफ दिए गए दो अक्षर-युग्मों के बीच एक निश्चित संबंध होता है और (::) के दूसरी तरफ एक युग्म दिया जाता है, जहाँ दिए गए विकल्पों में से एक अन्य युग्म ज्ञात करना है, जिसका इस युग्म के साथ वही संबंध हो जो दिए गए युग्म के बीच है। सर्वोत्तम विकल्प चुनें।\nAB : DC :: CD : ?",
+    "options": [
+      "FE",
+      "FD",
+      "GE",
+      "FC"
+    ],
+    "answer": 1,
+    "explanation": "पहला अक्षर +3 और दूसरा अक्षर +1 के नियम पर आधारित है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "13586e14a1a7",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Find the next element that replace the ? Logically\n7, 24, 58, 126, ?\nउस अगले तत्व को ज्ञात करें जो तार्किक रूप से ? को प्रतिस्थापित करता है।\n7, 24, 58, 126, ?",
+    "options": [
+      "252",
+      "262",
+      "273",
+      "264"
+    ],
+    "answer": 2,
+    "explanation": "संख्या को 2 से गुणा करके 10 जोड़ने का पैटर्न है, जिससे 262 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "ca1260634c7d",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Find the next element that replace the ? Logically\n9, 28, 66, 142, ?\nउस अगले तत्व को ज्ञात करें जो तार्किक रूप से ? को प्रतिस्थापित करता है।\n9, 28, 66, 142, ?",
+    "options": [
+      "309",
+      "294",
+      "289",
+      "301"
+    ],
+    "answer": 2,
+    "explanation": "संख्या को 2 से गुणा करके 10 जोड़ने का नियम है जिससे 294 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "cd412995b380",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In three of the following pairs are same by same pattern except one pair. Which pair does not follow this pattern?\nनिम्नलिखित तीन युग्मों में से एक युग्म को छोड़कर शेष सभी युग्म समान पैटर्न का अनुसरण करते हैं। कौन-सा युग्म इस पैटर्न का अनुसरण नहीं करता है?\n18 : 13",
+    "options": [
+      "18 : 13",
+      "30 : 24",
+      "34 : 29",
+      "27 : 22"
+    ],
+    "answer": 2,
+    "explanation": "बाकी सभी में -5 का अंतर है जबकि दूसरे विकल्प में -6 का अंतर है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "56c53d9bf5a6",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "You notice your co-worker is unusually quiet and withdrawn during meetings, after being very active previously. What is the most socially intelligent approach?\nआप देखते हैं कि आपका सहकर्मी, जो पहले बहुत सक्रिय था, अब मीटिंग्स में असामान्य रूप से चुप और अलग-थलग रहता है। सबसे सामाजिक रूप से समझदारी भरा तरीका क्या होगा?",
+    "options": [
+      "Privately check in with them asking if they're okay and offering support",
+      "Publicly ask why they are not contributing like before",
+      "Ignore it; they will open up if ready",
+      "Tell the manager they are underperforming"
+    ],
+    "answer": 1,
+    "explanation": "सहकर्मी से व्यक्तिगत रूप से पूछना कि क्या सब ठीक है, सबसे संवेदनशील और समझदारी भरा तरीका है।",
+    "topic": "Situation Reaction Test"
   }
 ]

@@ -24,107 +24,175 @@
     "why": "sawal Devanagari me nahi"
   },
   "f02341470f84": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "2839b2e93ef2": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "262be43ca334": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "b057345e86ce": {
-    "tries": 4,
-    "why": "options me English shabd"
+    "tries": 5,
+    "why": "sawal me English shabd"
   },
   "51bcb92d4deb": {
-    "tries": 4,
-    "why": "options me English shabd"
+    "tries": 5,
+    "why": "sawal me English shabd"
   },
   "1da6982aa3af": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "7dbcbbbf64b1": {
-    "tries": 4,
-    "why": "numbers badle"
+    "tries": 5,
+    "why": "sawal Devanagari me nahi"
   },
   "12ce0cb5b03d": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "8715a080ad77": {
-    "tries": 4,
-    "why": "sawal me English shabd"
+    "tries": 5,
+    "why": "sawal Devanagari me nahi"
   },
   "d9b155dcc87a": {
-    "tries": 4,
-    "why": "sawal me English shabd"
+    "tries": 5,
+    "why": "sawal Devanagari me nahi"
   },
   "6bd9ba3f3b48": {
-    "tries": 3,
-    "why": "sawal me English shabd"
+    "tries": 4,
+    "why": "sawal Devanagari me nahi"
   },
   "cead6a15cc71": {
-    "tries": 3,
-    "why": "sawal me English shabd"
-  },
-  "ead64c457066": {
-    "tries": 2,
-    "why": "sawal me English shabd"
+    "tries": 4,
+    "why": "sawal Devanagari me nahi"
   },
   "d832ff46492d": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "a06799ffd9a5": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "23489e435b27": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "0073670de2b6": {
-    "tries": 2,
-    "why": "numbers badle"
+    "tries": 3,
+    "why": "arth: Shoes translated as old (जुने) instead of shoes (बूट)."
   },
   "f98a15ee8d18": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "eae1139d3808": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "d43336a5cd0f": {
-    "tries": 2,
-    "why": "sawal me English shabd"
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "0731c077eb1e": {
-    "tries": 2,
-    "why": "ajeeb akshar"
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "7d5f955030c3": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "5721e22ae25e": {
-    "tries": 1,
-    "why": "sawal me English shabd"
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
   },
   "d5c69dc1a065": {
-    "tries": 1,
-    "why": "sawal me English shabd"
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
   },
-  "16026dcb2267": {
+  "3a3ad48f5456": {
+    "tries": 1,
+    "why": "arth: Grammatically incorrect Marathi phrasing in question ('त्या कार्य')"
+  },
+  "355dd3d9ad55": {
+    "tries": 1,
+    "why": "arth: Source asks when B left, Marathi asks when A left"
+  },
+  "df9a1525d96e": {
+    "tries": 1,
+    "why": "sawal Hindi me hai"
+  },
+  "d21b277188c5": {
     "tries": 1,
     "why": "sawal Devanagari me nahi"
   },
-  "03a104dca07e": {
+  "a46fb9184c77": {
     "tries": 1,
-    "why": "options me English shabd"
+    "why": "sawal Devanagari me nahi"
+  },
+  "a8101815c316": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "20e5e053f3bb": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "015d140e9651": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "5adb1ac8872c": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "54176cca5ecd": {
+    "tries": 1,
+    "why": "arth: Canberra was mistranslated as Canada"
+  },
+  "dc8b2c636979": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "2eeac36581be": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "719c3c537c97": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "7279cd2e1a43": {
+    "tries": 1,
+    "why": "akshar/script galat"
+  },
+  "0d95856cc721": {
+    "tries": 1,
+    "why": "arth: Option 4 contains Hindi word दोनों instead of Marathi दोनों/दोघे"
+  },
+  "bbf74fbaefd6": {
+    "tries": 1,
+    "why": "arth: Contains Hindi/English mix word 'बीच' instead of Marathi 'दरम्यान'"
+  },
+  "998a591c070e": {
+    "tries": 1,
+    "why": "arth: Contains Hindi/English mix word 'बीच' instead of Marathi 'दरम्यान'"
+  },
+  "5d9d463e09ec": {
+    "tries": 1,
+    "why": "ajeeb akshar"
+  },
+  "13586e14a1a7": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "ca1260634c7d": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "cd412995b380": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "56c53d9bf5a6": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
   }
 }

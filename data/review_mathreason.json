@@ -4216,5 +4216,675 @@
       "note": "",
       "exp_answer": 2
     }
+  },
+  {
+    "id": "6afd556fc257",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "X और Y एक कार्य को 12 दिनों में कर सकते हैं, Y और Z 15 दिनों में तथा Z और X 20 दिनों में यदि तीनों मिलकर काम करें तो कितने दिनों में काम पूरा हो जायेगा?",
+    "options": [
+      "7 सही 1/2 दिन",
+      "8 दिन",
+      "9 दिन",
+      "10 दिन"
+    ],
+    "answer": 4,
+    "explanation": "तीनों समीकरणों को जोड़कर 2 से भाग देने पर कुल क्षमता 6 आती है और 60 में 6 से भाग देने पर 10 दिन उत्तर आता है।",
+    "topic": "Time & Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "1b1ec7634433",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A और B मिलकर किसी कार्य को 10 दिन में पूरा कर सकते हैं। A अकेले उस कार्य को 30 दिन में पूरा कर सकता है। B अकेले उस कार्य को कितने दिन में पूरा कर सकता है?",
+    "options": [
+      "10 दिन",
+      "12 दिन",
+      "15 दिन",
+      "20 दिन"
+    ],
+    "answer": 3,
+    "explanation": "A और B की कुल क्षमता में से A की क्षमता घटाने पर B की क्षमता 2 आती है, जिससे 15 दिन उत्तर आता है।",
+    "topic": "Time & Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "3f3a6121f0fd",
+    "video": "hDihw6spgro",
+    "book": "mathreason",
+    "q": "A और B किसी काम को क्रमशः: 12 तथा 18 दिनों में कर सकते हैं A काम करना शुरू करता है और वे बारी-बारी से एक - एक दिन काम करते हैं तो पूरा काम कितने दिनों में खत्म होगा?",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "बारी-बारी से कार्य करने के आधार पर हल किया गया है।",
+    "topic": "Time & Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6d9d03050f20",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? 45,55,72,97,131,?",
+    "options": [
+      "183",
+      "189",
+      "175",
+      "179"
+    ],
+    "answer": 3,
+    "explanation": "साइक्लिक मेथड से अंतर निकालने पर अगला अंतर 44 आता है, जिसे जोड़ने पर 175 सही उत्तर मिलता है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "56a8d75bf1fd",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Choose the address that is the same as the given below.",
+    "options": [
+      "Amit Patel Shop No. 15, City Plaza, Surat, 395030",
+      "Amit Patel Shop No. 15, City Plaza, Surat, 395003",
+      "Amit Patel Shop No. 15, City Plaza, Surat, 395003",
+      "Amit Patel Shop No. 51, City Plaza, Surat, 395003"
+    ],
+    "answer": 3,
+    "explanation": "पिन कोड, नाम और शहर का मिलान करने पर सही पता विकल्प 3 है।",
+    "topic": "Address Matching",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "dbcd872c594e",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Which two signs should be interchanged to make the given equation correct? 28+12-6*40/8=46",
+    "options": [
+      "* and -",
+      "* and +",
+      "+ and /",
+      "+ and -"
+    ],
+    "answer": 3,
+    "explanation": "विकल्पों को आपस में बदलकर समीकरण को हल करने पर सही उत्तर 46 आता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "e368c4d65da9",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "In a certain code language, if BOTTLE is coded as CNUUMD, GLASS is coded as HMZTT, then what will MIRROR be coded as?",
+    "options": [
+      "NHSNSS",
+      "NSHSNS",
+      "NHSNSSN",
+      "NHSSNS"
+    ],
+    "answer": 4,
+    "explanation": "व्यंजन में +1 और स्वर में -1 का कूट नियम है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ab0a406d68e5",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? HOT, GMQ, FKN, EIK, ?",
+    "options": [
+      "CHI",
+      "CGH",
+      "DGH",
+      "DHI"
+    ],
+    "answer": 3,
+    "explanation": "पहले अक्षर में -1 और बाकी में -2 का पैटर्न है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "8b56f8673ac3",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "If 01 March 2012 was Thursday, then what was the day of the week on 01 February 2016?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Saturday",
+      "Friday"
+    ],
+    "answer": 2,
+    "explanation": "वर्षों और लीप वर्ष के विषम दिनों की गणना करने पर सही दिन सोमवार आता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "d4f56d6d8628",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? 15, 24, 42, 69, ?, 150",
+    "options": [
+      "114",
+      "140",
+      "100",
+      "105"
+    ],
+    "answer": 4,
+    "explanation": "अंतर 9 के गुणक में बढ़ रहा है (+9, +18, +27, +36)।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e938e81604d2",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "If in a certain language, TRIANGLE is coded as SQHZMFKD, then which word would be coded as DWZLOKD?",
+    "options": [
+      "DISJOIN",
+      "FIGMENT",
+      "DISMISS",
+      "EXAMPLE"
+    ],
+    "answer": 4,
+    "explanation": "विकल्पों के माध्यम से विपरीत क्रम का मिलान करने पर EXAMPLE सही है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "8cbcc3df9c8b",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Which figure should replace the question mark (?) if the series were to be continued?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "आकृतियों के चक्रीय घुमाव के पैटर्न से सही विकल्प 3 है।",
+    "topic": "Figure Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing question image."
+    }
+  },
+  {
+    "id": "36c81b14f93f",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Each of the letters in the word TEACHER is arranged in alphabetical order. How many letters are there in the English alphabetical series between the letter that is second from the left and the one that is fourth from the right in the new letter-cluster formed?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "वर्णमाला क्रम में व्यवस्थित करने के बाद दूसरे और चौथे अक्षर के बीच 1 अक्षर आता है।",
+    "topic": "Alphabetical Order",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "5a9842363c34",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "A chef said to a waiter, 'My father's only daughter is the mother of your brother's daughter.' How is the chef related to the waiter?",
+    "options": [
+      "Uncle",
+      "Brother-in-law",
+      "Father",
+      "Cousin"
+    ],
+    "answer": 2,
+    "explanation": "सेफ की बहन वेटर के भाई की पत्नी है, अतः सेफ वेटर का साला है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "e22d979535c0",
+    "video": "_xzBsIBliG4",
+    "book": "mathreason",
+    "q": "Find the number on the face opposite to the one showing '3'.",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "जब दो फलक उभयनिष्ठ हों तो तीसरा फलक एक दूसरे के विपरीत होता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing dice figures."
+    }
+  },
+  {
+    "id": "47f62be04aa3",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the option that is related to the fourth term in the same way as the first term is related to the second term and the fifth term is related to the sixth term.\n11 : 91 :: ? : 154 :: 15 : 127",
+    "options": [
+      "24",
+      "18",
+      "14",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "यहाँ n × 9 - 8 का पैटर्न चल रहा है। 18 × 9 - 8 = 154 है।",
+    "topic": "Analogies",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "3eeb853470c7",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "In a certain code language, 'RIGIDS' is written as 'TFIFFP'. What will be the code for 'CORNET' in the code language?",
+    "options": [
+      "GNVMIS",
+      "FMULHR",
+      "ELTKRQ",
+      "ELTKGQ"
+    ],
+    "answer": 4,
+    "explanation": "+2, -3, +2, -3 का पैटर्न उपयोग किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "cc0cae7c1496",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the combination of letters that sequentially placed in the gaps of the given letter series will complete the series.\nud_ab_cd_abb_dda_b",
+    "options": [
+      "dBCBC",
+      "dbdcb",
+      "bbcdb",
+      "cbdab"
+    ],
+    "answer": 2,
+    "explanation": "cdd / abb पैटर्न बार-बार दोहराया जा रहा है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "94428698c5fb",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the number-pair that is analogous to the given pair.\n46 : 61",
+    "options": [
+      "60 : 28",
+      "521 : 52",
+      "27 : 3",
+      "612 : 36"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं को उलटने पर क्यूब और स्क्वायर बनते हैं। 125, 25 (5 का क्यूब और स्क्वायर)।",
+    "topic": "Analogies",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "dc2c8596634b",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set.\n(17, 12, 7)",
+    "options": [
+      "(39, 28, 29)",
+      "(15, 19, 23)",
+      "(23, 32, 39)",
+      "(42, 34, 27)"
+    ],
+    "answer": 2,
+    "explanation": "पहली और तीसरी संख्या का औसत बीच वाली संख्या है।",
+    "topic": "Number Set",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ac38764afde9",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series.\nBFI, EIL, HLO, KOR, ?",
+    "options": [
+      "HNM",
+      "QSV",
+      "LPS",
+      "NRU"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में +3 किया जा रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9897b622fd16",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Which of the two signs should be interchanged in order to make the following equation correct?\n219 + 512 × 8 + 18 - 3 = 1368",
+    "options": [
+      "- and +\n- और +",
+      "+ and ×\n+ और ×",
+      "× and ÷\n× और ÷",
+      "+ and -\n+ और -"
+    ],
+    "answer": 2,
+    "explanation": "भाग और गुणा के चिह्नों को आपस में बदलने पर समीकरण सही हो जाती है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "e549970e69e4",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series to make it logically complete?\nWUT, RPO, MKJ, HFE, ?",
+    "options": [
+      "CAZ",
+      "ACZ",
+      "CZA",
+      "AZC"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक अक्षर में -5 का पैटर्न चल रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ce6a7a726b18",
+    "video": "Zfk_WxWtchA",
+    "book": "mathreason",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series.\n11, 14, 23, ?, 131",
+    "options": [
+      "49",
+      "55",
+      "69",
+      "50"
+    ],
+    "answer": 4,
+    "explanation": "3 की घातें (3^1, 3^2, 3^3...) जोड़ी जा रही हैं। 23 + 27 = 50।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "77a1d47a603b",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In a code language, GARDENING becomes LFWIIJSNSL. How would FLOWERBED be written?\nकूट भाषा में, GARDENING को LFWIIJSNSL के रूप में लिखा जाता है। FLOWERBED को कैसे लिखा जाएगा?",
+    "options": [
+      "KQTBJWGJI",
+      "KQTJCJXGJI",
+      "KQTBJXGJI",
+      "KQTBJGWGJI"
+    ],
+    "answer": 1,
+    "explanation": "सभी अक्षरों में +5 का पैटर्न लागू किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ad343765f720",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In this type of questions, question is provided with substitutes for various mathematical symbols, followed by a question involving calculation of an expression or choosing the correct/incorrect equation. You have to put the real signs in the given equation and then solve the questions as required.\nIf '#' stands for '+', '@' stands for '-', '%' stands for '*', '$' stands for 'x', then find the value of:\n8 % 11 $ 10 $ 3 = ?\nइस प्रकार के प्रश्नों में, विभिन्न गणितीय प्रतीकों के प्रतिस्थापन दिए जाते हैं, जिसके बाद एक अभिव्यक्ति की गणना या सही/गलत समीकरण चुनने से संबंधित प्रश्न आता है। आपको दिए गए समीकरण में वास्तविक चिह्न लगाने होंगे और फिर आवश्यकतानुसार प्रश्नों को हल करना होगा।\nयदि '#' का अर्थ '+', '@' का अर्थ '-', '%' का अर्थ '*', '$' का अर्थ 'x' हो, तो मान ज्ञात कीजिए: 8 % 11 $ 10 $ 3 = ?",
+    "options": [
+      "-106",
+      "-104",
+      "-33",
+      "-105"
+    ],
+    "answer": 4,
+    "explanation": "मानों को प्रतिस्थापित करने पर 8 - 110 - 3 प्राप्त होता है जो -105 है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "e43ff61dcf0f",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In this type of questions, question is provided with substitutes for various mathematical symbols, followed by a question involving calculation of an expression or choosing the correct/incorrect equation. You have to put the real signs in the given equation and then solve the questions as required.\nIf '#' stands for '+', '@' stands for '-', '%' stands for '*', '$' stands for 'x', then find the value of:\n6 # 15 # 14 # 5 = ?\nइस प्रकार के प्रश्नों में, विभिन्न गणितीय प्रतीकों के प्रतिस्थापन दिए जाते हैं, जिसके बाद एक अभिव्यक्ति की गणना या सही/गलत समीकरण चुनने से संबंधित प्रश्न आता है। आपको दिए गए समीकरण में वास्तविक चिह्न लगाने होंगे और फिर आवश्यकतानुसार प्रश्नों को हल करना होगा।\nयदि '#' का अर्थ '+', '@' का अर्थ '-', '%' का अर्थ '*', '$' का अर्थ 'x' हो, तो मान ज्ञात कीजिए: 6 # 15 # 14 # 5 = ?",
+    "options": [
+      "39",
+      "41",
+      "40",
+      "42"
+    ],
+    "answer": 3,
+    "explanation": "प्रतीक का मान रखकर जोड़ने पर 40 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "f33c64545ac5",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "In each of the following questions, there is a certain relationship between two given letter pairs on side of (: ;) and pair is given on another side of (::) where another pair is to be found from the given alternatives, having the same relationship with this pair as the pairs of the given pair bear. Choose the best alternative.\nBM : YN :: CK : ?\nनिम्नलिखित प्रत्येक प्रश्न में, (:) के एक तरफ दिए गए दो अक्षर-युग्मों के बीच एक निश्चित संबंध होता है और (::) के दूसरी तरफ एक युग्म दिया जाता है, जहाँ दिए गए विकल्पों में से एक अन्य युग्म ज्ञात करना है, जिसका इस युग्म के साथ वही संबंध हो जो दिए गए युग्म के बीच है। सर्वोत्तम विकल्प चुनें।\nBM : YN :: CK : ?",
+    "options": [
+      "XP",
+      "XJ",
+      "WK",
+      "XM"
+    ],
+    "answer": 1,
+    "explanation": "यह विपरीत अक्षरों (Opposite letters) का युग्म है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "4f92e3845bf9",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Find the next element that replace the ? Logically\n10, 21, 54, 153, ?\nउस अगले तत्व को ज्ञात करें जो तार्किक रूप से ? को प्रतिस्थापित करता है।\n10, 21, 54, 153, ?",
+    "options": [
+      "451",
+      "443",
+      "450",
+      "464"
+    ],
+    "answer": 3,
+    "explanation": "संख्या को 3 से गुणा करके 9 घटाने का पैटर्न है जिससे 450 प्राप्त होता है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "011f3a3e314c",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary.\n1. Commercial\n2. Commission\n3. Committee\n4. Communication\n5. Community\nदिए गए शब्दों के सही क्रम को चुनें जैसे वे अंग्रेजी शब्दकोश में दिखाई देंगे।\n1. Commercial\n2. Commission\n3. Committee\n4. Communication\n5. Community",
+    "options": [
+      "1, 2, 3, 4, 5",
+      "1, 3, 2, 4, 5",
+      "3, 1, 2, 4, 5",
+      "1, 2,"
+    ],
+    "answer": 1,
+    "explanation": "वर्णमाला के अनुसार सही क्रम 1, 2, 3, 4, 5 है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Options incomplete"
+    }
+  },
+  {
+    "id": "3fe130849724",
+    "video": "rDSeTeVza_o",
+    "book": "mathreason",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary.\n1. Island\n2. Income\n3. Indeed\n4. Inside\n5. Industry\n6. Insect\nदिए गए शब्दों के सही क्रम को चुनें जैसे वे अंग्रेजी शब्दकोश में दिखाई देंगे।\n1. Island\n2. Income\n3. Indeed\n4. Inside\n5. Industry\n6. Insect",
+    "options": [
+      "2, 3, 5, 6, 1, 4",
+      "3, 2, 5, 6, 1, 4",
+      "2, 3, 5, 6, 4, 1",
+      "3, 2, 5, 6, 4, 1"
+    ],
+    "answer": 3,
+    "explanation": "वर्णमाला के क्रमानुसार शब्दों को व्यवस्थित करने पर सही विकल्प 3 प्राप्त होता है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 2
+    }
   }
 ]
