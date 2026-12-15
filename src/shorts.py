@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont, features
 
 W, H = 1080, 1920
 XL, XR = 40, 900            # safe zone (daayein taraf YouTube ke buttons hote hain)
-N_Q = 3
+N_Q = 2
 TIMER = 5
 TICK_STEP = 0.6             # 5 number x 0.6 = 3 second
 TIMER_SEC = TIMER * TICK_STEP
@@ -36,8 +36,8 @@ STYLE = ("You are a professional Marathi television news anchor delivering a qui
          "pauses short and natural: a very brief pause at commas and a short pause at full stops. "
          "Do not add or change anything:\n\n")
 
-HOOK_REP = "SSC CHSL चे वारंवार रिपीट होणारे 3 GK प्रश्न. किती येतात ते तपासा!"
-HOOK_NORM = "SSC CHSL चे मागील पेपरमधील 3 GK प्रश्न. किती येतात ते तपासा!"
+HOOK_REP = "SSC CHSL चे वारंवार रिपीट होणारे 2 GK प्रश्न. किती येतात ते तपासा!"
+HOOK_NORM = "SSC CHSL चे मागील पेपरमधील 2 GK प्रश्न. किती येतात ते तपासा!"
 OUTRO_TEXT = "संपूर्ण 1000 प्रश्न मोफत वाचण्यासाठी चॅनेल प्रोफाईलमधील लिंकवर क्लिक करा."
 
 BG = (246, 247, 251)
@@ -66,7 +66,7 @@ ONES = ["शून्य", "एक", "दोन", "तीन", "चार", "प
         "अठ्ठेचाळीस", "एकोणपन्नास",
         "पन्नास", "एक्कावन्न", "बावन्न", "त्रेपन्न", "चौपन्न", "पंचावन्न", "छप्पन्न", "सत्तावन्न",
         "अठ्ठावन्न", "एकोणसाठ",
-        "साठ", "एकसष्ट", "बासष्ट", "त्रेसष्ट", "चौसष्ट", "पासष्ट", "सहासष्ट", "सदुसष्ट", "अडुसष्ट", "एकोणसत्तर",
+        "साठ", "एकसष्ट", "बासष्ट", "त्रेसष्ट", "चौसष्ट", "पासष्ठ", "सहासष्ठ", "सदुसष्ट", "अडुसष्ट", "एकोणसत्तर",
         "सत्तर", "एकाहत्तर", "बहात्तर", "त्र्याहत्तर", "चौऱ्याहत्तर", "पंच्याहत्तर", "शहात्तर", "सत्त्याहत्तर",
         "अठ्ठ्याहत्तर", "एकोणऐंशी",
         "ऐंशी", "एक्क्याऐंशी", "ब्याऐंशी", "त्र्याऐंशी", "चौऱ्याऐंशी", "पंच्याऐंशी", "शहाऐंशी", "सत्त्याऐंशी",
@@ -296,11 +296,11 @@ def cta_bar(d, host):
 def hook_frame(bk, cfg, host, repeated):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
-    header(d, bk, cfg, "3 प्रश्न")
+    header(d, bk, cfg, "2 प्रश्न")
     shadow_rr(d, [XL, 340, XR, 1180], 50, PRI)
     ctext(d, bk["title"], "b", 104, 470, WHITE)
     ctext(d, "GK रॅपिड-फायर", "b", 70, 590, SOFT)
-    ctext(d, "3 प्रश्न", "b", 130, 770, WHITE)
+    ctext(d, "2 प्रश्न", "b", 130, 770, WHITE)
     line_a = "मागील पेपर्समध्ये वारंवार रिपीट होणारे" if repeated else "मागील पेपर्समधील GK प्रश्न"
     cfit(d, line_a, "b", [52, 46, 40, 36], 925, SOFT)
     cfit(d, "यापैकी किती येतात ते तपासा!", "b", [58, 52, 46, 40], 1015, WHITE)
@@ -675,7 +675,7 @@ def choose(items, used, cfg, date):
                 all_rep = all(c["it"]["id"] in rep for c in chosen)
                 print(f"  {N_Q} sawal chune | repeat-hook: {all_rep} | bole jane wale akshar: {total}")
                 return chosen, all_rep
-    raise RuntimeError("chhote budget me 3 sawal nahi mile")
+    raise RuntimeError("chhote budget me 2 sawal nahi mile")
 
 
 def build_segments(chosen, repeated):
@@ -874,9 +874,9 @@ def main():
             print(f"  awaaz: {how}")
             tok = tok or access_token()
             if repeated:
-                title = f"{bk['title']} GK – वारंवार रिपीट होणारे 3 प्रश्न, किती येतात? #Shorts"
+                title = f"{bk['title']} GK – वारंवार रिपीट होणारे 2 प्रश्न, किती येतात? #Shorts"
             else:
-                title = f"{bk['title']} GK – मागील पेपरमधील 3 प्रश्न, किती येतात? #Shorts"
+                title = f"{bk['title']} GK – मागील पेपरमधील 2 प्रश्न, किती येतात? #Shorts"
             desc = (f"📚 संपूर्ण 1000 PYQ प्रश्नसंच मोफत वाचा 👉 {url}\n\n"
                     f"या व्हिडिओमधील प्रश्न त्याच प्रश्नसंचातील आहेत. "
                     f"प्रकरणानुसार सराव करा, उत्तर लगेच तपासा.\n\n"
