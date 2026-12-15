@@ -4432,10 +4432,10 @@
     }
   },
   {
-    "id": "e938e81604d2",
-    "video": "_xzBsIBliG4",
+    "id": "03ff789f296c",
+    "video": "MrNpQIEwDb4",
     "book": "mathreason",
-    "q": "If in a certain language, TRIANGLE is coded as SQHZMFKD, then which word would be coded as DWZLOKD?",
+    "q": "If in a certain language, TRIANGLE is SQHZMFKD, then which word would be coded as DWZLOKD?\nयदि किसी निश्चित भाषा में, TRIANGLE को SQHZMFKD के रूप में कोडित किया गया है, तो किस शब्द को DWZLOKD के रूप में कोडित किया जाएगा?",
     "options": [
       "DISJOIN",
       "FIGMENT",
@@ -4443,7 +4443,7 @@
       "EXAMPLE"
     ],
     "answer": 4,
-    "explanation": "विकल्पों के माध्यम से विपरीत क्रम का मिलान करने पर EXAMPLE सही है।",
+    "explanation": "प्रत्येक अक्षर में +1 करने पर EXAMPLE प्राप्त होता है।",
     "topic": "Coding-Decoding",
     "why": {
       "status": "mismatch",
@@ -4885,6 +4885,545 @@
       "video_answer": 3,
       "note": "",
       "exp_answer": 2
+    }
+  },
+  {
+    "id": "b1a04221c331",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक समकोणीय प्रिज्म का आधार वर्गाकार है। यदि आधार की भुजा में 10% की वृद्धि कर दी जाए तथा प्रिज्म की ऊंचाई में 10% की कमी कर दी जाए, तो प्रिज्म के आयतन में होने वाला परिवर्तन ज्ञात कीजिए",
+    "options": [
+      "Increases by 9.2%",
+      "Decreases by 8.9%",
+      "Decreases by 9.2%",
+      "Decreases by 8.9%"
+    ],
+    "answer": 3,
+    "explanation": "आयतन के सूत्र का प्रयोग करके क्रमिक प्रतिशत परिवर्तन से हल किया गया है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "7a8127c1a2ff",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक दुकानदार ₹30/kg की दर से 20 kg रा चीनी और ₹50/kg की दर से 40 kg चीनी मिलाता है। मिश्रण का प्रति किलोग्राम मूल्य ज्ञात कीजिए।",
+    "options": [
+      "43.33",
+      "40",
+      "42",
+      "44"
+    ],
+    "answer": 1,
+    "explanation": "कुल मूल्य को कुल मात्रा से विभाजित करके औसत मूल्य निकाला गया है।",
+    "topic": "Mixture and Alligation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1660f811d74b",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक क्रिकेट टीम के 15 खिलाड़ियों का औसत वजन 68 किलोग्राम है। यदि कप्तान, जिसका वजन 80 किलोग्राम है, को एक नए खिलाड़ी द्वारा प्रतिस्थापित किया जाता है, तो टीम का औसत वजन 0.8 किलोग्राम से कम हो जाता है तो नए खिलाड़ी का वजन कितना है?",
+    "options": [
+      "56 kg",
+      "68 kg",
+      "72 kg",
+      "92 kg"
+    ],
+    "answer": 2,
+    "explanation": "कुल वजन में से औसत कमी को घटाकर नए खिलाड़ी का वजन निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d6a7e4b5662f",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक व्यक्ति ₹47,200 की राशि को तीन भागों में विभाजित करता है और तीनों भागों को 6(1/4)% वार्षिक साधारण ब्याज की दर से क्रमशः 4 वर्ष, 8 वर्ष और 16 वर्ष के लिए निवेश करता है। यदि उन्हीं संबंधित अवधियों के अंत में प्राप्त मिश्रण आपस में बराबर है, तो 4 वर्ष के लिए निवेश किए गए भाग और 16 वर्ष के लिए निवेश किए गए भाग के बीच का अंतर कितना है?",
+    "options": [
+      "₹6,400",
+      "₹6,800",
+      "₹7,000",
+      "₹7,200"
+    ],
+    "answer": 4,
+    "explanation": "मिश्रण (Amount) को बराबर करके मूलधन का अनुपात निकाला गया है।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2e1205dc10f7",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "किसी काम का 60% हिस्सा 18 दिनों में पूरा करता है। फिर वह B को बुलाता है और वे दोनों मिलकर बाकी काम 4 दिनों में पूरा कर लेते हैं। B अकेले पूरा काम कितने दिनों में पूरा करेगा?",
+    "options": [
+      "21 days",
+      "20 days",
+      "18 days",
+      "15 days"
+    ],
+    "answer": 4,
+    "explanation": "A और (A+B) की कार्यक्षमता निकालकर B की कार्यक्षमता से दिन निकाले गए हैं।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "0231b4c6483e",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "9, 10, 19, 44, 93, 175",
+    "options": [
+      "10",
+      "175",
+      "93",
+      "44"
+    ],
+    "answer": 2,
+    "explanation": "अंतर 1 का वर्ग, 3 का वर्ग, 5 का वर्ग, 7 का वर्ग होना चाहिए, जहाँ 175 गलत है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "f719144b2680",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "1, 8, 2, 27, 3, 64, ?",
+    "options": [
+      "125",
+      "100",
+      "5",
+      "49"
+    ],
+    "answer": 1,
+    "explanation": "एकान्तर रूप से घन संख्याएँ दी गई हैं, 5 का घन 125 होता है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "f4adc756647d",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "Find out the missing number from the given responses.",
+    "options": [
+      "90",
+      "78",
+      "91",
+      "80"
+    ],
+    "answer": 3,
+    "explanation": "पहली और दूसरी पंक्ति की संख्याओं का गुणा करने पर नीचे की संख्या प्राप्त होती है, 13 को 7 से गुणा करने पर 91 आता है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Question is missing the matrix or number series."
+    }
+  },
+  {
+    "id": "a596269a47ec",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "K is married to L. M is the son of L. N is the brother of M. O is the daughter of M and married to P. Q is the mother of M's mother who has only one daughter L.R is married to Q. How is R related to K?",
+    "options": [
+      "Father",
+      "Wife's father",
+      "Wife's mother",
+      "Mother's brother"
+    ],
+    "answer": 2,
+    "explanation": "K का विवाह L से हुआ है, Q, M की माँ की माँ है, R, K से संबंधित है, अतः सही उत्तर Wife's father है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "32c71b0c5b5d",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "If 'A' stands for '+', 'B' stands for 'x', 'C' stands for '+' and 'D' stands for '-'; what will come in place of the question mark '?' in the following equation? 468 A 52 B 34 D 126 C 83 = ?",
+    "options": [
+      "263",
+      "349",
+      "363",
+      "186"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए चिह्नों को प्रतिस्थापित करके हल करने पर 263 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "387391f3b312",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it.",
+    "options": [
+      "16",
+      "18",
+      "10",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "पंक्तियों में संख्याओं के बीच गुणा और घटाव का पैटर्न है जिससे सही उत्तर 16 आता है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Question is missing the required pattern or figure."
+    }
+  },
+  {
+    "id": "56d1a94c6acb",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. BC_FGH_K_L_NP_RSU VWX_",
+    "options": [
+      "DIMQZ",
+      "EJOQY",
+      "EJMQZ",
+      "DJOQY"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में +5 का पैटर्न चल रहा है जिसके अनुसार रिक्त स्थान भरने पर EJMQZ आता है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Series text contains formatting anomalies."
+    }
+  },
+  {
+    "id": "b51a1ba178f9",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Based on the alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which of the following does NOT belong to that group?",
+    "options": [
+      "TVY",
+      "QSV",
+      "YAC",
+      "CEH"
+    ],
+    "answer": 3,
+    "explanation": "YAC को छोड़कर अन्य सभी विकल्पों में वर्णों के बीच +2 और +3 का अंतर है।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "e14bba4ef712",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "CARROT is related to TRIIFK in a certain way based on the English alphabetical order in the same way, QUILL is related to HLZCC. To which of the following is PIEGION related, following the same logic?",
+    "options": [
+      "GZVXZEE",
+      "GAVXZFE",
+      "GZVXZEE",
+      "GZVXFFE"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर में से 9 घटाने का पैटर्न लागू होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "4c39ccecb967",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "If 'A' stands for '+', 'B' stands for 'x', 'C' stands for '+' and 'D' stands for '-'; what will come in place of the question mark (?) in the following equation? 79 C 15 A 5 B 3 D 11 = ?",
+    "options": [
+      "71",
+      "63",
+      "77",
+      "85"
+    ],
+    "answer": 3,
+    "explanation": "चिह्नों को मान के अनुसार रखकर बोर्ड मास नियम से हल करने पर 77 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "0a7d26bc7a1b",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "What will come in place of question mark ? 12, 15, 20, 27, 38, ?",
+    "options": [
+      "52",
+      "47",
+      "51",
+      "49"
+    ],
+    "answer": 3,
+    "explanation": "इस श्रृंखला में अभाज्य संख्याएं (+3, +5, +7, +11, +13) जोड़ी जा रही हैं जिससे 51 उत्तर आता है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "53038e2b0c5b",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? E, F, I, N, U, ?",
+    "options": [
+      "Z",
+      "A",
+      "D",
+      "N"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के बीच +1, +3, +5, +7, +9 का अंतर जोड़ने पर D प्राप्त होता है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "d4e2d92132f6",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "What will come in place of the question mark (?) in the following equation if '+' and '-' are interchanged? निम्नलिखित समीकरण में प्रश्न चिन्ह (?) के स्थान पर क्या आध्या यदि '+' और '-' को परस्पर बदल दिया जाए?\n3 x 14 + 6 - 8 x 6 = ?",
+    "options": [
+      "55",
+      "93",
+      "72",
+      "84"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को आपस में बदलने के बाद समीकरण हल करने पर उत्तर 84 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "a38159505345",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Select the option in which the letter clusters share the same relationship as that shared by the given pair of letter clusters. उस विकल्प का चयन करें जिनमे अक्षर-समूह उसी संबंध को साझा करते हैं जो दिए गए अक्षर-समुहों के जोड़े द्वारा साझा किया गया है।\nNEZ : UIV\nBII : IME",
+    "options": [
+      "IUN : PAJ",
+      "TAP : AET",
+      "PIL : WMH",
+      "AOR : JUM"
+    ],
+    "answer": 3,
+    "explanation": "अक्षर समूहों में +7, +7 और -4 का पैटर्न अनुसरण हो रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "8e3a67d2e6d7",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "If 14 March 2007 is a Wednesday, then what will be the day of the week on 17 June 2013 ?\nयदि 14 मार्च 2007 को बुधवार है, तो 17 जून 2013 को सप्ताह का कौन सा दिन होगा?",
+    "options": [
+      "Thursday / गुरुवार",
+      "Friday / शुक्रवार",
+      "Monday / सोमवार",
+      "Saturday / शनिवार"
+    ],
+    "answer": 2,
+    "explanation": "वर्षों और दिनों के अंतराल से कुल विषम दिन निकालकर बुधवार में जोड़ने पर शुक्रवार प्राप्त होता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "118bff8cf131",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur the dictionary.निम्न शब्दों को उनके शब्दकोश के क्रम में व्यवस्थित कीजिए।\n1. Poverty\n2. Population\n3. Death\n4. Unemployment\n5. Disease",
+    "options": [
+      "2,3,4,5,1",
+      "3,4,2,5,1",
+      "2,4,1,5,3",
+      "1,2,3,4,5"
+    ],
+    "answer": 3,
+    "explanation": "शब्दों का तार्किक या सार्थक क्रम जनसंख्या से शुरू होकर मृत्यु तक जाता है।",
+    "topic": "Logical Order of Words",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9bf1d120d02c",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "If a clock show time as 7 hours 30 minutes then what will be the angle between hour hand and minute hand?\nयदि एक घड़ी 7 घंटे 30 मिनट का समय दिखाती है, तो घंटे की सुई और मिनट की सुई के बीच का कोण क्या होगा?",
+    "options": [
+      "120°",
+      "95°",
+      "75°",
+      "45°"
+    ],
+    "answer": 4,
+    "explanation": "सूत्र θ = 30H - 11M/2 में मान रखने पर कोण 45° प्राप्त होता है।",
+    "topic": "Clock",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "96331202fadd",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed on the right of the figure. दी गई आकृति की सही दर्पण छवि का चयन करें जब दर्पण को आकृति के दाईं और रखा जाता है।",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "दर्पण छवि में आकृतियों का दायां और बायां भाग परस्पर बदल जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Image is missing."
+    }
+  },
+  {
+    "id": "ef1c1dc13236",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Select the colour that will be on the face opposite to the one coloured White.\nजिनमें से छः फलकों को लाल, हरा, नीला, पीला, काला, सफेद रंग से रंग गया है। सफेद रंग के फलक के विपरीत फलक पर होगा।",
+    "options": [
+      "लाल",
+      "हरा",
+      "काला",
+      "नीला"
+    ],
+    "answer": 2,
+    "explanation": "जब दो पासे में दो सतह समान हों, तो शेष बची सतहें एक-दूसरे के विपरीत होती हैं।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Cube diagram is missing."
+    }
+  },
+  {
+    "id": "b78c8376a707",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "If you are the 27th person in a queue from one end and 38th from the other end, what is the total number of persons in the queue?\nयदि आप एक पंक्ति में एक छोर से 27वें और दूसरे छोर से 38वें व्यक्ति हैं, तो पंक्ति में व्यक्तियों की कुल संख्या क्या है?",
+    "options": [
+      "66",
+      "65",
+      "64",
+      "63"
+    ],
+    "answer": 2,
+    "explanation": "कुल संख्या T = L + R - 1 सूत्र से 27 + 38 - 1 = 64 होती है।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 3
     }
   }
 ]

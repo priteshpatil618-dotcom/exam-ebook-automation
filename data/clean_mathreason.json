@@ -4093,5 +4093,545 @@
     "answer": 1,
     "explanation": "सहकर्मी से व्यक्तिगत रूप से पूछना कि क्या सब ठीक है, सबसे संवेदनशील और समझदारी भरा तरीका है।",
     "topic": "Situation Reaction Test"
+  },
+  {
+    "id": "0efae9cd2637",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "यदि x + 1 / x = 3√2 है, तो x / (x^2 - 1) का मान ज्ञात कीजिए",
+    "options": [
+      "1 / √14",
+      "1 / 14",
+      "√14",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "अंश और हर में x से भाग देकर और चिह्न बदलकर मान निकाला गया है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "efc6dbd23c06",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "यदि 2x = 0.5y है, तो (y^2 - x^2) / (y^2 + 2xy + x^2) का मान ज्ञात कीजिए",
+    "options": [
+      "(2/5)^2",
+      "4/5",
+      "3/5",
+      "7/5"
+    ],
+    "answer": 3,
+    "explanation": "समीकरण को सरल करके x और y के मान रखकर मान प्राप्त किया गया है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "7dad406ac150",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक कॉर्पोरेट शेयरधारक चुनाव में, 60% मतदाता पुरुष थे और शेष महिलाएं थीं। यदि 40% पुरुष मतदाताओं और 70% महिला मतदाताओं ने प्रस्ताव A के पक्ष में मतदान किया यदि प्रस्ताव A के पक्ष में मतदान न करने वाले मतदाताओं की कुल संख्या 1,200 है, तो मतदान करने वाले शेयरधारकों की कुल संख्या ज्ञात कीजिए।",
+    "options": [
+      "2,400",
+      "2,500",
+      "2,600",
+      "2,800"
+    ],
+    "answer": 2,
+    "explanation": "पुरुष और महिलाओं की संख्या मानकर प्रतिशत के आधार पर समीकरण हल किया गया है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "67eb278c9e6a",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "रोहित अपनी सालाना आय का 25% किराने के सामान पर, 30% किराए पर और 20% अन्य खर्चों पर खर्च करता है। यदि उसकी सालाना बचत ₹75,600 है, तो उसकी सालाना आय ज्ञात कीजिए।",
+    "options": [
+      "₹2,52,800",
+      "₹1,24,000",
+      "₹3,02,400",
+      "₹4,30,600"
+    ],
+    "answer": 3,
+    "explanation": "कुल खर्च 75% होने पर बचत 25% बचती है जिसके बराबर मान रखकर आय निकाली गई है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "70c3e66bc5ea",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक मिश्रण में दूध और पानी का अनुपात 5:3 है। मिश्रण का कितना अंश निकालकर उसके स्थान पर पानी मिलाया जाए ताकि मिश्रण में दूध और पानी का अनुपात 1:1 हो जाए?",
+    "options": [
+      "1/2",
+      "1/7",
+      "2/5",
+      "1/5"
+    ],
+    "answer": 4,
+    "explanation": "दूध की मात्रा को संतुलित करके प्रतिस्थापन का तरीका लगाया गया है।",
+    "topic": "Mixture and Alligation"
+  },
+  {
+    "id": "0010246d9075",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "7 के पहले 20 धनात्मक गुणजों का औसत क्या है?",
+    "options": [
+      "70.5",
+      "71.5",
+      "73.5",
+      "77"
+    ],
+    "answer": 3,
+    "explanation": "प्रथम n प्राकृतिक संख्याओं के औसत के सूत्र का प्रयोग किया गया है।",
+    "topic": "Average"
+  },
+  {
+    "id": "67c52d921da1",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक व्यक्ति एक निश्चित दूरी को सामान्य गति से तय करता है। यदि वह अपनी गति 6 km/h कम कर देता है, तो वह अपने गंतव्य पर 20 मिनट देर से पहुंचता है। यदि वह अपनी गति 2 km/h कम कर देता है, तो वह 5 मिनट देर से पहुंचता है। उसकी सामान्य गति ज्ञात कीजिए।",
+    "options": [
+      "12 km/h",
+      "18 km/h",
+      "24 km/h",
+      "30 km/h"
+    ],
+    "answer": 2,
+    "explanation": "दूरी के सूत्र S1*S2/(S1-S2)*Δt का दोनों स्थितियों में उपयोग करके गति निकाली गई है।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "13d819b2b9b4",
+    "video": "EezKcRsDuI8",
+    "book": "mathreason",
+    "q": "एक वाहन की चलने की गति 88 km/h है, लेकिन बार-बार रुकने के कारण उसकी औसत गति घटकर 66 km/h हो जाती है। ज्ञात कीजिए कि वह एक घंटे में कितनी देर रुकता है।",
+    "options": [
+      "8 minutes",
+      "10 minutes",
+      "12 minutes",
+      "15 minutes"
+    ],
+    "answer": 4,
+    "explanation": "गति और समय के व्युत्क्रमानुपाती संबंध से रुकने का समय निकाला गया है।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "6711dbda0265",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "9 : 17 :: 22 : ? :: 30 : 59",
+    "options": [
+      "22",
+      "56",
+      "43",
+      "72"
+    ],
+    "answer": 3,
+    "explanation": "संख्या को 2 से गुणा करके 1 घटाने का नियम है, जैसे 22 को 2 से गुणा करके 1 घटाने पर 43 आता है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "6703588020c3",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "Penguin : Chick :: Duck : ?",
+    "options": [
+      "Duckling",
+      "Joey",
+      "Cub",
+      "Kitten"
+    ],
+    "answer": 1,
+    "explanation": "पेंगुइन के बच्चे को चिक कहते हैं, वैसे ही बत्तख के बच्चे को डकलिंग कहते हैं।",
+    "topic": "Word Analogy"
+  },
+  {
+    "id": "40164ac5ee9c",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "87, 88, 80, 107, 43, ?",
+    "options": [
+      "70",
+      "126",
+      "168",
+      "98"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में घन संख्याएँ क्रमशः जोड़ी और घटाई जा रही हैं, 43 में 125 जोड़ने पर 168 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "da158a8c135e",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "99, 123, 150, 180, 213, ?",
+    "options": [
+      "259",
+      "258",
+      "248",
+      "249"
+    ],
+    "answer": 4,
+    "explanation": "अंतर में 3 की वृद्धि हो रही है, 213 में 36 जोड़ने पर 249 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "4a31b96a65f7",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "127 : 62, 473 : 235, 333 : 160, 869 : 433",
+    "options": [
+      "127 : 62",
+      "473 : 235",
+      "333 : 160",
+      "869 : 433"
+    ],
+    "answer": 3,
+    "explanation": "संख्या को 2 से गुणा करके 3 जोड़ने पर दूसरी संख्या मिलती है, जो तीसरे विकल्प में संतुष्ट नहीं होती।",
+    "topic": "Classification"
+  },
+  {
+    "id": "cddc0f34b261",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "414, 410, 402, 390, 374, ?",
+    "options": [
+      "367",
+      "366",
+      "354",
+      "309"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक पद में 4, 8, 12, 16, 20 की घटोत्तरी हो रही है, 374 में से 20 घटाने पर 354 आता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a3169132cca3",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "Geology is related to Rocks in the same way Cytology is related to...",
+    "options": [
+      "Organism",
+      "Cells",
+      "Plants",
+      "Life"
+    ],
+    "answer": 2,
+    "explanation": "भूविज्ञान चट्टानों का अध्ययन है, और साइटोलॉजी कोशिकाओं का अध्ययन है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "56a3b2b45435",
+    "video": "-1oVSIrm_IY",
+    "book": "mathreason",
+    "q": "Anemia : Blood :: Anarchy : ?",
+    "options": [
+      "Disturbance",
+      "Monarchy",
+      "Government",
+      "Chaos"
+    ],
+    "answer": 3,
+    "explanation": "रक्त की कमी से रक्ताल्पता होती है, वैसे ही सरकार के अभाव से अराजकता होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "149a0a684791",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 49,?,82,101,115,134",
+    "options": [
+      "68",
+      "71",
+      "69",
+      "62"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में +19, +14, +19 का अंतर चल रहा है, जिससे 49 में 19 जोड़ने पर 68 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "fe7bdd227aa5",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Find the odd one out.",
+    "options": [
+      "Sandalwood",
+      "Olive",
+      "Pine",
+      "Wood"
+    ],
+    "answer": 4,
+    "explanation": "चंदन, जैतून और पाइन पेड़ के प्रकार हैं जबकि लकड़ी एक सामान्य वस्तु है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "5f1466a54781",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "The position of how many letters will remain unchanged if each of the letter in the word 'BITUMEN' is arranged in alphabetical order?",
+    "options": [
+      "One",
+      "Two",
+      "Four",
+      "Three"
+    ],
+    "answer": 1,
+    "explanation": "वर्णमाला क्रम में व्यवस्थित करने पर केवल 'B' अपनी मूल स्थिति पर रहता है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "9126f3222619",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Ganesh was walking with the granddaughter of his mother's brother's father. Who was he walking with?",
+    "options": [
+      "Mother",
+      "Granddaughter",
+      "Daughter",
+      "Cousin (Female)"
+    ],
+    "answer": 4,
+    "explanation": "माता के भाई के पिता की पोती गणेश की ममेरी बहन होगी।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "8798b72797ff",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Statements: All triangles are squares. Some squares are circles. Some triangles are pyramids. Conclusions: (i) Some circles are pyramids. (ii) All pyramids are triangles.",
+    "options": [
+      "Only conclusion (I) is true.",
+      "Both conclusions (I) and (II) are true.",
+      "Neither conclusion (I) nor (II) is true.",
+      "Only conclusion (II) is true."
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष गलत साबित होते हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "4f4bc19c2ab1",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 12, ?, 68, 194, 572, 1706",
+    "options": [
+      "32",
+      "36",
+      "26",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "इस श्रृंखला में गुणा 3 और -10 का पैटर्न चल रहा है जिससे 26 उत्तर आता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "758e483f6494",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Statements: All bottles are medicines. Some doctors are bottles. Some medicines are capsules. Assumptions: (I) Some doctors are medicines. (II) Some bottles are capsules.",
+    "options": [
+      "Only conclusion (I) is true.",
+      "Both conclusions (I) and (II) are true.",
+      "Neither conclusion (I) nor (II) is true.",
+      "Only conclusion (II) is true."
+    ],
+    "answer": 1,
+    "explanation": "वेन आरेख के आधार पर केवल पहला निष्कर्ष सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "a7121c69faad",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Select the related word/letters/number/figure from the given alternatives. Absence : Existence",
+    "options": [
+      "Blunt : Sharp",
+      "Calm : Furious",
+      "Abundant : Lacking",
+      "Careful : Cautious"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए शब्द आपस में विलोम हैं, और Abundant का विलोम Lacking होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "63a5c1cdc011",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "If 14 March 2007 is Wednesday, then what will be the day of the week on 12 April 2013?",
+    "options": [
+      "Tuesday",
+      "Friday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "explanation": "वर्षों और दिनों के विषम दिनों की गणना करने पर शुक्रवार प्राप्त होता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "30ee732f5619",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "All fields are gardens. All gardens are parks. Some gardens are apartments. Conclusions: (I) Some apartments are parks. (II) All fields are parks.",
+    "options": [
+      "Only conclusion II follows.",
+      "Both conclusions I and II true.",
+      "Only conclusion I follows.",
+      "Neither conclusion I nor II follows."
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "69bea92126a4",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Find the odd one out from the given alternatives.",
+    "options": [
+      "(16, 27)",
+      "(25, 64)",
+      "(36, 125)",
+      "(49, 90)"
+    ],
+    "answer": 4,
+    "explanation": "अन्य सभी विकल्पों में एक संख्या वर्ग और दूसरी घन है, जो (49, 90) में नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "31b40ff6f5a5",
+    "video": "3vOfC4x-420",
+    "book": "mathreason",
+    "q": "Find the missing term in the following series? QCT, NHP, KML, HRH, ?",
+    "options": [
+      "EWD",
+      "IVD",
+      "FVF",
+      "JWE"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर समूह में -3 का पैटर्न चल रहा है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "2fdf5504574e",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Find the odd one out from the given alternatives.दिए गए विकल्पों में से विषम का पता लगाएं।\n1. (4:16:12)\n2. (15:225:210)\n3. (11:121:110)\n4. (7:49:40)",
+    "options": [
+      "(4:16:12)",
+      "(15:225:210)",
+      "(11:121:110)",
+      "(7:49:40)"
+    ],
+    "answer": 4,
+    "explanation": "चौथे विकल्प में 7 में 40 जोड़ने पर 47 होना चाहिए था जबकि 49 दिया है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "443419416179",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप्त पद क्या है?\n18, 72, ?, 1152, 4608",
+    "options": [
+      "274",
+      "218",
+      "304",
+      "288"
+    ],
+    "answer": 4,
+    "explanation": "पदों में 4 से गुणा करने की श्रृंखला चल रही है, 72 गुना 4 करने पर 288 आएगा।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "54c98a24fcc1",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series.वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी।\nA 26 Z, B 50 Y, C 72 X, D 92 W, ?.",
+    "options": [
+      "V 102 E",
+      "E 110 U",
+      "U 110 E",
+      "E 110 V"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों में क्रमिक वृद्धि और विपरीत क्रम चल रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "2a87eb3c6f03",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Find the missing number from the given responses.\nदिए गए उत्तरों में से लुप्त संख्या ज्ञात कीजिए।\n7  21  6\n9  18  4\n12  ?  5",
+    "options": [
+      "24",
+      "32",
+      "30",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "पहली और तीसरी संख्या के गुणनफल का आधा करने पर बीच की संख्या प्राप्त होती है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "c4d3ccd1bfbc",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series.वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी।\nPQR : UTS :: LMN : ?",
+    "options": [
+      "OPQ",
+      "QPO",
+      "NML",
+      "PQO"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +5 का संबंध है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "9d556bfe995a",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Find the missing number from the given responses.\nदिए गए उत्तरों में से लुप्त संख्या ज्ञात कीजिए।\n14  79  18\n20  56  24\n36  ?  48",
+    "options": [
+      "62",
+      "58",
+      "68",
+      "66"
+    ],
+    "answer": 3,
+    "explanation": "बीच की संख्या दोनों तरफ की संख्याओं से विभाजित होती है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "76a2f79e2554",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Statements:\nM < K ≤ N = P = J > O ≥ L\nConclusion:\nI: N > L\nII: O = M",
+    "options": [
+      "Only Conclusion II is true",
+      "Neither Conclusion I nor Conclusion II is true",
+      "Only Conclusion I is true",
+      "Both Conclusion I and Conclusion II are true"
+    ],
+    "answer": 3,
+    "explanation": "N से L जाने पर सभी चिन्ह एक दिशा में हैं इसलिए N > L सत्य है।",
+    "topic": "Inequality"
+  },
+  {
+    "id": "25b45d472ce8",
+    "video": "MrNpQIEwDb4",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series.वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी।\n337, 354, 373, 394, 417, ?",
+    "options": [
+      "446",
+      "444",
+      "440",
+      "442"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं में +17, +19, +21, +23, +25 का अंतर जुड़ रहा है।",
+    "topic": "Number Series"
   }
 ]
