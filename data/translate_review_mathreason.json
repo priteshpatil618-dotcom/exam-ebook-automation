@@ -278,7 +278,7 @@
   {
     "id": "d5c69dc1a065",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "'Simple' is related to 'Basic' in the same way as 'Difficult' is related to '____'.",
     "options": [
       "Trivial / तुच्छ",
@@ -289,8 +289,8 @@
   },
   {
     "id": "3a3ad48f5456",
-    "why": "ajeeb akshar",
-    "tries": 3,
+    "why": "arth: Typo in question: 'कामकिती' instead of 'काम किती', and options use Hindi 'दिन'.",
+    "tries": 4,
     "q": "A और B मिलकर एक कार्य को 30 दिनों में पूरा कर सकते हैं। C के साथ मिलकर वे उसी कार्य को 24 दिनों में पूरा कर सकते हैं। C अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
     "options": [
       "150 दिन",
@@ -301,8 +301,8 @@
   },
   {
     "id": "355dd3d9ad55",
-    "why": "akshar/script galat",
-    "tries": 3,
+    "why": "arth: Options use Hindi 'दिन' instead of Marathi 'दिवस'.",
+    "tries": 4,
     "q": "A तथा B किसी काम को क्रमशः 10 तथा 15 दिन में पूरा करते हैं। A तथा B काम को एक साथ शुरू करते हैं किन्तु कुछ समय बाद B काम छोड़ देता है और पूरा काम 9 दिनों में समाप्त हो जाता है। ज्ञात करें A ने काम को कितने दिन बाद छोड़ा?",
     "options": [
       "12 दिन",
@@ -314,7 +314,7 @@
   {
     "id": "df9a1525d96e",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "A व B किसी काम को 10 दिन और 15 दिन में कर सकते हैं दोनों बारी - 2 से कार्य करते हैं यदि कार्य की शुरुआत B करता है तो ज्ञात करें कार्य समाप्त होने में कितना समय लगेगा?",
     "options": [
       "12",
@@ -326,7 +326,7 @@
   {
     "id": "015d140e9651",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Statements: Some kites are rocks. All rocks are stones. Conclusion: Itleast some kites are stones. All stones are rocks.",
     "options": [
       "Both conclusions (I) and (II) follow.",
@@ -338,7 +338,7 @@
   {
     "id": "54176cca5ecd",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Complete the analogy. Canberra : Australia :: Nairobi : ?",
     "options": [
       "Lagos",
@@ -350,7 +350,7 @@
   {
     "id": "dc8b2c636979",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Select the option that is related to the third term in the same way as the second term is related to the first term.\nTouch : Push :: Speak : ?",
     "options": [
       "Shout",
@@ -362,7 +362,7 @@
   {
     "id": "2eeac36581be",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "FLUIDITY : YUTLIIFD :: IMPROVISE : ?",
     "options": [
       "ORPMIESIV",
@@ -374,7 +374,7 @@
   {
     "id": "719c3c537c97",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "In the following question, select the odd word from the given alternatives.\n1) Volume / आयतन : लीटर\n2) Time / समय : सेकण्ड\n3) Resistance / प्रतिरोध : ओम\n4) Pressure / दाब : बैरोमीटर",
     "options": [
       "1",
@@ -384,21 +384,9 @@
     ]
   },
   {
-    "id": "ca1260634c7d",
-    "why": "sawal Hindi me hai",
-    "tries": 3,
-    "q": "Find the next element that replace the ? Logically\n9, 28, 66, 142, ?\nउस अगले तत्व को ज्ञात करें जो तार्किक रूप से ? को प्रतिस्थापित करता है।\n9, 28, 66, 142, ?",
-    "options": [
-      "309",
-      "294",
-      "289",
-      "301"
-    ]
-  },
-  {
     "id": "cd412995b380",
-    "why": "sawal Hindi me hai",
-    "tries": 3,
+    "why": "ajeeb akshar",
+    "tries": 4,
     "q": "In three of the following pairs are same by same pattern except one pair. Which pair does not follow this pattern?\nनिम्नलिखित तीन युग्मों में से एक युग्म को छोड़कर शेष सभी युग्म समान पैटर्न का अनुसरण करते हैं। कौन-सा युग्म इस पैटर्न का अनुसरण नहीं करता है?\n18 : 13",
     "options": [
       "18 : 13",
@@ -408,45 +396,9 @@
     ]
   },
   {
-    "id": "0010246d9075",
-    "why": "ajeeb akshar",
-    "tries": 2,
-    "q": "7 के पहले 20 धनात्मक गुणजों का औसत क्या है?",
-    "options": [
-      "70.5",
-      "71.5",
-      "73.5",
-      "77"
-    ]
-  },
-  {
-    "id": "13d819b2b9b4",
-    "why": "options me English shabd",
-    "tries": 2,
-    "q": "एक वाहन की चलने की गति 88 km/h है, लेकिन बार-बार रुकने के कारण उसकी औसत गति घटकर 66 km/h हो जाती है। ज्ञात कीजिए कि वह एक घंटे में कितनी देर रुकता है।",
-    "options": [
-      "8 minutes",
-      "10 minutes",
-      "12 minutes",
-      "15 minutes"
-    ]
-  },
-  {
-    "id": "9126f3222619",
-    "why": "akshar/script galat",
-    "tries": 2,
-    "q": "Ganesh was walking with the granddaughter of his mother's brother's father. Who was he walking with?",
-    "options": [
-      "Mother",
-      "Granddaughter",
-      "Daughter",
-      "Cousin (Female)"
-    ]
-  },
-  {
     "id": "a7121c69faad",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Select the related word/letters/number/figure from the given alternatives. Absence : Existence",
     "options": [
       "Blunt : Sharp",
@@ -458,7 +410,7 @@
   {
     "id": "76a2f79e2554",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "Statements:\nM < K ≤ N = P = J > O ≥ L\nConclusion:\nI: N > L\nII: O = M",
     "options": [
       "Only Conclusion II is true",
@@ -468,33 +420,9 @@
     ]
   },
   {
-    "id": "25b45d472ce8",
-    "why": "ajeeb akshar",
-    "tries": 2,
-    "q": "Select the number that will come next in the following series.वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी।\n337, 354, 373, 394, 417, ?",
-    "options": [
-      "446",
-      "444",
-      "440",
-      "442"
-    ]
-  },
-  {
-    "id": "81f0de202237",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "एक टैंक को भरने के लिए दो नल लगातार चल रहे हैं। पहला नल अकेले इसे 5 घंटे में भर सकता था और दूसरा नल अकेले इसे 20 घंटे में भर सकता था। लेकिन ऑपरेटर यह समझ नहीं पाया कि टैंक में शुरू से ही एक रिसाव था, जिसके कारण टैंक भरने में एक घंटे की देरी हो गई। वह समय ज्ञात कीजिए, जिसमें वह रिसाव एक भरे हुए टैंक को खाली कर देगा?",
-    "options": [
-      "15 hours",
-      "20 hours",
-      "4 hours",
-      "3 hours"
-    ]
-  },
-  {
     "id": "f13d1824a119",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "1/(a-b) - 1/(a+b) - 2b/(a^2+b^2) - 4b^3/(a^4+b^4) - 8b^7/(a^8-b^8) = ?",
     "options": [
       "a+b",
@@ -506,7 +434,7 @@
   {
     "id": "912b9b5e4094",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "sinθ + sinφ = a, cosθ + cosφ = b then cot(θ-φ)/2 = ?",
     "options": [
       "√((a^2+b^2)/(4-a^2-b^2))",
@@ -516,21 +444,9 @@
     ]
   },
   {
-    "id": "e355a9ba0723",
-    "why": "arth: Translation error in age relation for three years later.",
-    "tries": 1,
-    "q": "A की आयु B की आयु के तीन गुना से 6 वर्ष अधिक है। तीन वर्षों के बाद, A की आयु B की आयु के दोगुने से 8 वर्ष अधिक होगी। A और B की वर्तमान आयु (वर्षों में) का औसत क्या है?",
-    "options": [
-      "12",
-      "11",
-      "14",
-      "13"
-    ]
-  },
-  {
     "id": "0c50c5052673",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Arrange the given words in the sequence in which they occur the dictionary.\n1. Galaxy\n2. Garden\n3. Garage\n4. General\n5. Gentle\n6. Golden",
     "options": [
       "1, 3, 2, 4, 5, 6",
@@ -540,15 +456,87 @@
     ]
   },
   {
-    "id": "76c9934b8a7c",
-    "why": "arth: First option has a spelling mistake (मुगा instead of मुलगा).",
+    "id": "6606012c6b76",
+    "why": "numbers badle",
     "tries": 1,
-    "q": "Pointing to a man in a photograph, Anjali said, 'His mother is the only daughter of my mother's father.' How is the man in the photograph related to Anjali?",
+    "q": "एक निश्चित कोड भाषा में, 'MOST' को '3472' के रूप में कोडित किया जाता है और 'STOW' को '2634' के रूप में कोडित किया जाता है। दी गई कूट भाषा में 'M' के लिए कूट क्या है?",
     "options": [
-      "Son",
-      "Brother",
-      "Cousin",
-      "Uncle"
+      "1. 3",
+      "2. 4",
+      "3. 2",
+      "4. 7"
+    ]
+  },
+  {
+    "id": "5f351cb42599",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "एक निश्चित कोड भाषा में, 'ARCHED' को '526749' के रूप में कोडित किया जाता है और 'CHASED' को '432576' के रूप में कोडित किया जाता है। दी गई कूट भाषा में 'R' के लिए कूट क्या है?",
+    "options": [
+      "1. 9",
+      "2. 7",
+      "3. 3",
+      "4. 5"
+    ]
+  },
+  {
+    "id": "99b337342901",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "यदि '+' और '-' को आपस में बदल दिया जाता है और 'x' और '÷' को आपस में बदल दिया जाता है, तो समीकरण 109 - 55 x 605 ÷ 77 + 93 का मान क्या होगा?",
+    "options": [
+      "1. 82",
+      "2. 23",
+      "3. 42",
+      "4. 53"
+    ]
+  },
+  {
+    "id": "87d53382caf8",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "HJLI अंग्रेजी वर्णमाला क्रम के आधार पर OQSP से संबंधित है। उसी प्रकार, BDFC का संबंध IKMJ से है। NPRO किससे संबंधित होगा?",
+    "options": [
+      "1. UWYV",
+      "2. VWZX",
+      "3. UYVY",
+      "4. TVYU"
+    ]
+  },
+  {
+    "id": "25938b134cc4",
+    "why": "sawal Hindi me hai",
+    "tries": 1,
+    "q": "साहय्यता को पूर्ण कीजिए। ACE : NPR :: JLN : ?",
+    "options": [
+      "1. VWZ",
+      "2. WYA",
+      "3. VYB",
+      "4. XZA"
+    ]
+  },
+  {
+    "id": "295976eaf457",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "A, B का पति है। C का केवल एक पुत्र D है, जो E का भाई है। B, F की बहू है, जिसकी पत्नी की मृत्यु हो चुकी है। C, F का पुत्र है। परिवार में कितने पुरुष सदस्य हैं?",
+    "options": [
+      "1. 5",
+      "2. 2",
+      "3. 4",
+      "4. 3"
+    ]
+  },
+  {
+    "id": "da84b633faa4",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "यदि P, Q का पिता है, Q, S की पुत्री है, S, R की पुत्रवधू है, R, T की पत्नी है, तो T, Q से किस प्रकार संबंधित है?",
+    "options": [
+      "1. Grandfather / दादा",
+      "2. Granddaughter / पोती",
+      "3. Grandmother / दादी",
+      "4. Grandson / पोता"
     ]
   }
 ]

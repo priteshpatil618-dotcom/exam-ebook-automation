@@ -92,95 +92,91 @@
     "why": "sawal Devanagari me nahi"
   },
   "d5c69dc1a065": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "3a3ad48f5456": {
-    "tries": 3,
-    "why": "ajeeb akshar"
+    "tries": 4,
+    "why": "arth: Typo in question: 'कामकिती' instead of 'काम किती', and options use Hindi 'दिन'."
   },
   "355dd3d9ad55": {
-    "tries": 3,
-    "why": "akshar/script galat"
+    "tries": 4,
+    "why": "arth: Options use Hindi 'दिन' instead of Marathi 'दिवस'."
   },
   "df9a1525d96e": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "015d140e9651": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "54176cca5ecd": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "dc8b2c636979": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "2eeac36581be": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "719c3c537c97": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
-  "ca1260634c7d": {
-    "tries": 3,
-    "why": "sawal Hindi me hai"
-  },
   "cd412995b380": {
-    "tries": 3,
-    "why": "sawal Hindi me hai"
-  },
-  "0010246d9075": {
-    "tries": 2,
+    "tries": 4,
     "why": "ajeeb akshar"
   },
-  "13d819b2b9b4": {
-    "tries": 2,
-    "why": "options me English shabd"
-  },
-  "9126f3222619": {
-    "tries": 2,
-    "why": "akshar/script galat"
-  },
   "a7121c69faad": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "76a2f79e2554": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
-  "25b45d472ce8": {
-    "tries": 2,
-    "why": "ajeeb akshar"
-  },
-  "81f0de202237": {
-    "tries": 1,
-    "why": "options me English shabd"
-  },
   "f13d1824a119": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "912b9b5e4094": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
-  "e355a9ba0723": {
-    "tries": 1,
-    "why": "arth: Translation error in age relation for three years later."
-  },
   "0c50c5052673": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
-  "76c9934b8a7c": {
+  "6606012c6b76": {
     "tries": 1,
-    "why": "arth: First option has a spelling mistake (मुगा instead of मुलगा)."
+    "why": "numbers badle"
+  },
+  "5f351cb42599": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "99b337342901": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "87d53382caf8": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "25938b134cc4": {
+    "tries": 1,
+    "why": "sawal Hindi me hai"
+  },
+  "295976eaf457": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "da84b633faa4": {
+    "tries": 1,
+    "why": "options me English shabd"
   }
 }

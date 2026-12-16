@@ -6011,5 +6011,289 @@
       "note": "",
       "exp_answer": 4
     }
+  },
+  {
+    "id": "504b9440648e",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "यदि 8 मार्च 1996 को शुक्रवार था, तो 7 अप्रैल 2006 को सप्ताह का दिन क्या होगा?",
+    "options": [
+      "1. शनिवार",
+      "2. बुधवार",
+      "3. गुरुवार",
+      "4. शुक्रवार"
+    ],
+    "answer": 4,
+    "explanation": "1996 से 2006 के बीच 10 साल और 2 लीप वर्ष हैं, कुल 12 अतिरिक्त दिन। मार्च के बचे हुए 23 दिन और अप्रैल के 7 दिन जोड़कर 7 से भाग देने पर शेष 0 आता है, इसलिए दिन शुक्रवार ही रहेगा।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "3091f411cd6c",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "निम्नलिखित श्रेणी में लुप्त पद क्या है? 4, 7, 13, 22, ?, 49, 67",
+    "options": [
+      "1. 33",
+      "2. 30",
+      "3. 34",
+      "4. 35"
+    ],
+    "answer": 3,
+    "explanation": "श्रेणी के पदों के बीच का अंतर 3, 6, 9, 12, 15, 18 है। अतः 22 + 12 = 34 सही उत्तर है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "ca841ec2e821",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "उस सही विकल्प का पता लगाएं जो समान क्रम में रिक्त स्थान में भरने पर श्रृंखला को तार्किक रूप से पूर्ण कर देगा? J _ S X _ W U T N S _ P _ O Y L R K A _",
+    "options": [
+      "1. AKVML",
+      "2. ALWPH",
+      "3. ALWLK",
+      "4. AKUOG"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला को 4-4 के समूहों में बांटने पर पैटर्न JASX, LWUT, NSWP, POYL, RKAH बनता है, जहाँ प्रत्येक समूह के पहले अक्षर में +2 का अंतर है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Garbled question or length mismatch."
+    }
+  },
+  {
+    "id": "70d4b2273da8",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "छह लड़कियां एक वृत्त में केंद्र की ओर सम्मुख होकर बैठी हैं। प्रगति, कीर्ति के निकटतम बाईं ओर बैठी है। काव्या, प्रगति और वैशाली दोनों की निकटतम पड़ोसी है। मेघना, कीर्ति और वसंता दोनों की निकटतम पड़ोसी है। वैशाली के निकटतम बाईं ओर कौन बैठा है?",
+    "options": [
+      "1. Meghana / मेघना",
+      "2. Vasantha / वसंता",
+      "3. Kavya / काव्या",
+      "4. Pragathi / प्रगति"
+    ],
+    "answer": 2,
+    "explanation": "बैठने की व्यवस्था के अनुसार क्रम प्रगति, कीर्ति, मेघना, वसंता, वैशाली और काव्या है, जिससे वैशाली के तुरंत बाईं ओर वसंता आती है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "04dd20636e04",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "चार संख्या-जोड़े दिए गए हैं, जिनमें से तीन कुछ हद तक एक जैसे हैं और एक अलग है। जो भिन्न है उसे चुनें।",
+    "options": [
+      "1. 31:158",
+      "2. 47:232",
+      "3. 17:82",
+      "4. 19:92"
+    ],
+    "answer": 1,
+    "explanation": "अन्य सभी जोड़ों में (संख्या * 5) - 3 का पैटर्न है, जबकि 31:158 में (31 * 5) + 3 का उपयोग किया गया है।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "aa8a74a64c2a",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "निम्नलिखित श्रेणी में लुप्त पद क्या है? 111, 113, 118, 120, 125, 127, ?",
+    "options": [
+      "1. 136",
+      "2. 132",
+      "3. 130",
+      "4. 134"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में +2 और +5 का एकांतर क्रम चल रहा है, इसलिए 127 + 5 = 132 होगा।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "b71322db06f9",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखे गए अक्षरों के संयोजन का चयन करें: Z _ T S V Z V _ R _ X A N P _ E",
+    "options": [
+      "1. RWHA",
+      "2. HZPX",
+      "3. RWHZ",
+      "4. UROH"
+    ],
+    "answer": 3,
+    "explanation": "4-4 के समूहों में बांटने पर पैटर्न ZRTS, VZVW, RHXA, NPZE बनता है, जहाँ प्रत्येक स्थान के अक्षरों में निश्चित अंतराल है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Option placeholders do not match gaps."
+    }
+  },
+  {
+    "id": "7c95b0b9ec31",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "एक निश्चित तर्क का पालन करते हुए 30 को 41 से और 56 को 67 से संबंधित किया गया है। समान तर्क का पालन करते हुए 12 किससे संबंधित होगा?",
+    "options": [
+      "1. 18",
+      "2. 25",
+      "3. 23",
+      "4. 22"
+    ],
+    "answer": 3,
+    "explanation": "यहाँ प्रत्येक संख्या में 11 जोड़ा गया है, अतः 12 + 11 = 23.",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "adade845661d",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "दिए गए विकल्पों में से विषम का पता लगाएं।",
+    "options": [
+      "1. LPM",
+      "2. UQT",
+      "3. EIF",
+      "4. PTQ"
+    ],
+    "answer": 2,
+    "explanation": "अन्य सभी विकल्पों में अक्षरों के बीच +4 और -3 का अंतर है, जबकि UQT में यह पैटर्न अलग है।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "aef7b6d5fae9",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "यदि N % M # R @ L & K, तो N, K से किस प्रकार संबंधित है? (जहाँ # पिता, @ पुत्र, % पुत्री और & माता को दर्शाता है)",
+    "options": [
+      "1. Brother / भाई",
+      "2. Daughter / बेटी",
+      "3. Son / बेटा",
+      "4. Sister / बहन"
+    ],
+    "answer": 4,
+    "explanation": "जेंडर और जनरेशन गैप के विश्लेषण से स्पष्ट है कि N एक महिला है और K की समान पीढ़ी में है, इसलिए वह बहन है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "a02bbeb0e88f",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "J, N, P, R और S उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। J और S के बीच केवल N है। S, P के ठीक बाएं है। J, R के ठीक दाएं है। बाएं छोर से दूसरे स्थान पर कौन है?",
+    "options": [
+      "1. S",
+      "2. P",
+      "3. J",
+      "4. R"
+    ],
+    "answer": 3,
+    "explanation": "बैठने का सही क्रम R, J, N, S, P है, जिससे बाएं से दूसरे स्थान पर J आता है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "bc897d4817ca",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "छह व्यक्ति एक वृत्त में केंद्र की ओर मुख करके खड़े हैं। E, C के ठीक दाएं है। D, C के बाएं से तीसरे स्थान पर है। A, F के दाएं से दूसरे स्थान पर है। D के ठीक दाएं कौन है?",
+    "options": [
+      "1. B",
+      "2. E",
+      "3. C",
+      "4. A"
+    ],
+    "answer": 4,
+    "explanation": "वृत्ताकार व्यवस्था के अनुसार क्रम C, E, F, D, A, B है, जिससे D के तुरंत दाएं A आता है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "966b0ebbd54e",
+    "video": "NrB7LrFevHI",
+    "book": "mathreason",
+    "q": "दिए गए शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Warriors, 2. Warehouse, 3. Warcraft, 4. Warranty, 5. Wardrobe, 6. Wardenship",
+    "options": [
+      "1. 3, 6, 5, 2, 1, 4",
+      "2. 3, 5, 6, 2, 1, 4",
+      "3. 3, 5, 6, 2, 4, 1",
+      "4. 3, 6, 5, 2, 4, 1"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के अनुसार सही क्रम 3 (Warcraft), 6 (Wardenship), 5 (Wardrobe), 2 (Warehouse), 4 (Warranty), 1 (Warriors) है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 3
+    }
   }
 ]
