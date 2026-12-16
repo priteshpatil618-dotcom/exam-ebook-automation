@@ -3965,5 +3965,570 @@
     "video_answer": 4,
     "note": "",
     "exp_answer": 3
+  },
+  "37a0d2d443b9": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "d53294e2071a": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 1
+  },
+  "316a03f1410f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "9191ab32c69c": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "76867f80f23f": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "fa01b5619626": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "6678935cf1cd": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "898105230645": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "83e623de6c3d": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "ad34df053590": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "d73ea74f3130": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "9c15cb21a044": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "6bcde5556c9c": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "6ae478737e93": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "No criteria provided to determine the odd word pair."
+  },
+  "82ac27cddc04": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "9996b4313ed4": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "d74850da0c52": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "97515b8512ad": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "3571ca357e4e": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Options are inconsistent and do not match dictionary order."
+  },
+  "90eb76212730": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "4c19af25f645": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "93d5c0b080ee": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "6d76dc3cba76": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "9befef32159d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "699800b24647": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "The loss is 0 at 6000, so at 7200 it is a profit.",
+    "exp_answer": 1
+  },
+  "c36486b5af16": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "90ad8ad30750": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "115f6370bf77": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "ac2843e15ba5": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "ad1493f10d74": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "654556af34c9": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "383ce26929ce": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "fc2012ee0e99": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "a77c7a6a72cb": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "97ff45cc0d5f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "90965d5f1a59": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "a54f986119d9": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "0a7eedea345e": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "3bc6f8d11e6e": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "5d736c2c8226": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Diagrams are missing from the options."
+  },
+  "257f0c0dd55b": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Pattern is missing from the question description."
+  },
+  "7aed805e1032": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "c74156f1c0d3": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": "Ladakh is a Union Territory, others are States."
+  },
+  "69231b9df625": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": "30-24=6, others have a difference of 5."
+  },
+  "eb0288943ee6": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The list of words to order is missing."
+  },
+  "dfe340b5a52d": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Conclusions are missing from the question."
+  },
+  "dedcce7bab4b": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "Pattern: x - 144 = y.",
+    "exp_answer": 0
+  },
+  "bae856727095": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Question text and options are inconsistent."
+  },
+  "d91dbc5dc9d2": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "Pattern: (x*3)-9, (x*3)-9, (x*3)-9, (153*3)-8=451.",
+    "exp_answer": 0
+  },
+  "09a1a17e26a0": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": "Differences are 12, 14, 16, 18, 20."
+  },
+  "1d679ef4465d": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Expression is mathematically ambiguous without parentheses."
+  },
+  "5a1a87f0643e": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "15cf6a08b58b": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The number 1 is neither prime nor composite."
+  },
+  "79b2cd8e7b88": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Smallest composite number is 4, not in options."
+  },
+  "ca04e39d4c51": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "a3566163df30": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "c950e0770d77": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": "Product of 3, 5, 7, 11... ends in 5."
+  },
+  "ceee1d7b3f12": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "4^even=6, 4^odd=4. 6+4=10, unit digit 0.",
+    "exp_answer": 0
+  },
+  "3bcd2e68844e": {
+    "status": "ok",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "2^102 ends in 4, 3^103 ends in 7. 4+7=11, unit digit 1."
+  },
+  "440abe11f5e9": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": "3^4=81, 81^10 ends in 1."
+  },
+  "84684ce1fdb4": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "6c1f1eada128": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "d904106b34ca": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "153dd0d2a954": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "7dce5498ee50": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "756046115e97": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "9f639d21fe0e": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "d46eb8b998f5": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "0bc03a691e00": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "b80fa5d810b6": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "89e21eb41457": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "70a015112c4f": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "caccd6f50cec": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b81adbad4337": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "70b8defa1392": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "7a01baa83a02": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "c0999257c168": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "9acc8f7b8cb9": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b61a7b1e44d3": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "9b45dfa05721": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "ee816fc39ccc": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "0dc86c1f09ac": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "fea9ff45f278": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "79f1755ace86": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The correct LCM is 20/1, which is not in the options."
+  },
+  "89f656d98371": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b0ac3631208d": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The question is mathematically incoherent and options are incorrect."
+  },
+  "9beee5518d02": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "c9b09856ee63": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "f40d0ea42e22": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2973b18609dd": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
   }
 }

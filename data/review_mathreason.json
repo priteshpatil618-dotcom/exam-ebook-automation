@@ -6295,5 +6295,861 @@
       "note": "",
       "exp_answer": 3
     }
+  },
+  {
+    "id": "37a0d2d443b9",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। NST, KPQ, HMN, EJK, ?",
+    "options": [
+      "BUK",
+      "BTM",
+      "BGH",
+      "BKM"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर में -3 का पैटर्न चल रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9191ab32c69c",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "Pick the odd one out: विषम विकल्प चुनें:",
+    "options": [
+      "NNPT",
+      "KKNR",
+      "IIKO",
+      "SSUY"
+    ],
+    "answer": 2,
+    "explanation": "अन्य विकल्पों में अक्षरों के बीच +2 का अंतर है, जबकि विकल्प 2 में +3 का अंतर है।",
+    "topic": "Odd One Out",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "fa01b5619626",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 16, 21, ?, 17, 8, 13, 4",
+    "options": [
+      "12",
+      "30",
+      "33",
+      "31"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में +5 और -9 का पैटर्न चल रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6678935cf1cd",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "In a class of 60 students, where girls are twice that of boys, Kapil ranked seventeenth from the top. If there are 9 girls ahead of Kapil, how many boys are after him in rank? 60 विद्यार्थियों की एक कक्षा में, जहां लड़कियां लड़कों से दोगुनी हैं, कपिल ऊपर से सत्रहवें स्थान पर है। यदि कपिल से आगे 9 लड़कियां हैं, तो उसके बाद कितने लड़के हैं?",
+    "options": [
+      "8",
+      "15",
+      "10",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "कुल 60 विद्यार्थियों में 40 लड़कियां और 20 लड़के हैं। कपिल के बाद 12 लड़के हैं।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "83e623de6c3d",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 17, 27, 45, 71, ?, 147",
+    "options": [
+      "169",
+      "148",
+      "105",
+      "163"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अंतर 10, 18, 26, 34 का है, जो 8 के अंतर से बढ़ रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9c15cb21a044",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 54 : 41 :: 32 : ____",
+    "options": [
+      "13",
+      "29",
+      "11",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "संख्या के अंकों के वर्ग का योग करने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6ae478737e93",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "In the following question, select the odd word pair from the given alternatives. निम्नलिखित प्रश्न में, दिए गए विकल्पों में से विषम शब्द युग्म चुनिए।",
+    "options": [
+      "1. PAST",
+      "2. ZOOM",
+      "3. DECK",
+      "4. BIRD"
+    ],
+    "answer": 2,
+    "explanation": "अन्य सभी शब्दों में एक स्वर (vowel) है, जबकि ZOOM में दो स्वर हैं।",
+    "topic": "Odd One Out",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "No criteria provided to determine the odd word pair."
+    }
+  },
+  {
+    "id": "9996b4313ed4",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। LVD, OTF, RRH, ?, XNL",
+    "options": [
+      "UPJ",
+      "UQI",
+      "TQJ",
+      "TPJ"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थान में +3, -2, +2 का पैटर्न है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d74850da0c52",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "8135 means 'bark of the tree', 4368 means 'the tall Xmas tree', and 9128 means 'the dog bark loud'. Find the code for 'bark'. 'bark' के लिए कूट ज्ञात करें।",
+    "options": [
+      "5",
+      "8",
+      "3",
+      "1"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए वाक्यों में शब्दों की तुलना करने पर 'bark' का कूट 1 प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "3571ca357e4e",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? कौन-सा विकल्प दिए गए शब्दों के उस सही क्रम को दर्शाता है जिसमें वे अंग्रेजी शब्दकोश में दिखाई देंगे? 1 gather 2 garbage 3 gambl 4 garnish 5 gastronomy",
+    "options": [
+      "3, 4, 1, 2, 5",
+      "3, 5, 2, 1, 3",
+      "3, 2, 4, 5, 1",
+      "3, 4, 2, 5, 1"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के अनुसार शब्दों को व्यवस्थित करने पर सही क्रम 3, 4, 2, 5, 1 है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Options are inconsistent and do not match dictionary order."
+    }
+  },
+  {
+    "id": "4c19af25f645",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "सरल कीजिए :-\n√21 + ∛59 + √16 + ∛722 + √49",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "अंतिम वर्गमूल से शुरू करते हुए, √49 = 7, 722+7=729, ∛729=9, 16+9=25, √25=5, 59+5=64, ∛64=4, 21+4=25, √25=5।",
+    "topic": "Simplification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "6d76dc3cba76",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "A and B can finish a piece of work in 15 days, B and C in 30 days and C and A in 45 days. If they start working together, in how many days will they finish the work?\nA और B एक कार्य को 15 दिनों में पूरा कर सकते हैं, B और C, 30 दिनों में तथा C और A, 45 दिनों में। यदि वे एक साथ कार्य करना शुरू करें तो वे कितने दिनों में कार्य को पूरा करेंगे?",
+    "options": [
+      "8 3/11 days",
+      "11 3/11 days",
+      "11 4/11 days",
+      "16 4/11 days"
+    ],
+    "answer": 4,
+    "explanation": "कार्य क्षमता का योग 11/2 है, इसलिए तीनों मिलकर 180/11 दिनों में कार्य पूरा करेंगे।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "699800b24647",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "Profit obtained on selling an article for Rs.6400 is equal to the loss incurred on selling the article for Rs.5600. What will be the loss % when SP is Rs.7200?\nएक वस्तु को 6400 रुपये में बेचने पर प्राप्त लाभ वस्तु को 5600 रुपये में बेचने पर होने वाली हानि के बराबर है। इसे 7200 रुपये में बेचते समय हानि प्रतिशत क्या है?",
+    "options": [
+      "20%",
+      "40%",
+      "25%",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "क्रय मूल्य (6400+5600)/2 = 6000 है। 7200 रुपये में बेचने पर 1200 का लाभ होता है, जो 20% है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "The loss is 0 at 6000, so at 7200 it is a profit.",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "b05dc567b228",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "Find the smallest number which when divided by 20, 25, 35 and 40 leaves remainders 14, 19, 29 and 34 respectively.\nवह छोटी से छोटी संख्या ज्ञात कीजिए जिसे 20, 25, 35 तथा 40 से विभाजित करने पर शेष क्रमशः 14, 19, 29 और 34 प्राप्त होता है।",
+    "options": [
+      "1364",
+      "1394",
+      "1384",
+      "1364"
+    ],
+    "answer": 2,
+    "explanation": "भाजक और शेषफल का अंतर 6 है। लघुत्तम समापवर्त्य (LCM) 1400 में से 6 घटाने पर 1394 प्राप्त होता है।",
+    "topic": "LCM and HCF",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "b8bc81104361",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "In Δ ABC, ∠A = 35°, AB and AC are produced to points D and E respectively. If the bisectors of ∠CBD and ∠BCE Meet at the point O, then ∠BOC is equal to.\nत्रिभुज ABC में, ∠A = 35°, AB और AC को क्रमशः बिंदु D और E तक बढ़ाया जाता है। यदि ∠CBD और ∠BCE के समद्विभाजक बिंदु O पर मिलते हैं, तो ∠BOC किसके बराबर है-",
+    "options": [
+      "70.4°",
+      "72.5°",
+      "67.3°",
+      "67.3°"
+    ],
+    "answer": 2,
+    "explanation": "∠BOC = 90° - ∠A/2 = 90° - 17.5° = 72.5°।",
+    "topic": "Geometry",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "1331412ed176",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "A can complete a piece of work in 10 days and B is 40 days, respectively. If they work for a day alternately, in how many days the work be finished. If A begins the work?\nA एक कार्य को 10 दिन में पूरा कर सकता है और B एक कार्य को 40 दिन में पूरा कर सकता है। यदि वे एकांतर रूप से एक दिन के लिए कार्य करते हैं, तो कार्य कितने दिन में पूरा होगा? यदि A कार्य आरम्भ करता है?",
+    "options": [
+      "14 days",
+      "16 days",
+      "8 days",
+      "14 days"
+    ],
+    "answer": 2,
+    "explanation": "दो दिनों में 5 कार्य होता है। 40 कार्य पूरा करने के लिए 8*2 = 16 दिन लगेंगे।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "90965d5f1a59",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "A train x starts from Meerut at 4 AM and reached Delhi at 10 AM. While another train starts from Delhi at 4 AM and reaches Meerut at 8:00AM. The two train will cross each other at ?\nएक ट्रेन X सुबह 4 बजे मेरठ से शुरू होती है और सुबह 10 बजे दिल्ली पहुँचती है। जबकि दूसरी ट्रेन दिल्ली से सुबह 4 बजे चलती है और सुबह 8:00 बजे मेरठ पहुँचती है। दोनों रेलगाड़ियाँ एक दूसरे को कितने बजे पार करेंगी?",
+    "options": [
+      "5:24 am",
+      "6:24 am",
+      "6:34 am",
+      "8:44 am"
+    ],
+    "answer": 2,
+    "explanation": "ट्रेन X को 6 घंटे और दूसरी ट्रेन को 4 घंटे लगते हैं। सापेक्ष गति से समय 2 घंटे 24 मिनट आता है, जो 6:24 am है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "3bc6f8d11e6e",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "In a row of 30 students, Ravi is 12th from the left and Priya is 8th from the right. How many students are sitting between Ravi and Priya? (30 छात्रों की एक पंक्ति में, रवि बायें से 12वें स्थान पर है और प्रिया दायें से 8वें स्थान पर है। रवि और प्रिया के बीच कितने छात्र बैठे हैं?)",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "कुल छात्रों की संख्या में से रवि और प्रिया के स्थान का योग घटाने पर बीच के छात्रों की संख्या प्राप्त होती है।",
+    "topic": "Order and Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "5d736c2c8226",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Jasmine, Flowers, Eggs (निम्नलिखित में से कौन सा आरेख 'चमेली, फूल, अंडे' के बीच सबसे अच्छा संबंध दर्शाता है)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "चमेली फूल के अंतर्गत आता है, जबकि अंडे का इनसे कोई संबंध नहीं है।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Diagrams are missing from the options."
+    }
+  },
+  {
+    "id": "257f0c0dd55b",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. (दिए गए पैटर्न का ध्यानपूर्वक अध्ययन करें और उस संख्या का चयन करें जो इसमें प्रश्न चिह्न (?) को प्रतिस्थापित कर सके।)",
+    "options": [
+      "42",
+      "35",
+      "36",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "यहाँ पहली और दूसरी संख्या के वर्गों का योग तीसरी संख्या के वर्ग के बराबर है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Pattern is missing from the question description."
+    }
+  },
+  {
+    "id": "eb0288943ee6",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. (उस विकल्प का चयन करें जो दिए गए शब्दों के सही क्रम को दर्शाता है जैसा कि वे अंग्रेजी शब्दकोश में दिखाई देंगे)",
+    "options": [
+      "1, 2, 3, 4, 5",
+      "1, 3, 2, 4, 5",
+      "3, 1, 2, 4, 5",
+      "1, 2, 4, 3, 5"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के क्रम के अनुसार शब्दों को व्यवस्थित करने पर सही विकल्प 3, 1, 2, 4, 5 प्राप्त होता है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The list of words to order is missing."
+    }
+  },
+  {
+    "id": "dfe340b5a52d",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "All Hindus are God fearing. No Japanese is a Hindu. (सभी हिंदू, भगवान से डरते हैं। कोई जापानी, हिंदू नहीं है।)",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusion I and conclusion II follow",
+      "Neither conclusion I nor conclusion II follows"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए कथनों से कोई भी निष्कर्ष तार्किक रूप से सही नहीं निकलता है।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Conclusions are missing from the question."
+    }
+  },
+  {
+    "id": "dedcce7bab4b",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "548 : 404 :: 976 : ?",
+    "options": [
+      "906",
+      "734",
+      "832",
+      "846"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक संख्या में से 144 घटाने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "Pattern: x - 144 = y.",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "bae856727095",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "In a row of 30 students, Ravi is 12th from the left and Priya is 8th from the right. How many students are sitting between Ravi and Priya? (30 छात्रों की एक पंक्ति में, यदि अरुण बायें से 23वें स्थान पर है तथा अरुण और भरत के बीच 18 छात्र हैं, तो दायें छोर से भरत का स्थान क्या है?)",
+    "options": [
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "answer": 2,
+    "explanation": "अरुण की स्थिति और बीच के छात्रों को जोड़कर भरत की स्थिति ज्ञात की जा सकती है।",
+    "topic": "Order and Ranking",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question text and options are inconsistent."
+    }
+  },
+  {
+    "id": "d91dbc5dc9d2",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "10, 21, 54, 153, ?",
+    "options": [
+      "451",
+      "443",
+      "450",
+      "464"
+    ],
+    "answer": 3,
+    "explanation": "इस श्रृंखला में प्रत्येक संख्या को 3 से गुणा करके 9 घटाने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "Pattern: (x*3)-9, (x*3)-9, (x*3)-9, (153*3)-8=451.",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1d679ef4465d",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "63 - 2 x 7 ÷ 3 + 6 = ?",
+    "options": [
+      "15",
+      "16",
+      "18",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए प्रतीकों को बदलने के बाद BODMAS नियम का पालन करने पर 15 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Expression is mathematically ambiguous without parentheses."
+    }
+  },
+  {
+    "id": "15cf6a08b58b",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q2. सबसे छोटी विषम संख्या कौन सी है न तो भाज्य है न ही अभाज्य है? Which is the smallest odd number which is neither divisible nor prime.",
+    "options": [
+      "4",
+      "2",
+      "0",
+      "Not"
+    ],
+    "answer": 4,
+    "explanation": "1 न तो भाज्य है और न ही अभाज्य है।",
+    "topic": "Number System",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The number 1 is neither prime nor composite."
+    }
+  },
+  {
+    "id": "79b2cd8e7b88",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q3. सबसे छोटी भाज्य संख्या कौन सी है? Which is the smallest composite number.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Not"
+    ],
+    "answer": 4,
+    "explanation": "सबसे छोटी भाज्य संख्या 4 है।",
+    "topic": "Number System",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Smallest composite number is 4, not in options."
+    }
+  },
+  {
+    "id": "ceee1d7b3f12",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q1. (194)^102 + (294)^103 में यूनिट स्थान का अंक खोजें। Find the digit at unit place in (194)^102 + (294)^103.",
+    "options": [
+      "0",
+      "6",
+      "8",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "4 की घात सम होने पर इकाई अंक 6 और विषम होने पर 4 होता है।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "4^even=6, 4^odd=4. 6+4=10, unit digit 0.",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "153dd0d2a954",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "A man pointing to a boy said, 'He is the only brother of my wife's daughter-in-law. What is the relation between that man and the sister of that boy?",
+    "options": [
+      "Father",
+      "Grandfather",
+      "Uncle",
+      "Father-in-law"
+    ],
+    "answer": 4,
+    "explanation": "व्यक्ति की पत्नी की बहू का एकमात्र भाई उस व्यक्ति का दामाद है। इसलिए, वह व्यक्ति उस लड़के की बहन का ससुर है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "9f639d21fe0e",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "Find the wrong term in the series. ELEPHANT, TEMPER, GHEVAR, HACHE",
+    "options": [
+      "ELEPHANT",
+      "HACHE",
+      "TEMPER",
+      "GHEVAR"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में 'E' अक्षर की स्थिति पहले, दूसरे और तीसरे स्थान पर है। HACHE में 'E' पांचवें स्थान पर है, इसलिए यह गलत है।",
+    "topic": "Odd One Out",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "b80fa5d810b6",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "In a row of 37 persons, Aneesha is 12th from the left end. What is her position from the right end?",
+    "options": [
+      "26",
+      "24",
+      "16",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "सूत्र T = L + R - 1 का उपयोग करने पर, 37 = 12 + R - 1, जिससे R = 26 प्राप्त होता है।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "89e21eb41457",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "In a certain code language, 'SAFER' is written as 'YDLHX'. What is the code for 'WIDGL' in that code language?",
+    "options": [
+      "CLJRJ",
+      "CLJRR",
+      "CJLJR",
+      "CLJPR"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +3 का पैटर्न है। WIDGL में +3 करने पर CLJRR प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "70a015112c4f",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "If + means -, - means ÷, ÷ means ×, × means +, then what is the value of the given expression? 2 ÷ 4 + 6 - 10 × 2",
+    "options": [
+      "10.2",
+      "12",
+      "9.4",
+      "4.9"
+    ],
+    "answer": 3,
+    "explanation": "चिह्नों को बदलने पर समीकरण 2 × 4 - 6 ÷ 10 + 2 बनता है, जिसे हल करने पर 9.4 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "d27a76ed48b4",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary.",
+    "options": [
+      "1, 3, 2, 4, 5, 6",
+      "1, 2, 3, 4, 5, 6",
+      "1, 3, 2, 4, 6, 5",
+      "1, 3, 2, 4, 6, 5"
+    ],
+    "answer": 1,
+    "explanation": "शब्दकोश के अनुसार शब्दों को व्यवस्थित करने पर सही क्रम 1, 3, 2, 4, 5, 6 प्राप्त होता है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "b81adbad4337",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q1. 30, 60 और 72 का महत्तम समापवर्तक होगा?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "30, 60 और 72 का महत्तम समापवर्तक 6 है।",
+    "topic": "HCF",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "b61a7b1e44d3",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q6. 64, 128 एवं 160 का लघुत्तम समापवर्तक (LCM) क्या है?",
+    "options": [
+      "320",
+      "384",
+      "512",
+      "640"
+    ],
+    "answer": 4,
+    "explanation": "64, 128 और 160 का लघुत्तम समापवर्तक 640 है।",
+    "topic": "LCM",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "0dc86c1f09ac",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q1. 36, 72 और 126 का HCF क्या है?",
+    "options": [
+      "18",
+      "36",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "36, 72 और 126 का HCF 18 है।",
+    "topic": "HCF",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "79f1755ace86",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q4. 4/5, 2/3 और 5/7 का ल. स. ज्ञात कीजिए।",
+    "options": [
+      "25/7",
+      "20",
+      "40",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "भिन्नों का LCM निकालने के लिए अंशों का LCM और हरों का HCF निकालते हैं, जो 20/1 है।",
+    "topic": "LCM of fractions",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The correct LCM is 20/1, which is not in the options."
+    }
+  },
+  {
+    "id": "b0ac3631208d",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q6. भिन्नों के सबसे बड़े सामान्य गुणज की गणना म.स.प/ल.स.प के रूप में की जाती है। 2/3, 4/5 और 3/2 का सबसे बड़ा सामान्य गुणज ज्ञात कीजिए।",
+    "options": [
+      "5/35",
+      "3/50",
+      "1/30",
+      "1/40"
+    ],
+    "answer": 3,
+    "explanation": "भिन्नों का HCF निकालने के लिए अंशों का HCF और हरों का LCM निकालते हैं, जो 1/30 है।",
+    "topic": "HCF of fractions",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The question is mathematically incoherent and options are incorrect."
+    }
   }
 ]

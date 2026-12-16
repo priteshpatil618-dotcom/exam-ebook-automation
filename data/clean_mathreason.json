@@ -5204,5 +5204,816 @@
     "answer": 1,
     "explanation": "T, R का पति और P का पिता है। Q, P की पुत्री है, इसलिए T, Q का दादा है।",
     "topic": "Blood Relation"
+  },
+  {
+    "id": "d53294e2071a",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? कौन-सा विकल्प दिए गए शब्दों के उस सही क्रम को दर्शाता है जिसमें कि वे अंग्रेजी शब्दकोश में दिखाई देंगे? 1. Bent 2. Belt 3. Bend 4. Benchx 5. Benumba",
+    "options": [
+      "24315",
+      "53214",
+      "53241",
+      "24351"
+    ],
+    "answer": 1,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम 2, 4, 3, 5, 1 है।",
+    "topic": "Dictionary Order",
+    "fixed": true
+  },
+  {
+    "id": "316a03f1410f",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "Statements: I. Some C are L. II. No A is C. Conclusion: I. Some A are C. II. Some L are not A. कथन: I. कुछ C, L हैं। II. कोई A, C नहीं है। निष्कर्ष: I. कुछ A, C हैं। II. कुछ L, A नहीं हैं।",
+    "options": [
+      "Both conclusions I and II follow.",
+      "Only conclusion II follows.",
+      "None of the conclusions follows.",
+      "Only conclusion I follows."
+    ],
+    "answer": 2,
+    "explanation": "निष्कर्ष I गलत है और निष्कर्ष II सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "76867f80f23f",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "INSIDE is written as BAFPKF and PLAINT is written as QKFXIM. What is the code for MOBILE in that code language? MOBILE को कैसे कोडित किया जाएगा?",
+    "options": [
+      "BIFYLJ",
+      "BIFYLK",
+      "BIGYLK",
+      "BIFYLI"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों को -3 के पैटर्न में कोडित किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "898105230645",
+    "video": "g7cqRpVxJAA",
+    "book": "mathreason",
+    "q": "If 'X' is the son of 'Y', 'Y' is the sister of 'Z', and 'Z' is the mother of 'W', then how is 'W' related to 'X'? यदि 'X', 'Y' का पुत्र है, 'Y', 'Z' की बहन है, और 'Z', 'W' की माता है, तो 'W', 'X' से किस प्रकार संबंधित है?",
+    "options": [
+      "Brother",
+      "Cousin",
+      "Son",
+      "Nephew"
+    ],
+    "answer": 2,
+    "explanation": "X और W चचेरे भाई-बहन हैं।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "ad34df053590",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "In a certain code language, 'PLACE' is written as '18'. How will 'FINGER' be written in that language? एक निश्चित कूट भाषा में, 'PLACE' को '18' के रूप में लिखा जाता है। उसी कूट भाषा में 'FINGER' कैसे लिखा जाएगा?",
+    "options": [
+      "52",
+      "56",
+      "60",
+      "68"
+    ],
+    "answer": 2,
+    "explanation": "स्वर (vowel) के स्थान का योग और व्यंजन (consonant) की संख्या का गुणा करने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d73ea74f3130",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as the numbers of the following set. उस समूह का चयन कीजिए जिसमें संख्याएं उसी तरह से संबंधित हैं जैसे निम्नलिखित समूह की संख्याएं हैं। (3, 5, 34)",
+    "options": [
+      "(6, 7, 89)",
+      "(4, 7, 65)",
+      "(1, 2, 12)",
+      "(9, 10, 190)"
+    ],
+    "answer": 2,
+    "explanation": "पहली संख्या का वर्ग और दूसरी संख्या का वर्ग जोड़ने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "6bcde5556c9c",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "Gol Gumbaz : Karnataka :: Vijaya Stambh : ? गोल गुंबज : कर्नाटक :: विजय स्तंभ : ?",
+    "options": [
+      "Delhi दिल्ली",
+      "Telangana तेलंगाना",
+      "Rajasthan राजस्थान",
+      "Gujarat गुजरात"
+    ],
+    "answer": 3,
+    "explanation": "गोल गुंबज कर्नाटक में स्थित है, उसी प्रकार विजय स्तंभ राजस्थान में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "82ac27cddc04",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। LENOVO : EKISSQ :: FINGER : ____",
+    "options": [
+      "YOIKBT",
+      "YOIKCT",
+      "YNIKBT",
+      "YOIJBT"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थान में -3 का अंतर है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "97515b8512ad",
+    "video": "JMQV9Z34uK8",
+    "book": "mathreason",
+    "q": "If '+' means '-', '-' means 'x', 'x' means '÷' and '÷' means '+', then what will be the value of the following expression? यदि '+' का अर्थ '-', '-' का अर्थ 'x', 'x' का अर्थ '÷' है और '÷' का अर्थ '+' है, तो निम्नलिखित व्यंजक का मान क्या होगा? 27 x 3 ÷ 6 + 4 - 2 = ?",
+    "options": [
+      "7",
+      "3",
+      "12",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "चिह्नों को बदलने और BODMAS नियम का पालन करने पर मान 7 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "90eb76212730",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "In a class, there are 30 boys and 20 girls. The avg score of boys in Physics is 92, and average score of girls is 83. Find the avg score of the whole class in Physics.\nएक कक्षा में 30 लड़के और 20 लड़कियाँ हैं। भौतिकी में लड़कों का औसत स्कोर 92 है, जबकि भौतिकी में लड़कियों का औसत स्कोर 83 है। भौतिकी में पूरी कक्षा का औसत स्कोर ज्ञात कीजिए।",
+    "options": [
+      "89.3",
+      "92.6",
+      "88.4",
+      "96.2"
+    ],
+    "answer": 3,
+    "explanation": "लड़कों और लड़कियों की संख्या का अनुपात 3:2 है। भारित औसत (weighted average) का उपयोग करके पूरी कक्षा का औसत 88.4 प्राप्त होता है।",
+    "topic": "Average"
+  },
+  {
+    "id": "93d5c0b080ee",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "The ratio of the speed of P, Q and R is 10 : 12 : 15 respectively. What is the ratio of the time taken by P, Q and R respectively to cover the same distance?\nP, Q और R की गति का अनुपात 10 : 12 : 15 है तो समान दूरी को तय करने में P, Q और R द्वारा लिए गए समय का अनुपात क्रमशः क्या है?",
+    "options": [
+      "10 : 12 : 15",
+      "15 : 12 : 10",
+      "6 : 5 : 4",
+      "4 : 5 : 6"
+    ],
+    "answer": 3,
+    "explanation": "समान दूरी के लिए समय, गति के व्युत्क्रमानुपाती होता है। 1/10 : 1/12 : 1/15 का अनुपात 6:5:4 होता है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "9befef32159d",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "Find the average of first 100 whole number.\nप्रथम 100 पूर्ण संख्या का औसत ज्ञात कीजिए",
+    "options": [
+      "50",
+      "50.5",
+      "49.5",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "प्रथम 100 पूर्ण संख्याएँ 0 से 99 तक होती हैं। औसत (0+99)/2 = 49.5 होता है।",
+    "topic": "Average"
+  },
+  {
+    "id": "c36486b5af16",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "Find the value of / का मान ज्ञात करें:-\n3/(1^2 * 2^2) + 5/(2^2 * 3^2) + 7/(3^2 * 4^2) + ....... + 19/(9^2 * 10^2) = ?",
+    "options": [
+      "100/89",
+      "100/99",
+      "89/100",
+      "99/100"
+    ],
+    "answer": 4,
+    "explanation": "यह श्रृंखला 1/n^2 - 1/(n+1)^2 के रूप में है। इसका योग 1 - 1/100 = 99/100 होता है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "90ad8ad30750",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "If the successive discounts of 25%, 15% and 40%, then find the equivalent percentage for a single discount.\nयदि क्रमिक छूट 25%, 15% और 40% है, तो एकल छूट के लिए समतुल्य प्रतिशत ज्ञात कीजिए",
+    "options": [
+      "61.75%",
+      "43.52%",
+      "38.81%",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "क्रमिक छूटों को एकल छूट में बदलने पर 61.75% प्राप्त होता है।",
+    "topic": "Discount"
+  },
+  {
+    "id": "115f6370bf77",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "In an army camp, there were provisions for 425 men for 30 days. However, 375 men attended the camp. How long did the provisions last?\nएक सैन्य शिविर में 30 दिनों के लिए 425 लोगों के लिए भोजन उपलब्ध था लेकिन शिविर में 375 लोग उपस्थित हुए भोजन कितने दिनों तक चला?",
+    "options": [
+      "30 days",
+      "35 days",
+      "34 days",
+      "38 days"
+    ],
+    "answer": 3,
+    "explanation": "425*30 = 375*x, जहाँ x = 34 दिन।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "ac2843e15ba5",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "The price of sugar is increased by 12%. By what percentage, there should be decrease in consumption so then there is no change in expenditure?\nचीनी की कीमत में 12% की वृद्धि हुई है खपत में कितने प्रतिशत की कमी होनी चाहिए ताकि व्यय में कोई परिवर्तन न हो?",
+    "options": [
+      "13.2%",
+      "11.4%",
+      "10.7%",
+      "12.6%"
+    ],
+    "answer": 3,
+    "explanation": "खपत में कमी = (वृद्धि/100+वृद्धि)*100 = 12/112 * 100 = 10.7%।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "ad1493f10d74",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "In a triangle ABC, if there is a point D inside a triangle such that BD and CD bisect ∠B and ∠C, respectively, and ∠A = 106°, then find ∠BDC.\nत्रिभुज ABC में, यदि त्रिभुज के अंदर एक बिंदु D इस प्रकार है कि BD और CD क्रमशः ∠B और ∠C को समद्विभाजित करते हैं, और ∠A = 106° है, तो ∠BDC ज्ञात कीजिए",
+    "options": [
+      "153°",
+      "143°",
+      "146°",
+      "150°"
+    ],
+    "answer": 2,
+    "explanation": "∠BDC = 90° + ∠A/2 = 90° + 53° = 143°।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "654556af34c9",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "3 men or 4 women can complete a job in 120 days. 12 men and 16 women will complete the same job in how many days?\n3 पुरुष या 4 महिलाएँ एक कार्य 120 दिनों में पूरा कर सकते हैं। 12 पुरुष और 16 महिलाएँ वही कार्य कितने दिनों में पूरा करेंगे?",
+    "options": [
+      "12 days",
+      "14 days",
+      "15 days",
+      "18 days"
+    ],
+    "answer": 3,
+    "explanation": "3 पुरुष = 4 महिलाएँ। 12 पुरुष + 16 महिलाएँ = 16 महिलाएँ + 16 महिलाएँ = 32 महिलाएँ। 4 महिलाएँ 120 दिन में, तो 32 महिलाएँ 15 दिन में।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "383ce26929ce",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "If the sides of a triangle are in the ratio 3 : 4 : 5, then which type of triangle it is ?\nकिसी त्रिभुज की भुजाएँ 3 : 4 : 5 के अनुपात में है, तो कौन सा त्रिभुज होगा ?",
+    "options": [
+      "Right angle triangle",
+      "Acute angle triangle",
+      "Obtuse angle triangle",
+      "त्रिभुज कुछ नहीं बनेगा"
+    ],
+    "answer": 1,
+    "explanation": "3, 4, 5 का ट्रिपलेट समकोण त्रिभुज (Right angle triangle) बनाता है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "fc2012ee0e99",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "If each interior angle of a regular polygon is 3 times its exterior angle, the number of sides of the polygon is :\nयदि एक सम बहुभुज के प्रत्येक अंतः कोण का माप इसके बाह्य कोण का 3 गुना है, तो इस बहुभुज की भुजाओं की संख्या है :",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "अंतः कोण + बाह्य कोण = 180°. 3x + x = 180°, x = 45°. भुजाओं की संख्या = 360/45 = 8।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "a77c7a6a72cb",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "If x = 7 + 4√3, then find the value of √x + 1/√x.\nयदि x = 7 + 4√3, तो √x + 1/√x का मान ज्ञात कीजिए।",
+    "options": [
+      "4√2",
+      "6",
+      "1 + √2",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "√x = 2 + √3, 1/√x = 2 - √3. योग 4 है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "97ff45cc0d5f",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "Radii of two concentric circle are 5 cm and 3cm. Find the length of chord of the larger circle which tangent to smaller circle.\nदो समकेन्द्रीय वृत्तों की त्रिज्या 5 cm तथा 3 cm है। बड़े वृत्त की जीव की लम्बाई ज्ञात करो जो छोटे वृत्त की स्पर्श रेखा है।",
+    "options": [
+      "4 cm",
+      "8 cm",
+      "5 cm",
+      "6 cm"
+    ],
+    "answer": 2,
+    "explanation": "पाइथागोरस प्रमेय से आधी जीवा 4 cm है, इसलिए पूरी जीवा 8 cm है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "a54f986119d9",
+    "video": "LlUB19rewi0",
+    "book": "mathreason",
+    "q": "Two chords AB and CD of a circle are produced to intersect each other at a point P outside the circle. If AB = 7 cm, BP = 4.2 cm and PD = 2.8 cm, then the length of CD is.\nएक वृत्त की दो जीवाएँ AB और CD एक दूसरे को वृत्त के बाहर एक बिंदु P पर प्रतिच्छेद करने के लिए बढ़ाई गई हैं। यदि AB = 7 सेमी, BP = 4.2 सेमी और PD = 2.8 सेमी है, तो CD की लंबाई है:",
+    "options": [
+      "11 cm",
+      "18 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "answer": 4,
+    "explanation": "PA*PB = PC*PD. 11.2*4.2 = (x+2.8)*2.8. x = 14 cm.",
+    "topic": "Geometry"
+  },
+  {
+    "id": "0a7eedea345e",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "7, 24, 58, 126, ?",
+    "options": [
+      "252",
+      "262",
+      "273",
+      "264"
+    ],
+    "answer": 2,
+    "explanation": "इस श्रृंखला में प्रत्येक संख्या को 2 से गुणा करके 10 जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "7aed805e1032",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "P is the father of Q and the grandfather of R. R is the brother of S. S's mother, T, is married to V. T is the sister of Q. How is V related to P? (P, Q का पिता और R का दादा है। R, S का भाई है। S की माँ T, V से विवाहित है। T, Q की बहन है। V, P से किस प्रकार संबंधित है?)",
+    "options": [
+      "Son (बेटा)",
+      "Brother-in-law (साला)",
+      "Nephew (भतीजा)",
+      "Son-in-law (दामाद)"
+    ],
+    "answer": 4,
+    "explanation": "V, T का पति है और T, P की पुत्री है, इसलिए V, P का दामाद है।",
+    "topic": "Blood Relations"
+  },
+  {
+    "id": "c74156f1c0d3",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "Select the odd one out from the following. (निम्नलिखित में से विषम का चयन कीजिए।)",
+    "options": [
+      "Uttar Pradesh (उत्तर प्रदेश)",
+      "Maharashtra (महाराष्ट्र)",
+      "Kerala (केरल)",
+      "Ladakh (लद्दाख)"
+    ],
+    "answer": 4,
+    "explanation": "लद्दाख एक केंद्र शासित प्रदेश है, जबकि अन्य सभी भारत के राज्य हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "69231b9df625",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "Find different words. (भिन्न शब्द ज्ञात करें)",
+    "options": [
+      "18:13",
+      "30:24",
+      "34:29",
+      "27:22"
+    ],
+    "answer": 2,
+    "explanation": "अन्य सभी विकल्पों में संख्याओं के बीच का अंतर 5 है, जबकि 30:24 में अंतर 6 है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "09a1a17e26a0",
+    "video": "Y3tkvF8xffY",
+    "book": "mathreason",
+    "q": "26, 38, 52, 68, 86, ?",
+    "options": [
+      "106",
+      "100",
+      "96",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "यह श्रृंखला n^2 + k के पैटर्न पर आधारित है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "5a1a87f0643e",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q1. सबसे छोटी विषम अभाज्य संख्या कौन सी है? Which is the smallest odd prime number.",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "answer": 4,
+    "explanation": "सबसे छोटी अभाज्य संख्या 2 है, लेकिन सबसे छोटी विषम अभाज्य संख्या 3 है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "ca04e39d4c51",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q8. π कैसी संख्या है? What type of number is π.",
+    "options": [
+      "परिमेय संख्या",
+      "अपरिमेय संख्या",
+      "न तो परिमेय न अपरिमेय",
+      "Not"
+    ],
+    "answer": 2,
+    "explanation": "π एक अपरिमेय संख्या है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "a3566163df30",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q6. यदि n एक प्राकृतिक संख्या है तो √n = ?",
+    "options": [
+      "हमेशा एक प्राकृतिक संख्या",
+      "हमेशा एक अपरिमेय संख्या",
+      "हमेशा अपरिमेय संख्या",
+      "या तो प्राकृतिक संख्या और या अपरिमेय संख्या"
+    ],
+    "answer": 4,
+    "explanation": "√n का मान प्राकृतिक संख्या भी हो सकता है और अपरिमेय संख्या भी।",
+    "topic": "Number System"
+  },
+  {
+    "id": "c950e0770d77",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q13. 110 तक की सभी विषम अभाज्य संख्याओं को एक साथ गुणा किया जाता है। इस गुणनफल की इकाई अंक क्या होगा? All odd prime numbers up to 110 are multiplied together. What will be the unit digit of this product?",
+    "options": [
+      "0",
+      "3",
+      "5",
+      "Not"
+    ],
+    "answer": 3,
+    "explanation": "विषम अभाज्य संख्याओं में 5 का गुणा किसी भी विषम संख्या से करने पर इकाई अंक 5 ही आता है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "3bcd2e68844e",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q2. (192)^102 + (193)^103 में इकाई स्थान का अंक ज्ञात करें। Find the digit at unit place in (192)^102 + (193)^103.",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "इकाई अंक निकालने के लिए घात को 4 से भाग देते हैं।",
+    "topic": "Number System"
+  },
+  {
+    "id": "440abe11f5e9",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q6. 3^40 का अंतिम अंक कितना होगा? What will be the last digit of 3^40?",
+    "options": [
+      "1",
+      "3",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "3 की घात 40 को 4 से भाग देने पर शेषफल 0 बचता है, इसलिए 3^4 का इकाई अंक 1 होगा।",
+    "topic": "Number System"
+  },
+  {
+    "id": "84684ce1fdb4",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q1. पांच अंकों की वह बड़ी से बड़ी संख्या क्या होगी, जो 81 द्वारा पूर्णतः विभाज्य हो? What is the largest five-digit number which is exactly divisible by 81?",
+    "options": [
+      "99989",
+      "99991",
+      "99954",
+      "99876"
+    ],
+    "answer": 3,
+    "explanation": "81 से विभाज्य होने के लिए संख्या 9 से भी विभाज्य होनी चाहिए।",
+    "topic": "Number System"
+  },
+  {
+    "id": "6c1f1eada128",
+    "video": "VrOd3uD-QJY",
+    "book": "mathreason",
+    "q": "Q2. 5 अंकों की सबसे छोटी संख्या कौन सी है जो 91 से विभाज्य है? What is the smallest 5-digit number divisible by 91?",
+    "options": [
+      "10283",
+      "10101",
+      "10010",
+      "10192"
+    ],
+    "answer": 3,
+    "explanation": "91 के गुणनखंड 13 और 7 हैं, इसलिए संख्या 13 और 7 से विभाज्य होनी चाहिए।",
+    "topic": "Number System"
+  },
+  {
+    "id": "d904106b34ca",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "Select the number from among the given options that can replace the question mark(?) in the following series. 36, 72, 216, ?, 4320",
+    "options": [
+      "386",
+      "421",
+      "589",
+      "864"
+    ],
+    "answer": 4,
+    "explanation": "इस श्रृंखला में संख्याओं को 2, 3, 4, 5 से गुणा किया जा रहा है। 216 को 4 से गुणा करने पर 864 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "7dce5498ee50",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "Ally : Enemy :: Blunt : ?",
+    "options": [
+      "Lend",
+      "Mild",
+      "Harsh",
+      "Sharp"
+    ],
+    "answer": 4,
+    "explanation": "Ally और Enemy एक-दूसरे के विलोम शब्द हैं। इसी प्रकार Blunt का विलोम शब्द Sharp होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "756046115e97",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "If 'QUERY' is coded as '42', 'CROWN' is coded as '17', then what is the code for 'ORDER' in the same code language?",
+    "options": [
+      "64",
+      "33",
+      "44",
+      "270"
+    ],
+    "answer": 2,
+    "explanation": "शब्द के पहले और अंतिम अक्षर के प्लेस वैल्यू को जोड़ने पर कोड प्राप्त होता है। O और R की प्लेस वैल्यू 15 और 18 है, जिनका योग 33 है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d46eb8b998f5",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "Find different words.",
+    "options": [
+      "Spotless",
+      "Tidy",
+      "Dirty",
+      "Clean"
+    ],
+    "answer": 3,
+    "explanation": "Spotless, Tidy और Clean का अर्थ साफ होता है, जबकि Dirty का अर्थ गंदा होता है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "0bc03a691e00",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "A girl introduces a man as the son of her maternal grandfather and the brother of her maternal aunt. How is the man related to the girl?",
+    "options": [
+      "Brother",
+      "Father",
+      "Nephew",
+      "Uncle"
+    ],
+    "answer": 4,
+    "explanation": "लड़की के नाना का बेटा और मौसी का भाई लड़की का मामा होता है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "caccd6f50cec",
+    "video": "25XN-8erCD0",
+    "book": "mathreason",
+    "q": "BDG : HBM :: QWS : ? :: CPH : INN",
+    "options": [
+      "WUY",
+      "WSA",
+      "WED",
+      "WQY"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के बीच -2 का संबंध है। QWS में -2 करने पर WUY प्राप्त होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "70b8defa1392",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q2. 15, 30 और 24 का लघुत्तम समापवर्तक होगा?",
+    "options": [
+      "60",
+      "240",
+      "180",
+      "120"
+    ],
+    "answer": 4,
+    "explanation": "15, 30 और 24 का लघुत्तम समापवर्तक 120 है।",
+    "topic": "LCM"
+  },
+  {
+    "id": "7a01baa83a02",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q3. 42, 60 एवं 72 का महत्तम समापवर्तक क्या है?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "42, 60 और 72 का महत्तम समापवर्तक 6 है।",
+    "topic": "HCF"
+  },
+  {
+    "id": "c0999257c168",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q4. 25, 30 और 60 का लघुत्तम समापवर्तक क्या है?",
+    "options": [
+      "600",
+      "240",
+      "150",
+      "300"
+    ],
+    "answer": 4,
+    "explanation": "25, 30 और 60 का लघुत्तम समापवर्तक 300 है।",
+    "topic": "LCM"
+  },
+  {
+    "id": "9acc8f7b8cb9",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q5. 54, 162 एवं 189 का महत्तम समापवर्तक (H.C.F.) क्या है?",
+    "options": [
+      "27",
+      "9",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "54, 162 और 189 का महत्तम समापवर्तक 27 है।",
+    "topic": "HCF"
+  },
+  {
+    "id": "9b45dfa05721",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q8. संख्याओं 15, 20, 25 और 30 के लघुत्तम समापवर्तक (LCM) और महत्तम समापवर्तक (HCF) का योग ज्ञात करें।",
+    "options": [
+      "125",
+      "305",
+      "50",
+      "1500"
+    ],
+    "answer": 2,
+    "explanation": "LCM 300 और HCF 5 है, जिनका योग 305 है।",
+    "topic": "LCM and HCF"
+  },
+  {
+    "id": "ee816fc39ccc",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q9. 3, 4 तथा 5 से पूर्णतः विभाजित होने वाली तीन अंकों की सबसे बड़ी संख्या क्या है?",
+    "options": [
+      "910",
+      "900",
+      "960",
+      "990"
+    ],
+    "answer": 3,
+    "explanation": "3, 4 और 5 का LCM 60 है, और 60 से विभाजित होने वाली तीन अंकों की सबसे बड़ी संख्या 960 है।",
+    "topic": "LCM"
+  },
+  {
+    "id": "fea9ff45f278",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q3. 45, 78 और 117 का महत्तम समापवर्तक ज्ञात कीजिए।",
+    "options": [
+      "9",
+      "5",
+      "7",
+      "3"
+    ],
+    "answer": 4,
+    "explanation": "45, 78 और 117 का महत्तम समापवर्तक 3 है।",
+    "topic": "HCF"
+  },
+  {
+    "id": "89f656d98371",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q5. 12/5, 21/6, 9/4 तथा 18/3 का म. स. है:",
+    "options": [
+      "1/20",
+      "3/2",
+      "3/5",
+      "3/7"
+    ],
+    "answer": 1,
+    "explanation": "भिन्नों का HCF निकालने के लिए अंशों का HCF और हरों का LCM निकालते हैं, जो 1/20 है।",
+    "topic": "HCF of fractions"
+  },
+  {
+    "id": "9beee5518d02",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q1. दो संख्याओं का महत्तम समापवर्तक 4 है और उनका लघुत्तम समापवर्तक 150 है। अगर उनमें से एक संख्या 25 है, तो अन्य संख्या ज्ञात करें।",
+    "options": [
+      "52",
+      "28",
+      "25",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "दो संख्याओं का गुणनफल उनके HCF और LCM के गुणनफल के बराबर होता है, जिससे दूसरी संख्या 24 प्राप्त होती है।",
+    "topic": "LCM and HCF"
+  },
+  {
+    "id": "c9b09856ee63",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q2. दो संख्याओं का म.स.प. 11 है और उनका ल.स.प. 609 है। यदि एक संख्या 77 है, तो दूसरी संख्या ज्ञात कीजिए।",
+    "options": [
+      "81",
+      "87",
+      "97",
+      "99"
+    ],
+    "answer": 2,
+    "explanation": "दो संख्याओं का गुणनफल उनके HCF और LCM के गुणनफल के बराबर होता है, जिससे दूसरी संख्या 87 प्राप्त होती है।",
+    "topic": "LCM and HCF"
+  },
+  {
+    "id": "f40d0ea42e22",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q3. दो संख्याओं का लघुत्तम समापवर्तक 8372 है और उनका महत्तम समापवर्तक 28 है। यदि पहली संख्या 364 है, तो दूसरी संख्या ज्ञात करें।",
+    "options": [
+      "364",
+      "8372",
+      "644",
+      "161"
+    ],
+    "answer": 3,
+    "explanation": "दो संख्याओं का गुणनफल उनके HCF और LCM के गुणनफल के बराबर होता है, जिससे दूसरी संख्या 644 प्राप्त होती है।",
+    "topic": "LCM and HCF"
+  },
+  {
+    "id": "2973b18609dd",
+    "video": "zHzlSljceK8",
+    "book": "mathreason",
+    "q": "Q4. दो संख्याओं के लघुत्तम समापवर्तक और महत्तम समापवर्तक का गुणनफल 540 है। अगर उनमें से एक संख्या 60 है। दूसरी संख्या ज्ञात करें।",
+    "options": [
+      "54",
+      "60",
+      "6",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "दो संख्याओं का गुणनफल उनके HCF और LCM के गुणनफल के बराबर होता है, जिससे दूसरी संख्या 9 प्राप्त होती है।",
+    "topic": "LCM and HCF"
   }
 ]
