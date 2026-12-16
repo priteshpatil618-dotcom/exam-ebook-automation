@@ -37,7 +37,11 @@ def channel_info(handle):
 
 
 def duration_min(iso):
-    m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso)
+    if not iso or not iso.startswith("PT"):
+        return 0.0
+    m = re.match(r"^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$", iso)
+    if not m:
+        return 0.0
     h, mi, s = (int(x or 0) for x in m.groups())
     return h * 60 + mi + s / 60
 
@@ -67,7 +71,7 @@ def fetch_channel_sequence(handle, cid, uploads_pid, queries, must, hint, bad, w
     # 1. Uploads playlist se sequence me scan karein (sasta aur exact chronological order)
     if uploads_pid:
         page_token = None
-        for _ in range(6):  # max 300 recent uploads per channel
+        for _ in range(10):  # max 500 recent uploads per channel
             params = {"part": "snippet", "playlistId": uploads_pid, "maxResults": 50}
             if page_token:
                 params["pageToken"] = page_token
@@ -91,11 +95,11 @@ def fetch_channel_sequence(handle, cid, uploads_pid, queries, must, hint, bad, w
                 break
 
     # 2. Agar uploads me kam videos mile to channel search se baaki nikalen
-    if len(seq) < 10:
+    if len(seq) < 25:
         for q in queries:
             try:
                 d = get("search", part="snippet", channelId=cid, q=q,
-                        type="video", maxResults=50, order="date")
+                        type="video", maxResults=50, order="relevance")
             except Exception as e:
                 print(f"  [{handle}] search warning: {e}")
                 continue
@@ -165,7 +169,7 @@ def main():
                 batch = cands[i:i + 50]
                 d = get("videos", part="contentDetails", id=",".join(v["id"] for v in batch))
                 dur_map = {
-                    it["id"]: round(duration_min(it["contentDetails"]["duration"]), 1)
+                    it["id"]: round(duration_min(it["contentDetails"].get("duration", "")), 1)
                     for it in d.get("items", [])
                 }
                 for v in batch:
