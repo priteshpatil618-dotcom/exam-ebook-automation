@@ -4530,5 +4530,640 @@
     "model_answer": 4,
     "video_answer": 4,
     "note": ""
+  },
+  "280d8f835721": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The third proportional to (x²-y²) and (x-y) is (x-y)²/(x²-y²)."
+  },
+  "e5a74db06ad4": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "da241fcca261": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "f2eec96210ee": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "d4b4ef6fd5db": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "ad4d2f37b555": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "e80b73208824": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "969867490935": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "b8b4fd4f8f53": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "1300f3d1573b": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "b89ec58379a2": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "c6ee26839756": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "36f935defd2c": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "e5e332136056": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2d03b7d93036": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "eb00deff098f": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "03e713ef027d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "25fc5755fb06": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b86d40d76863": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "c3178fdc9f17": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "6b5e987581a9": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "73b169568302": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "8fc61fe8bacd": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "7b87488f994b": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "fb6084f98bb1": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "b1630a4362e4": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "10087d3763b4": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "baae56b8e739": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2e04160df2c6": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "318338e80af7": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "7f809f921eb2": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "65d89d888540": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "d45de52ddb59": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "fca63434bd5c": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "b766a55fa727": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "caeef5f7e65f": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "9537a56e9554": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "8874d46fb869": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "7eb049d5c08c": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2ad24768a8d9": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "92c073312871": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "5f70a499c854": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "7f4385964079": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "5b34011069c6": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "d1605b5aad2c": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "a426333551f0": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "b1d99a32be71": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "cf42f3610138": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "3fe8bb07d140": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "081f9b7bf7eb": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "822424400f80": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "8e7846afa34c": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "cf7d363211e6": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "4c7b3aafb772": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "c60c986dc632": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "572798947476": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "1c107d663fc8": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "c3e8da90ffa0": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "091f8227c1d7": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "ad9624009eb6": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "6323ca176f9d": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 2
+  },
+  "d537c806021d": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "1499eeb3c3f1": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "595e76af9b90": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "bfd24927f4fb": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "be15b440389c": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "f9e513f5fc5d": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "ef8df8ef4f2a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "32f271df7a4d": {
+    "status": "broken",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": "Question is garbled and lacks sufficient information to solve."
+  },
+  "6aa88c70ffab": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "9893d16e2846": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "fc00ec59dee0": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "ab8b8be2321f": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 3
+  },
+  "28e9ea1e66b2": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "b2e2463698c4": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "c57fef756e1b": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "7da4d5ede064": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Options are missing the actual images."
+  },
+  "924a7f3eeac4": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2eab0a5d83db": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "145a2132ac33": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "68f2cf946015": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "af1339e9b952": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "c2b8f9ef3649": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "879076353db2": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "9ff98380c4f2": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "368be7e6e539": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "b479996f05e6": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "e2820a73e929": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b1bad6c98e25": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The alphabet series is missing from the question."
+  },
+  "7dbbddb7f23c": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "The relationship symbols are not defined."
+  },
+  "204194202dd5": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "ebbdf0c134b6": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "443c20aa418e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "20dbce9de12f": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The image is missing."
+  },
+  "bae6e15b7c7d": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "aa8c6b6a682a": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "12b14069989f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "1e0f5543bcf5": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "db10af7de68a": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "5869dad795f7": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
   }
 }

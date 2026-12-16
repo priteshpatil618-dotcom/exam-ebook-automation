@@ -398,7 +398,7 @@
   {
     "id": "d53294e2071a",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? कौन-सा विकल्प दिए गए शब्दों के उस सही क्रम को दर्शाता है जिसमें कि वे अंग्रेजी शब्दकोश में दिखाई देंगे? 1. Bent 2. Belt 3. Bend 4. Benchx 5. Benumba",
     "options": [
       "24315",
@@ -410,7 +410,7 @@
   {
     "id": "82ac27cddc04",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। LENOVO : EKISSQ :: FINGER : ____",
     "options": [
       "YOIKBT",
@@ -420,45 +420,9 @@
     ]
   },
   {
-    "id": "ca04e39d4c51",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q8. π कैसी संख्या है? What type of number is π.",
-    "options": [
-      "परिमेय संख्या",
-      "अपरिमेय संख्या",
-      "न तो परिमेय न अपरिमेय",
-      "Not"
-    ]
-  },
-  {
-    "id": "a3566163df30",
-    "why": "options repeat",
-    "tries": 1,
-    "q": "Q6. यदि n एक प्राकृतिक संख्या है तो √n = ?",
-    "options": [
-      "हमेशा एक प्राकृतिक संख्या",
-      "हमेशा एक अपरिमेय संख्या",
-      "हमेशा अपरिमेय संख्या",
-      "या तो प्राकृतिक संख्या और या अपरिमेय संख्या"
-    ]
-  },
-  {
-    "id": "c950e0770d77",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "Q13. 110 तक की सभी विषम अभाज्य संख्याओं को एक साथ गुणा किया जाता है। इस गुणनफल की इकाई अंक क्या होगा? All odd prime numbers up to 110 are multiplied together. What will be the unit digit of this product?",
-    "options": [
-      "0",
-      "3",
-      "5",
-      "Not"
-    ]
-  },
-  {
     "id": "7dce5498ee50",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Ally : Enemy :: Blunt : ?",
     "options": [
       "Lend",
@@ -470,7 +434,7 @@
   {
     "id": "d46eb8b998f5",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Find different words.",
     "options": [
       "Spotless",
@@ -481,8 +445,8 @@
   },
   {
     "id": "0bc03a691e00",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (general).",
+    "tries": 2,
     "q": "A girl introduces a man as the son of her maternal grandfather and the brother of her maternal aunt. How is the man related to the girl?",
     "options": [
       "Brother",
@@ -494,13 +458,25 @@
   {
     "id": "caccd6f50cec",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "BDG : HBM :: QWS : ? :: CPH : INN",
     "options": [
       "WUY",
       "WSA",
       "WED",
       "WQY"
+    ]
+  },
+  {
+    "id": "25fc5755fb06",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Q36. यदि sin B - cos A = 0, तो A + B का मान क्या है?",
+    "options": [
+      "90°",
+      "45°",
+      "60°",
+      "0"
     ]
   }
 ]

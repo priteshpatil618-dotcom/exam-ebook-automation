@@ -132,39 +132,31 @@
     "why": "sawal me English shabd"
   },
   "d53294e2071a": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "82ac27cddc04": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
-  "ca04e39d4c51": {
-    "tries": 1,
-    "why": "numbers badle"
-  },
-  "a3566163df30": {
-    "tries": 1,
-    "why": "options repeat"
-  },
-  "c950e0770d77": {
-    "tries": 1,
-    "why": "options me English shabd"
-  },
   "7dce5498ee50": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "d46eb8b998f5": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "0bc03a691e00": {
-    "tries": 1,
-    "why": "options me English shabd"
+    "tries": 2,
+    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (general)."
   },
   "caccd6f50cec": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
+  },
+  "25fc5755fb06": {
+    "tries": 1,
+    "why": "sawal me English shabd"
   }
 }

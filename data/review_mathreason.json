@@ -7151,5 +7151,936 @@
       "video_answer": 3,
       "note": "The question is mathematically incoherent and options are incorrect."
     }
+  },
+  {
+    "id": "280d8f835721",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q19. (x² - y²) और (x - y) का तीसरा समानुपातिक है:",
+    "options": [
+      "(x - y)",
+      "(x - y) / (x + y)",
+      "(x + y) / (x - y)",
+      "(x + y)"
+    ],
+    "answer": 2,
+    "explanation": "तीसरा समानुपातिक b²/a होता है, जहाँ a = (x² - y²) और b = (x - y) है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The third proportional to (x²-y²) and (x-y) is (x-y)²/(x²-y²)."
+    }
+  },
+  {
+    "id": "da241fcca261",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q21. चार वर्ष पहले A और B की आयु का अनुपात 4 : 5 था। अब से आठ वर्ष बाद A और B की आयु का अनुपात 11 : 13 होगा। उनकी वर्तमान आयु का योग क्या है?",
+    "options": [
+      "80 वर्ष",
+      "96 वर्ष",
+      "72 वर्ष",
+      "76 वर्ष"
+    ],
+    "answer": 1,
+    "explanation": "अनुपात के अंतर को समान करने पर 3 अनुपात का मान 12 वर्ष आता है, जिससे वर्तमान आयु का योग 80 वर्ष निकलता है।",
+    "topic": "Age",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "f2eec96210ee",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q22. A और B की वर्तमान आयु का अनुपात 8 : 15 है। आठ वर्ष पहले उनकी आयु का अनुपात 6 : 13 था। अब से 8 वर्ष बाद A और B की आयु का अनुपात क्या होगा?",
+    "options": [
+      "5 : 8",
+      "9 : 14",
+      "10 : 17",
+      "5 : 9"
+    ],
+    "answer": 3,
+    "explanation": "अनुपात के अंतर को समान करने पर 2 अनुपात का मान 8 वर्ष आता है, जिससे 8 वर्ष बाद का अनुपात 10:17 निकलता है।",
+    "topic": "Age",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "e80b73208824",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q25. 25, 46 और 'y' का औसत 11 है। 'y' का मान क्या है?",
+    "options": [
+      "-36",
+      "-37",
+      "-34",
+      "-38"
+    ],
+    "answer": 4,
+    "explanation": "औसत का सूत्र लगाने पर (25+46+y)/3 = 11, जिससे y = -38 प्राप्त होता है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "969867490935",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q26. तीन संख्याओं का औसत 15 है। दूसरी और तीसरी संख्या का औसत 12.5 है। पहली संख्या कौन सी है?",
+    "options": [
+      "18",
+      "21",
+      "24",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "तीन संख्याओं का योग 45 है और दो संख्याओं का योग 25 है, घटाने पर पहली संख्या 20 प्राप्त होती है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "b89ec58379a2",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q29. पाइप A एक खाली टैंक को 18 घंटे में भर सकता है और पाइप B उसी खाली टैंक को 24 घंटे में भर सकता है। यदि दोनों पाइपों को एक साथ खोल दिया जाए, तो खाली टैंक को भरने में उन्हें कितना समय (घंटों में) लगेगा?",
+    "options": [
+      "11 3/7",
+      "10 1/7",
+      "10 2/7",
+      "11 2/7"
+    ],
+    "answer": 3,
+    "explanation": "दोनों पाइपों की संयुक्त क्षमता 7/72 है, अतः समय 72/7 = 10 2/7 घंटे लगेगा।",
+    "topic": "Pipe and Cistern",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "c6ee26839756",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q30. पाइप A एक टंकी को 12 मिनट में भर सकता है; पाइप B इसे 18 मिनट में भर सकता है, जबकि पाइप C पूरी भरी हुई टंकी को 36 मिनट में खाली कर सकता है। यदि सभी पाइपों को एक साथ खोल दिया जाए, तो खाली टंकी को पूरी तरह भरने में कितना समय लगेगा?",
+    "options": [
+      "7 मिनट 30 सेकंड",
+      "10 मिनट",
+      "9 मिनट",
+      "6 मिनट"
+    ],
+    "answer": 3,
+    "explanation": "संयुक्त क्षमता (3+2-1)/36 = 4/36 = 1/9 है, अतः समय 9 मिनट लगेगा।",
+    "topic": "Pipe and Cistern",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "2d03b7d93036",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q33. समान गति से चलने वाली 100 मीटर लंबी ट्रेन 500 मी. लंबे स्टेशन को 25 सेकंड में पार करती है। 380 मीटर लंबे स्टेशन को पार करने में ट्रेन को कितना समय लगेगा?",
+    "options": [
+      "21 सेकंड",
+      "20 सेकंड",
+      "19 सेकंड",
+      "22 सेकंड"
+    ],
+    "answer": 2,
+    "explanation": "ट्रेन की गति 24 मीटर/सेकंड है, अतः 480 मीटर की दूरी तय करने में 480/24 = 20 सेकंड लगेंगे।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "b86d40d76863",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q39. एक त्रिभुज का क्षेत्रफल 15 वर्ग सेमी है और इसके वृत्त की त्रिज्या 3 सेमी है। इसकी परिमाप के बराबर है:",
+    "options": [
+      "12 सेमी",
+      "20 सेमी",
+      "5 सेमी",
+      "10 सेमी"
+    ],
+    "answer": 4,
+    "explanation": "क्षेत्रफल = त्रिज्या × अर्ध-परिमाप, अतः 15 = 3 × s, जिससे s = 5 और परिमाप 2s = 10 सेमी आता है।",
+    "topic": "Geometry",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "a5eff5e2de86",
+    "video": "vz9ur08ZD0g",
+    "book": "mathreason",
+    "q": "Q40. एक आयत का क्षेत्रफल a² - b² है और इसकी लंबाई a + b है, इसकी चौड़ाई कितनी होगी?",
+    "options": [
+      "2ab",
+      "a + b",
+      "ab",
+      "a - b"
+    ],
+    "answer": 4,
+    "explanation": "क्षेत्रफल = लंबाई × चौड़ाई, अतः a² - b² = (a + b) × चौड़ाई, जिससे चौड़ाई = a - b प्राप्त होती है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "fb6084f98bb1",
+    "video": "b4nHciIePF8",
+    "book": "mathreason",
+    "q": "Q14. एक वस्तु को ₹2300 में बेचकर कोमल ने 25% लाभ कमाया। यदि वह इसे ₹1955 में बेचती है तो उसे कितने प्रतिशत हानि या लाभ होगा/होगा:",
+    "options": [
+      "A. हानि, 6.5%",
+      "B. लाभ, 6.5%",
+      "C. लाभ, 6.25%",
+      "D. हानि, 6.5%"
+    ],
+    "answer": 3,
+    "explanation": "विक्रय मूल्य के अनुपात से गणना करने पर 6.25% का लाभ प्राप्त होता है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "318338e80af7",
+    "video": "b4nHciIePF8",
+    "book": "mathreason",
+    "q": "Q19. एक निश्चित समय में, कोई धनराशि स्वयं की पांच गुनी हो जाती है। यदि ब्याज दर 16% वार्षिक है, तो वह निश्चित समय (वर्षों में) ज्ञात करें।",
+    "options": [
+      "A. 32",
+      "B. 38",
+      "C. 25",
+      "D. 30"
+    ],
+    "answer": 3,
+    "explanation": "पांच गुनी राशि का मतलब 400% ब्याज है, जिसे 16% दर से विभाजित करने पर 25 वर्ष प्राप्त होते हैं।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "65d89d888540",
+    "video": "grEuJU6Iepw",
+    "book": "mathreason",
+    "q": "राजेश ₹27.50 के एक खिलौना खरीदता है और इसे ₹28.60 के लिए बेचता है। तो प्रतिशत लाभ है।",
+    "options": [
+      "5%",
+      "4%",
+      "6%",
+      "3%"
+    ],
+    "answer": 2,
+    "explanation": "लाभ = 28.60 - 27.50 = 1.10. लाभ प्रतिशत = (1.10 / 27.50) * 100 = 4%.",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "d45de52ddb59",
+    "video": "grEuJU6Iepw",
+    "book": "mathreason",
+    "q": "किसी वस्तु को ₹222 में बेचने पर एक व्यक्ति को ₹48 की हानि होती है। इस व्यवहार में हुई हानि का प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "17 7/9%",
+      "21 23/37%",
+      "16 7/18%",
+      "18 8/9%"
+    ],
+    "answer": 1,
+    "explanation": "क्रय मूल्य = 222 + 48 = 270. हानि प्रतिशत = (48 / 270) * 100 = 160/9 = 17 7/9%.",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "9537a56e9554",
+    "video": "grEuJU6Iepw",
+    "book": "mathreason",
+    "q": "यदि 28 वस्तुओं का लागत मूल्य 21 वस्तुओं के बिक्री मूल्य के बराबर है, तो लाभ प्रतिशत निकालिए।",
+    "options": [
+      "12%",
+      "1/3%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "28 * CP = 21 * SP, तो CP/SP = 21/28 = 3/4. लाभ प्रतिशत = (1/3) * 100 = 33 1/3%.",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "75d91647005d",
+    "video": "grEuJU6Iepw",
+    "book": "mathreason",
+    "q": "यदि एक दुकानदार अंकित मूल्य पर 10% छूट देकर 30% लाभ कमाता है तो ज्ञात करो कि अंकित मूल्य क्रय मूल्य से कितना अधिक है?",
+    "options": [
+      "44 4/9%",
+      "37 1/2%",
+      "37 1/2%",
+      "40%"
+    ],
+    "answer": 1,
+    "explanation": "CP = 100 - 10 = 90, MP = 100 + 30 = 130. अधिक प्रतिशत = (40/90) * 100 = 44 4/9%.",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "2ad24768a8d9",
+    "video": "grEuJU6Iepw",
+    "book": "mathreason",
+    "q": "एक दुकानदार अपने वस्तु का मूल्य क्रय मूल्य से 40% अधिक अंकित करता है और उस वस्तु के अंकित मूल्य पर 20% बट्टा देता है। तो उसे कितने % लाभ होगा?",
+    "options": [
+      "11%",
+      "10%",
+      "12%",
+      "13%"
+    ],
+    "answer": 3,
+    "explanation": "CP = 100, MP = 140. SP = 140 * 80/100 = 112. लाभ = 12%.",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "5b34011069c6",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "The price of petrol (per liter) increases by 85%. By what percentage should its consumption be reduced so that the expenditure on it increases by only 48%?",
+    "options": [
+      "18%",
+      "82%",
+      "20%",
+      "80%"
+    ],
+    "answer": 3,
+    "explanation": "पेट्रोल की कीमत 100 से 185 हो गई। खर्च 100 से 148 हो गया। खपत में कमी 37/185 * 100 = 20% है।",
+    "topic": "Percentage",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "d1605b5aad2c",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "A dishonest shopkeeper claims to sell his goods at the cost price. However, he uses a weight that is actually 46% less than the weight written on it. Find his profit percentage.",
+    "options": [
+      "84 5/27%",
+      "87 10/27%",
+      "86 6/27%",
+      "85 5/27%"
+    ],
+    "answer": 4,
+    "explanation": "दुकानदार 100 ग्राम के बजाय 54 ग्राम वजन का उपयोग करता है। लाभ प्रतिशत 46/54 * 100 = 85 5/27% है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "a426333551f0",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "The average weight of Gopal, Akshay and Atul is 46 kg. If the average weight of Gopal and Akshay is 40 kg and the average weight of Akshay and Atul is 45 kg, then find the weight of Akshay (in kg).",
+    "options": [
+      "32",
+      "47",
+      "42",
+      "52"
+    ],
+    "answer": 1,
+    "explanation": "तीनों का कुल वजन 138 है। गोपाल और अक्षय का कुल वजन 80 है, अक्षय और अतुल का कुल वजन 90 है। अक्षय का वजन 32 है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "cf42f3610138",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "A customer is unable to decide between a 40% discount or two successive discounts of 25% and 15% for purchasing a particular item. What is the difference between the two discounts?",
+    "options": [
+      "3.75%",
+      "2.75%",
+      "3.25%",
+      "2.25%"
+    ],
+    "answer": 1,
+    "explanation": "40% का एकल डिस्काउंट और 25% और 15% के क्रमिक डिस्काउंट का अंतर 3.75% है।",
+    "topic": "Discount",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "3fe8bb07d140",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "Find the LCM of 672 and 7056.",
+    "options": [
+      "28224",
+      "42336",
+      "7056",
+      "14112"
+    ],
+    "answer": 4,
+    "explanation": "672 और 7056 का LCM 14112 है।",
+    "topic": "LCM and HCF",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "822424400f80",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "(-9) - (-60) ÷ (-12) + (-3) × 9",
+    "options": [
+      "-41",
+      "-44",
+      "-40",
+      "-43"
+    ],
+    "answer": 1,
+    "explanation": "बोर्डमास नियम का उपयोग करते हुए, (-9) - 5 - 27 = -41 है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "8e7846afa34c",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "The price of petrol (per liter) increases by 60%. By what percentage should its consumption be reduced so that the expenditure on it increases by only 12%?",
+    "options": [
+      "36%",
+      "30%",
+      "66%",
+      "70%"
+    ],
+    "answer": 2,
+    "explanation": "पेट्रोल की कीमत 100 से 160 हो गई। खर्च 100 से 112 हो गया। खपत में कमी 48/160 * 100 = 30% है।",
+    "topic": "Percentage",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "cf7d363211e6",
+    "video": "lAcLFQKffmk",
+    "book": "mathreason",
+    "q": "If 7A = 6B = 12C, then find A : B : C.",
+    "options": [
+      "14: 12: 7",
+      "7: 12: 14",
+      "12: 7: 14",
+      "12: 14: 7"
+    ],
+    "answer": 4,
+    "explanation": "7A = 6B = 12C को हल करने पर A:B:C का अनुपात 12:14:7 प्राप्त होता है।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "c60c986dc632",
+    "video": "vBKLrp7aT10",
+    "book": "mathreason",
+    "q": "P, Q और R किसी काम को क्रमशः 24, 36 और 72 दिनों में पूरा कर सकते हैं। P हर दिन काम करता है, जबकि Q और R हर तीसरे दिन P के साथ जुड़ते हैं। काम पूरा करने में कितना समय लगेगा?",
+    "options": [
+      "25 दिन",
+      "18 दिन",
+      "16 दिन",
+      "12 दिन"
+    ],
+    "answer": 2,
+    "explanation": "तीन दिनों में कुल 12 काम होता है, 72 काम पूरा करने के लिए 6 गुना समय यानी 18 दिन लगेंगे।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "ad9624009eb6",
+    "video": "vBKLrp7aT10",
+    "book": "mathreason",
+    "q": "राम और श्याम क्रमशः 45 और 40 दिनों में पूरा कर सकते हैं। उन्होंने एक साथ काम शुरू किया लेकिन कुछ दिनों के बाद राम ने काम छोड़ दिया और श्याम ने 23 दिनों में शेष काम पूरा कर दिया। राम ने कितने दिनों के बाद छोड़ दिया?",
+    "options": [
+      "9 दिन",
+      "11 दिन",
+      "10 दिन",
+      "8 दिन"
+    ],
+    "answer": 1,
+    "explanation": "श्याम ने 23 दिनों में 207 काम किया, शेष 153 काम दोनों ने 9 दिनों में किया।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "d537c806021d",
+    "video": "vBKLrp7aT10",
+    "book": "mathreason",
+    "q": "A और B अकेले अकेले कार्य करते हुए एक कार्य को क्रमशः 12 और 16 दिनों में पूरा कर सकते हैं। यदि वे वैकल्पिक रूप से एक-एक दिन छोड़ के कार्य करते हैं, और A कार्य शुरू करता है। तो उक्त कार्य कितने दिनों में पूरा हो जाएगा?",
+    "options": [
+      "13 2/3 दिन",
+      "12 2/3 दिन",
+      "13 3/4 दिन",
+      "12 3/4 दिन"
+    ],
+    "answer": 1,
+    "explanation": "दो दिन में 7 काम होता है, 12 दिन में 42 काम, 13वें दिन 4 काम और 14वें दिन 2/3 काम होगा।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "1499eeb3c3f1",
+    "video": "vBKLrp7aT10",
+    "book": "mathreason",
+    "q": "A और B किसी कार्य को 25 दिन और 15 दिन में कर सकते हैं यदि कार्य को बारी-बारी से करते हैं और कार्य की शुरुआत B करता है तो कार्य समाप्त होने में कितना समय लगेगा?",
+    "options": [
+      "18 2/5 दिन",
+      "17 3/5 दिन",
+      "9 4/5 दिन",
+      "25 दिन"
+    ],
+    "answer": 1,
+    "explanation": "दो दिन में 8 काम होता है, 18 दिन में 72 काम, 19वें दिन 3/5 काम होगा।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "202ca6643cc8",
+    "video": "vBKLrp7aT10",
+    "book": "mathreason",
+    "q": "A, B और C किसी कार्य को 12 दिन 15 दिन और 20 दिन में कर सकते हैं तीनों कार्य शुरू करते हैं परंतु बारी-बारी से कार्य करते यही पहले दिन A दूसरे दिन B और तीसरे दिन C कार्य करता है ज्ञात करें कार्य समाप्त होने में कुल कितना समय लगेगा?",
+    "options": [
+      "10 दिन",
+      "11 दिन",
+      "10 1/4 दिन",
+      "10 दिन"
+    ],
+    "answer": 3,
+    "explanation": "तीन दिन में 12 काम होता है, 15 दिन में 60 काम पूरा होगा।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "32f271df7a4d",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "Select the option which fills both the blanks in a correct manner such that the given pair are related to each other: J:M :: T:? R:? :: B:G",
+    "options": [
+      "V",
+      "W",
+      "U",
+      "S"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के बीच का अंतर 3 और 5 है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "broken",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": "Question is garbled and lacks sufficient information to solve."
+    }
+  },
+  {
+    "id": "6aa88c70ffab",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "What is the sum of the first digit of the largest number and third digit of the smallest number in the above arrangement? , ऐसे कितने उपरोक्त व्यवस्था में सबसे बड़ी संख्या के पहले अंक और सबसे छोटी संख्या के तीसरे अंक का योग क्या है? 534 648 425 256 865",
+    "options": [
+      "13",
+      "11",
+      "14",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "सबसे बड़ी संख्या 865 है जिसका पहला अंक 8 है और सबसे छोटी संख्या 256 है जिसका तीसरा अंक 6 है, योग 14 है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "ab8b8be2321f",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "Pointing at a woman, a man says, \"The father of that woman is the only son of my grandfather.\" How is the man related to the woman? , एक महिला की ओर इशारा करते हुए, एक पुरुष कहता है, \"उस महिला के पिता मेरे दादा के इकलौते पुत्र हैं।\" पुरुष का महिला से क्या संबंध है?",
+    "options": [
+      "Father",
+      "Brother",
+      "Sister",
+      "Uncle"
+    ],
+    "answer": 2,
+    "explanation": "दादा के इकलौते पुत्र पिता होते हैं, इसलिए वह महिला पुरुष की बहन है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "c57fef756e1b",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "Akki is facing South-East. He turns 225° clockwise, then 90° anticlockwise and finally 180° clockwise. Which direction is he facing now? , अक्की का मुख दक्षिण-पूर्व की ओर है। वह दक्षिणावर्त दिशा में 225° मुड़ता है, फिर वामावर्त दिशा में 90° मुड़ता है और अंत में दक्षिणावर्त दिशा में 180° मुड़ता है। अब उसका मुख किस दिशा की ओर है?",
+    "options": [
+      "North",
+      "South",
+      "West",
+      "East"
+    ],
+    "answer": 4,
+    "explanation": "सभी मोड़ों का कुल योग करने पर अक्की का मुख पूर्व दिशा की ओर होगा।",
+    "topic": "Direction Sense",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 4
+    }
+  },
+  {
+    "id": "7da4d5ede064",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "What is the correct water image for the following? , निम्नलिखित के लिए सही जल प्रतिबिंब क्या है? serenity",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "जल प्रतिबिंब में ऊपर और नीचे का भाग बदल जाता है।",
+    "topic": "Mirror/Water Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Options are missing the actual images."
+    }
+  },
+  {
+    "id": "2eab0a5d83db",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "Srinagar's seminar was held on Monday. Jammu hosted its seminar 3 days after Srinagar. Leh had its seminar 2 days before Jammu, and Kargil had its seminar on the same day of the week as Jammu. What day was Kargil's seminar? , श्रीनगर का सेमिनार सोमवार को आयोजित किया गया था। जम्मू ने अपना सेमिनार श्रीनगर से 3 दिन बाद आयोजित किया। लेह ने अपना सेमिनार जम्मू से 2 दिन पहले आयोजित किया, और कारगिल ने अपना सेमिनार जम्मू के सप्ताह के उसी दिन आयोजित किया। कारगिल का सेमिनार किस दिन था?",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Thursday",
+      "Monday"
+    ],
+    "answer": 3,
+    "explanation": "श्रीनगर सोमवार को है, जम्मू 3 दिन बाद गुरुवार को है, और कारगिल भी गुरुवार को है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "145a2132ac33",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "If '+' means multiplication, '-' means division, 'x' means subtraction, and '÷' means addition, then solve: , अगर '+' का अर्थ गुणा, '-' का अर्थ भाग, 'x' का अर्थ घटाव और '÷' का अर्थ जोड़ है, तो हल कीजिए: 12 + 3 - 2 ÷ 4 x 5 = ?",
+    "options": [
+      "10",
+      "13",
+      "17",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "चिह्नों को बदलने के बाद BODMAS नियम का पालन करने पर 17 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "af1339e9b952",
+    "video": "Slztlk5_AD8",
+    "book": "mathreason",
+    "q": "Which number breaks the sequence? , कौन सी संख्या अनुक्रम को तोड़ती है? 0, 1, 1, 2, 4, 8, 13",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "यह फिबोनाची अनुक्रम है जहाँ पिछली दो संख्याओं का योग अगली संख्या होती है, इसलिए 4 के स्थान पर 3 होना चाहिए।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b1bad6c98e25",
+    "video": "F6CylNm_h2k",
+    "book": "mathreason",
+    "q": "वर्णमाला श्रृंखला में ऐसे कितने 'P' हैं जिनके ठीक बाद एक स्वर और ठीक पहले एक व्यंजन आता है?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में केवल एक 'RPU' समूह है जो इस शर्त को पूरा करता है।",
+    "topic": "Alphabetical Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The alphabet series is missing from the question."
+    }
+  },
+  {
+    "id": "7dbbddb7f23c",
+    "video": "F6CylNm_h2k",
+    "book": "mathreason",
+    "q": "तो व्यंजक L * M * N @ O # P में, M से P से किस प्रकार संबंधित है?",
+    "options": [
+      "पुत्री",
+      "पुत्र",
+      "बहू",
+      "भाई"
+    ],
+    "answer": 1,
+    "explanation": "व्यंजक को हल करने पर M, P की पुत्री है।",
+    "topic": "Coded Blood Relations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The relationship symbols are not defined."
+    }
+  },
+  {
+    "id": "20dbce9de12f",
+    "video": "F6CylNm_h2k",
+    "book": "mathreason",
+    "q": "दी गई आकृति की सही दर्पण छवि का चयन कीजिए जब दर्पण को आकृति के दाएँ ओर रखा जाता है।",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "दर्पण छवि में आकृति का दायां भाग बायां हो जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The image is missing."
+    }
+  },
+  {
+    "id": "bae6e15b7c7d",
+    "video": "F6CylNm_h2k",
+    "book": "mathreason",
+    "q": "श्रृंखला में अगली संख्या ज्ञात कीजिए। C25U, I42O, O30I, U12C, A09W, ?",
+    "options": [
+      "G18Q",
+      "G14Q",
+      "G12Q",
+      "G11A"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के अंकों का योग * (6, 5, 4, 3, 2) के क्रम में गुणा करने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1e0f5543bcf5",
+    "video": "F6CylNm_h2k",
+    "book": "mathreason",
+    "q": "एक व्यक्ति 7 किमी दक्षिण की ओर चलता है, फिर 24 किमी पूर्व की ओर चलता है, और अंत में 7 किमी उत्तर की ओर चलता है। उसके प्रारंभिक बिंदु और अंतिम बिंदु के बीच की न्यूनतम दूरी क्या है?",
+    "options": [
+      "24 km",
+      "25 km",
+      "26 km",
+      "27 km"
+    ],
+    "answer": 1,
+    "explanation": "प्रारंभिक और अंतिम बिंदु के बीच की न्यूनतम दूरी 24 किमी है।",
+    "topic": "Direction Sense",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
   }
 ]
