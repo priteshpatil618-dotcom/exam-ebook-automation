@@ -288,21 +288,9 @@
     ]
   },
   {
-    "id": "3a3ad48f5456",
-    "why": "arth: Typo in question: 'कामकिती' instead of 'काम किती', and options use Hindi 'दिन'.",
-    "tries": 4,
-    "q": "A और B मिलकर एक कार्य को 30 दिनों में पूरा कर सकते हैं। C के साथ मिलकर वे उसी कार्य को 24 दिनों में पूरा कर सकते हैं। C अकेले उस कार्य को कितने दिनों में पूरा कर सकता है?",
-    "options": [
-      "150 दिन",
-      "120 दिन",
-      "96 दिन",
-      "90 दिन"
-    ]
-  },
-  {
     "id": "355dd3d9ad55",
-    "why": "arth: Options use Hindi 'दिन' instead of Marathi 'दिवस'.",
-    "tries": 4,
+    "why": "arth: Source asks when B left, Marathi asks when A left.",
+    "tries": 5,
     "q": "A तथा B किसी काम को क्रमशः 10 तथा 15 दिन में पूरा करते हैं। A तथा B काम को एक साथ शुरू करते हैं किन्तु कुछ समय बाद B काम छोड़ देता है और पूरा काम 9 दिनों में समाप्त हो जाता है। ज्ञात करें A ने काम को कितने दिन बाद छोड़ा?",
     "options": [
       "12 दिन",
@@ -314,7 +302,7 @@
   {
     "id": "df9a1525d96e",
     "why": "numbers badle",
-    "tries": 4,
+    "tries": 5,
     "q": "A व B किसी काम को 10 दिन और 15 दिन में कर सकते हैं दोनों बारी - 2 से कार्य करते हैं यदि कार्य की शुरुआत B करता है तो ज्ञात करें कार्य समाप्त होने में कितना समय लगेगा?",
     "options": [
       "12",
@@ -324,33 +312,9 @@
     ]
   },
   {
-    "id": "015d140e9651",
-    "why": "sawal Devanagari me nahi",
-    "tries": 4,
-    "q": "Statements: Some kites are rocks. All rocks are stones. Conclusion: Itleast some kites are stones. All stones are rocks.",
-    "options": [
-      "Both conclusions (I) and (II) follow.",
-      "Neither conclusion (I) nor (II) follows.",
-      "Only conclusion (II) follows.",
-      "Only conclusion (I) follows."
-    ]
-  },
-  {
-    "id": "54176cca5ecd",
-    "why": "sawal Devanagari me nahi",
-    "tries": 4,
-    "q": "Complete the analogy. Canberra : Australia :: Nairobi : ?",
-    "options": [
-      "Lagos",
-      "Nigeria",
-      "Kuwait",
-      "Kenya"
-    ]
-  },
-  {
     "id": "dc8b2c636979",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Select the option that is related to the third term in the same way as the second term is related to the first term.\nTouch : Push :: Speak : ?",
     "options": [
       "Shout",
@@ -362,7 +326,7 @@
   {
     "id": "2eeac36581be",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "FLUIDITY : YUTLIIFD :: IMPROVISE : ?",
     "options": [
       "ORPMIESIV",
@@ -372,33 +336,9 @@
     ]
   },
   {
-    "id": "719c3c537c97",
-    "why": "sawal me English shabd",
-    "tries": 4,
-    "q": "In the following question, select the odd word from the given alternatives.\n1) Volume / आयतन : लीटर\n2) Time / समय : सेकण्ड\n3) Resistance / प्रतिरोध : ओम\n4) Pressure / दाब : बैरोमीटर",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ]
-  },
-  {
-    "id": "cd412995b380",
-    "why": "ajeeb akshar",
-    "tries": 4,
-    "q": "In three of the following pairs are same by same pattern except one pair. Which pair does not follow this pattern?\nनिम्नलिखित तीन युग्मों में से एक युग्म को छोड़कर शेष सभी युग्म समान पैटर्न का अनुसरण करते हैं। कौन-सा युग्म इस पैटर्न का अनुसरण नहीं करता है?\n18 : 13",
-    "options": [
-      "18 : 13",
-      "30 : 24",
-      "34 : 29",
-      "27 : 22"
-    ]
-  },
-  {
     "id": "a7121c69faad",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Select the related word/letters/number/figure from the given alternatives. Absence : Existence",
     "options": [
       "Blunt : Sharp",
@@ -410,7 +350,7 @@
   {
     "id": "76a2f79e2554",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Statements:\nM < K ≤ N = P = J > O ≥ L\nConclusion:\nI: N > L\nII: O = M",
     "options": [
       "Only Conclusion II is true",
@@ -422,7 +362,7 @@
   {
     "id": "f13d1824a119",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "1/(a-b) - 1/(a+b) - 2b/(a^2+b^2) - 4b^3/(a^4+b^4) - 8b^7/(a^8-b^8) = ?",
     "options": [
       "a+b",
@@ -434,7 +374,7 @@
   {
     "id": "912b9b5e4094",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "sinθ + sinφ = a, cosθ + cosφ = b then cot(θ-φ)/2 = ?",
     "options": [
       "√((a^2+b^2)/(4-a^2-b^2))",
@@ -446,7 +386,7 @@
   {
     "id": "0c50c5052673",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Arrange the given words in the sequence in which they occur the dictionary.\n1. Galaxy\n2. Garden\n3. Garage\n4. General\n5. Gentle\n6. Golden",
     "options": [
       "1, 3, 2, 4, 5, 6",
@@ -458,7 +398,7 @@
   {
     "id": "6606012c6b76",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "एक निश्चित कोड भाषा में, 'MOST' को '3472' के रूप में कोडित किया जाता है और 'STOW' को '2634' के रूप में कोडित किया जाता है। दी गई कूट भाषा में 'M' के लिए कूट क्या है?",
     "options": [
       "1. 3",
@@ -470,7 +410,7 @@
   {
     "id": "5f351cb42599",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "एक निश्चित कोड भाषा में, 'ARCHED' को '526749' के रूप में कोडित किया जाता है और 'CHASED' को '432576' के रूप में कोडित किया जाता है। दी गई कूट भाषा में 'R' के लिए कूट क्या है?",
     "options": [
       "1. 9",
@@ -482,7 +422,7 @@
   {
     "id": "99b337342901",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "यदि '+' और '-' को आपस में बदल दिया जाता है और 'x' और '÷' को आपस में बदल दिया जाता है, तो समीकरण 109 - 55 x 605 ÷ 77 + 93 का मान क्या होगा?",
     "options": [
       "1. 82",
@@ -494,7 +434,7 @@
   {
     "id": "87d53382caf8",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "HJLI अंग्रेजी वर्णमाला क्रम के आधार पर OQSP से संबंधित है। उसी प्रकार, BDFC का संबंध IKMJ से है। NPRO किससे संबंधित होगा?",
     "options": [
       "1. UWYV",
@@ -505,8 +445,8 @@
   },
   {
     "id": "25938b134cc4",
-    "why": "sawal Hindi me hai",
-    "tries": 1,
+    "why": "numbers badle",
+    "tries": 2,
     "q": "साहय्यता को पूर्ण कीजिए। ACE : NPR :: JLN : ?",
     "options": [
       "1. VWZ",
@@ -518,25 +458,13 @@
   {
     "id": "295976eaf457",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "A, B का पति है। C का केवल एक पुत्र D है, जो E का भाई है। B, F की बहू है, जिसकी पत्नी की मृत्यु हो चुकी है। C, F का पुत्र है। परिवार में कितने पुरुष सदस्य हैं?",
     "options": [
       "1. 5",
       "2. 2",
       "3. 4",
       "4. 3"
-    ]
-  },
-  {
-    "id": "da84b633faa4",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "यदि P, Q का पिता है, Q, S की पुत्री है, S, R की पुत्रवधू है, R, T की पत्नी है, तो T, Q से किस प्रकार संबंधित है?",
-    "options": [
-      "1. Grandfather / दादा",
-      "2. Granddaughter / पोती",
-      "3. Grandmother / दादी",
-      "4. Grandson / पोता"
     ]
   }
 ]
