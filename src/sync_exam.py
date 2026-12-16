@@ -60,18 +60,32 @@ def main():
             build_ex = ex
             break
 
-    # Update config.yaml for build_ex
+    # Update config.yaml for build_ex (sirf pending/incomplete books ko include karein)
     with open("config.yaml", encoding="utf-8") as f:
         cfg = yaml.safe_load(f) or {}
 
     new_books = []
     for idx_b, b in enumerate(build_ex.get("books", [])):
+        if is_book_complete(b["data"]):
+            continue
+        is_gk = "gk" in b["key"].lower()
         new_books.append({
             "key": b["key"],
             "name": b["post_title"].replace(" PYQ", ""),
-            "media_resolution": "MEDIA_RESOLUTION_LOW" if idx_b == 0 else "MEDIA_RESOLUTION_MEDIUM",
-            "title_any": b.get("title_any", ["gk", "gs"] if idx_b == 0 else ["math", "reasoning"]),
+            "media_resolution": "MEDIA_RESOLUTION_LOW" if is_gk else "MEDIA_RESOLUTION_MEDIUM",
+            "title_any": b.get("title_any", ["gk", "gs"] if is_gk else ["math", "reasoning"]),
             "queries": b.get("queries", [f"{build_ex['name']} PYQ"]),
+        })
+
+    if not new_books:
+        b0 = build_ex["books"][0]
+        is_gk = "gk" in b0["key"].lower()
+        new_books.append({
+            "key": b0["key"],
+            "name": b0["post_title"].replace(" PYQ", ""),
+            "media_resolution": "MEDIA_RESOLUTION_LOW" if is_gk else "MEDIA_RESOLUTION_MEDIUM",
+            "title_any": b0.get("title_any", ["gk", "gs"]),
+            "queries": b0.get("queries", [f"{build_ex['name']} PYQ"]),
         })
 
     cfg["exam_key"] = build_ex["slug"].replace("ssc-", "").replace("rrb-", "")
