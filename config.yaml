@@ -1,11 +1,11 @@
 exam_key: chsl
 exam_name: SSC CHSL
 translate_models:
-- gemini-3.5-flash-lite
 - gemini-3.1-flash-lite
 - gemini-3-flash-preview
-translate_batch: 6
-max_translate_calls_per_run: 80
+- gemini-3.5-flash-lite
+translate_batch: 10
+max_translate_calls_per_run: 140
 max_translate_tries: 5
 translate_verify: true
 max_fix_calls: 0
@@ -30,30 +30,16 @@ title_hint_any:
 title_exclude_any:
 - english
 min_duration_min: 20
-max_duration_min: 70
-max_pending_per_book: 20
+max_duration_min: 110
+max_pending_per_book: 35
 gemini_models:
-- gemini-3.5-flash-lite
 - gemini-3.1-flash-lite
 - gemini-3-flash-preview
-max_minutes_per_run: 240
+- gemini-3.5-flash-lite
+max_minutes_per_run: 360
 extract_until: 1500
-max_verify_batches_per_run: 40
+max_verify_batches_per_run: 60
 books:
-- key: gkgs
-  name: SSC CHSL GK GS
-  media_resolution: MEDIA_RESOLUTION_LOW
-  title_any:
-  - gk
-  - history
-  - polity
-  - geography
-  - science
-  - gs
-  queries:
-  - SSC CHSL GK GS PYQ
-  - SSC CHSL GK GS previous year questions
-  - CHSL history polity geography PYQ
 - key: mathreason
   name: SSC CHSL Maths Reasoning
   media_resolution: MEDIA_RESOLUTION_MEDIUM
