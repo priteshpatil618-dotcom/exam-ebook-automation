@@ -15993,6 +15993,66 @@
     "topic": "Number Series"
   },
   {
+    "id": "227217bab6ec",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "In a certain code language, 546 means 'night not light', 174 means 'black not blue', 629 means 'light is white', 578 are 'blue on night'. Find the code for 'on'. एक निश्चित कूट भाषा में, 546 का अर्थ 'night not light', 174 का अर्थ 'black not blue', 629 का अर्थ 'light is white', 578 का अर्थ 'blue on night' है, तो 'on' के लिए कूट ज्ञात कीजिये?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "कूट भाषा में 'night' के लिए 5, 'blue' के लिए 7 और 'on' के लिए 8 है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "575648b9d3d4",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? निम्नलिखित श्रेणी में लुप्त पद क्या है? 9, 18, 6, 12, 4, ?",
+    "options": [
+      "16",
+      "12",
+      "8",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "श्रेणी में *2, /3, *2, /3 का पैटर्न चल रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a065ddeb0ea6",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "Find the odd term from the given alternatives. दिए गए विकल्पों में से बेजोड़ पद ज्ञात कीजिए।",
+    "options": [
+      "693",
+      "385",
+      "287",
+      "473"
+    ],
+    "answer": 3,
+    "explanation": "अन्य विकल्पों में पहले और अंतिम अंक का योग बीच का अंक है, जबकि 287 में ऐसा नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "fad8c5a926b5",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 35 : 15 :: 72 : ?",
+    "options": [
+      "54",
+      "27",
+      "15",
+      "14"
+    ],
+    "answer": 4,
+    "explanation": "अंकों का गुणा करने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
     "id": "6e46ba472354",
     "video": "ot5FgoW-9rs",
     "book": "mathreason",
@@ -16951,5 +17011,230 @@
     "answer": 2,
     "explanation": "आदमियों और औरतों की कार्यक्षमता का अनुपात निकालकर कुल कार्य की गणना करने पर, 8 आदमी और 16 औरतों द्वारा काम 9 दिनों में पूरा किया जाएगा।",
     "topic": "Time and Work"
+  },
+  {
+    "id": "65a9019c3894",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A cone has a height of 8 cm and a slant height of 10 cm. What is the volume of the cone? एक शंकु की ऊँचाई 8 सेंटीमीटर और तिर्यक ऊँचाई 10 सेमी है। शंकु का आयतन क्या है?",
+    "options": [
+      "301.71cm^3",
+      "304cm^3",
+      "305.75cm^3",
+      "308.76cm^3"
+    ],
+    "answer": 1,
+    "explanation": "शंकु का आयतन 1/3 * π * r^2 * h होता है। यहाँ r=6, h=8 है, जिससे आयतन 301.71cm^3 आता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "176641b1f8f3",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A pyramid has a rectangular base with dimensions 6 cm by 8 cm. If the height of the pyramid is 1.5 times the longer side of the base, calculate the volume of the pyramid. एक पिरामिड का आयताकार आधार 6 सेंटीमीटर * 8 सेंटीमीटर माप का है। यदि पिरामिड की ऊँचाई, आधार की लंबी भुजा की 1.5 गुना है, तो पिरामिड का आयतन ज्ञात कीजिए",
+    "options": [
+      "292 cm^3",
+      "262 cm^3",
+      "252 cm^3",
+      "192 cm^3"
+    ],
+    "answer": 4,
+    "explanation": "पिरामिड का आयतन 1/3 * आधार का क्षेत्रफल * ऊँचाई होता है। यहाँ आधार का क्षेत्रफल 48 और ऊँचाई 12 है, जिससे आयतन 192 cm^3 आता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "ab148a585080",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A sum of money amounts to Rs. 825 in 3 years and to Rs. 950 in 4 years at some rate of simple interest. The sum is: एक धनराशि साधारण ब्याज की किसी दर पर 3 वर्षों में 825 रुपये और 4 वर्षों में 950 रुपये हो जाती है। धनराशि है:",
+    "options": [
+      "400/-",
+      "410/-",
+      "450/-",
+      "550/-"
+    ],
+    "answer": 3,
+    "explanation": "एक वर्ष का ब्याज 125 रुपये है, तो 3 वर्षों का ब्याज 375 रुपये होगा। मूलधन 825 - 375 = 450 रुपये है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "3c2a03ed9b46",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "If tanA + cotA = 2 and A is an acute angle, find the value of tan^4A + cot^4A. अगर tanA + cotA = 2 तथा A एक न्यून कोण है, तो tan^4A + cot^4A का मान ज्ञात कीजिए।",
+    "options": [
+      "2",
+      "20",
+      "22",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "tanA + cotA = 2 तब होता है जब A = 45 डिग्री हो। tan^4(45) + cot^4(45) = 1 + 1 = 2 होता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "e6eb6680e19c",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "In ABC, a line DE is drawn parallel to BC, intersecting AB at D and AC at E. If AD=3 cm, DB=2 cm, and DE=4 cm, what is the length of BC? ΔABC में, BC के समानांतर एक रेखा DE खींची गई है, जो AB को D पर तथा AC को E पर प्रतिच्छेद करती है। यदि AD=3 सेमी, DB=2 सेमी, तथा DE=4 सेमी है, तो BC की लंबाई क्या है?",
+    "options": [
+      "5 cm",
+      "6 cm",
+      "3/20 cm",
+      "20/3 cm"
+    ],
+    "answer": 4,
+    "explanation": "थेल्स प्रमेय के अनुसार, AD/AB = DE/BC होता है। 3/5 = 4/BC, जिससे BC = 20/3 सेमी आता है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "ec07da58e510",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A and B can complete a piece of work in 15 days and 20 days respectively. They work on alternate days, starting with A. In how many days will the work be completed? A और B क्रमशः 15 दिन और 20 दिन में एक कार्य पूरा कर सकते हैं। वे एक दिन छोड़कर (alternate days) काम करते हैं, और A से शुरुआत होती है। कार्य कितने दिनों में पूरा होगा?",
+    "options": [
+      "12 days",
+      "15 days",
+      "25 days",
+      "17 days"
+    ],
+    "answer": 4,
+    "explanation": "दो दिनों में 7 काम होता है। 16 दिनों में 56 काम हो जाएगा, और 17वें दिन A 4 काम पूरा कर लेगा।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "a0b360dfc969",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "In a company, A is a working partner, and B is a sleeping partner. The investment of A is 12,000, and that of B is 20,000. The percentage of management charge is 10% of the total gain to be received by A. The total gain is 9,600. What is the total gain of A? एक कंपनी में, A एक वर्किंग पार्टनर है और B एक स्लीपिंग पार्टनर है। A का निवेश 12,000 है और B का निवेश 20,000 है। मैनेजमेंट चार्ज का प्रतिशत कुल लाभ का 10% है, जो A को मिलेगा। कुल लाभ 9,600 है। A का कुल लाभ कितना है?",
+    "options": [
+      "3,240",
+      "3,600",
+      "4,140",
+      "4,200"
+    ],
+    "answer": 4,
+    "explanation": "निवेश का अनुपात 3:5 है। कुल लाभ 9600 में से 960 मैनेजमेंट चार्ज A को मिलेगा, और बाकी लाभ का 3/8 हिस्सा भी A को मिलेगा।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "6c947f9b238d",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "In an election, 10% of the voters did not vote, while 150 vote were found to be invalid. There were only two candidates. The winner secured 55% of the total voters and defeated the opponent by 1100 votes. Find the total number of voters. एक चुनाव में, 10% मतदाताओं ने वोट नहीं दिया, जबकि 150 वोट अमान्य पाए गए। चुनाव में केवल दो उम्मीदवार थे। जीतने वाले उम्मीदवार को कुल मतदाताओं के 55% वोट मिले और उसने अपने विरोधी को 1100 वोटों से हराया। मतदाताओं की कुल संख्या ज्ञात कीजिए",
+    "options": [
+      "5360",
+      "6230",
+      "3440",
+      "4750"
+    ],
+    "answer": 4,
+    "explanation": "कुल मतदाता 100k मानकर समीकरण हल करने पर 20k = 950 आता है, जिससे कुल मतदाता 4750 निकलते हैं।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "65b581b16ca2",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A dealer sold two sets of headphones for 990 each. On one he gained 10% and on the other he lost 10%. Find the total loss or gain percentage. एक विक्रेता ने दो हेडफोन सेटों में से प्रत्येक को 990 में बेचा। एक पर उसे 10% का लाभ हुआ और दूसरे पर 10% की हानि हुई। कुल लाभ या हानि प्रतिशत ज्ञात कीजिए",
+    "options": [
+      "1% लाभ",
+      "1% हानि",
+      "2% हानि",
+      "none"
+    ],
+    "answer": 2,
+    "explanation": "जब विक्रय मूल्य समान हो और लाभ-हानि प्रतिशत भी समान हो, तो हमेशा हानि होती है, जिसका सूत्र -x^2/100 है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "17ae22e90621",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A laptop has a marked price of 80,000. It is sold after giving successive discounts of 15%, 20% and 10%. Find the selling price. एक लैपटॉप का अंकित मूल्य 80,000 है। इसे 15%, 20% और 10% की क्रमिक छूट देने के बाद बेचा जाता है। इसका विक्रय मूल्य ज्ञात कीजिए",
+    "options": [
+      "54,400",
+      "47,620",
+      "50,240",
+      "48,960"
+    ],
+    "answer": 4,
+    "explanation": "अंकित मूल्य पर क्रमिक छूट देने के बाद विक्रय मूल्य 80000 * 0.85 * 0.80 * 0.90 = 48960 आता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "d0ea9e8c185d",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "If sin A + cos A = 5/4, then find the value of tan A + cot A. यदि sin A + cos A = 5/4 है, तो tan A + cot A का मान ज्ञात कीजिए।",
+    "options": [
+      "32/9",
+      "25/16",
+      "9/32",
+      "16/25"
+    ],
+    "answer": 1,
+    "explanation": "tan A + cot A = 1/(sin A * cos A) होता है। समीकरण का वर्ग करने पर sin A * cos A = 9/32 आता है, जिससे उत्तर 32/9 होगा।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "54a1106b8ccc",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "x + 1/x = 3√2 then find the value of x/(x^2 - 1). यदि x + 1/x = 3√2 तो, x/(x^2 - 1) का मान ज्ञात कीजिए।",
+    "options": [
+      "1/√14",
+      "1/14",
+      "√14",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "अंश और हर को x से भाग देने पर 1/(x - 1/x) प्राप्त होता है। x - 1/x का मान √14 होता है, इसलिए उत्तर 1/√14 है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "d51e16f7cf69",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "In a circle of radius 61 cm, two equal parallel chords lie on opposite sides of the centre. The distance between the chords is 22 cm. Find the length of each chord. 61 सेमी त्रिज्या वाले एक वृत्त में, दो समान समांतर जीवाएं केंद्र के विपरीत पक्षों पर स्थित हैं। जीवाओं के बीच की दूरी 22 सेमी है। प्रत्येक जीवा की लंबाई ज्ञात कीजिए",
+    "options": [
+      "30 cm",
+      "60 cm",
+      "90 cm",
+      "120 cm"
+    ],
+    "answer": 4,
+    "explanation": "पाइथागोरस प्रमेय से जीवा की आधी लंबाई 60 सेमी आती है, इसलिए पूरी लंबाई 120 सेमी होगी।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "ab7e555a0c44",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A vessel contains 90 litres of a mixture of milk and water in the ratio 8:7. How many litres of the mixture should be removed and replaced with pure water so that the ratio of milk to water in the resulting mixture becomes 4:5? एक पात्र में दूध और जल का 90 लीटर मिश्रण 8:7 के अनुपात में है। मिश्रण में से कितने लीटर निकालकर उसके स्थान पर उतनी ही मात्रा में शुद्ध जल डाला जाए ताकि परिणामी मिश्रण में दूध और जल का अनुपात 4:5 हो जाए?",
+    "options": [
+      "15 litres",
+      "12 litres",
+      "9 litres",
+      "6 litres"
+    ],
+    "answer": 1,
+    "explanation": "मिश्रण के प्रतिस्थापन के सूत्र का उपयोग करने पर 15 लीटर का प्रतिस्थापन प्राप्त होता है।",
+    "topic": "Mixture and Alligation"
+  },
+  {
+    "id": "4783bac4c411",
+    "video": "IkDRc2GMgP4",
+    "book": "mathreason",
+    "q": "A man invests 4,000 for 3 years at a certain rate of simple interest. If the principal is increased by 2,000 and the rate is kept the same, the interest increases by 360. What was the original rate of interest? एक व्यक्ति 4,000 को 3 वर्षों के लिए साधारण ब्याज की एक निश्चित दर पर निवेश करता है। यदि मूलधन में 2,000 की वृद्धि की जाती है और दर समान रखी जाती है, तो ब्याज में 360 की वृद्धि हो जाती है। ब्याज की मूल दर क्या थी?",
+    "options": [
+      "5%",
+      "8%",
+      "6%",
+      "none"
+    ],
+    "answer": 3,
+    "explanation": "ब्याज में वृद्धि = (मूलधन में वृद्धि * दर * समय) / 100। 360 = (2000 * r * 3) / 100, जिससे r = 6% आता है।",
+    "topic": "Simple Interest"
   }
 ]

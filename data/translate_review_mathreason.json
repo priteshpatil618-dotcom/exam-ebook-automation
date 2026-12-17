@@ -866,7 +866,7 @@
   {
     "id": "0839e2c91d93",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "After arranging the given words according to dictionary order, which word will come at the first position?",
     "options": [
       "Mobile",
@@ -878,7 +878,7 @@
   {
     "id": "e7abac79d9b9",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Statements: S < A ≤ N < D = W > I ≥ C > H. Conclusion: i) H ≤ I ii) A < W",
     "options": [
       "Only conclusion i follows",
@@ -890,7 +890,7 @@
   {
     "id": "d0b66b35d91a",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Identify the similar address:",
     "options": [
       "Sunita Devi Flat No. 9, Rose Apartments, Kohima, Nagaland, 797112",
@@ -902,7 +902,7 @@
   {
     "id": "0c3d97043380",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "If A=4 and C=6, then how will you code 'Power'? यदि A=4 और C=6 है, तो आप Power को कैसे कूटबद्ध करेंगे",
     "options": [
       "181726821",
@@ -914,7 +914,7 @@
   {
     "id": "e71bd86a7b3b",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Statements: I < M < F ≤ D ≤ S = J. Conclusion: I) S < M, II) F = S, III) I > J, IV) M < D",
     "options": [
       "Only conclusion IV is true.",
@@ -925,8 +925,8 @@
   },
   {
     "id": "de332283c591",
-    "why": "sawal me English shabd",
-    "tries": 4,
+    "why": "sawal Devanagari me nahi",
+    "tries": 5,
     "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. | SSC CHSL 2025 Tier-1 (12 Nov, 2025 Shift 3)\n1. Archaeology\n2. Archeologist\n3. Archipelago\n4. Architectural\n5. Architecture",
     "options": [
       "1, 2, 3, 4, 5",
@@ -937,8 +937,8 @@
   },
   {
     "id": "ddf4c93beda0",
-    "why": "sawal me English shabd",
-    "tries": 4,
+    "why": "sawal Devanagari me nahi",
+    "tries": 5,
     "q": "What is (1 + tanα tanβ)^2 + (tanα - tanβ)^2 equal to ? (1 + tanα tanβ)^2 + (tanα - tanβ)^2 किसके बराबर है?",
     "options": [
       "tan^2α tan^2β",
@@ -950,7 +950,7 @@
   {
     "id": "62d7c59eb8bc",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "If sinθ + cosecθ = 2, find sin^100θ + cosec^200θ",
     "options": [
       "2",
@@ -962,7 +962,7 @@
   {
     "id": "0c1d068328ce",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. उस विकल्प का चयन कीजिए जो उन अक्षरों को दर्शाता है, जो नीचे दिए गए रिक्त स्थानों में बाएं से दाएं रखने पर अक्षर श्रृंखला को पूरा करेंगे। ccd_cc_d_ppccccdd__p",
     "options": [
       "ppdcp",
@@ -974,7 +974,7 @@
   {
     "id": "f5d26896b3c7",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. उस विकल्प का चयन करें जो दिए गए शब्दों के सही क्रम को दर्शाता है जैसा कि वे अंग्रेजी शब्दकोश में दिखाई देंगे। 1. Language 2. Landlord 3. Laugh 4. Landing 5. Latter",
     "options": [
       "4, 1, 2, 5, 3",
@@ -986,7 +986,7 @@
   {
     "id": "a9920c3126b3",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "What is the median of 15, 22, 18, 26, 20, 24? 15, 22, 18, 26, 20, 24 का माध्यक (median) क्या है?",
     "options": [
       "22",
@@ -998,7 +998,7 @@
   {
     "id": "359d885ef98e",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "In the following question, select the word which cannot be formed using the letters of the given word. AERODYNAMICS",
     "options": [
       "Comedian",
@@ -1010,7 +1010,7 @@
   {
     "id": "012543f7d7a0",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Cat : Paw :: Crow : ?",
     "options": [
       "Hoff",
@@ -1022,7 +1022,7 @@
   {
     "id": "3de29e40ca82",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Arrange the given words in the sequence in which they occur in the dictionary. 1. Nephew 2. Nephron 3. Nepotism 4. Nearby 5. Neat",
     "options": [
       "5, 4, 1, 2, 3",
@@ -1034,7 +1034,7 @@
   {
     "id": "c138a3805df7",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "मनुष्य : होमो सेपियंस :: आम : ?",
     "options": [
       "Tamarindus Indica",
@@ -1046,7 +1046,7 @@
   {
     "id": "fea7166c7d14",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "मीटर की दौड़ में, स्केटर A, 10 m/s की गति से स्केटिंग करता है, जबकि स्केटर B, 12.5 m/s की गति से स्केटिंग करता है। हालाँकि, A को B के मुकाबले 150 मीटर की शुरुआत बढ़त (head start) दी जाती है और वह 4 सेकंड पहले दौड़ना शुरू भी कर देता है। दौड़ कौन जीतता है और कितने समय के अंतर से?",
     "options": [
       "A wins by 1 second",
@@ -1058,7 +1058,7 @@
   {
     "id": "8712ad94753b",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "Statements: B < M = R ≤ T, R > C > W Conclusion I. B < C II. B < T.",
     "options": [
       "Both conclusions I and II are true.",
@@ -1070,7 +1070,7 @@
   {
     "id": "04b155873be3",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "Statements: B = S ≥ T < H = A; C > Q = U < T < D; F ≥ E = D = K Conclusion i) C > D ii) T < F iii) B = A..",
     "options": [
       "Only iii",
@@ -1082,7 +1082,7 @@
   {
     "id": "8058e649cf71",
     "why": "symbols badle",
-    "tries": 2,
+    "tries": 3,
     "q": "When x is added to each of 22, 26, 19, and 21, the resulting numbers are in proportion. What is the value of y if y = 4x - 8 and y > 0? जब 22, 26, 19 और 21 में से प्रत्येक में x जोड़ा जाता है, तो क्रम में प्राप्त संख्याएं समानुपात में होती हैं। यदि 2x : y :: y : (4x - 8) और y > 0 है, तो y का मान क्या है?",
     "options": [
       "48",
@@ -1094,7 +1094,7 @@
   {
     "id": "ad07b88bd6b6",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "In a certain code language, 'do it now' is coded as 'qh tr ce' and 'now or never' is coded as 'ix uk tr'. How is 'now' coded in the given language? एक निश्चित कोड भाषा में, 'do it now' को 'qh tr ce' के रूप में कोडित किया जाता है और 'now or never' को 'ix uk tr' के रूप में कोडित किया जाता है। दी गई भाषा में 'now' को कैसे कोडित किया जाएगा?",
     "options": [
       "ce",
@@ -1106,7 +1106,7 @@
   {
     "id": "8a235b888bf6",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "In a particular code language, if CONSTELLATION is coded as DPOTUFMBMBUJPO and OBSERVATORY is coded as PCTFSWBUBPZ, then what is the code for PLANETARIUM? एक विशेष कोड भाषा में, यदि CONSTELLATION को DPOTUFMBMBUJPO और OBSERVATORY को PCTFSWBUBPZ के रूप में कोडित किया जाता है, तो PLANETARIUM का कोड क्या होगा?",
     "options": [
       "QMBOFUBSJVN",
@@ -1118,7 +1118,7 @@
   {
     "id": "966812b31e9a",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "In a certain code language, 'good vibes only' is coded as 'vn mj kl' and 'change is good' is coded as 'mj ro dh'. How is 'good' coded in the given language? दी गई भाषा में 'good' को कैसे कोडित किया जाएगा?",
     "options": [
       "ro",
@@ -1128,33 +1128,9 @@
     ]
   },
   {
-    "id": "b3334a2de2f5",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word CREATION is arranged in the English alphabetical order? यदि शब्द CREATION के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए तो कितने अक्षरों के स्थान अपरिवर्तित रहेंगे?",
-    "options": [
-      "Three",
-      "One",
-      "Two",
-      "Four"
-    ]
-  },
-  {
-    "id": "ada5e070673c",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "If February 29, 2024, was a Thursday, what day of the week will February 29, 2028, be? यदि 29 फरवरी, 2024 को गुरुवार था, तो 29 फरवरी, 2028 को सप्ताह का कौन-सा दिन होगा?",
-    "options": [
-      "Tuesday",
-      "Saturday",
-      "Sunday",
-      "Monday"
-    ]
-  },
-  {
     "id": "81fcdd6ec3ae",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In the following question, select the word which cannot be formed using the letters of the given word. निम्न प्रश्न में, उस शब्द का चयन कीजिए जिसे दिए गए शब्द के अक्षरों का प्रयोग करके नहीं बनाया जा सकता। TELEGRAPHICALLY",
     "options": [
       "Telegram",
@@ -1166,7 +1142,7 @@
   {
     "id": "7a148da84ae8",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Select the option that indicates the correct arrangement of the given words in the order in which they appear in an English dictionary. उस विकल्प का चयन कीजिए जो दिए गए शब्दों की उसी क्रम में सही व्यवस्था दर्शाता है जिस क्रम में वे अंग्रेजी शब्दकोश में दिखाई देते हैं। 1. Primary 2. Pristine 3. Predator 4. Precaution 5. Preserve",
     "options": [
       "4, 3, 5, 2, 1",
@@ -1178,7 +1154,7 @@
   {
     "id": "c9309c09bffe",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "'he is Late' is written as 'ah hu lu', 'she is missing' is written as 'bo hu ma', 'she Arrived Late' is written as 'bo ka lu'. What is the code for the word 'arrived'? 'arrived' शब्द का कूट क्या है?",
     "options": [
       "bo",
@@ -1190,7 +1166,7 @@
   {
     "id": "9e8fea4004ff",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In a certain code language, '479' means 'fruit is sweet', '248' means 'very sweet voice' and '637' means 'eat fruit daily'. Code for 'is' is equal to -\nएक निश्चित कूट भाषा में '479' का अर्थ 'fruit is sweet', '248' का अर्थ 'very sweet voice' है और '637' का अर्थ 'eat fruit daily' हो। 'is' का कूट क्या है?",
     "options": [
       "7",
@@ -1202,7 +1178,7 @@
   {
     "id": "15089db6e594",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "If the rate of interest is 20% per annum compounded yearly and the interest on a certain sum is the second year is Rs 250, then 2 the 5th year? यदि ब्याज की दर 20% प्रति वर्ष है (जिसमें ब्याज सालाना जुड़ता है) और किसी निश्चित राशि पर दूसरे वर्ष का ब्याज 250 रुपये है, तो 5वें वर्ष का ब्याज कितना होगा?",
     "options": [
       "Rs 518",
@@ -1214,7 +1190,7 @@
   {
     "id": "ecb47d6b5142",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "If 2sin^2 A + 2√2cos A - 3 = 0, find tanA (acute angle). यदि 2sin^2 A + 2√2cos A - 3 = 0, तो tanA (न्यून कोण) ज्ञात कीजिए।",
     "options": [
       "1",
@@ -1226,13 +1202,97 @@
   {
     "id": "26fb162aca48",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "A cuboid has base diagonal 17 cm, height 15 cm and base area 120 cm^2. Find TSA. एक घनाभ के आधार का विकर्ण 17 cm, ऊंचाई 15 cm और आधार का क्षेत्रफल 120 cm^2 है। इसका कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए।",
     "options": [
       "860 cm^2",
       "930 cm^2",
       "720 cm^2",
       "890 cm^2"
+    ]
+  },
+  {
+    "id": "227217bab6ec",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In a certain code language, 546 means 'night not light', 174 means 'black not blue', 629 means 'light is white', 578 are 'blue on night'. Find the code for 'on'. एक निश्चित कूट भाषा में, 546 का अर्थ 'night not light', 174 का अर्थ 'black not blue', 629 का अर्थ 'light is white', 578 का अर्थ 'blue on night' है, तो 'on' के लिए कूट ज्ञात कीजिये?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "1"
+    ]
+  },
+  {
+    "id": "3c2a03ed9b46",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "If tanA + cotA = 2 and A is an acute angle, find the value of tan^4A + cot^4A. अगर tanA + cotA = 2 तथा A एक न्यून कोण है, तो tan^4A + cot^4A का मान ज्ञात कीजिए।",
+    "options": [
+      "2",
+      "20",
+      "22",
+      "24"
+    ]
+  },
+  {
+    "id": "ec07da58e510",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "A and B can complete a piece of work in 15 days and 20 days respectively. They work on alternate days, starting with A. In how many days will the work be completed? A और B क्रमशः 15 दिन और 20 दिन में एक कार्य पूरा कर सकते हैं। वे एक दिन छोड़कर (alternate days) काम करते हैं, और A से शुरुआत होती है। कार्य कितने दिनों में पूरा होगा?",
+    "options": [
+      "12 days",
+      "15 days",
+      "25 days",
+      "17 days"
+    ]
+  },
+  {
+    "id": "65b581b16ca2",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "A dealer sold two sets of headphones for 990 each. On one he gained 10% and on the other he lost 10%. Find the total loss or gain percentage. एक विक्रेता ने दो हेडफोन सेटों में से प्रत्येक को 990 में बेचा। एक पर उसे 10% का लाभ हुआ और दूसरे पर 10% की हानि हुई। कुल लाभ या हानि प्रतिशत ज्ञात कीजिए",
+    "options": [
+      "1% लाभ",
+      "1% हानि",
+      "2% हानि",
+      "none"
+    ]
+  },
+  {
+    "id": "d0ea9e8c185d",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "If sin A + cos A = 5/4, then find the value of tan A + cot A. यदि sin A + cos A = 5/4 है, तो tan A + cot A का मान ज्ञात कीजिए।",
+    "options": [
+      "32/9",
+      "25/16",
+      "9/32",
+      "16/25"
+    ]
+  },
+  {
+    "id": "ab7e555a0c44",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "A vessel contains 90 litres of a mixture of milk and water in the ratio 8:7. How many litres of the mixture should be removed and replaced with pure water so that the ratio of milk to water in the resulting mixture becomes 4:5? एक पात्र में दूध और जल का 90 लीटर मिश्रण 8:7 के अनुपात में है। मिश्रण में से कितने लीटर निकालकर उसके स्थान पर उतनी ही मात्रा में शुद्ध जल डाला जाए ताकि परिणामी मिश्रण में दूध और जल का अनुपात 4:5 हो जाए?",
+    "options": [
+      "15 litres",
+      "12 litres",
+      "9 litres",
+      "6 litres"
+    ]
+  },
+  {
+    "id": "4783bac4c411",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "A man invests 4,000 for 3 years at a certain rate of simple interest. If the principal is increased by 2,000 and the rate is kept the same, the interest increases by 360. What was the original rate of interest? एक व्यक्ति 4,000 को 3 वर्षों के लिए साधारण ब्याज की एक निश्चित दर पर निवेश करता है। यदि मूलधन में 2,000 की वृद्धि की जाती है और दर समान रखी जाती है, तो ब्याज में 360 की वृद्धि हो जाती है। ब्याज की मूल दर क्या थी?",
+    "options": [
+      "5%",
+      "8%",
+      "6%",
+      "none"
     ]
   }
 ]

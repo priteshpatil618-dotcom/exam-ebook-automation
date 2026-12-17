@@ -6853,6 +6853,27 @@
     }
   },
   {
+    "id": "5b4fccc51990",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '+' and 'x' are interchanged and '+' and '-' are interchanged? निम्नलिखित समीकरण में यदि '+' और 'x' को आपस में बदल दिया जाए तथा '+' और '-' को आपस में बदल दिया जाए, तो प्रश्नवाचक चिन्ह (?) के स्थान पर क्या आएगा? 40 - 8 ÷ 1 + 72 x 8 = ?",
+    "options": [
+      "41",
+      "38",
+      "40",
+      "39"
+    ],
+    "answer": 4,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण 40 + 8 * 1 - 72 / 8 = 39 हो जाता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": "Interchange description is contradictory; assumed '-' <-> '+' and '÷' <-> 'x'."
+    }
+  },
+  {
     "id": "e40f88a84904",
     "video": "ot5FgoW-9rs",
     "book": "mathreason",
