@@ -184,190 +184,198 @@
     "why": "sawal Devanagari me nahi"
   },
   "1b364c2d1215": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "8f0820077ce5": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "ece33a3fec69": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "c126fdd598f7": {
-    "tries": 4,
+    "tries": 5,
     "why": "ajeeb akshar"
   },
   "0097574b1139": {
-    "tries": 4,
+    "tries": 5,
     "why": "numbers badle"
   },
   "a6db80dfc942": {
-    "tries": 4,
+    "tries": 5,
     "why": "numbers badle"
   },
   "c289e0540206": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "ae3f98cc918b": {
-    "tries": 4,
+    "tries": 5,
     "why": "numbers badle"
   },
   "d74850da0c52": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "9f639d21fe0e": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "744e24c07920": {
-    "tries": 4,
+    "tries": 5,
     "why": "options me English shabd"
   },
   "7e12f418a49e": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "89f4cbe04c6e": {
-    "tries": 4,
+    "tries": 5,
     "why": "numbers badle"
   },
   "fab605e4717b": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "6c035fc5541c": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "d31060025526": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "cf3a1a56fbca": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "4c7dde803757": {
-    "tries": 3,
-    "why": "options me English shabd"
+    "tries": 4,
+    "why": "sawal me English shabd"
   },
   "46115021ebc0": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "8fd68791d405": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "d98fe4517f01": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "3993898dfc99": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "870bebe21e47": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "ecaa1191b582": {
-    "tries": 3,
-    "why": "sawal Devanagari me nahi"
+    "tries": 4,
+    "why": "sawal me English shabd"
   },
   "3d7dfde5e1fc": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "629607b7772e": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "0839e2c91d93": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "e7abac79d9b9": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "d0b66b35d91a": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "0c3d97043380": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "e71bd86a7b3b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
-  "da4331d78aeb": {
-    "tries": 2,
-    "why": "numbers badle"
-  },
   "de332283c591": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "ddf4c93beda0": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "62d7c59eb8bc": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "0c1d068328ce": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
-  },
-  "40f10bb0da03": {
-    "tries": 2,
-    "why": "options me English shabd"
   },
   "f5d26896b3c7": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
-  "94c0b4f8258f": {
-    "tries": 1,
-    "why": "options me English shabd"
-  },
-  "90b032d05485": {
-    "tries": 1,
-    "why": "options me English shabd"
-  },
   "a9920c3126b3": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "359d885ef98e": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "012543f7d7a0": {
-    "tries": 1,
-    "why": "arth: Option 4 'नखर' is incorrect; should be 'नखे' or 'पंजे'."
+    "tries": 2,
+    "why": "arth: Option 4 is misspelled as nakhara instead of nakha"
   },
   "3de29e40ca82": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "c138a3805df7": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "fea7166c7d14": {
+    "tries": 2,
+    "why": "sawal me English shabd"
+  },
+  "8712ad94753b": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "04b155873be3": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "3a8f0aafbc33": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "8058e649cf71": {
+    "tries": 1,
+    "why": "symbols badle"
+  },
+  "ad07b88bd6b6": {
     "tries": 1,
     "why": "sawal me English shabd"
   },
-  "3ffceb04081a": {
+  "8a235b888bf6": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "966812b31e9a": {
     "tries": 1,
     "why": "sawal me English shabd"
   }

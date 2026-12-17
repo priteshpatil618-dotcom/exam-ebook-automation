@@ -1987,6 +1987,27 @@
     }
   },
   {
+    "id": "792717bf8469",
+    "video": "3TFyvc8w-DU",
+    "book": "mathreason",
+    "q": "Statements: Some chairs are beds. Some tables are desks. All beds are tables. Conclusion: I. Some chairs are tables. II. Some desks are beds. III. Some desks are chairs. कथन: कुछ कुर्सियां बिस्तर हैं। कुछ मेज डेस्क हैं। सभी बिस्तर मेज हैं। निष्कर्ष: I. कुछ कुर्सियां मेज हैं। II. कुछ डेस्क बिस्तर हैं। III. कुछ डेस्क कुर्सियां हैं।",
+    "options": [
+      "All the conclusions follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Only conclusion III follows"
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष I सही है।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "None of the conclusions follow logically from the given statements."
+    }
+  },
+  {
     "id": "e0ca80c326ff",
     "video": "iiKlBuH2qqM",
     "book": "mathreason",
@@ -5422,6 +5443,49 @@
     }
   },
   {
+    "id": "7740410c7b61",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Which among the following options is a correct possibility if the given figure is folded to form a dice? यदि दी गई आकृति को मोड़कर पासा बनाया जाए तो निम्नलिखित में से कौन सा विकल्प सही संभावना है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "विपरीत फलक कभी भी एक साथ नहीं दिख सकते, इस नियम के आधार पर विकल्प 4 सही है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The figure is missing from the question."
+    }
+  },
+  {
+    "id": "dd1056b39e99",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. अक्षरों के उस संयोजन का चयन करें जो दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखे जाने पर श्रृंखला को पूरा करेगा। P _ A A _ Z A V _ A _ _ _ _",
+    "options": [
+      "VPZZPVAP",
+      "ZPVAPVZ",
+      "ZVPAPZAV",
+      "VZAAAPVZ"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला 5 अक्षरों के समूह में दोहराई जा रही है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
     "id": "76de8241d88a",
     "video": "_k9ZsbuXjyo",
     "book": "mathreason",
@@ -5968,6 +6032,804 @@
       "video_answer": 3,
       "note": "",
       "exp_answer": 0
+    }
+  },
+  {
+    "id": "5692e548d111",
+    "video": "njdmI1RW3rY",
+    "book": "mathreason",
+    "q": "A man lends out a sum of money by putting 40% of it at 7.5% p.a. simple interest and the remaining 60% at 11.25% p.a. simple interest. After 2½ years (2.5 years) his total interest income is ₹6,825. What was the original sum (principal) he lent? एक व्यक्ति कुछ धनराशि उधार देता है, जिसमें से 40% हिस्से को 7.5% वार्षिक साधारण ब्याज पर और बाकी 60% हिस्से को 11.25% वार्षिक साधारण ब्याज पर लगाता है। 2½ साल (2.5 साल) के बाद, उसे कुल ₹6,825 का ब्याज मिलता है। उसने कुल कितनी धनराशि (मूलधन) उधार दी थी?",
+    "options": [
+      "Rs. 25000",
+      "Rs. 28000",
+      "Rs. 30000",
+      "Rs. 27692.31"
+    ],
+    "answer": 2,
+    "explanation": "ब्याज की दरों का भारित औसत निकालकर 2.5 साल के लिए कुल ब्याज प्रतिशत निकाला गया और उसे 6825 के बराबर रखकर मूलधन ज्ञात किया गया।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "13f8fbbefd3d",
+    "video": "njdmI1RW3rY",
+    "book": "mathreason",
+    "q": "The average age of 15 players in a hockey team is the same as it was 4 years ago because 5 players, whose current average age is 28 years, were replaced by 5 new players. What is the average age of the newcomers? एक हॉकी टीम में 15 खिलाड़ियों की औसत आयु वही है जो 4 वर्ष पहले थी क्योंकि 5 खिलाड़ियों, जिनकी वर्तमान औसत आयु 28 वर्ष है, को 5 नए खिलाड़ियों द्वारा प्रतिस्थापित किया गया था। नवागंतुकों की औसत आयु क्या है?",
+    "options": [
+      "16 years",
+      "18 years",
+      "20 years",
+      "22 years"
+    ],
+    "answer": 1,
+    "explanation": "15 खिलाड़ियों की औसत आयु 4 साल पहले के बराबर होने का मतलब है कि कुल आयु में 60 साल की कमी हुई, जिसे 5 नए खिलाड़ियों ने पूरा किया।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "7a2c33184dba",
+    "video": "njdmI1RW3rY",
+    "book": "mathreason",
+    "q": "The average of 15 numbers is 28. If each number is doubled and then 5 is added to each, what will be the new average? 15 संख्याओं का औसत 28 है। यदि प्रत्येक संख्या को दोगुना कर दिया जाए और फिर हर संख्या में 5 जोड़ दिया जाए, तो नया औसत क्या होगा?",
+    "options": [
+      "58",
+      "62",
+      "61",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "औसत में भी वही बदलाव होता है जो प्रत्येक संख्या में किया जाता है, इसलिए 28 को 2 से गुणा करके 5 जोड़ा गया।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fc55e35d573d",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। Sound : Echo ध्वनि : प्रतिध्वनि",
+    "options": [
+      "Happiness : Feeling खुशी : अनुभूति",
+      "Drama : Scene नाटक : दृश्य",
+      "Sight : Pupil दृष्टि : पुतली",
+      "Light : Reflection प्रकाश : प्रतिबिंब"
+    ],
+    "answer": 4,
+    "explanation": "ध्वनि का प्रतिध्वनि होता है, वैसे ही प्रकाश का प्रतिबिंब होता है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "No option represents a sound-related analogy like the example."
+    }
+  },
+  {
+    "id": "1bc95a4c70f1",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "In a code language, if SEND is written as 168, then how will PURSE be written in the same language? एक कूट भाषा में, यदि SEND को 168 के रूप लिखा जाता है, तो समान भाषा में PURSE को कैसे लिखा जाएगा?",
+    "options": [
+      "225",
+      "185",
+      "415",
+      "395"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के स्थान का योग करके उसे अक्षरों की संख्या से गुणा किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "53cf29025f28",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "Which element is 12th to the left of the 20th from the left end??. कौन सा पद बायें छोर से 20वें के बायें से 12वां है? LKA?Z6NT$*I^J#ββUCD9ZYP©3$5MGEF",
+    "options": [
+      "$",
+      "*",
+      "T",
+      "N"
+    ],
+    "answer": 3,
+    "explanation": "बायें से 20वें के बायें 12वां, बायें से 8वां पद होगा।",
+    "topic": "Alphabet Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "5297ece627b4",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "Arrange the following words in a logical and meaningful order. निम्नलिखित शब्दों को तार्किक और सार्थक क्रम में व्यवस्थित करें। 1. Illegitimate 2. Illegality 3. Illuminate 4. Illiterate 5. Illegible",
+    "options": [
+      "1, 2, 3, 4, 5",
+      "2, 5, 1, 4, 3",
+      "3, 5, 1, 2, 4",
+      "4, 3, 5, 2, 4, 1"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के अनुसार व्यवस्थित करने पर सही क्रम 2, 5, 1, 4, 3 है।",
+    "topic": "Logical Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Option 4 contains an extra number and is not a permutation."
+    }
+  },
+  {
+    "id": "04f6c52b12ff",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 8, 17, 36, ?, 154",
+    "options": [
+      "57",
+      "86",
+      "46",
+      "75"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में संख्या को 2 से गुणा करके 1, 2, 3, 4 जोड़ा गया है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2fe3d8a488a9",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. दिए गए पैटर्न का ध्यानपूर्वक अध्ययन करें और उस संख्या का चयन करें जो इसमें प्रश्न चिह्न (?) को प्रतिस्थापित कर सके। 65 58 91 19 23 ? 138 105 132",
+    "options": [
+      "27",
+      "47",
+      "44",
+      "74"
+    ],
+    "answer": 2,
+    "explanation": "ऊपरी दो संख्याओं के अंतर को 3 से गुणा करने पर नीचे की संख्या प्राप्त होती है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "45061515feb3",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "Which side is opposite side of b from the given two dices? दिए गए दो पासों में से कौन सा फलक b का विपरीत फलक है?",
+    "options": [
+      "Either c or d",
+      "Only f",
+      "Either e or a",
+      "Only d"
+    ],
+    "answer": 2,
+    "explanation": "दोनों पासों में 'e' कॉमन है, इसलिए 'b' का विपरीत 'f' होगा।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The dice faces are not provided in the question."
+    }
+  },
+  {
+    "id": "361a7eeee7c9",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "In a queue of 80 people, Angelina is 13th from the right and Margareta is 18th from the left. How many people are there between Angelina and Margareta? 80 लोगों की पंक्ति में एंजेलिना दायें से 13वें और मार्गरेटा बायें से 18वें स्थान पर है। एंजेलिना और मार्गरेटा के बीच कितने लोग हैं?",
+    "options": [
+      "48",
+      "38",
+      "50",
+      "49"
+    ],
+    "answer": 4,
+    "explanation": "बीच के लोगों की संख्या निकालने के लिए कुल में से दोनों के स्थान का योग घटाया गया है।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "30a151a77e16",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "If '+' means '-', '-' means 'x', 'x' means '+', and '+' means '+', then what will come in place of the question mark (?) in the following equation? यदि '+' का अर्थ '-', '-' का अर्थ 'x', 'x' का अर्थ '+' और '+' का अर्थ '+', है, तो निम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा? 35 ÷ 84 x 4 - 3 + 11 = ?",
+    "options": [
+      "83",
+      "79",
+      "87",
+      "89"
+    ],
+    "answer": 3,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण हल करने पर 87 प्राप्त होता है।",
+    "topic": "Mathematical Reasoning",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The operator '÷' is not defined in the instructions."
+    }
+  },
+  {
+    "id": "a84b30199ade",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? निम्नलिखित श्रेणी में लुप्त पद क्या है? 5, 7, 18, 60, 248, ?",
+    "options": [
+      "1248",
+      "1250",
+      "1275",
+      "1276"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में संख्या को 1, 2, 3, 4, 5 से गुणा करके क्रमशः 2, 4, 6, 8, 10 जोड़ा गया है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "cb471c12e6ee",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "Select the related word/letters/number/ figure from the given alternatives. दिए गए विकल्पों में से सम्बन्धित शब्द/अक्षरों/संख्या/आकृति को चुनिए। 1947 : 42 :: 1989 : ??",
+    "options": [
+      "51",
+      "52",
+      "53",
+      "54"
+    ],
+    "answer": 4,
+    "explanation": "वर्ष के अंकों का योग करके उसे 2 से गुणा किया गया है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "46b2b881785a",
+    "video": "gXnuzs_5fVA",
+    "book": "mathreason",
+    "q": "If + means -, - means x, x means +, and + means +, then what will come in place of the question mark (?) in the following equation? यदि + का अर्थ -, - का अर्थ x, x का अर्थ + और + का अर्थ +, है, तो निम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा? 4 - 5 ÷ 40 x 4 + 23 = ?",
+    "options": [
+      "13",
+      "7",
+      "2",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण हल करने पर 7 प्राप्त होता है।",
+    "topic": "Mathematical Reasoning",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The operator '+' is defined twice with different meanings."
+    }
+  },
+  {
+    "id": "3b1dc966e2be",
+    "video": "W_K4PjD2xBI",
+    "book": "mathreason",
+    "q": "'A @ B' means 'A is the son of B'\n'A & B' means 'A is the mother of B'\n'A # B' means 'A is the daughter of B'\nनिम्नलिखित में से किस विकल्प का अर्थ है 'R, P की बहन है?\n'A @ B' का अर्थ है 'A, B का पुत्र है'\n'A & B' का अर्थ है 'A, B की माता है'\n'A # B' का अर्थ है 'A, B की पुत्री है'",
+    "options": [
+      "R @ S @ Q # P",
+      "P # Q @ R # S",
+      "R @ S @ Q # P",
+      "P @ Q & R # S"
+    ],
+    "answer": 4,
+    "explanation": "विकल्प 4 में P, Q का पुत्र है, Q, R की माता है और R, S की पुत्री है, जिससे R, P की बहन सिद्ध होती है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "87f74825286e",
+    "video": "W_K4PjD2xBI",
+    "book": "mathreason",
+    "q": "In a certain code language, 'FLOWER' is coded as '85', 'STARS' is coded as '82', and 'MOON' is coded as '61'. How will 'PACK' be coded in that language?\nएक निश्चित कूट भाषा में, 'FLOWER' को '85', 'STARS' को '82' और 'MOON' को '61' कूटबद्ध किया जाता है। 'PACK' को उस भाषा में कैसे कोडित किया जाएगा?",
+    "options": [
+      "30",
+      "32",
+      "36",
+      "35"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के स्थान मानों का योग और उसमें अक्षरों की संख्या जोड़ने पर कोड प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "64d1bc1564e9",
+    "video": "W_K4PjD2xBI",
+    "book": "mathreason",
+    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप्त पद क्या है?\n39, 42, 48, 57, 69, ?, 102",
+    "options": [
+      "87",
+      "79",
+      "81",
+      "84"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में +3, +6, +9, +12, +15 का अंतर है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "dbac2c66d899",
+    "video": "W_K4PjD2xBI",
+    "book": "mathreason",
+    "q": "Select the correct option that indicates the arrangement of the given words in the order in which they appear in an English dictionary.\nउस सही विकल्प का चयन कीजिए जो दिए गए शब्दों की व्यवस्था को उसी क्रम में इंगित करता है जिस क्रम में वे अंग्रेजी शब्दकोश में दिखाई देते हैं।\n1. Nutriment\n2. Numerable\n3. Numerology\n4. Nuisance\n5. Numerical\n6. Nucleolus",
+    "options": [
+      "6, 4, 2, 5, 3, 1",
+      "6, 4, 2, 1, 3, 5",
+      "4, 6, 2, 1, 5, 3",
+      "4, 6, 1, 2, 3, 5"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के क्रम के अनुसार शब्दों को व्यवस्थित करने पर 4, 6, 1, 2, 3, 5 सही क्रम है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "23108733f6a7",
+    "video": "wFmXWcIj-_0",
+    "book": "mathreason",
+    "q": "In ΔLMN medians MX and NY are perpendicular to each other and intersect at Z. If MX = 20 cm and NY = 30 cm, what is the area of ΔLMN (in cm 2)? ΔLMN में माध्यिकाएं MX और NY एक-दूसरे के लंबवत हैं और Z पर प्रतिच्छेद करती हैं। यदि MX=20 cm और NY=30 cm है, तो ΔLMN का क्षेत्रफल (cm2) ज्ञात कीजिए",
+    "options": [
+      "300",
+      "400",
+      "450",
+      "200"
+    ],
+    "answer": 2,
+    "explanation": "माध्यिकाओं के लंबवत होने पर त्रिभुज का क्षेत्रफल 2/3 * MX * NY होता है।",
+    "topic": "Geometry",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fd108063a0a3",
+    "video": "wFmXWcIj-_0",
+    "book": "mathreason",
+    "q": "A 75-liter mixture contains milk and water in the ratio 3: 2. If 15 liters of this mixture are removed and replaced with 10 liters of pure milk, what is the new ratio of milk to water in the mixture? 75 लीटर के एक मिश्रण में दूध और पानी का अनुपात 3: 2 है। यदि इस मिश्रण के 15 लीटर निकालकर 10 लीटर शुद्ध दूध से बदल दिए जाएं, तो मिश्रण में दूध और पानी का नया अनुपात क्या है?",
+    "options": [
+      "11:7",
+      "23:12",
+      "17:11",
+      "19:12"
+    ],
+    "answer": 2,
+    "explanation": "मिश्रण से 15 लीटर निकालने के बाद दूध और पानी की मात्रा ज्ञात करके 10 लीटर दूध जोड़ा गया है।",
+    "topic": "Mixture and Alligation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d8724a6b4713",
+    "video": "wFmXWcIj-_0",
+    "book": "mathreason",
+    "q": "A vendor mixes two types of coffee beans, one costing 120 per kg and the other costing 180 per kg, in the ratio 1: 2. If he sells the mixed variety at 152 per kg, find his gain or loss percent. एक विक्रेता दो प्रकार के कॉफी बीन्स, एक 120 प्रति किग्रा और दूसरा 180 प्रति किग्रा, को 1: 2 के अनुपात में मिलाता है। यदि वह मिश्रित किस्म को 152 प्रति किग्रा बेचता है, तो उसका लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "5% Gain / 5% लाभ",
+      "8% Loss / 8% हानि",
+      "5% Loss / 5% हानि",
+      "8% Gain / 8% लाभ"
+    ],
+    "answer": 3,
+    "explanation": "मिश्रण का क्रय मूल्य ज्ञात करके विक्रय मूल्य से तुलना की गई है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "419df264135d",
+    "video": "wFmXWcIj-_0",
+    "book": "mathreason",
+    "q": "Three solid metallic cubes having sides 2 cm, 12 cm and 16 cm respectively are melted and recast into a single cube. What is the length of the side (in cm) of the cube so obtained? 2 cm, 12 cm और 16 cm भुजाओं वाले तीन ठोस धातु के घनों को पिघलाकर एक घन बनाया जाता है। इस प्रकार प्राप्त घन की भुजा (cm में) क्या है?",
+    "options": [
+      "14",
+      "20",
+      "18",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "तीनों घनों के आयतनों का योग नए घन के आयतन के बराबर होता है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d8cb6f620e3f",
+    "video": "wFmXWcIj-_0",
+    "book": "mathreason",
+    "q": "A is a 2-digit number with different digits. B is also a 2-digit number, obtained by reversing the digits of A. If A - B is a multiple of 27, where A > B, then how many different A's are possible? एक 2-अंकीय संख्या है, जिसके भिन्न अंक हैं। B भी एक 2-अंकीय संख्या है, जो A के अंकों को उलट देने पर प्राप्त होती है। यदि A - B, 27 का एक गुणज है, जहां A > B है, तब ऐसे कितने भिन्न A संभव हैं?",
+    "options": [
+      "6",
+      "18",
+      "12",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "A - B = 9(a - b) होता है। 9(a - b) को 27 का गुणज होने के लिए (a - b) को 3, 6, 9 का गुणज होना चाहिए।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2e7b45254b38",
+    "video": "wFmXWcIj-_0",
+    "book": "mathreason",
+    "q": "The median of the numbers, 5, 2x, 14, 18, 21 is 14. If x is positive integer, then number of possible values of x, is: संख्या 5, 2x, 14, 18, 21 की माध्यिका 14 है। यदि x एक धनात्मक पूर्णांक है, तो x के संभावित मानों की संख्या ज्ञात कीजिए।",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "माध्यिका 14 होने के लिए 2x का मान 14 से कम या बराबर होना चाहिए।",
+    "topic": "Statistics",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "bac143328950",
+    "video": "bE5_cA_GQM8",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन-सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 3, 5, 12, 21, 46, ?",
+    "options": [
+      "89",
+      "86",
+      "88",
+      "87"
+    ],
+    "answer": 4,
+    "explanation": "इस श्रृंखला में प्रत्येक संख्या को 2 से गुणा करके क्रमशः -1, +2, -3, +4, -5 किया गया है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c86883631176",
+    "video": "bE5_cA_GQM8",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन-सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 507, 441, 365, 279, 183, ?",
+    "options": [
+      "57",
+      "77",
+      "67",
+      "87"
+    ],
+    "answer": 2,
+    "explanation": "इस श्रृंखला में प्रत्येक संख्या के बीच का अंतर क्रमशः -66, -76, -86, -96, -106 है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "7f53baab3cae",
+    "video": "bE5_cA_GQM8",
+    "book": "mathreason",
+    "q": "In a certain code language, if SIXTEEN is coded as '10', NINE is coded as '7', then what will 'EIGHT' be coded as? एक निश्चित कूट भाषा में, यदि SIXTEEN को '10' के रूप में, NINE को '7' के रूप में लिखा जाता है, तो 'EIGHT' को किस रूप में लिखा जाएगा?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "शब्द में अक्षरों की संख्या में 3 जोड़ने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6d86c45aefcb",
+    "video": "bE5_cA_GQM8",
+    "book": "mathreason",
+    "q": "Find the missing term in the following number series. निम्नलिखित संख्या श्रृंखला में लुप्त पद ज्ञात कीजिए। (346, 96, 738), (432, 18, 237), (521, ?, 329)",
+    "options": [
+      "42",
+      "36",
+      "44",
+      "58"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक बॉक्स में, पहली संख्या के अंकों का गुणनफल और तीसरी संख्या के अंकों का गुणनफल का अंतर बीच की संख्या है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d36379cf9fee",
+    "video": "3TFyvc8w-DU",
+    "book": "mathreason",
+    "q": "In a certain code language, if FLOWER is written as REWOLF, GARDEN is written as NEDRAG, and RAINBOW is written as WOBNIAR, then according to this coding pattern, how would MOUNTAIN be coded in the same language system? एक निश्चित कोड भाषा में, यदि FLOWER को REWOLF लिखा जाता है, GARDEN को NEDRAG लिखा जाता है, और RAINBOW को WOBNIAR लिखा जाता है, तो इसी कोडिंग पैटर्न के अनुसार MOUNTAIN को उसी भाषा प्रणाली में कैसे कोडित किया जाएगा?",
+    "options": [
+      "NIATNUOM",
+      "NIATNUOM",
+      "NIATNUOM",
+      "NIATNUOM"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए शब्दों के अक्षरों को उल्टा करके लिखा गया है, इसलिए MOUNTAIN का कोड NIATNUOM होगा।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "00332312cdac",
+    "video": "3TFyvc8w-DU",
+    "book": "mathreason",
+    "q": "A cube is made by folding the given sheet. In the cube so formed, which letter will be on the face opposite to the face showing 'B'? दी गई शीट को मोड़कर एक घन बनाया जाता है। इस प्रकार बने घन में, 'B' दर्शाने वाले फलक के विपरीत फलक पर कौन-सा अक्षर होगा?",
+    "options": [
+      "F",
+      "G",
+      "C",
+      "R"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शीट में B और F एक-दूसरे के विपरीत फलक पर हैं।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The image of the sheet is missing."
+    }
+  },
+  {
+    "id": "d6214c476bee",
+    "video": "3TFyvc8w-DU",
+    "book": "mathreason",
+    "q": "Select the cube that can be formed by folding the given sheet. उस घन का चयन करें जो दी गई शीट को मोड़कर बनाया जा सकता है।",
+    "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "answer": 3,
+    "explanation": "दी गई शीट को मोड़ने पर केवल तीसरा घन ही बनाया जा सकता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The image of the sheet is missing."
+    }
+  },
+  {
+    "id": "951a438e3435",
+    "video": "3TFyvc8w-DU",
+    "book": "mathreason",
+    "q": "Find the missing letter in the series. निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 77, 92, 125, 178, 253, ?",
+    "options": [
+      "350",
+      "352",
+      "353",
+      "351"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में अंतर 15, 33, 53, 75 है, और इन अंतरों के बीच का अंतर 18, 20, 22 है, इसलिए अगला अंतर 24 होगा।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ae667e297fc4",
+    "video": "3TFyvc8w-DU",
+    "book": "mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class. उस विकल्प को खोजें जो दिए गए समूह/वर्ग के सदस्य हो सकते हैं। 17 : 69 :: ? : 109 :: 21 : 85",
+    "options": [
+      "40",
+      "27",
+      "37",
+      "31"
+    ],
+    "answer": 2,
+    "explanation": "पैटर्न A × 4 + 1 = B है, इसलिए 27 × 4 + 1 = 109 होगा।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "195793affcab",
+    "video": "fRGLW-Fe7zI",
+    "book": "mathreason",
+    "q": "Q4. How many meaningful four-letter English words can be formed using the first, second, third, and sixth letters of the word \"PROVIDE\" (when counted from left to right), using each letter only once in each word? \"PROVIDE\" शब्द के पहले, दूसरे, तीसरे और छठे अक्षरों का उपयोग करके (बाएं से दाएं गिनने पर) प्रत्येक शब्द में प्रत्येक अक्षर का केवल एक बार उपयोग करते हुए कितने सार्थक चार-अक्षर वाले अंग्रेजी शब्द बनाए जा सकते हैं?",
+    "options": [
+      "One / एक",
+      "Three / तीन",
+      "Two / दो",
+      "Five / पांच"
+    ],
+    "answer": 2,
+    "explanation": "PROVIDE के अक्षरों P, R, O, D से DROP, DORD और PROD शब्द बनाए जा सकते हैं।",
+    "topic": "Word Formation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "df89e7565e07",
+    "video": "fRGLW-Fe7zI",
+    "book": "mathreason",
+    "q": "Q8. Find the best option that best completes the analogy. NPR : OQS :: XYZ : ? वह सर्वोत्तम विकल्प खोजें जो सादृश्य को सर्वोत्तम रूप से पूरा करता है। NPR : OQS :: XYZ : ?",
+    "options": [
+      "YZA",
+      "ZAB",
+      "YAC",
+      "YAZ"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "39053f0e08c3",
+    "video": "fRGLW-Fe7zI",
+    "book": "mathreason",
+    "q": "Q11. In each of the following questions, the second word is formed by rearranging the letters of the first word according to a specific pattern. Identify that pattern and apply the same to the third word to find the correct answer from the given alternatives. NUMERAL : UEALRMN :: ALGEBRA : ? निम्नलिखित प्रत्येक प्रश्न में, पहले शब्द के अक्षरों को एक विशिष्ट पैटर्न के अनुसार पुनर्व्यवस्थित करके दूसरा शब्द बनाया गया है। उस पैटर्न को पहचानिए और दिए गए विकल्पों में से सही उत्तर खोजने के लिए उसे तीसरे शब्द पर लागू कीजिए। NUMERAL : UEALRMN :: ALGEBRA : ?",
+    "options": [
+      "LRBAGEA",
+      "BARLAGE",
+      "LERAGBA",
+      "LERAGBA"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों को 2, 4, 6, 7, 5, 3, 1 के क्रम में पुनर्व्यवस्थित किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
     }
   }
 ]
