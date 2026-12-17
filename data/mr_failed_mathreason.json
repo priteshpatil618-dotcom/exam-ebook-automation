@@ -132,75 +132,175 @@
     "why": "sawal me English shabd"
   },
   "d53294e2071a": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "82ac27cddc04": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "7dce5498ee50": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "d46eb8b998f5": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
-  "0bc03a691e00": {
-    "tries": 3,
-    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (काका/मामा ambiguous)."
-  },
   "caccd6f50cec": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "25fc5755fb06": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "6da66aad0570": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "8c9ed2ec951b": {
-    "tries": 1,
-    "why": "arth: Option 16 square root is not a perfect square integer."
+    "tries": 2,
+    "why": "numbers badle"
   },
   "23e8e659115b": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "b505b90ad439": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "af36721174a8": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "35bc72ca41d9": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "217ffc3a26ce": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "10e404aabba9": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "825af19c5662": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "dcaa6ffc9005": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "c24e5e712833": {
+    "tries": 2,
+    "why": "options me English shabd"
+  },
+  "b32f4f010379": {
     "tries": 1,
-    "why": "arth: The Marathi translation changes the meaning of the relationship."
+    "why": "format galat"
+  },
+  "1b364c2d1215": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "8f0820077ce5": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "b696a85c550f": {
+    "tries": 1,
+    "why": "arth: Options do not match source meaning for paternal grandfather"
+  },
+  "ece33a3fec69": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "c126fdd598f7": {
+    "tries": 1,
+    "why": "ajeeb akshar"
+  },
+  "0097574b1139": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "a6db80dfc942": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "c289e0540206": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "ae3f98cc918b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "6d9d03050f20": {
+    "tries": 1,
+    "why": "arth: Source asks for missing term, Marathi asks for wrong term."
+  },
+  "4895d927aa04": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "82d6710cfa0b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "d74850da0c52": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "9f639d21fe0e": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "d1e0a8538ea8": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "9b4991517450": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "1517abf8ea56": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "708575f30a72": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "6ffcd7654bcc": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "a27095ab0c13": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "744e24c07920": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "4045f438a7fb": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "7e12f418a49e": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "89f4cbe04c6e": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "fab605e4717b": {
+    "tries": 1,
+    "why": "sawal me English shabd"
   }
 }

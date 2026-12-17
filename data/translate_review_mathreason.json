@@ -398,7 +398,7 @@
   {
     "id": "d53294e2071a",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? कौन-सा विकल्प दिए गए शब्दों के उस सही क्रम को दर्शाता है जिसमें कि वे अंग्रेजी शब्दकोश में दिखाई देंगे? 1. Bent 2. Belt 3. Bend 4. Benchx 5. Benumba",
     "options": [
       "24315",
@@ -410,7 +410,7 @@
   {
     "id": "82ac27cddc04",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। LENOVO : EKISSQ :: FINGER : ____",
     "options": [
       "YOIKBT",
@@ -422,7 +422,7 @@
   {
     "id": "7dce5498ee50",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Ally : Enemy :: Blunt : ?",
     "options": [
       "Lend",
@@ -434,7 +434,7 @@
   {
     "id": "d46eb8b998f5",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Find different words.",
     "options": [
       "Spotless",
@@ -444,21 +444,9 @@
     ]
   },
   {
-    "id": "0bc03a691e00",
-    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (काका/मामा ambiguous).",
-    "tries": 3,
-    "q": "A girl introduces a man as the son of her maternal grandfather and the brother of her maternal aunt. How is the man related to the girl?",
-    "options": [
-      "Brother",
-      "Father",
-      "Nephew",
-      "Uncle"
-    ]
-  },
-  {
     "id": "caccd6f50cec",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "BDG : HBM :: QWS : ? :: CPH : INN",
     "options": [
       "WUY",
@@ -470,7 +458,7 @@
   {
     "id": "25fc5755fb06",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q36. यदि sin B - cos A = 0, तो A + B का मान क्या है?",
     "options": [
       "90°",
@@ -482,7 +470,7 @@
   {
     "id": "6da66aad0570",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Q12. निम्न में से कौन-सी संख्या पूर्णांक (Integers) के समूह में आती है लेकिन पूर्ण संख्या (Whole Numbers) के समूह में नहीं आती है?",
     "options": [
       "6",
@@ -493,8 +481,8 @@
   },
   {
     "id": "8c9ed2ec951b",
-    "why": "arth: Option 16 square root is not a perfect square integer.",
-    "tries": 1,
+    "why": "numbers badle",
+    "tries": 2,
     "q": "Q10. निम्नलिखित में से कौन सा पूर्ण वर्ग और पूर्णांक है?",
     "options": [
       "7 का वर्गमूल",
@@ -506,7 +494,7 @@
   {
     "id": "23e8e659115b",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "'he is Late' is written as 'ah hu lu', 'she is missing' is written as 'bo hu ma', 'she Arrived Late' is written as 'bo ka lu'. What is the code for the word 'arrived'?",
     "options": [
       "bo",
@@ -518,7 +506,7 @@
   {
     "id": "b505b90ad439",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word CREATION is arranged in the English alphabetical order?",
     "options": [
       "Three",
@@ -530,7 +518,7 @@
   {
     "id": "af36721174a8",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Select the most logical sequence:: सबसे तार्किक क्रम का चयन कीजिए: Seed, Plant, Fruit, Flower बीज, पौधा, फल, पुष्प",
     "options": [
       "Seed -> Flower -> Fruit -> Plant",
@@ -542,7 +530,7 @@
   {
     "id": "35bc72ca41d9",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "'Battery' is related to 'Terminals' in the same way as 'Magnet' is related to ________. 'बैटरी', 'टर्मिनल(विद्युत बिन्दु)' से वैसे ही संबंधित है जैसे 'चुंबक', ________ से संबंधित है।",
     "options": [
       "Repel",
@@ -554,7 +542,7 @@
   {
     "id": "217ffc3a26ce",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Which of the following words does not belong in the series? निम्नलिखित शब्दों में से कौन-सा इस श्रृंखला में नहीं आता? Expand, Increase, Reduce, Grow विस्तार करना, वृद्धि करना, कम करना, बढ़ना",
     "options": [
       "Expand",
@@ -566,7 +554,7 @@
   {
     "id": "10e404aabba9",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Which number will best complete the relationship given below? कौन सी अक्षर समूह नीचे दिए गए संबंध को सर्वोत्तम ढंग से पूर्ण करेगी? Garland : Necklace :: Watch : ?",
     "options": [
       "Time",
@@ -578,7 +566,7 @@
   {
     "id": "825af19c5662",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। ORGANISATION : AGROASINNOIT :: VENTILATION : ??",
     "options": [
       "TNVELALINOIT",
@@ -590,7 +578,7 @@
   {
     "id": "dcaa6ffc9005",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Arrange the given words in the sequence in which they occur the dictionary. निम्न शब्दों को उनके शब्दकोश के क्रम में व्यवस्थित कीजिये। 1. Marmatites 2. Martinec 3. Marijuana 4. Marehan 5. Marienbad",
     "options": [
       "1. 4, 5, 3, 2, 1",
@@ -601,14 +589,326 @@
   },
   {
     "id": "c24e5e712833",
-    "why": "arth: The Marathi translation changes the meaning of the relationship.",
-    "tries": 1,
+    "why": "options me English shabd",
+    "tries": 2,
     "q": "Pointing at Rahul, Benkat said, \"He is the only son of my father's only son\". How is Benkat related to Rahul? बेनकट ने राहुल की ओर इशारा करते हुए कहा, \"वह मेरे पिता के इकलौते बेटे का इकलौता बेटा है।\" बेनकट का राहुल से क्या संबंध है?",
     "options": [
       "Father (पिता)",
       "Grandfather (दादा)",
       "Brother (भाई)",
       "Cousin (चचेरा भाई)"
+    ]
+  },
+  {
+    "id": "b32f4f010379",
+    "why": "format galat",
+    "tries": 1,
+    "q": "Select the correct combination of mathematical signs to replace (*) signs and to balance the given equation.\n18 * 2 * 864 * 24\n(*) चिन्हों को प्रतिस्थापित करने और दिए गए प्रश्न को संतुलित करने के लिए गणितीय संकेतों का सही संयोजन चुनिए।",
+    "options": [
+      "1) × = ÷",
+      "2) = + +",
+      "3) × = ÷",
+      "4) + - ="
+    ]
+  },
+  {
+    "id": "1b364c2d1215",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary.\n1. Wrong\n2. Write\n3. West\n4. Wind\n5. Walk",
+    "options": [
+      "53412",
+      "53421",
+      "43512",
+      "54312"
+    ]
+  },
+  {
+    "id": "8f0820077ce5",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "प्रश्न चिह्न के स्थान पर वह विकल्प रखें जो पहले युग्म में अनुसरण तर्क का अनुसरण करता है।\nLiquidate : Owe :: Usurp : ??",
+    "options": [
+      "Appropriate (उपयुक्त)",
+      "Seize (ज़ब्त)",
+      "Take (लेना)",
+      "Release (मुक्त करना)"
+    ]
+  },
+  {
+    "id": "b696a85c550f",
+    "why": "arth: Options do not match source meaning for paternal grandfather",
+    "tries": 1,
+    "q": "एक व्यक्ति के चित्र की ओर इशारा करते हुए, हेमंत ने कहा, 'वह मेरी मां की बेटी के पिता के पिता हैं।' चित्र में उपस्थित व्यक्ति हेमंत की बहन से किस प्रकार संबंधित है?",
+    "options": [
+      "Uncle (अंकेल)",
+      "Paternal grandfather (पैटर्नल ग्रैंडफादर)",
+      "Father (पिता)",
+      "Maternal grandfather (मैटर्नल ग्रैंडफादर)"
+    ]
+  },
+  {
+    "id": "ece33a3fec69",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Q9. Evaluate the following expression: निम्नलिखित व्यंजक का मान ज्ञात कीजिए: |100-(10x6+25÷5)+10| mod 8 1) 3 2) 2 3) 5 4) 4",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ]
+  },
+  {
+    "id": "c126fdd598f7",
+    "why": "ajeeb akshar",
+    "tries": 1,
+    "q": "Q14. Of the given three questions, the first two are solved on the basis of a certain system, where the function of ◊ and ♡ remains the same. On the same basis, what does the question mark (?) stand for in the third equation? दिए गए तीन प्रश्नों में से, पहले दो को एक निश्चित प्रणाली के आधार पर हल किया गया है, जहाँ ◊ और ♡ का कार्य समान रहता है। उसी आधार पर, तीसरे समीकरण में प्रश्न चिह्न (?) का क्या अर्थ है? 1. A ◊ B = A^2 x B ÷ 2 2. A ♡ B = A + B^2 3. (4 ◊ 6) ♡ 2 = ? 1) 52 2) 800 3) 80 4) 20",
+    "options": [
+      "52",
+      "800",
+      "80",
+      "20"
+    ]
+  },
+  {
+    "id": "0097574b1139",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q18. In a certain code language, 'BR-EW' is coded as '8', 'CA-LF' is coded as '14'. What is the code for 'DA-WN' in that code language? एक निश्चित कूट भाषा में, 'BR-EW' का कूट '8' है, 'CA-LF' का कूट '14' है। उसी कूट भाषा में 'DA-WN' का कूट क्या है? 1) 30 2) 32 3) 34 4) 36",
+    "options": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "id": "a6db80dfc942",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q21. Seven children A, B, C, D, E, F and G are standing in a queue from top to bottom. E is at fifth place. Only C is between A and B. G is at bottom. B is three places after F. What is the position of D from top? सात बच्चे A, B, C, D, E, F और G एक पंक्ति में शीर्ष से तल के अनुसार खड़े हुए हैं। E पांचवें स्थान पर है। A और B के मध्य में केवल C है। G तल पर है। B, F के तीन स्थान बाद में है। शीर्ष से D की स्थिति क्या है? 1) Sixth / छठा 2) Fourth / चौथा 3) Second / दूसरी 4) Last / अंतिम",
+    "options": [
+      "Sixth / छठा",
+      "Fourth / चौथा",
+      "Second / दूसरी",
+      "Last / अंतिम"
+    ]
+  },
+  {
+    "id": "c289e0540206",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "61 - 42 x 6 ÷ 9 + 27 = ?",
+    "options": [
+      "89",
+      "84",
+      "101",
+      "97"
+    ]
+  },
+  {
+    "id": "ae3f98cc918b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "Statements / कथन:\nAll bears are cats. / सभी भालू बिल्लियाँ हैं।\nAll cats are pandas. / सभी बिल्लियाँ पांडा हैं।\nSome bears are tigers. / कुछ भालू बाघ हैं।\nConclusions / निष्कर्ष:\n(I) Some tigers are cats. / कुछ बाघ बिल्लियाँ हैं।\n(II) Some pandas are bears. / कुछ पांडा भालू हैं।\n1. Neither conclusion (I) nor (II) follows\n2. Only conclusion (II) follows\n3. Only conclusion (I) follows\n4. Both conclusions (I) and (II) follow",
+    "options": [
+      "Neither conclusion (I) nor (II) follows",
+      "Only conclusion (II) follows",
+      "Only conclusion (I) follows",
+      "Both conclusions (I) and (II) follow"
+    ]
+  },
+  {
+    "id": "6d9d03050f20",
+    "why": "arth: Source asks for missing term, Marathi asks for wrong term.",
+    "tries": 1,
+    "q": "What is missing term in the following series? 45,55,72,97,131,?",
+    "options": [
+      "183",
+      "189",
+      "175",
+      "179"
+    ]
+  },
+  {
+    "id": "4895d927aa04",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "If x (x - 4) = 2, then x^6 - 88x^3 - 13 = ?",
+    "options": [
+      "-6",
+      "-4",
+      "-5",
+      "none"
+    ]
+  },
+  {
+    "id": "82d6710cfa0b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "A scholar was asked to find the arithmetic mean of the numbers 4, 11, 7, 9, 16, 13, 8, 19, 18, 21, 12 and x. He found the mean to be 12. What should be the number in place of x?",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "None of these"
+    ]
+  },
+  {
+    "id": "d74850da0c52",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "8135 means 'bark of the tree', 4368 means 'the tall Xmas tree', and 9128 means 'the dog bark loud'. Find the code for 'bark'. 'bark' के लिए कूट ज्ञात करें।",
+    "options": [
+      "5",
+      "8",
+      "3",
+      "1"
+    ]
+  },
+  {
+    "id": "9f639d21fe0e",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Find the wrong term in the series. ELEPHANT, TEMPER, GHEVAR, HACHE",
+    "options": [
+      "ELEPHANT",
+      "HACHE",
+      "TEMPER",
+      "GHEVAR"
+    ]
+  },
+  {
+    "id": "d1e0a8538ea8",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q17. निम्नलिखित में से कौन-सी संख्या 36 से विभाज्य है?",
+    "options": [
+      "1542",
+      "96272",
+      "55512",
+      "8840"
+    ]
+  },
+  {
+    "id": "9b4991517450",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q18. संख्या 1254216 निम्नलिखित में से किस संख्या से विभाज्य है?",
+    "options": [
+      "8",
+      "11",
+      "5",
+      "16"
+    ]
+  },
+  {
+    "id": "1517abf8ea56",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q20. संख्या 2918245 निम्नलिखित में से किस संख्या से विभाज्य है?",
+    "options": [
+      "3",
+      "9",
+      "11",
+      "12"
+    ]
+  },
+  {
+    "id": "708575f30a72",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q21. 6^25 + 6^26 + 6^27 + 6^28 निम्न से किस संख्या से विभाज्य है?",
+    "options": [
+      "254",
+      "259",
+      "256",
+      "255"
+    ]
+  },
+  {
+    "id": "6ffcd7654bcc",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q22. यदि 379843 को 3 से भाग दिया जाए तो वास्तविक विभाजन के बिना ही शेषफल ज्ञात कीजिए।",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ]
+  },
+  {
+    "id": "a27095ab0c13",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q23. यदि 15x1y2 एक ऐसी छह अंकों की संख्या है जो 44 से विभाज्य है, तो (x + y) का न्यूनतम मान क्या है?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ]
+  },
+  {
+    "id": "744e24c07920",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "After arranging the given words according to dictionary order, which word will come at 'Third' position?",
+    "options": [
+      "Theologue",
+      "theorem",
+      "theology",
+      "Theogonic"
+    ]
+  },
+  {
+    "id": "4045f438a7fb",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "The difference between the ages of two sisters is 8 years. Five years ago, the elder sister's age was three times that of the younger sister. Find their present ages. दो बहनों की आयु में 8 वर्ष का अंतर है। पांच वर्ष पहले, बड़ी बहन की आयु छोटी बहन की आयु की तीन गुनी थी। उनकी वर्तमान आयु ज्ञात कीजिए।",
+    "options": [
+      "80 and 72 years",
+      "56 and 48 years",
+      "17 and 9 years",
+      "21 and 13 years"
+    ]
+  },
+  {
+    "id": "7e12f418a49e",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Statements: H ≥ O = U ≥ B < L = P ; D < N = B ≥ S > K Conclusion: I. K < L II. H ≥ K",
+    "options": [
+      "1. Both I And II Follows",
+      "2. Only I Follows",
+      "3. Either I Or II Follows",
+      "4. Only II Follows"
+    ]
+  },
+  {
+    "id": "89f4cbe04c6e",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q6. किसी वस्तु को 222 ₹ में बेचने पर एक व्यक्ति को 48 ₹ की हानि होती है। इस व्यवहार में हुई हानि का प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "17 7/9%",
+      "21 23/37%",
+      "16 7/18%",
+      "18 8/9%"
+    ]
+  },
+  {
+    "id": "fab605e4717b",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "After arranging the given words according to dictionary order, which word will come at the second position? दिए गए शब्दों को शब्दकोश क्रम (वर्णानुक्रम) में व्यवस्थित करने पर कौन-सा शब्द दूसरे स्थान पर आएगा? 1. Commercial 2. Commission 3. Committee 4. Communication 5. Community",
+    "options": [
+      "1, 2, 3, 4, 5",
+      "1, 3, 2, 4, 5",
+      "3, 1, 2, 4, 5",
+      "1, 2, 4, 3, 5"
     ]
   }
 ]
