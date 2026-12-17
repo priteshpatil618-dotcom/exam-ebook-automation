@@ -1,5 +1,5 @@
-exam_key: chsl
-exam_name: SSC CHSL
+exam_key: gd
+exam_name: SSC GD
 translate_models:
 - gemini-3.1-flash-lite
 - gemini-3-flash-preview
@@ -18,7 +18,8 @@ channels:
 - handle: RojgarwithAnkit
 - handle: EngineerAdda247
 title_must_contain_any:
-- chsl
+- ssc gd
+- gd
 title_hint_any:
 - pyq
 - previous year
@@ -44,14 +45,28 @@ max_minutes_per_run: 360
 extract_until: 1500
 max_verify_batches_per_run: 60
 books:
-- key: mathreason
-  name: SSC CHSL Maths Reasoning
+- key: ssc-gd-gkgs
+  name: SSC GD GK GS
+  media_resolution: MEDIA_RESOLUTION_LOW
+  title_any:
+  - gk
+  - gs
+  - history
+  - polity
+  - geography
+  - science
+  queries:
+  - SSC GD GK GS PYQ
+  - SSC GD GK GS previous year questions
+  - SSC GD static GK PYQ
+- key: ssc-gd-mathreason
+  name: SSC GD Maths Reasoning
   media_resolution: MEDIA_RESOLUTION_MEDIUM
   title_any:
   - math
   - reasoning
   - quant
   queries:
-  - SSC CHSL Maths PYQ
-  - SSC CHSL Maths previous year questions
-  - SSC CHSL Reasoning PYQ
+  - SSC GD Maths PYQ
+  - SSC GD Reasoning PYQ
+  - SSC GD maths reasoning previous year

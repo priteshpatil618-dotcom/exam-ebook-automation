@@ -1,0 +1,628 @@
+[
+  {
+    "id": "85342030e8d3",
+    "video": "YrfW8u5Fq4o",
+    "book": "ssc-gd-gkgs",
+    "q": "Which dam of India is considered to be the largest dam in the world? भारत का कौनसा बांध विश्व का सबसे बड़ा बांध माना जाता है ?",
+    "options": [
+      "Bhakra Dam/भाखड़ा बांध",
+      "Hirakud Dam/हीराकुंड बांध",
+      "Rana Pratap Sagar Dam/राणा प्रताप सागर बांध",
+      "Gandhi Sagar Dam/गांधी सागर बांध"
+    ],
+    "answer": 2,
+    "explanation": "हीराकुंड बांध को विश्व का सबसे बड़ा बांध माना जाता है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Hirakud is the longest, but none are the world's largest dam."
+    }
+  },
+  {
+    "id": "17bc473b0f00",
+    "video": "YrfW8u5Fq4o",
+    "book": "ssc-gd-gkgs",
+    "q": "Pataliputra is situated at the confluence of which of the following rivers? पाटलिपुत्र निम्नलिखित में से किन नदियों के संगम पर बसा है ?",
+    "options": [
+      "Son and Punpun/सोन और पुनपुन",
+      "Son and Gandak/सोन और गंडक",
+      "Ganga and Son/गंगा और सोन",
+      "Son and Ganga/सोन और गंगा"
+    ],
+    "answer": 3,
+    "explanation": "पाटलिपुत्र गंगा और सोन नदी के संगम पर बसा है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Options 3 and 4 are identical."
+    }
+  },
+  {
+    "id": "077f34fab20b",
+    "video": "YrfW8u5Fq4o",
+    "book": "ssc-gd-gkgs",
+    "q": "The capital of Tanzania is - तंजानिया की राजधानी है -",
+    "options": [
+      "Kenya/केन्या",
+      "Lusaka/लुसाका",
+      "Kampala/कंपाला",
+      "Dare-Salam/दारे-सलाम"
+    ],
+    "answer": 4,
+    "explanation": "तंजानिया की राजधानी दारे-सलाम है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": "Dar es Salaam is the former capital; Dodoma is the current capital."
+    }
+  },
+  {
+    "id": "f313bec6a8af",
+    "video": "YrfW8u5Fq4o",
+    "book": "ssc-gd-gkgs",
+    "q": "The largest iron-steel producing country in Asia is - एशिया का सबसे बड़ा लौह-इस्पात उत्पादक देश है -",
+    "options": [
+      "Japan/जापान",
+      "India/भारत",
+      "China/चीन",
+      "Indonesia/इंडोनेशिया"
+    ],
+    "answer": 3,
+    "explanation": "एशिया का सबसे बड़ा लौह-इस्पात उत्पादक देश चीन है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "a0c58ba5b00f",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "According to its size Andhra Pradesh comes at which place in the states of India? / अपनी आकार के हिसाब से आंध्र प्रदेश, भारत के राज्यों में किस स्थान पर आता है?",
+    "options": [
+      "Third/तीसरे",
+      "Fourth/चौथे",
+      "Fifth/पांचवे",
+      "Sixth/छठे"
+    ],
+    "answer": 2,
+    "explanation": "आकार के हिसाब से आंध्र प्रदेश भारत के राज्यों में चौथे स्थान पर आता है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Andhra Pradesh rank changed significantly after state bifurcation in 2014."
+    }
+  },
+  {
+    "id": "974a49c0d39b",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Which of the following countries is the largest producer of cotton? / निम्न में से कौन-सा देश, कपास का सबसे बड़ा उत्पादक है?",
+    "options": [
+      "Turkey/तुर्की",
+      "Brazil/ब्राजील",
+      "Argentina/अर्जेंटीना",
+      "None of these/इनमें से कोई नहीं"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए विकल्पों में से कोई भी देश कपास का सबसे बड़ा उत्पादक नहीं है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": "Global cotton production rankings change frequently."
+    }
+  },
+  {
+    "id": "0c620a0759d2",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Which of the following is the largest rice producing state in India? / निम्न में से भारत में चावल का सबसे बड़ा उत्पादक राज्य कौन है?",
+    "options": [
+      "West Bengal/पश्चिम बंगाल",
+      "Madhya Pradesh/मध्य प्रदेश",
+      "Uttar Pradesh/उत्तर प्रदेश",
+      "Chhattisgarh/छत्तीसगढ़"
+    ],
+    "answer": 1,
+    "explanation": "भारत में चावल का सबसे बड़ा उत्पादक राज्य पश्चिम बंगाल है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": "West Bengal is consistently the largest producer."
+    }
+  },
+  {
+    "id": "e62a46833ca8",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Which of the following is known as Weblein object? / इनमें से कौन सी वेबलिन वस्तु के रूप में जानी जाती है?",
+    "options": [
+      "Luxury goods/विलासिता का सामान",
+      "Inferior goods/सस्ता माल",
+      "Household items/घरेलू सामान",
+      "Basic items/आधारभूत वस्तुओं"
+    ],
+    "answer": 1,
+    "explanation": "विलासिता का सामान वेबलिन वस्तु के रूप में जाना जाता है।",
+    "topic": "Economics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Term is likely Veblen good, not Weblein object."
+    }
+  },
+  {
+    "id": "5da0b898f466",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Approximately how much of India's land is covered by forest? / भारत का लगभग कितना भू-भाग वन से आच्छादित है?",
+    "options": [
+      "17%",
+      "24%",
+      "30%",
+      "33%"
+    ],
+    "answer": 2,
+    "explanation": "भारत का लगभग 24% भू-भाग वन से आच्छादित है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "703335d894c7",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Which is the largest coal producing state in India? / भारत में सबसे ज्यादा कोयला उत्पादन करने वाला राज्य है?",
+    "options": [
+      "Jharkhand/झारखंड",
+      "West Bengal/पश्चिम बंगाल",
+      "Tamil Nadu/तमिलनाडु",
+      "Uttar Pradesh/उत्तर प्रदेश"
+    ],
+    "answer": 1,
+    "explanation": "भारत में सबसे ज्यादा कोयला उत्पादन करने वाला राज्य झारखंड है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "135a582a2b35",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "The largest network of railroads in India is found in which of the following states? / भारत में रेलमार्गों का सबसे बड़ा जाल निम्न में से किस प्रदेश में पाया जाता है?",
+    "options": [
+      "West Bengal/पश्चिम बंगाल",
+      "Maharashtra/महाराष्ट्र",
+      "Andra Pradesh/आंध्र प्रदेश",
+      "Uttar Pradesh/उत्तर प्रदेश"
+    ],
+    "answer": 4,
+    "explanation": "भारत में रेलमार्गों का सबसे बड़ा जाल उत्तर प्रदेश में पाया जाता है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "10262906666b",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Which of the following is not used as a fruit? / निम्नलिखित में से कौन-सा फल के रूप में प्रयोग नहीं किया जाता है?",
+    "options": [
+      "Tomato/टमाटर",
+      "Strawberry/स्ट्रॉबेरी",
+      "Pear/नाशपाती",
+      "Grapes/अंगूर"
+    ],
+    "answer": 1,
+    "explanation": "टमाटर का प्रयोग सब्जी के रूप में किया जाता है।",
+    "topic": "Science",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "All options are botanically fruits; question is flawed."
+    }
+  },
+  {
+    "id": "e5bb9a6a23b3",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Who is the chairman of central pollution control board? / केंद्रीय प्रदूषण नियंत्रण बोर्ड के अध्यक्ष कौन हैं?",
+    "options": [
+      "Shri Shiv Das Meena/श्री शिव दास मीना",
+      "Pradeep Kumar Joshi/प्रदीप कुमार जोशी",
+      "Rajkiran Rai G/राजकिरण राय जी",
+      "Bhanu Pratap Sharma/भानु प्रताप शर्मा"
+    ],
+    "answer": 1,
+    "explanation": "केंद्रीय प्रदूषण नियंत्रण बोर्ड के अध्यक्ष श्री शिव दास मीना हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The options provided are outdated and do not contain the current chairman."
+    }
+  },
+  {
+    "id": "be8cfbfd6be1",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "How many PSU banks are there in India? / भारत में कितने पीएसयू बैंक हैं?",
+    "options": [
+      "12",
+      "27",
+      "46",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "भारत में 12 पीएसयू बैंक हैं।",
+    "topic": "Economics",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "9eb7814c611b",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Who has topped the 'Competitive Industrial Performance Index (CIP) 2021' globally? / विश्व स्तर पर किसने 'प्रतिस्पर्धात्मक औद्योगिक प्रदर्शन सूचकांक (CIP) 2021' में प्रथम स्थान प्राप्त किया है?",
+    "options": [
+      "China/चीन",
+      "Japan/जापान",
+      "America/अमेरिका",
+      "Germany/जर्मनी"
+    ],
+    "answer": 4,
+    "explanation": "प्रतिस्पर्धात्मक औद्योगिक प्रदर्शन सूचकांक 2021 में जर्मनी ने प्रथम स्थान प्राप्त किया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "ed4a837d6cc4",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Recently with whom did the Indian Navy conduct maritime partnership exercise for the first time? / अभी हाल ही में भारतीय नौसेना ने किसके साथ पहली बार समुद्री साझेदारी अभ्यास किया है?",
+    "options": [
+      "Cambodia/कंबोडिया",
+      "Denmark/डेनमार्क",
+      "Algeria/अल्जीरिया",
+      "Nigeria/नाइजीरिया"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय नौसेना ने अल्जीरिया के साथ पहली बार समुद्री साझेदारी अभ्यास किया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "53bb089b3742",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Alar Karis has been recently appointed as the President of which country? / अलार कारिस को हाल ही में किस देश का राष्ट्रपति नियुक्त किया गया है?",
+    "options": [
+      "Estonia/एस्टोनिया",
+      "Haiti/हैती",
+      "Algeria/अल्जीरिया",
+      "Armenia/आर्मेनिया"
+    ],
+    "answer": 1,
+    "explanation": "अलार कारिस को एस्टोनिया का राष्ट्रपति नियुक्त किया गया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "d4a0476edbbe",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Amazon India has announced the launch of ........... along with Tribes India. / अमेज़न इंडिया ने ट्राइब्स इंडिया के साथ ........... शुरू करने की घोषणा की है।",
+    "options": [
+      "Karigar Mela/कारीगर मेला",
+      "Kala Mela/कला मेला",
+      "Tribes Mela/ट्राइब्स मेला",
+      "Khushal Mela/खुशहाल मेला"
+    ],
+    "answer": 1,
+    "explanation": "अमेज़न इंडिया ने ट्राइब्स इंडिया के साथ कारीगर मेला शुरू करने की घोषणा की है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "c6900d546227",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Mahakumbh 2021 will be held at / महाकुंभ 2021 का पहला शाही स्नान या विशेष स्नान आयोजित किया गया",
+    "options": [
+      "Haridwar/हरिद्वार",
+      "Kashi/काशी",
+      "Indore/इंदौर",
+      "None of the above/उपरोक्त में से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "महाकुंभ 2021 का पहला शाही स्नान काशी में आयोजित किया गया।",
+    "topic": "History",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "72f718ebcd3e",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "धातुएं आमतौर पर ........... होती हैं। / धातुएं आमतौर पर ........... होती हैं।",
+    "options": [
+      "केवल I और II",
+      "केवल II और III",
+      "केवल II और III",
+      "सभी I, II और III"
+    ],
+    "answer": 1,
+    "explanation": "धातुएं आमतौर पर तन्यता और लचीला होती हैं।",
+    "topic": "Science",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "86946facd87a",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "अम्लों के बारे में निम्नलिखित कथन में से कौन सा सही है? / अम्लों के बारे में निम्नलिखित कथन में से कौन सा सही है?",
+    "options": [
+      "केवल I और III",
+      "केवल II और III",
+      "केवल I",
+      "केवल II"
+    ],
+    "answer": 1,
+    "explanation": "अम्ल लाल लिटमस का रंग बदलकर नीला कर देते हैं और उनका pH मान 7 से कम होता है।",
+    "topic": "Science",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Question refers to statements I, II, III which are missing."
+    }
+  },
+  {
+    "id": "ab071ae93dc7",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Which state has topped the India Happiness Report 2020? / किस राज्य ने इंडिया हैप्पीनेस रिपोर्ट 2020 में टॉप किया है?",
+    "options": [
+      "Mizoram/मिजोरम",
+      "Gujarat/गुजरात",
+      "Odisha/ओडिशा",
+      "Sikkim/सिक्किम"
+    ],
+    "answer": 1,
+    "explanation": "इंडिया हैप्पीनेस रिपोर्ट 2020 में मिजोरम ने टॉप किया है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "2b9d55185267",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Which country has largest natural gas reserves? / किस देश में सबसे बड़ा प्राकृतिक गैस भंडार है?",
+    "options": [
+      "China/चीन",
+      "USA/अमेरिका",
+      "Russia/रूस",
+      "UK/यूके"
+    ],
+    "answer": 3,
+    "explanation": "रूस में सबसे बड़ा प्राकृतिक गैस भंडार है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "af7edc8fb739",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Who is the current President of the World Bank Group? / विश्व बैंक समूह के वर्तमान अध्यक्ष कौन है?",
+    "options": [
+      "Robert Zoellick/रॉबर्ट जोलिक",
+      "David Malpass/डेविड मलपास",
+      "Christine Lagarde/क्रिस्टिन लेगार्ड",
+      "Jim Yong Kim/जिम योंग किम"
+    ],
+    "answer": 2,
+    "explanation": "विश्व बैंक समूह के वर्तमान अध्यक्ष डेविड मलपास हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Current President is Ajay Banga; none of the options are correct."
+    }
+  },
+  {
+    "id": "f1a91726f9c4",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Who is the Chief Minister of Goa? / गोवा के मुख्यमंत्री कौन हैं?",
+    "options": [
+      "Manohar Parrikar/मनोहर पर्रिकर",
+      "Digambar Kamat/दिगंबर कामत",
+      "Vijai Sardesai/विजई सरदेसाई",
+      "Pramod Sawant/प्रमोद सावंत"
+    ],
+    "answer": 4,
+    "explanation": "गोवा के मुख्यमंत्री प्रमोद सावंत हैं।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "d92105e64faa",
+    "video": "aYwueTZVC1U",
+    "book": "ssc-gd-gkgs",
+    "q": "Who is the CEO of Dream11? / ड्रीम 11 का सीईओ कौन है?",
+    "options": [
+      "Bhavit Sheth/भावित शेठ",
+      "Harsha Bhogle/हर्षा भोगले",
+      "Brijesh Patel/ब्रिजेश पटेल",
+      "Harsh Jain/हर्ष जैन"
+    ],
+    "answer": 4,
+    "explanation": "ड्रीम 11 का सीईओ हर्ष जैन है।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "812996f3ecb1",
+    "video": "g2pjIpXm1f8",
+    "book": "ssc-gd-gkgs",
+    "q": "चक्रवात क्या है ?",
+    "options": [
+      "उत्तरी गोलार्ध में दक्षिणार्त हवाओं की एक उच्च दाब पेटी",
+      "उत्तरी गोलार्ध में उत्तरांवर्त हवाओं की एक उच्च दाब पेटी",
+      "उत्तरी गोलार्ध में उत्तरांवर्त हवाओं की एक निम्न दाब पेटी",
+      "उत्तरी गोलार्ध में दक्षिणार्त हवाओं की एक उच्च दाब पेटी"
+    ],
+    "answer": 3,
+    "explanation": "चक्रवात उत्तरी गोलार्ध में उत्तरांवर्त हवाओं की एक निम्न दाब पेटी है।",
+    "topic": "Geography",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "e15f8d2c55d0",
+    "video": "g2pjIpXm1f8",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत का पहला खादी मॉल किस प्रदेश में बनेगा ?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "झारखंड / Jharkhand",
+      "पंजाब / Punjab",
+      "छत्तीसगढ़ / Chhattisgarh"
+    ],
+    "answer": 2,
+    "explanation": "भारत का पहला खादी मॉल झारखंड में बनेगा।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "66f47d8cd1da",
+    "video": "g2pjIpXm1f8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस मोबाइल कंपनी ने नोएडा में दुनिया की सबसे बड़ी मोबाइल फोन फैक्ट्री स्थापित की है ?",
+    "options": [
+      "एप्पल / Apple",
+      "सैमसंग / Samsung",
+      "वीवो / Vivo",
+      "ओप्पो / Oppo"
+    ],
+    "answer": 2,
+    "explanation": "सैमसंग ने नोएडा में दुनिया की सबसे बड़ी मोबाइल फोन फैक्ट्री स्थापित की है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "2d1e0f9b1aef",
+    "video": "g2pjIpXm1f8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस राज्य सरकार ने राज्य में रहने वाले यहूदियों को धार्मिक अल्पसंख्यक दर्जा दिया है ?",
+    "options": [
+      "मणिपुर / Manipur",
+      "गुजरात / Gujarat",
+      "केरल / Kerala",
+      "गोवा / Goa"
+    ],
+    "answer": 2,
+    "explanation": "गुजरात सरकार ने यहूदियों को धार्मिक अल्पसंख्यक का दर्जा दिया है।",
+    "topic": "Polity",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  }
+]

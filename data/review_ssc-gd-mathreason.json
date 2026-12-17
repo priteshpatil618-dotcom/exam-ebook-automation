@@ -1,0 +1,342 @@
+[
+  {
+    "id": "05943325a79e",
+    "video": "jTFq3FTYM6A",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जैसे दूसरा शब्द पहले शब्द से संबंधित है.\nVOHA : XMJY :: CJQX : ?",
+    "options": [
+      "DKRY",
+      "EHSV",
+      "EHSZ",
+      "EHSA"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +4, -4, +4, -4 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e40cd8ce0ac4",
+    "video": "jTFq3FTYM6A",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जैसे दूसरा शब्द पहले शब्द से संबंधित है.\nEJOT : VQLG :: BGLQ : ?",
+    "options": [
+      "AEIM",
+      "AFKP",
+      "YTOJ",
+      "ZUPK"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के विपरीत अक्षरों का समूह दिया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "f900ff2f2a0b",
+    "video": "jTFq3FTYM6A",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the fifth letter - cluster in the same way as the second letter - cluster is related to the first letter - cluster and the fourth letter - cluster is related to the third letter - cluster. उस विकल्प का चयन करें जो पांचवें अक्षर - क्लस्टर से उसी प्रकार संबंधित है जैसे दूसरा अक्षर - क्लस्टर पहले अक्षर - क्लस्टर से संबंधित है और चौथा अक्षर - क्लस्टर तीसरे अक्षर - क्लस्टर से संबंधित है.\nRJN : OLU :: DHL : MJG :: VKC : ?",
+    "options": [
+      "DMY",
+      "ENZ",
+      "YMD",
+      "ENY"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में +3, +2, +1 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9e54d8ca3c15",
+    "video": "jTFq3FTYM6A",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the fifth letter - cluster in the same way as the second letter - cluster is related to the first letter - cluster and the fourth letter - cluster is related to the third letter - cluster. उस विकल्प का चयन करें जो पांचवें अक्षर - क्लस्टर से उसी प्रकार संबंधित है जैसे दूसरा अक्षर - क्लस्टर पहले अक्षर - क्लस्टर से संबंधित है और चौथा अक्षर - क्लस्टर तीसरे अक्षर - क्लस्टर से संबंधित है.\nMGX : VPG :: TZC : CIL :: HPX : ?",
+    "options": [
+      "PXF",
+      "QZG",
+      "RZG",
+      "QYG"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों में +9 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "70703b88437f",
+    "video": "G3suiD3RY7c",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the missing number from the given alternatives.\n142, 150, 123, 187, 62, ?",
+    "options": [
+      "285",
+      "278",
+      "281",
+      "300"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में +2^3, -3^3, +4^3, -5^3 का पैटर्न चल रहा है, इसलिए अगला पद +6^3 होगा।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d99fa3fa53e7",
+    "video": "G3suiD3RY7c",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following letter groups when sequentially placed from left to right will complete the series given below?\njkmlnojkmlnoj_lmnojk_m_ojklmn_",
+    "options": [
+      "mnol",
+      "klno",
+      "jklm",
+      "knlo"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में 'jkmlno' का पैटर्न बार-बार दोहराया जा रहा है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b05e76004dee",
+    "video": "G3suiD3RY7c",
+    "book": "ssc-gd-mathreason",
+    "q": "In the expression 'Q + X ÷ Y * Z' How is Q related to Z?",
+    "options": [
+      "wife's sister (पत्नी की बहन)",
+      "Daughter (बेटी)",
+      "Wife (पत्नी)",
+      "father's sister (पिता की बहन)"
+    ],
+    "answer": 4,
+    "explanation": "Q, X की बहन है और X, Z का पिता है, इसलिए Q, Z की बुआ (पिता की बहन) है।",
+    "topic": "Blood Relations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing operator definitions for A, B, C."
+    }
+  },
+  {
+    "id": "02f2388908ef",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "जिस प्रकार PROFESSOR संबंधित है PRROOSFSE से, उसी प्रकार BEAUTIFUL संबंधित है",
+    "options": [
+      "BLEAUFIUT",
+      "BLEUAFUIT",
+      "BEAFULTUI",
+      "BEAULFIUT"
+    ],
+    "answer": 2,
+    "explanation": "शब्द में दोहराए गए अक्षरों को हटाकर और बाकी अक्षरों को पुनर्व्यवस्थित करके कोड बनाया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "74e0b0e770d9",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "एक निश्चित कूट भाषा में, 'CREATION' को RCAEITNO के रूप में लिखा जाता है। उसी भाषा में SEQUENCE को कैसे कोडित किया जाएगा?",
+    "options": [
+      "ESUQNEEC",
+      "ESUQNEEC",
+      "QESEUENC",
+      "QESEUCNE"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के जोड़ों को आपस में बदलकर लिखा गया है, जिससे SEQUENCE का कोड QESEUENC प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "2a0bc1032cde",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि I = 19, CJ = 1320, तो NMC का मान क्या है?",
+    "options": [
+      "221518",
+      "242313",
+      "529361",
+      "328193"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों की प्लेस वैल्यू में 10 जोड़कर उसे 2 से गुणा करके 1 जोड़ने पर कोड प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "f3fcdfde3a9b",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि GO = 32, SHE = 49, तब SOME किसके समान है?",
+    "options": [
+      "56",
+      "58",
+      "64",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों की प्लेस वैल्यू में 10 जोड़कर उनका योग करने पर कोड प्राप्त होता है, जिससे SOME का कोड 58 होगा।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "3c0ee75c729e",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "इसी भाषा में 'all' शब्द का कूट क्या है?",
+    "options": [
+      "de",
+      "ru",
+      "su",
+      "se"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए वाक्यों की तुलना करने पर 'all' का कोड 'ru' प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing context or passage for coding logic."
+    }
+  },
+  {
+    "id": "b27283a1c2c3",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "इसी भाषा में 'Barking' शब्द का कूट क्या है?",
+    "options": [
+      "Tom",
+      "Kum",
+      "Ko",
+      "Sud"
+    ],
+    "answer": 4,
+    "explanation": "वाक्यों की तुलना करने पर 'Barking' का कोड 'Sud' प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing context or passage for coding logic."
+    }
+  },
+  {
+    "id": "a2fad7689993",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "उस भाषा में 'safe vaccine' कैसे लिखा जाएगा?",
+    "options": [
+      "26",
+      "23",
+      "85",
+      "25"
+    ],
+    "answer": 4,
+    "explanation": "वाक्यों की तुलना करने पर 'safe' का कोड 5 और 'vaccine' का कोड 2 प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing context or passage for coding logic."
+    }
+  },
+  {
+    "id": "4464c7c99356",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "उसी भाषा में 'Complete your work' को किस प्रकार कूटबद्ध किया जाएगा?",
+    "options": [
+      "484",
+      "733",
+      "955",
+      "844"
+    ],
+    "answer": 4,
+    "explanation": "वाक्यों में अक्षरों की संख्या के आधार पर कोड बनाया गया है, जिससे Complete your work का कोड 844 होगा।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing context or passage for coding logic."
+    }
+  },
+  {
+    "id": "a13b50c38b9b",
+    "video": "4J20KM0N92s",
+    "book": "ssc-gd-mathreason",
+    "q": "'Country' के लिए कूट संख्या क्या है?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "वाक्यों की तुलना करने पर 'Country' का कोड 7 प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing context or passage for coding logic."
+    }
+  }
+]

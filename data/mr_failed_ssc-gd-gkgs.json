@@ -1,0 +1,30 @@
+{
+  "8e74bc03d076": {
+    "tries": 1,
+    "why": "arth: Question meaning changed; options do not match source meaning."
+  },
+  "f262f57dc780": {
+    "tries": 1,
+    "why": "arth: Translation of bullfight is incorrect and confusing"
+  },
+  "5819d15b1328": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "9184218d95ff": {
+    "tries": 1,
+    "why": "arth: Option 1 translation is unnatural; should be swimming/पोहायला किंवा जलतरण"
+  },
+  "a13a9ec79a02": {
+    "tries": 1,
+    "why": "arth: Option 1 translation is incorrect (Swimming vs Swimming action)"
+  },
+  "4b54fc873539": {
+    "tries": 1,
+    "why": "arth: Option 1 translation is incorrect; source says Not bladder/Gall bladder."
+  },
+  "d60139ce6617": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "8e74bc03d076",
+    "why": "arth: Question meaning changed; options do not match source meaning.",
+    "tries": 1,
+    "q": "The provision of the Preamble, which provides the right to vote to all adult citizens, is called- प्रस्तावना का वह प्रावधान, जो सभी वयस्क नागरिकों को मतदान का अधिकार प्रदान करता, कहलाता है -",
+    "options": [
+      "Secularism/पंथनिरपेक्षता",
+      "Democracy/प्रजातंत्र",
+      "Socialism/समाजवाद",
+      "Republic/गणतंत्र"
+    ]
+  },
+  {
+    "id": "f262f57dc780",
+    "why": "arth: Translation of bullfight is incorrect and confusing",
+    "tries": 1,
+    "q": "'Battle of bulls' is the national sport of which country? 'सांडों की लड़ाई' किस देश का राष्ट्रीय खेल है ?",
+    "options": [
+      "Portugal/पुर्तगाल",
+      "Spain/स्पेन",
+      "Hungary/हंगरी",
+      "Poland/पोलैंड"
+    ]
+  },
+  {
+    "id": "5819d15b1328",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "The word 'Cannon' is related to ........... / 'केनॉन' शब्द ........... से संबंधित है।",
+    "options": [
+      "Snooker/स्नूकर",
+      "Billiards/बिलियर्ड्स",
+      "Golf/गोल्फ",
+      "Hockey/हॉकी"
+    ]
+  },
+  {
+    "id": "9184218d95ff",
+    "why": "arth: Option 1 translation is unnatural; should be swimming/पोहायला किंवा जलतरण",
+    "tries": 1,
+    "q": "With which sport is Sakshi Malik associated? / साक्षी मलिक किस खेल के साथ जुड़ी हुई हैं?",
+    "options": [
+      "Swimming/तैराकी",
+      "Canoeing/कैनोइंग",
+      "Judo/जुडो",
+      "Wrestling/कुश्ती"
+    ]
+  },
+  {
+    "id": "a13a9ec79a02",
+    "why": "arth: Option 1 translation is incorrect (Swimming vs Swimming action)",
+    "tries": 1,
+    "q": "Shweta Rathore is associated with ........... / श्वेता राठौर ........... के साथ जुड़ी हैं।",
+    "options": [
+      "Swimming/तैराकी",
+      "Table tennis/टेबल टेनिस",
+      "Polo/पोलो",
+      "Body building/बॉडी बिल्डिंग"
+    ]
+  },
+  {
+    "id": "4b54fc873539",
+    "why": "arth: Option 1 translation is incorrect; source says Not bladder/Gall bladder.",
+    "tries": 1,
+    "q": "Which is the largest gland producing bile in human body? / मानव शरीर में पित्त का निर्माण करने वाली सबसे बड़ी ग्रंथि कौनसी है?",
+    "options": [
+      "Not bladder/गॉल ब्लैडर",
+      "Lever/लिवर",
+      "Skin/त्वचा",
+      "Pancreas/पैनक्रियाज"
+    ]
+  },
+  {
+    "id": "d60139ce6617",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "दूध का पाश्चुरीकरण (Pasturization) ........... कारण से किया जाता है।",
+    "options": [
+      "दूध में उपस्थित विषाणु को खत्म करके",
+      "दूध में उपस्थित कवक को खत्म करके",
+      "दूध में उपस्थित शैवाल को खत्म करके",
+      "दूध में उपस्थित जीवाणु को खत्म करके"
+    ]
+  }
+]

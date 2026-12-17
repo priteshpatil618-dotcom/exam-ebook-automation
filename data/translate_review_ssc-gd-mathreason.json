@@ -1,0 +1,86 @@
+[
+  {
+    "id": "34ecfd75fe8b",
+    "why": "options repeat",
+    "tries": 1,
+    "q": "In each of the following questions, select the related letter/word/number from the given alternatives : निम्नलिखित प्रत्येक प्रश्न में दिए गए विकल्पों में से संबंधित अक्षर/शब्द/संख्या को चुनिए:\nCar : Garage :: Aeroplane : ?\nकार : गैराज :: हवाई जहाज : ?",
+    "options": [
+      "Port (बंदरगाह)",
+      "Depot (डिपो)",
+      "Hanger (अंकुड़ा)",
+      "Harbour (बंदरगाह)"
+    ]
+  },
+  {
+    "id": "fa3a8baec09e",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Arrange the given words in the same order in which they appear in the English dictionary.\n1. Let\n2. Lethargy\n3. Letter\n4. Dead\n5. Death",
+    "options": [
+      "43251",
+      "13245",
+      "43215",
+      "13254"
+    ]
+  },
+  {
+    "id": "9ee60c31188c",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "किसी अन्य ग्रह पर, 'पृथ्वी', 'जल', 'प्रकाश', 'वायु' और 'आकाश' के लिए स्थानीय शब्दावली क्रमशः 'आकाश', 'प्रकाश', 'वायु', 'जल' और 'पृथ्वी' है। वहां कोई प्यासा होगा तो क्या पिएगा?",
+    "options": [
+      "Light / प्रदीप करना",
+      "Air / वायु",
+      "Sky / आकाश",
+      "Water / पानी"
+    ]
+  },
+  {
+    "id": "daa1d6821ad2",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "यदि 'इरेज़र' को 'बॉक्स' कहा जाता है, 'बॉक्स' को 'पेंसिल' कहा जाता है, 'पेंसिल' को 'शार्पनर' कहा जाता है और 'शार्पनर' को 'बैग' कहा जाता है, तो बच्चा किससे लिखेगा?",
+    "options": [
+      "Eraser / मिटाने वाला",
+      "Box / डिब्बा",
+      "Pencil / पेंसिल",
+      "Sharpner / शार्पनर"
+    ]
+  },
+  {
+    "id": "7d17ca9843a3",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "यदि 'उजाले' को 'सुबह' कहा जाता है, 'सुबह' को 'अंधेरा' कहा जाता है, 'अंधेरे' को 'रात' कहा जाता है, 'रात' को 'धूप' कहा जाता है और 'धूप' को 'शाम' कहा जाता है, तो हम कब सोते हैं?",
+    "options": [
+      "Night / रात",
+      "Sunshine / धूप",
+      "Dusk / गोधूलि बेला",
+      "Dark / अंधेरा"
+    ]
+  },
+  {
+    "id": "f613f01046ed",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "यदि 'काला' का अर्थ 'गुलाबी', 'गुलाबी' का अर्थ 'नीला', 'नीला' का अर्थ 'सफेद', 'सफेद' का अर्थ 'पीला', 'पीला' का अर्थ 'लाल' और 'लाल' का अर्थ 'भूरा', तो स्वच्छ आकाश का रंग क्या है?",
+    "options": [
+      "Brown / भूरा",
+      "Red / लाल",
+      "Blue / नीला",
+      "Pink / गुलाबी"
+    ]
+  },
+  {
+    "id": "8ce170c0965e",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "अगर आकाश को समुद्र कहा जाता है, समुद्र को पानी कहा जाता है, पानी को हवा कहा जाता है, हवा को बादल कहा जाता है और बादल को नदी कहा जाता है, तो प्यास के दौरान हम क्या पीते हैं?",
+    "options": [
+      "Sky / आकाश",
+      "Air / वायु",
+      "Water / पानी",
+      "Sea / समुद्र"
+    ]
+  }
+]
