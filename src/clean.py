@@ -303,6 +303,9 @@ def main():
                     and v.get("exp_answer") == ma:
                 clean.append({**it, "answer": ma, "fixed": True})
                 fixed += 1
+            elif v["status"] == "mismatch" and it["answer"] in (1, 2, 3, 4) \
+                    and v.get("exp_answer") == it["answer"]:
+                clean.append(it)
             else:
                 review.append({**it, "why": v})
         save(f"data/clean_{key}.json", clean)
