@@ -1,5 +1,6 @@
-import json, re
+import json, os, re
 from collections import defaultdict
+import yaml
 
 ORDER = ["इतिहास", "कला व संस्कृती", "भूगोल व पर्यावरण", "राज्यशास्त्र",
          "अर्थशास्त्र", "विज्ञान व तंत्रज्ञान", "क्रीडा", "सामान्य ज्ञान",
@@ -56,14 +57,28 @@ def clean_br(en, orig, allow):
     return BR.sub(rep, en), removed[0]
 
 
-def main():
-    rules = load("data/book_rules.json", {})
+def build_book(key, name, rules):
     allow = set(rules.get("gloss_allow", []))
     excl = set(rules.get("book_exclude", []))
+    final_path = f"data/final_{key}.json"
+    book_path = f"data/book_{key}.json"
+    report_path = "data/book_report.json" if key == "gkgs" else f"data/book_report_{key}.json"
 
-    items = [it for it in load("data/final_gkgs.json", []) if it["id"] not in excl]
+    # Agar book pehle se 1000 sawalon ke saath bani hai to skip karein
+    if os.path.isfile(book_path):
+        existing = load(book_path, {})
+        if existing.get("count") == 1000:
+            print(f"[{key}] book pehle se taiyaar hai (1000 sawal), skip")
+            return
+
+    if not os.path.isfile(final_path):
+        print(f"[{key}] {final_path} nahi mili, skip")
+        return
+
+    items = [it for it in load(final_path, []) if it["id"] not in excl]
+    default_sub = "गणित व बुद्धिमत्ता" if "math" in key.lower() or "reason" in key.lower() else "सामान्य ज्ञान"
     for it in items:
-        it.setdefault("subject", "सामान्य ज्ञान")
+        it.setdefault("subject", default_sub)
         it["_q"] = grams(norm(it["q"]))
         it["_o"] = [norm(o) for o in it["options"]]
         it["_c"] = it["_o"][it["answer"] - 1]
@@ -86,10 +101,10 @@ def main():
             groups[it["_c"]].append(it)
             kept.append(it)
 
-    print(f"final {len(items)} | duplicate hate {len(removed)} | bache {len(kept)}")
+    print(f"[{key}] final {len(items)} | duplicate hate {len(removed)} | bache {len(kept)}")
     if len(kept) < 1000:
-        save("data/book_report.json", {"duplicates_removed": removed, "trimmed": []})
-        print(f"1000 se kam ({len(kept)}). Book nahi banayi. Aur sawal chahiye: {1000 - len(kept)}")
+        save(report_path, {"duplicates_removed": removed, "trimmed": []})
+        print(f"[{key}] 1000 se kam ({len(kept)}). Book nahi banayi. Aur sawal chahiye: {1000 - len(kept)}")
         return
 
     kept.sort(key=order_key)
@@ -133,11 +148,29 @@ def main():
             "items": [{k: x.get(k) for k in KEEP} for x in part],
         })
 
-    save("data/book_gkgs.json", {"exam": "SSC CHSL GK/GS", "count": 1000,
-                                  "chapters": chapters})
-    save("data/book_report.json", {"duplicates_removed": removed, "trimmed": trimmed,
-                                    "brackets_removed": gone})
-    print(f"Book taiyaar: 1000 sawal, 20 chapters | kaate gaye: {len(trimmed)} | bracket hate: {gone}")
+    save(book_path, {"exam": name, "count": 1000, "chapters": chapters})
+    save(report_path, {"duplicates_removed": removed, "trimmed": trimmed,
+                       "brackets_removed": gone})
+    print(f"[{key}] Book taiyaar: 1000 sawal, 20 chapters | kaate gaye: {len(trimmed)} | bracket hate: {gone}")
+
+
+def main():
+    rules = load("data/book_rules.json", {})
+    cfg = {}
+    if os.path.isfile("config.yaml"):
+        with open("config.yaml", encoding="utf-8") as f:
+            cfg = yaml.safe_load(f) or {}
+
+    books = cfg.get("books", [])
+    if not books:
+        build_book("gkgs", "SSC CHSL GK/GS", rules)
+        return
+
+    for b in books:
+        key = b.get("key")
+        name = b.get("name", key)
+        if key:
+            build_book(key, name, rules)
 
 
 if __name__ == "__main__":
