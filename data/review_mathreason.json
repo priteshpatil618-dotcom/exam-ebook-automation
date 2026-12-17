@@ -4722,6 +4722,49 @@
     }
   },
   {
+    "id": "e028f67b81f7",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "Which pair of letters will NOT be on the opposite faces when the given sheet is folded to form a cube? जब दी गई शीट को एक घन बनाने के लिए मोड़ा जाता है तो अक्षरों का कौन-सा युग्म विपरीत फलकों पर नहीं होगा?",
+    "options": [
+      "L and O",
+      "M and P",
+      "K and L",
+      "N and O"
+    ],
+    "answer": 1,
+    "explanation": "दी गई आकृति में K का विपरीत L है, M का P है और N का O है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The image of the sheet is missing, making the question unsolvable."
+    }
+  },
+  {
+    "id": "bd40442cea74",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class.\nउस विकल्प को खोजें जो दिए गए समूह/वर्ग के सदस्य हो सकते हैं।\nBEJQ : EHMT :: DGLS : '?'",
+    "options": [
+      "GJOV",
+      "SFVE",
+      "DJOG",
+      "GJOX"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में +3 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
     "id": "b9c8f4daf064",
     "video": "fdADZ37gDcQ",
     "book": "mathreason",
@@ -4883,6 +4926,454 @@
       "status": "mismatch",
       "model_answer": 1,
       "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b7da98b801a9",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "A regular hexagonal base prism has height 8 cm and side of base is 4 cm. What is the TSA of prism? एक सम षड्भुज आधार वाले प्रिज्म की ऊंचाई 8 cm है, और आधार की प्रत्येक भुजा 4cm है, तब प्रिज्म का कुल पृष्ठ क्षेत्रफल क्या होगा?",
+    "options": [
+      "54(3+√3)",
+      "36(3+√3)",
+      "48(4+√3)",
+      "24(4+√3)"
+    ],
+    "answer": 3,
+    "explanation": "प्रिज्म का कुल पृष्ठ क्षेत्रफल = पार्श्व पृष्ठीय क्षेत्रफल + 2 * आधार का क्षेत्रफल सूत्र का उपयोग किया गया है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "a9c3b2093455",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "If (x + 1/x) = 5, then (x⁸ + 1/x⁸)?",
+    "options": [
+      "277727",
+      "277729",
+      "277767",
+      "266672"
+    ],
+    "answer": 1,
+    "explanation": "x² + 1/x² = k² - 2 सूत्र का बार-बार उपयोग करके घात को 8 तक बढ़ाया गया है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c17fd311cf65",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "If the interest earned during the 2nd year on a certain sum is 3726, and the rate of interest is 15% per annum compounded annually, then the sum is: यदि किसी निश्चित राशि पर दूसरे वर्ष के दौरान अर्जित ब्याज 3726 है, और ब्याज की दर 15% प्रति वर्ष (वार्षिक रूप से संयोजित) है, तो वह राशि है:",
+    "options": [
+      "21600",
+      "21185",
+      "20885",
+      "20835"
+    ],
+    "answer": 1,
+    "explanation": "दूसरे वर्ष का चक्रवृद्धि ब्याज निकालने के लिए मूलधन पर ब्याज और फिर ब्याज पर ब्याज की गणना की गई है।",
+    "topic": "Compound Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "93d43beaa761",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "In a basket there are mangoes and apples. If 11 apples are removed from the basket then the ratio of mango and apple becomes 5:3 and then if 10 mango are added to the basket the ratio of apple and mango becomes 39:75. Find the original numbers of apple in the basket? एक टोकरी में आम और सेब होते हैं। अगर 11 सेब को टोकरी से निकाल दिया जाता है तो आम और सेब का अनुपात 5:3 हो जाता है और फिर अगर 10 आम को टोकरी में डाल दिया जाए तो सेब और आम का अनुपात 39:75 हो जाता है। टोकरी में सेब की मूल संख्या ज्ञात कीजिये?",
+    "options": [
+      "65",
+      "55",
+      "40",
+      "50"
+    ],
+    "answer": 4,
+    "explanation": "आम और सेब की संख्या को अनुपात के आधार पर मानकर समीकरणों को हल किया गया है।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "821c40a7253a",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "If x varies as y directly, and as z inversely, and x = 12 when y = 3 find z when x = 4 and y = 5? यदि x सीधे y के रूप में बदलता है, और z के विपरीत, और x = 12 जब y = 3 z ज्ञात कीजिए जब x = 4 और y = 5?",
+    "options": [
+      "25/4",
+      "10",
+      "12/7",
+      "cannot be determined"
+    ],
+    "answer": 4,
+    "explanation": "समीकरण x = k * (y/z) में z का मान ज्ञात करने के लिए पर्याप्त जानकारी नहीं है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The value of z is not provided in the initial condition."
+    }
+  },
+  {
+    "id": "f07859bbbc24",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "In a city the ratio of men women and children 4:5:7, if new 40 men & 30 women join the city then how many new children join the city ? एक शहर में पुरुषों, महिलाओं और बच्चों का अनुपात 4:5:7 है। अगर शहर में 40 नए पुरुष और 30 नई महिलाएं आ जाएं, तो कितने नए बच्चे शहर में आएंगे?",
+    "options": [
+      "5",
+      "12",
+      "10",
+      "none"
+    ],
+    "answer": 3,
+    "explanation": "अनुपात में अंतर के आधार पर, 10 नए बच्चे शहर में आएंगे।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The problem is underdetermined; the number of children cannot be calculated."
+    }
+  },
+  {
+    "id": "7f37be852db8",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "The number of red, blue, and green marbles in a bag is in the ratio 3:4:6. If 20 red marbles, 15 blue marbles, and an unknown number of green marbles are added to the bag, the ratio of red, blue, and green marbles becomes 4:5:7. Determine the number of green marbles added. एक बैग में लाल, नीले और हरे कंचों की संख्या का अनुपात 3:4:6 है। यदि बैग में 20 लाल कंचे, 15 नीले कंचे और हरे कंचों की एक अज्ञात संख्या जोड़ दी जाए, तो लाल, नीले और हरे कंचों का अनुपात 4:5:7 हो जाता है। जोड़े गए हरे कंचों की संख्या ज्ञात कीजिए।",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "अनुपात में अंतर के आधार पर, 5 हरे कंचे जोड़े गए।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "908ff67bf86d",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between \"Shoes, cars, bicycles\"",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "जूते, कार और साइकिल तीनों अलग-अलग चीजें हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Diagrams are missing from the options."
+    }
+  },
+  {
+    "id": "cf616c7e4ef1",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "How many triangles are there in the given figure?",
+    "options": [
+      "32",
+      "28",
+      "30",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "दी गई आकृति में कुल 28 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The figure is not provided."
+    }
+  },
+  {
+    "id": "dc26317e6788",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। F2F : K10A :: K5P : ?",
+    "options": [
+      "P25K",
+      "P25U",
+      "F20P",
+      "P50K"
+    ],
+    "answer": 1,
+    "explanation": "F(6) - 5 = A(1), 2*5 = 10. Similarly, K(16) - 5 = F(11), 5*5 = 25.",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "bb328a8bc279",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "In a certain code language, 'ROCK' is written as '3587' and 'TIDE' is written as '4261'. How will 'DOCTOR' be written in the same code language? यदि किसी निश्चित कूट भाषा में 'ROCK' को 3587 तथा TIDE को 4261 लिखा जाता है, तो इसी कूट भाषा में DOCTOR को क्या लिखा जाएगा?",
+    "options": [
+      "658453",
+      "658435",
+      "658453",
+      "685453"
+    ],
+    "answer": 2,
+    "explanation": "D=6, O=5, C=8, T=4, O=5, R=3. So, DOCTOR is 658453.",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "7730c44f02ce",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? निम्नलिखित में से कौन सा पद दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आएगा? 40 + 20 × 65 ÷ 13 - 18 = 110",
+    "options": [
+      "20 and 18",
+      "13 and 18",
+      "20 and 13",
+      "40 and 13"
+    ],
+    "answer": 1,
+    "explanation": "Replacing 20 and 18 makes the equation 40 + 18 * 65 / 13 - 20 = 110.",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The equation is already balanced; no variable to replace."
+    }
+  },
+  {
+    "id": "45223dffb51c",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. चिह्नों को क्रमिक रूप से बदलने और दिए गए समीकरण को संतुलित करने के लिए गणितीय चिह्नों के सही संयोजन का चयन करें। 12 * 6 * 18 * 4 * 9 * 14",
+    "options": [
+      "÷, +, ×, -, =",
+      "÷, +, ×, -, =",
+      "+, =, ×, -, ÷",
+      "-, +, ×, ÷, ="
+    ],
+    "answer": 4,
+    "explanation": "12 ÷ 6 + 18 * 4 - 9 = 14 is not correct, but 12 ÷ 6 + 18 * 4 / 9 = 14 is.",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "5534f8f8ea6d",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? निम्नलिखित में से कौन सा पद दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आएगा? 48, 73, 122, 243, 412, 637",
+    "options": [
+      "73",
+      "243",
+      "637",
+      "412"
+    ],
+    "answer": 3,
+    "explanation": "The differences are 5^2, 7^2, 11^2, 13^2, 17^2. 637 is incorrect as it should be 412 + 17^2 = 701.",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The series does not follow a clear logical pattern."
+    }
+  },
+  {
+    "id": "82f955b80898",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. अक्षरों के उस संयोजन का चयन करें जो दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखे जाने पर श्रृंखला को पूरा करेगा। A_DF GI_L MOP__UVX YA_D",
+    "options": [
+      "BJQRB",
+      "CJRSB",
+      "BJRSB",
+      "CJQRB"
+    ],
+    "answer": 2,
+    "explanation": "The pattern involves adding 8, 7, 8, 7 to the letters.",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ace82ad504c0",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Engineer, Doctor, Lawyer | SSC CHSL 2025 Tier-1 (12 Nov, 2025 Shift 3)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "इंजीनियर, डॉक्टर और वकील तीनों अलग-अलग पेशे हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The visual diagrams are missing from the question."
+    }
+  },
+  {
+    "id": "f559c6afa6b5",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. EBD, JGI, ?, TQS, YVX | SSC CHSL 13 Nov, 2025 Shift 2",
+    "options": [
+      "OKN",
+      "OLN",
+      "NLO",
+      "NKO"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक अक्षर में 5 जोड़ने पर अगला अक्षर प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d32fe4404acf",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? निम्नलिखित श्रेणी में लुप्त पद क्या है? 5, 34, 1, 38, -3, ?",
+    "options": [
+      "40",
+      "44",
+      "47",
+      "42"
+    ],
+    "answer": 4,
+    "explanation": "इस श्रेणी में +4 और -4 का पैटर्न चल रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ac452636d1f2",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "If 617 @ 342 = 572 and 483 @ 342 = 141, then 280 @ 82 = ? यदि 617 @ 342 = 572 और 483 @ 342 = 141, तो 280 @ 82 = ?",
+    "options": [
+      "632",
+      "891",
+      "188",
+      "721"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं को घटाकर प्राप्त परिणाम को उलटने पर उत्तर प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2e50ed803f81",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "Select the number on the face opposite to the one having 1. 1 वाले फलक के विपरीत फलक पर संख्या का चयन करें।",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "पासे की स्थितियों की तुलना करने पर 1 के विपरीत 4 आता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The image containing the dice faces is missing."
+    }
+  },
+  {
+    "id": "966c6325dd7a",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "In a certain code language, 'ASK' is written as '100', and 'BAG' is written as '142'. How will 'DIE' be written in that language? एक निश्चित कोड भाषा में, 'ASK' को '100' लिखा जाता है, और 'BAG' को '142' लिखा जाता है। उस भाषा में 'DIE' को कैसे लिखा जाएगा?",
+    "options": [
+      "134",
+      "144",
+      "118",
+      "126"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के विपरीत मानों के योग का दोगुना करने पर कोड प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
       "note": "",
       "exp_answer": 0
     }

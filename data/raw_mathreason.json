@@ -15763,5 +15763,1895 @@
     "answer": 2,
     "explanation": "शंकु का कुल पृष्ठीय क्षेत्रफल = πr(l + r) सूत्र का उपयोग करके 3234 प्राप्त होता है।",
     "topic": "Mensuration"
+  },
+  {
+    "id": "a4383f731cb3",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "A line passes through the point (5,7) and has a slope of -1. What is the equation of the line? एक रेखा बिंदु (5,7) से होकर गुजरती है और इसका ढलान -1 है। रेखा का समीकरण क्या है?",
+    "options": [
+      "y = -x + 12",
+      "y = x/5 + 19",
+      "y = -2x - 4",
+      "y = 4x - 6"
+    ],
+    "answer": 1,
+    "explanation": "रेखा का समीकरण y - y1 = m(x - x1) सूत्र का उपयोग करके निकाला गया है।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "c89849034ac9",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "The length, breadth and height of a cuboid are in the ratio 3:4:6 and its volume is 576 cm³. The whole surface of the cuboid is: किसी घनाभ की लम्बाई, चौड़ाई तथा ऊँचाई का अनुपात 3:4:6 तथा आयतन 576 सेमी. है। घनाभ का सम्पूर्ण पृष्ठ क्षेत्रफल ज्ञात करें?",
+    "options": [
+      "216 cm²",
+      "324 cm²",
+      "432 cm²",
+      "460 cm²"
+    ],
+    "answer": 3,
+    "explanation": "घनाभ का आयतन 72k³ = 576 से k = 2 प्राप्त होता है, फिर सम्पूर्ण पृष्ठ क्षेत्रफल का सूत्र 2(lb+bh+hl) लगाया गया है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "b7da98b801a9",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "A regular hexagonal base prism has height 8 cm and side of base is 4 cm. What is the TSA of prism? एक सम षड्भुज आधार वाले प्रिज्म की ऊंचाई 8 cm है, और आधार की प्रत्येक भुजा 4cm है, तब प्रिज्म का कुल पृष्ठ क्षेत्रफल क्या होगा?",
+    "options": [
+      "54(3+√3)",
+      "36(3+√3)",
+      "48(4+√3)",
+      "24(4+√3)"
+    ],
+    "answer": 3,
+    "explanation": "प्रिज्म का कुल पृष्ठ क्षेत्रफल = पार्श्व पृष्ठीय क्षेत्रफल + 2 * आधार का क्षेत्रफल सूत्र का उपयोग किया गया है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "1f9f883297ab",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "Area of the base of a pyramid is 57 sq cm and height is 10 cm, then its volume (in cm³), is पिरामिड के आधार का क्षेत्रफल 57 सेमी तथा ऊँचाई 10 सेमी है। आयतन 10 सेमी में ज्ञात कीजिए?",
+    "options": [
+      "570",
+      "390",
+      "190",
+      "590"
+    ],
+    "answer": 3,
+    "explanation": "पिरामिड का आयतन = 1/3 * आधार का क्षेत्रफल * ऊँचाई सूत्र का उपयोग किया गया है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "a9c3b2093455",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "If (x + 1/x) = 5, then (x⁸ + 1/x⁸)?",
+    "options": [
+      "277727",
+      "277729",
+      "277767",
+      "266672"
+    ],
+    "answer": 1,
+    "explanation": "x² + 1/x² = k² - 2 सूत्र का बार-बार उपयोग करके घात को 8 तक बढ़ाया गया है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "9c3ee12d948c",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "If x + 1/(x+2) = 6, (x + 2)³ + 1/(x+2)³ = ?",
+    "options": [
+      "400",
+      "488",
+      "702",
+      "198"
+    ],
+    "answer": 2,
+    "explanation": "समीकरण के दोनों पक्षों में 2 जोड़ने पर (x+2) + 1/(x+2) = 8 प्राप्त होता है, फिर k³ - 3k सूत्र का उपयोग किया गया है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "05c9cbbe37c7",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "The compound interest on Rs 4500 for two years at the rate of 30% for the first year and 40% for the second year will be? 4500 रुपये पर दो वर्ष के लिए पहले वर्ष के लिए 30% और दूसरे वर्ष के लिए 40% की दर से चक्रवृद्धि ब्याज होगा?",
+    "options": [
+      "Rs 8190",
+      "Rs 4690",
+      "Rs 3690",
+      "Rs 9000"
+    ],
+    "answer": 3,
+    "explanation": "चक्रवृद्धि ब्याज के लिए a + b + ab/100 सूत्र का उपयोग करके कुल ब्याज प्रतिशत निकाला गया है।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "c17fd311cf65",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "If the interest earned during the 2nd year on a certain sum is 3726, and the rate of interest is 15% per annum compounded annually, then the sum is: यदि किसी निश्चित राशि पर दूसरे वर्ष के दौरान अर्जित ब्याज 3726 है, और ब्याज की दर 15% प्रति वर्ष (वार्षिक रूप से संयोजित) है, तो वह राशि है:",
+    "options": [
+      "21600",
+      "21185",
+      "20885",
+      "20835"
+    ],
+    "answer": 1,
+    "explanation": "दूसरे वर्ष का चक्रवृद्धि ब्याज निकालने के लिए मूलधन पर ब्याज और फिर ब्याज पर ब्याज की गणना की गई है।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "444f20f1229a",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "A certain sum is divided among A, B, C and D such that the ratio of the shares of A:B = 1:3; B:C = 2:5; C:D = 2:3. If the difference between the shares of B and D is 6435, then the total sum (in Rs) is: एक निश्चित धनराशि को A, B, C और D में इस प्रकार विभाजित किया जाता है कि इन हिस्सों का अनुपात A:B = 1:3; B:C = 2:5; C:D = 2:3 है। यदि B और D के हिस्सों के बीच अंतर रुपये 6435 है, तो कुल धनराशि का योग (रुपये में) कितना है?",
+    "options": [
+      "15, 477",
+      "17, 457",
+      "14, 775",
+      "17, 745"
+    ],
+    "answer": 4,
+    "explanation": "अनुपातों को संयोजित करके A:B:C:D का अनुपात निकाला गया है और फिर अंतर के आधार पर कुल योग ज्ञात किया गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "ede161a3248b",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "Find the third proportion of (5² - 3²) and (5-3). (5² - 3²) और (5-3) का तृतीयानुपाती ज्ञात करें।",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/8",
+      "1/4"
+    ],
+    "answer": 4,
+    "explanation": "तृतीयानुपाती c = b²/a सूत्र का उपयोग किया गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "3611a0e100da",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "When x is subtracted from each of 19, 28, 55 and 91, the numbers obtained in this order are in proportion. Find the value of x? जब x को 19, 28, 55 और 91 में से प्रत्येक से घटाया जाता है, तो इस क्रम में प्राप्त संख्याएं समानुपात में होती हैं। x का मान ज्ञात करें?",
+    "options": [
+      "9",
+      "5",
+      "8",
+      "7"
+    ],
+    "answer": 4,
+    "explanation": "समानुपात की स्थिति (19-x)/(28-x) = (55-x)/(91-x) को हल करके x का मान निकाला गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "ed0bc265a921",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "Two numbers are in the ratio 2:3. If 2 is subtracted from the first and 2 is added to the second, the ratio becomes 1:2. Find the difference of numbers? दो संख्याएं 2:3 के अनुपात में हैं। यदि पहले से 2 घटाया जाता है और 2 को दूसरे में जोड़ा जाता है, तो अनुपात 1:2 हो जाता है। संख्याओं का अंतर ज्ञात कीजिये?",
+    "options": [
+      "25",
+      "6",
+      "30",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं को 2k और 3k मानकर समीकरण (2k-2)/(3k+2) = 1/2 को हल किया गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "88e746e12ac5",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "A bag contain 378 coins, Rs. 1, 50P and 25P. The ratio of there value is 13:11:7. Then find the number of 50 P coins. एक बैग में 378 सिक्के, 1 रु., 50P और 25P. वहां के मूल्य का अनुपात 13:11:7 है। तो 50 P सिक्कों की संख्या ज्ञात करें।",
+    "options": [
+      "132",
+      "130",
+      "61",
+      "65"
+    ],
+    "answer": 1,
+    "explanation": "सिक्कों की संख्या = मूल्य / सिक्कों का मान सूत्र का उपयोग करके अनुपात निकाला गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "93d43beaa761",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "In a basket there are mangoes and apples. If 11 apples are removed from the basket then the ratio of mango and apple becomes 5:3 and then if 10 mango are added to the basket the ratio of apple and mango becomes 39:75. Find the original numbers of apple in the basket? एक टोकरी में आम और सेब होते हैं। अगर 11 सेब को टोकरी से निकाल दिया जाता है तो आम और सेब का अनुपात 5:3 हो जाता है और फिर अगर 10 आम को टोकरी में डाल दिया जाए तो सेब और आम का अनुपात 39:75 हो जाता है। टोकरी में सेब की मूल संख्या ज्ञात कीजिये?",
+    "options": [
+      "65",
+      "55",
+      "40",
+      "50"
+    ],
+    "answer": 4,
+    "explanation": "आम और सेब की संख्या को अनुपात के आधार पर मानकर समीकरणों को हल किया गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "821c40a7253a",
+    "video": "aapmbOMW8jY",
+    "book": "mathreason",
+    "q": "If x varies as y directly, and as z inversely, and x = 12 when y = 3 find z when x = 4 and y = 5? यदि x सीधे y के रूप में बदलता है, और z के विपरीत, और x = 12 जब y = 3 z ज्ञात कीजिए जब x = 4 और y = 5?",
+    "options": [
+      "25/4",
+      "10",
+      "12/7",
+      "cannot be determined"
+    ],
+    "answer": 4,
+    "explanation": "समीकरण x = k * (y/z) में z का मान ज्ञात करने के लिए पर्याप्त जानकारी नहीं है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "f07859bbbc24",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "In a city the ratio of men women and children 4:5:7, if new 40 men & 30 women join the city then how many new children join the city ? एक शहर में पुरुषों, महिलाओं और बच्चों का अनुपात 4:5:7 है। अगर शहर में 40 नए पुरुष और 30 नई महिलाएं आ जाएं, तो कितने नए बच्चे शहर में आएंगे?",
+    "options": [
+      "5",
+      "12",
+      "10",
+      "none"
+    ],
+    "answer": 3,
+    "explanation": "अनुपात में अंतर के आधार पर, 10 नए बच्चे शहर में आएंगे।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "52f091d66721",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "The investments of three partners, P, Q, and R, are initially in the ratio 6:7:9. After a year, P adds ₹ 30,000, Q adds ₹ 25,000, and R adds some amount to their respective investments. The new ratio of their investments becomes 8:9:11. Find the amount (in ₹) added by partner R. तीन साझेदारों P, Q और R के निवेश का आरंभिक अनुपात 6:7:9 है। एक वर्ष बाद, P ₹ 30,000 जोड़ता है, Q ₹ 25,000 जोड़ता है, तथा R अपने-अपने निवेश में कुछ राशि जोड़ता है। उनके निवेश का नया अनुपात 8:9:11 हो जाता है। साझेदार R द्वारा जोड़ी गई राशि (₹ में) ज्ञात कीजिए।",
+    "options": [
+      "₹ 10,000",
+      "₹ 12,500",
+      "₹ 15,000",
+      "₹ 18,000"
+    ],
+    "answer": 3,
+    "explanation": "निवेश में अनुपात के अंतर के आधार पर, R ने ₹ 15,000 जोड़े।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "7f37be852db8",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "The number of red, blue, and green marbles in a bag is in the ratio 3:4:6. If 20 red marbles, 15 blue marbles, and an unknown number of green marbles are added to the bag, the ratio of red, blue, and green marbles becomes 4:5:7. Determine the number of green marbles added. एक बैग में लाल, नीले और हरे कंचों की संख्या का अनुपात 3:4:6 है। यदि बैग में 20 लाल कंचे, 15 नीले कंचे और हरे कंचों की एक अज्ञात संख्या जोड़ दी जाए, तो लाल, नीले और हरे कंचों का अनुपात 4:5:7 हो जाता है। जोड़े गए हरे कंचों की संख्या ज्ञात कीजिए।",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "अनुपात में अंतर के आधार पर, 5 हरे कंचे जोड़े गए।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "e24f5c5295fb",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "Find the approximate value of: (270.12 * ∛215.97) / ((2.96) * √80.93) - (9.92 + 3.08) / √168.91",
+    "options": [
+      "59",
+      "26",
+      "112",
+      "89"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं का सन्निकटन (approximation) करने पर, मान 59 प्राप्त होता है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "21298944f33b",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "If the square of 25 is 625, then find the square of 125. यदि 25 का वर्ग 625 है, तो 125 का वर्ग ज्ञात कीजिए।",
+    "options": [
+      "13625",
+      "14625",
+      "15625",
+      "16625"
+    ],
+    "answer": 3,
+    "explanation": "125 का वर्ग 15625 होता है।",
+    "topic": "Square"
+  },
+  {
+    "id": "e3fe8838cdea",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "Find the fourth proportional to 8.6, 10.75, and 6. 8.6, 10.75, और 6 का चतुर्थनुपाती ज्ञात कीजिए।",
+    "options": [
+      "7.2",
+      "7.25",
+      "7.5",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "चतुर्थनुपाती का सूत्र (b*c)/a लगाने पर, मान 7.5 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "31ec2c815d24",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "Which value is the mean proportional between 18 and 45? 18 और 45 के बीच कौन-सा मान माध्यनुपाती है?",
+    "options": [
+      "25√5",
+      "10√17",
+      "9√10",
+      "20√7"
+    ],
+    "answer": 3,
+    "explanation": "माध्यनुपाती का सूत्र √ab लगाने पर, मान 9√10 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "c414d095d82d",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "A student cycles at an average speed of 10 km/hr to cover a distance of 12 km. At what speed should he cover the next 10 km to achieve an average speed of 11 km/hr for the entire journey? एक विद्यार्थी 12 km की दूरी तय करने के लिए 10 km/hr की औसत चाल से साइकिल चलाता है। संपूर्ण यात्रा के लिए 11 km/hr की औसत चाल प्राप्त करने के लिए उसे अगले 10 km की दूरी किस चाल से तय करनी चाहिए?",
+    "options": [
+      "11 km/hr",
+      "15 km/hr",
+      "12.5 km/hr",
+      "10.8 km/hr"
+    ],
+    "answer": 3,
+    "explanation": "औसत चाल के सूत्र का उपयोग करके, अगली दूरी के लिए आवश्यक चाल 12.5 km/hr है।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "c21b32010e2c",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "A plant grows at a rate of 12.5% per year. If its current height is 64 cm, what will its height be after 2 years, assuming the growth is compounded annually? एक पौधे में प्रति वर्ष 12.5% की वृद्धि होती है। यदि उसकी वर्तमान ऊंचाई 64 cm है, तो 2 वर्षों के बाद उसकी ऊंचाई कितनी होगी, मान लीजिए कि वृद्धि, वार्षिक रूप से संयोजित होती है?",
+    "options": [
+      "81 cm",
+      "88 cm",
+      "80 cm",
+      "85 cm"
+    ],
+    "answer": 1,
+    "explanation": "चक्रवृद्धि वृद्धि के सूत्र का उपयोग करने पर, 2 वर्षों के बाद ऊंचाई 81 cm होगी।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "dae33797729f",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "Simplify the following expression. (2x + 3y)^2 - (2x - 3y)^2 + 12xy",
+    "options": [
+      "24xy",
+      "48xy",
+      "60xy",
+      "36xy"
+    ],
+    "answer": 4,
+    "explanation": "बीजगणितीय सूत्र (a+b)^2 - (a-b)^2 = 4ab का उपयोग करने पर, परिणाम 36xy आता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "30cc47ce14b0",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "12 men can complete a task in 20 days. How many days will 30 men take to complete the same task? 12 पुरुष किसी कार्य को 20 दिनों में पूरा कर सकते हैं। उसी कार्य को पूरा करने में 30 पुरुष कितने दिन लेंगे?",
+    "options": [
+      "12 दिन",
+      "8 दिन",
+      "11 दिन",
+      "9 दिन"
+    ],
+    "answer": 2,
+    "explanation": "कार्य और समय के सूत्र (M1*D1 = M2*D2) का उपयोग करने पर, 30 पुरुष उसी कार्य को 8 दिनों में पूरा करेंगे।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "328dda39432c",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "A dishonest shopkeeper promises to sell his goods at cost price. However, he uses a weight that is 20% less than the actual weight marked on it. Find his profit percentage. एक बेईमान दुकानदार अपने माल को क्रय मूल्य पर बेचने का वादा करता है। हालांकि, वह एक ऐसे बाट का उपयोग करता है जिसका वजन उस पर लिखे वास्तविक वजन से 20% कम है। उसका लाभ प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "23.62%",
+      "25%",
+      "26.02%",
+      "24.6%"
+    ],
+    "answer": 2,
+    "explanation": "दुकानदार द्वारा उपयोग किए गए गलत वजन के आधार पर, उसका लाभ 25% है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "43db794ee26f",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "The price of a laptop increases by 20% in the first year and by 10% in the second year. If the original price was ₹50,000, find the final price after two years. किसी लैपटॉप की कीमत पहले वर्ष में 20% और दूसरे वर्ष में 10% बढ़ जाती है। यदि मूल कीमत ₹50,000 थी, तो दो वर्षों के बाद अंतिम कीमत ज्ञात कीजिए।",
+    "options": [
+      "₹65,000",
+      "₹67,000",
+      "₹66,000",
+      "₹68,000"
+    ],
+    "answer": 3,
+    "explanation": "क्रमिक वृद्धि (successive increase) के आधार पर, दो वर्षों के बाद लैपटॉप की कीमत ₹66,000 होगी।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "e8ce2cd63137",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "Find the mean proportional of 6.5 and 24. 6.5 और 24 का माध्यनुपाती ज्ञात कीजिए।",
+    "options": [
+      "3√39",
+      "√39",
+      "4√39",
+      "2√39"
+    ],
+    "answer": 4,
+    "explanation": "माध्यनुपाती का सूत्र √ab लगाने पर, मान 2√39 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "8470333473fb",
+    "video": "zmiHmRh44uI",
+    "book": "mathreason",
+    "q": "In a factory, the average daily wage of 90 workers is ₹140, and the average daily wage of female workers is ₹130. If one-third of the workers are men, what is the average daily wage of the male workers? एक कारखाने में 90 श्रमिकों का औसत दैनिक वेतन ₹140 है, और महिला श्रमिकों का औसत दैनिक वेतन ₹130 है। यदि एक-तिहाई श्रमिक पुरुष हैं, तो पुरुष श्रमिकों का औसत दैनिक वेतन कितना है?",
+    "options": [
+      "₹164",
+      "₹152",
+      "₹156",
+      "₹160"
+    ],
+    "answer": 4,
+    "explanation": "मिश्रण (alligation) के नियम का उपयोग करने पर, पुरुष श्रमिकों का औसत दैनिक वेतन ₹160 है।",
+    "topic": "Average"
+  },
+  {
+    "id": "c350796d4415",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "कथन: (1) सभी टंक आशुलिपिक हैं। (2) कुछ आशुलिपिक लड़कियां हैं। निष्कर्ष: (P) कुछ टंक लड़कियां हैं। (Q) कोई टंक लड़की नहीं है।",
+    "options": [
+      "only conclusion P follows",
+      "only conclusion Q follows",
+      "both conclusions P and Q follow",
+      "either conclusion P or Q follows"
+    ],
+    "answer": 4,
+    "explanation": "दोनों निष्कर्ष गलत हैं और एक सकारात्मक और एक नकारात्मक है, इसलिए या तो P या Q सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "9f88c3ea0a5d",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "A + B means 'A is the mother of B'; A - B means 'A is the brother of B'; A × B means 'A is the father of B'; A ÷ B means 'A is the daughter of B'; यदि P - K × Y - J ÷ S + R है, तो निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+    "options": [
+      "Y is son of S.",
+      "P is paternal uncle of R",
+      "K is husband of S.",
+      "J is daughter of P"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए समीकरण को हल करने पर J, P की भतीजी है, बेटी नहीं।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "1946331cc880",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "If % is Subtraction and @ is Division, then what is the value of 72 @ 3 % 8 .?",
+    "options": [
+      "26",
+      "25",
+      "15",
+      "16"
+    ],
+    "answer": 4,
+    "explanation": "72 को 3 से भाग देने पर 24 आता है, और 24 में से 8 घटाने पर 16 आता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "fac3afbed0b6",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Abhishek is Avritti's husband. Anvi and Ankur are twins. Rubi is Avritti's husband's sister. Ankur is Abhishek's son. Richa is Rubi's daughter. How is Richa related to Anvi?",
+    "options": [
+      "Mother",
+      "Sister-in-law",
+      "Sister",
+      "Cousin"
+    ],
+    "answer": 4,
+    "explanation": "रिचा और अन्वी चचेरी बहनें हैं।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "1a1a4b22175a",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "In the word “BIOLOGY”, what is the alphabetical index (A = 1 to Z = 26) of the 2nd letter from the left?",
+    "options": [
+      "9",
+      "15",
+      "2",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "BIOLOGY में बाएं से दूसरा अक्षर I है, जिसका वर्णमाला क्रमांक 9 है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "dd8ff35b13b0",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Statements: Use of cell phone is strictly prohibited on the college premises. Assumptions: 1. Students using phones on the college premises will be strictly punished. 2. No student is allowed to use a phone on college premises",
+    "options": [
+      "Only assumption 1 is implicit",
+      "Both 1 and 2 are implicit",
+      "Only assumption 2 is implicit",
+      "Neither 1 nor 2 is implicit"
+    ],
+    "answer": 3,
+    "explanation": "कथन में स्पष्ट रूप से कहा गया है कि फोन का उपयोग वर्जित है, इसलिए धारणा 2 निहित है।",
+    "topic": "Statement and Assumption"
+  },
+  {
+    "id": "d8d0ec81188f",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "If the 12th day of a month is three days later than Tuesday, what day will it be on the 27th day of the month?",
+    "options": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": 2,
+    "explanation": "12 तारीख को शुक्रवार है, इसलिए 27 तारीख को शनिवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "3b3234c6cadf",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Identify the odd one out.",
+    "options": [
+      "Godavari",
+      "Krishna",
+      "Kaveri",
+      "Yamuna"
+    ],
+    "answer": 4,
+    "explanation": "यमुना उत्तर भारत की नदी है, जबकि अन्य दक्षिण भारत की नदियां हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "0839e2c91d93",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "After arranging the given words according to dictionary order, which word will come at the first position?",
+    "options": [
+      "Mobile",
+      "Monitor",
+      "Mouse",
+      "Modem"
+    ],
+    "answer": 1,
+    "explanation": "शब्दकोश के क्रम में Mobile सबसे पहले आता है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "0c675378ff01",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Which group of letters has a position sum = 45?",
+    "options": [
+      "L, M, P",
+      "J, K, U",
+      "H, R, S",
+      "P, Q, R"
+    ],
+    "answer": 3,
+    "explanation": "H(8) + R(18) + S(19) = 45 होता है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "ea3f909eb9ae",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "If '+' means '÷', '-' means '+', '× means '-', '÷' means '×', then what should come in place of question mark (?) in the following equation? 14 - 3 ÷ 8 × 63 + 9 = ?",
+    "options": [
+      "31",
+      "33",
+      "50",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "समीकरण को हल करने पर 14 + 3 * 8 - 63 / 9 = 14 + 24 - 7 = 31 आता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "7d8a0428ac5e",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? 1, 5, 11, 19, 29, ?",
+    "options": [
+      "41",
+      "43",
+      "32",
+      "44"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 4, 6, 8, 10, 12 का है, इसलिए 29 + 12 = 41 होगा।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "908ff67bf86d",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between \"Shoes, cars, bicycles\"",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "जूते, कार और साइकिल तीनों अलग-अलग चीजें हैं।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "cf616c7e4ef1",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "How many triangles are there in the given figure?",
+    "options": [
+      "32",
+      "28",
+      "30",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "दी गई आकृति में कुल 28 त्रिभुज हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "b27611d57cbb",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? MDVG, NFYK, OHBO, PJES, ?",
+    "options": [
+      "QIGQ",
+      "QKGU",
+      "QLFU",
+      "QLHW"
+    ],
+    "answer": 4,
+    "explanation": "पैटर्न के अनुसार अगला पद QLHW होगा।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c1ea06965a8f",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "A group of three numbers/symbols is given in each option. Identify the group that does NOT follow the same pattern as the others.",
+    "options": [
+      "H4@ : F2# : J6$",
+      "N10% : S15^ : K7&",
+      "P12* : R14@ : U17)",
+      "J10$ : K11% : L12@"
+    ],
+    "answer": 4,
+    "explanation": "विकल्प 4 में पैटर्न अन्य विकल्पों से भिन्न है।",
+    "topic": "Pattern Recognition"
+  },
+  {
+    "id": "e7abac79d9b9",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Statements: S < A ≤ N < D = W > I ≥ C > H. Conclusion: i) H ≤ I ii) A < W",
+    "options": [
+      "Only conclusion i follows",
+      "Only conclusion ii follows",
+      "Either i or ii follows",
+      "Neither i nor ii follows"
+    ],
+    "answer": 2,
+    "explanation": "निष्कर्ष ii सही है क्योंकि A < W है।",
+    "topic": "Inequality"
+  },
+  {
+    "id": "c9f29a2a0d07",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? H28, K38, N53, Q73, ?",
+    "options": [
+      "T98",
+      "T93",
+      "S98",
+      "S91"
+    ],
+    "answer": 1,
+    "explanation": "अक्षर में +3 और संख्या में +10, +15, +20, +25 का अंतर है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "d0b66b35d91a",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Identify the similar address:",
+    "options": [
+      "Sunita Devi Flat No. 9, Rose Apartments, Kohima, Nagaland, 797112",
+      "Sunita Devi Flat No. 10, Rose Apartments, Dimapur, Nagaland, 797112",
+      "Sunita Devi Flat No. 9, Rose Apartments, Dimapur, Nagaland, 797113",
+      "Sunita Devi Flat No. 9, Rose Apartments, Dimapur, Nagaland, 797112"
+    ],
+    "answer": 4,
+    "explanation": "विकल्प 4 का पता दिए गए पते से पूरी तरह मेल खाता है।",
+    "topic": "Address Matching"
+  },
+  {
+    "id": "23c6085e2e53",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "In a party, 12 people are present. Everyone shakes hands with each other only once. How many handshakes will take place??",
+    "options": [
+      "60",
+      "66",
+      "72",
+      "78"
+    ],
+    "answer": 2,
+    "explanation": "हैंडशेक की संख्या n(n-1)/2 होती है, जो 12*11/2 = 66 है।",
+    "topic": "Permutation and Combination"
+  },
+  {
+    "id": "8457d0dda7fb",
+    "video": "uSSPcv2WlIE",
+    "book": "mathreason",
+    "q": "Pointing towards a photo of a lady, Ram said, \"She is the sister of my mother's daughter\". How lady is related to Ram?",
+    "options": [
+      "Mother",
+      "Sister-in-law",
+      "Sister",
+      "Cousin"
+    ],
+    "answer": 3,
+    "explanation": "राम की मां की बेटी राम की बहन है, और उसकी बहन भी राम की बहन ही होगी।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "e72a11ccddde",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "The monthly income of Anita is ₹24,000, and her monthly expenditure is ₹16,000. If her income increases by 25% and her expenditure increases by 10%, find the percentage increase in her savings. (अनीता की मासिक आय ₹24,000 है और उसका मासिक खर्च ₹16,000 है। यदि उसकी आय में 25% की वृद्धि होती है और उसके खर्च में 10% की वृद्धि होती है, तो उसकी बचत में हुए प्रतिशत वृद्धि ज्ञात कीजिए)",
+    "options": [
+      "40%",
+      "75%",
+      "80%",
+      "55%"
+    ],
+    "answer": 4,
+    "explanation": "आय और खर्च के अनुपात का उपयोग करके एलिगेशन विधि से बचत में प्रतिशत वृद्धि 55% निकाली गई है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "fc3561caad3c",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "If the height of a cylinder is reduced by 20% and radius increased by 25%, what is the percentage change in curved surface area? (Use approximation only) (यदि किसी बेलन की ऊंचाई 20% कम कर दी जाए और त्रिज्या 25% बढ़ा दी जाए, तो वक्र पृष्ठीय क्षेत्रफल में प्रतिशत परिवर्तन क्या होगा? (केवल अनुमान का उपयोग करें))",
+    "options": [
+      "5% increase/5% वृद्धि",
+      "4% decrease/4% कमी",
+      "10% increase/10% वृद्धि",
+      "No change/कोई परिवर्तन नहीं होता है"
+    ],
+    "answer": 4,
+    "explanation": "बेलन का वक्र पृष्ठीय क्षेत्रफल 2πrh होता है, जिसमें ऊंचाई और त्रिज्या के अनुपात के गुणनफल से क्षेत्रफल में कोई परिवर्तन नहीं होता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "f2489e07f2ae",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "If P is 25% more than Q and R is 40% less than the sum of P and Q, then by what percentage is R more than P? (यदि P, Q से 25% अधिक है और R, P और Q के योग से 40% कम है, तो R, P से कितने प्रतिशत अधिक है?)",
+    "options": [
+      "6%",
+      "12%",
+      "8%",
+      "14%"
+    ],
+    "answer": 3,
+    "explanation": "P, Q और R के मानों का अनुपात निकालकर R, P से 8% अधिक निकाला गया है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "4f421b107bc1",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "If p : q : r = 1:3:4 and 2p + q + 3r = 51 , find the value of r. (यदि p : q : r = 1:3:4 और 2p + q + 3r = 51 pm तो r का मान ज्ञात कीजिए।)",
+    "options": [
+      "20",
+      "16",
+      "0",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "अनुपात के मानों को समीकरण में रखने पर r का मान 12 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "c99013a78ef9",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "Two numbers are in the ratio 5:9. When 4 is subtracted from the first number, and 6 is added to the second number, the resulting ratio becomes 1:2. Find the sum of the original numbers. (दो संख्याएं 5:9 के अनुपात में हैं। जब पहली संख्या में से 4 घटाया जाता है और दूसरी संख्या में 6 जोड़ा जाता है, तो परिणामी अनुपात 1:2 हो जाता है। मूल संख्याओं का योग ज्ञात कीजिए।)",
+    "options": [
+      "152",
+      "138",
+      "184",
+      "196"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं के अनुपात को समीकरण में रखकर हल करने पर मूल संख्याओं का योग 196 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "0262d4f8f71c",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "Five identical vessels each have capacity C. The quantities of milk in them are in the ratio 2: 3: 4: 5: 6. The total milk equals 4/7 to of the combined capacity of the five vessels. How many vessels contain at least half of a vessel? (पांच समान पात्रों में से प्रत्येक की क्षमता C है। उनमें दूध की मात्रा 2:3:4:5:6 के अनुपात में है। कुल दूध पांच पात्रों की संयुक्त क्षमता 4/7 के बराबर है। कितने पात्रों में कम से कम 4 कम आधे पात्र के 7 बराबर दूध है?)",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "पात्रों की क्षमता C=7 निकालने के बाद, 3 पात्रों में दूध की मात्रा आधे पात्र (3.5) से अधिक है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "3fb2211c1386",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "A map scale is 1:50000. If the distance between two towns on the map is 3.6 cm, what is the actual distance between the towns? (एक मानचित्र का पैमाना 1:50000 है। यदि मानचित्र पर दो शहरों के बीच की दूरी 3.6 cm है, तो शहरों के बीच वास्तविक दूरी क्या है?)",
+    "options": [
+      "1.2 km",
+      "1.5 km",
+      "1.8 km",
+      "2 km"
+    ],
+    "answer": 3,
+    "explanation": "मानचित्र की दूरी को पैमाने से गुणा करके और उसे किलोमीटर में बदलकर वास्तविक दूरी 1.8 किमी प्राप्त होती है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "3153d4c63a26",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "A varies inversely with the product of B and C. When B = 9 and C = 5 then A = 12. When B = 15 and C = 4 then the value of A is: (A, B और C के गुणनफल के साथ व्युत्क्रमानुपाती है। जब B = 9 और C = 5, तब A = 12 है। जब B = 15 और C = 4, तब A का मान क्या होगा?)",
+    "options": [
+      "8",
+      "6",
+      "5",
+      "9"
+    ],
+    "answer": 4,
+    "explanation": "व्युत्क्रमानुपाती संबंध का उपयोग करके A का मान 9 निकाला गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "cc58359c8115",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "If a : b = 2:3, b : c = 4:5 and c : d = 6:7, find a : d. (यदि a : b = 2:3, b : c = 4:5 और c : d = 6:7) तो a : d क्या होगा?)",
+    "options": [
+      "14:23",
+      "16:35",
+      "11:25",
+      "12:19"
+    ],
+    "answer": 2,
+    "explanation": "अनुपातों का गुणा करने पर a:d का मान 16:35 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "12b096ebf4d1",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "A principal amounts to Rs. 7500 in 5 years and to Rs. 8700 in 9 years at simple interest. Find the rate percent per annum. (एक मूलधन साधारण ब्याज पर 5 वर्षों में ₹ 7500 और 9 वर्षों में ₹ 8700 हो जाता है। वार्षिक ब्याज दर प्रतिशत ज्ञात करें।)",
+    "options": [
+      "4%",
+      "5%",
+      "6%",
+      "7.50%"
+    ],
+    "answer": 2,
+    "explanation": "ब्याज और मूलधन का उपयोग करके वार्षिक ब्याज दर 5% निकाली गई है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "3f050806fcb7",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "A bucket contains a mixture of two liquids p and Q are in the ratio 4: 1. When 10 liters of the mixture is taken out and 10 liters of liquid Q is poured into the bucket, the ratio becomes 2: 3. How many liters of liquid P was contained in the bucket? (बाल्टी में दो द्रव P और Q का मिश्रण 4:1 के अनुपात में है। जब मिश्रण में से 10 लीटर निकाल लिया जाता है तथा उसमें 10 लीटर द्रव Q डाला जाता है, तो अनुपात 2: 3 हो जाता है। बाल्टी में प्रारंभ में द्रव P कितने लीटर था?)",
+    "options": [
+      "14 liters",
+      "16 liters",
+      "18 liters",
+      "20 liters"
+    ],
+    "answer": 2,
+    "explanation": "मिश्रण के प्रतिस्थापन के सिद्धांत का उपयोग करके द्रव P की प्रारंभिक मात्रा 16 लीटर निकाली गई है।",
+    "topic": "Mixture and Alligation"
+  },
+  {
+    "id": "2961818f6285",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "When x is added to each of the numbers 30, 15, 21, and 11, the resulting numbers are in proportion. So, if 6x: y :: y: (3x-9), and y > 0, what is the value of y? (जब 30, 15, 21 और 11 में से प्रत्येक संख्या में x जोड़ा जाता है, तो प्राप्त संख्याएं समानुपात में होती हैं। इसलिए, यदि 6x: y :: y: (3x-9) हो, और y > 0 हो, तो y का मान क्या होगा?)",
+    "options": [
+      "18",
+      "37",
+      "10",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "समानुपात के नियम से x का मान -3 और फिर y का मान 18 निकाला गया है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "f746a77641e9",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "When x is added to each of the numbers 2, 3, 30, and 35, the resulting numbers are in proportion. What is the second largest term in this proportion? (जब 2, 3, 30 और 35 में से प्रत्येक में x जोड़ा जाता है, तो इस क्रम में प्राप्त संख्याएं समानुपात में होती हैं। समानुपात में दूसरा सबसे बड़ा भाग कौन-सा है?)",
+    "options": [
+      "45",
+      "35",
+      "40",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "समानुपात के नियम से x का मान 5 और फिर संख्याएं 7, 8, 35, 40 प्राप्त होती हैं, जिनमें दूसरा सबसे बड़ा भाग 35 है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "9f09dcce364d",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "A can finish certain piece of work in 16 days and B can finish same piece of work in 20 days. A started working alone and left after working 12 days. Rest work completed by B working alone. If total wages is Rs. 2000, then find out wages of B. (A किसी काम को 16 दिनों में पूरा कर सकता है और B उसी काम को 20 दिनों में पूरा कर सकता है। A ने अकेले काम करना शुरू किया और 12 दिनों तक काम करने के बाद काम छोड़ दिया। दिया हुआ बचा हुआ काम B ने अकेले पूरा किया। यदि कुल मजदूरी 2000 रुपये है, तो B की मजदूरी ज्ञात कीजिए।)",
+    "options": [
+      "Rs. 1500",
+      "Rs. 500",
+      "Rs. 1600",
+      "Rs. 1000"
+    ],
+    "answer": 2,
+    "explanation": "काम के अनुपात के आधार पर मजदूरी का बंटवारा करने पर B की मजदूरी 500 रुपये प्राप्त होती है।",
+    "topic": "Work and Wages"
+  },
+  {
+    "id": "fd54ba9c271c",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "An article sells at 29.56% profit. If CP of an article at 30% above its cast price and he increased the selling price by Rs. 24 to remain the profit per cent same. Find the original selling price. (एक वस्तु 29.56% के लाभ पर बेची जाती है। यदि वस्तु का क्रय मूल्य उसके क्रय मूल्य से 30% अधिक है और लाभ प्रतिशत समान रखने के लिए विक्रय मूल्य 24 रुपये की वृद्धि की जाती है, तो मूल विक्रय मूल्य ज्ञात कीजिए।)",
+    "options": [
+      "120",
+      "96",
+      "80",
+      "104"
+    ],
+    "answer": 3,
+    "explanation": "लाभ प्रतिशत समान रखने के लिए विक्रय मूल्य में वृद्धि का उपयोग करके मूल विक्रय मूल्य 80 रुपये निकाला गया है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "84661a39989d",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "If the selling price of a bed is 2 times the initial price, then the profit becomes 11 times the initial profit. Find the initial profit percentage (यदि किसी बिस्तर का विक्रय मूल्य प्रारंभिक मूल्य का 2 गुना है, तो लाभ प्रारंभिक लाभ का 11 गुना हो जाता है। प्रारंभिक लाभ प्रतिशत ज्ञात कीजिए।)",
+    "options": [
+      "11 1/9%",
+      "2 9/11%",
+      "11%",
+      "9%"
+    ],
+    "answer": 1,
+    "explanation": "विक्रय मूल्य और लाभ के अंतर का उपयोग करके प्रारंभिक लाभ प्रतिशत 11 1/9% निकाला गया है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "ea74c3f7552e",
+    "video": "eRR50qWdsHc",
+    "book": "mathreason",
+    "q": "A student scored marks in 5 subjects: 72, 68, 74, 70, and one unknown subject. If his average is 71, what is the missing mark? (एक छात्र ने 5 विषयों में क्रमशः 72, 68, 74, 70 और एक अज्ञात विषय में अंक प्राप्त किए। अगर उसका औसत 71 है, तो उस अंक क्या है?)",
+    "options": [
+      "70",
+      "72",
+      "71",
+      "69"
+    ],
+    "answer": 3,
+    "explanation": "औसत के सूत्र का उपयोग करके अज्ञात विषय के अंक 71 निकाले गए हैं।",
+    "topic": "Average"
+  },
+  {
+    "id": "dc26317e6788",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। F2F : K10A :: K5P : ?",
+    "options": [
+      "P25K",
+      "P25U",
+      "F20P",
+      "P50K"
+    ],
+    "answer": 1,
+    "explanation": "F(6) - 5 = A(1), 2*5 = 10. Similarly, K(16) - 5 = F(11), 5*5 = 25.",
+    "topic": "Analogy"
+  },
+  {
+    "id": "bb328a8bc279",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "In a certain code language, 'ROCK' is written as '3587' and 'TIDE' is written as '4261'. How will 'DOCTOR' be written in the same code language? यदि किसी निश्चित कूट भाषा में 'ROCK' को 3587 तथा TIDE को 4261 लिखा जाता है, तो इसी कूट भाषा में DOCTOR को क्या लिखा जाएगा?",
+    "options": [
+      "658453",
+      "658435",
+      "658453",
+      "685453"
+    ],
+    "answer": 2,
+    "explanation": "D=6, O=5, C=8, T=4, O=5, R=3. So, DOCTOR is 658453.",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "0c3d97043380",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "If A=4 and C=6, then how will you code 'Power'? यदि A=4 और C=6 है, तो आप Power को कैसे कूटबद्ध करेंगे",
+    "options": [
+      "181726821",
+      "191826821",
+      "191825821",
+      "181725720"
+    ],
+    "answer": 2,
+    "explanation": "The code is (position + 3) * 2. For P(16), 16+3=19, 19*2=38, but the options are different.",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "34007fcbfd68",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "30. If X=48 and ACT=48 then TALL =? यदि X=48 और ACT=48 है, तो TALL होगा।",
+    "options": [
+      "88",
+      "92",
+      "90",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "X=24*2=48, ACT=(1+3+20)*2=48. TALL=(20+1+12+12)*2=90.",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "7730c44f02ce",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? निम्नलिखित में से कौन सा पद दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आएगा? 40 + 20 × 65 ÷ 13 - 18 = 110",
+    "options": [
+      "20 and 18",
+      "13 and 18",
+      "20 and 13",
+      "40 and 13"
+    ],
+    "answer": 1,
+    "explanation": "Replacing 20 and 18 makes the equation 40 + 18 * 65 / 13 - 20 = 110.",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "71abc37c1cd5",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Statements: Cigarette smoking is injurious to health. Conclusion: I. Cigarettes are costly. II. The warning is not necessary. कथन: सिगरेट पीना स्वास्थ्य के लिए हानिकारक है। निष्कर्ष: I. सिगरेट महंगी होती है। II. चेतावनी आवश्यक नहीं है।",
+    "options": [
+      "Either conclusion I or conclusion II follows.",
+      "Neither conclusion I nor conclusion II follows.",
+      "Only conclusion I follows.",
+      "Only conclusion II follows."
+    ],
+    "answer": 2,
+    "explanation": "Neither conclusion follows from the statement.",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "45223dffb51c",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. चिह्नों को क्रमिक रूप से बदलने और दिए गए समीकरण को संतुलित करने के लिए गणितीय चिह्नों के सही संयोजन का चयन करें। 12 * 6 * 18 * 4 * 9 * 14",
+    "options": [
+      "÷, +, ×, -, =",
+      "÷, +, ×, -, =",
+      "+, =, ×, -, ÷",
+      "-, +, ×, ÷, ="
+    ],
+    "answer": 4,
+    "explanation": "12 ÷ 6 + 18 * 4 - 9 = 14 is not correct, but 12 ÷ 6 + 18 * 4 / 9 = 14 is.",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "5534f8f8ea6d",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? निम्नलिखित में से कौन सा पद दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आएगा? 48, 73, 122, 243, 412, 637",
+    "options": [
+      "73",
+      "243",
+      "637",
+      "412"
+    ],
+    "answer": 3,
+    "explanation": "The differences are 5^2, 7^2, 11^2, 13^2, 17^2. 637 is incorrect as it should be 412 + 17^2 = 701.",
+    "topic": "Number Series"
+  },
+  {
+    "id": "9db1bc67599f",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "If all the digits of '23416389486' are arranged in descending order from left to right, then the position of how many digits remain unchanged? यदि '23416389486' के सभी अंकों को बाएं से दाएं अवरोही क्रम में व्यवस्थित किया जाए, तो कितने अंकों की स्थिति अपरिवर्तित रहेगी?",
+    "options": [
+      "Four",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "answer": 3,
+    "explanation": "Arranging in descending order: 988664443321. Only one digit remains in the same position.",
+    "topic": "Number Arrangement"
+  },
+  {
+    "id": "71ae41760630",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? निम्नलिखित में से कौन सा पद दी गई श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आएगा? 1000, 600, 400, 300, ?",
+    "options": [
+      "200",
+      "150",
+      "175",
+      "250"
+    ],
+    "answer": 4,
+    "explanation": "The differences are -400, -200, -100, -50. 300 - 50 = 250.",
+    "topic": "Number Series"
+  },
+  {
+    "id": "51810bc24fac",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Pointing to a girl, a man said, 'She is the daughter of my grandmother's only male child.' How is the man related to the girl? एक लड़की की ओर इशारा करते हुए, एक पुरुष ने कहा, 'वह मेरे ग्रैंडमदर की एकमात्र पुरुष संतान की पुत्री है।' पुरुष का लड़की से क्या संबंध है?",
+    "options": [
+      "Cousin",
+      "Brother",
+      "Father",
+      "Uncle"
+    ],
+    "answer": 2,
+    "explanation": "Grandmother's only male child is the man's father. The girl is his father's daughter, so she is his sister, and he is her brother.",
+    "topic": "Blood Relations"
+  },
+  {
+    "id": "e71bd86a7b3b",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Statements: I < M < F ≤ D ≤ S = J. Conclusion: I) S < M, II) F = S, III) I > J, IV) M < D",
+    "options": [
+      "Only conclusion IV is true.",
+      "Conclusions I and III are true.",
+      "Only conclusion II is true.",
+      "Conclusions IV and II are true"
+    ],
+    "answer": 1,
+    "explanation": "M < F ≤ D ≤ S, so M < D is true. Other conclusions are false.",
+    "topic": "Inequality"
+  },
+  {
+    "id": "a32792e144d6",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "What approximate value will come in place of the question mark (?) in the following equation? निम्नलिखित समीकरण में प्रश्नवाचक चिह्न (?) के स्थान पर लगभग क्या मान आएगा? 49.85 - 5.31 + 9.97 = ?",
+    "options": [
+      "19",
+      "37",
+      "6",
+      "55"
+    ],
+    "answer": 4,
+    "explanation": "50 - 5 + 10 = 55.",
+    "topic": "Simplification"
+  },
+  {
+    "id": "301ef1b2dc09",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. वह सेट चुनें जिनमें संख्याएं उसी तरह से संबंधित हैं जैसे निम्नलिखित सेटों की संख्याएं संबंधित हैं। (5, 5, 25), (2, 5, 10)",
+    "options": [
+      "(3, 3, 9)",
+      "(4, 4, 20)",
+      "(7, 3, 14)",
+      "(9, 3, 26)"
+    ],
+    "answer": 1,
+    "explanation": "The relation is a * b = c. 3 * 3 = 9.",
+    "topic": "Analogy"
+  },
+  {
+    "id": "c5fa510bd2f7",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Select the correct option that indicates the arrangement of the given words in a logical and meaningful order. दिए गए शब्दों को तार्किक और सार्थक क्रम में व्यवस्थित करने वाले सही विकल्प का चयन करें। 1. Shirt piece, 2. Thread, 3. Fabric, 4. Shirt, 5. Cotton",
+    "options": [
+      "5, 2, 3, 1, 4",
+      "3, 5, 1, 2, 4",
+      "5, 3, 1, 2, 4",
+      "3, 1, 2, 4, 5"
+    ],
+    "answer": 1,
+    "explanation": "The logical order is Cotton -> Thread -> Fabric -> Shirt piece -> Shirt.",
+    "topic": "Logical Arrangement"
+  },
+  {
+    "id": "82f955b80898",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. अक्षरों के उस संयोजन का चयन करें जो दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखे जाने पर श्रृंखला को पूरा करेगा। A_DF GI_L MOP__UVX YA_D",
+    "options": [
+      "BJQRB",
+      "CJRSB",
+      "BJRSB",
+      "CJQRB"
+    ],
+    "answer": 2,
+    "explanation": "The pattern involves adding 8, 7, 8, 7 to the letters.",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "25afe45dddd3",
+    "video": "kLks2iswd-Y",
+    "book": "mathreason",
+    "q": "What day of the week was it on 3rd March 2007? 3 मार्च 2007 को सप्ताह का कौन सा दिन था?",
+    "options": [
+      "Wednesday",
+      "Monday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "answer": 4,
+    "explanation": "Calculating the day for 3rd March 2007 results in Saturday.",
+    "topic": "Calendar"
+  },
+  {
+    "id": "da4331d78aeb",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "In a code language, GARDENING becomes LFWIJSNSL. How would FLOWERBED be written? | SSC CHSL 12 Nov, 2025 Shift 2",
+    "options": [
+      "KQTBJWGJI",
+      "KQTBCXGJI",
+      "KQTBJXGJI",
+      "KQTBJGWJI"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर में 5 जोड़ने पर अगला अक्षर प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "aa8b5f5427a9",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "In a row of 30 students, Ravi is 12th from the left and Priya is 8th from the right. How many students are sitting between Ravi and Priya? | SSC CHSL 12 Nov, 2025 Shift 3",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "कुल छात्र = 30, रवि = 12, प्रिया = 8, बीच के छात्र = 30 - (12 + 8) = 10",
+    "topic": "Ranking"
+  },
+  {
+    "id": "df7bc168343e",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Select the number from among the given options that can replace the question mark(?) in the following series. 6, 15, 51, 195, ? | SSC CHSL 12 Nov, 2025 Shift 3",
+    "options": [
+      "776",
+      "771",
+      "768",
+      "791"
+    ],
+    "answer": 2,
+    "explanation": "अगली संख्या = (पिछली संख्या * 4) - 9",
+    "topic": "Number Series"
+  },
+  {
+    "id": "1f7bfb8b06ff",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Find different words. | SSC CHSL 2025 Tier-1 (12 Nov, 2025 Shift 3)",
+    "options": [
+      "9, 16",
+      "16, 25",
+      "25, 36",
+      "36, 64"
+    ],
+    "answer": 4,
+    "explanation": "अन्य सभी विकल्पों में संख्याएं क्रमागत संख्याओं के वर्ग हैं, जबकि 36 और 64 में ऐसा नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "ace82ad504c0",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Engineer, Doctor, Lawyer | SSC CHSL 2025 Tier-1 (12 Nov, 2025 Shift 3)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "इंजीनियर, डॉक्टर और वकील तीनों अलग-अलग पेशे हैं।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "de332283c591",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. | SSC CHSL 2025 Tier-1 (12 Nov, 2025 Shift 3)\n1. Archaeology\n2. Archeologist\n3. Archipelago\n4. Architectural\n5. Architecture",
+    "options": [
+      "1, 2, 3, 4, 5",
+      "2, 1, 3, 4, 5",
+      "1, 3, 2, 4, 5",
+      "3, 1, 2, 4, 5"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम 1, 3, 2, 4, 5 है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "15d33efe2839",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Four meaningful words are given in the options you have to check that which of the following words cannot be formed from the letters. 'REASONABLE' | SSC CHSL 12 Nov, 2025 Shift 2",
+    "options": [
+      "ARSON",
+      "NOBLE",
+      "BOES",
+      "BRAIN"
+    ],
+    "answer": 4,
+    "explanation": "REASONABLE शब्द में 'I' अक्षर नहीं है, इसलिए BRAIN नहीं बनाया जा सकता।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "96c353b6c5df",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "In a queue of 45 people, Mohan is 16th from the front and Sohan is 12th from the rear. How many people are standing between Mohan and Sohan? | SSC CHSL 12 Nov, 2025 Shift 3",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "बीच के लोग = 45 - (16 + 12) = 17",
+    "topic": "Ranking"
+  },
+  {
+    "id": "f559c6afa6b5",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. EBD, JGI, ?, TQS, YVX | SSC CHSL 13 Nov, 2025 Shift 2",
+    "options": [
+      "OKN",
+      "OLN",
+      "NLO",
+      "NKO"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक अक्षर में 5 जोड़ने पर अगला अक्षर प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "272d12f75ba8",
+    "video": "UxZGVJk2tso",
+    "book": "mathreason",
+    "q": "If the reflected time is 3 : 43 then what will be the actual time of the clock? | SSC CHSL 13 Nov, 2025 Shift 2",
+    "options": [
+      "3 : 17",
+      "7 : 17",
+      "8 : 17",
+      "8 : 43"
+    ],
+    "answer": 3,
+    "explanation": "वास्तविक समय = 11:60 - 3:43 = 8:17",
+    "topic": "Clock"
+  },
+  {
+    "id": "1e201a968361",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "A shopkeeper calculates his profit percentage on the selling price and his profit is 6.25%. Find his actual profit percentage. एक दुकानदार विक्रय मूल्य पर अपने लाभ प्रतिशत की गणना करता है और उसका लाभ 6.25% है। उसका वास्तविक लाभ प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "10%",
+      "8%",
+      "6 7/7%",
+      "6 2/3%"
+    ],
+    "answer": 4,
+    "explanation": "6.25% का मान 1/16 होता है। विक्रय मूल्य 16 और लाभ 1 है, तो क्रय मूल्य 15 होगा। वास्तविक लाभ 1/15 * 100 = 6 2/3% होगा।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "ddf4c93beda0",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "What is (1 + tanα tanβ)^2 + (tanα - tanβ)^2 equal to ? (1 + tanα tanβ)^2 + (tanα - tanβ)^2 किसके बराबर है?",
+    "options": [
+      "tan^2α tan^2β",
+      "sec^2α sec^2β",
+      "tan^2α cot^2β",
+      "sec^2α tan^2β"
+    ],
+    "answer": 2,
+    "explanation": "α और β का मान 45° रखने पर, (1+1)^2 + (1-1)^2 = 4 आता है। sec^2(45°) * sec^2(45°) = 2 * 2 = 4 होता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "62d7c59eb8bc",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "If sinθ + cosecθ = 2, find sin^100θ + cosec^200θ",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "θ का मान 90° रखने पर sin(90°) + cosec(90°) = 1 + 1 = 2 होता है। 1^100 + 1^200 = 1 + 1 = 2 होगा।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "1cc9d210dcc7",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "If the orthocenter and centroid coincide, the triangle must be: यदि लंबकेंद्र और केंद्रक संपाती हों, तो त्रिभुज अवश्य होना चाहिए:",
+    "options": [
+      "Scalene",
+      "Right-angled",
+      "Equilateral",
+      "Isosceles"
+    ],
+    "answer": 3,
+    "explanation": "समबाहु त्रिभुज (Equilateral triangle) में सभी केंद्र एक ही बिंदु पर होते हैं।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "84b074366669",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "In triangle ABC, the orthocenter O and the incenter I. If ∠BIC - ∠BOC = 90°, what is ∠A?",
+    "options": [
+      "100°",
+      "90°",
+      "110°",
+      "120°"
+    ],
+    "answer": 4,
+    "explanation": "∠BIC = 90° + A/2 और ∠BOC = 180° - A होता है। इनका अंतर 90° रखने पर A का मान 120° आता है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "f5d02de3afc9",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "If the interior angle of a regular polygon is k times its exterior angle, express the number of sides (n) of the polygon in terms of k. यदि किसी नियमित बहुभुज का आंतरिक कोण उसके बाह्य कोण का k गुना है, तो बहुभुज की भुजाओं की संख्या (n) को k के रूप में व्यक्त करें।",
+    "options": [
+      "2k + 4",
+      "2k - 4",
+      "2k + 2",
+      "4k - 3"
+    ],
+    "answer": 3,
+    "explanation": "आंतरिक कोण = (n-2)*180/n और बाह्य कोण = 360/n होता है। प्रश्न के अनुसार, (n-2)*180/n = k * (360/n) हल करने पर n = 2k + 2 आता है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "3500fd2a515c",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "In what ratio does the point (6, -6) divide the join of (1, 4) and (9, -12). बिंदु (6, -6), (1, 4) और (9, -12) को मिलाने वाली रेखा को किस अनुपात में विभाजित करता है?",
+    "options": [
+      "3 : 5",
+      "3 : 2",
+      "5 : 3",
+      "2 : 3"
+    ],
+    "answer": 3,
+    "explanation": "विभाजन सूत्र का उपयोग करने पर, 6 = (m*9 + n*1)/(m+n) हल करने पर m:n = 5:3 आता है।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "c596d820db43",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "Find equation of Line having slope -3 and 2 unit intercept of y - axis. उस रेखा का समीकरण ज्ञात कीजिए जिसकी ढलान -3 है और y-अक्ष पर अंत:खंड 2 इकाई है।",
+    "options": [
+      "3x + y - 2 = 0",
+      "x + 3y - 2 = 0",
+      "3x + y + 2 = 0",
+      "3x + y + 3 = 0"
+    ],
+    "answer": 1,
+    "explanation": "रेखा का समीकरण y = mx + c होता है। यहाँ m = -3 और c = 2 रखने पर y = -3x + 2, यानी 3x + y - 2 = 0 प्राप्त होता है।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "39ee6a25c4f1",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "Two points (a + 3, b + k) and (a, b) are on the Line x - 2y + 9 = 0. Find k. दो बिंदु (a + 3, b + k) और (a, b) रेखा x - 2y + 9 = 0 पर स्थित हैं। k का मान ज्ञात कीजिए।",
+    "options": [
+      "2/3",
+      "5/3",
+      "3/2",
+      "None"
+    ],
+    "answer": 3,
+    "explanation": "ढलान का सूत्र (y2-y1)/(x2-x1) का उपयोग करने पर, (b+k-b)/(a+3-a) = k/3 होता है। रेखा की ढलान 1/2 है, इसलिए k/3 = 1/2, जिससे k = 3/2 आता है।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "46d1aa07ed1e",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "Two trains having lengths of 210 m and 140 m are running at speeds of 80 km/h and 150 km/h, respectively, in the same direction. The time taken (in minutes) by the faster train, coming from behind, to completely cross the other train is: 210 मी और 140 मी लंबाई वाली दो रेलगाड़ियाँ एक ही दिशा में क्रमशः 80 किमी/घंटा और 150 किमी/घंटा की चाल से गतिमान हैं। पीछे से आ रही तेज चाल वाली रेलगाड़ी द्वारा दूसरी रेलगाड़ी को पूरी तरह से पार करने में कितना समय (मिनटों में) लगेगा?",
+    "options": [
+      "2",
+      "0.3",
+      "0.5",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "कुल दूरी = 210 + 140 = 350 मीटर। सापेक्ष गति = 150 - 80 = 70 किमी/घंटा = 70 * 5/18 मीटर/सेकंड। समय = 350 / (70 * 5/18) = 18 सेकंड = 0.3 मिनट।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "02d466699ace",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "A started a business with a capital of Rs.54000 and admitted B and C after 4 months and 6 months respectively. At the end of the year, the profit was divided in the ratio 1:4:5. What is the difference between the capitals invested by B and C? A ने Rs.54000 की पूंजी से एक व्यवसाय की शुरुआत की तथा क्रमशः चार और छह महीने बाद B और C को शामिल कर लिया वर्ष के अंत में लाभों का वितरण 1:4:5 के अनुपात में किया गया। B और C के द्वारा लगाई गई पूंजी में क्या अंतर है?",
+    "options": [
+      "Rs.1,08,000",
+      "Rs.1,62,000",
+      "Rs.2,16,000",
+      "Rs.3,24,000"
+    ],
+    "answer": 2,
+    "explanation": "पूंजी * समय = लाभ। A की पूंजी 54000 * 12 = 648000। लाभ अनुपात 1:4:5 है। गणना करने पर B और C की पूंजी का अंतर 2,16,000 आता है।",
+    "topic": "Partnership"
+  },
+  {
+    "id": "88b5d043b91e",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "Three numbers are such that when the sum of any two of them is added to half of the third, the results are 210, 198, and 192 respectively. What is the average of the three numbers? तीन संख्याएं ऐसी हैं कि जब उनमें से किसी दो का योग तीसरे के आधे में जोड़ा जाता है, तो परिणाम क्रमशः 210, 198 और 192 होते हैं। तीनों संख्याओं का औसत क्या है?",
+    "options": [
+      "80",
+      "70",
+      "60",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "तीनों समीकरणों को जोड़ने पर 2.5(a+b+c) = 600 आता है। a+b+c = 240, तो औसत 240/3 = 80 होगा।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "482e87bc940a",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "If (3x - 1)^3 + (4x - 3)^3 + (2x + 1)^3 = 3(3x - 1) (4x - 3) (2x + 1) and x ≠ 1/3, find x.",
+    "options": [
+      "1/2",
+      "2",
+      "1/4",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "a^3+b^3+c^3 = 3abc तब होता है जब a=b=c हो। 3x-1 = 4x-3 हल करने पर x=2 आता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "57e326e088cb",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "The average marks (out of 100) of boys and girls in an examination are 75 and 80, respectively. If the average marks of all the students in that examination are 78. Find the ratio of the number of boys to the number of girls. एक परीक्षा में लड़कों और लड़कियों के औसत अंक (100 में से) क्रमशः 75 और 80 हैं। यदि उस परीक्षा में सभी विद्यार्थियों के औसत अंक 78 हैं, तो लड़कों की संख्या और लड़कियों की संख्या का अनुपात ज्ञात कीजिए।",
+    "options": [
+      "2:3",
+      "3:4",
+      "1:3",
+      "1:2"
+    ],
+    "answer": 1,
+    "explanation": "मिश्रण नियम (Alligation) का उपयोग करने पर, (80-78) : (78-75) = 2:3 अनुपात प्राप्त होता है।",
+    "topic": "Average"
+  },
+  {
+    "id": "0b29b27ea6f7",
+    "video": "AtR7UegVL0o",
+    "book": "mathreason",
+    "q": "Sameer and Punnet can complete the same work in 10 days and 15 days respectively. The work was assigned for Rs.4500. After working together for 3 days Samir and Punnet involved Ashok. The work was completed in total 5 days. What amount (in Rs.) was paid to Ashok? समीर और पुनीत, एक कार्य को क्रमशः 10 दिन और 15 दिन में पूरा कर सकते हैं। इस कार्य के लिए Rs.4500 की धनराशि आवंटित की गई थी। समीर और पुनीत ने 3 दिन तक एक साथ मिलकर कार्य करने के बाद, अशोक को कार्य में शामिल कर लिया कार्य, कुल 5 दिन में पूरा हुआ। अशोक को भुगतान की गई राशि (Rs. में) ज्ञात करें।",
+    "options": [
+      "750",
+      "1500",
+      "1071",
+      "800"
+    ],
+    "answer": 1,
+    "explanation": "समीर और पुनीत की कार्यक्षमता 3 और 2 है। 3 दिन में 15 काम किया। शेष 15 काम 2 दिन में तीनों ने किया, जिससे अशोक की क्षमता 2.5 आई। अशोक का हिस्सा 750 होगा।",
+    "topic": "Work and Wages"
+  },
+  {
+    "id": "d32fe4404acf",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? निम्नलिखित श्रेणी में लुप्त पद क्या है? 5, 34, 1, 38, -3, ?",
+    "options": [
+      "40",
+      "44",
+      "47",
+      "42"
+    ],
+    "answer": 4,
+    "explanation": "इस श्रेणी में +4 और -4 का पैटर्न चल रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "0c1d068328ce",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. उस विकल्प का चयन कीजिए जो उन अक्षरों को दर्शाता है, जो नीचे दिए गए रिक्त स्थानों में बाएं से दाएं रखने पर अक्षर श्रृंखला को पूरा करेंगे। ccd_cc_d_ppccccdd__p",
+    "options": [
+      "ppdcp",
+      "pcdpp",
+      "pcdpc",
+      "pccdp"
+    ],
+    "answer": 2,
+    "explanation": "इस श्रृंखला में 'pcdp' का पैटर्न बार-बार दोहराया जा रहा है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "40f10bb0da03",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "A+B means 'A is the mother of B'. A-B means 'A is the brother of B'. A*B means 'A is the wife of B'. A#B means 'A is the father of B'. उपर्युक्त के आधार पर, यदि W*V#T-R+S#P तो W, P से किस प्रकार संबंधित है?",
+    "options": [
+      "Wife's mother's sister's daughter",
+      "Wife's mother",
+      "Wife's mother's mother",
+      "Wife's mother's sister"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए संबंधों के आधार पर W, P की पत्नी की माँ की माँ है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "881d4c2bdeb1",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। Odisha : Odia :: Kerala : ?",
+    "options": [
+      "Tamil",
+      "English",
+      "Hindi",
+      "Malayalam"
+    ],
+    "answer": 4,
+    "explanation": "ओडिशा की भाषा ओडिया है, उसी प्रकार केरल की भाषा मलयालम है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "3440891fc7e5",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "In a certain code language, 'REO' is coded as '22919' and 'BVL' is coded as '62616'. How will 'DUX' be coded in that language? एक निश्चित कोड भाषा में, 'REO' को '22919' और 'BVL' को '62616' के रूप में कोडित किया जाता है। उस भाषा में 'DUX' को कैसे कोडित किया जाएगा?",
+    "options": [
+      "72467",
+      "83536",
+      "82528",
+      "74617"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के स्थान मान में 4 जोड़ने पर कोड प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b4676bb0447b",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "In a certain code language, 'HOST' is coded as '9724', 'KINDO' is coded as '45310', 'KNOWS' is coded as '37654'. What is the code for 'W' in that code language? एक निश्चित कोड भाषा में, 'HOST' को '9724', 'KINDO' को '45310', 'KNOWS' को '37654' के रूप में कोडित किया गया है। उस कोड भाषा में 'W' का कोड क्या है?",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए शब्दों में उभयनिष्ठ अक्षरों और अंकों की तुलना करने पर W का कोड 6 प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c5b603425a13",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "Statements: Some fractions are marts. No mart is a stud. All studs are frogs. Conclusion: I. Some fractions are definitely not studs. II. Some fractions are definitely not marts. कथन: कुछ अंश मार्ट हैं। कोई मार्ट स्टड नहीं है। सभी स्टड मेंढक हैं। निष्कर्ष: I. कुछ अंश निश्चित रूप से स्टड नहीं हैं। II. कुछ अंश निश्चित रूप से मार्ट नहीं हैं।",
+    "options": [
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 3,
+    "explanation": "कथन के अनुसार, जो अंश मार्ट हैं, वे स्टड नहीं हो सकते, इसलिए निष्कर्ष I सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "f5d26896b3c7",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. उस विकल्प का चयन करें जो दिए गए शब्दों के सही क्रम को दर्शाता है जैसा कि वे अंग्रेजी शब्दकोश में दिखाई देंगे। 1. Language 2. Landlord 3. Laugh 4. Landing 5. Latter",
+    "options": [
+      "4, 1, 2, 5, 3",
+      "3, 2, 1, 5, 4",
+      "4, 2, 1, 5, 3",
+      "3, 1, 2, 5, 4"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम Landing, Landlord, Language, Latter, Laugh है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "5c62d0c5da50",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "The position of how many letters will remain unchanged if each of the letter in the word 'CATEGORY' is arranged in alphabetical order? यदि शब्द 'CATEGORY' के प्रत्येक अक्षर को वर्णमाला क्रम में व्यवस्थित किया जाए तो कितने अक्षरों की स्थिति अपरिवर्तित रहेगी?",
+    "options": [
+      "Three",
+      "Two",
+      "None",
+      "One"
+    ],
+    "answer": 4,
+    "explanation": "CATEGORY को वर्णमाला क्रम में व्यवस्थित करने पर केवल 'R' की स्थिति अपरिवर्तित रहती है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "ac452636d1f2",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "If 617 @ 342 = 572 and 483 @ 342 = 141, then 280 @ 82 = ? यदि 617 @ 342 = 572 और 483 @ 342 = 141, तो 280 @ 82 = ?",
+    "options": [
+      "632",
+      "891",
+      "188",
+      "721"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं को घटाकर प्राप्त परिणाम को उलटने पर उत्तर प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "b506e94e226f",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "In a certain code language, 'FOUR' is written as 'GPVS'. How is 'NAND' written in that code language? एक निश्चित कोड भाषा में, 'FOUR' को 'GPVS' लिखा जाता है। उस कोड भाषा में 'NAND' को कैसे लिखा जाता है?",
+    "options": [
+      "OBOC",
+      "OBME",
+      "MBOE",
+      "OBOE"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में +1 करने पर कोड प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "2e50ed803f81",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "Select the number on the face opposite to the one having 1. 1 वाले फलक के विपरीत फलक पर संख्या का चयन करें।",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "पासे की स्थितियों की तुलना करने पर 1 के विपरीत 4 आता है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "5a4abee98ade",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "A is the father of B. B is the brother of C. C is the husband of D. D is the sister of E. E is the mother of F. F is the daughter of G. How is D related to F? A, B का पिता है। B, C का भाई है। C, D का पति है। D, E की बहन है। E, F की माँ है। F, G की बेटी है। D का F से क्या संबंध है?",
+    "options": [
+      "Father",
+      "Mother's sister",
+      "Sister",
+      "Mother"
+    ],
+    "answer": 2,
+    "explanation": "D, E की बहन है और E, F की माँ है, इसलिए D, F की मौसी है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "36753d07f9db",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "Statements: All eggs are oats. All oats are buckets. All buckets are plastics. Conclusion: I. All buckets are eggs. II. Some plastics are oats. III. All plastics are buckets. कथन: सभी अंडे जई हैं। सभी जई बाल्टी हैं। सभी बाल्टी प्लास्टिक हैं। निष्कर्ष: I. सभी बाल्टी अंडे हैं। II. कुछ प्लास्टिक जई हैं। III. सभी प्लास्टिक बाल्टी हैं।",
+    "options": [
+      "All the conclusions I, II and III follow",
+      "Either conclusion I or conclusion III follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 4,
+    "explanation": "वेन आरेख के अनुसार केवल निष्कर्ष II सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "966c6325dd7a",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "In a certain code language, 'ASK' is written as '100', and 'BAG' is written as '142'. How will 'DIE' be written in that language? एक निश्चित कोड भाषा में, 'ASK' को '100' लिखा जाता है, और 'BAG' को '142' लिखा जाता है। उस भाषा में 'DIE' को कैसे लिखा जाएगा?",
+    "options": [
+      "134",
+      "144",
+      "118",
+      "126"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के विपरीत मानों के योग का दोगुना करने पर कोड प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c0428361bfcd",
+    "video": "huk4laq4TZg",
+    "book": "mathreason",
+    "q": "In the following question, select the missing number from the given series. निम्नलिखित प्रश्न में, दी गई श्रेणी से लुप्त संख्या का चयन कीजिए। 5 : 2431 :: 8 : ?",
+    "options": [
+      "4287",
+      "5461",
+      "7624",
+      "6743"
+    ],
+    "answer": 2,
+    "explanation": "अंकों के योग को 2 से विभाजित करने पर प्राप्त संख्या का पैटर्न है।",
+    "topic": "Number Series"
   }
 ]
