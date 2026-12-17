@@ -398,7 +398,7 @@
   {
     "id": "d53294e2071a",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? कौन-सा विकल्प दिए गए शब्दों के उस सही क्रम को दर्शाता है जिसमें कि वे अंग्रेजी शब्दकोश में दिखाई देंगे? 1. Bent 2. Belt 3. Bend 4. Benchx 5. Benumba",
     "options": [
       "24315",
@@ -410,7 +410,7 @@
   {
     "id": "82ac27cddc04",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। LENOVO : EKISSQ :: FINGER : ____",
     "options": [
       "YOIKBT",
@@ -422,7 +422,7 @@
   {
     "id": "7dce5498ee50",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "Ally : Enemy :: Blunt : ?",
     "options": [
       "Lend",
@@ -434,7 +434,7 @@
   {
     "id": "d46eb8b998f5",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Find different words.",
     "options": [
       "Spotless",
@@ -445,8 +445,8 @@
   },
   {
     "id": "0bc03a691e00",
-    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (general).",
-    "tries": 2,
+    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (काका/मामा ambiguous).",
+    "tries": 3,
     "q": "A girl introduces a man as the son of her maternal grandfather and the brother of her maternal aunt. How is the man related to the girl?",
     "options": [
       "Brother",
@@ -458,7 +458,7 @@
   {
     "id": "caccd6f50cec",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "BDG : HBM :: QWS : ? :: CPH : INN",
     "options": [
       "WUY",
@@ -470,13 +470,145 @@
   {
     "id": "25fc5755fb06",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Q36. यदि sin B - cos A = 0, तो A + B का मान क्या है?",
     "options": [
       "90°",
       "45°",
       "60°",
       "0"
+    ]
+  },
+  {
+    "id": "6da66aad0570",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Q12. निम्न में से कौन-सी संख्या पूर्णांक (Integers) के समूह में आती है लेकिन पूर्ण संख्या (Whole Numbers) के समूह में नहीं आती है?",
+    "options": [
+      "6",
+      "1/2",
+      "-5",
+      "0"
+    ]
+  },
+  {
+    "id": "8c9ed2ec951b",
+    "why": "arth: Option 16 square root is not a perfect square integer.",
+    "tries": 1,
+    "q": "Q10. निम्नलिखित में से कौन सा पूर्ण वर्ग और पूर्णांक है?",
+    "options": [
+      "7 का वर्गमूल",
+      "16 का वर्गमूल",
+      "4.3",
+      "54"
+    ]
+  },
+  {
+    "id": "23e8e659115b",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "'he is Late' is written as 'ah hu lu', 'she is missing' is written as 'bo hu ma', 'she Arrived Late' is written as 'bo ka lu'. What is the code for the word 'arrived'?",
+    "options": [
+      "bo",
+      "lu",
+      "Ka",
+      "hu"
+    ]
+  },
+  {
+    "id": "b505b90ad439",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word CREATION is arranged in the English alphabetical order?",
+    "options": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+    ]
+  },
+  {
+    "id": "af36721174a8",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Select the most logical sequence:: सबसे तार्किक क्रम का चयन कीजिए: Seed, Plant, Fruit, Flower बीज, पौधा, फल, पुष्प",
+    "options": [
+      "Seed -> Flower -> Fruit -> Plant",
+      "Seed -> Plant -> Flower -> Fruit",
+      "Plant -> Seed -> Flower -> Fruit",
+      "Flower -> Seed -> Plant -> Fruit"
+    ]
+  },
+  {
+    "id": "35bc72ca41d9",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "'Battery' is related to 'Terminals' in the same way as 'Magnet' is related to ________. 'बैटरी', 'टर्मिनल(विद्युत बिन्दु)' से वैसे ही संबंधित है जैसे 'चुंबक', ________ से संबंधित है।",
+    "options": [
+      "Repel",
+      "Pole",
+      "Pointing north",
+      "Attract"
+    ]
+  },
+  {
+    "id": "217ffc3a26ce",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Which of the following words does not belong in the series? निम्नलिखित शब्दों में से कौन-सा इस श्रृंखला में नहीं आता? Expand, Increase, Reduce, Grow विस्तार करना, वृद्धि करना, कम करना, बढ़ना",
+    "options": [
+      "Expand",
+      "Increase",
+      "Reduce",
+      "Grow"
+    ]
+  },
+  {
+    "id": "10e404aabba9",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Which number will best complete the relationship given below? कौन सी अक्षर समूह नीचे दिए गए संबंध को सर्वोत्तम ढंग से पूर्ण करेगी? Garland : Necklace :: Watch : ?",
+    "options": [
+      "Time",
+      "Accessory",
+      "Bracelet",
+      "Clock"
+    ]
+  },
+  {
+    "id": "825af19c5662",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। ORGANISATION : AGROASINNOIT :: VENTILATION : ??",
+    "options": [
+      "TNVELALINOIT",
+      "TNEVALLINOIT",
+      "TNEVLLNAIOIT",
+      "TNEVLLANIOIT"
+    ]
+  },
+  {
+    "id": "dcaa6ffc9005",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Arrange the given words in the sequence in which they occur the dictionary. निम्न शब्दों को उनके शब्दकोश के क्रम में व्यवस्थित कीजिये। 1. Marmatites 2. Martinec 3. Marijuana 4. Marehan 5. Marienbad",
+    "options": [
+      "1. 4, 5, 3, 2, 1",
+      "2. 4, 5, 2, 1, 3",
+      "3. 4, 5, 3, 1, 2",
+      "4. 4, 5, 1, 3, 2"
+    ]
+  },
+  {
+    "id": "c24e5e712833",
+    "why": "arth: The Marathi translation changes the meaning of the relationship.",
+    "tries": 1,
+    "q": "Pointing at Rahul, Benkat said, \"He is the only son of my father's only son\". How is Benkat related to Rahul? बेनकट ने राहुल की ओर इशारा करते हुए कहा, \"वह मेरे पिता के इकलौते बेटे का इकलौता बेटा है।\" बेनकट का राहुल से क्या संबंध है?",
+    "options": [
+      "Father (पिता)",
+      "Grandfather (दादा)",
+      "Brother (भाई)",
+      "Cousin (चचेरा भाई)"
     ]
   }
 ]

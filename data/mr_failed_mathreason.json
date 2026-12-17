@@ -132,31 +132,75 @@
     "why": "sawal me English shabd"
   },
   "d53294e2071a": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "82ac27cddc04": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "7dce5498ee50": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "d46eb8b998f5": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "0bc03a691e00": {
-    "tries": 2,
-    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (general)."
+    "tries": 3,
+    "why": "arth: Option 4 is Uncle (मामा) but source is Uncle (काका/मामा ambiguous)."
   },
   "caccd6f50cec": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "25fc5755fb06": {
+    "tries": 2,
+    "why": "sawal me English shabd"
+  },
+  "6da66aad0570": {
     "tries": 1,
     "why": "sawal me English shabd"
+  },
+  "8c9ed2ec951b": {
+    "tries": 1,
+    "why": "arth: Option 16 square root is not a perfect square integer."
+  },
+  "23e8e659115b": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "b505b90ad439": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "af36721174a8": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "35bc72ca41d9": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "217ffc3a26ce": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "10e404aabba9": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "825af19c5662": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "dcaa6ffc9005": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "c24e5e712833": {
+    "tries": 1,
+    "why": "arth: The Marathi translation changes the meaning of the relationship."
   }
 }
