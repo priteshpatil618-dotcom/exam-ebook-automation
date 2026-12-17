@@ -722,7 +722,7 @@
   {
     "id": "6c035fc5541c",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Which option represents the correct order of the given words as they would appear in an English dictionary? कौन सा विकल्प दिए गए शब्दों के उस सही क्रम को दर्शाता है जैसा कि वे अंग्रेजी शब्दकोश में दिखाई देंगे?\n1. Approval\n2. Appropriate\n3. Approve\n4. Apron\n5. Appreciate",
     "options": [
       "5, 2, 3, 1, 4",
@@ -733,8 +733,8 @@
   },
   {
     "id": "d31060025526",
-    "why": "options me English shabd",
-    "tries": 4,
+    "why": "sawal me English shabd",
+    "tries": 5,
     "q": "Increase is to Decrease as Apex is to ____ ??\nवृद्धि का संबंध कमी से है, उसी प्रकार शिखर का संबंध ____ से है?",
     "options": [
       "Peak / चोटी",
@@ -746,7 +746,7 @@
   {
     "id": "cf3a1a56fbca",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "'A + B' means 'A is the mother of B', 'A - B' means 'A is the brother of B', 'A * B' means 'A is the wife of B' and 'A ÷ B' means 'A is the father of B'.\nउपरोक्त के आधार पर, यदि 'B + C * D - E ÷ F' है, तो D, F से किस प्रकार संबंधित है?\n'A + B' का अर्थ है 'A, B की माता है', 'A - B' का अर्थ है 'A, B का भाई है', 'A * B' का अर्थ है 'A, B की पत्नी है' और 'A ÷ B' का अर्थ है 'A, B का पिता है'।",
     "options": [
       "Wife's father / पत्नी का पिता",
@@ -758,7 +758,7 @@
   {
     "id": "4c7dde803757",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "'Church' is related to 'Christians' in the same way as 'Synagogue' is related to '..........'.\n'चर्च', 'ईसाइयों' से जिस तरह संबंधित है, उसी तरह 'सिनागोग' (Synagogue) '..........' से संबंधित है।",
     "options": [
       "Muslims / मुसलमानों",
@@ -770,7 +770,7 @@
   {
     "id": "46115021ebc0",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Arrange the following words as per order in the dictionary:\nनिम्नलिखित शब्दों को शब्दकोश के क्रम के अनुसार लिखिए:\n1. Manager\n2. Maintain\n3. Malice\n4. Match\n5. Mark",
     "options": [
       "2, 3, 1, 4, 5",
@@ -782,7 +782,7 @@
   {
     "id": "8fd68791d405",
     "why": "options me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Complete the analogy.\nसादृश्यता को पूर्ण कीजिए।\nHydrogen, Helium, Lithium, Beryllium, _____\nहाइड्रोजन, हीलियम, लिथियम, बेरिलियम, _____",
     "options": [
       "Boron / बोरोन",
@@ -794,7 +794,7 @@
   {
     "id": "d98fe4517f01",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Statements: S > T = U, V ≥ W < T, O = S = P, W > Q > R. Conclusion: I. T = O, II. T > O.",
     "options": [
       "Only conclusion I is true",
@@ -806,7 +806,7 @@
   {
     "id": "3993898dfc99",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "If sinA + cosA = √2, determine the value of tanA + cotA.",
     "options": [
       "1/√2",
@@ -818,7 +818,7 @@
   {
     "id": "870bebe21e47",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "If sinθ - cosθ = 3/5, find the value of sinθ + cosθ.",
     "options": [
       "√31/5",
@@ -830,7 +830,7 @@
   {
     "id": "ecaa1191b582",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Simplify the expression: (tanθ - secθ + 1) / (tanθ + secθ - 1)",
     "options": [
       "(sinθ + cosθ + 1) / sinθ",
@@ -842,7 +842,7 @@
   {
     "id": "3d7dfde5e1fc",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "If sec^2θ + tan^2θ = 7/12, find the value of sec^4θ - tan^4θ.",
     "options": [
       "7/12",
@@ -854,7 +854,7 @@
   {
     "id": "629607b7772e",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Simplify: (cosecA - cotA)^2 + (cosecA + cotA)^2 - 4cot^2A.",
     "options": [
       "0",
@@ -866,7 +866,7 @@
   {
     "id": "0839e2c91d93",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "After arranging the given words according to dictionary order, which word will come at the first position?",
     "options": [
       "Mobile",
@@ -878,7 +878,7 @@
   {
     "id": "e7abac79d9b9",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Statements: S < A ≤ N < D = W > I ≥ C > H. Conclusion: i) H ≤ I ii) A < W",
     "options": [
       "Only conclusion i follows",
@@ -890,7 +890,7 @@
   {
     "id": "d0b66b35d91a",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Identify the similar address:",
     "options": [
       "Sunita Devi Flat No. 9, Rose Apartments, Kohima, Nagaland, 797112",
@@ -902,7 +902,7 @@
   {
     "id": "0c3d97043380",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "If A=4 and C=6, then how will you code 'Power'? यदि A=4 और C=6 है, तो आप Power को कैसे कूटबद्ध करेंगे",
     "options": [
       "181726821",
@@ -914,7 +914,7 @@
   {
     "id": "e71bd86a7b3b",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Statements: I < M < F ≤ D ≤ S = J. Conclusion: I) S < M, II) F = S, III) I > J, IV) M < D",
     "options": [
       "Only conclusion IV is true.",
@@ -926,7 +926,7 @@
   {
     "id": "de332283c591",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. | SSC CHSL 2025 Tier-1 (12 Nov, 2025 Shift 3)\n1. Archaeology\n2. Archeologist\n3. Archipelago\n4. Architectural\n5. Architecture",
     "options": [
       "1, 2, 3, 4, 5",
@@ -938,7 +938,7 @@
   {
     "id": "ddf4c93beda0",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "What is (1 + tanα tanβ)^2 + (tanα - tanβ)^2 equal to ? (1 + tanα tanβ)^2 + (tanα - tanβ)^2 किसके बराबर है?",
     "options": [
       "tan^2α tan^2β",
@@ -950,7 +950,7 @@
   {
     "id": "62d7c59eb8bc",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "If sinθ + cosecθ = 2, find sin^100θ + cosec^200θ",
     "options": [
       "2",
@@ -962,7 +962,7 @@
   {
     "id": "0c1d068328ce",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. उस विकल्प का चयन कीजिए जो उन अक्षरों को दर्शाता है, जो नीचे दिए गए रिक्त स्थानों में बाएं से दाएं रखने पर अक्षर श्रृंखला को पूरा करेंगे। ccd_cc_d_ppccccdd__p",
     "options": [
       "ppdcp",
@@ -974,7 +974,7 @@
   {
     "id": "f5d26896b3c7",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. उस विकल्प का चयन करें जो दिए गए शब्दों के सही क्रम को दर्शाता है जैसा कि वे अंग्रेजी शब्दकोश में दिखाई देंगे। 1. Language 2. Landlord 3. Laugh 4. Landing 5. Latter",
     "options": [
       "4, 1, 2, 5, 3",
@@ -986,7 +986,7 @@
   {
     "id": "a9920c3126b3",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "What is the median of 15, 22, 18, 26, 20, 24? 15, 22, 18, 26, 20, 24 का माध्यक (median) क्या है?",
     "options": [
       "22",
@@ -998,7 +998,7 @@
   {
     "id": "359d885ef98e",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "In the following question, select the word which cannot be formed using the letters of the given word. AERODYNAMICS",
     "options": [
       "Comedian",
@@ -1009,8 +1009,8 @@
   },
   {
     "id": "012543f7d7a0",
-    "why": "arth: Option 4 is misspelled as nakhara instead of nakha",
-    "tries": 2,
+    "why": "options me English shabd",
+    "tries": 3,
     "q": "Cat : Paw :: Crow : ?",
     "options": [
       "Hoff",
@@ -1022,7 +1022,7 @@
   {
     "id": "3de29e40ca82",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Arrange the given words in the sequence in which they occur in the dictionary. 1. Nephew 2. Nephron 3. Nepotism 4. Nearby 5. Neat",
     "options": [
       "5, 4, 1, 2, 3",
@@ -1034,7 +1034,7 @@
   {
     "id": "c138a3805df7",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "मनुष्य : होमो सेपियंस :: आम : ?",
     "options": [
       "Tamarindus Indica",
@@ -1046,7 +1046,7 @@
   {
     "id": "fea7166c7d14",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "मीटर की दौड़ में, स्केटर A, 10 m/s की गति से स्केटिंग करता है, जबकि स्केटर B, 12.5 m/s की गति से स्केटिंग करता है। हालाँकि, A को B के मुकाबले 150 मीटर की शुरुआत बढ़त (head start) दी जाती है और वह 4 सेकंड पहले दौड़ना शुरू भी कर देता है। दौड़ कौन जीतता है और कितने समय के अंतर से?",
     "options": [
       "A wins by 1 second",
@@ -1058,7 +1058,7 @@
   {
     "id": "8712ad94753b",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Statements: B < M = R ≤ T, R > C > W Conclusion I. B < C II. B < T.",
     "options": [
       "Both conclusions I and II are true.",
@@ -1070,7 +1070,7 @@
   {
     "id": "04b155873be3",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Statements: B = S ≥ T < H = A; C > Q = U < T < D; F ≥ E = D = K Conclusion i) C > D ii) T < F iii) B = A..",
     "options": [
       "Only iii",
@@ -1080,21 +1080,9 @@
     ]
   },
   {
-    "id": "3a8f0aafbc33",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "How many positive integers less than 100 are coprime with 90? 90 से कम कितने धनात्मक पूर्णांक 90 के साथ सह-अभाज्य हैं?",
-    "options": [
-      "45",
-      "26",
-      "27",
-      "18"
-    ]
-  },
-  {
     "id": "8058e649cf71",
     "why": "symbols badle",
-    "tries": 1,
+    "tries": 2,
     "q": "When x is added to each of 22, 26, 19, and 21, the resulting numbers are in proportion. What is the value of y if y = 4x - 8 and y > 0? जब 22, 26, 19 और 21 में से प्रत्येक में x जोड़ा जाता है, तो क्रम में प्राप्त संख्याएं समानुपात में होती हैं। यदि 2x : y :: y : (4x - 8) और y > 0 है, तो y का मान क्या है?",
     "options": [
       "48",
@@ -1106,7 +1094,7 @@
   {
     "id": "ad07b88bd6b6",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In a certain code language, 'do it now' is coded as 'qh tr ce' and 'now or never' is coded as 'ix uk tr'. How is 'now' coded in the given language? एक निश्चित कोड भाषा में, 'do it now' को 'qh tr ce' के रूप में कोडित किया जाता है और 'now or never' को 'ix uk tr' के रूप में कोडित किया जाता है। दी गई भाषा में 'now' को कैसे कोडित किया जाएगा?",
     "options": [
       "ce",
@@ -1118,7 +1106,7 @@
   {
     "id": "8a235b888bf6",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "In a particular code language, if CONSTELLATION is coded as DPOTUFMBMBUJPO and OBSERVATORY is coded as PCTFSWBUBPZ, then what is the code for PLANETARIUM? एक विशेष कोड भाषा में, यदि CONSTELLATION को DPOTUFMBMBUJPO और OBSERVATORY को PCTFSWBUBPZ के रूप में कोडित किया जाता है, तो PLANETARIUM का कोड क्या होगा?",
     "options": [
       "QMBOFUBSJVN",
@@ -1130,13 +1118,121 @@
   {
     "id": "966812b31e9a",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In a certain code language, 'good vibes only' is coded as 'vn mj kl' and 'change is good' is coded as 'mj ro dh'. How is 'good' coded in the given language? दी गई भाषा में 'good' को कैसे कोडित किया जाएगा?",
     "options": [
       "ro",
       "dh",
       "vn",
       "mj"
+    ]
+  },
+  {
+    "id": "b3334a2de2f5",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word CREATION is arranged in the English alphabetical order? यदि शब्द CREATION के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए तो कितने अक्षरों के स्थान अपरिवर्तित रहेंगे?",
+    "options": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+    ]
+  },
+  {
+    "id": "ada5e070673c",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "If February 29, 2024, was a Thursday, what day of the week will February 29, 2028, be? यदि 29 फरवरी, 2024 को गुरुवार था, तो 29 फरवरी, 2028 को सप्ताह का कौन-सा दिन होगा?",
+    "options": [
+      "Tuesday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ]
+  },
+  {
+    "id": "81fcdd6ec3ae",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "In the following question, select the word which cannot be formed using the letters of the given word. निम्न प्रश्न में, उस शब्द का चयन कीजिए जिसे दिए गए शब्द के अक्षरों का प्रयोग करके नहीं बनाया जा सकता। TELEGRAPHICALLY",
+    "options": [
+      "Telegram",
+      "Leather",
+      "Telpher",
+      "Petrale"
+    ]
+  },
+  {
+    "id": "7a148da84ae8",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Select the option that indicates the correct arrangement of the given words in the order in which they appear in an English dictionary. उस विकल्प का चयन कीजिए जो दिए गए शब्दों की उसी क्रम में सही व्यवस्था दर्शाता है जिस क्रम में वे अंग्रेजी शब्दकोश में दिखाई देते हैं। 1. Primary 2. Pristine 3. Predator 4. Precaution 5. Preserve",
+    "options": [
+      "4, 3, 5, 2, 1",
+      "4, 3, 5, 1, 2",
+      "3, 4, 5, 1, 2",
+      "4, 5, 3, 1, 2"
+    ]
+  },
+  {
+    "id": "c9309c09bffe",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "'he is Late' is written as 'ah hu lu', 'she is missing' is written as 'bo hu ma', 'she Arrived Late' is written as 'bo ka lu'. What is the code for the word 'arrived'? 'arrived' शब्द का कूट क्या है?",
+    "options": [
+      "bo",
+      "lu",
+      "Ka",
+      "hu"
+    ]
+  },
+  {
+    "id": "9e8fea4004ff",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In a certain code language, '479' means 'fruit is sweet', '248' means 'very sweet voice' and '637' means 'eat fruit daily'. Code for 'is' is equal to -\nएक निश्चित कूट भाषा में '479' का अर्थ 'fruit is sweet', '248' का अर्थ 'very sweet voice' है और '637' का अर्थ 'eat fruit daily' हो। 'is' का कूट क्या है?",
+    "options": [
+      "7",
+      "4",
+      "9",
+      "8"
+    ]
+  },
+  {
+    "id": "15089db6e594",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "If the rate of interest is 20% per annum compounded yearly and the interest on a certain sum is the second year is Rs 250, then 2 the 5th year? यदि ब्याज की दर 20% प्रति वर्ष है (जिसमें ब्याज सालाना जुड़ता है) और किसी निश्चित राशि पर दूसरे वर्ष का ब्याज 250 रुपये है, तो 5वें वर्ष का ब्याज कितना होगा?",
+    "options": [
+      "Rs 518",
+      "Rs 400",
+      "Rs 360",
+      "Rs 432"
+    ]
+  },
+  {
+    "id": "ecb47d6b5142",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "If 2sin^2 A + 2√2cos A - 3 = 0, find tanA (acute angle). यदि 2sin^2 A + 2√2cos A - 3 = 0, तो tanA (न्यून कोण) ज्ञात कीजिए।",
+    "options": [
+      "1",
+      "√2",
+      "1/√2",
+      "0"
+    ]
+  },
+  {
+    "id": "26fb162aca48",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "A cuboid has base diagonal 17 cm, height 15 cm and base area 120 cm^2. Find TSA. एक घनाभ के आधार का विकर्ण 17 cm, ऊंचाई 15 cm और आधार का क्षेत्रफल 120 cm^2 है। इसका कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए।",
+    "options": [
+      "860 cm^2",
+      "930 cm^2",
+      "720 cm^2",
+      "890 cm^2"
     ]
   }
 ]

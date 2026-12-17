@@ -880,5 +880,38 @@
       "explanation": "रेडियन को डिग्री में बदलने के लिए 180/π से गुणा करने पर 225° आता है।",
       "topic": "Trigonometry"
     }
+  },
+  {
+    "video": "UUBneW7R8n0",
+    "book": "mathreason",
+    "item": {
+      "question": "After arranging the given words according to dictionary order, which word will come at 'Third' position? दिए गए शब्दों को शब्दकोश क्रम के अनुसार व्यवस्थित करने पर कौन-सा शब्द 'तीसरे' स्थान पर आएगा?",
+      "options": [
+        "Theologue",
+        "theorem",
+        "theology",
+        "theologue",
+        "Theogonic"
+      ],
+      "answer": 3,
+      "explanation": "शब्दकोश के अनुसार व्यवस्थित करने पर 'theology' तीसरे स्थान पर आता है।",
+      "topic": "Dictionary Order"
+    }
+  },
+  {
+    "video": "k_jnjZJNyis",
+    "book": "mathreason",
+    "item": {
+      "question": "Find the value of √(144) + √(225) - √(81).",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 5,
+      "explanation": "12 + 15 - 9 = 18 होता है, जो विकल्पों में नहीं है।",
+      "topic": "Simplification"
+    }
   }
 ]

@@ -4337,10 +4337,10 @@
     }
   },
   {
-    "id": "f11ae351a976",
-    "video": "HFyKbReNIic",
+    "id": "c0d29b48e155",
+    "video": "UUBneW7R8n0",
     "book": "mathreason",
-    "q": "Amutha is the mother of Ambiga, sister of Anandhi, who is the mother of Vijay's only son, Shivesh. How is Amutha related to Shivesh?",
+    "q": "Amutha is the mother of Ambiga, sister of Anandhi, who is the mother of Vijay's only son, Shivesh. How is Amutha related to Shivesh? विजय के इकलौते बेटे शिवेश की माँ आनंदी की बहन अंबिगा की माँ अमृता है। अमृता का शिवेश से क्या संबंध है?",
     "options": [
       "Grandfather",
       "Maternal grandmother",
@@ -4348,7 +4348,7 @@
       "Grandfather"
     ],
     "answer": 2,
-    "explanation": "अमुथा, शिवेश की नानी है।",
+    "explanation": "अमृता, शिवेश की नानी है।",
     "topic": "Blood Relations",
     "why": {
       "status": "rule",
@@ -4399,28 +4399,6 @@
     }
   },
   {
-    "id": "0e4ebf24fcb2",
-    "video": "HFyKbReNIic",
-    "book": "mathreason",
-    "q": "If February 29, 2024, was a Thursday, what day of the week will February 29, 2028, be?",
-    "options": [
-      "Tuesday",
-      "Saturday",
-      "Sunday",
-      "Monday"
-    ],
-    "answer": 1,
-    "explanation": "2024 से 2028 के बीच 4 वर्ष हैं और एक लीप वर्ष है, इसलिए 5 दिन आगे बढ़ने पर मंगलवार आता है।",
-    "topic": "Calendar",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 2,
-      "video_answer": 1,
-      "note": "",
-      "exp_answer": 0
-    }
-  },
-  {
     "id": "ee993fc6c47f",
     "video": "HFyKbReNIic",
     "book": "mathreason",
@@ -4464,10 +4442,10 @@
     }
   },
   {
-    "id": "2f3f9f901ad4",
-    "video": "HFyKbReNIic",
+    "id": "42e96f562595",
+    "video": "UUBneW7R8n0",
     "book": "mathreason",
-    "q": "D + E * F - G in F ka D ke sath kya sambandh hai?",
+    "q": "ऊपर दिए गए गणितीय ऑपरेटरों के समान अर्थ का उपयोग करते हुए, D + E x F - G में F का D के साथ क्या संबंध है?",
     "options": [
       "Sister's daughter",
       "Mother",
@@ -4475,13 +4453,13 @@
       "Daughter"
     ],
     "answer": 4,
-    "explanation": "समीकरण को हल करने पर F, D की पुत्री है।",
+    "explanation": "दिए गए संबंधों के आधार पर F, D की पुत्री है।",
     "topic": "Blood Relations",
     "why": {
       "status": "broken",
       "model_answer": 0,
       "video_answer": 4,
-      "note": "The definition of operators is missing."
+      "note": "The meanings of the mathematical operators are not defined."
     }
   },
   {
@@ -6830,6 +6808,285 @@
     "why": {
       "status": "rule",
       "note": "options repeat"
+    }
+  },
+  {
+    "id": "d1afe1722fbf",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between medical students, engineering students, male निम्नलिखित में से कौन सा आरेख 'चिकित्सा के विद्यार्थी, इंजीनियरिंग के विद्यार्थी, पुरुष बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "चिकित्सा के विद्यार्थी, इंजीनियरिंग के विद्यार्थी और पुरुष तीनों अलग-अलग समूह हैं, लेकिन कुछ पुरुष चिकित्सा या इंजीनियरिंग के विद्यार्थी हो सकते हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The diagrams for the options are missing."
+    }
+  },
+  {
+    "id": "f0027e31562f",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "One number is not like the others: एक संख्या अन्य संख्याओं से भिन्न है:",
+    "options": [
+      "Devotion (भक्ति)",
+      "Zeal (जोश)",
+      "Vision (दृष्टि)",
+      "Fury (रोष)"
+    ],
+    "answer": 3,
+    "explanation": "भक्ति, जोश और रोष भावनाएं हैं, जबकि दृष्टि एक इंद्रिय है।",
+    "topic": "Classification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Question asks for a number but provides words."
+    }
+  },
+  {
+    "id": "e40f88a84904",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "In a certain code, ANIMAL is coded as INALAM, then how is SAMPLE coded in the same way? एक निश्चित कोड में, ANIMAL को INALAM के रूप में कोडित किया जाता है, तो उसी तरह SAMPLE को कैसे कोडित किया जाता है?",
+    "options": [
+      "MALESP",
+      "MSALEP",
+      "ASMALE",
+      "MASELP"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों को आपस में बदलकर कोडित किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d009aeb2ecdd",
+    "video": "ot5FgoW-9rs",
+    "book": "mathreason",
+    "q": "Select the option that represents the letters, when sequentially placed from left to right in the blanks below, that will complete the letter series. अक्षरों का कौन-सा समूह रिक्त स्थानों पर क्रमिक रूप से रखे जाने पर दी गई अक्षर श्रृंखला को पूर्ण करेगा? _HMGD_NHEJ_IFKP_GLQ_",
+    "options": [
+      "DGPLM",
+      "CGOLK",
+      "CIOJK",
+      "DIPJM"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में +1 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "095142274b0b",
+    "video": "5F2QoKk8QtY",
+    "book": "mathreason",
+    "q": "If 10x^2 + y^2 + 6xy + 2x + 1 = 0, then 3x + 4y = ?",
+    "options": [
+      "9",
+      "12",
+      "10",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "समीकरण को पूर्ण वर्ग बनाकर x = -1 और y = 3 प्राप्त होता है, जिससे मान 9 आता है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The equation has no real solution for x and y."
+    }
+  },
+  {
+    "id": "45eb9dd5772d",
+    "video": "UUBneW7R8n0",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Doctors, Men, Tables निम्नलिखित में से कौन सा आरेख 'डॉक्टर, पुरुष, टेबल' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "कुछ पुरुष डॉक्टर हो सकते हैं, लेकिन टेबल का इनसे कोई संबंध नहीं है।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Diagrams are missing from the question."
+    }
+  },
+  {
+    "id": "0fd0ce4f8715",
+    "video": "UUBneW7R8n0",
+    "book": "mathreason",
+    "q": "Find the next number in the series. श्रृंखला में अगली संख्या ज्ञात कीजिए 3, 18, 90, 360, 1080, 2160, ........, 0",
+    "options": [
+      "360",
+      "0",
+      "2160",
+      "1080"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में संख्याओं को क्रमशः 6, 5, 4, 3, 2, 1 से गुणा किया गया है।",
+    "topic": "Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The series pattern is inconsistent and the options are illogical."
+    }
+  },
+  {
+    "id": "70c629e04412",
+    "video": "UUBneW7R8n0",
+    "book": "mathreason",
+    "q": "How many triangles are there in the figure below? नीचे दी गई आकृति में कितने त्रिभुज हैं?",
+    "options": [
+      "15",
+      "18",
+      "19",
+      "17"
+    ],
+    "answer": 4,
+    "explanation": "आकृति में कुल 17 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The figure is missing from the prompt."
+    }
+  },
+  {
+    "id": "05cbb874d197",
+    "video": "k_jnjZJNyis",
+    "book": "mathreason",
+    "q": "If sin θ = 3/5 where θ is acute, find tan θ.",
+    "options": [
+      "3/4",
+      "4/3",
+      "3/5",
+      "5/4"
+    ],
+    "answer": 2,
+    "explanation": "sin θ = लंब/कर्ण = 3/5, तो आधार 4 होगा, इसलिए tan θ = लंब/आधार = 3/4 होता है, लेकिन विकल्प में 4/3 दिया है।",
+    "topic": "Trigonometry",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "45e10290d141",
+    "video": "TauyOfdLChQ",
+    "book": "mathreason",
+    "q": "In a certain code language, 'JUNO' is written as '1356' and 'HATE' is written as '8125'. How will 'TOWER' be written in that language?\nएक निश्चित कूट भाषा में, 'JUNO' को '1356' और 'HATE' को '8125' के रूप में लिखा जाता है। इस भाषा में 'TOWER' को कैसे लिखा जाएगा?",
+    "options": [
+      "25659",
+      "26659",
+      "26559",
+      "26569"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों की प्लेस वैल्यू के अंकों का योग करने पर कोड प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "978875dc9aaf",
+    "video": "TauyOfdLChQ",
+    "book": "mathreason",
+    "q": "How many such letters are there in the following string, each of which is followed by a number?\nनिम्नलिखित श्रृंखला में ऐसे कितने अक्षर हैं, जिनमें से प्रत्येक के बाद एक संख्या है?\n8 W H 6 T 8 4 G 9 E R 6 K 5 L Q 7 U P 3",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में 7 ऐसे अक्षर हैं जिनके तुरंत बाद एक संख्या है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "8a9fba471004",
+    "video": "TauyOfdLChQ",
+    "book": "mathreason",
+    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप्त पद क्या है?\n44, 125, 189, 238, 274, ?",
+    "options": [
+      "282",
+      "290",
+      "336",
+      "299"
+    ],
+    "answer": 4,
+    "explanation": "श्रेणी में अंतर 81, 64, 49, 36, 25 का है, जो कि वर्ग संख्याएं हैं।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "a8c9ba0ae36b",
+    "video": "TauyOfdLChQ",
+    "book": "mathreason",
+    "q": "Find the odd image out in the given series.\nदी गई श्रृंखला में असंगत आकृति ज्ञात कीजिए।",
+    "options": [
+      "(1)",
+      "(2)",
+      "(3)",
+      "(4)"
+    ],
+    "answer": 2,
+    "explanation": "आकृति (2) में तीर का निशान नीचे की ओर है जबकि अन्य में ऊपर की ओर है।",
+    "topic": "Odd One Out",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Images are missing from the provided text."
     }
   }
 ]
