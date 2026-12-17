@@ -5377,5 +5377,597 @@
       "note": "",
       "exp_answer": 0
     }
+  },
+  {
+    "id": "5e9f97a19720",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as the numbers of the following set., वह सेट चुनें जिसमें संख्याएं उसी तरह से संबंधित हैं जैसे कि निम्नलिखित सेट की संख्याएं। (38,16,36)",
+    "options": [
+      "(38,16,36)",
+      "(54,27,37)",
+      "(46,23,35)",
+      "(64,34,54)"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए सेट में पहली संख्या को 2 से भाग देने पर दूसरी संख्या प्राप्त होती है और उसमें 10 जोड़ने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Number Set",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ccd7a9f4d8a2",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "What will come in the place of '?' in the following equation, if '+' and '-' are interchanged and also 'x' and '+' are interchanged? यदि निम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा, यदि '+' और '-' को आपस में बदल दिया जाए तथा 'x' और '+' को भी आपस में बदल दिया जाए? 4 ÷ 4 - 45 x 5 + 12 = ?",
+    "options": [
+      "28",
+      "35",
+      "13",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "चिह्नों को बदलने के बाद BODMAS नियम का पालन करने पर 13 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": "Interchange rules are contradictory; assuming typo for x and division."
+    }
+  },
+  {
+    "id": "76de8241d88a",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Find the missing letter in the series. निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 22, 34, 48, 64, 82, ?",
+    "options": [
+      "102",
+      "101",
+      "98",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 12, 14, 16, 18, 20 के क्रम में बढ़ रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The series 22, 34, 48, 64, 82 follows +12, +14, +16, +18, +20, result 102."
+    }
+  },
+  {
+    "id": "168c21bb1648",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "Simplify: √9 + 4√5 + √9 - 4√5",
+    "options": [
+      "√5",
+      "2√5",
+      "4√5",
+      "5√2"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए व्यंजक को (√5+2)^2 और (√5-2)^2 के रूप में लिखकर हल किया गया है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The expression is mathematically undefined as written without proper grouping."
+    }
+  },
+  {
+    "id": "e681f4bf9e90",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "A certain sum amounts to 15,179 in 8.5 years at 9% p.a. simple interest. What will be the simple interest (in Rs) on the same sum in 5 1/2 years at the same rate of interest?\nएक निश्चित राशि 9% प्रति वर्ष साधारण ब्याज की दर से 8.5 वर्ष में 15,179 रुपये हो जाती है। उसी ब्याज दर पर 5.5 वर्ष में उसी राशि पर साधारण ब्याज (रुपये में) कितना होगा?",
+    "options": [
+      "4,158",
+      "4,257",
+      "4,356",
+      "4,455"
+    ],
+    "answer": 2,
+    "explanation": "साधारण ब्याज और मूलधन के योग को मिश्रधन के बराबर रखकर 1% का मान निकाला गया है।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "80152f90dfd4",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "The average of 52, 71, 43, 22, a and b is 55 and the average of 42, 45, 49, 51, 42, c and d is 53. What is the average of a, b, c, and d?\n52, 71, 43, 22, a और b का औसत 55 है, और 42, 45, 49, 51, 42, c और d का औसत 53 है। a, b, c और d का औसत क्या है?",
+    "options": [
+      "54.7",
+      "54",
+      "142",
+      "71"
+    ],
+    "answer": 2,
+    "explanation": "दोनों समूहों के योग और औसत का उपयोग करके a, b, c और d का औसत निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Insufficient information to determine individual values of a, b, c, d."
+    }
+  },
+  {
+    "id": "71b39ebb8316",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "In a company there are 42 employees. The average salary of 27 employees in 4100 per month and average salary of 13 employees is Rs. 6100 per month. If the average salary of all employees is Rs. 7200 per month, then what is the per month average salary of the remaining 2 employees?\n42 कर्मचारी हैं। 27 कर्मचारियों का औसत वेतन 4100 रुपये प्रति माह है और 13 कर्मचारियों का औसत वेतन 6100 रुपये प्रति माह है। यदि सभी कर्मचारियों का औसत वेतन 7200 रुपये प्रति माह है, तो शेष 2 कर्मचारियों का प्रति माह औसत वेतन क्या है?",
+    "options": [
+      "Rs. 57,800",
+      "Rs. 56,200",
+      "Rs. 44,800",
+      "Rs. 54,000"
+    ],
+    "answer": 2,
+    "explanation": "सभी कर्मचारियों के कुल वेतन में से 27 और 13 कर्मचारियों के कुल वेतन को घटाकर शेष 2 का औसत निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Calculation results in a negative salary, which is impossible."
+    }
+  },
+  {
+    "id": "6cd08a49485f",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "In a class of 180 students, 45% are girls and the remaining are boys. If the average of the girls' marks is 54 and that of the boys is 46, what is the average of the whole class?\n180 छात्रों की एक कक्षा में, 45% लड़कियां हैं और शेष लड़के हैं। यदि लड़कियों के अंकों का औसत 54 है और लड़कों के अंकों का औसत 46 है, तो पूरी कक्षा का औसत क्या है?",
+    "options": [
+      "49.8",
+      "49.7",
+      "49.6",
+      "49.5"
+    ],
+    "answer": 3,
+    "explanation": "लड़कियों और लड़कों के औसत अंकों का भारित औसत (weighted average) निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6fdc7a295689",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "A principal amounts to Rs. 7500 in 5 years and to Rs. 8700 in 9 years at simple interest. Find the rate percent per annum.\nएक मूलधन साधारण ब्याज पर 5 वर्षों में Rs. 7500 और 9 वर्षों में Rs. 8700 हो जाता है। वार्षिक ब्याज दर प्रतिशत ज्ञात करें।",
+    "options": [
+      "4%",
+      "5%",
+      "6%",
+      "7.50%"
+    ],
+    "answer": 2,
+    "explanation": "4 वर्षों के ब्याज से 1 वर्ष का ब्याज निकालकर मूलधन और फिर दर ज्ञात की गई है।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "032a878aead5",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "If x + y = 10 product of x and y is 16, then the value of x^4 + y^4 is:\nयदि x + y = 10 और x तथा y का गुणनफल 16 है, तो x^4 + y^4 का मान क्या होगा?",
+    "options": [
+      "4073",
+      "4112",
+      "4092",
+      "4175"
+    ],
+    "answer": 2,
+    "explanation": "बीजगणितीय सर्वसमिकाओं का उपयोग करके x^4 + y^4 का मान निकाला गया है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "7859b86ffa92",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "The value of 27^3 - 22^3 is:\n27^3 - 22^3 का मान है:",
+    "options": [
+      "9035",
+      "8823",
+      "8923",
+      "8888"
+    ],
+    "answer": 2,
+    "explanation": "a^3 - b^3 के सूत्र का उपयोग करके मान निकाला गया है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The correct value is 8839, which is not in the options."
+    }
+  },
+  {
+    "id": "577e12014ab0",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "Find the missing letter in the series. निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 4, 9, 16, 25, 30, 36",
+    "options": [
+      "9",
+      "16",
+      "30",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "दी गई श्रृंखला में सभी संख्याएं पूर्ण वर्ग हैं, केवल 30 पूर्ण वर्ग नहीं है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The series is inconsistent; 30 does not fit the square pattern."
+    }
+  },
+  {
+    "id": "4cda3e817804",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives. निम्नलिखित प्रश्न में, दिए गए विकल्पों में से वह संख्या चुनिए जिसे प्रश्न चिह्न (?) के स्थान पर रखा जा सकता है। 4 7 4, 5 8 4, 6 5 8, 1200 2800 ?",
+    "options": [
+      "1280",
+      "1380",
+      "1480",
+      "1580"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक कॉलम की संख्याओं का गुणनफल करके 10 से गुणा किया गया है। 4*4*8 = 128, 128*10 = 1280।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The logic for the third column is unclear."
+    }
+  },
+  {
+    "id": "284f3af84bfc",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "How many squares are there in the given figure?? दी गई आकृति में कितने वर्ग हैं?",
+    "options": [
+      "29",
+      "31",
+      "30",
+      "27"
+    ],
+    "answer": 2,
+    "explanation": "आकृति में कुल 31 वर्ग हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The figure is missing from the question."
+    }
+  },
+  {
+    "id": "fcb693889fcb",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "If x = 11, find x^5 - 12x^4 + 12x^3 - 12x^2 + 12x - 1. यदि x = 11 है, तो x^5 - 12x^4 + 12x^3 - 12x^2 + 12x - 1 का मान ज्ञात कीजिए।",
+    "options": [
+      "11",
+      "10",
+      "12",
+      "-10"
+    ],
+    "answer": 2,
+    "explanation": "x = 11 रखने पर समीकरण का मान 10 प्राप्त होता है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "53ba9a75f213",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "A, B का भाई है। B, C की बहन है। D, A की माता है। E, C का पिता है। D, E से किस प्रकार संबंधित है?",
+    "options": [
+      "पत्नी",
+      "माता",
+      "बहन",
+      "माता"
+    ],
+    "answer": 1,
+    "explanation": "D, A की माता है और E, C का पिता है। चूँकि A, B, C भाई-बहन हैं, इसलिए D और E पति-पत्नी हैं।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "7d3acf83f430",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "यदि '+' का अर्थ '-', '-' का अर्थ '*', '*' का अर्थ '+', '/' का अर्थ '+', 'x' का अर्थ '+', है, तो निम्नलिखित व्यंजक का मान क्या है? 7 - 12 + 72 x 3 / 11 = ?",
+    "options": [
+      "66",
+      "82",
+      "76",
+      "71"
+    ],
+    "answer": 4,
+    "explanation": "चिह्नों को बदलने पर व्यंजक 7 * 12 - 72 / 3 + 11 बनता है, जिसे हल करने पर 71 आता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The operators are inconsistently defined in the question."
+    }
+  },
+  {
+    "id": "a239842da65f",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "दी गई शीट को मोड़कर एक घन बनाया जाता है। इस प्रकार बने घन में, 'C' दर्शाने वाले फलक के विपरीत फलक पर कौन-सा अक्षर होगा?",
+    "options": [
+      "G",
+      "F",
+      "H",
+      "E"
+    ],
+    "answer": 3,
+    "explanation": "एक घन में एक फलक छोड़कर अगला फलक विपरीत होता है। C का विपरीत H है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The image of the sheet is missing, cannot determine the answer."
+    }
+  },
+  {
+    "id": "c40095612afc",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "How many triangles are there in the given figure? दी गई आकृति में कितने त्रिभुज हैं?",
+    "options": [
+      "10",
+      "16",
+      "12",
+      "14"
+    ],
+    "answer": 4,
+    "explanation": "आकृति को गिनने पर कुल 14 त्रिभुज प्राप्त होते हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The image of the figure is missing, cannot count triangles."
+    }
+  },
+  {
+    "id": "1f71a7e92f2e",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blank of the given series will complete the series. इनमें से अक्षरों के उस संयोजन का चयन करें जो दी गई श्रृंखला के रिक्त स्थान में क्रमिक रूप से रखे जाने पर श्रृंखला को पूरा करेगा। d_dcd__cd_d__ddc",
+    "options": [
+      "dddcda",
+      "dddcdd",
+      "dddcdd",
+      "dddcdd"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला 'dddc' के पैटर्न में दोहराई जा रही है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "7a989f5e9567",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary. दिए गए शब्दों को शब्दकोश में दर्शाए क्रमानुसार व्यवस्थित कीजिये। 1. VESSEL 2. VARIOUS 3. VIEW 4. VOLUME 5. VOICE",
+    "options": [
+      "1, 2, 3, 5, 4",
+      "2, 1, 3, 5, 4",
+      "3, 1, 2, 5, 4",
+      "5, 1, 3, 5, 2"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के क्रम में व्यवस्थित करने पर सही क्रम 2, 1, 3, 5, 4 है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": "Option 4 is a duplicate of option 1's structure and contains error."
+    }
+  },
+  {
+    "id": "f49b70a39db9",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Carpenter, Male, Female? निम्नलिखित में से कौन सा आरेख 'बढ़ई, पुरुष, महिला' बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "बढ़ई पुरुष या महिला दोनों हो सकते हैं, इसलिए पुरुष और महिला के दो अलग वृत्त और बढ़ई का वृत्त दोनों को काटता हुआ होगा।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The diagrams are missing, cannot determine the correct relation."
+    }
+  },
+  {
+    "id": "a39ecdc73a6b",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में \"TABLET\" को \"WCFPGW\" के रूप में लिखा जाता है और \"LAPTOP\" को \"OCTXQS\" के रूप में लिखा जाता है, तो उस कूट भाषा में \"IGNORE\" को किस प्रकार कूटबद्ध किया जायेगा?",
+    "options": [
+      "LISRTH",
+      "LIRUTH",
+      "LIQSTH",
+      "LIRSTH"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर में 4 जोड़ने पर अगला अक्षर प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "f73899f1cc78",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "नदी : प्रवाह :: ताल : ?",
+    "options": [
+      "Stagnant",
+      "Pooling",
+      "Pride",
+      "Dam"
+    ],
+    "answer": 1,
+    "explanation": "नदी का पानी बहता है, जबकि ताल का पानी स्थिर रहता है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The analogy is incomplete and options do not fit logically."
+    }
+  },
+  {
+    "id": "bca28a2463a5",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "एक निर्माता ₹50,000 की उत्पादन लागत पर एक मशीन बनाता है और उसे 20% के मुनाफे पर एक वितरक को बेच देता है। इसके बाद, वितरक उसे 15% के मुनाफे पर एक खुदरा विक्रेता को बेच देता है। अंत में, खुदरा विक्रेता उसे 10% के मुनाफे पर अंतिम ग्राहक को बेच देता है। ग्राहक को बेचने से पहले, खुदरा विक्रेता को परिवहन और हैंडलिंग के रूप में ₹2,000 का अतिरिक्त खर्च भी उठाना पड़ता है। मशीन का अंतिम बिक्री मूल्य ज्ञात कीजिए।",
+    "options": [
+      "₹78,200",
+      "₹78,500",
+      "₹78,100",
+      "₹76,300"
+    ],
+    "answer": 3,
+    "explanation": "क्रमिक लाभ की गणना करके और अंत में परिवहन खर्च जोड़कर अंतिम मूल्य प्राप्त किया जाता है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "f8754c8a257a",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "निम्नलिखित में से कौन-सी संख्या 41 से विभाज्य है?",
+    "options": [
+      "7397665",
+      "757558",
+      "7497194",
+      "7132975"
+    ],
+    "answer": 4,
+    "explanation": "ऑक्सिलेटर विधि का उपयोग करके 41 से विभाज्यता की जाँच की जाती है।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "4082de2c4c47",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "एक दुकानदार का दावा है कि वह सेंधा नमक 14 रुपये प्रति किलोग्राम बेचता है, जिसकी कीमत उसे 40 रुपये प्रति किलोग्राम होती है। लेकिन वह 1551 ग्राम के बजाय 517 ग्राम देता है। उसका प्रतिशत लाभ या हानि क्या है?",
+    "options": [
+      "Loss of 2%",
+      "Profit of 5%",
+      "Profit of 6%",
+      "Loss of 4%"
+    ],
+    "answer": 2,
+    "explanation": "दुकानदार द्वारा दी गई मात्रा और मूल्य के अनुपात से लाभ प्रतिशत निकाला जाता है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "64ed599d41de",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "एक दुकानदार किसी बैग की कीमत उसके क्रय मूल्य से (3y + 8)% अधिक अंकित करता है। वह अंकित मूल्य पर 25% की छूट प्रदान करता है और 2% का लाभ प्राप्त करता है। y का मान कितना होगा? (निकटतम पूर्णांक तक पूर्णांकित करें)",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "छूट और लाभ के सूत्रों का उपयोग करके अंकित मूल्य प्रतिशत निकाला जाता है और y का मान ज्ञात किया जाता है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
   }
 ]

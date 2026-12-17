@@ -17653,5 +17653,1475 @@
     "answer": 2,
     "explanation": "अंकों के योग को 2 से विभाजित करने पर प्राप्त संख्या का पैटर्न है।",
     "topic": "Number Series"
+  },
+  {
+    "id": "5e9f97a19720",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as the numbers of the following set., वह सेट चुनें जिसमें संख्याएं उसी तरह से संबंधित हैं जैसे कि निम्नलिखित सेट की संख्याएं। (38,16,36)",
+    "options": [
+      "(38,16,36)",
+      "(54,27,37)",
+      "(46,23,35)",
+      "(64,34,54)"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए सेट में पहली संख्या को 2 से भाग देने पर दूसरी संख्या प्राप्त होती है और उसमें 10 जोड़ने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Number Set"
+  },
+  {
+    "id": "ee8c65572b26",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "In a certain code language, 'DESTROY' is written as 'DYORTSE' and 'EFFECTS' is written as 'ESTCEFF'. How will 'FOUNDED' be written in that language? एक निश्चित कोड भाषा में, 'DESTROY' को 'DYORTSE' और 'EFFECTS' को 'ESTCEFF' लिखा जाता है। उस भाषा में 'FOUNDED' को कैसे लिखा जाएगा?",
+    "options": [
+      "FOEDDNU",
+      "DFOUNDE",
+      "FDEDNUO",
+      "DEDNUOF"
+    ],
+    "answer": 3,
+    "explanation": "शब्द के अक्षरों को पुनर्व्यवस्थित करके कोड बनाया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "2557c3bd4416",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "The calendar for the year 2113 will be the same for the year: वर्ष 2113 का कैलेंडर वर्ष किस वर्ष के लिए समान होगा?",
+    "options": [
+      "2121",
+      "2119",
+      "2120",
+      "2118"
+    ],
+    "answer": 2,
+    "explanation": "2113 एक लीप वर्ष के बाद का वर्ष है, इसलिए इसका कैलेंडर 6 वर्ष बाद समान होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "94c0b4f8258f",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Statements: All eggs are millets. All millets are balloons. All balloons are prisoners. Conclusion: I. All balloons are eggs. II. Some prisoners are millets. III. All prisoners are balloons. कथन: सभी अंडे बाजरा हैं। सभी बाजरा गुब्बारे हैं। सभी गुब्बारे कैदी हैं। निष्कर्ष: I. सभी गुब्बारे अंडे हैं। II. कुछ कैदी बाजरा हैं। III. सभी कैदी गुब्बारे हैं।",
+    "options": [
+      "Only conclusion I follows.",
+      "Only conclusion III follows.",
+      "Only conclusion II follows.",
+      "All the conclusions follow."
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष II सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "2e5e7548400b",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Find the missing letter in the series. निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 23,27,35,47,63, ?",
+    "options": [
+      "80",
+      "81",
+      "82",
+      "83"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में अंतर 4, 8, 12, 16, 20 के क्रम में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "90b032d05485",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "In the following question find the odd word from the given alternatives.. निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम शब्द ढूंढिए.",
+    "options": [
+      "Lotus (कमल)",
+      "Jasmine (चमेली)",
+      "Harsingar (हर्सिंगार(शेफालिका))",
+      "Marigold (गेंदा)"
+    ],
+    "answer": 1,
+    "explanation": "कमल पानी में उगता है जबकि अन्य फूल जमीन पर उगते हैं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "ea5e33b925c6",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class. उस विकल्प को खोजें जो दिए गए समूह/वर्ग के सदस्य हो सकते हैं। 21:400 :: 9: ?",
+    "options": [
+      "64",
+      "66",
+      "65",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "संख्या में से 1 घटाकर उसका वर्ग करने पर दूसरी संख्या प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "2bcc9c37ba0d",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "In a school party, six girls are sitting in a circle facing the centre. Pragathi is sitting to the immediate left of Keerthi. Kavya is an immediate neighbour of both Pragathi and Vaishali. Meghana is an immediate neighbour of both Keerthi and Vasantha. Who is sitting to immediate left of Vaishali? छह एक स्कूल पार्टी में, छह लड़कियां एक वृत्त में केंद्र की ओर सम्मुख होकर बैठी हैं। प्रगती, कीर्ति के निकटतम बाईं ओर बैठी है। काव्या, प्रगती और वैशाली दोनों की निकटतम पड़ोसी है। मेघना, कीर्ति और वसंता दोनों की निकटतम पड़ोसी है। वैशाली के निकटतम बाईं ओर कौन बैठा है?",
+    "options": [
+      "Meghana (मेघना)",
+      "Vasantha (वसंता)",
+      "Kavya (काव्या)",
+      "Pragathi (प्रगती)"
+    ],
+    "answer": 2,
+    "explanation": "बैठने की व्यवस्था के अनुसार, वैशाली के बाईं ओर वसंता बैठी है।",
+    "topic": "Sitting Arrangement"
+  },
+  {
+    "id": "e7a73591b3ad",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "If 31 # 11 = 10, 19 # 5 = 7 and 18 # 2 = 8, then find the value of 33 # 15 = ? यदि 31 # 11 = 10, 19 # 5 = 7 और 18 # 2 = 8 है, तो 33 # 15 का मान ज्ञात कीजिए।",
+    "options": [
+      "9",
+      "3",
+      "18",
+      "65"
+    ],
+    "answer": 1,
+    "explanation": "दोनों संख्याओं का अंतर लेकर उसे 2 से भाग देने पर परिणाम प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "ed9c2857db07",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Find the odd one out. विषम चुनें।",
+    "options": [
+      "Sandalwood (चंदन)",
+      "Olive (जैतून)",
+      "Pine (पाइन)",
+      "Wood (लकड़ी)"
+    ],
+    "answer": 4,
+    "explanation": "लकड़ी एक सामान्य शब्द है जबकि अन्य पेड़ों के प्रकार हैं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "3f4de3e69347",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class. उस विकल्प को खोजें जो दिए गए समूह/वर्ग के सदस्य हो सकते हैं। 784, 729, 676, 625, 576, ?",
+    "options": [
+      "484",
+      "441",
+      "529",
+      "190"
+    ],
+    "answer": 3,
+    "explanation": "यह श्रृंखला घटते हुए वर्गों की है, जहाँ अंतर 55, 53, 51, 49, 47 के क्रम में है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "ccd7a9f4d8a2",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "What will come in the place of '?' in the following equation, if '+' and '-' are interchanged and also 'x' and '+' are interchanged? यदि निम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा, यदि '+' और '-' को आपस में बदल दिया जाए तथा 'x' और '+' को भी आपस में बदल दिया जाए? 4 ÷ 4 - 45 x 5 + 12 = ?",
+    "options": [
+      "28",
+      "35",
+      "13",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "चिह्नों को बदलने के बाद BODMAS नियम का पालन करने पर 13 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "c808507f2a1b",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "In a certain code language, 'QUOD' is written as 'GCIT' and 'CRY' is written as 'UFY'. How will 'QUIP' be written in that language? एक निश्चित कूट भाषा में, 'QUOD' को 'GCIT' और 'CRY' को 'UFY' लिखा जाता है। उस भाषा में 'QUIP' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "GHCO",
+      "GCOH",
+      "GCHO",
+      "GHOC"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के मान को 24 में से घटाकर कोड बनाया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "4e496516195e",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Three of the following number-pairs are alike in some manner and hence form a group. Which number-pair does not belong to that group?? निम्नलिखित संख्या-युग्मों में से तीन किसी तरह से समान हैं और इसलिए एक समूह बनाते हैं। कौन सा संख्या-युग्म उस समूह से संबंधित नहीं है?",
+    "options": [
+      "14 - 121",
+      "21 - 361",
+      "18 - 256",
+      "11 - 81"
+    ],
+    "answer": 1,
+    "explanation": "अन्य सभी युग्मों में दूसरी संख्या (पहली संख्या - 2) का वर्ग है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "c9b28af9d5de",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "In a certain code language, 'MUTUAL' is written as '12121202113', 'MARKET' is written as '2051118113', how will 'MODULE' be written in that language? एक निश्चित कूट भाषा में, 'MUTUAL' को '12121202113' लिखा जाता है, 'MARKET' को '2051118113' लिखा जाता है, उस भाषा में 'MODULE' को कैसे लिखा जाएगा?",
+    "options": [
+      "1315421125",
+      "22141513",
+      "5122141613",
+      "14122361522"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के स्थान मान को उल्टे क्रम में लिखा गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "7740410c7b61",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Which among the following options is a correct possibility if the given figure is folded to form a dice? यदि दी गई आकृति को मोड़कर पासा बनाया जाए तो निम्नलिखित में से कौन सा विकल्प सही संभावना है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "विपरीत फलक कभी भी एक साथ नहीं दिख सकते, इस नियम के आधार पर विकल्प 4 सही है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "4e9a1d7bf7bf",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "If 'Q x R' means 'Q is the wife of R', 'Q + R' means 'Q is the husband of R', 'Q - R' means 'Q is the daughter of R', 'Q ÷ R' means 'Q is the mother of R'. 'W ÷ E + F - G' व्यंजक में W, G से किस प्रकार संबंधित है?",
+    "options": [
+      "Wife (पत्नी)",
+      "Daughter (बेटी)",
+      "Sister (बहन)",
+      "Mother (मां)"
+    ],
+    "answer": 3,
+    "explanation": "रक्त संबंध के अनुसार, W, G की बहन है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "b041b7d2507e",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "How many such consonants are there, each of which is immediately preceded by a vowel and also immediately followed by a vowel? ऐसे कितने व्यंजन हैं, जिनमें से प्रत्येक के ठीक पहले एक स्वर और ठीक बाद में एक स्वर है? (Left) JBISOEZILUBOPARDI HOMAKO (Right)",
+    "options": [
+      "Six",
+      "Three",
+      "Four",
+      "Eight"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में ऐसे 8 व्यंजन हैं जिनके दोनों ओर स्वर हैं।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "c9a2de7c8516",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "If 3 March 2020 was Tuesday, then what was the day of the week on 3 February 2019? यदि 3 मार्च 2020 को मंगलवार था, तो 3 फरवरी 2019 को सप्ताह का कौन सा दिन था?",
+    "options": [
+      "Wednesday",
+      "Friday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": 3,
+    "explanation": "दिनों की गणना करने पर 3 फरवरी 2019 को रविवार था।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "dd1056b39e99",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. अक्षरों के उस संयोजन का चयन करें जो दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखे जाने पर श्रृंखला को पूरा करेगा। P _ A A _ Z A V _ A _ _ _ _",
+    "options": [
+      "VPZZPVAP",
+      "ZPVAPVZ",
+      "ZVPAPZAV",
+      "VZAAAPVZ"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला 5 अक्षरों के समूह में दोहराई जा रही है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "76de8241d88a",
+    "video": "_k9ZsbuXjyo",
+    "book": "mathreason",
+    "q": "Find the missing letter in the series. निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 22, 34, 48, 64, 82, ?",
+    "options": [
+      "102",
+      "101",
+      "98",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 12, 14, 16, 18, 20 के क्रम में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "168c21bb1648",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "Simplify: √9 + 4√5 + √9 - 4√5",
+    "options": [
+      "√5",
+      "2√5",
+      "4√5",
+      "5√2"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए व्यंजक को (√5+2)^2 और (√5-2)^2 के रूप में लिखकर हल किया गया है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "e681f4bf9e90",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "A certain sum amounts to 15,179 in 8.5 years at 9% p.a. simple interest. What will be the simple interest (in Rs) on the same sum in 5 1/2 years at the same rate of interest?\nएक निश्चित राशि 9% प्रति वर्ष साधारण ब्याज की दर से 8.5 वर्ष में 15,179 रुपये हो जाती है। उसी ब्याज दर पर 5.5 वर्ष में उसी राशि पर साधारण ब्याज (रुपये में) कितना होगा?",
+    "options": [
+      "4,158",
+      "4,257",
+      "4,356",
+      "4,455"
+    ],
+    "answer": 2,
+    "explanation": "साधारण ब्याज और मूलधन के योग को मिश्रधन के बराबर रखकर 1% का मान निकाला गया है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "86d936a658ec",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "A sum of Rs.8,400 amounts to Rs.11,046 at 8.75% p.a. simple interest in certain time. What is the simple interest on the sum of Rs.9,600 at the same rate for the same time?\n8,400 रुपये की राशि 8.75% प्रति वर्ष साधारण ब्याज की दर से निश्चित समय में 11,046 रुपये हो जाती है। 9,600 रुपये की राशि पर समान समय के लिए समान दर से साधारण ब्याज कितना होगा?",
+    "options": [
+      "Rs.3,024",
+      "Rs.2,686",
+      "Rs.3,012",
+      "Rs.2,990"
+    ],
+    "answer": 1,
+    "explanation": "अनुपात और समानुपात विधि का उपयोग करके साधारण ब्याज की गणना की गई है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "80152f90dfd4",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "The average of 52, 71, 43, 22, a and b is 55 and the average of 42, 45, 49, 51, 42, c and d is 53. What is the average of a, b, c, and d?\n52, 71, 43, 22, a और b का औसत 55 है, और 42, 45, 49, 51, 42, c और d का औसत 53 है। a, b, c और d का औसत क्या है?",
+    "options": [
+      "54.7",
+      "54",
+      "142",
+      "71"
+    ],
+    "answer": 2,
+    "explanation": "दोनों समूहों के योग और औसत का उपयोग करके a, b, c और d का औसत निकाला गया है।",
+    "topic": "Average"
+  },
+  {
+    "id": "71b39ebb8316",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "In a company there are 42 employees. The average salary of 27 employees in 4100 per month and average salary of 13 employees is Rs. 6100 per month. If the average salary of all employees is Rs. 7200 per month, then what is the per month average salary of the remaining 2 employees?\n42 कर्मचारी हैं। 27 कर्मचारियों का औसत वेतन 4100 रुपये प्रति माह है और 13 कर्मचारियों का औसत वेतन 6100 रुपये प्रति माह है। यदि सभी कर्मचारियों का औसत वेतन 7200 रुपये प्रति माह है, तो शेष 2 कर्मचारियों का प्रति माह औसत वेतन क्या है?",
+    "options": [
+      "Rs. 57,800",
+      "Rs. 56,200",
+      "Rs. 44,800",
+      "Rs. 54,000"
+    ],
+    "answer": 2,
+    "explanation": "सभी कर्मचारियों के कुल वेतन में से 27 और 13 कर्मचारियों के कुल वेतन को घटाकर शेष 2 का औसत निकाला गया है।",
+    "topic": "Average"
+  },
+  {
+    "id": "6cd08a49485f",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "In a class of 180 students, 45% are girls and the remaining are boys. If the average of the girls' marks is 54 and that of the boys is 46, what is the average of the whole class?\n180 छात्रों की एक कक्षा में, 45% लड़कियां हैं और शेष लड़के हैं। यदि लड़कियों के अंकों का औसत 54 है और लड़कों के अंकों का औसत 46 है, तो पूरी कक्षा का औसत क्या है?",
+    "options": [
+      "49.8",
+      "49.7",
+      "49.6",
+      "49.5"
+    ],
+    "answer": 3,
+    "explanation": "लड़कियों और लड़कों के औसत अंकों का भारित औसत (weighted average) निकाला गया है।",
+    "topic": "Average"
+  },
+  {
+    "id": "1e3c3b1996b5",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "Find the LCM of 72, 78, and 90.\n72, 78 और 90 का LCM ज्ञात कीजिए।",
+    "options": [
+      "4120",
+      "4680",
+      "4280",
+      "4250"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं का अभाज्य गुणनखंड करके उच्चतम घातों का गुणनफल निकाला गया है।",
+    "topic": "LCM and HCF"
+  },
+  {
+    "id": "f3610e84a857",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "A bucket contains a mixture of two liquids P and Q are in the ratio 4: 1. When 10 liters of the mixture is taken out and 10 liters of liquid Q is poured into the bucket, the ratio becomes 2: 3. How many liters of liquid P was contained in the bucket?\nएक बाल्टी में दो द्रव P और Q का मिश्रण 4:1 के अनुपात में है। जब मिश्रण में से 10 लीटर निकाल लिया जाता है तथा उसमें 10 लीटर द्रव Q डाला जाता है, तो अनुपात 2:3 हो जाता है। बाल्टी में प्रारंभ में द्रव P कितने लीटर था?",
+    "options": [
+      "14 liters",
+      "16 liters",
+      "18 liters",
+      "20 liters"
+    ],
+    "answer": 2,
+    "explanation": "मिश्रण के प्रतिस्थापन (replacement) के सिद्धांत का उपयोग करके प्रारंभिक मात्रा ज्ञात की गई है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "6fdc7a295689",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "A principal amounts to Rs. 7500 in 5 years and to Rs. 8700 in 9 years at simple interest. Find the rate percent per annum.\nएक मूलधन साधारण ब्याज पर 5 वर्षों में Rs. 7500 और 9 वर्षों में Rs. 8700 हो जाता है। वार्षिक ब्याज दर प्रतिशत ज्ञात करें।",
+    "options": [
+      "4%",
+      "5%",
+      "6%",
+      "7.50%"
+    ],
+    "answer": 2,
+    "explanation": "4 वर्षों के ब्याज से 1 वर्ष का ब्याज निकालकर मूलधन और फिर दर ज्ञात की गई है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "032a878aead5",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "If x + y = 10 product of x and y is 16, then the value of x^4 + y^4 is:\nयदि x + y = 10 और x तथा y का गुणनफल 16 है, तो x^4 + y^4 का मान क्या होगा?",
+    "options": [
+      "4073",
+      "4112",
+      "4092",
+      "4175"
+    ],
+    "answer": 2,
+    "explanation": "बीजगणितीय सर्वसमिकाओं का उपयोग करके x^4 + y^4 का मान निकाला गया है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "a84a9306b285",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "In a class of 90 students 60% are girls and remaining are boys. Average marks of boys are 63 and that of girls are 70. What are the average marks of the whole class?\n90 छात्रों की एक कक्षा में 60% लड़कियां हैं और शेष लड़के हैं, लड़कों के औसत अंक 63 हैं और लड़कियों के 70 हैं। पूरी कक्षा के औसत अंक क्या है?",
+    "options": [
+      "58.9",
+      "65.3",
+      "66.7",
+      "67.2"
+    ],
+    "answer": 4,
+    "explanation": "लड़कियों और लड़कों के औसत अंकों का भारित औसत (weighted average) निकाला गया है।",
+    "topic": "Average"
+  },
+  {
+    "id": "7859b86ffa92",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "The value of 27^3 - 22^3 is:\n27^3 - 22^3 का मान है:",
+    "options": [
+      "9035",
+      "8823",
+      "8923",
+      "8888"
+    ],
+    "answer": 2,
+    "explanation": "a^3 - b^3 के सूत्र का उपयोग करके मान निकाला गया है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "a9510c14d47e",
+    "video": "bgnASdIJgaI",
+    "book": "mathreason",
+    "q": "Three successive discount of 15, 10% and 8% is equivalent to single discount of?\n15%, 10% और 8% की तीन क्रमागत छूट, किस एकल छूट के समतुल्य है?",
+    "options": [
+      "28.22%",
+      "29.62%",
+      "30.62%",
+      "30.42%"
+    ],
+    "answer": 2,
+    "explanation": "क्रमागत छूट के सूत्रों का उपयोग करके एकल छूट की गणना की गई है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "577e12014ab0",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "Find the missing letter in the series. निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 4, 9, 16, 25, 30, 36",
+    "options": [
+      "9",
+      "16",
+      "30",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "दी गई श्रृंखला में सभी संख्याएं पूर्ण वर्ग हैं, केवल 30 पूर्ण वर्ग नहीं है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "bacb1f1302b8",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "In a royal garden, decorative lamps follow this pattern: Row 1 has 4 lamps, Row 2 has 7 lamps, Row 3 has 10 lamps, with each row having 3 more lamps than the previous row. If this pattern continues for 8 rows, how many lamps are in the 8th row? एक शाही बगीचे में, सजावटी लैंप इस पैटर्न का पालन करते हैं: पंक्ति 1 में 4 लैंप हैं, पंक्ति 2 में 7 लैंप हैं, पंक्ति 3 में 10 लैंप हैं, प्रत्येक पंक्ति में पिछली पंक्ति से 3 लैंप ज्यादा हैं। यदि यह पैटर्न 8 पंक्तियों तक जारी रहे, तो आठवीं पंक्ति में कितने लैंप हैं?",
+    "options": [
+      "22",
+      "25",
+      "27",
+      "29"
+    ],
+    "answer": 2,
+    "explanation": "यह एक समांतर श्रेणी है जिसमें पहला पद 4 और सार्व अंतर 3 है। 8वां पद 4 + (8-1)*3 = 25 होगा।",
+    "topic": "Arithmetic Progression"
+  },
+  {
+    "id": "00ab582ccc20",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "A man starts walking from point A and walks 4 km east, then 3 km south, and finally 4 km west. How far is he from point A? एक आदमी बिंदु A से चलना शुरू करता है और 4 किमी पूर्व की ओर, फिर 3 किमी दक्षिण की ओर और अंत में 4 किमी पश्चिम की ओर चलता है। वह बिंदु A से कितनी दूर है?",
+    "options": [
+      "1 km",
+      "2 km",
+      "3 km",
+      "4 km"
+    ],
+    "answer": 3,
+    "explanation": "आदमी बिंदु A से 3 किमी दक्षिण की ओर है।",
+    "topic": "Direction Sense"
+  },
+  {
+    "id": "a85727be25fa",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "In a coded language, RETAIN is coded as 24, BESIDES is coded as 35 and PROCEDURE is coded as 63, then what is the code for GIVEN? एक कूट भाषा में, RETAIN को 24 के रूप में कूटबद्ध किया जाता है, BESIDES को 35 के रूप में कूटबद्ध किया जाता है और PROCEDURE को 63 के रूप में कूटबद्ध किया जाता है, तो निम्न में से GIVEN के लिए कूट क्या होगा?",
+    "options": [
+      "8",
+      "15",
+      "24",
+      "80"
+    ],
+    "answer": 2,
+    "explanation": "शब्द में अक्षरों की संख्या को उससे दो कम संख्या से गुणा किया गया है। GIVEN में 5 अक्षर हैं, इसलिए 5*3 = 15।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "4cda3e817804",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives. निम्नलिखित प्रश्न में, दिए गए विकल्पों में से वह संख्या चुनिए जिसे प्रश्न चिह्न (?) के स्थान पर रखा जा सकता है। 4 7 4, 5 8 4, 6 5 8, 1200 2800 ?",
+    "options": [
+      "1280",
+      "1380",
+      "1480",
+      "1580"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक कॉलम की संख्याओं का गुणनफल करके 10 से गुणा किया गया है। 4*4*8 = 128, 128*10 = 1280।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "7f7beb1d9f99",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "What day of the week was 17 September, 2012? 17 सितंबर, 2012 को सप्ताह का कौन-सा दिन था?",
+    "options": [
+      "Saturday (शनिवार)",
+      "Thursday (गुरुवार)",
+      "Sunday (रविवार)",
+      "Monday (सोमवार)"
+    ],
+    "answer": 4,
+    "explanation": "कैलेंडर के नियमों के अनुसार 17 सितंबर 2012 को सोमवार था।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "e43db55f20f1",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "Find the missing letter in the series. निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 3, 6, 11, 18, ?",
+    "options": [
+      "27",
+      "26",
+      "25",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 3, 5, 7, 9 का है। 18+9 = 27।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "2a9676e35ee1",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "Find the odd number/ word/ letter from the given alternatives. दिए गए विकल्पों में से विषम संख्या/ शब्द/ अक्षर को चुनिए।",
+    "options": [
+      "Commander (कमांडर)",
+      "Commodore (कमोडोर)",
+      "Brigadier (ब्रिगेडियर)",
+      "Admiral (एडमिरल)"
+    ],
+    "answer": 3,
+    "explanation": "ब्रिगेडियर थल सेना का पद है, जबकि अन्य सभी नौसेना के पद हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "284f3af84bfc",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "How many squares are there in the given figure?? दी गई आकृति में कितने वर्ग हैं?",
+    "options": [
+      "29",
+      "31",
+      "30",
+      "27"
+    ],
+    "answer": 2,
+    "explanation": "आकृति में कुल 31 वर्ग हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "ab65a305ddf3",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "Some raisins are grapes. All grapes are apples. All raisins are fruits. निष्कर्ष: I. Some fruits are apples. II. Some apples are raisins.",
+    "options": [
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "5cfbe5e2fb27",
+    "video": "v6aLNiT8U2E",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 3, 4, 10, 33, 136, ?",
+    "options": [
+      "682",
+      "686",
+      "683",
+      "685"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला का पैटर्न *1+1, *2+2, *3+3, *4+4, *5+5 है। 136*5+5 = 685।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "b773ee537167",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "Find the difference between a discount of 32% on an item marked for ₹1,000 and two successive discounts of 20% and 12% on the same item. ₹1,000 अंकित मूल्य वाली किसी वस्तु पर 32% की छूट, और उसी वस्तु पर 20% तथा 12% की दो क्रमिक छूटों के बीच का अंतर ज्ञात कीजिए।",
+    "options": [
+      "₹20",
+      "₹24",
+      "₹22",
+      "₹26"
+    ],
+    "answer": 2,
+    "explanation": "दोनों छूटों का अंतर 2.4% है, और 1000 का 2.4% 24 होता है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "3833a608a45b",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "Parul and Harish planted 6724 trees in their garden so that the number of rows equals the number of trees in each row. How many rows did they plant in total? पारुल और हरीश ने अपने बगीचे में 6724 पेड़ इस तरह लगाए कि पंक्तियों की संख्या, हर पंक्ति में लगे पेड़ों की संख्या के बराबर हो। उन्होंने कुल कितनी पंक्तियाँ लगाईं?",
+    "options": [
+      "92",
+      "88",
+      "82",
+      "98"
+    ],
+    "answer": 3,
+    "explanation": "कुल पेड़ों की संख्या का वर्गमूल निकालने पर पंक्तियों की संख्या प्राप्त होती है, जो 82 है।",
+    "topic": "Square Root"
+  },
+  {
+    "id": "caecb23258c4",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "If x + 1/x = 5 find the value of x^5 + 1/x^5. यदि x + 1/x = 5 है, तो x^5 + 1/x^5 का मान है:",
+    "options": [
+      "2530",
+      "23",
+      "110",
+      "2525"
+    ],
+    "answer": 4,
+    "explanation": "यह एक मानक बीजगणितीय प्रश्न है जिसका मान 2525 है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "955a34836998",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "If a + 1/a = 7, then a^5 + 1/a^5 is equal to : यदि a + 1/a = 7 है, तो a^5 + 1/a^5 किसके बराबर होगा:",
+    "options": [
+      "15127",
+      "13127",
+      "14527",
+      "11512"
+    ],
+    "answer": 1,
+    "explanation": "यह एक मानक बीजगणितीय प्रश्न है जिसका मान 15127 है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "fcb693889fcb",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "If x = 11, find x^5 - 12x^4 + 12x^3 - 12x^2 + 12x - 1. यदि x = 11 है, तो x^5 - 12x^4 + 12x^3 - 12x^2 + 12x - 1 का मान ज्ञात कीजिए।",
+    "options": [
+      "11",
+      "10",
+      "12",
+      "-10"
+    ],
+    "answer": 2,
+    "explanation": "x = 11 रखने पर समीकरण का मान 10 प्राप्त होता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "a9920c3126b3",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "What is the median of 15, 22, 18, 26, 20, 24? 15, 22, 18, 26, 20, 24 का माध्यक (median) क्या है?",
+    "options": [
+      "22",
+      "20",
+      "21",
+      "23"
+    ],
+    "answer": 3,
+    "explanation": "आंकड़ों को बढ़ते क्रम में लगाने पर बीच की दो संख्याओं का औसत 21 है।",
+    "topic": "Statistics"
+  },
+  {
+    "id": "7fb8963aedbd",
+    "video": "cqv5Bub1l78",
+    "book": "mathreason",
+    "q": "If 40% of a number is equal to 60% of another number, what is the ratio of the first number to the second? यदि किसी संख्या का 40% दूसरी संख्या के 60% के बराबर है, तो पहली और दूसरी संख्या का अनुपात क्या है?",
+    "options": [
+      "3:2",
+      "4:3",
+      "2:3",
+      "3:4"
+    ],
+    "answer": 1,
+    "explanation": "समीकरण को हल करने पर अनुपात 3:2 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "1a32a1b052ad",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Find the odd sequence.. असंगत अनुक्रम ज्ञात कीजिए।",
+    "options": [
+      "A-C-E-G",
+      "B-D-F-H",
+      "C-E-G-I",
+      "D-F-H-K"
+    ],
+    "answer": 4,
+    "explanation": "अन्य सभी विकल्पों में अक्षरों के बीच +2 का अंतर है, जबकि चौथे विकल्प में H और K के बीच +3 का अंतर है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "53ba9a75f213",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "A, B का भाई है। B, C की बहन है। D, A की माता है। E, C का पिता है। D, E से किस प्रकार संबंधित है?",
+    "options": [
+      "पत्नी",
+      "माता",
+      "बहन",
+      "माता"
+    ],
+    "answer": 1,
+    "explanation": "D, A की माता है और E, C का पिता है। चूँकि A, B, C भाई-बहन हैं, इसलिए D और E पति-पत्नी हैं।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "ce0dc4b8a637",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "निम्नलिखित श्रृंखला में लुप्त अक्षर ज्ञात कीजिये। 2, 6, 18, 54, ?",
+    "options": [
+      "108",
+      "162",
+      "180",
+      "216"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में प्रत्येक संख्या को 3 से गुणा किया गया है। 54 * 3 = 162।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "ce012f5e1587",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Identify the pair that does not belong to the group. उस युग्म की पहचान कीजिए जो समूह से संबंधित नहीं है।",
+    "options": [
+      "11 - 22 - 44",
+      "3 - 6 - 12",
+      "5 - 10 - 21",
+      "7 - 14 - 28"
+    ],
+    "answer": 3,
+    "explanation": "अन्य सभी विकल्पों में संख्याएँ दुगुनी हो रही हैं, जबकि तीसरे विकल्प में 10 का दुगुना 20 होना चाहिए था, 21 नहीं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "1a45be23c5d3",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "एक निश्चित कोड भाषा में, 'BATH' को '9823' और 'DUMB' को '1526' के रूप में कोडित किया गया है। दी गई भाषा में 'B' को कैसे कोडित किया जाएगा?",
+    "options": [
+      "2",
+      "5",
+      "9",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "दोनों शब्दों में 'B' कॉमन है और कोड में '2' कॉमन है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "92f30ba0482a",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 15 : 220 :: 10 : 95 :: 12 : ?",
+    "options": [
+      "144",
+      "139",
+      "180",
+      "152"
+    ],
+    "answer": 2,
+    "explanation": "तर्क है (संख्या^2 - 5)। 12^2 - 5 = 144 - 5 = 139।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "012543f7d7a0",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Cat : Paw :: Crow : ?",
+    "options": [
+      "Hoff",
+      "Wings",
+      "Beak",
+      "Claw"
+    ],
+    "answer": 4,
+    "explanation": "बिल्ली के पैर को पंजा (Paw) कहते हैं, वैसे ही कौवे के पैर को पंजा (Claw) कहते हैं।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "c524162a29d1",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "यदि 15 जनवरी 1996 को सोमवार है, तो 30 मार्च 1997 को सप्ताह का दिन कौन सा होगा?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": 2,
+    "explanation": "15 जनवरी 1996 से 15 जनवरी 1997 तक 1 वर्ष और 1 लीप वर्ष है, कुल 2 दिन आगे। गणना करने पर 30 मार्च 1997 को रविवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "7d3acf83f430",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "यदि '+' का अर्थ '-', '-' का अर्थ '*', '*' का अर्थ '+', '/' का अर्थ '+', 'x' का अर्थ '+', है, तो निम्नलिखित व्यंजक का मान क्या है? 7 - 12 + 72 x 3 / 11 = ?",
+    "options": [
+      "66",
+      "82",
+      "76",
+      "71"
+    ],
+    "answer": 4,
+    "explanation": "चिह्नों को बदलने पर व्यंजक 7 * 12 - 72 / 3 + 11 बनता है, जिसे हल करने पर 71 आता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "f25f0ce1be31",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (20, 76, 91), (87, 41, 123)",
+    "options": [
+      "(57, 18, 100)",
+      "(84, 47, 126)",
+      "(40, 80, 15)",
+      "(47, 19, 51)"
+    ],
+    "answer": 2,
+    "explanation": "तर्क है (a + b) - 5 = c। 84 + 47 - 5 = 126।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "2c2434bdf70c",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 34 51 85 102 136 ?",
+    "options": [
+      "153",
+      "146",
+      "157",
+      "142"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में +17 और +34 का एकांतर क्रम चल रहा है। 136 + 17 = 153।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a239842da65f",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "दी गई शीट को मोड़कर एक घन बनाया जाता है। इस प्रकार बने घन में, 'C' दर्शाने वाले फलक के विपरीत फलक पर कौन-सा अक्षर होगा?",
+    "options": [
+      "G",
+      "F",
+      "H",
+      "E"
+    ],
+    "answer": 3,
+    "explanation": "एक घन में एक फलक छोड़कर अगला फलक विपरीत होता है। C का विपरीत H है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "be28d73532bc",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "एक निश्चित कोड भाषा में, 'DONER' को '52369' और 'DROVE' को '32957' के रूप में कोडित किया गया है। दी गई कोड भाषा में 'N' का कोड क्या है?",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "DONER में N का कोड 6 है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "9afc114a8b6f",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "In the following analogy, find the option that does not conform to the same relationship. निम्नलिखित सादृश्य में, उस विकल्प को ज्ञात कीजिए जो समान संबंध का अनुसरण नहीं करता है.",
+    "options": [
+      "पुस्तकालय : पुस्तकें",
+      "मछलीघर : मछलियाँ",
+      "गैरेज : कारें",
+      "रसोई : रसोइया"
+    ],
+    "answer": 4,
+    "explanation": "अन्य सभी विकल्पों में स्थान और उसमें रखी जाने वाली वस्तु का संबंध है, जबकि रसोई में रसोइया काम करता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "5d577cda155f",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। FAO : Rome :: IMF : ?",
+    "options": [
+      "Vienna",
+      "Washington, DC",
+      "Geneva",
+      "Bern"
+    ],
+    "answer": 2,
+    "explanation": "FAO का मुख्यालय रोम में है, और IMF का मुख्यालय वाशिंगटन, डीसी में है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "c40095612afc",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "How many triangles are there in the given figure? दी गई आकृति में कितने त्रिभुज हैं?",
+    "options": [
+      "10",
+      "16",
+      "12",
+      "14"
+    ],
+    "answer": 4,
+    "explanation": "आकृति को गिनने पर कुल 14 त्रिभुज प्राप्त होते हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "1f71a7e92f2e",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blank of the given series will complete the series. इनमें से अक्षरों के उस संयोजन का चयन करें जो दी गई श्रृंखला के रिक्त स्थान में क्रमिक रूप से रखे जाने पर श्रृंखला को पूरा करेगा। d_dcd__cd_d__ddc",
+    "options": [
+      "dddcda",
+      "dddcdd",
+      "dddcdd",
+      "dddcdd"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला 'dddc' के पैटर्न में दोहराई जा रही है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "7a989f5e9567",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary. दिए गए शब्दों को शब्दकोश में दर्शाए क्रमानुसार व्यवस्थित कीजिये। 1. VESSEL 2. VARIOUS 3. VIEW 4. VOLUME 5. VOICE",
+    "options": [
+      "1, 2, 3, 5, 4",
+      "2, 1, 3, 5, 4",
+      "3, 1, 2, 5, 4",
+      "5, 1, 3, 5, 2"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के क्रम में व्यवस्थित करने पर सही क्रम 2, 1, 3, 5, 4 है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "f49b70a39db9",
+    "video": "jHE_hahOSok",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Carpenter, Male, Female? निम्नलिखित में से कौन सा आरेख 'बढ़ई, पुरुष, महिला' बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "बढ़ई पुरुष या महिला दोनों हो सकते हैं, इसलिए पुरुष और महिला के दो अलग वृत्त और बढ़ई का वृत्त दोनों को काटता हुआ होगा।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "b32c3712c90e",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "‘फ्रांस’ का संबंध ‘फुटबॉल’ से है, उसी प्रकार ‘भूटान’ का संबंध ‘_________’ से है।",
+    "options": [
+      "Badminton",
+      "Archery",
+      "Table Tennis",
+      "Baseball"
+    ],
+    "answer": 2,
+    "explanation": "भूटान का राष्ट्रीय खेल तीरंदाजी है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "dd4d68a70f9b",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "घर से चलकर भावेश उत्तर की ओर 12 मीटर चलता है। वह दायें मुड़ा और 27 मीटर चला। फिर वह दायें मुड़ा और 12 मीटर चला। इसके बाद वह अपने बायें मुड़ा और 9 मीटर चला। भावेश घर से कितनी दूर है और उसका मुख किस दिशा में है?",
+    "options": [
+      "36 m, East",
+      "18 m, West",
+      "36 m, West",
+      "18 m, East"
+    ],
+    "answer": 1,
+    "explanation": "भावेश घर से 27+9=36 मीटर दूर है और उसका मुख पूर्व दिशा में है।",
+    "topic": "Direction Sense"
+  },
+  {
+    "id": "359d885ef98e",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "In the following question, select the word which cannot be formed using the letters of the given word. AERODYNAMICS",
+    "options": [
+      "Comedian",
+      "Dymare",
+      "Radiomen",
+      "Magical"
+    ],
+    "answer": 4,
+    "explanation": "AERODYNAMICS शब्द में 'G' अक्षर नहीं है, इसलिए 'Magical' शब्द नहीं बनाया जा सकता।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "10c061bcc850",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "35 : 15 :: 72 : ?",
+    "options": [
+      "14",
+      "50",
+      "9",
+      "23"
+    ],
+    "answer": 1,
+    "explanation": "3*5=15 और 7*2=14 होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "a39ecdc73a6b",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में \"TABLET\" को \"WCFPGW\" के रूप में लिखा जाता है और \"LAPTOP\" को \"OCTXQS\" के रूप में लिखा जाता है, तो उस कूट भाषा में \"IGNORE\" को किस प्रकार कूटबद्ध किया जायेगा?",
+    "options": [
+      "LISRTH",
+      "LIRUTH",
+      "LIQSTH",
+      "LIRSTH"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर में 4 जोड़ने पर अगला अक्षर प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "dce9112e4f56",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "तीन पीढ़ियों वाले पांच लोगों के परिवार में, दो विवाहित जोड़े हैं। J अंतिम पीढ़ी से है। I G का दामाद है। H, G की एकमात्र बेटी है। K, H की बहू है। J का H से क्या रिश्ता है?",
+    "options": [
+      "Father",
+      "Brother",
+      "Son",
+      "Daughter"
+    ],
+    "answer": 3,
+    "explanation": "J, H और I का बेटा है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "dbea95a98d29",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "यदि 1 जनवरी को रविवार है, तो उसी वर्ष में 1 फरवरी को कौन-सा दिन होगा?",
+    "options": [
+      "Sunday",
+      "Saturday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": 3,
+    "explanation": "जनवरी में 31 दिन होते हैं, 31 को 7 से भाग देने पर 3 शेष बचता है, रविवार में 3 जोड़ने पर बुधवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "d68eff6f9355",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "कथन: मेरे सभी मित्र चालक हैं। श्रेया चालक नहीं है। निष्कर्ष: I. श्रेया मेरी मित्र नहीं है। II. श्रेया को चालाकी से काम करना चाहिए।",
+    "options": [
+      "Only conclusion I follows",
+      "Neither I or II follows",
+      "Only conclusion II follows",
+      "Both conclusion I and II follows"
+    ],
+    "answer": 1,
+    "explanation": "श्रेया चालक नहीं है और सभी मित्र चालक हैं, इसलिए श्रेया मित्र नहीं हो सकती।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "822f4aa84027",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "मैरी कॉम : बॉक्सिंग :: बजरंग पुनिया : ?",
+    "options": [
+      "Athletics",
+      "Wrestling",
+      "Fencing",
+      "Gymnastic"
+    ],
+    "answer": 2,
+    "explanation": "बजरंग पुनिया कुश्ती के खिलाड़ी हैं।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "3e8ad6636fb8",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "Find the missing term in the following series? 2, 5, 10, 17, 26, 37, 50, 65, 82, ____",
+    "options": [
+      "100",
+      "110",
+      "99",
+      "101"
+    ],
+    "answer": 4,
+    "explanation": "यह श्रृंखला विषम संख्याओं के अंतर पर आधारित है, 82 में 19 जोड़ने पर 101 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "3de29e40ca82",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary. 1. Nephew 2. Nephron 3. Nepotism 4. Nearby 5. Neat",
+    "options": [
+      "5, 4, 1, 2, 3",
+      "4, 1, 5, 2, 3",
+      "4, 5, 1, 2, 3",
+      "4, 5, 1, 3, 2"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम 4, 5, 1, 2, 3 है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "18cd7bd1b50f",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "एक निश्चित कूट भाषा में, \"OTRIUIN\" को \"NIUROTR\" लिखा जाता है, तो उसी कूट भाषा में \"RISKING\" को कैसे लिखा जाएगा?",
+    "options": [
+      "GINPRIS",
+      "GNIKRIS",
+      "LIQSTH",
+      "GNIPRIS"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के समूह को उलटकर और कुछ अक्षरों को आपस में बदलकर कूट बनाया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c138a3805df7",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "मनुष्य : होमो सेपियंस :: आम : ?",
+    "options": [
+      "Tamarindus Indica",
+      "Tagetes",
+      "Ocimum Tenuiflorum",
+      "Mangifera Indica"
+    ],
+    "answer": 4,
+    "explanation": "आम का वैज्ञानिक नाम मैंगिफेरा इंडिका है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "2ed40bba268e",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "Which two signs should be interchanged to make the equation mathematically correct? 124 - 8 + 96 ÷ 16 × 20 = 12",
+    "options": [
+      "- and ×",
+      "- and +",
+      "+ and ÷",
+      "× and ÷"
+    ],
+    "answer": 2,
+    "explanation": "समीकरण में प्लस और माइनस को आपस में बदलने पर समीकरण सही हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "f73899f1cc78",
+    "video": "aB46TkfH41Q",
+    "book": "mathreason",
+    "q": "नदी : प्रवाह :: ताल : ?",
+    "options": [
+      "Stagnant",
+      "Pooling",
+      "Pride",
+      "Dam"
+    ],
+    "answer": 1,
+    "explanation": "नदी का पानी बहता है, जबकि ताल का पानी स्थिर रहता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "1fd546eb06df",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "दो संख्याओं का LCM और HCF क्रमशः 6615 और 21 है। यदि दो संख्याओं का योग 1428 है, तो संख्याओं के व्युत्क्रमों का योग ज्ञात कीजिए।",
+    "options": [
+      "66/6615",
+      "68/6615",
+      "73/6615",
+      "1427/6615"
+    ],
+    "answer": 2,
+    "explanation": "व्युत्क्रमों का योग (1/a + 1/b) = (a+b)/(a*b) होता है, जहाँ a*b = LCM * HCF है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "bca28a2463a5",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "एक निर्माता ₹50,000 की उत्पादन लागत पर एक मशीन बनाता है और उसे 20% के मुनाफे पर एक वितरक को बेच देता है। इसके बाद, वितरक उसे 15% के मुनाफे पर एक खुदरा विक्रेता को बेच देता है। अंत में, खुदरा विक्रेता उसे 10% के मुनाफे पर अंतिम ग्राहक को बेच देता है। ग्राहक को बेचने से पहले, खुदरा विक्रेता को परिवहन और हैंडलिंग के रूप में ₹2,000 का अतिरिक्त खर्च भी उठाना पड़ता है। मशीन का अंतिम बिक्री मूल्य ज्ञात कीजिए।",
+    "options": [
+      "₹78,200",
+      "₹78,500",
+      "₹78,100",
+      "₹76,300"
+    ],
+    "answer": 3,
+    "explanation": "क्रमिक लाभ की गणना करके और अंत में परिवहन खर्च जोड़कर अंतिम मूल्य प्राप्त किया जाता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "937abdb610e9",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "14 cm भुजा वाले लोहे के एक ठोस घन को पिघलाकर 3.5 cm त्रिज्या वाली एक बेलनाकार छड़ में ढाला जाता है। इस बेलनाकार छड़ की लंबाई (ऊंचाई) ज्ञात कीजिए (π = 22/7 का प्रयोग करें)",
+    "options": [
+      "54 cm",
+      "784/11 cm",
+      "24/7 cm",
+      "68 cm"
+    ],
+    "answer": 2,
+    "explanation": "घन का आयतन और बेलन का आयतन बराबर करके ऊंचाई ज्ञात की जाती है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "fea7166c7d14",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "मीटर की दौड़ में, स्केटर A, 10 m/s की गति से स्केटिंग करता है, जबकि स्केटर B, 12.5 m/s की गति से स्केटिंग करता है। हालाँकि, A को B के मुकाबले 150 मीटर की शुरुआत बढ़त (head start) दी जाती है और वह 4 सेकंड पहले दौड़ना शुरू भी कर देता है। दौड़ कौन जीतता है और कितने समय के अंतर से?",
+    "options": [
+      "A wins by 1 second",
+      "A wins by 2 seconds",
+      "B wins by 1 second",
+      "B wins by 2 seconds"
+    ],
+    "answer": 3,
+    "explanation": "दोनों के दौड़ने के समय की गणना करके अंतर निकाला जाता है।",
+    "topic": "Speed, Time and Distance"
+  },
+  {
+    "id": "42d5de95f6ea",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "त्रिभुज XYZ में, X और Y से खींची गई माध्यिकाएं बिंदु G पर एक-दूसरे को काटती हैं। यदि त्रिभुज XYZ का क्षेत्रफल 54 वर्ग इकाई है, तो त्रिभुज XGY का क्षेत्रफल (वर्ग इकाई में) क्या होगा?",
+    "options": [
+      "9",
+      "36",
+      "18",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "माध्यिकाएं त्रिभुज को 6 बराबर क्षेत्रफल वाले भागों में बांटती हैं, और XGY का क्षेत्रफल कुल क्षेत्रफल का 1/3 होता है।",
+    "topic": "Geometry"
+  },
+  {
+    "id": "f8754c8a257a",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "निम्नलिखित में से कौन-सी संख्या 41 से विभाज्य है?",
+    "options": [
+      "7397665",
+      "757558",
+      "7497194",
+      "7132975"
+    ],
+    "answer": 4,
+    "explanation": "ऑक्सिलेटर विधि का उपयोग करके 41 से विभाज्यता की जाँच की जाती है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "4082de2c4c47",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "एक दुकानदार का दावा है कि वह सेंधा नमक 14 रुपये प्रति किलोग्राम बेचता है, जिसकी कीमत उसे 40 रुपये प्रति किलोग्राम होती है। लेकिन वह 1551 ग्राम के बजाय 517 ग्राम देता है। उसका प्रतिशत लाभ या हानि क्या है?",
+    "options": [
+      "Loss of 2%",
+      "Profit of 5%",
+      "Profit of 6%",
+      "Loss of 4%"
+    ],
+    "answer": 2,
+    "explanation": "दुकानदार द्वारा दी गई मात्रा और मूल्य के अनुपात से लाभ प्रतिशत निकाला जाता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "64ed599d41de",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "एक दुकानदार किसी बैग की कीमत उसके क्रय मूल्य से (3y + 8)% अधिक अंकित करता है। वह अंकित मूल्य पर 25% की छूट प्रदान करता है और 2% का लाभ प्राप्त करता है। y का मान कितना होगा? (निकटतम पूर्णांक तक पूर्णांकित करें)",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "छूट और लाभ के सूत्रों का उपयोग करके अंकित मूल्य प्रतिशत निकाला जाता है और y का मान ज्ञात किया जाता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "0c1e97c288f1",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "दो लगातार विषम प्राकृतिक संख्याओं के वर्गों का योग 802 है। संख्याओं का योग है:",
+    "options": [
+      "24",
+      "44",
+      "42",
+      "40"
+    ],
+    "answer": 4,
+    "explanation": "दो लगातार विषम संख्याओं को x और x+2 मानकर समीकरण हल किया जाता है।",
+    "topic": "Number System"
+  },
+  {
+    "id": "3ffceb04081a",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "एक घनाभ का आयतन 216 cm^3 है और इसके आधार का क्षेत्रफल 36 cm^2 है। इसकी ऊंचाई कितनी है?",
+    "options": [
+      "36 cm",
+      "12 cm",
+      "6 cm",
+      "18 cm"
+    ],
+    "answer": 3,
+    "explanation": "आयतन = आधार का क्षेत्रफल * ऊंचाई के सूत्र का उपयोग किया जाता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "a29421d9b90e",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "दो संख्याएं 5:9 के अनुपात में हैं। जब पहली संख्या में से 4 घटाया जाता है और दूसरी संख्या में 6 जोड़ा जाता है, तो परिणामी अनुपात 1:2 हो जाता है। मूल संख्याओं का योग ज्ञात कीजिए",
+    "options": [
+      "152",
+      "138",
+      "184",
+      "196"
+    ],
+    "answer": 4,
+    "explanation": "अनुपात को 5k और 9k मानकर समीकरण हल किया जाता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "cf12374b85db",
+    "video": "vca1BQrWAag",
+    "book": "mathreason",
+    "q": "निम्नलिखित में से वह सबसे छोटा पूर्णांक n कौन-सा है, जिसके लिए पहली n प्राकृतिक संख्याओं के घनों का योग 10,000 से अधिक हो जाता है?",
+    "options": [
+      "13",
+      "16",
+      "15",
+      "14"
+    ],
+    "answer": 4,
+    "explanation": "घनों के योग के सूत्र [n(n+1)/2]^2 का उपयोग करके n का मान ज्ञात किया जाता है।",
+    "topic": "Number System"
   }
 ]
