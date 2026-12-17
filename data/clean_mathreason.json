@@ -7113,6 +7113,36 @@
     "topic": "Number System"
   },
   {
+    "id": "d1e0a8538ea8",
+    "video": "vkj8RcAq4GA",
+    "book": "mathreason",
+    "q": "Q17. निम्नलिखित में से कौन-सी संख्या 36 से विभाज्य है?",
+    "options": [
+      "1542",
+      "96272",
+      "55512",
+      "8840"
+    ],
+    "answer": 3,
+    "explanation": "36 से विभाज्यता के लिए संख्या को 9 और 4 से कटना चाहिए।",
+    "topic": "Number System"
+  },
+  {
+    "id": "6ffcd7654bcc",
+    "video": "vkj8RcAq4GA",
+    "book": "mathreason",
+    "q": "Q22. यदि 379843 को 3 से भाग दिया जाए तो वास्तविक विभाजन के बिना ही शेषफल ज्ञात कीजिए।",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "अंकों का योग 34 है, जिसे 3 से भाग देने पर शेषफल 1 प्राप्त होता है।",
+    "topic": "Number System"
+  },
+  {
     "id": "19ed3271e484",
     "video": "vkj8RcAq4GA",
     "book": "mathreason",

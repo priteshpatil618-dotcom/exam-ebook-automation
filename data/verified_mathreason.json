@@ -5803,5 +5803,38 @@
     "model_answer": 4,
     "video_answer": 4,
     "note": ""
+  },
+  "d1e0a8538ea8": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "9b4991517450": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "1517abf8ea56": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "708575f30a72": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "6ffcd7654bcc": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
   }
 }

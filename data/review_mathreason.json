@@ -8126,6 +8126,72 @@
     }
   },
   {
+    "id": "9b4991517450",
+    "video": "vkj8RcAq4GA",
+    "book": "mathreason",
+    "q": "Q18. संख्या 1254216 निम्नलिखित में से किस संख्या से विभाज्य है?",
+    "options": [
+      "8",
+      "11",
+      "5",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "8 से विभाज्यता के लिए अंतिम तीन अंक 216, 8 से विभाज्य होने चाहिए।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 1
+    }
+  },
+  {
+    "id": "1517abf8ea56",
+    "video": "vkj8RcAq4GA",
+    "book": "mathreason",
+    "q": "Q20. संख्या 2918245 निम्नलिखित में से किस संख्या से विभाज्य है?",
+    "options": [
+      "3",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "संख्या 3, 9 और 12 से विभाज्य नहीं है, इसलिए यह 11 से विभाज्य है।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "708575f30a72",
+    "video": "vkj8RcAq4GA",
+    "book": "mathreason",
+    "q": "Q21. 6^25 + 6^26 + 6^27 + 6^28 निम्न से किस संख्या से विभाज्य है?",
+    "options": [
+      "254",
+      "259",
+      "256",
+      "255"
+    ],
+    "answer": 2,
+    "explanation": "6^25 कॉमन लेने पर 259 प्राप्त होता है, जो 259 से विभाज्य है।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
     "id": "a27095ab0c13",
     "video": "vkj8RcAq4GA",
     "book": "mathreason",
