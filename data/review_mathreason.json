@@ -4657,5 +4657,234 @@
       "note": "",
       "exp_answer": 0
     }
+  },
+  {
+    "id": "d0e5a3fa0e0f",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "Statements:\nThe city experienced its worst rainfall in 50 years.\nConclusions:\nI. The city's drainage systems may have failed.\nII. Such rainfall occurs regularly.\nकथन:\nशहर में पिछले 50 वर्षों में सबसे भीषण वर्षा हुई है।\nनिष्कर्ष:\nI. शहर की जल निकासी व्यवस्था विफल हो सकती है।\nII. ऐसी वर्षा नियमित रूप से होती है।",
+    "options": [
+      "Only Conclusion I follows",
+      "Only Conclusion II follows",
+      "Both I and II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "50 वर्षों में सबसे भीषण वर्षा होने का मतलब है कि जल निकासी व्यवस्था विफल हो सकती है, लेकिन ऐसी वर्षा नियमित नहीं होती।",
+    "topic": "Statement and Conclusion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1c67e4c7f544",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "In a certain code language, 'PROSPEROUS' is written as 'SORPEPSUOR' and 'STATIONARY' is written as 'TATSOIYRAN'. How will 'COMMERCIAL' be written in that language?\nएक निश्चित कूट भाषा में, 'PROSPEROUS' को 'SORPEPSUOR' और 'STATIONARY' को 'TATSOIYRAN' को",
+    "options": [
+      "MMOCERLAIC",
+      "MMOCRELAIC",
+      "MMOCRELAIC",
+      "MMORCELAIC"
+    ],
+    "answer": 2,
+    "explanation": "शब्द के अक्षरों को समूहों में विभाजित करके उनका स्थान बदला गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "4e93f1aaee88",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप पद क्या है?\nTPM, WLR, ZHW, CDB, FZG, ?",
+    "options": [
+      "ICJ",
+      "IVL",
+      "JWJ",
+      "IWL"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में +5, +5, -4 का पैटर्न चल रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b9c8f4daf064",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\nनिम्नलिखित में से कौन सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी?\n3 c _ z 5 _ d 6 a _ 7 e e _ _ b b b",
+    "options": [
+      "4dae8",
+      "5c6e7",
+      "5c6e7",
+      "5c6f7"
+    ],
+    "answer": 4,
+    "explanation": "दी गई श्रेणी में रिक्त स्थानों को भरने पर 5c6f7 सही विकल्प है।",
+    "topic": "Series",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "7227f38f5241",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "What is the missing number in the following sequence? निम्नलिखित अनुक्रम में लुम संख्या कौन-सी है ? B, C, G, P, F, ?",
+    "options": [
+      "F",
+      "E",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के बीच का अंतर 1^2, 2^2, 3^2, 4^2 के वर्ग के रूप में बढ़ रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The sequence logic is unclear and the options are insufficient."
+    }
+  },
+  {
+    "id": "f3f3107bbfec",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Three different positions of the same dice are shown. Select the position of the next rotation. एक ही पासे की तीन भिन्न स्थितियों को दर्शाया गया है। अगले घूर्णन की स्थिति का चयन कीजिये।",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "पासे के घूर्णन के पैटर्न का पालन करने पर तीसरी स्थिति सही है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing visual dice images to determine the next rotation."
+    }
+  },
+  {
+    "id": "19c2e8309e40",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Frequent breakdown of ATM machines in remote areas. Course of: दूरदराज के इलाकों में एटीएम मशीनों का बार-बार खराब होना।",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follows",
+      "Neither follows"
+    ],
+    "answer": 1,
+    "explanation": "एटीएम मशीनों के बार-बार खराब होने पर मोबाइल एटीएम तैनात करना एक उचित समाधान है।",
+    "topic": "Logical Reasoning",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The question is incomplete and lacks the statements to evaluate."
+    }
+  },
+  {
+    "id": "b92ef1e62046",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Lawyer, Profession, Client निम्नलिखित में से कौन सा आरेख 'वकील, पेशा और ग्राहक' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "वकील एक पेशा है, इसलिए वकील पेशे के अंदर आएगा और ग्राहक अलग होगा।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The options are missing the actual diagrams."
+    }
+  },
+  {
+    "id": "09a0b77c7f10",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If k - 1/k = 5 find the value of k^3 - 1/k^3.",
+    "options": [
+      "125",
+      "130",
+      "140",
+      "155"
+    ],
+    "answer": 3,
+    "explanation": "k^3 - 1/k^3 का मान k^3 + 3k सूत्र से निकाला जाता है, जहाँ k=5 है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "018e8f0b2912",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If a + 1/a = 2 then find a^2021 + 1/a^2027",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "answer": 3,
+    "explanation": "a + 1/a = 2 होने पर a का मान 1 होता है, जिससे 1^2021 + 1/1^2027 = 2 प्राप्त होता है।",
+    "topic": "Algebra",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "b1bff2a98932",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "The area of a regular hexagon inscribed in a circle is 200√3 cm^2. Find the radius of the circle.",
+    "options": [
+      "10",
+      "11.54",
+      "14",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "नियमित षट्भुज का क्षेत्रफल = (√3/4) * a^2 * 6 होता है, जहाँ a वृत्त की त्रिज्या है।",
+    "topic": "Mensuration",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
   }
 ]

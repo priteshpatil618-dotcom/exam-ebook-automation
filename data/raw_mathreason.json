@@ -14233,5 +14233,1535 @@
     "answer": 4,
     "explanation": "यह 'Either or' की स्थिति है क्योंकि दोनों निष्कर्ष गलत हैं और सकारात्मक-नकारात्मक का मेल है।",
     "topic": "Syllogism"
+  },
+  {
+    "id": "55896f653f42",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप्त पद क्या है?\n1, 3, 7, 15, 31, ?",
+    "options": [
+      "62",
+      "63",
+      "64",
+      "65"
+    ],
+    "answer": 2,
+    "explanation": "इस श्रेणी में प्रत्येक संख्या को 2 से गुणा करके 1 जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "d0e5a3fa0e0f",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "Statements:\nThe city experienced its worst rainfall in 50 years.\nConclusions:\nI. The city's drainage systems may have failed.\nII. Such rainfall occurs regularly.\nकथन:\nशहर में पिछले 50 वर्षों में सबसे भीषण वर्षा हुई है।\nनिष्कर्ष:\nI. शहर की जल निकासी व्यवस्था विफल हो सकती है।\nII. ऐसी वर्षा नियमित रूप से होती है।",
+    "options": [
+      "Only Conclusion I follows",
+      "Only Conclusion II follows",
+      "Both I and II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "50 वर्षों में सबसे भीषण वर्षा होने का मतलब है कि जल निकासी व्यवस्था विफल हो सकती है, लेकिन ऐसी वर्षा नियमित नहीं होती।",
+    "topic": "Statement and Conclusion"
+  },
+  {
+    "id": "616b0e468d91",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "In a certain code language, If CARROT is coded as 81, BROCCOLI is coded as 85, then what will MUSHROOM be coded as?\nएक निश्चित कूट भाषा में, यदि CARROT को 81 के रूप में कूटबद्ध किया जाता है, BROCCOLI को 85 के रूप में कूटबद्ध किया जाता है, तो MUSHROOM को किस रूप में कूटबद्ध किया जाएगा?",
+    "options": [
+      "130",
+      "97",
+      "102",
+      "128"
+    ],
+    "answer": 1,
+    "explanation": "शब्दों के अक्षरों के स्थान मानों का योग करके उसमें अक्षरों की संख्या जोड़ने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "a4735650b56d",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "Find the odd pair of words:\nशब्दों का भिन्न युग्म ज्ञात कीजिए:",
+    "options": [
+      "Fan - Blade (पंखा - ब्लेड)",
+      "Pedal - Cycle (पैडल - साइकिल)",
+      "Room - House (कमरा - मकान)",
+      "Chapter - Book (अध्याय - पुस्तक)"
+    ],
+    "answer": 1,
+    "explanation": "अन्य सभी विकल्पों में दूसरा शब्द पहले शब्द का एक हिस्सा है, जबकि पंखा और ब्लेड का संबंध अलग है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "b8eb9105561c",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "In a certain code language, 'WAR' is written as '39' and 'ZIP' is written as '30'. How will 'YES' be written in that language?\nएक निश्चित कूट भाषा में, 'WAR' को '39' और 'ZIP' को '30' लिखा जाता है। उस भाषा में 'YES' को कैसे लिखा जाएगा?",
+    "options": [
+      "36",
+      "34",
+      "32",
+      "37"
+    ],
+    "answer": 3,
+    "explanation": "शब्दों के विपरीत अक्षरों के स्थान मानों का योग करने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "acfd97684f5e",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "Pradeep says, \"Vishal's mother is the only daughter of my mother\". How is Pradeep related to Vishal?\nप्रदीप कहते हैं, \"विशाल की माँ मेरी माँ की इकलौती बेटी है\"। प्रदीप, विशाल से किस प्रकार संबंधित है?",
+    "options": [
+      "Father (पिता)",
+      "Brother (भाई)",
+      "Grandfather (दादा)",
+      "Maternal uncle (मामा)"
+    ],
+    "answer": 4,
+    "explanation": "विशाल की माँ प्रदीप की बहन है, इसलिए प्रदीप विशाल का मामा है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "86141e133a78",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप्त पद क्या है?\nGBDF, GHMR, GNVD, GTEP, ?",
+    "options": [
+      "GZMB",
+      "GZNC",
+      "GZNB",
+      "GYNB"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर के स्थान मान में एक निश्चित संख्या जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "62b6422c1ae3",
+    "video": "3OoiJwQQfaE",
+    "book": "mathreason",
+    "q": "If 'Z' denotes 'addition', 'X' denotes 'multiplication', 'Y' denotes 'division', and 'W' denotes 'subtraction', then what will be the value of the following expression?\nयदि 'Z', 'जोड़' को दर्शाता है, 'X', 'गुणा' को दर्शाता है, 'Y', 'भाग' को दर्शाता है, और 'W', 'घटाव' को दर्शाता है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n3.2 Z (0.56 Y 1.4 X 4) W 5 X 5 Y 25 Z 5",
+    "options": [
+      "6.9",
+      "8.8",
+      "8.6",
+      "9.8"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए प्रतीकों को गणितीय संक्रियाओं से बदलकर BODMAS नियम का पालन करने पर मान 8.8 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "1c67e4c7f544",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "In a certain code language, 'PROSPEROUS' is written as 'SORPEPSUOR' and 'STATIONARY' is written as 'TATSOIYRAN'. How will 'COMMERCIAL' be written in that language?\nएक निश्चित कूट भाषा में, 'PROSPEROUS' को 'SORPEPSUOR' और 'STATIONARY' को 'TATSOIYRAN' को",
+    "options": [
+      "MMOCERLAIC",
+      "MMOCRELAIC",
+      "MMOCRELAIC",
+      "MMORCELAIC"
+    ],
+    "answer": 2,
+    "explanation": "शब्द के अक्षरों को समूहों में विभाजित करके उनका स्थान बदला गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "2a83806f8ed5",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "Statements: \nAll tubes are handles.\nAll cups are handles.\nConclusion\nI. All cups are tubes.\nII. Some handles are not cups.\n\nकथन:\nसभी ट्यूब हैंडल हैं।\nसभी कप हैंडल हैं।\nनिष्कर्ष\nI. सभी कप ट्यूब हैं।\nII. कुछ हैंडल कप नहीं हैं।",
+    "options": [
+      "if only conclusion I follows;",
+      "if only conclusion II follows;",
+      "if neither conclusion I nor II follows;",
+      "if both conclusions I and II follow."
+    ],
+    "answer": 3,
+    "explanation": "दोनों कथन सकारात्मक हैं, इसलिए नकारात्मक निष्कर्ष गलत होगा।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "6c035fc5541c",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "Which option represents the correct order of the given words as they would appear in an English dictionary? कौन सा विकल्प दिए गए शब्दों के उस सही क्रम को दर्शाता है जैसा कि वे अंग्रेजी शब्दकोश में दिखाई देंगे?\n1. Approval\n2. Appropriate\n3. Approve\n4. Apron\n5. Appreciate",
+    "options": [
+      "5, 2, 3, 1, 4",
+      "5, 1, 3, 2, 4",
+      "5, 1, 3, 4, 2",
+      "5, 2, 1, 3, 4"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के अनुसार शब्दों को वर्णमाला के क्रम में व्यवस्थित किया गया है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "4e93f1aaee88",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "What is missing term in the following series?\nनिम्नलिखित श्रेणी में लुप पद क्या है?\nTPM, WLR, ZHW, CDB, FZG, ?",
+    "options": [
+      "ICJ",
+      "IVL",
+      "JWJ",
+      "IWL"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में +5, +5, -4 का पैटर्न चल रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "1cdcd3f105aa",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "What will come in the place of '?' in the following equation, if '+' and '-' are interchanged and 'x' and '÷' are interchanged?\nनिम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा, यदि '+' और '-' को आपस में बदल दिया जाए तथा 'x' और '÷' को आपस में बदल दिया जाए?\n63 ÷ 3 + 14 x 7 - 16 = ?",
+    "options": [
+      "113",
+      "103",
+      "203",
+      "213"
+    ],
+    "answer": 3,
+    "explanation": "चिह्नों को बदलने के बाद BODMAS नियम का पालन करके समीकरण हल किया गया है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "eb7d33aef5a8",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "If 5 & 9 = 56, 10 & 14 = 96, then find the value of 13 & 17?\nयदि 5 & 9 = 56, 10 & 14 = 96 है, तो 13 & 17 का मान ज्ञात कीजिए।",
+    "options": [
+      "130",
+      "128",
+      "125",
+      "120"
+    ],
+    "answer": 4,
+    "explanation": "दोनों संख्याओं को जोड़कर 4 से गुणा करने पर परिणाम प्राप्त होता है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "18c461f6df7e",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "In each of the following questions, Select the related letters/word/numbers/figure from the given alternatives.\nदिए गए विकल्पों में से सम्बन्धित शब्द/अक्षरों/संख्या/आकृति को चुनिए।\n15 : 4 :: 21 : 6 :: 42 : ?",
+    "options": [
+      "8",
+      "13",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "संख्या को 3 से विभाजित करके 1 घटाने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "27b952925472",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "Priya points towards Pritam and says, \"That person is the only son-in-law of my father\". How is Priya related to Pritam?\nप्रिया प्रीतम की ओर इशारा करती है और कहती है, \"वह व्यक्ति मेरे पिता का इकलौता दामाद है।\" प्रिया प्रीतम से किस प्रकार संबंधित है?",
+    "options": [
+      "Aunt",
+      "Mother",
+      "Grandmother",
+      "Wife"
+    ],
+    "answer": 4,
+    "explanation": "पिता का इकलौता दामाद पति होता है, इसलिए प्रिया प्रीतम की पत्नी है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "e028f67b81f7",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "Which pair of letters will NOT be on the opposite faces when the given sheet is folded to form a cube? जब दी गई शीट को एक घन बनाने के लिए मोड़ा जाता है तो अक्षरों का कौन-सा युग्म विपरीत फलकों पर नहीं होगा?",
+    "options": [
+      "L and O",
+      "M and P",
+      "K and L",
+      "N and O"
+    ],
+    "answer": 1,
+    "explanation": "दी गई आकृति में K का विपरीत L है, M का P है और N का O है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "dd2f99be5ccb",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "If 2nd March, 2022 was on Wednesday, then in which year it will be repeated (on the same)?\nयदि 2 मार्च, 2022 बुधवार को था, तो यह किस वर्ष दोहराया जाएगा (उसी दिन)?",
+    "options": [
+      "2028",
+      "2033",
+      "2021",
+      "2025"
+    ],
+    "answer": 2,
+    "explanation": "लीप वर्ष + 2 का कैलेंडर 11 साल बाद दोहराया जाता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "bd40442cea74",
+    "video": "1MfSIJ0Qs9Y",
+    "book": "mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class.\nउस विकल्प को खोजें जो दिए गए समूह/वर्ग के सदस्य हो सकते हैं।\nBEJQ : EHMT :: DGLS : '?'",
+    "options": [
+      "GJOV",
+      "SFVE",
+      "DJOG",
+      "GJOX"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में +3 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "a53581798827",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "दो बराबर राशियाँ क्रमशः 10% तथा 8% प्रति वर्ष साधारण ब्याज पर उधार दी जाती हैं। 3 वर्षों के बाद दोनों राशियों के ब्याज में ₹360 का अंतर होता है। प्रत्येक राशि कितनी है?",
+    "options": [
+      "₹5000",
+      "₹6000",
+      "₹7500",
+      "₹6800"
+    ],
+    "answer": 2,
+    "explanation": "दोनों राशियों के ब्याज का अंतर 3 वर्षों के लिए 6% के बराबर है, जो ₹360 के बराबर है। इसलिए, मूलधन ₹6000 है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "68f5162aeeac",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "साधारण ब्याज पर ₹800 की धनराशि 3 वर्ष में ₹1,040 हो जाती है। यदि ब्याज दर में 3% की वृद्धि की जाती है, तो धनराशि ज्ञात कीजिए।",
+    "options": [
+      "₹1,102",
+      "₹1,212",
+      "₹1,112",
+      "₹1,012"
+    ],
+    "answer": 3,
+    "explanation": "ब्याज दर में 3% की वृद्धि से 3 वर्षों में कुल 9% की अतिरिक्त ब्याज मिलेगी। ₹800 का 9% ₹72 होता है, जिसे ₹1040 में जोड़ने पर ₹1112 प्राप्त होता है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "26371255fb15",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "रवि पहले तीन वर्ष के लिए 5% वार्षिक, अगले दो वर्षों के लिए 8% वार्षिक और 5 वर्षों से आगे की अवधि के लिए 10% वार्षिक दर से कुछ धनराशि ऋण लिए। यदि वह 7 वर्ष के अंत में कुल साधारण ब्याज ₹12,750 का भुगतान करता है, तो उसके द्वारा ऋण पर ली गई धनराशि कितनी थी?",
+    "options": [
+      "₹25,000",
+      "₹26,000",
+      "₹27,000",
+      "₹24,000"
+    ],
+    "answer": 1,
+    "explanation": "कुल ब्याज दर 51% है, जो ₹12,750 के बराबर है। इसलिए, मूलधन ₹25,000 है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "090a3599eade",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "यदि क्रमागत वर्षों में साधारण ब्याज की दर क्रमशः 4% और 5% है, तो 2 वर्षों में ₹25,000 पर कुल देय धनराशि क्या होगी?",
+    "options": [
+      "₹26,250",
+      "₹28,250",
+      "₹26,000",
+      "₹27,250"
+    ],
+    "answer": 4,
+    "explanation": "कुल ब्याज दर 9% है, इसलिए ₹25,000 पर 9% ब्याज ₹2,250 होगा। कुल धनराशि ₹27,250 होगी।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "0558d35acfee",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "एक वित्तीय संस्थान यह दावा करता है कि वह वार्षिक साधारण ब्याज की एक निश्चित दर पर 25 वर्षों में मूलधन की तीन गुना राशि देता है। साधारण ब्याज की दर कितनी है?",
+    "options": [
+      "8%",
+      "6%",
+      "4%",
+      "5%"
+    ],
+    "answer": 1,
+    "explanation": "मूलधन का तीन गुना होने का मतलब है कि ब्याज मूलधन का 200% है। 25 वर्षों में 200% ब्याज के लिए दर 8% होनी चाहिए।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "b1b25a32f105",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "एक निश्चित धनराशि पर 8% वार्षिक की दर से 3 वर्ष के लिए साधारण ब्याज, उसी धनराशि पर 8% वार्षिक की दर से 7 वर्षों के लिए साधारण ब्याज से ₹9120 कम है। वह धनराशि ज्ञात कीजिए।",
+    "options": [
+      "₹28500",
+      "₹28250",
+      "₹28750",
+      "₹28000"
+    ],
+    "answer": 1,
+    "explanation": "ब्याज का अंतर 32% है, जो ₹9120 के बराबर है। इसलिए, मूलधन ₹28500 है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "29997533eb4f",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "₹4800 की धन राशि पर 18 3/4% वार्षिक ब्याज की दर से 4 वर्ष का साधारण ब्याज ज्ञात करें:",
+    "options": [
+      "₹2500",
+      "₹3600",
+      "₹2700",
+      "Not"
+    ],
+    "answer": 2,
+    "explanation": "ब्याज दर 75/4% है। ₹4800 पर 4 वर्षों के लिए 75/4% की दर से ब्याज ₹3600 होगा।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "2deedf5ec259",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "₹16000 पर 12 1/2% की दर से 3 वर्ष का साधारण ब्याज ज्ञात करो:",
+    "options": [
+      "₹4500",
+      "₹6000",
+      "₹4300",
+      "Not"
+    ],
+    "answer": 2,
+    "explanation": "ब्याज दर 25/2% है। ₹16000 पर 3 वर्षों के लिए 25/2% की दर से ब्याज ₹6000 होगा।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "1d786e6d6bd0",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "आशिमा ने 26 मार्च 2022 को एक राष्ट्रीयकृत बैंक से 9% वार्षिक साधारण ब्याज की दर पर ₹75,000 ऋण पर लिए। यदि उसने उसी वर्ष 7 जून को पूरा भुगतान कर दिया, तो उसने कितनी धनराशि का भुगतान किया?",
+    "options": [
+      "₹75,000",
+      "₹76,350",
+      "₹1,350",
+      "₹75,350"
+    ],
+    "answer": 2,
+    "explanation": "73 दिनों के लिए 9% की दर से ब्याज ₹1350 होगा। कुल भुगतान ₹76,350 होगा।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "7dcbe8767cfd",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "6% वार्षिक साधारण ब्याज पर किसी धनराशि का कितने समय (वर्षों में) के लिए निवेश किया जाए ताकि उसके मूल्य में 40% की वृद्धि हो जाए?",
+    "options": [
+      "6 2/3",
+      "5 2/3",
+      "6 1/3",
+      "4 1/3"
+    ],
+    "answer": 1,
+    "explanation": "40% की वृद्धि के लिए 6% की दर से समय 40/6 वर्ष होगा, जो 6 2/3 वर्ष है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "fafdc130c707",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "एक साहूकार ने पाया कि वार्षिक ब्याज दर 18% से घटकर 15% होने पर, उसकी वार्षिक आय ₹750 कम हो जाती है। उसकी धनराशि कितनी है?",
+    "options": [
+      "₹25,500",
+      "₹25,000",
+      "₹5,000",
+      "₹2,500"
+    ],
+    "answer": 2,
+    "explanation": "ब्याज दर में 3% की कमी ₹750 के बराबर है। इसलिए, मूलधन ₹25,000 है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "799b16a25acb",
+    "video": "coRurZ5rqrs",
+    "book": "mathreason",
+    "q": "12 वर्षों में एक व्यक्ति द्वारा ₹12000 के मूलधन पर प्राप्त साधारण ब्याज मूलधन का 120 प्रतिशत है। वार्षिक ब्याज दर क्या है?",
+    "options": [
+      "20%",
+      "12%",
+      "10%",
+      "5%"
+    ],
+    "answer": 3,
+    "explanation": "120% ब्याज 12 वर्षों में प्राप्त होता है, इसलिए वार्षिक दर 120/12 = 10% है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "f53a6a4b80b7",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "A ने अपने मित्र B से 1000 रुपये की राशि 31 दिसंबर 2015 को इस शर्त पर उधार ली कि वह इसे एक वर्ष के बाद 12% साधारण ब्याज के साथ लौटा देगा। हालाँकि, A, 1 मई 2016 को ही यह राशि लौटाने की स्थिति में आ गया। वह B को कितनी राशि वापस करेगा?",
+    "options": [
+      "Rs. 1,331.5",
+      "Rs. 1,045",
+      "Rs. 1,120",
+      "Rs. 1,040"
+    ],
+    "answer": 4,
+    "explanation": "1000 रुपये पर 12% की दर से 4 महीने (जनवरी से अप्रैल) का साधारण ब्याज 40 रुपये होगा, इसलिए कुल राशि 1040 रुपये लौटानी होगी।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "958fe9f1681c",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "सुनील ने सुधीर को 2 वर्ष की अवधि के लिए 5000 रुपये और विनोद को 4 वर्ष की अवधि के लिए 3000 रुपये समान साधारण ब्याज दर पर उधार दिए। कुल मिलाकर, उसे दोनों उधारकर्ताओं से ब्याज के रूप में 4400 रुपये मिले। प्रति वर्ष ब्याज की दर क्या है?",
+    "options": [
+      "17%",
+      "12%",
+      "15%",
+      "20%"
+    ],
+    "answer": 4,
+    "explanation": "कुल ब्याज 4400 रुपये है, जिसे साधारण ब्याज के सूत्र में रखकर दर 20% निकाली गई है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "8d204692c29c",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "मोहन ने पहले 3 वर्षों के लिए 7% प्रति वर्ष, अगले 5 वर्षों के लिए 5% प्रति वर्ष और 8 वर्षों से आगे की अवधि के लिए 11% प्रति वर्ष की दर से साधारण ब्याज पर एक धनराशि उधार ली। यदि वह 10 वर्षों के अंत में केवल ब्याज के रूप में 6800 का भुगतान करता है, तो उसने कितनी धनराशि उधार ली?",
+    "options": [
+      "8000",
+      "9000",
+      "10000",
+      "12000"
+    ],
+    "answer": 3,
+    "explanation": "कुल ब्याज दर 68% है, जो 6800 रुपये के बराबर है, इसलिए मूलधन 10000 रुपये होगा।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "87e48f7055b2",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "अमन को 60,000 की आवश्यकता थी, जिसे उसने दो साहूकारों से उधार लिया साहूकार A से 18% वार्षिक ब्याज दर पर और साहूकार B से 12% वार्षिक ब्याज दर पर। 2 वर्षों के बाद कुल ब्याज 19,200 हुआ। यदि उसने दोनों साहूकारों से ली गई राशियों को आपस में बदल दिया होता, तो उसे 2400 कम ब्याज देना पड़ता। तो उसने 18% वार्षिक ब्याज पर साहूकार A से कितनी राशि उधार ली?",
+    "options": [
+      "20,000",
+      "16,000",
+      "14,000",
+      "40,000"
+    ],
+    "answer": 4,
+    "explanation": "मिश्रण और एलिगेशन विधि का उपयोग करके साहूकार A से ली गई राशि 40,000 रुपये निकाली गई है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "b08a7e5bd6c1",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "15000 की राशि दो भागों में उधार दी जाती है, एक 14% साधारण ब्याज पर और दूसरा 20% साधारण ब्याज पर। यदि वार्षिक ब्याज 2400 है, तो 20% पर उधार दी गई राशि है:",
+    "options": [
+      "5500",
+      "4400",
+      "4000",
+      "5000"
+    ],
+    "answer": 4,
+    "explanation": "एलिगेशन विधि का उपयोग करके 20% पर उधार दी गई राशि 5000 रुपये निकाली गई है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "6c3255d02633",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "9000 की राशि दो भागों में उधार दी जाती है, एक 6% साधारण ब्याज पर और दूसरा 9% साधारण ब्याज पर। यदि वार्षिक ब्याज 630 है, तो 6% पर उधार दी गई राशि है:",
+    "options": [
+      "6000",
+      "6500",
+      "3000",
+      "3500"
+    ],
+    "answer": 1,
+    "explanation": "एलिगेशन विधि का उपयोग करके 6% पर उधार दी गई राशि 6000 रुपये निकाली गई है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "0919c8c2e665",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "अमर ने 15 मार्च 2025 को शंकर से 12% प्रति वर्ष की साधारण ब्याज दर पर 6000 उधार लिए। अमर ने 15 सितंबर 2025 को ऋण चुकाने का फैसला किया। अमर द्वारा शंकर को कुल कितनी राशि वापस करनी होगी?",
+    "options": [
+      "6200.90",
+      "6362.96",
+      "6162.66",
+      "6862.56"
+    ],
+    "answer": 2,
+    "explanation": "15 मार्च से 15 सितंबर तक कुल 184 दिन होते हैं, जिस पर 12% की दर से ब्याज जोड़कर कुल राशि 6362.96 रुपये होगी।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "4f2c7b76a33b",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "रीना ने 1156 रुपये साधारण ब्याज पर कई वर्षों के लिए उधार लिए, जो ब्याज दर के बराबर था। ऋण अवधि के अंत में, उसने 289 रुपये ब्याज के रूप में चुकाए। ब्याज दर क्या थी?",
+    "options": [
+      "7%",
+      "5%",
+      "18%",
+      "10%"
+    ],
+    "answer": 2,
+    "explanation": "साधारण ब्याज के सूत्र में मान रखने पर ब्याज दर 5% प्राप्त होती है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "ae69b768f425",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "नेहा ने 10 जुलाई 2024 को जॉन को 8% प्रति वर्ष की साधारण ब्याज दर पर 14000 उधार दिए। जॉन ने 10 अक्टूबर 2024 को पूरी राशि वापस करने की योजना बनाई। जॉन को कुल कितनी राशि वापस करनी है?",
+    "options": [
+      "14280",
+      "14209",
+      "14208",
+      "14820"
+    ],
+    "answer": 1,
+    "explanation": "10 जुलाई से 10 अक्टूबर तक 3 महीने (1/4 वर्ष) का ब्याज 280 रुपये होगा, जिसे मूलधन में जोड़ने पर 14280 रुपये प्राप्त होंगे।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "34215cddd37e",
+    "video": "EFjooNPNoXg",
+    "book": "mathreason",
+    "q": "साधारण ब्याज की किस दर पर 3000 की राशि 5 वर्षों में 4020 हो जाएगी?",
+    "options": [
+      "8.5%",
+      "5.5%",
+      "8.8%",
+      "6.8%"
+    ],
+    "answer": 4,
+    "explanation": "5 वर्षों में 1020 रुपये का ब्याज मिलता है, जिससे प्रति वर्ष ब्याज 204 रुपये होता है, जो 3000 का 6.8% है।",
+    "topic": "Simple Interest"
+  },
+  {
+    "id": "d31060025526",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Increase is to Decrease as Apex is to ____ ??\nवृद्धि का संबंध कमी से है, उसी प्रकार शिखर का संबंध ____ से है?",
+    "options": [
+      "Peak / चोटी",
+      "Zenith / सर्वोच्च बिंदु",
+      "Nadir / निम्नतम बिंदु",
+      "Crest / कटक / शिखर भाग"
+    ],
+    "answer": 3,
+    "explanation": "वृद्धि का विलोम कमी है, उसी प्रकार शिखर का विलोम निम्नतम बिंदु है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "cf3a1a56fbca",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "'A + B' means 'A is the mother of B', 'A - B' means 'A is the brother of B', 'A * B' means 'A is the wife of B' and 'A ÷ B' means 'A is the father of B'.\nउपरोक्त के आधार पर, यदि 'B + C * D - E ÷ F' है, तो D, F से किस प्रकार संबंधित है?\n'A + B' का अर्थ है 'A, B की माता है', 'A - B' का अर्थ है 'A, B का भाई है', 'A * B' का अर्थ है 'A, B की पत्नी है' और 'A ÷ B' का अर्थ है 'A, B का पिता है'।",
+    "options": [
+      "Wife's father / पत्नी का पिता",
+      "Brother's brother / भाई का भाई",
+      "Father's brother / पिता का भाई",
+      "Mother's husband / माता का पति"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए समीकरण को हल करने पर D, F के पिता का भाई है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "b89da0676fbb",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "What will come in place of '?' in the following equation, if '+' and '÷' are interchanged and '-' and '×' are interchanged?\nनिम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा, यदि '+' और '÷' को परस्पर बदल दिया जाए और '-' और '×' को परस्पर बदल दिया जाए?\n112 + 8 * 2 - 13 ÷ 21 = ?",
+    "options": [
+      "5",
+      "9",
+      "6",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण 112 ÷ 8 - 2 * 13 + 21 = 9 हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "4c7dde803757",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "'Church' is related to 'Christians' in the same way as 'Synagogue' is related to '..........'.\n'चर्च', 'ईसाइयों' से जिस तरह संबंधित है, उसी तरह 'सिनागोग' (Synagogue) '..........' से संबंधित है।",
+    "options": [
+      "Muslims / मुसलमानों",
+      "Jews / यहूदियों",
+      "Parsis / पारसियों",
+      "Jains / जैनियों"
+    ],
+    "answer": 2,
+    "explanation": "चर्च ईसाइयों का पूजा स्थल है, उसी प्रकार सिनागोग यहूदियों का पूजा स्थल है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "26fe7c50c385",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Complete the analogy.\nसादृश्यता को पूर्ण कीजिए।\n21 : 2 :: 85 : 40 :: 30 : ?",
+    "options": [
+      "8",
+      "3",
+      "0",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "संख्या के अंकों का गुणनफल अगली संख्या है, जैसे 3 * 0 = 0।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "f7c391f4b5bc",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Select the odd letter number set.\nविषम अक्षर संख्या समूह का चयन कीजिए।",
+    "options": [
+      "BIZ",
+      "ABY",
+      "CUX",
+      "MOW"
+    ],
+    "answer": 2,
+    "explanation": "अन्य सभी विकल्पों में स्वर (vowel) बीच में नहीं है, जबकि ABY में स्वर बीच में है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "46115021ebc0",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Arrange the following words as per order in the dictionary:\nनिम्नलिखित शब्दों को शब्दकोश के क्रम के अनुसार लिखिए:\n1. Manager\n2. Maintain\n3. Malice\n4. Match\n5. Mark",
+    "options": [
+      "2, 3, 1, 4, 5",
+      "1, 5, 3, 4, 2",
+      "2, 3, 1, 5, 4",
+      "1, 2, 3, 4, 5"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम Maintain, Malice, Manager, Mark, Match है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "9f1f74f10fb1",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Statements:\nAll shirts are trousers.\nNo trouser is a belt.\nConclusion:\n(i) No shirt is a belt.\n(ii) Some belts may be trousers.\nकथन:\nसभी शर्ट, ट्राउजर हैं.\nकोई ट्राउजर, बेल्ट नहीं है.\nनिष्कर्ष:\n(i) कोई शर्ट, बेल्ट नहीं है.\n(ii) कुछ बेल्ट, ट्राउजर हो सकती हैं.",
+    "options": [
+      "Neither conclusion 1 nor 2 follows.",
+      "Only conclusion 2 follows.",
+      "Only conclusion 1 follows.",
+      "Both conclusions 1 and 2 follow."
+    ],
+    "answer": 3,
+    "explanation": "कथन के अनुसार कोई शर्ट बेल्ट नहीं है, इसलिए निष्कर्ष 1 सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "5ae457c6f6b4",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "If in a code A = 26, B = 25, ..., Z = 1, what is the code for BAT?\nयदि दिए गए कूट में A = 26, B = 25, ..., Z = 1 हो, तो BAT का कूट क्या होगा?",
+    "options": [
+      "25, 26, 6",
+      "225, 25, 7",
+      "24, 25, 7",
+      "25, 26, 7"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के विपरीत मान (reverse position) लेने पर B=25, A=26, T=7 प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b9c8f4daf064",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\nनिम्नलिखित में से कौन सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी?\n3 c _ z 5 _ d 6 a _ 7 e e _ _ b b b",
+    "options": [
+      "4dae8",
+      "5c6e7",
+      "5c6e7",
+      "5c6f7"
+    ],
+    "answer": 4,
+    "explanation": "दी गई श्रेणी में रिक्त स्थानों को भरने पर 5c6f7 सही विकल्प है।",
+    "topic": "Series"
+  },
+  {
+    "id": "8fd68791d405",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "Complete the analogy.\nसादृश्यता को पूर्ण कीजिए।\nHydrogen, Helium, Lithium, Beryllium, _____\nहाइड्रोजन, हीलियम, लिथियम, बेरिलियम, _____",
+    "options": [
+      "Boron / बोरोन",
+      "Carbon / कार्बन",
+      "Nitrogen / नाइट्रोजन",
+      "Oxygen / ऑक्सीजन"
+    ],
+    "answer": 1,
+    "explanation": "यह आवर्त सारणी (periodic table) के तत्वों का क्रम है, बेरिलियम के बाद बोरोन आता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "54689b6a9cfc",
+    "video": "fdADZ37gDcQ",
+    "book": "mathreason",
+    "q": "If the second half of the word INNOVATION is reversed, which of the following will be the seventh to the right of the second letter from the left end?\nयदि शब्द INNOVATION के दूसरे आधे भाग को व्युत्क्रमित किया जाता है, तो निम्नलिखित में से कौन सा अक्षर बाएं छोर से दूसरे अक्षर की दाईं ओर सातवां अक्षर होगा?",
+    "options": [
+      "T",
+      "V",
+      "O",
+      "N"
+    ],
+    "answer": 1,
+    "explanation": "INNOVATION के दूसरे आधे भाग को पलटने पर शब्द INNOITAVON बनता है, जिसका बाएं से दूसरा अक्षर N है और उसके दाईं ओर सातवां अक्षर T है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "7227f38f5241",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "What is the missing number in the following sequence? निम्नलिखित अनुक्रम में लुम संख्या कौन-सी है ? B, C, G, P, F, ?",
+    "options": [
+      "F",
+      "E",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के बीच का अंतर 1^2, 2^2, 3^2, 4^2 के वर्ग के रूप में बढ़ रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "b1ebe0086b22",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "During the depression in the Bay of Bengal, the wind blew away all the hoardings. कथन: बंगाल की खाड़ी में दबाव के दौरान हवा ने सभी होर्डिंग्स को उड़ा दिया। धारणा: 1. हवा तेज थी। 2. होर्डिंग्स ठीक से नहीं लगे थे।",
+    "options": [
+      "Both 1 and 2 are implicit.",
+      "Either 1 or 2 is implicit",
+      "Only assumption 1 is implicit.",
+      "Only assumption 2 is implicit."
+    ],
+    "answer": 1,
+    "explanation": "हवा का तेज होना और होर्डिंग्स का ठीक से न लगा होना दोनों ही घटना के कारण हो सकते हैं।",
+    "topic": "Statements and assumptions"
+  },
+  {
+    "id": "7079e40c3ceb",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "‘A + B’ means ‘A is the son of B’ ‘A - B’ means ‘A is the wife of B’ ‘A × B’ means ‘A is the father of B’ ‘A ÷ B’ means ‘A is the brother of B’ यदि ‘C + M - S × K - P ÷ T’, तो निम्नलिखित में से कौन सा कथन सही नहीं है?",
+    "options": [
+      "K, M की बेटी है.",
+      "C, S का बेटा है.",
+      "K, M के भाई की बेटी है.",
+      "K, T के भाई की पत्नी है."
+    ],
+    "answer": 3,
+    "explanation": "दिए गए संबंधों के आधार पर परिवार वृक्ष बनाने पर तीसरा विकल्प गलत है।",
+    "topic": "Blood relations"
+  },
+  {
+    "id": "e117e48a349b",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Wheel is to Car as Key is to ?. पहिया का संबंध गाड़ी से है, उसी प्रकार चाबी का संबंध किससे है?",
+    "options": [
+      "Lock",
+      "Door",
+      "Handle",
+      "House"
+    ],
+    "answer": 1,
+    "explanation": "चाबी का उपयोग ताला खोलने के लिए किया जाता है।",
+    "topic": "Analogies"
+  },
+  {
+    "id": "5a7dbf8d8d13",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Statements: I. No picture is an album. II. All albums are frames. III. Some frames are portraits. Conclusion: I. No picture is a frame. II. Some pictures are portraits.",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष गलत हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "175f061bdd33",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। ORGANISATION : AGROASINNOIT :: VENTILLATION : ??",
+    "options": [
+      "TNVELALINOIT",
+      "TNEVALLINOIT",
+      "TNEVLLNAIOIT",
+      "TNEVLLANIOIT"
+    ],
+    "answer": 4,
+    "explanation": "शब्द के अक्षरों को एक निश्चित क्रम में व्यवस्थित किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "f3f3107bbfec",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Three different positions of the same dice are shown. Select the position of the next rotation. एक ही पासे की तीन भिन्न स्थितियों को दर्शाया गया है। अगले घूर्णन की स्थिति का चयन कीजिये।",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "पासे के घूर्णन के पैटर्न का पालन करने पर तीसरी स्थिति सही है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "d8ce1eaccaf9",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "During Republic Day parade at India Gate, Deepak is ninth from the front in a troop of 49 soldiers. Sam is 29th from the back of the troop. How many soldiers are marching in between Sam and Deepak? इंडिया गेट पर गणतंत्र दिवस परेड के दौरान, दीपक 49 सैनिकों की टुकड़ी में आगे से नौवें स्थान पर है। सैम टुकड़ी के पीछे से 29वें स्थान पर है। सैम और दीपक के बीच कितने सैनिक मार्च कर रहे हैं?",
+    "options": [
+      "11",
+      "10",
+      "12",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "कुल सैनिकों में से दीपक और सैम के स्थान को घटाने पर बीच के सैनिकों की संख्या 11 आती है।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "30d31381230f",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Seven people, I, J, K, L, O, P and Q are sitting in a row, facing north. No one sits to the right of I. Only three people sit between I and J. Only two people sit between J and Q. L sits third to the left of P. K sits to the immediate right of P. How many people sit between O and Q?",
+    "options": [
+      "Three",
+      "Two",
+      "Four",
+      "One"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शर्तों के अनुसार बैठने की व्यवस्था करने पर O और Q के बीच तीन लोग बैठते हैं।",
+    "topic": "Seating arrangement"
+  },
+  {
+    "id": "a4fc517379a3",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Statements: I. All rivers are mountains. II. All forests are mountains. Conclusion: I. Some forests are river. II. No forest is a river.",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": 4,
+    "explanation": "दोनों निष्कर्ष गलत हैं और सकारात्मक-नकारात्मक का संयोजन होने के कारण 'या तो' की स्थिति बनती है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "64262fcec27b",
+    "video": "lMpA5FQyJ1c",
+    "book": "mathreason",
+    "q": "Select the option that represents the letters, when sequentially placed from left to right in the blanks below, that will complete the letter series. अक्षरों का कौन-सा समूह रिक्त स्थानों पर क्रमिक रूप से रखे जाने पर दी गई अक्षर श्रृंखला को पूर्ण करेगा? H B Z _ P H B _ K P H B X K _ H B _ K P",
+    "options": [
+      "HVBC",
+      "KOFE",
+      "GDES",
+      "KYPW"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला को 5-5 के समूहों में विभाजित करने पर KYPW सही पैटर्न बनाता है।",
+    "topic": "Letter series"
+  },
+  {
+    "id": "16b7b78f31ed",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। MNO, JKL, GHI, DEF, ?",
+    "options": [
+      "ASD",
+      "CGF",
+      "ABC",
+      "JHB"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर समूह में -3 का पैटर्न चल रहा है, इसलिए DEF के बाद ABC आएगा।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "a0006438eb2d",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "A, B, C, D, E and F were six friends playing games around a circular table. They were standing facing the centre of the table. E was standing to the immediate left of A. C was second to the left of F. There were exactly two people between D and A. B was at the immediate right of A. Which friend was at the immediate right of F? A, B, C, D, E और F छह मित्र थे जो एक वृत्ताकार मेज के चारों ओर खेल खेल रहे थे वे मेज के केंद्र की ओर मुख करके खड़े थे। E, A के ठीक बाएं खड़ा था। C, F के बाएं से दूसरे स्थान पर था। D और A के बीच ठीक दो व्यक्ति थे। B, A के ठीक दाएं था। F के ठीक दाएं कौन-सा मित्र था?",
+    "options": [
+      "C",
+      "A",
+      "E",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "दी गई जानकारी के अनुसार बैठने का क्रम व्यवस्थित करने पर F के ठीक दाएं E आता है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "b648a1175abf",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Choose the address that is the same as the one given below: वह पता चुनें जो नीचे दिए गए पते के समान है। 10, Rani Ghat Road, Lucknow, Uttar Pradesh - 226003",
+    "options": [
+      "10, Rani Ghat Road, Lucknow, Delhi - 226003",
+      "10, Rani Ghat Road, Lucknow, Rajasthan - 226003",
+      "10, Rani Ghat Road, Lucknow, Uttar Pradesh- 226003",
+      "10, Rani Ghat Road, Lucknow, Bihar - 226003"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए पते के समान पता विकल्प 3 में है।",
+    "topic": "Address Matching"
+  },
+  {
+    "id": "19c2e8309e40",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Frequent breakdown of ATM machines in remote areas. Course of: दूरदराज के इलाकों में एटीएम मशीनों का बार-बार खराब होना।",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follows",
+      "Neither follows"
+    ],
+    "answer": 1,
+    "explanation": "एटीएम मशीनों के बार-बार खराब होने पर मोबाइल एटीएम तैनात करना एक उचित समाधान है।",
+    "topic": "Logical Reasoning"
+  },
+  {
+    "id": "801d96d5cd3c",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "यदि 3 @ 2 = 7, 6 @ 3 = 21, 8 @ 2 = 22, तो 5 @ 4 = ?",
+    "options": [
+      "21",
+      "15",
+      "30",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "यहाँ (a*b) + (a-b) का पैटर्न उपयोग किया गया है, इसलिए 5*4 + (5-4) = 21 होगा।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "c7a54786e5c4",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "If 'P' denotes 'addition', 'D' denotes 'subtraction', 'S' denotes 'multiplication', and 'V' denotes 'division', then what will be the value of the following expression?? यदि 'P', जोड़ को दर्शाता है, 'D', घटाव को दर्शाता है, 'S', गुणा को दर्शाता है, और 'V', भाग को दर्शाता है, तो निम्नलिखित व्यंजक का मान क्या होगा? (48 V 8 P 25 D 6 S 4 P 3) D (25 V 5 S 3 D 4 S 3)",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए चिन्हों को बदलकर BODMAS नियम से हल करने पर मान 7 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "d98fe4517f01",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Statements: S > T = U, V ≥ W < T, O = S = P, W > Q > R. Conclusion: I. T = O, II. T > O.",
+    "options": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusion I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "answer": 4,
+    "explanation": "कथन के अनुसार T और O के बीच संबंध निश्चित नहीं है, इसलिए दोनों निष्कर्ष गलत हैं।",
+    "topic": "Inequality"
+  },
+  {
+    "id": "e71ec73067f5",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "P is the son of Q. Q is the brother of R. R is the son of S. How is P related to S? निम्नलिखित P, Q का पुत्र है। Q, R का भाई है। R, S का पुत्र है। P का S से क्या संबंध है?",
+    "options": [
+      "Son",
+      "Nephew",
+      "Grandson",
+      "Uncle"
+    ],
+    "answer": 3,
+    "explanation": "P, Q का पुत्र है और Q, R का भाई है, इसलिए P, R का भतीजा है और S का पोता है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "e55622095633",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "What is missing term in the following series? निम्नलिखित श्रेणी में लुप्त पद क्या है? 1331, 10648, 35937, 85184, ?",
+    "options": [
+      "15478",
+      "189384",
+      "166375",
+      "136789"
+    ],
+    "answer": 3,
+    "explanation": "यह श्रेणी 11, 22, 33, 44, 55 के घनों (cubes) की है, इसलिए 55 का घन 166375 होगा।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "322956470717",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "The government has increased import duty on luxury cars. Conclusions: I. Imported luxury cars will become more expensive. II. Local car manufacturers will stop making budget cars. कथन: सरकार ने लक्जरी कारों पर आयात शुल्क बढ़ा दिया है। निष्कर्ष: I. आयातित लक्जरी कारें और महंगी हो जाएंगी। II. स्थानीय कार निर्माता बजट कारें बनाना बंद कर देंगे।",
+    "options": [
+      "Only Conclusion I follows",
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "आयात शुल्क बढ़ने से आयातित कारें महंगी हो जाएंगी, लेकिन बजट कारों के उत्पादन पर इसका सीधा प्रभाव नहीं पड़ता।",
+    "topic": "Logical Reasoning"
+  },
+  {
+    "id": "c44b96da827c",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Attendance in public libraries has increased in recent years. Conclusions: I. People are regaining interest in reading. II. Digital platforms have become less popular. कथन: हाल के वर्षों में सार्वजनिक पुस्तकालयों में उपस्थिति बढ़ी है। निष्कर्ष: I. लोगों की पढ़ने में रुचि फिर से बढ़ रही है। II. डिजिटल प्लेटफॉर्म कम लोकप्रिय हो गए हैं।",
+    "options": [
+      "Only Conclusion I follows",
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "पुस्तकालयों में उपस्थिति बढ़ने का मतलब पढ़ने में रुचि बढ़ना है, लेकिन यह डिजिटल प्लेटफॉर्म की लोकप्रियता कम होने का प्रमाण नहीं है।",
+    "topic": "Logical Reasoning"
+  },
+  {
+    "id": "09bacf8e1651",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। AB : IJ :: EF : ?",
+    "options": [
+      "MN",
+      "OP",
+      "QR",
+      "KL"
+    ],
+    "answer": 1,
+    "explanation": "यहाँ अक्षरों में +8 का पैटर्न है, इसलिए EF में +8 करने पर MN प्राप्त होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "1ae4aa44c2e4",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "If 'PATNA' is written as 'ANTAP', how is 'RAJASTHAN' written? यदि 'PATNA' को 'ANTAP' के रूप में लिखा जाता है, तो 'RAJASTHAN' को क्या लिखा जाएगा?",
+    "options": [
+      "NAHSTAJAR",
+      "NAHTSAJAR",
+      "NAHTSRAJA",
+      "NAHTSAJRA"
+    ],
+    "answer": 2,
+    "explanation": "शब्द के अक्षरों को पुनर्व्यवस्थित करने पर RAJASTHAN का NAHTSAJAR रूप प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "4d186b6cc2e7",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Find the odd one out from the given alternatives: दिए गए विकल्पों में से भिन्न विकल्प को चुनिए।",
+    "options": [
+      "National Park",
+      "Biosphere Reserve",
+      "Sanctuary",
+      "Census"
+    ],
+    "answer": 4,
+    "explanation": "जनगणना एक सांख्यिकीय प्रक्रिया है, जबकि अन्य तीन वन्यजीव संरक्षण से संबंधित हैं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "a143a6f5a079",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "The series below contains a sequence of numbers. Accordingly identify the incorrect combination. नीचे दी गई श्रेणी में संख्याओं का एक अनुक्रम है। तदनुसार गलत संयोजन की पहचान कीजिए। 25, 29, 37, 53, 87",
+    "options": [
+      "29",
+      "37",
+      "53",
+      "87"
+    ],
+    "answer": 4,
+    "explanation": "श्रेणी में अंतर 4, 8, 16, 32 का है, इसलिए 53 के बाद 85 आना चाहिए, 87 गलत है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "8ccf6cf9b214",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "If 4 & 4 = 32 and 5 & 5 = 50, what 6 & 6 is? यदि 4 & 4 = 32 और 5 & 5 = 50 है, तो 6 & 6 का मान क्या है?",
+    "options": [
+      "72",
+      "64",
+      "84",
+      "76"
+    ],
+    "answer": 1,
+    "explanation": "यहाँ (a^2)*2 का पैटर्न है, इसलिए 6^2 * 2 = 72 होगा।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "50a59bffadfb",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Statements: I. All leaves are trees. II. All trees are fruits. Conclusion: I. Some fruits are leaves. II. All leaves are fruits. कथन: I. सभी पत्तियां पेड़ हैं। II. सभी पेड़ फल हैं। निष्कर्ष: I. कुछ फल पत्तियां हैं। II. सभी पत्तियां फल हैं।",
+    "options": [
+      "If only conclusion I follows",
+      "If only conclusion II follows",
+      "If both conclusions I and II follow",
+      "If either conclusion I or II follows"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "bb13ff924b11",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Select the number that can replace the question mark (?) in the following pattern. निम्नलिखित स्वरूप में प्रश्न चिह्न (?) को प्रतिस्थापित करने वाली संख्या का चयन कीजिए। 28, 30, 36; 36, 32, 18; 252, 240, ?",
+    "options": [
+      "264",
+      "189384",
+      "166375",
+      "162"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक पंक्ति में (पहली संख्या * दूसरी संख्या) / 4 = तीसरी संख्या का पैटर्न है, इसलिए (252 * 240) / 4 = 162 होगा।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "ef39fef4ccb3",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Select the set in which the numbers are related in the same way as the numbers of the following set. उस समुच्चय का चयन कीजिए जिसमें संख्याएं उसी प्रकार संबंधित हैं जैसे निम्नलिखित समुच्चय की संख्याएं हैं। (8, 4, 5) (15, 3, 8)",
+    "options": [
+      "(22, 4, 8)",
+      "(16, 2, 11)",
+      "(20, 5, 6)",
+      "(21, 4, 6)"
+    ],
+    "answer": 2,
+    "explanation": "यहाँ (a/b) + 3 = c का पैटर्न है, इसलिए 16/2 + 3 = 11 होगा।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "b92ef1e62046",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "Which of the following diagram indicates the best relation between Lawyer, Profession, Client निम्नलिखित में से कौन सा आरेख 'वकील, पेशा और ग्राहक' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "वकील एक पेशा है, इसलिए वकील पेशे के अंदर आएगा और ग्राहक अलग होगा।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "d2470a6a0c45",
+    "video": "Ox1YgRo3RLY",
+    "book": "mathreason",
+    "q": "In a row of students, if Harpal, who is 27th from the left end, and Sanju, who is 12th from the right end, interchange their positions, Harpal becomes 29th from left end. How many students are there in the row? छात्रों की एक पंक्ति में, यदि हरपाल, जो बाएं छोर से 27वें स्थान पर है, और संजू, जो दाएं छोर से 12वें स्थान पर है, दोनों अपना स्थान बदल लेते हैं, तो हरपाल बाएं छोर से 29वें स्थान पर हो जाता है। पंक्ति में कितने छात्र हैं?",
+    "options": [
+      "39",
+      "41",
+      "40",
+      "38"
+    ],
+    "answer": 3,
+    "explanation": "कुल छात्र = (स्थान बदलने के बाद हरपाल का बायां स्थान + संजू का दायां स्थान) - 1 = (29 + 12) - 1 = 40।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "09a0b77c7f10",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If k - 1/k = 5 find the value of k^3 - 1/k^3.",
+    "options": [
+      "125",
+      "130",
+      "140",
+      "155"
+    ],
+    "answer": 3,
+    "explanation": "k^3 - 1/k^3 का मान k^3 + 3k सूत्र से निकाला जाता है, जहाँ k=5 है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "018e8f0b2912",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If a + 1/a = 2 then find a^2021 + 1/a^2027",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "answer": 3,
+    "explanation": "a + 1/a = 2 होने पर a का मान 1 होता है, जिससे 1^2021 + 1/1^2027 = 2 प्राप्त होता है।",
+    "topic": "Algebra"
+  },
+  {
+    "id": "3993898dfc99",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If sinA + cosA = √2, determine the value of tanA + cotA.",
+    "options": [
+      "1/√2",
+      "2",
+      "1/2",
+      "√2"
+    ],
+    "answer": 2,
+    "explanation": "A = 45° रखने पर tan45° + cot45° = 1 + 1 = 2 प्राप्त होता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "870bebe21e47",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If sinθ - cosθ = 3/5, find the value of sinθ + cosθ.",
+    "options": [
+      "√31/5",
+      "5/√31",
+      "√41/5",
+      "5/√41"
+    ],
+    "answer": 3,
+    "explanation": "sinθ + cosθ = x मानने पर, (sinθ + cosθ)^2 + (sinθ - cosθ)^2 = 2 का उपयोग करके x का मान √41/5 प्राप्त होता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "ecaa1191b582",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "Simplify the expression: (tanθ - secθ + 1) / (tanθ + secθ - 1)",
+    "options": [
+      "(sinθ + cosθ + 1) / sinθ",
+      "0",
+      "1",
+      "(1 - sinθ) / cosθ"
+    ],
+    "answer": 4,
+    "explanation": "θ = 45° रखने पर व्यंजक का मान (1 - sin45°) / cos45° के बराबर आता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "3d7dfde5e1fc",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If sec^2θ + tan^2θ = 7/12, find the value of sec^4θ - tan^4θ.",
+    "options": [
+      "7/12",
+      "13/12",
+      "1",
+      "5/12"
+    ],
+    "answer": 1,
+    "explanation": "sec^4θ - tan^4θ = (sec^2θ - tan^2θ)(sec^2θ + tan^2θ) होता है, जहाँ sec^2θ - tan^2θ = 1 है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "629607b7772e",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "Simplify: (cosecA - cotA)^2 + (cosecA + cotA)^2 - 4cot^2A.",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "θ = 45° रखने पर व्यंजक का मान 2 प्राप्त होता है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "693072ed6b60",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "28 cm त्रिज्या वाले एक वृत्त के क्षेत्र (सेक्टर) का क्षेत्रफल 308 sq cm है। उस क्षेत्र का केंद्रीय कोण ज्ञात कीजिए। (Use π = 22/7)",
+    "options": [
+      "75°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 2,
+    "explanation": "सेक्टर का क्षेत्रफल = (θ/360) * π * r^2 सूत्र का उपयोग करके θ का मान 45° प्राप्त होता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "b45e717d2371",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "In a circle of radius 42 cm, an arc subtends an angle of 15 degrees at the centre. Find the length of the arc. (Take π = 22/7)",
+    "options": [
+      "33 cm",
+      "11 cm",
+      "22 cm",
+      "44 cm"
+    ],
+    "answer": 2,
+    "explanation": "चाप की लंबाई = (θ/360) * 2 * π * r सूत्र का उपयोग करके लंबाई 11 cm प्राप्त होती है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "b1bff2a98932",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "The area of a regular hexagon inscribed in a circle is 200√3 cm^2. Find the radius of the circle.",
+    "options": [
+      "10",
+      "11.54",
+      "14",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "नियमित षट्भुज का क्षेत्रफल = (√3/4) * a^2 * 6 होता है, जहाँ a वृत्त की त्रिज्या है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "72d6084e90c3",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "A circular wire is bent to form a square, and the radius of the circle is 14 cm, what is the side of the square?",
+    "options": [
+      "14",
+      "22",
+      "44",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": "वृत्त की परिधि = वर्ग का परिमाप (2 * π * r = 4 * side) का उपयोग करके भुजा 22 cm प्राप्त होती है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "4b2b1b374d08",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "A boys is flying a kite with a string of length 100 m. If the string is taut and the angle of elevation of the kite is 30°, the height of the kite is:",
+    "options": [
+      "40 m",
+      "15 m",
+      "29 m",
+      "50 m"
+    ],
+    "answer": 4,
+    "explanation": "sin30° = ऊंचाई / धागे की लंबाई का उपयोग करके ऊंचाई 50 m प्राप्त होती है।",
+    "topic": "Trigonometry"
+  },
+  {
+    "id": "46eaadf841c9",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "Find the distance between the points (9, 7) & (3, 2).",
+    "options": [
+      "√59",
+      "√61",
+      "√71",
+      "√8"
+    ],
+    "answer": 2,
+    "explanation": "दूरी सूत्र √((x2-x1)^2 + (y2-y1)^2) का उपयोग करने पर √61 प्राप्त होता है।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "db32c7df07de",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "Find the equation of line whose ending points are (4, 6) and (10, 8).",
+    "options": [
+      "x - 3y + 14 = 0",
+      "x - 4y + 14 = 0",
+      "3x - y + 14 = 0",
+      "x + 3y - 12 = 0"
+    ],
+    "answer": 1,
+    "explanation": "दो बिंदुओं से होकर जाने वाली रेखा का समीकरण (y - y1) = (y2 - y1)/(x2 - x1) * (x - x1) का उपयोग करके निकाला गया है।",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": "7d38f9809e7e",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "The volume of a cuboid is 3600 cubic cm. The areas of two adjacent faces are 225 square cm and 144 square cm. What is the area of the other adjacent face?",
+    "options": [
+      "400 square cm",
+      "360 square cm",
+      "320 square cm",
+      "300 square cm"
+    ],
+    "answer": 1,
+    "explanation": "घनाभ का आयतन = √(क्षेत्रफल1 * क्षेत्रफल2 * क्षेत्रफल3) का उपयोग करके तीसरे फलक का क्षेत्रफल 400 प्राप्त होता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "3da0515ebb97",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "Area of the base of a pyramid is 57 sq cm and height is 10 cm, then its volume (in cm^3), is",
+    "options": [
+      "570",
+      "390",
+      "190",
+      "590"
+    ],
+    "answer": 3,
+    "explanation": "पिरामिड का आयतन = 1/3 * आधार का क्षेत्रफल * ऊंचाई का उपयोग करके 190 प्राप्त होता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "162113db6c95",
+    "video": "UKOFnFZFLXc",
+    "book": "mathreason",
+    "q": "If the slant height and radius of a right circular cone are 28cm and 21cm, respectively, then the total area of the right circular cone (in cm^2) is: (Take π = 22/7)",
+    "options": [
+      "3324",
+      "3234",
+      "3243",
+      "3342"
+    ],
+    "answer": 2,
+    "explanation": "शंकु का कुल पृष्ठीय क्षेत्रफल = πr(l + r) सूत्र का उपयोग करके 3234 प्राप्त होता है।",
+    "topic": "Mensuration"
   }
 ]
