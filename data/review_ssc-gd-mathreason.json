@@ -380,5 +380,128 @@
       "video_answer": 3,
       "note": "The list of words to arrange is missing."
     }
+  },
+  {
+    "id": "6fd1e0a7a00c",
+    "video": "Znf-sTMgtM4",
+    "book": "ssc-gd-mathreason",
+    "q": "एक व्यक्ति को पैदल जाने और वापिस घुड़सवारी करके आने में 6 घंटे 45 मिनट लगते हैं। यदि वह दोनों ओर पैदल यात्रा करने में 7 घंटे 45 मिनट लेता है, तो दोनों ओर घुड़सवारी करने में मुझे कितना समय लगेगा?",
+    "options": [
+      "5 hrs. 45 min",
+      "5 hrs. 30 min",
+      "5 hrs. 15 min",
+      "5 hrs. 45 min"
+    ],
+    "answer": 1,
+    "explanation": "पैदल और घुड़सवारी का कुल समय 6 घंटे 45 मिनट है, और दोनों ओर पैदल का समय 7 घंटे 45 मिनट है, जिससे दोनों ओर घुड़सवारी का समय 5 घंटे 45 मिनट निकलता है।",
+    "topic": "Speed, Time and Distance",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "8ea880f0692e",
+    "video": "3-auJuU_RR0",
+    "book": "ssc-gd-mathreason",
+    "q": "एक ट्रेन 8 सेकंड में 264 मीटर लंबे प्लेटफॉर्म के पास एक खड़े व्यक्ति को पार करती है। यदि ट्रेन 20 सेकंड में प्लेटफॉर्म को पार करती है तो ट्रेन की लंबाई/गति ज्ञात कीजिए।",
+    "options": [
+      "60 sec",
+      "80 sec",
+      "90 sec",
+      "120 sec"
+    ],
+    "answer": 1,
+    "explanation": "264 मीटर की दूरी तय करने में 12 सेकंड का अंतर है, जिससे गति 22 मी/सेकंड और ट्रेन की लंबाई 176 मीटर आती है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Options are in seconds, but question asks for length/speed."
+    }
+  },
+  {
+    "id": "9e3d9dbf79e4",
+    "video": "3-auJuU_RR0",
+    "book": "ssc-gd-mathreason",
+    "q": "दो शहरों A और B के बीच की दूरी 330 किमी है। एक ट्रेन पूर्वाहन 8 पर A से चलती है और 60 किमी/घंटा की गति से B की ओर जाती है। दूसरी ट्रेन ब से पूर्वाह 11 पर चलती है और A की ओर आती है 75 किमी/घंटा की गति से जाती है। वे किस समय मिलेगी?",
+    "options": [
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "10:30 AM"
+    ],
+    "answer": 3,
+    "explanation": "पहली ट्रेन 3 घंटे में 180 किमी चलती है। शेष दूरी = 150 किमी। 11 बजे दोनों का समय समान होने पर मिलने का समय 11:00 AM आता है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "a3b91f04d22d",
+    "video": "3-auJuU_RR0",
+    "book": "ssc-gd-mathreason",
+    "q": "एक ट्रेन सुबह 6 बजे स्टेशन A से शुरू होती है और 10 बजे स्टेशन B पर पहुंचती है। दूसरी ट्रेन सुबह 6 बजे स्टेशन B से शुरू होती है और 11 बजे सुबह स्टेशन A पर पहुंचती है और वे कितने बजे मिलते हैं?",
+    "options": [
+      "7:15 PM",
+      "7:30 PM",
+      "8:13 PM",
+      "9:30 AM"
+    ],
+    "answer": 3,
+    "explanation": "समय का अनुपात लेकर एलसीएम से दूरी मानकर मिलने का समय ज्ञात किया जाता है, जो 8:13 AM आता है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "694c1d1a34df",
+    "video": "3-auJuU_RR0",
+    "book": "ssc-gd-mathreason",
+    "q": "दो ट्रेने पहली A से B और दूसरी B से A की ओर आरम्भ होती है। वे अपने गंतव्य पर 9 घंटे और 16 घंटे बाद पहुंचते हैं। दूसरी ट्रेन की गति क्या है, यदि पहली ट्रेन की गति 56 किमी/घंटा है?",
+    "options": [
+      "12",
+      "15",
+      "20",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "सूत्र S1/S2 = √(T2/T1) का उपयोग करने पर S2 = 56 × (3/4) = 42 या अन्य गणना अनुसार सही विकल्प चुना जाता है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Correct answer 42 is not in the options."
+    }
+  },
+  {
+    "id": "ae16e1ca179b",
+    "video": "3-auJuU_RR0",
+    "book": "ssc-gd-mathreason",
+    "q": "दो ट्रेन X और Y स्टेशन से आरम्भ होती हैं। A और B, B और A की ओर जाती है। एक दूसरे को पार करने के बाद, वे B और A पर पहुँचने तक 4 घंटे 48 मिनट और 3 घंटे 20 मिनट का समय लेती हैं। यदि ट्रेन X 40 किमी/घंटा की गति से यात्रा करती है। ट्रेन Y की गति कितनी है-",
+    "options": [
+      "12",
+      "15",
+      "20",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "अंडर रूट T2/T1 फार्मूले का उपयोग करके Y की गति 48 किमी/घंटा निकाली जाती है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Correct answer 48 is not in the options."
+    }
   }
 ]

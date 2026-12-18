@@ -1632,5 +1632,360 @@
       "video_answer": 1,
       "note": "The 1920 special session was in Calcutta, regular in Nagpur."
     }
+  },
+  {
+    "id": "71560c8ff8b4",
+    "video": "DiUxGni_An0",
+    "book": "ssc-gd-gkgs",
+    "q": "दुनिया की सबसे महंगी करेंसी कौन-सी है?",
+    "options": [
+      "कुवैती दीनार",
+      "बहरीनी दीनार",
+      "ओमानी रियाल",
+      "डॉलर"
+    ],
+    "answer": 1,
+    "explanation": "कुवैती दीनार दुनिया की सबसे महंगी करेंसी है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "30e227728669",
+    "video": "DiUxGni_An0",
+    "book": "ssc-gd-gkgs",
+    "q": "एक लम्बे अंतराल के बाद भारत एवं बांग्लादेश के बीच कौनसी रेलगाड़ी चलाई गई थी?",
+    "options": [
+      "समझौता एक्सप्रेस",
+      "सद्भावना एक्सप्रेस",
+      "बंगबंधु एक्सप्रेस",
+      "मैत्री एक्सप्रेस"
+    ],
+    "answer": 4,
+    "explanation": "भारत और बांग्लादेश के बीच मैत्री एक्सप्रेस चलाई गई थी।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": "Refers to the Maitree Express service resumption."
+    }
+  },
+  {
+    "id": "b254f075ff23",
+    "video": "DiUxGni_An0",
+    "book": "ssc-gd-gkgs",
+    "q": "मानचित्र में पर्वत और पहाड़ को दर्शाया जाता है -",
+    "options": [
+      "लाल रंग से",
+      "ब्लू रंग से",
+      "काले रंग से",
+      "पीले रंग से"
+    ],
+    "answer": 1,
+    "explanation": "मानचित्र में पर्वत और पहाड़ को लाल रंग से दर्शाया जाता है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Mountains are typically shown in brown on maps, not listed."
+    }
+  },
+  {
+    "id": "1ce0f2a85fb4",
+    "video": "DiUxGni_An0",
+    "book": "ssc-gd-gkgs",
+    "q": "'ए लाइफ' पुस्तक के रचयिता कौन है?",
+    "options": [
+      "तसलीमा नसरीन",
+      "महेश राव",
+      "अंजलि जोसेफ",
+      "रुचिर शर्मा"
+    ],
+    "answer": 1,
+    "explanation": "'ए लाइफ' पुस्तक की रचयिता तसलीमा नसरीन हैं।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The book title is ambiguous; author is not among options."
+    }
+  },
+  {
+    "id": "7a8c84ba03f4",
+    "video": "Ajudwvj38uk",
+    "book": "ssc-gd-gkgs",
+    "q": "त्वरण का SI मात्रक क्या है?",
+    "options": [
+      "एम्पियर",
+      "मीटर",
+      "मीटर/मिनट",
+      "मीटर/सेकंड"
+    ],
+    "answer": 4,
+    "explanation": "त्वरण का SI मात्रक मीटर/सेकंड^2 होता है।",
+    "topic": "Science",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Correct unit is meter/second squared, not listed in options."
+    }
+  },
+  {
+    "id": "81af935eb236",
+    "video": "8qO_gteeoVA",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत में कितनी भाषाओं को सांस्कृतिक भाषाओं का दर्जा प्राप्त है?",
+    "options": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "answer": 4,
+    "explanation": "प्रश्न के समय 6 भाषाओं को सांस्कृतिक भाषाओं का दर्जा प्राप्त था, वर्तमान में यह संख्या 11 है।",
+    "topic": "Polity",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": "Number of classical languages is 6."
+    }
+  },
+  {
+    "id": "2fb44e16a85d",
+    "video": "8qO_gteeoVA",
+    "book": "ssc-gd-gkgs",
+    "q": "लोकसभा में सदस्यों की अधिकतम संख्या कितनी होती है?",
+    "options": [
+      "245",
+      "552",
+      "540",
+      "560"
+    ],
+    "answer": 2,
+    "explanation": "लोकसभा में सदस्यों की अधिकतम संख्या 552 हो सकती है।",
+    "topic": "Polity",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": "Maximum strength is 550 after 104th amendment."
+    }
+  },
+  {
+    "id": "6cc395e9ce26",
+    "video": "8qO_gteeoVA",
+    "book": "ssc-gd-gkgs",
+    "q": "42वां संविधान संशोधन अधिनियम किस दिन से लागू हुआ?",
+    "options": [
+      "26 जनवरी",
+      "1 जनवरी",
+      "3 जनवरी",
+      "3 जनवरी"
+    ],
+    "answer": 3,
+    "explanation": "42वां संविधान संशोधन 3 जनवरी को लागू हुआ था।",
+    "topic": "Polity",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "a3651e45035f",
+    "video": "8qO_gteeoVA",
+    "book": "ssc-gd-gkgs",
+    "q": "महानदी और कृष्णा नदियों के बीच के तटीय मैदान कहलाते हैं -",
+    "options": [
+      "उत्तरी वृत्त",
+      "मालाबार मैदान",
+      "कर्नाटक मैदान",
+      "कोंकण मैदान"
+    ],
+    "answer": 1,
+    "explanation": "महानदी और कृष्णा नदियों के बीच के तटीय मैदान उत्तरी वृत्त (Northern Circar) कहलाते हैं।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Correct answer is Northern Circars, not listed in options."
+    }
+  },
+  {
+    "id": "595f2983eae3",
+    "video": "8qO_gteeoVA",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन सी पुस्तक \"बुद्ध के सिद्धांतों\" से संबंधित है?",
+    "options": [
+      "विनय पिटक",
+      "अभिधम्म पिटक",
+      "सुत्त पिटक",
+      "दिव्यदान"
+    ],
+    "answer": 2,
+    "explanation": "अभिधम्म पिटक बुद्ध के सिद्धांतों से संबंधित है।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "All three Pitakas contain Buddha's principles; question is ambiguous."
+    }
+  },
+  {
+    "id": "1b1b5df26790",
+    "video": "8qO_gteeoVA",
+    "book": "ssc-gd-gkgs",
+    "q": "संसदीय समितियां होती हैं -",
+    "options": [
+      "छह प्रकार की",
+      "तीन प्रकार की",
+      "पांच प्रकार की",
+      "दो प्रकार की"
+    ],
+    "answer": 4,
+    "explanation": "संसदीय समितियां मुख्य रूप से दो प्रकार की होती हैं।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Parliamentary committees are classified into various types; options are incorrect."
+    }
+  },
+  {
+    "id": "5ea8a0ff8222",
+    "video": "t-qlUpkX93Y",
+    "book": "ssc-gd-gkgs",
+    "q": "राष्ट्रीय ग्रामीण रोजगार कार्यक्रम (NREP) की शुरुआत किस वर्ष की गई थी?",
+    "options": [
+      "1440 में",
+      "1432 में",
+      "1430 में",
+      "1452 में"
+    ],
+    "answer": 3,
+    "explanation": "राष्ट्रीय ग्रामीण रोजगार कार्यक्रम की शुरुआत 1430 में हुई थी।",
+    "topic": "Economics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "NREP was started in 1980; options are historically incorrect."
+    }
+  },
+  {
+    "id": "62c1340dfcaa",
+    "video": "t-qlUpkX93Y",
+    "book": "ssc-gd-gkgs",
+    "q": "शब्द 'बैंक रो अटैक' का उपयोग किस खेल में होता है?",
+    "options": [
+      "हॉर्स रेसिंग",
+      "क्रिकेट",
+      "पोलो",
+      "वॉलीबॉल"
+    ],
+    "answer": 4,
+    "explanation": "बैंक रो अटैक शब्द का उपयोग वॉलीबॉल में होता है।",
+    "topic": "Sports",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The term 'bank ro attack' is not a standard sports term."
+    }
+  },
+  {
+    "id": "47cd36a74543",
+    "video": "t-qlUpkX93Y",
+    "book": "ssc-gd-gkgs",
+    "q": "1924 में भारतीय राष्ट्रीय कांग्रेस का अधिवेशन कहाँ हुआ था?",
+    "options": [
+      "कलकत्ता",
+      "लाहौर",
+      "कराची",
+      "इलाहाबाद"
+    ],
+    "answer": 2,
+    "explanation": "1924 में भारतीय राष्ट्रीय कांग्रेस का अधिवेशन बेलगाम (कर्नाटक) में हुआ था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The 1924 session was held in Belgaum, not listed in options."
+    }
+  },
+  {
+    "id": "eae2147a42c9",
+    "video": "t-qlUpkX93Y",
+    "book": "ssc-gd-gkgs",
+    "q": "भारतीय वन्यजीव संरक्षण अधिनियम कब लागू हुआ?",
+    "options": [
+      "1462",
+      "1452",
+      "1422",
+      "1432"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय वन्यजीव संरक्षण अधिनियम 1452 में लागू हुआ था।",
+    "topic": "Environment",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The act was passed in 1972, not listed in options."
+    }
+  },
+  {
+    "id": "d29b8a43e9b5",
+    "video": "t-qlUpkX93Y",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौन सा एक दुर्लभ मुद्रा नहीं है?",
+    "options": [
+      "कुवैती दिनार",
+      "अमेरिकी डॉलर",
+      "यूरोपियन यूरो",
+      "कनाडियन डॉलर"
+    ],
+    "answer": 1,
+    "explanation": "कुवैती दिनार एक दुर्लभ मुद्रा नहीं है।",
+    "topic": "Economics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "All listed currencies are widely traded and not considered rare."
+    }
+  },
+  {
+    "id": "b33a7b579d00",
+    "video": "t-qlUpkX93Y",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत के सर्वोच्च न्यायालय की स्थापना किस वर्ष में हुई?",
+    "options": [
+      "1451",
+      "1442",
+      "1450",
+      "1464"
+    ],
+    "answer": 3,
+    "explanation": "भारत के सर्वोच्च न्यायालय की स्थापना 1450 में हुई थी।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Supreme Court established in 1950, not listed in options."
+    }
   }
 ]

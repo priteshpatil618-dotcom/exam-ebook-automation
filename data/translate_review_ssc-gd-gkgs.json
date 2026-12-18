@@ -1,8 +1,8 @@
 [
   {
     "id": "8e74bc03d076",
-    "why": "arth: Options do not match source meaning",
-    "tries": 2,
+    "why": "arth: Options 2 and 4 are swapped in meaning and order.",
+    "tries": 3,
     "q": "The provision of the Preamble, which provides the right to vote to all adult citizens, is called- प्रस्तावना का वह प्रावधान, जो सभी वयस्क नागरिकों को मतदान का अधिकार प्रदान करता, कहलाता है -",
     "options": [
       "Secularism/पंथनिरपेक्षता",
@@ -14,7 +14,7 @@
   {
     "id": "cff722af908b",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "'कॉन्क्वेस्ट ऑफ सेल्फ' (Conquest of Self) के लेखक कौन हैं ?",
     "options": [
       "Mahatma Gandhi/महात्मा गांधी",
@@ -24,21 +24,9 @@
     ]
   },
   {
-    "id": "8efdd17e67e3",
-    "why": "arth: Question asks for 'when' instead of 'who' (Lord).",
-    "tries": 1,
-    "q": "पहला भारतीय कारखाना अधिनियम, 1881 पारित किया गया था -",
-    "options": [
-      "Lord curzon/लॉर्ड कर्जन",
-      "Lord Wellesley/लॉर्ड वेलेस्ली",
-      "Lord cornwallis/लॉर्ड कार्नवालिस",
-      "Lord rippon/लॉर्ड रिपन"
-    ]
-  },
-  {
     "id": "9d1981d80648",
     "why": "options repeat",
-    "tries": 1,
+    "tries": 2,
     "q": "भारत के अंतिम गवर्नर जनरल कौन थे? / Who was the last Governor General of India?",
     "options": [
       "डलहौजी / Dalhauji",
@@ -50,7 +38,7 @@
   {
     "id": "78d56ff95ed6",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "किस राज्य को भारत की रोटी की टोकरी कहा जाता है? / Which state is called the bread basket of India?",
     "options": [
       "पंजाब / Punjab",
@@ -61,8 +49,8 @@
   },
   {
     "id": "bd553ac070c7",
-    "why": "arth: अणुसंमेलन (Nuclear meeting) is wrong translation for Nuclear Fusion (अणुसंलयन).",
-    "tries": 1,
+    "why": "arth: Option 1 translation is incorrect; should be अणुसंलयन.",
+    "tries": 2,
     "q": "सूर्य की ऊर्जा का मुख्य स्रोत क्या है?",
     "options": [
       "परमाणु संलयन / Nuclear Fusion",
@@ -73,8 +61,8 @@
   },
   {
     "id": "9eafef0db125",
-    "why": "numbers badle",
-    "tries": 1,
+    "why": "sawal me English shabd",
+    "tries": 2,
     "q": "Q.4 पार्थना कहाँ स्थित है?\nWhere is the Parthanan located?",
     "options": [
       "गीजा / Giza",
@@ -86,7 +74,7 @@
   {
     "id": "4cf8e411bb9a",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.1 When was the new Enfield Rifle with greased cartridges introduced in the British Indian Army?\nब्रिटिश भारतीय सेना में चर्बी लगे कारतूसों वाली नई एनफील्ड राइफल कब शामिल की गई थी?",
     "options": [
       "November 1856 / नवंबर 1856",
@@ -98,7 +86,7 @@
   {
     "id": "f56d353cf2ba",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.3 गदर पार्टी की स्थापना कहाँ की गई थी?\nWhere was the Gadar Party established?",
     "options": [
       "अफगानिस्तान / Afghanistan",
@@ -110,7 +98,7 @@
   {
     "id": "07387bae2201",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.4 भारतीय राष्ट्रीय कांग्रेस की स्थापना किसने की थी?\nWho was the founder of Indian National Congress?",
     "options": [
       "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
@@ -122,7 +110,7 @@
   {
     "id": "b25923d63e65",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.5 मंगल पांडे का संबंध किस विद्रोह से है?\nWith which uprising is Mangal Pandey associated?",
     "options": [
       "Barrackpore / बैरकपुर",
@@ -134,7 +122,7 @@
   {
     "id": "00ae6d354053",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.7 मुजफ्फरपुर में किंग्सफोर्ड की हत्या का प्रयास कब किया गया था?\nWhen did the attempt of murder of Kingsford was made at Muzaffarpur?",
     "options": [
       "1908",
@@ -146,7 +134,7 @@
   {
     "id": "cb5d7381223e",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.8 अखिल भारतीय मुस्लिम लीग की स्थापना किसने की थी?\nWho founded the All India Muslim League?",
     "options": [
       "सर सैयद अहमद खान / Sir Syed Ahmed Khan",
@@ -158,7 +146,7 @@
   {
     "id": "f944dd6d86f3",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.9 Symbol of 1857 Independence struggle was _________.\n1857 के स्वतंत्रता संग्राम का प्रतीक था _________.",
     "options": [
       "Lotus and Chapattis / कमल और चपाती",
@@ -170,7 +158,7 @@
   {
     "id": "583ccc4e8bcf",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "Q.11 मुस्लिम लीग की स्थापना कब हुई थी?\nWhen was the Muslim League founded?",
     "options": [
       "1906",
@@ -180,249 +168,9 @@
     ]
   },
   {
-    "id": "71537aa56d47",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.12 अभिनव भारत सोसाइटी की स्थापना किसने की थी?\nWho founded the Abhinav Bharat Society?",
-    "options": [
-      "वीर सावरकर / Veer Savarkar",
-      "लोकमान्य तिलक / Lokmanya Tilak",
-      "बिपिन चंद्र पाल / Bipin Chandra Pal",
-      "चंद्रशेखर आजाद / Chandrashekhar Azad"
-    ]
-  },
-  {
-    "id": "f2626c70e718",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.13 Which one of the following centres of the uprising of 1857 was recaptured by the English?\n1857 के विद्रोह के निम्नलिखित केंद्रों में से किस पर अंग्रेजों ने पुनः कब्जा कर लिया था?",
-    "options": [
-      "Ranchi / रांची",
-      "Meerut / मेरठ",
-      "Delhi / दिल्ली",
-      "Kanpur / कानपुर"
-    ]
-  },
-  {
-    "id": "7d1d5c97be43",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.15 कौन सा अधिनियम मोंटागु-चेम्सफोर्ड सुधार के नाम से जाना जाता है?\nWhich act is known as Montagu-Chelmsford reforms?",
-    "options": [
-      "भारतीय स्वतंत्रता अधिनियम, 1947 / Indian Independence Act, 1947",
-      "भारत सरकार अधिनियम, 1919 / Government Act, 1919",
-      "पिट्स इंडिया एक्ट, 1784 / Pits India Act, 1784",
-      "चार्टर अधिनियम, 1813 / Charter Act, 1813"
-    ]
-  },
-  {
-    "id": "37c94bf92d7e",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.16 स्वराज पार्टी की स्थापना किसने की थी?\nWho founded the Swaraj Party?",
-    "options": [
-      "सुभाष चंद्र बोस और भगत सिंह / Subhash Chandra Bose and Bhagat Singh",
-      "महात्मा गांधी और सरदार पटेल / Mahatma Gandhi and Sardar Patel",
-      "मोतीलाल नेहरू और चितरंजन दास / Motilal Nehru and Chittaranjan Das",
-      "लाला लाजपत राय और गोपाल कृष्ण गोखले / Lala Lajpat Rai and Gopal Krishna Gokhale"
-    ]
-  },
-  {
-    "id": "db9ca400c9a2",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.17 Who among the following was the leader of the revolt during 1857 at Bareilly?\nनिम्नलिखित में से कौन 1857 के दौरान बरेली में विद्रोह का नेता था?",
-    "options": [
-      "Khan Bahadur / खान बहादुर",
-      "Kunwar Singh / कुंवर सिंह",
-      "Maulvi Ahmad Shah / मौलवी अहमद शाह",
-      "Virzis Qadir / विरजिस कादिर"
-    ]
-  },
-  {
-    "id": "0206f6620861",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.19 निम्नलिखित में से किस अधिवेशन में कांग्रेस का विभाजन हुआ?\nThe split of Congress occurred in which of the following sessions?",
-    "options": [
-      "कराची सत्र 1934 / Karachi Session 1934",
-      "लाहौर अधिवेशन 1927 / Lahore Session 1927",
-      "कानपुर अधिवेशन 1922 / Kanpur Session 1922",
-      "सूरत अधिवेशन 1907 / Surat Session 1907"
-    ]
-  },
-  {
-    "id": "15a8406db0a0",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.20 इंडियन एसोसिएशन की स्थापना किसने की थी?\nWho founded the Indian Association?",
-    "options": [
-      "रविंद्रनाथ टैगोर / Rabindranath Tagore",
-      "दादा भाई नौरोजी / Dadabhai Naoroji",
-      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
-      "सुरेंद्रनाथ बनर्जी / Surendranath Banerjee"
-    ]
-  },
-  {
-    "id": "a53de4a11291",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.13 1909 में भारतीय राष्ट्रीय कांग्रेस के लाहौर अधिवेशन की अध्यक्षता निम्नलिखित में से किसने की?\nWho among the following presided over the Lahore Session of Indian National Congress in 1909?",
-    "options": [
-      "दादाभाई नौरोजी / Dadabhai Naoroji",
-      "रासबिहारी घोष / Rashbihari Ghosh",
-      "मदन मोहन मालवीय / Madan Mohan Malaviya",
-      "बिशन नारायण दार / Bishan Narayan Dar"
-    ]
-  },
-  {
-    "id": "d400f99357d4",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.24 होमरूल लीग की स्थापना किसने की थी?\nWho founded the Home Rule League?",
-    "options": [
-      "एनी बेसेंट और बाल गंगाधर तिलक / Annie Besant and Bal Gangadhar Tilak",
-      "महात्मा गांधी और सुभाष चंद्र बोस / Mahatma Gandhi and Subhash Chandra Bose",
-      "लाला लाजपत राय और चितरंजन दास / Lala Lajpat Rai and Chittaranjan Das",
-      "दादा भाई नौरोजी और सुरेंद्रनाथ बनर्जी / Dadabhai Naoroji and Surendranath Banerjee"
-    ]
-  },
-  {
-    "id": "62d7b202e764",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.25 Who among the following was the leader of the 1857 uprising at Allahabad?\nनिम्नलिखित में से कौन इलाहाबाद में 1857 के विद्रोह का नेता था?",
-    "options": [
-      "Nana Saheb / नाना साहब",
-      "Azimullah / अजीमुल्लाह",
-      "Tatya Tope / तात्या टोपे",
-      "Maulvi Liyaqat Ali / मौलवी लियाकत अली"
-    ]
-  },
-  {
-    "id": "161dd2f604a1",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.27 कांग्रेस के उदारवादी नेतृत्व का काल कौन सा था?\nWhich was the period of Moderate leadership of Congress?",
-    "options": [
-      "1885-1905",
-      "1885-1906",
-      "1885-1920",
-      "1885-1947"
-    ]
-  },
-  {
-    "id": "dd575d148d29",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.28 हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (HSRA) की स्थापना किसने की थी?\nWho founded the Hindustan Socialist Republican Association (HSRA)?",
-    "options": [
-      "भगत सिंह और चंद्रशेखर आजाद / Bhagat Singh and Chandrashekhar Azad",
-      "सुभाष चंद्र बोस और जयप्रकाश नारायण / Subhash Chandra Bose and Jayaprakash Narayan",
-      "वीर सावरकर और बाल गंगाधर तिलक / Veer Savarkar and Bal Gangadhar Tilak",
-      "महात्मा गांधी और नेहरू / Mahatma Gandhi and Nehru"
-    ]
-  },
-  {
-    "id": "bf363c8d51c5",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.29 Who was the commander in chief of Nana Saheb?\nनाना साहब का प्रधान सेनापति कौन था?",
-    "options": [
-      "Azimullah / अजीमुल्लाह",
-      "Birjis qadir / बिरजिस कादिर",
-      "Tatya Tope / तात्या टोपे",
-      "None of these / इनमें से कोई नहीं"
-    ]
-  },
-  {
-    "id": "f5d87253b303",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.31 कांग्रेस के गरम दल का काल कौन सा था?\nWhich was the period of Extremist leadership of Congress?",
-    "options": [
-      "1885-1910",
-      "1905-1920",
-      "1905-1907",
-      "1900-1920"
-    ]
-  },
-  {
-    "id": "057fa2b75c83",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.33 With reference to the 'revolt of 1857' who of the following was betrayed by 'friend' captured and put to death by the British?\n1857 के विद्रोह के संदर्भ में निम्नलिखित में से किसको 'मित्र' ने धोखा दिया था जिसे अंग्रेजों ने पकड़ लिया और मौत की सजा दे दी?",
-    "options": [
-      "Nana Saheb / नाना साहब",
-      "Kunwar Singh / कुंवर सिंह",
-      "Khan bahadur khan / खान बहादुर खान",
-      "Tatya Tope / तात्या टोपे"
-    ]
-  },
-  {
-    "id": "600f5be33f8e",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.35 सूरत अधिवेशन के समय भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन थे?\nWho was the president of Indian National Congress at the time of Surat Session?",
-    "options": [
-      "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
-      "बिपिन चंद्र पाल / Bipin Chandra Pal",
-      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
-      "रासबिहारी घोष / Rash Behari Bose"
-    ]
-  },
-  {
-    "id": "e2a3f5404cdc",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.36 गदर पार्टी की स्थापना कहाँ हुई थी?\nWhere was the Gadar Party founded?",
-    "options": [
-      "भारत / India",
-      "अमेरिका / USA",
-      "कनाडा / Canada",
-      "इंग्लैंड / England"
-    ]
-  },
-  {
-    "id": "b34684e3cdd2",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.37 Who was the leader of revolutionaries in Bihar during the revolt of 1857?\n1857 के विद्रोह के दौरान बिहार में क्रांतिकारियों का नेता कौन था?",
-    "options": [
-      "Namdar Khan / नामदार खान",
-      "Babu Kunwar Singh / बाबू कुंवर सिंह",
-      "Birsa Munda / बिरसा मुंडा",
-      "Shankar Shah / शंकर शाह"
-    ]
-  },
-  {
-    "id": "ff82ac8c6bd1",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.39 1907 का कांग्रेस अधिवेशन किस नदी के तट पर हुआ था?\nThe Session of Congress of 1907 was held at the bank of which river?",
-    "options": [
-      "साबरमती / Sabarmati",
-      "लूनी / Looni",
-      "ताप्ती / Tapti",
-      "नर्मदा / Narmada"
-    ]
-  },
-  {
-    "id": "abf93fe4ae1b",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.40 इंडियन नेशनल आर्मी (INA) किसने बनाई थी?\nWho formed the Indian National Army (INA)?",
-    "options": [
-      "महात्मा गांधी / Mahatma Gandhi",
-      "नेताजी सुभाष चंद्र बोस / Netaji Subhash Chandra Bose",
-      "भगत सिंह / Bhagat Singh",
-      "चंद्रशेखर आजाद / Chandrashekhar Azad"
-    ]
-  },
-  {
     "id": "28850950c12b",
-    "why": "numbers badle",
-    "tries": 1,
+    "why": "arth: Option 2 name is incorrect (Sensation instead of Sen)",
+    "tries": 2,
     "q": "Q.41 Modern Historian, who called the revolt of 1857 as the first Independence war was?\nआधुनिक इतिहासकार, जिसने 1857 के विद्रोह को प्रथम स्वतंत्रता संग्राम कहा था?",
     "options": [
       "Dr R C Majumdar / डॉ आर सी मजूमदार",
@@ -432,243 +180,147 @@
     ]
   },
   {
-    "id": "f89e666ad5fb",
-    "why": "numbers badle",
+    "id": "71ed71be289b",
+    "why": "sawal me English shabd",
     "tries": 1,
-    "q": "Q.42 निम्नलिखित में से किसने 1909 में भारतीय राष्ट्रीय कांग्रेस के लाहौर अधिवेशन की अध्यक्षता की थी?\nWho among the following presided over the Lahore session of the Indian National Congress in 1909?",
+    "q": "The large basin is located at",
     "options": [
-      "दादाभाई नौरोजी / Dadabhai Naoroji",
-      "रासबिहारी घोष / Rashbihari Bose",
-      "मदन मोहन मालवीय / Madan Mohan Malviya",
-      "बिशन नारायण दार / Bishan Narayan Dar"
+      "In USA",
+      "In China",
+      "In Australia",
+      "In South Africa"
     ]
   },
   {
-    "id": "d49e41a1e41b",
-    "why": "numbers badle",
+    "id": "c257ecef8158",
+    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
     "tries": 1,
-    "q": "Q.43 भारत के सबसे कम उम्र के क्रांतिकारी स्वतंत्रता सेनानियों में से एक खुदीराम बोस को कब फांसी दी गई?\nWhen was Khudiram Bose, one of India's youngest revolutionary freedom fighters, hanged?",
+    "q": "मौर्य वंश का संस्थापक कौन था?",
     "options": [
-      "1906",
-      "1907",
-      "1908",
-      "1909"
+      "चंद्रगुप्त मौर्य",
+      "अशोक",
+      "ब्रह्मगुप्त",
+      "विष्णुगुप्त"
     ]
   },
   {
-    "id": "10bd9aed49d1",
-    "why": "numbers badle",
+    "id": "58c5750372b0",
+    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
     "tries": 1,
-    "q": "Q.44 ब्राह्म समाज की स्थापना किसने की थी?\nWho founded the Brahmo Samaj?",
+    "q": "चौसा का युद्ध किसके बीच लड़ा गया था?",
     "options": [
-      "राजा राम मोहन राय / Raja Ram Mohan Roy",
-      "महात्मा गांधी / Mahatma Gandhi",
-      "दयानंद सरस्वती / Dayanand Saraswati",
-      "स्वामी विवेकानंद / Swami Vivekananda"
+      "बाबर और राणा सांगा",
+      "हुमायूं और राणा सांगा",
+      "अकबर और हेमू",
+      "हुमायूं और शेरशाह सूरी"
     ]
   },
   {
-    "id": "2c96e0f007d7",
-    "why": "numbers badle",
+    "id": "dc541facf53d",
+    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
     "tries": 1,
-    "q": "Q.45 When did Queen Victoria declared the taking over of Indian administration under British crown?\nमहारानी विक्टोरिया ने भारतीय प्रशासन को ब्रिटिश ताज के अधीन लेने की घोषणा कब की?",
+    "q": "सिकंदर ए सानी किसे कहा जाता है?",
     "options": [
-      "1st November 1858 / 1 नवंबर 1858",
-      "31st December 1858 / 31 दिसंबर 1858",
-      "6th January 1858 / 6 जनवरी 1858",
-      "17th November 1859 / 17 नवंबर 1859"
+      "कुतुबुद्दीन ऐबक",
+      "बलबन",
+      "इल्तुतमिश",
+      "अलाउद्दीन खिलजी"
     ]
   },
   {
-    "id": "184cec0ef7c8",
-    "why": "numbers badle",
+    "id": "956e76100c8c",
+    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
     "tries": 1,
-    "q": "Q.46 निम्नलिखित में से किस अधिवेशन में कांग्रेस दो भागों (नरम दल और गरम दल) में विभाजित हो गयी थी?\nIn which of the following sessions, Congress was divided into two parts (moderate party and extremist party)?",
+    "q": "नौजवान सभा की स्थापना किसने की थी?",
     "options": [
-      "सूरत अधिवेशन / Surat session",
-      "नागपुर अधिवेशन / Nagpur session",
-      "बॉम्बे अधिवेशन / Bombay session",
-      "इलाहाबाद अधिवेशन / Allahabad session"
+      "सुभाष चंद्र बोस",
+      "लाला हरदयाल",
+      "भगत सिंह",
+      "बाल कृष्ण गोखले"
     ]
   },
   {
-    "id": "84b8acd6a47b",
-    "why": "numbers badle",
+    "id": "d84eb2f6982f",
+    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
     "tries": 1,
-    "q": "Q.47 ब्रिटेन को आर्थिक हानि पहुँचाने और भारत के लोगों के लिये रोजगार सृजन करने के लिये स्वदेशी आंदोलन कब शुरू किया गया था?\nWhen was the Swadeshi movement started to cause economic loss to Britain and to create employment for the people of India?",
+    "q": "इनमें से किसे शाहजहां ने 'शाह बुलंद इकबाल' की पदवी दी थी?",
     "options": [
-      "1903",
-      "1905",
-      "1907",
-      "1909"
+      "दाराशिकोह",
+      "शाहशुजा",
+      "औरंगजेब",
+      "मुराद"
     ]
   },
   {
-    "id": "9b921d38b9eb",
-    "why": "numbers badle",
+    "id": "668f617adc7c",
+    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
     "tries": 1,
-    "q": "Q.48 आर्य समाज की स्थापना किसने की थी?\nWho founded the Arya Samaj?",
+    "q": "नेहरू रिपोर्ट कब प्रकाशित हुई थी?",
     "options": [
-      "सुभाष चंद्र बोस / Subhash Chandra Bose",
-      "राजा राम मोहन राय / Raja Ram Mohan Roy",
-      "स्वामी दयानंद सरस्वती / Swami Dayanand Saraswati",
-      "लाला लाजपत राय / Lala Lajpat Rai"
+      "1927",
+      "1928",
+      "1944",
+      "1930"
     ]
   },
   {
-    "id": "28ef7a06a388",
-    "why": "numbers badle",
+    "id": "25dec1eecf3f",
+    "why": "arth: Translation of 'सूर्य की आँख' is literal and incorrect.",
     "tries": 1,
-    "q": "Q.49 निम्नलिखित में से कौन सा स्थान 1857 की क्रांति का केंद्र नहीं था?\nWhich amongst the following place was not a centre of the Revolution of 1857?",
+    "q": "सूर्य की आँख से दिखाई पड़ने वाली परत कहलाती है -",
     "options": [
-      "अजमेर / Ajmer",
-      "जयपुर / Jaipur",
-      "नीमच / Neemuch",
-      "आउवा / Auwa"
+      "प्रकाशमंडल",
+      "स्थलमंडल",
+      "वायुमंडल",
+      "आयनमंडल"
     ]
   },
   {
-    "id": "d41d40ffbab6",
-    "why": "numbers badle",
+    "id": "8e2af902e94b",
+    "why": "sawal me English shabd",
     "tries": 1,
-    "q": "Q.50 निम्नलिखित में से कौन पहला ब्रिटिश था जिसने भारतीय राष्ट्रीय कांग्रेस की अध्यक्षता की थी?\nWho among the following was the first Britisher to preside over the Indian National Congress?",
+    "q": "पुस्तक 'अ सेंचुरी इज़ नॉट इनफ' (A Century is not Enough) किसने लिखी?",
     "options": [
-      "जॉर्ज यूल / George Yule",
-      "विलियम वेडरबर्न / William Wedderburn",
-      "अल्फ्रेड वेब / Alfred Webb",
-      "हेनरी कॉटन / Henry Cotton"
+      "रविचंद्रन अश्विन",
+      "सचिन तेंदुलकर",
+      "डोनाल्ड जॉर्ज ब्रैडमैन",
+      "सौरव गांगुली"
     ]
   },
   {
-    "id": "dba1a0a2f13a",
-    "why": "numbers badle",
+    "id": "9b06332b7ff9",
+    "why": "sawal me English shabd",
     "tries": 1,
-    "q": "Q.51 1857 का विद्रोह किस कवि ने देखा था?\nThe revolt of 1857 was witnessed by the poet",
+    "q": "पश्च पीयूष ग्रंथि (Posterior Pituitary Gland) क्या स्रावित करती है?",
     "options": [
-      "मीर तकी मीर / Mir taqi Mir",
-      "जौक / Zauq",
-      "गालिब / Ghalib",
-      "इकबाल / Iqbal"
+      "प्रोजेस्टेरोन",
+      "एस्ट्रोजन",
+      "मेलाटोनिन",
+      "ऑक्सीटोसिन"
     ]
   },
   {
-    "id": "b20a164c058f",
-    "why": "numbers badle",
+    "id": "560156320e7f",
+    "why": "sawal me English shabd",
     "tries": 1,
-    "q": "Q.53 भारतीय राष्ट्रीय आंदोलन 1905-1917 की अवधि को कहा जाता है-\nThe period of Indian National Movement 1905-1917 is called -",
+    "q": "टोंगा खाई (Trench) किस महासागर में स्थित है?",
     "options": [
-      "उदारवादी चरण / Liberal Phase",
-      "उग्रवादी चरण / Extremist Phase",
-      "गांधी युग / Gandhi Era",
-      "इनमें से कोई नहीं / None of these"
+      "प्रशांत महासागर",
+      "अटलांटिक महासागर",
+      "आर्कटिक महासागर",
+      "हिंद महासागर"
     ]
   },
   {
-    "id": "4eea0df9badd",
-    "why": "numbers badle",
+    "id": "5d1ebd47b64d",
+    "why": "sawal me English shabd",
     "tries": 1,
-    "q": "Q.54 भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में पूर्ण स्वराज के लिये प्रस्ताव पारित किया गया था?\nIn which session of the Indian National Congress was the resolution for complete Swaraj passed?",
+    "q": "नदियों द्वारा निर्मित द्रोणियाँ (drained area) क्या कहलाती है?",
     "options": [
-      "मद्रास अधिवेशन / Madras session",
-      "कलकत्ता अधिवेशन / Calcutta session",
-      "लाहौर अधिवेशन / Lahore session",
-      "दिल्ली अधिवेशन / Delhi session"
-    ]
-  },
-  {
-    "id": "1662f5cedd27",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.55 भारत में शिक्षित मध्यम वर्ग ने -\nThe educated middle class in India",
-    "options": [
-      "1857 के विद्रोह का विरोध किया / opposed the revolt of 1857",
-      "1857 के विद्रोह का समर्थन किया / supported the revolt of 1857",
-      "1857 के विद्रोह के प्रति तटस्थ रहे / remained neutral to the revolt of 1857",
-      "देशी शासकों के खिलाफ लड़ाई लड़ी / fought against native rulers"
-    ]
-  },
-  {
-    "id": "0620cd72c4e5",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.56 यंग बंगाल मूवमेंट किसने शुरू किया?\nWho started the Young Bengal Movement?",
-    "options": [
-      "बंकिम चंद्र चट्टोपाध्याय / Bankim Chandra Chattopadhyay",
-      "राजा राम मोहन राय / Raja Ram Mohan Roy",
-      "हेनरी विवियन डेरोजियो / Henry Vivian Derozio",
-      "बाल गंगाधर तिलक / Bal Gangadhar Tilak"
-    ]
-  },
-  {
-    "id": "cecbe81865ff",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.57 बंगाल विभाजन के समय भारत में गवर्नर जनरल कौन था?\nWho was the Governor General of India at the time of Partition of Bengal?",
-    "options": [
-      "डलहौजी / Dalhousie",
-      "कैनिंग / Canning",
-      "कर्जन / Curzon",
-      "माउंटबेटन / Mountbeton"
-    ]
-  },
-  {
-    "id": "da2cdb1b4701",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.58 भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में वंदे मातरम को पहली बार गाया गया था?\nIn which session of the Indian National Congress was Vande Mataram sung for the first time?",
-    "options": [
-      "1887 का मद्रास अधिवेशन / Madras session of 1887",
-      "1883 का इलाहाबाद अधिवेशन / Allahabad session of 1883",
-      "1907 का सूरत अधिवेशन / Surat session of 1907",
-      "1896 का कलकत्ता अधिवेशन / Calcutta session of 1896"
-    ]
-  },
-  {
-    "id": "a95f4fa464ac",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.59 1857 के विद्रोह के दौरान भारत का गवर्नर जनरल कौन था?\nWho was the Governor General of India during the revolt of 1857?",
-    "options": [
-      "डलहौजी / Dalhousie",
-      "मिंटो / Minto",
-      "कैनिंग / Canning",
-      "विलियम बेंटिक / William Bentinck"
-    ]
-  },
-  {
-    "id": "d207272880f7",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.60 द सर्वेंट्स ऑफ इंडिया सोसाइटी किसने स्थापित की थी?\nWho founded the Servants of India Society?",
-    "options": [
-      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
-      "महात्मा गांधी / Mahatma Gandhi",
-      "सुभाष चंद्र बोस / Subhash Chandra Bose",
-      "बाल गंगाधर तिलक / Bal Gangadhar Tilak"
-    ]
-  },
-  {
-    "id": "d55448df885d",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.61 बंगाल विभाजन किस वर्ष में हुआ था?\nIn which year did the Partition of Bengal take place?",
-    "options": [
-      "1905",
-      "1906",
-      "1911",
-      "1915"
-    ]
-  },
-  {
-    "id": "4b5d0ae9d0b9",
-    "why": "numbers badle",
-    "tries": 1,
-    "q": "Q.62 स्वतंत्रता के बाद जयपुर में आयोजित भारतीय राष्ट्रीय कांग्रेस अधिवेशन के अध्यक्ष कौन थे?\nWho was the President of the Indian National Congress session held in Jaipur after independence?",
-    "options": [
-      "पंडित जवाहरलाल नेहरू / Pandit Jawaharlal Nehru",
-      "आचार्य जे बी कृपलानी / Acharya J.B. Kripalani",
-      "डॉ. पट्टाभि सीतारमैय्या / Dr. Pattabhi Sitaramayya",
-      "सरोजिनी नायडू / Sarojini Naidu"
+      "कुएँ",
+      "बेसिन",
+      "झील",
+      "लैगून"
     ]
   }
 ]
