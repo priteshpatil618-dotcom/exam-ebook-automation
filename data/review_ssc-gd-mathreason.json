@@ -338,5 +338,47 @@
       "video_answer": 2,
       "note": "Missing context or passage for coding logic."
     }
+  },
+  {
+    "id": "068b2018e2cb",
+    "video": "nazloWwSCiU",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि किसी माह का तीसरा दिन बुधवार है। तो उस महीने के 30 दिन पहले चौथा दिन कौन-सा होगा?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Saturday / शनिवार",
+      "Sunday / रविवार",
+      "Friday / शुक्रवार"
+    ],
+    "answer": 4,
+    "explanation": "30 दिन पहले चौथा दिन 26वां दिन होगा, और 26 को 7 से भाग देने पर 5 शेष बचता है, बुधवार में 2 दिन जोड़ने पर शुक्रवार आता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Question is logically flawed regarding 30 days before the 4th day."
+    }
+  },
+  {
+    "id": "d11c18a74ac1",
+    "video": "02mb7EuHbvs",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words in alphabetical order as per dictionary.",
+    "options": [
+      "3, 2, 1, 4",
+      "1, 2, 3, 4",
+      "4, 3, 2, 1",
+      "2, 4, 3, 1"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम Real, Replete, Report, Reserve है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The list of words to arrange is missing."
+    }
   }
 ]

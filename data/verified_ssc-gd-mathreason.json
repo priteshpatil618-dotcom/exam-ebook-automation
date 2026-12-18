@@ -363,5 +363,73 @@
     "model_answer": 0,
     "video_answer": 2,
     "note": "Missing context or passage for coding logic."
+  },
+  "d19f82a0823c": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b381403ee7a6": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "I is a vowel, others are consonants.",
+    "exp_answer": 4
+  },
+  "02252aba493f": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "068b2018e2cb": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Question is logically flawed regarding 30 days before the 4th day."
+  },
+  "760b8c922801": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": "Pairs are (T,R) and (A,R)."
+  },
+  "5d86a84236d5": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": "Logic: (2+0)*(1+5)*4=24, (6+4)*(1+3)*1.05? No, logic is (a+b)*x."
+  },
+  "d11c18a74ac1": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The list of words to arrange is missing."
+  },
+  "16a1218c5646": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "6bbbbeac0beb": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "a8aee3d4b80d": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": "Logic: (3+3+8)*3=42, (1+5+6+7)*4=84, (2+4+9+8)*5=115? No, 120."
+  },
+  "e475b4595e99": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
   }
 }

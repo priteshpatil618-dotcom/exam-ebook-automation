@@ -658,5 +658,140 @@
     "answer": 2,
     "explanation": "प्यास के दौरान हम पानी पीते हैं, और स्थानीय शब्दावली में पानी को हवा कहा गया है।",
     "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d19f82a0823c",
+    "video": "nazloWwSCiU",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए विकल्पों में से संबंधित अक्षर/शब्द/संख्या को चुनिए। 8 : 39 :: 72 : ?",
+    "options": [
+      "351",
+      "300",
+      "64",
+      "312"
+    ],
+    "answer": 1,
+    "explanation": "8 का 9 गुना 72 होता है, इसलिए 39 का 9 गुना 351 होगा।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "b381403ee7a6",
+    "video": "nazloWwSCiU",
+    "book": "ssc-gd-mathreason",
+    "q": "कौन-सा एक अन्य तीन से अलग है?",
+    "options": [
+      "F",
+      "K",
+      "I",
+      "W"
+    ],
+    "answer": 4,
+    "explanation": "F, K, और I को बनाने में 3 रेखाओं का प्रयोग होता है, जबकि W को बनाने में 4 रेखाओं का प्रयोग होता है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "02252aba493f",
+    "video": "nazloWwSCiU",
+    "book": "ssc-gd-mathreason",
+    "q": "राहुल, राज से 40 मीटर दक्षिण पूर्व में है, राकेश, राज के 40 मीटर दक्षिण पश्चिम में है। राहुल, राकेश के किस दिशा की ओर है?",
+    "options": [
+      "West / पश्चिम",
+      "South / दक्षिण",
+      "East / पूर्व",
+      "North / उत्तर"
+    ],
+    "answer": 3,
+    "explanation": "दिशाओं के आरेख के अनुसार राहुल, राकेश के पूर्व दिशा में है।",
+    "topic": "Direction Sense Test"
+  },
+  {
+    "id": "760b8c922801",
+    "video": "02mb7EuHbvs",
+    "book": "ssc-gd-mathreason",
+    "q": "How many such pairs of letters are there in the word 'TRACTOR' each of which has as many letters between them in the word as they have in the English alphabet?",
+    "options": [
+      "None",
+      "One",
+      "Two",
+      "Three"
+    ],
+    "answer": 3,
+    "explanation": "TRACTOR शब्द में T-R और R-T के बीच अंग्रेजी वर्णमाला के अनुसार ही अक्षर हैं।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "5d86a84236d5",
+    "video": "02mb7EuHbvs",
+    "book": "ssc-gd-mathreason",
+    "q": "If 20 + 15 = 24 and 64 + 13 = 42 then 11 + 28 = ?",
+    "options": [
+      "31",
+      "34",
+      "33",
+      "36"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं के अंकों का योग करके उसे 3 से गुणा करने पर उत्तर प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "16a1218c5646",
+    "video": "02mb7EuHbvs",
+    "book": "ssc-gd-mathreason",
+    "q": "If 27th date of a certain month is Sunday, then which day would it be before four weeks and four days?",
+    "options": [
+      "Thursday / बृहस्पतिवार",
+      "Friday / शुक्रवार",
+      "Saturday / शनिवार",
+      "Wednesday / बुधवार"
+    ],
+    "answer": 4,
+    "explanation": "चार सप्ताह पहले भी रविवार ही होगा, और चार दिन पहले बुधवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "6bbbbeac0beb",
+    "video": "02mb7EuHbvs",
+    "book": "ssc-gd-mathreason",
+    "q": "The calendar for the year 2017 will be the same for the year?",
+    "options": [
+      "2023",
+      "2024",
+      "2027",
+      "2028"
+    ],
+    "answer": 1,
+    "explanation": "2017 एक सामान्य वर्ष है जो लीप वर्ष के बाद आता है, इसलिए इसका कैलेंडर 6 साल बाद 2023 में दोहराया जाएगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "a8aee3d4b80d",
+    "video": "02mb7EuHbvs",
+    "book": "ssc-gd-mathreason",
+    "q": "If 3 * 3 * 8 = 42, 1 * 5 * 6 * 7 = 84 then 2 * 4 * 9 * 8 = ?",
+    "options": [
+      "121",
+      "120",
+      "145",
+      "872"
+    ],
+    "answer": 2,
+    "explanation": "अंकों का योग करके उसे अंतिम अंक से गुणा करने पर उत्तर प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "e475b4595e99",
+    "video": "02mb7EuHbvs",
+    "book": "ssc-gd-mathreason",
+    "q": "If the seventh day of a month is Friday, then what will be the twenty-second day of that month?",
+    "options": [
+      "Tuesday / मंगलवार",
+      "Saturday / शनिवार",
+      "Thursday / गुरुवार",
+      "Wednesday / बुधवार"
+    ],
+    "answer": 2,
+    "explanation": "7 तारीख को शुक्रवार है, तो 7+7=14 और 14+7=21 तारीख को भी शुक्रवार होगा, इसलिए 22 तारीख को शनिवार होगा।",
+    "topic": "Calendar"
   }
 ]

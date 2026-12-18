@@ -4093,5 +4093,6005 @@
     "answer": 2,
     "explanation": "ब्रह्मोस भारत की सुपरसोनिक क्रूज मिसाइल है।",
     "topic": "Science"
+  },
+  {
+    "id": "e8f5b75a3bc1",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "प्रसिद्ध बांग्ला गीत 'एकला चलो रे' किसकी रचना है ?",
+    "options": [
+      "Rabindranath Tagore/रवीन्द्रनाथ टैगोर",
+      "Devendranath Tagore/देवेन्द्रनाथ टैगोर",
+      "Bankim Chandra Chatterjee/बंकिम चन्द्र चटर्जी",
+      "Satyajit Rai/सत्यजीत राय"
+    ],
+    "answer": 1,
+    "explanation": "यह गीत रवीन्द्रनाथ टैगोर द्वारा रचित है।",
+    "topic": "History"
+  },
+  {
+    "id": "3333374eff5d",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "रामचरितमानस को किसने लिखा है ?",
+    "options": [
+      "Maharishi Valmiki/महर्षि वाल्मीकि ने",
+      "Kalidas/कालिदास ने",
+      "Tulsidas/तुलसीदास ने",
+      "None of the above/उपर्युक्त में से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "रामचरितमानस तुलसीदास जी द्वारा रचित है।",
+    "topic": "History"
+  },
+  {
+    "id": "f10d37cc0b35",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चर्चित पुस्तक 'द व्हाइट टाइगर' के रचयिता कौन हैं ?",
+    "options": [
+      "John Buchanan/जॉन बुकानन",
+      "Manohar Malango/मनोहर मलंगो",
+      "Arvind Adiga/अरविन्द अडिगा",
+      "Perth Sarathi Gupta/पर्थ सारथी गुप्ता"
+    ],
+    "answer": 3,
+    "explanation": "द व्हाइट टाइगर के लेखक अरविन्द अडिगा हैं।",
+    "topic": "Literature"
+  },
+  {
+    "id": "ccafa1ed6a21",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चर्चित पुस्तक 'शेन वॉर्न्स सेंचुरी' के लेखक हैं -",
+    "options": [
+      "Harsh Bhogle/हर्ष भोगले",
+      "Shane Warne/शेन वार्न",
+      "Douglas Hannes/डगलस हैंस",
+      "None of these/इनमें से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "यह पुस्तक शेन वार्न द्वारा लिखी गई है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "a9f9e833918f",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'ऑल इज वेल दैट एंड्स वेल' के लेखक कौन हैं ?",
+    "options": [
+      "Shakespeare/शेक्सपियर",
+      "Salman Rushdie/सलमान रुश्दी",
+      "Stephen Hawking/स्टीफन हॉकिंग",
+      "Richard Nixon/रिचर्ड निक्सन"
+    ],
+    "answer": 1,
+    "explanation": "यह पुस्तक शेक्सपियर द्वारा लिखी गई है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "18d69b9bbf87",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित का मिलान करें - 1. मिडनाइट चिल्ड्रन 2. द इनहेरिटेंस ऑफ लॉस 3. गॉड ऑफ स्माल थिंग्स 4. द व्हाइट टाइगर",
+    "options": [
+      "i-iii, ii-ii, iii-iv, iv-i",
+      "i-iii, ii-ii, iii-i, iv-iv",
+      "i-iv, ii-ii, iii-iii, iv-i",
+      "i-iii, ii-iv, iii-ii, iv-i"
+    ],
+    "answer": 1,
+    "explanation": "मिडनाइट चिल्ड्रन सलमान रुश्दी, द इनहेरिटेंस ऑफ लॉस किरण देसाई, गॉड ऑफ स्माल थिंग्स अरुंधति रॉय और द व्हाइट टाइगर अरविन्द अडिगा द्वारा रचित है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "cff722af908b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'कॉन्क्वेस्ट ऑफ सेल्फ' (Conquest of Self) के लेखक कौन हैं ?",
+    "options": [
+      "Mahatma Gandhi/महात्मा गांधी",
+      "Jawaharlal Nehru/जवाहरलाल नेहरू",
+      "Sardar Vallabh Bhai Patel/सरदार वल्लभ भाई पटेल",
+      "J.C. Bose/जे.सी.बोस"
+    ],
+    "answer": 1,
+    "explanation": "यह पुस्तक महात्मा गांधी द्वारा लिखी गई है।",
+    "topic": "History"
+  },
+  {
+    "id": "0526db6fe224",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "लाला लाजपत राय ने किस भाषा में नहीं लिखा ?",
+    "options": [
+      "In English/अंग्रेजी में",
+      "In Hindi/हिंदी में",
+      "Punjabi/पंजाबी में",
+      "In Urdu/उर्दू में"
+    ],
+    "answer": 3,
+    "explanation": "लाला लाजपत राय ने पंजाबी में नहीं लिखा था।",
+    "topic": "History"
+  },
+  {
+    "id": "ebce70f8b4a2",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'ए डोज ऑफ लॉफ्टर' पुस्तक के लेखक कौन हैं ?",
+    "options": [
+      "Khushwant Singh/खुशवंत सिंह",
+      "R. K. Laxman/आर. के. लक्ष्मण",
+      "Anurag Mathur/अनुराग माथुर",
+      "Amitav Ghosh/अमिताव घोष"
+    ],
+    "answer": 2,
+    "explanation": "यह पुस्तक आर. के. लक्ष्मण द्वारा लिखी गई है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "06d52e60f3fc",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "Never Gandhi Not Again पुस्तक किसने लिखी है ?",
+    "options": [
+      "R. K. Laxman/आर. के. लक्ष्मण",
+      "Omesh Sehgal/ओमेश सहगल",
+      "Arun Shourie/अरुण शौरी",
+      "Narasimha Rao/नरसिम्हा राव"
+    ],
+    "answer": 2,
+    "explanation": "यह पुस्तक ओमेश सहगल द्वारा लिखी गई है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "5d317530d6fe",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कर्नाटक में गलियों में निकलने वाले जुलूस जिसमें बांस की बनी दैत्याकार गुड़ियों के साथ लोग नृत्य प्रदर्शित करते हैं, को क्या कहते हैं ?",
+    "options": [
+      "Dodatta/डोडाट्टा",
+      "Karadimajalu/कराडिमाजुलु",
+      "Vishu-Kamshel Dance/विशु-कमशेल नृत्य",
+      "Tatraya/तत्राया"
+    ],
+    "answer": 1,
+    "explanation": "इसे डोडाट्टा कहा जाता है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "5889e38f6399",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौनसा नृत्य केवल अकेले किया जाता है ?",
+    "options": [
+      "Bharatanatyam/भरतनाट्यम",
+      "Kuchipudi/कुचिपुड़ी",
+      "Mohini Attam/मोहिनी अट्टम",
+      "Odissy/ओडिसी"
+    ],
+    "answer": 3,
+    "explanation": "मोहिनी अट्टम नृत्य केवल अकेले किया जाता है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "45dd27d9900c",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कर्नाटक की लोक-रंगभूमि है -",
+    "options": [
+      "Bhagwat Fair/भागवत मेला",
+      "Yakshagana/यक्षगान",
+      "Bhavai/भवाई",
+      "Kudiattam/कुडीआटम"
+    ],
+    "answer": 2,
+    "explanation": "यक्षगान कर्नाटक की लोक-रंगभूमि है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "325648750517",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "शास्त्रीय नृत्य भरतनाट्यम किस राज्य की प्रसिद्ध नृत्य शैली है ?",
+    "options": [
+      "Tamil Nadu/तमिलनाडु",
+      "Kerala/केरल",
+      "Assam/असम",
+      "Punjab/पंजाब"
+    ],
+    "answer": 1,
+    "explanation": "भरतनाट्यम तमिलनाडु की प्रसिद्ध नृत्य शैली है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "39b442274b96",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौनसा राजस्थान का लोक-नृत्य है ?",
+    "options": [
+      "Garba/गरबा",
+      "Ghoomar/घूमर",
+      "Jhoomar/झूमर",
+      "Gimmick/नौटंकी"
+    ],
+    "answer": 2,
+    "explanation": "घूमर राजस्थान का लोक-नृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "b8c8e4443aeb",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चंग नृत्य राजस्थान के किस क्षेत्र का लोक नृत्य है ?",
+    "options": [
+      "Marwar/मारवाड़",
+      "Shekhawati/शेखावटी",
+      "Mewar/मेवाड़",
+      "Quota/कोटा"
+    ],
+    "answer": 2,
+    "explanation": "चंग नृत्य शेखावटी क्षेत्र का लोक नृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "960e536c8152",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "गरबा लोकनृत्य किस राज्य का है ?",
+    "options": [
+      "Gujarat/गुजरात",
+      "Rajasthan/राजस्थान",
+      "Meghalaya/मेघालय",
+      "Assam/असम"
+    ],
+    "answer": 1,
+    "explanation": "गरबा गुजरात का लोकनृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "c1b4a51e7f79",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कथक किस क्षेत्र का शास्त्रीय नृत्य है ?",
+    "options": [
+      "North India/उत्तर भारत",
+      "Kerala/केरल",
+      "Andhra Pradesh/आंध्र प्रदेश",
+      "Tamil Nadu/तमिलनाडु"
+    ],
+    "answer": 1,
+    "explanation": "कथक उत्तर भारत का शास्त्रीय नृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "2eeec6ca30d1",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'घूमर' निम्नलिखित राज्य का लोकनृत्य है ?",
+    "options": [
+      "Jammu and Kashmir/जम्मू एवं कश्मीर",
+      "Punjab/पंजाब",
+      "Himachal Pradesh/हिमाचल प्रदेश",
+      "Rajasthan/राजस्थान"
+    ],
+    "answer": 4,
+    "explanation": "घूमर राजस्थान का लोकनृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "d9ca489667a7",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "यक्षण कहां का लोक नाटक है ?",
+    "options": [
+      "Maharashtra/महाराष्ट्र",
+      "Karnataka/कर्नाटक",
+      "Gujarat/गुजरात",
+      "Assam/असम"
+    ],
+    "answer": 2,
+    "explanation": "यक्षगान कर्नाटक का लोक नाटक है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "d86dcfcc0f7e",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कुचिपुड़ी की उत्पत्ति कहां से हुई है ?",
+    "options": [
+      "Andhra Pradesh/आंध्र प्रदेश",
+      "Kerala/केरल",
+      "Tamil Nadu/तमिलनाडु",
+      "Orissa/उड़ीसा"
+    ],
+    "answer": 1,
+    "explanation": "कुचिपुड़ी की उत्पत्ति आंध्र प्रदेश से हुई है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "186a5b24fc0c",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "यक्षगाना किस राज्य का प्रसिद्ध नृत्य है ?",
+    "options": [
+      "Andhra Pradesh/आंध्र प्रदेश",
+      "Orissa/उड़ीसा",
+      "Karnataka/कर्नाटक",
+      "Tamil Nadu/तमिलनाडु"
+    ],
+    "answer": 3,
+    "explanation": "यक्षगाना कर्नाटक का प्रसिद्ध नृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "795dfcd4490c",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से किसको भारत रत्न नहीं मिला ?",
+    "options": [
+      "Amartya Sen/अमर्त्य सेन",
+      "Lal Bahadur Shastri/लाल बहादुर शास्त्री",
+      "Pt. Ravi Shankar/पं. रविशंकर",
+      "Pandit Jasraj/पंडित जसराज"
+    ],
+    "answer": 4,
+    "explanation": "पंडित जसराज को भारत रत्न नहीं मिला है।",
+    "topic": "Awards"
+  },
+  {
+    "id": "3f2240881ded",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किस नागरिक सम्मान की आकृति 'पीपल के पत्ते' के समान होती है ?",
+    "options": [
+      "Padma Shri/पद्म श्री",
+      "Arjun/अर्जुन",
+      "Dronacharya/द्रोणाचार्य",
+      "Bharat Ratna/भारत रत्न"
+    ],
+    "answer": 4,
+    "explanation": "भारत रत्न की आकृति पीपल के पत्ते के समान होती है।",
+    "topic": "Awards"
+  },
+  {
+    "id": "849e4679f272",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत रत्न सम्मान प्राप्त करने वाला एकमात्र पाकिस्तानी कौन है ?",
+    "options": [
+      "Benazir Bhutto/बेनजीर भुट्टो",
+      "Abdul Gaffar Khan/अब्दुल गफ्फार खान",
+      "Zulfikar Ali Bhutto/ज़ुल्फिकार अली भुट्टो",
+      "None of these/इनमें से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "अब्दुल गफ्फार खान भारत रत्न प्राप्त करने वाले एकमात्र पाकिस्तानी हैं।",
+    "topic": "Awards"
+  },
+  {
+    "id": "56f0ba4d8267",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "पहले 'भारत रत्न' प्राप्तकर्ता कौन थे ?",
+    "options": [
+      "Jawaharlal Nehru/जवाहरलाल नेहरू",
+      "Govind Vallabh Pant/गोविन्द वल्लभ पन्त",
+      "Mahatma Gandhi/महात्मा गांधी",
+      "CB Raman/सी.बी.रमन"
+    ],
+    "answer": 4,
+    "explanation": "सी.बी.रमन पहले भारत रत्न प्राप्तकर्ता थे।",
+    "topic": "Awards"
+  },
+  {
+    "id": "0d1a107e2e05",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से किसे मरणोपरांत भारत-रत्न प्रदान नहीं किया गया ?",
+    "options": [
+      "Lal Bahadur Shastri/लाल बहादुर शास्त्री",
+      "K. Kamaraj/के. कामराज",
+      "Dr. DK Karve/डॉ. डी.के.कर्वे",
+      "MG Ramachandran/एम.जी.रामचंद्रन"
+    ],
+    "answer": 3,
+    "explanation": "डॉ. डी.के.कर्वे को मरणोपरांत भारत-रत्न नहीं दिया गया था।",
+    "topic": "Awards"
+  },
+  {
+    "id": "cc849d486c07",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "इन राष्ट्रीय पुरस्कारों में, आमिर खान को किस पुरस्कार से सम्मानित किया गया है ?",
+    "options": [
+      "Padma Vibhushan/पद्म विभूषण",
+      "Padma Bhushan/पद्म भूषण",
+      "Padma Shri/पद्म श्री",
+      "Ashoka Chakra/अशोक चक्र"
+    ],
+    "answer": 3,
+    "explanation": "आमिर खान को पद्म श्री से सम्मानित किया गया है।",
+    "topic": "Awards"
+  },
+  {
+    "id": "35c9a748905b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "प्रतिवर्ष किस तिथि को अध्यापकों के लिए राष्ट्रीय पुरस्कारों की घोषणा की जाती है ?",
+    "options": [
+      "14 November/14 नवंबर",
+      "19 November/19 नवंबर",
+      "15 August/15 अगस्त",
+      "5 September/5 सितंबर"
+    ],
+    "answer": 4,
+    "explanation": "5 सितंबर को राष्ट्रीय शिक्षक दिवस मनाया जाता है।",
+    "topic": "Awards"
+  },
+  {
+    "id": "487e1a414017",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "नोबेल पुरस्कार कौनसा देश देता है ?",
+    "options": [
+      "Sweden/स्वीडन",
+      "France/फ्रांस",
+      "Norway/नॉर्वे",
+      "Spain/स्पेन"
+    ],
+    "answer": 1,
+    "explanation": "नोबेल पुरस्कार स्वीडन द्वारा दिया जाता है।",
+    "topic": "Awards"
+  },
+  {
+    "id": "fb6619116c20",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "जेसी ओवेन्स विश्व पुरस्कार किस क्षेत्र में दिया जाता है ?",
+    "options": [
+      "Literature/साहित्य",
+      "Journalism/पत्रकारिता",
+      "Science/विज्ञान",
+      "Sports/खेलकूद"
+    ],
+    "answer": 4,
+    "explanation": "जेसी ओवेन्स विश्व पुरस्कार खेलकूद के क्षेत्र में दिया जाता है।",
+    "topic": "Awards"
+  },
+  {
+    "id": "2e8fa7adea38",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "नोबेल पुरस्कार कब आरम्भ किए गए ?",
+    "options": [
+      "1901",
+      "1905",
+      "1934",
+      "1900"
+    ],
+    "answer": 1,
+    "explanation": "नोबेल पुरस्कार 1901 में आरम्भ किए गए।",
+    "topic": "Awards"
+  },
+  {
+    "id": "ce11c53c0d7b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "संयुक्त राष्ट्र सुरक्षा परिषद का स्थायी सदस्य नहीं है ?",
+    "options": [
+      "China/चीन",
+      "Japan/जापान",
+      "Russia/रूस",
+      "United States of america/संयुक्त राज्य अमेरिका"
+    ],
+    "answer": 2,
+    "explanation": "जापान संयुक्त राष्ट्र सुरक्षा परिषद का स्थायी सदस्य नहीं है।",
+    "topic": "International Organizations"
+  },
+  {
+    "id": "161c906affa4",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "मालदीव की आधिकारिक भाषा कौनसी है ?",
+    "options": [
+      "Swahili/स्वाहिली",
+      "Disturbance/अशांति",
+      "Urdu/उर्दू",
+      "Divehi/दिवेही"
+    ],
+    "answer": 4,
+    "explanation": "दिवेही मालदीव की आधिकारिक भाषा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "d7cfdd4f0def",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "संयुक्त राष्ट्र की सुरक्षा परिषद के पहले के पांच सदस्य (स्थायी सदस्य) देशों में निम्नलिखित नहीं है -",
+    "options": [
+      "France/फ्रांस",
+      "Italy/इटली",
+      "China/चीन",
+      "Russia/रूस"
+    ],
+    "answer": 2,
+    "explanation": "इटली संयुक्त राष्ट्र सुरक्षा परिषद का स्थायी सदस्य नहीं है।",
+    "topic": "International Organizations"
+  },
+  {
+    "id": "ee7e56265832",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "तुंगस्का फायर बाल नामक महाविस्फोट हुआ था -",
+    "options": [
+      "In 1908/1908 में",
+      "In 1910/1910 में",
+      "In 1945/1945 में",
+      "No one/कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "तुंगस्का फायर बाल महाविस्फोट 1908 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "dd9e8f4f882b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "ब्रिटिश सरकार की रिपोर्ट को क्या कहते हैं ?",
+    "options": [
+      "Blue book/ब्लू बुक",
+      "Red book/रेड बुक",
+      "Yellow book/यलो बुक",
+      "Green book/ग्रीन बुक"
+    ],
+    "answer": 1,
+    "explanation": "ब्रिटिश सरकार की रिपोर्ट को ब्लू बुक कहते हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "c6676e6f3751",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "शब्द 'येशी नारबू' का अर्थ है -",
+    "options": [
+      "The Dalai Lama is known among his people/अपने लोगों में जैसा दलाई लामा जाने जाते हैं",
+      "Chinese news agency Jinsu's new name/चीनी समाचार एजेंसी जिन्सू का नया नाम",
+      "Myanmar's opposing party/म्यांमार की विरोधी पार्टी",
+      "A religious cult in japan/जापान में एक धार्मिक पंथ"
+    ],
+    "answer": 1,
+    "explanation": "येशी नारबू दलाई लामा को कहा जाता है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "faab4f858ade",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कोणार्क मंदिर के देवता हैं -",
+    "options": [
+      "Sun/सूर्य",
+      "Shiv/शिव",
+      "Krishna/कृष्ण",
+      "Brahma/ब्रह्मा"
+    ],
+    "answer": 1,
+    "explanation": "कोणार्क मंदिर सूर्य देव को समर्पित है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "ddc27d62cfd8",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "रूस से साइबेरियाई भारत में किस जगह के पक्षी अभ्यारण्य में नियामत रूप से आते हैं ?",
+    "options": [
+      "Lal bag, Bengaluru/लाल बाग, बेंगलुरु",
+      "Vedatangola abhyaranya, Tamilnadu/वेदांतगोला अभ्यारण्य, तमिलनाडु",
+      "Ranganath atithi abhyaranya, Karnatak/रंगनाथ अतिथि अभ्यारण्य, कर्नाटक",
+      "Bharatpur abhyaranya, Rajasthan/भरतपुर अभ्यारण्य, राजस्थान"
+    ],
+    "answer": 4,
+    "explanation": "साइबेरियाई पक्षी भरतपुर अभ्यारण्य में आते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "eb92d3d80080",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "वार्षिक 'पुष्कर मेला' किस राज्य में आयोजित किया जाता है ?",
+    "options": [
+      "Rajasthan in Ajmer/राजस्थान में अजमेर में",
+      "Punjab in Amritsar/पंजाब में अमृतसर में",
+      "Himachal Pradesh in Kangra/हिमाचल प्रदेश में कांगड़ा में",
+      "None of these/इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "पुष्कर मेला राजस्थान के अजमेर में आयोजित होता है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "7c466c23ce8c",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "बोकारो स्टील लिमिटेड किसके मदद से संस्थापित हुआ ?",
+    "options": [
+      "Germany/जर्मनी",
+      "Soviet Union/सोवियत यूनियन",
+      "UK/यू.के.",
+      "USA/यू.एस.ए."
+    ],
+    "answer": 2,
+    "explanation": "बोकारो स्टील लिमिटेड सोवियत यूनियन की मदद से स्थापित हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "8ae8e754855c",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "अमेरिका के प्रथम राष्ट्रपति कौन थे ?",
+    "options": [
+      "George Washington/जॉर्ज वाशिंगटन",
+      "Abraham Lincoln/अब्राहम लिंकन",
+      "George Bush/जॉर्ज बुश",
+      "John Smith/जॉन स्मिथ"
+    ],
+    "answer": 1,
+    "explanation": "जॉर्ज वाशिंगटन अमेरिका के प्रथम राष्ट्रपति थे।",
+    "topic": "History"
+  },
+  {
+    "id": "7107e8a58f8d",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "बिग डिजिटल टी.वी., डी.टी.एच. एक सहायक इकाई है -",
+    "options": [
+      "Bhartiya Airtel/भारतीय एयरटेल",
+      "Dish TV/डिश टी.वी.",
+      "Reliance Communication/रिलायंस कम्युनिकेशन",
+      "Tata Sky/टाटा स्काई"
+    ],
+    "answer": 3,
+    "explanation": "बिग डिजिटल टी.वी. रिलायंस कम्युनिकेशन की इकाई है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "bef5e52bfee9",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भवभूति कौन थे ?",
+    "options": [
+      "Sanskrit poet/संस्कृत कवि",
+      "Sanskrit prose writer/संस्कृत गद्य लेखक",
+      "Sanskrit playwright/संस्कृत नाटककार",
+      "All of the above/उपर्युक्त सभी"
+    ],
+    "answer": 4,
+    "explanation": "भवभूति संस्कृत के कवि, गद्य लेखक और नाटककार थे।",
+    "topic": "Literature"
+  },
+  {
+    "id": "be3061c4595b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत का राष्ट्रीय पशु कौन है ?",
+    "options": [
+      "Lion/शेर",
+      "Elephant/हाथी",
+      "Royal Tiger/रॉयल टाइगर",
+      "Neelgaay/नीलगाय"
+    ],
+    "answer": 3,
+    "explanation": "रॉयल टाइगर भारत का राष्ट्रीय पशु है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "a0c3d5600205",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौनसा राष्ट्रीय राजमार्ग महाराष्ट्र, छत्तीसगढ़, उड़ीसा से गुजरता है ?",
+    "options": [
+      "National Highway - 4/राष्ट्रीय राजमार्ग - 4",
+      "National Highway - 5/राष्ट्रीय राजमार्ग - 5",
+      "National Highway - 6/राष्ट्रीय राजमार्ग - 6",
+      "National Highway - 7/राष्ट्रीय राजमार्ग - 7"
+    ],
+    "answer": 3,
+    "explanation": "राष्ट्रीय राजमार्ग 6 महाराष्ट्र, छत्तीसगढ़ और उड़ीसा से गुजरता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c9ed15bb7dca",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "विश्व की प्रथम महिला प्रधानमंत्री कौन थी ?",
+    "options": [
+      "Sirimavo Bandaranaike/सिरिमावो भंडारनायके",
+      "Margaret Thatcher/मार्गरेट थैचर",
+      "Indira Gandhi/इंदिरा गांधी",
+      "Golda Mayer/गोल्डा मायर"
+    ],
+    "answer": 1,
+    "explanation": "सिरिमावो भंडारनायके विश्व की प्रथम महिला प्रधानमंत्री थीं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "73313c7a28a9",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "राष्ट्रीय राजमार्ग प्रणाली की जिम्मेदारी है -",
+    "options": [
+      "On state government/राज्य सरकार पर",
+      "On central government/केंद्र सरकार पर",
+      "Both of the above/उपर्युक्त दोनों",
+      "None of these/इनमें से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "राष्ट्रीय राजमार्ग प्रणाली की जिम्मेदारी केंद्र सरकार की होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "93d37ba04d78",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से किस मुख्यमंत्री का सबसे अधिक कार्यकाल रहा ?",
+    "options": [
+      "Lalu Prasad/लालू प्रसाद",
+      "Jyoti Basu/ज्योति बसु",
+      "Raman Singh/रमन सिंह",
+      "Sheila Dikshit/शीला दीक्षित"
+    ],
+    "answer": 2,
+    "explanation": "ज्योति बसु का कार्यकाल सबसे अधिक रहा।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "ace60b281caa",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "नाभिकीय परिवार को समझा जा सकता है ?",
+    "options": [
+      "An economic unit of individuals/व्यक्तियों की एक आर्थिक इकाई",
+      "A primary group/एक प्राथमिक समूह",
+      "A secondary group/एक द्वितीयक समूह",
+      "A powerful organization/एक शक्तिशाली संस्था"
+    ],
+    "answer": 1,
+    "explanation": "नाभिकीय परिवार को व्यक्तियों की एक आर्थिक इकाई के रूप में समझा जा सकता है।",
+    "topic": "Sociology"
+  },
+  {
+    "id": "176fda691154",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "नानी पालकीवाला ने बहुत प्रसिद्धि प्राप्त की -",
+    "options": [
+      "As a singer/गायक के रूप में",
+      "As the writer/लेखक के रूप में",
+      "As a lawyer/वकील के रूप में",
+      "As an economist/अर्थशास्त्री के रूप में"
+    ],
+    "answer": 3,
+    "explanation": "नानी पालकीवाला एक प्रसिद्ध वकील थे।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "5c8fdf64e241",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चाय उत्पादन में भारत का कौनसा स्थान है ?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "चाय उत्पादन में भारत का पहला स्थान है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e8eb8ef10878",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "वर्ल्ड हेरिटेज साइट की यूनेस्को की सूची में निम्नलिखित में से किसको शामिल नहीं किया गया है ?",
+    "options": [
+      "Kaziranga National Park/काजीरंगा नेशनल पार्क",
+      "Qutub Minar/कुतुबमीनार",
+      "Champaner-Pavagadh/चंपानेर-पावागढ़",
+      "None of the above/उपर्युक्त में से कोई नहीं"
+    ],
+    "answer": 4,
+    "explanation": "ये सभी यूनेस्को की वर्ल्ड हेरिटेज साइट में शामिल हैं।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "0cb3f12e009d",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "वृक्षों के संरक्षण के लिए 'चिपको आंदोलन' किसने चलाया ?",
+    "options": [
+      "Sundarlal Bahuguna/सुंदरलाल बहुगुणा",
+      "Banker Roy/बैंकर रॉय",
+      "Medha Patkar/मेधा पाटकर",
+      "Baba Amte/बाबा आम्टे"
+    ],
+    "answer": 1,
+    "explanation": "चिपको आंदोलन सुंदरलाल बहुगुणा ने चलाया था।",
+    "topic": "History"
+  },
+  {
+    "id": "4008fbc43b56",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "गंगा का उद्गम कहां है ?",
+    "options": [
+      "Gomukh/गोमुख",
+      "Yamunotri/यमुनोत्री",
+      "Amarkantak/अमरकंटक",
+      "Siachen/सियाचिन"
+    ],
+    "answer": 1,
+    "explanation": "गंगा का उद्गम गोमुख है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3de55a3bbc02",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चिपको आंदोलन संबंधित है, निम्नलिखित से -",
+    "options": [
+      "Plan tiger/योजना टाइगर",
+      "Cattle breeding/पशु प्रजनन",
+      "Plant breeding/पौध प्रजनन",
+      "Environment protection/पर्यावरण संरक्षण"
+    ],
+    "answer": 4,
+    "explanation": "चिपको आंदोलन पर्यावरण संरक्षण से संबंधित है।",
+    "topic": "History"
+  },
+  {
+    "id": "338a11bc7fd4",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'गुज्जर' किस राज्य से संबंधित है ?",
+    "options": [
+      "Odisha/ओडिशा",
+      "Karnataka/कर्नाटक",
+      "Maharashtra/महाराष्ट्र",
+      "Jammu-Kashmir/जम्मू-कश्मीर"
+    ],
+    "answer": 4,
+    "explanation": "गुज्जर जम्मू-कश्मीर से संबंधित हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "2006111c3b1f",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौनसा मुक्त व्यापार क्षेत्र नहीं है ?",
+    "options": [
+      "Kandla/कांडला",
+      "Mumbai/मुंबई",
+      "Visakhapatnam/विशाखापत्तनम",
+      "Trivandrum/त्रिवेंद्रम"
+    ],
+    "answer": 4,
+    "explanation": "त्रिवेंद्रम मुक्त व्यापार क्षेत्र नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "86d9b8c8430b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत में कुल कितने (PIN) 'पिन' कोड जोन हैं ?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "भारत में कुल 8 पिन कोड जोन हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "f03819d909e8",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "रूसी क्रांति का प्रमुख सूत्रधार कौन था ?",
+    "options": [
+      "Karl Marx/कार्ल मार्क्स",
+      "Stalin/स्टालिन",
+      "Lenin/लेनिन",
+      "Tolstoy/टॉलस्टॉय"
+    ],
+    "answer": 3,
+    "explanation": "लेनिन रूसी क्रांति का प्रमुख सूत्रधार था।",
+    "topic": "History"
+  },
+  {
+    "id": "34f410bbbb0d",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'व्हाइट गुड्स' का तात्पर्य है -",
+    "options": [
+      "Consumer goods/उपभोक्ता वस्तुएं",
+      "Environmental standard/पर्यावरण मानक",
+      "Cultural standard/सांस्कृतिक मानक",
+      "None of these/इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "व्हाइट गुड्स का तात्पर्य उपभोक्ता वस्तुओं से है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "8f353c62f434",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'मैन ऑफ डेस्टिनी' किसे कहा जाता है ?",
+    "options": [
+      "Hitler/हिटलर",
+      "Mussolini/मुसोलनी",
+      "Napoleon/नेपोलियन",
+      "Lenin/लेनिन"
+    ],
+    "answer": 3,
+    "explanation": "नेपोलियन को 'मैन ऑफ डेस्टिनी' कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "3a5be6c8ec6b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से किस देश ने रंगभेद की नीति अपनाई ?",
+    "options": [
+      "Britain/ब्रिटेन",
+      "South Africa/दक्षिणी अफ्रीका",
+      "West Germany/पश्चिमी जर्मनी",
+      "East Germany/पूर्व जर्मनी"
+    ],
+    "answer": 2,
+    "explanation": "दक्षिण अफ्रीका ने रंगभेद की नीति अपनाई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "521603e03217",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "युवा लेखकों को सलाह देने के लिए सरकार द्वारा शुरू की गई नई प्रधानमंत्री योजना का नाम क्या है ?",
+    "options": [
+      "YUVA/युवा",
+      "LAKSHYA/लक्ष्य",
+      "GURU/गुरु",
+      "UNNATI/उन्नति"
+    ],
+    "answer": 1,
+    "explanation": "युवा लेखकों के लिए युवा योजना शुरू की गई है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "58a4173c1722",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत की प्रथम महिला उड़ान परीक्षण इंजीनियर कौन बनी है ?",
+    "options": [
+      "Ayesha Aziz/आयशा अजीज",
+      "Bhavna Kanth/भावना कंठ",
+      "Ashrita V Moletti/आश्रिता वी मोलेटी",
+      "PT Usha/पी टी उषा"
+    ],
+    "answer": 3,
+    "explanation": "आश्रिता वी मोलेटी भारत की प्रथम महिला उड़ान परीक्षण इंजीनियर बनी हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "0d3016afa500",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "दुनिया के सबसे बड़े संग्रहालय 'लौवर संग्रहालय' की प्रथम महिला अध्यक्ष बनी हैं ?",
+    "options": [
+      "Victoria Day/विक्टोरिया डे",
+      "Iylona Smith/आईलोना स्मिथ",
+      "Laurence Des Kars/लॉरेंस डेस कार्स",
+      "Guberni Tyoo/गबर्नी ट्यो"
+    ],
+    "answer": 3,
+    "explanation": "लॉरेंस डेस कार्स लौवर संग्रहालय की प्रथम महिला अध्यक्ष बनी हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "f1e460441536",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "दुनिया का पहला नैनो यूरिया लिक्विड किस भारतीय कंपनी ने पेश किया है ?",
+    "options": [
+      "Renault/रेनॉल्ट",
+      "Indigo/इंडिगो",
+      "IFFCO/इफको",
+      "Cipla/सिप्ला"
+    ],
+    "answer": 3,
+    "explanation": "इफको ने दुनिया का पहला नैनो यूरिया लिक्विड पेश किया है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "38497a28c53b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'स्टारगेजिंग: द प्लेयर्स इन माई लाइफ' पुस्तक किस भारतीय क्रिकेटर ने लिखी है ?",
+    "options": [
+      "Sunil Gavaskar/सुनील गावस्कर",
+      "Ravi Shastri/रवी शास्त्री",
+      "Kapil Dev/कपिल देव",
+      "Sachin Tendulkar/सचिन तेंदुलकर"
+    ],
+    "answer": 2,
+    "explanation": "यह पुस्तक रवी शास्त्री ने लिखी है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "e2a23f747c22",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "UAE सरकार से गोल्डन वीजा पाने वाले प्रथम भारतीय एक्टर कौन बने हैं ?",
+    "options": [
+      "Sunil Shetty/सुनील शेट्टी",
+      "Akshay Kumar/अक्षय कुमार",
+      "Salman Khan/सलमान खान",
+      "Sanjay Dutt/संजय दत्त"
+    ],
+    "answer": 4,
+    "explanation": "संजय दत्त को UAE का गोल्डन वीजा मिला है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "117531dd3394",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "एशियाई मुक्केबाजी चैंपियनशिप 2021 में किस भारतीय महिला बॉक्सर ने स्वर्ण पदक हासिल किया है ?",
+    "options": [
+      "Poojaa Rani/पूजा रानी",
+      "Mary Kom/मैरी कॉम",
+      "Junko Tabai/जुंको तबाई",
+      "Benazir Bhutto/बेनजीर भुट्टो"
+    ],
+    "answer": 1,
+    "explanation": "पूजा रानी ने स्वर्ण पदक हासिल किया है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "892ff2044452",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में टेनिस टूर्नामेंट 'बेलग्रेड ओपन 2021' को जीतने वाले खिलाड़ी हैं ?",
+    "options": [
+      "Naomi Osaka/नाओमी ओसाका",
+      "Rafel Nadal/राफेल नडाल",
+      "Novak Djokovic/नोवाक जोकोविच",
+      "Roger Federer/रोजर फेडरर"
+    ],
+    "answer": 3,
+    "explanation": "नोवाक जोकोविच ने बेलग्रेड ओपन 2021 जीता है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "58b4d7925773",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "सावरकर: ए कांस्टेंट लिगेसी (1924-1966) नामक पुस्तक किसने लिखी है ?",
+    "options": [
+      "Amitabh Bachchan/अमिताभ बच्चन",
+      "Ruskin Bond/रस्किन बॉन्ड",
+      "Vikram Sampath/विक्रम संपथ",
+      "Rohit Sharma/रोहित शर्मा"
+    ],
+    "answer": 3,
+    "explanation": "यह पुस्तक विक्रम संपथ ने लिखी है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "e31d950cdd94",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किस दिन को यूनिसेफ दिवस के रूप में मनाया जाता है ?",
+    "options": [
+      "1 December/1 दिसंबर",
+      "11 December/11 दिसंबर",
+      "2 December/2 दिसंबर",
+      "3 December/3 दिसंबर"
+    ],
+    "answer": 2,
+    "explanation": "11 दिसंबर को यूनिसेफ दिवस मनाया जाता है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "c3e26e769fb1",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किस कंपनी ने 'टास्क मेट' ऐप लॉन्च किया है ?",
+    "options": [
+      "Wipro/विप्रो",
+      "Adani/अदानी",
+      "TCS/टीसीएस",
+      "Google/गूगल"
+    ],
+    "answer": 4,
+    "explanation": "गूगल ने टास्क मेट ऐप लॉन्च किया है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "1a3430a83121",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'माइग्रेशन एंड मोबिलिटी' के लेखक कौन हैं ?",
+    "options": [
+      "Dharmendra Rai/धर्मेंद्र राय",
+      "Sadguru Patil/सद्गुरु पाटिल",
+      "Mayabhushan Nagvenkar/मायाभूषण नागवेंकर",
+      "Ashwani Kumar/अश्वनी कुमार"
+    ],
+    "answer": 4,
+    "explanation": "यह पुस्तक अश्वनी कुमार ने लिखी है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "84effa2f9618",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "पन्ना टाइगर रिजर्व में वैज्ञानिकों ने गिद्धों की गतिविधियों और आदतों का अध्ययन करने के लिए गिद्धों की रेडियो-टैगिंग एक परियोजना शुरू की है। यह किस राज्य में है ?",
+    "options": [
+      "Madhya Pradesh/मध्य प्रदेश",
+      "Andhra Pradesh/आंध्र प्रदेश",
+      "Arunachal Pradesh/अरुणाचल प्रदेश",
+      "Bihar/बिहार"
+    ],
+    "answer": 1,
+    "explanation": "पन्ना टाइगर रिजर्व मध्य प्रदेश में है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c751c0d8c473",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किस दिन अंतरराष्ट्रीय गुलामी उन्मूलन दिवस मनाया जाता है ?",
+    "options": [
+      "2 December/2 दिसंबर",
+      "1 December/1 दिसंबर",
+      "30 November/30 नवंबर",
+      "29 November/29 नवंबर"
+    ],
+    "answer": 1,
+    "explanation": "2 दिसंबर को अंतरराष्ट्रीय गुलामी उन्मूलन दिवस मनाया जाता है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "4beadf35e44b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'द अवस्थी ऑफ आमनागरी' पुस्तक के लेखक कौन हैं ?",
+    "options": [
+      "Ramachandra Guha/रामचंद्र गुहा",
+      "Shubha Sarma/शुभा सरमा",
+      "Krishna Saksena/कृष्णा सक्सेना",
+      "Padampani Bora/पद्यपाणी बोरा"
+    ],
+    "answer": 2,
+    "explanation": "यह पुस्तक शुभा सरमा ने लिखी है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "5de7464c824b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चर्चा में रहा माउंट सिनाबंग ज्वालामुखी कहां स्थित है ?",
+    "options": [
+      "Japan/जापान",
+      "Australia/ऑस्ट्रेलिया",
+      "Indonesia/इंडोनेशिया",
+      "Malaysia/मलेशिया"
+    ],
+    "answer": 3,
+    "explanation": "माउंट सिनाबंग ज्वालामुखी इंडोनेशिया में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4c1b4ca1e790",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "ईस्ट इंडिया कंपनी ने बंगाल की दीवानी कब प्राप्त की ?",
+    "options": [
+      "In 1765 AD/1765 ई.",
+      "In 1865 AD/1865 ई.",
+      "In 1757 AD/1757 ई.",
+      "In 1857 AD/1857 ई."
+    ],
+    "answer": 3,
+    "explanation": "ईस्ट इंडिया कंपनी ने 1757 में बंगाल की दीवानी प्राप्त की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "89b13f4ca332",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "असम के नए मुख्यमंत्री कौन बने हैं ?",
+    "options": [
+      "Sarbananda Sonewal/सर्बानंद सोनोवाल",
+      "Himanta Bista Sarma/हिमंत बिस्ता सरमा",
+      "Jagdish Mohan/जगदीश मोहन",
+      "N. Rangasamy/एन. रंगासामी"
+    ],
+    "answer": 2,
+    "explanation": "हिमंत बिस्ता सरमा असम के मुख्यमंत्री बने हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "65cfd4b95d45",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "1857 ई. के विद्रोह के समय उत्तर प्रदेश के बड़ौत परगना में विद्रोह का नेतृत्व किसने किया था ?",
+    "options": [
+      "Maulvi Ahmadullah Shah/मौलवी अहमदुल्ला शाह",
+      "Shahmal/शाहमल",
+      "Nana Saheb/नाना साहेब",
+      "Bijrish Qadir/बिजिरश कादिर"
+    ],
+    "answer": 2,
+    "explanation": "बड़ौत परगना में विद्रोह का नेतृत्व शाहमल ने किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "a5faec402430",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "6 अप्रैल 1930 को महात्मा गांधी ने क्या किया ?",
+    "options": [
+      "Start of non-cooperation movement/असहयोग आंदोलन की शुरुआत",
+      "Work of Harijan revival/हरिजनोत्थान का कार्य",
+      "Break the salt tax law/नमक कर सम्बन्धी कानून को तोड़ा",
+      "Quit India movement begins/भारत छोड़ो आंदोलन का प्रारम्भ"
+    ],
+    "answer": 3,
+    "explanation": "6 अप्रैल 1930 को गांधी जी ने नमक कानून तोड़ा था।",
+    "topic": "History"
+  },
+  {
+    "id": "d2f6eb896837",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "Cino - de - mayo हर साल कहां मनाया जाता है ?",
+    "options": [
+      "Mexico/मैक्सिको",
+      "Canada/कनाडा",
+      "Brazil/ब्राजील",
+      "both a and b/a और b दोनों"
+    ],
+    "answer": 4,
+    "explanation": "यह त्यौहार मैक्सिको और कनाडा दोनों में मनाया जाता है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "fd2db08052b6",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चोलों के समय दी जाने वाली वह भूमि जो विद्यालय के रखरखाव के लिए प्रदान की जाती थी, वह थी -",
+    "options": [
+      "Brahmadeya/ब्रह्मदेय",
+      "Schooling/शालाभोग",
+      "Pallichanday/पल्लिच्छन्दय",
+      "Devdan/देवदान"
+    ],
+    "answer": 2,
+    "explanation": "विद्यालय के रखरखाव के लिए दी जाने वाली भूमि शालाभोग कहलाती थी।",
+    "topic": "History"
+  },
+  {
+    "id": "a822a461129a",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से उन सुल्तानों की पहचान कीजिए, जिन्होंने कृषकों से भूमिकर के रूप में 50% कर वसूला.",
+    "options": [
+      "1, 2",
+      "2, 5",
+      "2, 3",
+      "3, 4, 5"
+    ],
+    "answer": 3,
+    "explanation": "अलाउद्दीन खिलजी और मोहम्मद बिन तुगलक ने 50% कर वसूला था।",
+    "topic": "History"
+  },
+  {
+    "id": "74e7db2fb32e",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "ICC टेस्ट रैंकिंग में बैटिंग में प्रथम स्थान पर कौन हैं ?",
+    "options": [
+      "Steve Smith/स्टीव स्मिथ",
+      "Rahul Dravid/राहुल द्रविड़",
+      "Kane Williamson/केन विलियमसन",
+      "Virat Kohli/विराट कोहली"
+    ],
+    "answer": 3,
+    "explanation": "केन विलियमसन ICC टेस्ट रैंकिंग में प्रथम स्थान पर थे।",
+    "topic": "Sports"
+  },
+  {
+    "id": "cabba403da40",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हड़प्पा सभ्यता में प्रयोग की जाने वाली ईंटों की लम्बाई, चौड़ाई तथा ऊँचाई का अनुपात क्रमशः क्या था ?",
+    "options": [
+      "4:2:1",
+      "1:2:4",
+      "2:1:4",
+      "1:4:2"
+    ],
+    "answer": 1,
+    "explanation": "हड़प्पा सभ्यता में ईंटों का अनुपात 4:2:1 था।",
+    "topic": "History"
+  },
+  {
+    "id": "a08cf6747b78",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौनसा समवर्ती सूची का विषय नहीं है ?",
+    "options": [
+      "Trade union/मजदूर संघ",
+      "Forest/वन",
+      "Education/शिक्षा",
+      "Agriculture and irrigation/कृषि और सिंचाई"
+    ],
+    "answer": 4,
+    "explanation": "कृषि और सिंचाई समवर्ती सूची का विषय नहीं है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "32ad86183ec3",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में आयुष - 64 किसके द्वारा विकसित की गई है ?",
+    "options": [
+      "IIT-Bombay/आईआईटी-बॉम्बे",
+      "IIT-Kharagpur/आईआईटी-खड़गपुर",
+      "CCRAS",
+      "IIT-Kanpur/आईआईटी-कानपुर"
+    ],
+    "answer": 3,
+    "explanation": "आयुष-64 CCRAS द्वारा विकसित की गई है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "39939f3dd175",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत में यहाँ महिलाओं के लिए आरक्षण की व्यवस्था है -",
+    "options": [
+      "In the lok sabha/लोकसभा में",
+      "In the assembly/विधानसभा में",
+      "In the cabinet/मंत्रिमंडल में",
+      "In Panchayati Raj Institutions/पंचायती राज संस्थाओं में"
+    ],
+    "answer": 4,
+    "explanation": "पंचायती राज संस्थाओं में महिलाओं के लिए आरक्षण की व्यवस्था है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f0b3a611dcc5",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "विधानसभा सदस्यता हेतु चुनाव लड़ने के लिए आपकी आयु कितनी होनी चाहिए ?",
+    "options": [
+      "30 years/30 वर्ष",
+      "35 years/35 वर्ष",
+      "25 years/25 वर्ष",
+      "18 years/18 वर्ष"
+    ],
+    "answer": 3,
+    "explanation": "विधानसभा चुनाव लड़ने के लिए न्यूनतम आयु 25 वर्ष है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5ea3de984418",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में 12 या इससे अधिक उम्र के बच्चों को काइजर - बायोटेक वैक्सीन को मंजूरी देने वाला देश कौन है ?",
+    "options": [
+      "Canada/कनाडा",
+      "America/अमेरिका",
+      "Pakistan/पाकिस्तान",
+      "India/भारत"
+    ],
+    "answer": 1,
+    "explanation": "कनाडा ने 12 वर्ष से अधिक उम्र के बच्चों के लिए वैक्सीन को मंजूरी दी है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "132628e6679e",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से लोकतांत्रिक व्यवस्थाओं के अनुरूप कौनसा नहीं है ?",
+    "options": [
+      "Dignity of person/व्यक्ति की गरिमा",
+      "Free and fair elections/स्वतंत्र एवं निष्पक्ष चुनाव",
+      "Majority rule/बहुसंख्यकों का शासन",
+      "Equality before law/कानून के समक्ष समानता"
+    ],
+    "answer": 3,
+    "explanation": "बहुसंख्यकों का शासन लोकतांत्रिक व्यवस्था के अनुरूप नहीं है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "e74ef6145991",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "मौलिक अधिकारों के हनन सम्बन्धी अपील की जा सकती है ?",
+    "options": [
+      "In the supreme court/सर्वोच्च न्यायालय में",
+      "In high court/उच्च न्यायालय में",
+      "in both a and b/a और b दोनों में",
+      "In parliament/संसद में"
+    ],
+    "answer": 3,
+    "explanation": "मौलिक अधिकारों के हनन पर सर्वोच्च और उच्च न्यायालय दोनों में अपील की जा सकती है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "f9efb22376d2",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन भू-गर्भ की जानकारी का प्रत्यक्ष साधन है ?",
+    "options": [
+      "Gravitational force/गुरुत्वाकर्षण बल",
+      "Seismic waves/भूकंपीय तरंगें",
+      "Earth's magnetism/पृथ्वी का चुंबकत्व",
+      "Volcano/ज्वालामुखी"
+    ],
+    "answer": 2,
+    "explanation": "भूकंपीय तरंगें भू-गर्भ की जानकारी का प्रत्यक्ष साधन हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5ec9f14ed9fc",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "पांगा - या - सादी की गुफा कहां स्थित है ?",
+    "options": [
+      "Brazil/ब्राजील",
+      "Sri Lanka/श्रीलंका",
+      "Kenya/केन्या",
+      "Indonesia/इंडोनेशिया"
+    ],
+    "answer": 3,
+    "explanation": "पांगा-या-सादी की गुफा केन्या में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2a520b36c54c",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौनसी शैल अवसादी नहीं है ?",
+    "options": [
+      "Brescia/ब्रेसिया",
+      "Taillight/टाईलाइट",
+      "Marble/संगमरमर",
+      "Borax/बोरेक्स"
+    ],
+    "answer": 3,
+    "explanation": "संगमरमर अवसादी शैल नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4c39777998cc",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हॉर्न या गिरिश्रृंग का निर्माण किस स्थलाकृति द्वारा किया जाता है ?",
+    "options": [
+      "By the river/नदी द्वारा",
+      "By glacier/हिमनद द्वारा",
+      "By sea wave/समुद्री तरंग द्वारा",
+      "By the wind/पवन द्वारा"
+    ],
+    "answer": 2,
+    "explanation": "हॉर्न का निर्माण हिमनद द्वारा होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "de17ef5eaac8",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कर्क रेखा, भारत के किस राज्य से नहीं गुजरती है ?",
+    "options": [
+      "Odisha/ओडिशा",
+      "Rajasthan/राजस्थान",
+      "Chhattisgarh/छत्तीसगढ़",
+      "Tripura/त्रिपुरा"
+    ],
+    "answer": 1,
+    "explanation": "कर्क रेखा ओडिशा से नहीं गुजरती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a5eb49a0130e",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किसने मैड्रिड ओपन 2021 में पुरुष ओपन का खिताब जीता है ?",
+    "options": [
+      "Dominic Thiem/डोमिनिक थिम",
+      "Rafael Nadal/राफेल नडाल",
+      "Naomi Osaka/नाओमी ओसाका",
+      "Alexander Zverev/अलेक्जेंडर ज्वेरेव"
+    ],
+    "answer": 4,
+    "explanation": "अलेक्जेंडर ज्वेरेव ने मैड्रिड ओपन 2021 जीता है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "d8d969e4ec77",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "पूर्वी घाट का सर्वोच्च शिखर कौन सा है ?",
+    "options": [
+      "Khasi/खासी",
+      "Kanjanjunga/कंचनजंगा",
+      "Anaimudi/अनाईमुडी",
+      "Mahendragiri/महेंद्रगिरी"
+    ],
+    "answer": 4,
+    "explanation": "महेंद्रगिरी पूर्वी घाट का सर्वोच्च शिखर है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "949f886470bf",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौनसी लवणीय जल वाली झील है ?",
+    "options": [
+      "Wooller/वूलर",
+      "Sambhar/सांभर",
+      "Govind Sagar/गोविंद सागर",
+      "Dul/डल"
+    ],
+    "answer": 2,
+    "explanation": "सांभर झील लवणीय जल वाली झील है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4d20392d6681",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "नीलगिरी जैवमंडल रिजर्व का विस्तार है -",
+    "options": [
+      "In Kerala/केरल में",
+      "In Karnataka/कर्नाटक में",
+      "In Tamil Nadu/तमिलनाडु में",
+      "In all of these/इन सभी में"
+    ],
+    "answer": 4,
+    "explanation": "नीलगिरी जैवमंडल रिजर्व केरल, कर्नाटक और तमिलनाडु तीनों में फैला है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "365a208fe628",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "माउंट एवरेस्ट पर 25 बार चढ़ने वाले दुनिया के पहले पर्वतारोही कौन बने हैं ?",
+    "options": [
+      "Kami Rita Sherpa/कमी रीता शेरपा",
+      "Arunima Sinha/अरुणिमा सिन्हा",
+      "Durba Banerjee/दुर्बा बनर्जी",
+      "Reena Kaushal Dharmashaktu/रीना कौशल धर्मशक्तु"
+    ],
+    "answer": 1,
+    "explanation": "कमी रीता शेरपा ने माउंट एवरेस्ट पर 25 बार चढ़ाई की है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "81e9caecaba6",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'तास' (TASS) कहाँ की समाचार एजेंसी है ?",
+    "options": [
+      "Russia/रूस",
+      "America/अमेरिका",
+      "India/भारत",
+      "Britain/ब्रिटेन"
+    ],
+    "answer": 1,
+    "explanation": "तास रूस की समाचार एजेंसी है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "bf48f59595a6",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'INSAT' का पूर्ण रूप बताइए -",
+    "options": [
+      "Indian National Satellite Time",
+      "Indian National Satellite System",
+      "Indian National Signs Transmission",
+      "Indian National Solar Transmission"
+    ],
+    "answer": 2,
+    "explanation": "INSAT का पूर्ण रूप इंडियन नेशनल सैटेलाइट सिस्टम है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "139b916edd00",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "देश में खेलों को बढ़ावा देने के लिए किस कार्यक्रम को आरम्भ किया गया ?",
+    "options": [
+      "Grow India/बढ़ो इंडिया",
+      "Khelo India/खेलो इंडिया",
+      "Udaan/उड़ान",
+      "Khelo Kudo/खेलो कूदो"
+    ],
+    "answer": 2,
+    "explanation": "खेलो इंडिया कार्यक्रम खेलों को बढ़ावा देने के लिए शुरू किया गया है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "d42a8317eb34",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "2021 लॉरियस वर्ल्ड स्पोर्ट्स अवार्ड्स में स्पोर्ट्स वुमन ऑफ द ईयर का खिताब किसने जीता है ?",
+    "options": [
+      "Naomi Osaka/नाओमी ओसाका",
+      "Sophia canin/सोफिया केनिन",
+      "PV Sindhu/पीवी सिंधु",
+      "Sania Mirza/सानिया मिर्जा"
+    ],
+    "answer": 1,
+    "explanation": "नाओमी ओसाका ने स्पोर्ट्स वुमन ऑफ द ईयर का खिताब जीता है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "3524e17aa4c8",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हमारे राष्ट्रध्वज में स्थित 'चक्र' किसका प्रतीक है ?",
+    "options": [
+      "Of peace/शांति का",
+      "Of progress/प्रगति का",
+      "Of Justice/न्याय का",
+      "Of prosperity/समृद्धि का"
+    ],
+    "answer": 2,
+    "explanation": "राष्ट्रध्वज में स्थित चक्र प्रगति का प्रतीक है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "b50fc1594200",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "एम्सटर्डम कहां की राजधानी है ?",
+    "options": [
+      "Netherlands/नीदरलैंड",
+      "New Zealand/न्यूजीलैंड",
+      "Nigeria/नाइजीरिया",
+      "Norway/नॉर्वे"
+    ],
+    "answer": 1,
+    "explanation": "एम्सटर्डम नीदरलैंड की राजधानी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f82322d2ebc4",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "वर्ष 2013 में किस वैज्ञानिक को 'भारत रत्न' प्रदान किया गया है ?",
+    "options": [
+      "Pro. CNR Rao/प्रो. सी एन आर राव",
+      "SC Raghavan/एस सी राघवन",
+      "Yamuna Krishnan/यमुना कृष्णन",
+      "Vikramjeet Bose/विक्रमजीत बोस"
+    ],
+    "answer": 1,
+    "explanation": "2013 में प्रो. सी एन आर राव को भारत रत्न दिया गया था।",
+    "topic": "Awards"
+  },
+  {
+    "id": "75d558d7076b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में भारत, फ्रांस और किस देश ने पहली त्रिपक्षीय वार्ता का आयोजन किया है ?",
+    "options": [
+      "Japan/जापान",
+      "Australia/ऑस्ट्रेलिया",
+      "Pakistan/पाकिस्तान",
+      "China/चीन"
+    ],
+    "answer": 2,
+    "explanation": "भारत, फ्रांस और ऑस्ट्रेलिया ने त्रिपक्षीय वार्ता की है।",
+    "topic": "International Organizations"
+  },
+  {
+    "id": "bfd2f7175daf",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कॉमनवेल्थ गेम्स 2018 का आयोजन कहां किया गया था ?",
+    "options": [
+      "New zealand/न्यूजीलैंड",
+      "Australia/ऑस्ट्रेलिया",
+      "Japan/जापान",
+      "China/चीन"
+    ],
+    "answer": 2,
+    "explanation": "कॉमनवेल्थ गेम्स 2018 का आयोजन ऑस्ट्रेलिया में हुआ था।",
+    "topic": "Sports"
+  },
+  {
+    "id": "159800892c0b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'ए सेंचुरी नॉट इनफ' किसकी कृति है ?",
+    "options": [
+      "Kapil Dev/कपिल देव",
+      "Herschel Jiesl/हर्शेल जिस्ल",
+      "Sourav Ganguly/सौरव गांगुली",
+      "Mahendra Singh Dhoni/महेंद्र सिंह धोनी"
+    ],
+    "answer": 3,
+    "explanation": "यह पुस्तक सौरव गांगुली की है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "63fe42b60f58",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में विमोचित 'लाइफ इन द क्लॉक टावर वैली' बुक नामक उपन्यास किसके द्वारा लिखा गया है ?",
+    "options": [
+      "Jhumpa Lahiri/झुम्पा लाहिड़ी",
+      "Shashi Tharoor/शशि थरूर",
+      "Sakur Rathar/सकूर राथर",
+      "Andre Agassi/आन्द्रे अगासी"
+    ],
+    "answer": 3,
+    "explanation": "यह पुस्तक सकूर राथर द्वारा लिखी गई है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "26f9c79cd445",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "सरदार पटेल की 182 मी. ऊंची बनने वाली प्रतिमा को क्या नाम दिया गया है ?",
+    "options": [
+      "Statue of India/स्टैच्यू ऑफ इंडिया",
+      "Statue of Unity/स्टैच्यू ऑफ यूनिटी",
+      "Statue of Gujarat/स्टैच्यू ऑफ गुजरात",
+      "Statue of Liberty/स्टैच्यू ऑफ लिबर्टी"
+    ],
+    "answer": 2,
+    "explanation": "सरदार पटेल की प्रतिमा को स्टैच्यू ऑफ यूनिटी नाम दिया गया है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "993f2ff13d01",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में किसने लगातार 5 वें वर्ष फार्मूला - 1 'स्पेनिश ग्रैंड प्रिक्स' जीता है ?",
+    "options": [
+      "Walteri Bottas/वाल्टेरी बोटास",
+      "Max Verstappen/मैक्स वर्स्टप्पेन",
+      "Charles Lecler/चार्ल्स लेक्लेर",
+      "Lewis Hamilton/लुईस हैमिल्टन"
+    ],
+    "answer": 4,
+    "explanation": "लुईस हैमिल्टन ने स्पेनिश ग्रैंड प्रिक्स जीता है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "4497a9b58416",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "आनंदमठ के लेखक कौन हैं ?",
+    "options": [
+      "Rabindranath Tagore/रवीन्द्रनाथ टैगोर",
+      "Bankim Chandra Chattopadhyaya/बंकिम चंद्र चट्टोपाध्याय",
+      "Sarojini Naidu/सरोजिनी नायडू",
+      "Jyotiba Phula/ज्योतिबा फूले"
+    ],
+    "answer": 2,
+    "explanation": "आनंदमठ बंकिम चंद्र चट्टोपाध्याय द्वारा रचित है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "91e3a52fefb0",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "देशबंधु के नाम से किसे जाना जाता है ?",
+    "options": [
+      "Nehru/नेहरू",
+      "Rajaji/राजाजी",
+      "CR Das/सीआर दास",
+      "Kamraj/कामराज"
+    ],
+    "answer": 3,
+    "explanation": "सीआर दास को देशबंधु के नाम से जाना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "8efdd17e67e3",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "पहला भारतीय कारखाना अधिनियम, 1881 पारित किया गया था -",
+    "options": [
+      "Lord curzon/लॉर्ड कर्जन",
+      "Lord Wellesley/लॉर्ड वेलेस्ली",
+      "Lord cornwallis/लॉर्ड कार्नवालिस",
+      "Lord rippon/लॉर्ड रिपन"
+    ],
+    "answer": 4,
+    "explanation": "पहला कारखाना अधिनियम लॉर्ड रिपन के समय पारित हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "1f2bb1245129",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "अखिल भारतीय महिला सम्मेलन की स्थापना कब की गई थी ?",
+    "options": [
+      "1924",
+      "1925",
+      "1926",
+      "1927"
+    ],
+    "answer": 4,
+    "explanation": "अखिल भारतीय महिला सम्मेलन की स्थापना 1927 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "01119edc961b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "कनिष्क के शासनकाल के दौरान एक बौद्ध परिषद आयोजित की गई थी -",
+    "options": [
+      "Magadha/मगध",
+      "Pataliputra/पाटलिपुत्र",
+      "Kashmir/कश्मीर",
+      "Rajgriha/राजगृह"
+    ],
+    "answer": 3,
+    "explanation": "कनिष्क के समय चौथी बौद्ध परिषद कश्मीर में आयोजित हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "286a29ee3bdf",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "आधुनिक ओलंपिक खेलों का जनक किसे कहा जाता है ?",
+    "options": [
+      "Robert Dover/रॉबर्ट डोवर",
+      "Pierre de Kubertin/पियरे डी कुबर्टिन",
+      "Theodicius - I/थियोडिसियस - I",
+      "None of these/इनमें से कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "पियरे डी कुबर्टिन को आधुनिक ओलंपिक खेलों का जनक कहा जाता है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "e144d3828946",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत का कौनसा शहर 'गुलाबी नगरी' के नाम से जाना जाता है ?",
+    "options": [
+      "Delhi/दिल्ली",
+      "Agra/आगरा",
+      "Patna/पटना",
+      "Jaipur/जयपुर"
+    ],
+    "answer": 4,
+    "explanation": "जयपुर को गुलाबी नगरी कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "974f67da8e25",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किसने किताब 'मी एंड मा' लिखी है ?",
+    "options": [
+      "Anamika/अनामिका",
+      "Arundhathi Subramaniam/अरुंधति सुब्रमण्यम",
+      "Rajiv Malhotra/राजीव मल्होत्रा",
+      "Divya Dutta/दिव्या दत्ता"
+    ],
+    "answer": 4,
+    "explanation": "यह पुस्तक दिव्या दत्ता ने लिखी है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "23f7e8c6ea8b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'देवदास' उपन्यास के लेखक कौन हैं ?",
+    "options": [
+      "K. M. Munshi/के.एम. मुंशी",
+      "Sharat Chandra Chatterjee/शरत्चंद्र चटर्जी",
+      "Amrita Pritam/अमृता प्रीतम",
+      "R. K. Narayan/आर. के. नारायण"
+    ],
+    "answer": 2,
+    "explanation": "देवदास उपन्यास शरत्चंद्र चटर्जी ने लिखा है।",
+    "topic": "Literature"
+  },
+  {
+    "id": "313d250e676e",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "विश्व होम्योपैथी दिवस किस दिन को मनाया जाता है ?",
+    "options": [
+      "4 April/4 अप्रैल",
+      "2 April/2 अप्रैल",
+      "1 April/1 अप्रैल",
+      "10 April/10 अप्रैल"
+    ],
+    "answer": 4,
+    "explanation": "10 अप्रैल को विश्व होम्योपैथी दिवस मनाया जाता है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "78a2d852247b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "इंडियन प्रीमियर लीग के 14 वें संस्करण की शुरुआत एमए चिदंबरम स्टेडियम से की गई है। यह किस शहर में है ?",
+    "options": [
+      "Mumbai/मुंबई",
+      "Lucknow/लखनऊ",
+      "New Delhi/नई दिल्ली",
+      "Chennai/चेन्नई"
+    ],
+    "answer": 4,
+    "explanation": "एमए चिदंबरम स्टेडियम चेन्नई में है।",
+    "topic": "Sports"
+  },
+  {
+    "id": "3a4534d60aae",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'सेव द एलीफेंट डे' किस दिन मनाया जाता है ?",
+    "options": [
+      "15 April/15 अप्रैल",
+      "16 April/16 अप्रैल",
+      "12 April/12 अप्रैल",
+      "11 April/11 अप्रैल"
+    ],
+    "answer": 2,
+    "explanation": "16 अप्रैल को सेव द एलीफेंट डे मनाया जाता है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "b38f01530968",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "जाने-माने रेडियोलॉजिस्ट का नाम क्या है जिनका निधन हो गया है ?",
+    "options": [
+      "Vishnunarayanan Namboothiri/विष्णुनारायण नम्बोत्री",
+      "Rajiv Kapoor/राजीव कपूर",
+      "Manu Bhaker/मनु भाकर",
+      "Dr. Kakarla Subba Rao/डॉ काकरला सुब्बा राव"
+    ],
+    "answer": 4,
+    "explanation": "डॉ काकरला सुब्बा राव एक प्रसिद्ध रेडियोलॉजिस्ट थे।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "3aef350f03db",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौनसा एक 'अखिल भारतीय सेवा' नहीं है ?",
+    "options": [
+      "Indian Police Service/भारतीय पुलिस सेवा",
+      "Indian Administrative Service/भारतीय प्रशासनिक सेवा",
+      "Indian Foreign Service/भारतीय विदेश सेवा",
+      "Indian Economic Service/भारतीय आर्थिक सेवा"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय आर्थिक सेवा अखिल भारतीय सेवा नहीं है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "840c9d0f8472",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत और किर्गिस्तान के विशेष बलों ने बिश्केक में सैन्य अभ्यास का आठवां संस्करण का आयोजन किया। अभ्यास का नाम क्या है ?",
+    "options": [
+      "Khanjar/खंजर",
+      "Desert Flag/डेजर्ट फ्लैग",
+      "Shantir Ogroshena/शांतिर ओग्रोशेना",
+      "Dustlik/डस्टलिक"
+    ],
+    "answer": 1,
+    "explanation": "भारत और किर्गिस्तान के बीच सैन्य अभ्यास का नाम खंजर है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "48d8e735f477",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "डॉ. ए. पी. जे. अब्दुल कलाम से पहले भारत के राष्ट्रपति कौन थे ?",
+    "options": [
+      "Dr. Shankar Dayal Sharma/डॉ. शंकर दयाल शर्मा",
+      "R. Venkataraman/आर. वेंकटरमन",
+      "K. R. Narayanan/के. आर. नारायणन",
+      "R. K. Narayanan/आर. के. नारायणन"
+    ],
+    "answer": 3,
+    "explanation": "अब्दुल कलाम से पहले के. आर. नारायणन राष्ट्रपति थे।",
+    "topic": "Polity"
+  },
+  {
+    "id": "554a5c296631",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "करगा किस राज्य के सबसे पुराने त्योहारों में से एक है? / Karaga is one of the oldest festivals of which state?",
+    "options": [
+      "बिहार / Bihar",
+      "कर्नाटक / Karnataka",
+      "गोवा / Goa",
+      "तमिलनाडु / Tamilnadu"
+    ],
+    "answer": 2,
+    "explanation": "करगा कर्नाटक के सबसे पुराने त्योहारों में से एक है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "51c36bd097bd",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौन सा नृत्य उत्तर भारत का एक शास्त्रीय नृत्य है? / Which of the following dances is a classical dance of North India?",
+    "options": [
+      "भरतनाट्यम / Bharatanatyam",
+      "कुचिपुड़ी / Kuchipudi",
+      "कथक / Kathak",
+      "कथकली / Kathakali"
+    ],
+    "answer": 3,
+    "explanation": "कथक उत्तर भारत (विशेषकर उत्तर प्रदेश) का एक शास्त्रीय नृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "01239e2e0821",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत के अटॉर्नी जनरल से कौन सा आर्टिकल संबंधित है? / Which article is related to the Attorney General of India?",
+    "options": [
+      "अनुच्छेद 76 / Article 76",
+      "अनुच्छेद 79 / Article 79",
+      "अनुच्छेद 80 / Article 80",
+      "अनुच्छेद 81 / Article 81"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय संविधान का अनुच्छेद 76 भारत के महान्यायवादी (Attorney General) से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "a855b7b2d755",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "रेणुका झील किस राज्य में स्थित है? / In which state is Renuka Lake located?",
+    "options": [
+      "हिमाचल प्रदेश / Himachal Pradesh",
+      "महाराष्ट्र / Maharashtra",
+      "छत्तीसगढ़ / Chhattisgarh",
+      "कर्नाटक / Karnataka"
+    ],
+    "answer": 1,
+    "explanation": "रेणुका झील हिमाचल प्रदेश के सिरमौर जिले में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "96a95a704391",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत की पहली सुपरफास्ट ट्रेन का क्या नाम है? / What is the name of India's first superfast train?",
+    "options": [
+      "राजधानी / Rajdhani",
+      "शताब्दी / Shatabdi",
+      "तेजस / Tejas",
+      "डेक्कन क्वीन / Deccan Queen"
+    ],
+    "answer": 4,
+    "explanation": "डेक्कन क्वीन भारत की पहली सुपरफास्ट ट्रेन थी, जो 1930 में शुरू हुई थी।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "b39d563b0493",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "पुणे शहर किस नदी के तट पर स्थित है? / Pune city is situated on the banks of which river?",
+    "options": [
+      "मूसी / Musi",
+      "ब्रह्मपुत्र / Brahmaputra",
+      "मुला मुथा / Mula Mutha",
+      "तापी / Tapi"
+    ],
+    "answer": 3,
+    "explanation": "पुणे शहर मुला और मुथा नदियों के संगम पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8130b476e7ae",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस आर्टिकल के तहत राष्ट्रपति को क्षमादान की शक्ति प्राप्त होती है? / Under which article does the President have the power to grant pardon?",
+    "options": [
+      "अनुच्छेद 70 / Article 70",
+      "अनुच्छेद 72 / Article 72",
+      "अनुच्छेद 74 / Article 74",
+      "अनुच्छेद 76 / Article 76"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 72 राष्ट्रपति को क्षमादान की शक्ति प्रदान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "88a5b813643e",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौन सा आर्टिकल समान नागरिक संहिता से संबंधित है? / Which of the following articles is related to Uniform Civil Code?",
+    "options": [
+      "अनुच्छेद 40 / Article 40",
+      "अनुच्छेद 42 / Article 42",
+      "अनुच्छेद 44 / Article 44",
+      "अनुच्छेद 46 / Article 46"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 44 समान नागरिक संहिता (UCC) से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "7e95a531f111",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "38 वें राष्ट्रीय खेल का आयोजन किस राज्य में किया जाएगा? / In which state the 38th National Games will be organized?",
+    "options": [
+      "उत्तराखंड / Uttarakhand",
+      "गोवा / Goa",
+      "कर्नाटक / Karnataka",
+      "उत्तर प्रदेश / Uttar Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "38वें राष्ट्रीय खेलों का आयोजन उत्तराखंड में किया जाएगा।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "33a6cdc9c541",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "पटाका किस देश की मुद्रा है? / Pataca is the currency of which country?",
+    "options": [
+      "मकाऊ / Macau",
+      "बहामास / Bahamas",
+      "थाईलैंड / Thailand",
+      "मोजाम्बिक / Mozambique"
+    ],
+    "answer": 1,
+    "explanation": "पटाका मकाऊ की आधिकारिक मुद्रा है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "6fea880f714d",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "अंतरिक्ष में जाने वाले प्रथम व्यक्ति मेजर यूरी गागरिन किस देश से संबंधित हैं? / Major Yuri Gagarin, the first person to go into space, belongs to which country?",
+    "options": [
+      "नॉर्वे / Norway",
+      "अमेरिका / America",
+      "रूस / Russia",
+      "इंग्लैंड / England"
+    ],
+    "answer": 3,
+    "explanation": "यूरी गागरिन अंतरिक्ष में जाने वाले पहले व्यक्ति थे और वे सोवियत संघ (रूस) के थे।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "0843924cfa88",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा राज्य उत्तर, पश्चिम और दक्षिण में बांग्लादेश से घिरा हुआ है? / Which state is surrounded by Bangladesh in the north, west and south?",
+    "options": [
+      "असम / Assam",
+      "बिहार / Bihar",
+      "मणिपुर / Manipur",
+      "त्रिपुरा / Tripura"
+    ],
+    "answer": 4,
+    "explanation": "त्रिपुरा तीन तरफ से बांग्लादेश से घिरा हुआ भारतीय राज्य है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5009df8e7cb8",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "कैगा परमाणु संयंत्र किस राज्य में स्थित है? / In which state is Kaiga Nuclear Plant located?",
+    "options": [
+      "कर्नाटक / Karnataka",
+      "गोवा / Goa",
+      "महाराष्ट्र / Maharashtra",
+      "छत्तीसगढ़ / Chhattisgarh"
+    ],
+    "answer": 1,
+    "explanation": "कैगा परमाणु ऊर्जा संयंत्र कर्नाटक के उत्तर कन्नड़ जिले में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "0e5e2c651bf4",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूनिवर्सिटी गेम्स 2024 में सर्वश्रेष्ठ पुरुष एथलीट माइकल डिसूजा का संबंध किस खेल से है? / Michael D'souza, the best male athlete at Khelo India University Games 2024, belongs to which sport?",
+    "options": [
+      "शूटिंग / Shooting",
+      "टेनिस / Tennis",
+      "तैराकी / Swimming",
+      "कुश्ती / Wrestling"
+    ],
+    "answer": 3,
+    "explanation": "माइकल डिसूजा एक तैराक हैं जिन्हें खेलो इंडिया यूनिवर्सिटी गेम्स 2024 में सर्वश्रेष्ठ पुरुष एथलीट चुना गया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "336072a540df",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "विक्रम साराभाई अंतरिक्ष केंद्र किस राज्य में स्थित है? / In which state is Vikram Sarabhai Space Center located?",
+    "options": [
+      "तमिलनाडु / Tamilnadu",
+      "तेलंगाना / Telangana",
+      "केरल / Kerala",
+      "गुजरात / Gujarat"
+    ],
+    "answer": 3,
+    "explanation": "विक्रम साराभाई अंतरिक्ष केंद्र केरल के तिरुवनंतपुरम में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "7ea837ba7e53",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भूटिया जनजाति किस राज्य से संबंधित है? / Bhutiai tribe belongs to which state?",
+    "options": [
+      "गुजरात / Gujarat",
+      "तमिलनाडु / Tamilnadu",
+      "सिक्किम / Sikkim",
+      "उत्तर प्रदेश / Uttar Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "भूठिया जनजाति मुख्य रूप से सिक्किम राज्य में पाई जाती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2fba05c41822",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत का पहला कृत्रिम उपग्रह आर्यभट्ट किस वर्ष लॉन्च किया गया था? / In which year was India's first artificial satellite Aryabhata launched?",
+    "options": [
+      "1965",
+      "1970",
+      "1975",
+      "1980"
+    ],
+    "answer": 3,
+    "explanation": "भारत का पहला कृत्रिम उपग्रह आर्यभट्ट 19 अप्रैल 1975 को लॉन्च किया गया था।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "41b44e8d5409",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत में श्वेत क्रांति का जनक किसे कहा जाता है? / Who is called the father of White Revolution in India?",
+    "options": [
+      "एम. एस. स्वामीनाथन / M. S. Swaminathan",
+      "वर्गीज कुरियन / Verghese Kurien",
+      "हीरा लाल चौधरी / Hira Lal Chaudhary",
+      "दुर्गेश पटेल / Durgesh Patel"
+    ],
+    "answer": 2,
+    "explanation": "वर्गीज कुरियन को भारत में श्वेत क्रांति (ऑपरेशन फ्लड) का जनक माना जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "064abb0d90e5",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "गाजर का लाल रंग किसके कारण होता है? / What causes the red color of carrots?",
+    "options": [
+      "कैरोटीन / Carotene",
+      "कुरकुमिन / Curcumin",
+      "बीटानिन / Betanin",
+      "एलाइल / Allele"
+    ],
+    "answer": 1,
+    "explanation": "गाजर का लाल या नारंगी रंग कैरोटीन वर्णक की उपस्थिति के कारण होता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "c8f89d387d64",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "2011 की जनगणना के अनुसार भारत की अनुमानित साक्षरता दर कितनी है? / What is the estimated literacy rate of India as per 2011 census?",
+    "options": [
+      "71.10 %",
+      "72.24 %",
+      "73.74 %",
+      "74.04 %"
+    ],
+    "answer": 4,
+    "explanation": "2011 की जनगणना के अनुसार भारत की साक्षरता दर 74.04% थी।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5bc879b81374",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "अंतर्राष्ट्रीय श्रमिक दिवस कब मनाया जाता है? / When is International Labour Day celebrated?",
+    "options": [
+      "1 मई / 1 May",
+      "10 जून / 10 June",
+      "13 जुलाई / 13 July",
+      "18 अगस्त / 18 August"
+    ],
+    "answer": 1,
+    "explanation": "अंतर्राष्ट्रीय श्रमिक दिवस हर साल 1 मई को मनाया जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "771d19c58ac9",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "पम्पास के मैदान कहाँ पाए जाते हैं? / Where are the Pampas plains found?",
+    "options": [
+      "एशिया / Asia",
+      "दक्षिण अमेरिका / South America",
+      "यूरोप / Europe",
+      "अफ्रीका / Africa"
+    ],
+    "answer": 2,
+    "explanation": "पंपास घास के मैदान दक्षिण अमेरिका (मुख्यतः अर्जेंटीना) में पाए जाते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "aaebf99bb0e8",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत में दालों का सबसे बड़ा उत्पादक राज्य कौन सा है? / Which state is the largest producer of pulses in India?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "पंजाब / Punjab",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "हरियाणा / Haryana"
+    ],
+    "answer": 3,
+    "explanation": "मध्य प्रदेश भारत में दालों का सबसे बड़ा उत्पादक राज्य है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "04bd88a2a798",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूथ गेम्स 2024 का आयोजन कहाँ किया गया था? / Where was Khelo India Youth Games 2024 held?",
+    "options": [
+      "तमिलनाडु / Tamil Nadu",
+      "ओडिशा / Odisha",
+      "गुजरात / Gujarat",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 1,
+    "explanation": "खेलो इंडिया यूथ गेम्स 2024 का आयोजन तमिलनाडु के चार शहरों में किया गया था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "b63618852655",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस अनुच्छेद के तहत राज्य के राज्यपाल के पास क्षमादान की शक्ति प्राप्त होती है? / Under which article the Governor of the state has the power of pardon?",
+    "options": [
+      "अनुच्छेद 125 / Article 125",
+      "अनुच्छेद 139 / Article 139",
+      "अनुच्छेद 150 / Article 150",
+      "अनुच्छेद 161 / Article 161"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 161 राज्यपाल को क्षमादान की शक्ति प्रदान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "db21fc647d2d",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस आर्टिकल में ग्राम पंचायत के बारे में बताया गया है? / In which article is Gram Panchayat mentioned?",
+    "options": [
+      "अनुच्छेद 40 / Article 40",
+      "अनुच्छेद 42 / Article 42",
+      "अनुच्छेद 44 / Article 44",
+      "अनुच्छेद 46 / Article 46"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 40 ग्राम पंचायतों के गठन का निर्देश देता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "106453ab91cb",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "द मिनिस्ट्री ऑफ अटमोस्ट हैप्पीनेस नामक किताब के लेखक कौन हैं? / Who is the author of the book The Ministry of Utmost Happiness?",
+    "options": [
+      "अरुंधति रॉय / Arundhati Roy",
+      "अमर्त्य सेन / Amartya Sen",
+      "एंडी मैरिनो / Andy Marino",
+      "चेतन भगत / Chetan Bhagat"
+    ],
+    "answer": 1,
+    "explanation": "'द मिनिस्ट्री ऑफ अटमोस्ट हैप्पीनेस' अरुंधति रॉय द्वारा लिखित उपन्यास है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "874099f3d645",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "हिन्दू कैलेंडर का अंतिम माह क्या है? / What is the last month of Hindu calendar?",
+    "options": [
+      "फाल्गुन / Phalgun",
+      "चैत्र / Chaitra",
+      "माघ / Magha",
+      "बैशाख / Baisakh"
+    ],
+    "answer": 1,
+    "explanation": "हिंदू कैलेंडर का पहला महीना चैत्र और अंतिम महीना फाल्गुन होता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "d45baa4a5ea4",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "सत्यमेव जयते को किस उपनिषद से लिया गया है? / Satyamev Jayate has been taken from which Upanishad?",
+    "options": [
+      "मुण्डकोपनिषद / Mundakopnishad",
+      "दशोपनिषद / Dashopanishad",
+      "ऐतरेय उपनिषद / Aitreya Upanishad",
+      "छान्दोग्य उपनिषद / Chandogya Upanishad"
+    ],
+    "answer": 1,
+    "explanation": "'सत्यमेव जयते' मुण्डकोपनिषद से लिया गया है।",
+    "topic": "History"
+  },
+  {
+    "id": "9738928e8e31",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "ओणम किस राज्य का विश्व प्रसिद्ध त्योहार है? / Onam is the world famous festival of which state?",
+    "options": [
+      "कर्नाटक / Karnataka",
+      "केरल / Kerala",
+      "ओडिशा / Odisha",
+      "गुजरात / Gujarat"
+    ],
+    "answer": 2,
+    "explanation": "ओणम केरल का सबसे महत्वपूर्ण फसल उत्सव है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "2e6c8b74f9f2",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "लावणी किस राज्य का लोक नृत्य है? / Lavani is the folk dance of which state?",
+    "options": [
+      "पंजाब / Punjab",
+      "गुजरात / Gujarat",
+      "महाराष्ट्र / Maharashtra",
+      "मध्य प्रदेश / Madhya Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "लावणी महाराष्ट्र का एक लोकप्रिय लोक नृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "35f46d1b51ce",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "प्रोजेक्ट टाइगर रिजर्व कब शुरू किया गया था? / When was Project Tiger Reserve started?",
+    "options": [
+      "1972",
+      "1973",
+      "1974",
+      "1975"
+    ],
+    "answer": 2,
+    "explanation": "प्रोजेक्ट टाइगर की शुरुआत 1 अप्रैल 1973 को हुई थी।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "b21c56b2dfe1",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "प्रथम महिला केंद्रीय मंत्री कौन थी? / Who was the first woman Union Minister?",
+    "options": [
+      "इंदिरा गांधी / Indira Gandhi",
+      "अनीता देसाई / Anita Desai",
+      "विजय लक्ष्मी पंडित / Vijaya Lakshmi Pandit",
+      "राजकुमारी अमृता कौर / Rajkumari Amrita Kaur"
+    ],
+    "answer": 4,
+    "explanation": "राजकुमारी अमृत कौर स्वतंत्र भारत की पहली स्वास्थ्य मंत्री थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "be0abdff72a6",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "लखनऊ किस नदी के तट पर स्थित है? / Lucknow is situated on the banks of which river?",
+    "options": [
+      "यमुना / Yamuna",
+      "पिंडर / Pinder",
+      "गोमती / Gomati",
+      "हिंडन / Hindon"
+    ],
+    "answer": 3,
+    "explanation": "उत्तर प्रदेश की राजधानी लखनऊ गोमती नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5fe931b2ffbb",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "खजुराहो के मंदिर किस राज्य में स्थित हैं? / In which state are the Khajuraho temples located?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "हरियाणा / Haryana",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "राजस्थान / Rajasthan"
+    ],
+    "answer": 3,
+    "explanation": "खजुराहो के मंदिर मध्य प्रदेश के छतरपुर जिले में स्थित हैं।",
+    "topic": "History"
+  },
+  {
+    "id": "b52e5c156eeb",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "राष्ट्रीय डेयरी अनुसंधान कहाँ स्थित है? / Where is the National Dairy Research Institute located?",
+    "options": [
+      "करनाल / Karnal",
+      "अमृतसर / Amritsar",
+      "कोलकाता / Kolkata",
+      "नई दिल्ली / New Delhi"
+    ],
+    "answer": 1,
+    "explanation": "राष्ट्रीय डेयरी अनुसंधान संस्थान (NDRI) हरियाणा के करनाल में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "74670222f1f2",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "राष्ट्रपति पर महाभियोग की प्रक्रिया का वर्णन किस आर्टिकल में किया गया है? / In which article the procedure of impeachment of the President is described?",
+    "options": [
+      "अनुच्छेद 58 / Article 58",
+      "अनुच्छेद 61 / Article 61",
+      "अनुच्छेद 64 / Article 64",
+      "अनुच्छेद 66 / Article 66"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 61 राष्ट्रपति पर महाभियोग चलाने की प्रक्रिया का वर्णन करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "bb19f0113f18",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "सतीश धवन अंतरिक्ष केंद्र किस राज्य में स्थित है? / In which state is the Satish Dhawan Space Centre located?",
+    "options": [
+      "गुजरात / Gujarat",
+      "झारखंड / Jhakhand",
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "ओडिशा / Odisha"
+    ],
+    "answer": 3,
+    "explanation": "सतीश धवन अंतरिक्ष केंद्र आंध्र प्रदेश के श्रीहरिकोटा में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "e4f9aabe8ef6",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "प्रधानमंत्री मुद्रा योजना कब शुरू की गई थी? / When was the Pradhan Mantri Mudra Yojana launched?",
+    "options": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "answer": 1,
+    "explanation": "प्रधानमंत्री मुद्रा योजना 8 अप्रैल 2015 को शुरू की गई थी।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "ce8932360f52",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "हजीरा बंदरगाह किस राज्य में स्थित है? / Hazira port is located in which state?",
+    "options": [
+      "तमिलनाडु / Tamil Nadu",
+      "महाराष्ट्र / Maharashtra",
+      "गुजरात / Gujarat",
+      "पश्चिम बंगाल / West Bengal"
+    ],
+    "answer": 3,
+    "explanation": "हजीरा बंदरगाह गुजरात के सूरत जिले में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8c1dd9b09b42",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "69 वें फिल्म फेयर अवार्ड्स 2024 में लाइफ टाइम अचीवमेंट अवार्ड किसने जीता है? / Who has won the Life Time Achievement Award at the 69th Filmfare Awards 2024?",
+    "options": [
+      "डेविड धवन / David Dhawan",
+      "अनुराग कश्यप / Anurag Kashyap",
+      "अमिताभ बच्चन / Amitabh Bachchan",
+      "जॉनी लीवर / Johny Lever"
+    ],
+    "answer": 1,
+    "explanation": "69वें फिल्मफेयर अवार्ड्स 2024 में डेविड धवन को लाइफटाइम अचीवमेंट अवार्ड दिया गया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "9d1981d80648",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत के अंतिम गवर्नर जनरल कौन थे? / Who was the last Governor General of India?",
+    "options": [
+      "डलहौजी / Dalhauji",
+      "कैनिंग / Canning",
+      "डलहौजी / Dalhousie",
+      "माउंटबेटन / Mountbeton"
+    ],
+    "answer": 2,
+    "explanation": "लॉर्ड कैनिंग भारत के अंतिम गवर्नर जनरल और पहले वायसराय थे।",
+    "topic": "History"
+  },
+  {
+    "id": "0b440ac313b1",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "69 वें फिल्म फेयर अवार्ड्स में सर्वश्रेष्ठ अभिनेत्री का अवार्ड किसे दिया गया है? / Who has been awarded the Best Actress Award at the 69th Filmfare Awards?",
+    "options": [
+      "नीना गुप्ता / Neena Gupta",
+      "आलिया भट्ट / Alia Bhatt",
+      "रानी मुखर्जी / Rani Mukherjee",
+      "तृप्ति डिमरी / Tripti Dimri"
+    ],
+    "answer": 2,
+    "explanation": "69वें फिल्मफेयर अवार्ड्स में आलिया भट्ट को सर्वश्रेष्ठ अभिनेत्री का पुरस्कार मिला।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "6ab612adc1cb",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "सर्वप्रथम संविधान का निर्माण करने वाला देश कौन है? / Which country was the first to frame the Constitution?",
+    "options": [
+      "भारत / India",
+      "अमेरिका / America",
+      "इंग्लैंड / England",
+      "जापान / Japan"
+    ],
+    "answer": 2,
+    "explanation": "संयुक्त राज्य अमेरिका का संविधान दुनिया का पहला लिखित संविधान है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "1986ebb6691b",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "संसद का वर्णन किस आर्टिकल में किया गया है? / In which article is the Parliament described?",
+    "options": [
+      "अनुच्छेद 58 / Article 58",
+      "अनुच्छेद 79 / Article 79",
+      "अनुच्छेद 100 / Article 100",
+      "अनुच्छेद 129 / Article 129"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 79 संसद के गठन का प्रावधान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "0f5a35563434",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस देश में कॉफी का उत्पादन सबसे ज्यादा होता है? / Which country produces the most coffee?",
+    "options": [
+      "भारत / India",
+      "ब्राजील / Brazil",
+      "यूक्रेन / Ukraine",
+      "डेनमार्क / Denmark"
+    ],
+    "answer": 2,
+    "explanation": "ब्राजील दुनिया में कॉफी का सबसे बड़ा उत्पादक देश है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9953f15631f1",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "वर्ष 2024 में आयोजित हुए ग्रैमी अवार्ड का यह कौन सा संस्करण था? / Which edition of the Grammy Awards was held in the year 2024?",
+    "options": [
+      "64 वाँ / 64th",
+      "65 वाँ / 65th",
+      "66 वाँ / 66th",
+      "67 वाँ / 67th"
+    ],
+    "answer": 3,
+    "explanation": "वर्ष 2024 में आयोजित ग्रैमी अवार्ड्स का यह 66वां संस्करण था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "6fd53d0537f3",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "सुमो कुश्ती प्रतिस्पर्धा किस देश से शुरू हुई? / Sumo wrestling competition started from which country?",
+    "options": [
+      "नेपाल / Nepal",
+      "चीन / China",
+      "जापान / Japan",
+      "साउथ कोरिया / South Korea"
+    ],
+    "answer": 3,
+    "explanation": "सूमो कुश्ती जापान का पारंपरिक और राष्ट्रीय खेल है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "7cd3a97c0f02",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "राज्य सभा की संरचना से संबंधित कौन सा आर्टिकल है? / Which article is related to the structure of Rajya Sabha?",
+    "options": [
+      "अनुच्छेद 80 / Article 80",
+      "अनुच्छेद 89 / Article 89",
+      "अनुच्छेद 97 / Article 97",
+      "अनुच्छेद 119 / Article 119"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 80 राज्यसभा की संरचना से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "6441f441611c",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "लोक सभा की संरचना से संबंधित कौन सा आर्टिकल है? / Which article is related to the structure of Lok Sabha?",
+    "options": [
+      "अनुच्छेद 75 / Article 75",
+      "अनुच्छेद 77 / Article 77",
+      "अनुच्छेद 79 / Article 79",
+      "अनुच्छेद 81 / Article 81"
+    ],
+    "answer": 4,
+    "explanation": "अनुच्छेद 81 लोकसभा की संरचना से संबंधित है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "7017f2331a13",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "2011 की जनगणना के अनुसार 2001 से 2011 तक भारत की जनसंख्या में कितनी वार्षिक वृद्धि हुई थी? / According to the 2011 census, what was the annual growth in India's population from 2001 to 2011?",
+    "options": [
+      "1.10 %",
+      "1.24 %",
+      "1.64 %",
+      "1.74 %"
+    ],
+    "answer": 3,
+    "explanation": "2011 की जनगणना के अनुसार, 2001-2011 के दौरान वार्षिक जनसंख्या वृद्धि दर 1.64% थी।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8264b0a7dbe7",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से किसने सर्वश्रेष्ठ मुख्य अभिनेता के लिए ऑस्कर अवार्ड 2024 जीता है? / Who among the following has won the Oscar Award 2024 for Best Lead Actor?",
+    "options": [
+      "कोलमेन डोमिंगो / Colman Domingo",
+      "पॉल जियामाटी / Paul Giamatti",
+      "सिलियन मर्फी / Cillian Murphy",
+      "जेफरी राइट / Jeffrey Wright"
+    ],
+    "answer": 3,
+    "explanation": "सिलियन मर्फी ने फिल्म 'ओपेनहाइमर' के लिए 2024 का सर्वश्रेष्ठ अभिनेता का ऑस्कर जीता।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "68275159411b",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण कब किया गया? / When were the major commercial banks nationalized?",
+    "options": [
+      "1966",
+      "1967",
+      "1968",
+      "1969"
+    ],
+    "answer": 4,
+    "explanation": "19 जुलाई 1969 को 14 प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण किया गया था।",
+    "topic": "Economics"
+  },
+  {
+    "id": "48e0cb454c52",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से किसने सर्वश्रेष्ठ मुख्य अभिनेत्री का ऑस्कर अवार्ड 2024 जीता है? / Who among the following has won the Oscar Award for Best Lead Actress 2024?",
+    "options": [
+      "लिली ग्लैडस्टोन / Lily Gladstone",
+      "सैंड्रा हुलर / Sandra Huller",
+      "केरी मुलिगन / Carey Mulligan",
+      "एम्मा स्टोन / Emma Stone"
+    ],
+    "answer": 4,
+    "explanation": "एम्मा स्टोन ने फिल्म 'पुअर थिंग्स' के लिए 2024 का सर्वश्रेष्ठ अभिनेत्री का ऑस्कर जीता।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "78d56ff95ed6",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस राज्य को भारत की रोटी की टोकरी कहा जाता है? / Which state is called the bread basket of India?",
+    "options": [
+      "पंजाब / Punjab",
+      "बिहार / Bihar",
+      "झारखंड / Jharkhand",
+      "केरल / Kerala"
+    ],
+    "answer": 1,
+    "explanation": "पंजाब को अपनी उच्च गेहूं उत्पादकता के कारण 'भारत की रोटी की टोकरी' कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4c0121da21bd",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "ईस्टर्न सा न्यूजपेपर कहाँ से प्रकाशित किया जाता है? / Where is Eastern Sa newspaper published?",
+    "options": [
+      "काहिरा / Kahira",
+      "जकार्ता / Jakarta",
+      "लंदन / London",
+      "सिंगापुर / Singapore"
+    ],
+    "answer": 4,
+    "explanation": "ईस्टर्न सा समाचार पत्र सिंगापुर से प्रकाशित होता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "c955eed1a080",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "पृथ्वी को अन्य किस नाम से जाना जाता है? / By what other name is the Earth known?",
+    "options": [
+      "लाल ग्रह / Red Planet",
+      "नीला ग्रह / Blue Planet",
+      "पीला ग्रह / Yellow Planet",
+      "हरा ग्रह / Green Planet"
+    ],
+    "answer": 2,
+    "explanation": "जल की उपस्थिति के कारण पृथ्वी को 'नीला ग्रह' कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7e77f8101766",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "मलेरिया रोग किसके कारण होता है? / Malaria disease is caused by?",
+    "options": [
+      "मच्छर / Mosquito",
+      "मक्खी / Housefly",
+      "चूहा / Rat",
+      "कॉकरोच / Cockroach"
+    ],
+    "answer": 1,
+    "explanation": "मलेरिया मादा एनाफिलीज मच्छर के काटने से फैलता है।",
+    "topic": "Science"
+  },
+  {
+    "id": "8d01ad1b9879",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "कैलाश सत्यार्थी को किस क्षेत्र में नोबेल पुरस्कार दिया गया था? / In which field was Kailash Satyarthi awarded the Nobel Prize?",
+    "options": [
+      "चिकित्सा / Medicine",
+      "भौतिकी / Physics",
+      "शांति / Peace",
+      "साहित्य / Literature"
+    ],
+    "answer": 3,
+    "explanation": "कैलाश सत्यार्थी को 2014 में नोबेल शांति पुरस्कार दिया गया था।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "27b249337363",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "धर्म की स्वतंत्रता का उल्लेख किस आर्टिकल में किया गया है? / In which article is freedom of religion mentioned?",
+    "options": [
+      "अनुच्छेद 22 से 25 / Article 22 to 25",
+      "अनुच्छेद 23 से 26 / Article 23 to 26",
+      "अनुच्छेद 24 से 27 / Article 24 to 27",
+      "अनुच्छेद 25 से 28 / Article 25 to 28"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय संविधान के अनुच्छेद 25 से 28 धार्मिक स्वतंत्रता के अधिकार से संबंधित हैं।",
+    "topic": "Polity"
+  },
+  {
+    "id": "5187c6aa89b9",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "मोठ की मस्जिद प्रसिद्ध किस शहर में स्थित है? / In which city is Moth ki Masjid located?",
+    "options": [
+      "लखनऊ / Lucknow",
+      "जयपुर / Jaipur",
+      "दिल्ली / Delhi",
+      "पटना / Patna"
+    ],
+    "answer": 3,
+    "explanation": "मोठ की मस्जिद दिल्ली में स्थित है, जिसे सिकंदर लोदी के शासनकाल में बनवाया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "afbe85bf8d08",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "ईराक का पुराना नाम क्या है? / What is the old name of Iraq?",
+    "options": [
+      "मेसोपोटामिया / Mesopotamia",
+      "स्याम / Syam",
+      "पीकिंग / Peaking",
+      "रोडेशिया / Rodesia"
+    ],
+    "answer": 1,
+    "explanation": "इराक का प्राचीन नाम मेसोपोटामिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "78338d6bc515",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "दक्षिण रेलवे का मुख्यालय कहाँ स्थित है? / Where is the headquarters of Southern Railway located?",
+    "options": [
+      "गोरखपुर / Gorakhpur",
+      "गुवाहाटी / Guwahati",
+      "चेन्नई / Chennai",
+      "बेंगलुरु / Bengaluru"
+    ],
+    "answer": 3,
+    "explanation": "दक्षिण रेलवे का मुख्यालय चेन्नई में स्थित है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "7186753a1ecc",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "विशु मुख्य रूप से किस राज्य में मनाया जाने वाला त्योहार है? / Vishu is a festival mainly celebrated in which state?",
+    "options": [
+      "गोवा / Goa",
+      "केरल / Kerala",
+      "कर्नाटक / Karnataka",
+      "ओडिशा / Odisha"
+    ],
+    "answer": 2,
+    "explanation": "विशु केरल का नववर्ष उत्सव है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "4c38098fedeb",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "कुचिपुड़ी नृत्य की उत्पत्ति किस राज्य में हुई थी? / In which state did Kuchipudi dance originate?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "हरियाणा / Haryana",
+      "पंजाब / Punjab",
+      "आंध्र प्रदेश / Andhra Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "कुचिपुड़ी आंध्र प्रदेश का एक प्रसिद्ध शास्त्रीय नृत्य है।",
+    "topic": "Art and Culture"
+  },
+  {
+    "id": "2cc89b8e8fde",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "गांधी सागर बांध किस राज्य में स्थित है? / In which state is Gandhi Sagar Dam located?",
+    "options": [
+      "बिहार / Bihar",
+      "हरियाणा / Haryana",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "गोवा / Goa"
+    ],
+    "answer": 3,
+    "explanation": "गांधी सागर बांध मध्य प्रदेश में चंबल नदी पर बना है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c04bde898a54",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "अंडमान निकोबार द्वीप समूह की सबसे ऊंची चोटी कौन सी है? / Which is the highest peak of Andaman Nicobar Islands?",
+    "options": [
+      "सैंडल / Saddle",
+      "अनामुडी / Anamudi",
+      "पारसनाथ / Parasnath",
+      "शिल्ला / Shilla"
+    ],
+    "answer": 1,
+    "explanation": "सैंडल पीक अंडमान और निकोबार द्वीप समूह की सबसे ऊंची चोटी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b323ed9ba1b2",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "सांभर झील किस राज्य में स्थित है? / In which state is Sambhar Lake located?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "तमिलनाडु / Tamilnadu",
+      "झारखंड / Jharkhand",
+      "उत्तराखंड / Uttarakhand"
+    ],
+    "answer": 1,
+    "explanation": "सांभर झील राजस्थान में स्थित भारत की सबसे बड़ी खारे पानी की अंतर्देशीय झील है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e9cde7b4a0ce",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "बोनालु उत्सव भारत के किस राज्य में मनाया जाता है? / Bonalu festival is celebrated in which state of India?",
+    "options": [
+      "तेलंगाना / Telangana",
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "मणिपुर / Manipur",
+      "गोवा / Goa"
+    ],
+    "answer": 1,
+    "explanation": "बोनालु तेलंगाना का एक पारंपरिक हिंदू त्योहार है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "3a85adb7ed61",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "राष्ट्रपति की अध्यादेश शक्ति का वर्णन किस आर्टिकल में किया गया है? / Ordinance power of the President is described in which article?",
+    "options": [
+      "अनुच्छेद 123 / Article 123",
+      "अनुच्छेद 129 / Article 129",
+      "अनुच्छेद 143 / Article 143",
+      "अनुच्छेद 108 / Article 108"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 123 राष्ट्रपति को अध्यादेश जारी करने की शक्ति देता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "904a00b75a22",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "पार्श्वनाथ मंदिर किस राज्य में स्थित है? / In which state is Parshvanath Temple located?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "हरियाणा / Haryana"
+    ],
+    "answer": 3,
+    "explanation": "पार्श्वनाथ मंदिर मध्य प्रदेश के खजुराहो में स्थित प्रसिद्ध जैन मंदिर है।",
+    "topic": "History"
+  },
+  {
+    "id": "90c6f68592ed",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से किसे 70 वें नेशनल फिल्म अवार्ड्स में सर्वश्रेष्ठ अभिनेता का पुरस्कार दिया गया है? / Who among the following has been awarded the Best Actor award at the 70th National Film Awards?",
+    "options": [
+      "अल्लू अर्जुन / Allu Arjun",
+      "ऋषभ शेट्टी / Rishabh Shetty",
+      "शाहरुख खान / Shahrukh Khan",
+      "रणवीर कपूर / Ranveer Kapoor"
+    ],
+    "answer": 2,
+    "explanation": "ऋषभ शेट्टी को फिल्म 'कांतारा' के लिए 70वें राष्ट्रीय फिल्म पुरस्कारों में सर्वश्रेष्ठ अभिनेता का पुरस्कार मिला।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "93df684c1d92",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "70 वें नेशनल फिल्म अवार्ड्स में बेस्ट पॉपुलर फिल्म का अवार्ड किसने जीता है? / Who has won the Best Popular Film award at the 70th National Film Awards?",
+    "options": [
+      "ब्रह्मास्त्र / Brahmastra",
+      "कच्छ एक्सप्रेस / Cutch Express",
+      "पुष्पा द राइज / Pushpa the Rise",
+      "कांतारा / Kantara"
+    ],
+    "answer": 4,
+    "explanation": "70वें राष्ट्रीय फिल्म पुरस्कारों में 'कांतारा' को सर्वश्रेष्ठ लोकप्रिय फिल्म का पुरस्कार मिला।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "fc4b7d2989bf",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "बगदाद किस देश की राजधानी का नाम है? / Bagdad is the name of the capital of which country?",
+    "options": [
+      "इराक / Iraq",
+      "ईरान / Iran",
+      "सीरिया / Syria",
+      "मिस्र / Egypt"
+    ],
+    "answer": 1,
+    "explanation": "बगदाद इराक की राजधानी है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "247a071e3b84",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "वित्त आयोग का वर्णन किस आर्टिकल में किया गया है? / In which article Finance Commission is described?",
+    "options": [
+      "अनुच्छेद 222 / Article 222",
+      "अनुच्छेद 280 / Article 280",
+      "अनुच्छेद 224 / Article 224",
+      "अनुच्छेद 368 / Article 368"
+    ],
+    "answer": 2,
+    "explanation": "अनुच्छेद 280 वित्त आयोग के गठन का प्रावधान करता है।",
+    "topic": "Polity"
+  },
+  {
+    "id": "d96473713d0b",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "राज्यों के लिए उच्च न्यायालय के बारे में कौन सा आर्टिकल सूचना देता है? / Which article gives information about the High Courts for the states?",
+    "options": [
+      "अनुच्छेद 137 / Article 137",
+      "अनुच्छेद 148 / Article 148",
+      "अनुच्छेद 214 / Article 214",
+      "अनुच्छेद 222 / Article 222"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 214 के अनुसार प्रत्येक राज्य के लिए एक उच्च न्यायालय होगा।",
+    "topic": "Polity"
+  },
+  {
+    "id": "a432dd952b3c",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "कांडला बंदरगाह किस राज्य में स्थित है? / In which state is Kandla port located?",
+    "options": [
+      "केरल / Kerala",
+      "पश्चिम बंगाल / West Bengal",
+      "गुजरात / Gujarat",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 3,
+    "explanation": "कांडला बंदरगाह (दीनदयाल बंदरगाह) गुजरात के कच्छ जिले में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "44108f80cda6",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत के किस राज्य में सबसे अधिक जिले हैं? / Which state of India has the maximum number of districts?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "पश्चिम बंगाल / West Bengal",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "उत्तर प्रदेश / Uttar Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "उत्तर प्रदेश में भारत के किसी भी राज्य की तुलना में सबसे अधिक (75) जिले हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8c43a2a71bd1",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा दर्रा उत्तराखंड और तिब्बत को जोड़ता है? / Which pass connects Uttarakhand and Tibet?",
+    "options": [
+      "बूम ला दर्रा / Boom La Pass",
+      "मुलिंग ला दर्रा / Muling La Pass",
+      "माना दर्रा / Mana Pass",
+      "बनिहाल दर्रा / Banihal Pass"
+    ],
+    "answer": 2,
+    "explanation": "मुुलिंग ला दर्रा उत्तराखंड को तिब्बत से जोड़ता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "ebacaf86935f",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "तीरंदाजी किस देश का राष्ट्रीय खेल है? / Archery is the national sport of which country?",
+    "options": [
+      "भूटान / Bhutan",
+      "भारत / India",
+      "बांग्लादेश / Bangladesh",
+      "ताइवान / Taiwan"
+    ],
+    "answer": 1,
+    "explanation": "तीरंदाजी भूटान का राष्ट्रीय खेल है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "2e16db24458b",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा देश अमरूद का सबसे बड़ा उत्पादक है? / Which country is the largest producer of Guava?",
+    "options": [
+      "भारत / India",
+      "अमेरिका / America",
+      "जापान / Japan",
+      "फ्रांस / France"
+    ],
+    "answer": 1,
+    "explanation": "भारत दुनिया में अमरूद का सबसे बड़ा उत्पादक देश है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "45d86adf6402",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "फूलों की घाटी राष्ट्रीय उद्यान किस राज्य में स्थित है? / In which state is Valley of Flowers National Park located?",
+    "options": [
+      "उत्तराखंड / Uttarakhand",
+      "ओडिशा / Odisha",
+      "नागालैंड / Nagaland",
+      "तमिलनाडु / Tamil Nadu"
+    ],
+    "answer": 1,
+    "explanation": "फूलों की घाटी राष्ट्रीय उद्यान उत्तराखंड के चमोली जिले में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7b46d3681dfc",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "हाफमैन कप किस खेल से संबंधित है? / Halfman Cup is related to which sport?",
+    "options": [
+      "टेनिस / Tennis",
+      "क्रिकेट / Cricket",
+      "बैडमिंटन / Badminton",
+      "हॉकी / Hockey"
+    ],
+    "answer": 1,
+    "explanation": "हॉपमैन कप एक अंतरराष्ट्रीय टेनिस प्रतियोगिता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "f47c52c4e7cf",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूथ गेम्स का 2024 में कौन सा संस्करण था? / Which edition of Khelo India Youth Games was in 2024?",
+    "options": [
+      "तीसरा / Third",
+      "चौथा / Fourth",
+      "पांचवां / Fifth",
+      "छठा / Sixth"
+    ],
+    "answer": 4,
+    "explanation": "2024 में आयोजित खेलो इंडिया यूथ गेम्स का यह छठा संस्करण था।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "35d99f7d1fda",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस राज्य ने खेलो इंडिया यूथ गेम्स 2024 पदक तालिका में पहला स्थान प्राप्त किया? / Which state ranked first in the Khelo India Youth Games 2024 medal tally?",
+    "options": [
+      "मध्य प्रदेश / Madhya Pradesh",
+      "महाराष्ट्र / Maharashtra",
+      "तमिलनाडु / Tamil Nadu",
+      "हरियाणा / Haryana"
+    ],
+    "answer": 2,
+    "explanation": "महाराष्ट्र ने खेलो इंडिया यूथ गेम्स 2024 की पदक तालिका में शीर्ष स्थान प्राप्त किया।",
+    "topic": "Current Affairs"
+  },
+  {
+    "id": "00da7c2a56ab",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "मेसेटा पठार किस देश में स्थित है? / In which country is the Meseta Plateau located?",
+    "options": [
+      "भारत / India",
+      "स्पेन / Spain",
+      "ऑस्ट्रेलिया / Australia",
+      "ग्रीनलैंड / Greenland"
+    ],
+    "answer": 2,
+    "explanation": "मेसेटा पठार स्पेन के मध्य भाग में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "fc7fcc660a84",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल में सबसे बड़ा ग्रह कौन सा है?",
+    "options": [
+      "पृथ्वी / Earth",
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "मंगल / Mars"
+    ],
+    "answer": 2,
+    "explanation": "बृहस्पति सौरमंडल का सबसे बड़ा और भारी ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6112d3577c6a",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कोटेश्वर जल विद्युत परियोजना किस नदी पर बनायी गयी है?",
+    "options": [
+      "गंगा / Ganges",
+      "यमुना / Yamuna",
+      "भागीरथी / Bhagiraathi",
+      "कावेरी / Kaveri"
+    ],
+    "answer": 3,
+    "explanation": "कोटेश्वर जल विद्युत परियोजना भागीरथी नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "05815f7039c8",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "वाराणसी किस नदी के किनारे स्थित है?",
+    "options": [
+      "यमुना / Yamuna",
+      "गंगा / Ganga",
+      "गोदावरी / Godavari",
+      "नर्मदा / Narmada"
+    ],
+    "answer": 2,
+    "explanation": "वाराणसी गंगा नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6aecc733aa64",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह को 'लाल ग्रह' कहा जाता है?",
+    "options": [
+      "शुक्र / Venus",
+      "मंगल / Mars",
+      "बुध / Mercury",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 2,
+    "explanation": "आयरन ऑक्साइड की उपस्थिति के कारण मंगल ग्रह का रंग लाल होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0581f3397658",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न हिमालय पर्वत श्रेणियों में से किस पर्वत श्रेणी को अटल टनल पार करती है?",
+    "options": [
+      "जांसकर / Janskar",
+      "पश्चिम पीर पंजाल / West Pir Panjal",
+      "लद्दाख / Ladakh",
+      "पूर्वी पीर पंजाल / Eastern Pir Panjal"
+    ],
+    "answer": 4,
+    "explanation": "अटल टनल पूर्वी पीर पंजाल श्रेणी को पार करती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6d917c276331",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "हरिद्वार किस नदी के तट पर बसा है?",
+    "options": [
+      "यमुना / Yamuna",
+      "गंगा / Ganga",
+      "ब्रह्मपुत्र / Brahmaputra",
+      "गोमती / Gomti"
+    ],
+    "answer": 2,
+    "explanation": "हरिद्वार गंगा नदी के तट पर बसा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "aca73a078c16",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह के चारों ओर सबसे अधिक छल्ले हैं?",
+    "options": [
+      "शनि / Saturn",
+      "बृहस्पति / Jupiter",
+      "यूरेनस / Uranus",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 1,
+    "explanation": "शनि ग्रह के चारों ओर सबसे अधिक छल्ले पाए जाते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9544bd5c4a89",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "खारदुंग ला पास किस पर्वत श्रेणी से संबंधित है?",
+    "options": [
+      "लद्दाख / Ladakh",
+      "अरावली / Aravali",
+      "सतपुड़ा / Satpura",
+      "नीलगिरी / Eucalyptus"
+    ],
+    "answer": 1,
+    "explanation": "खारदुंग ला पास लद्दाख पर्वत श्रेणी में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4f9b92a72484",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "प्रयागराज में गंगा नदी का संगम किन नदियों से होता है?",
+    "options": [
+      "यमुना और सरस्वती / Yamuna and Saraswati",
+      "गोमती और गंडक / Gomti and Gandak",
+      "नर्मदा और तापी / Narmada and Tapi",
+      "गंगा और ब्रह्मपुत्र / Ganga and Brahmaputra"
+    ],
+    "answer": 1,
+    "explanation": "प्रयागराज में गंगा, यमुना और सरस्वती नदियों का संगम होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5da972dc6731",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह का कोई चंद्रमा नहीं है?",
+    "options": [
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "शनि / Saturn",
+      "बृहस्पति / Jupiter"
+    ],
+    "answer": 2,
+    "explanation": "शुक्र ग्रह का कोई उपग्रह (चंद्रमा) नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "358b3e65aaac",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "दुलहस्ती परियोजना किस नदी पर स्थित है?",
+    "options": [
+      "नर्मदा / Narmada",
+      "हिंडन / Hindon",
+      "गंडक / Gandak",
+      "चिनाब / Chinab"
+    ],
+    "answer": 4,
+    "explanation": "दुलहस्ती परियोजना चिनाब नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e62081f1d985",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पटना किस नदी के किनारे स्थित है?",
+    "options": [
+      "गोदावरी / Godavari",
+      "कावेरी / Kaveri",
+      "नर्मदा / Narmada",
+      "गंगा / Ganga"
+    ],
+    "answer": 4,
+    "explanation": "पटना गंगा नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f2f9a002107f",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पृथ्वी से सबसे नजदीक का ग्रह कौन सा है?",
+    "options": [
+      "बुध / Mercury",
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 3,
+    "explanation": "शुक्र ग्रह पृथ्वी के सबसे नजदीक है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c27c79fee9f8",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सलाल परियोजना का निर्माण किस नदी पर किया गया?",
+    "options": [
+      "ब्रह्मपुत्र / Brahmaputra",
+      "महानदी / Mahanadi",
+      "चिनाब / Chenab",
+      "गंगा / Ganga"
+    ],
+    "answer": 3,
+    "explanation": "सलाल परियोजना चिनाब नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3c1dfd8578f4",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "लखनऊ किस नदी के तट पर स्थित है?",
+    "options": [
+      "गंगा / Ganga",
+      "गोमती / Gomti",
+      "यमुना / Yamuna",
+      "ब्रह्मपुत्र / Brahmaputra"
+    ],
+    "answer": 2,
+    "explanation": "लखनऊ गोमती नदी के तट पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4b68bd882f5a",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा ग्रह सबसे धीमी गति से घूमता है?",
+    "options": [
+      "शुक्र / Venus",
+      "पृथ्वी / Earth",
+      "मंगल / Mars",
+      "यूरेनस / Uranus"
+    ],
+    "answer": 1,
+    "explanation": "शुक्र ग्रह सबसे धीमी गति से अपनी धुरी पर घूमता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "e2a0d9061d42",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सेई परियोजना किस बांध से संबंधित है?",
+    "options": [
+      "सोंग बांध / Song Dam",
+      "मैथन बांध / Maithon Dam",
+      "धरोई बांध / Dharoi Dam",
+      "जवाई बांध / Jawai Dam"
+    ],
+    "answer": 4,
+    "explanation": "सेई परियोजना जवाई बांध से संबंधित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "02a5d5a42847",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "दिल्ली किस नदी के किनारे स्थित है?",
+    "options": [
+      "गंगा / Ganga",
+      "गोमती / Gomti",
+      "यमुना / Yamuna",
+      "तापी / Tapi"
+    ],
+    "answer": 3,
+    "explanation": "दिल्ली यमुना नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f5be2a686432",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह पर सबसे तेज हवाएं चलती हैं?",
+    "options": [
+      "शनि / Saturn",
+      "बृहस्पति / Jupiter",
+      "नेपच्यून / Neptune",
+      "यूरेनस / Uranus"
+    ],
+    "answer": 3,
+    "explanation": "नेपच्यून ग्रह पर सबसे तेज हवाएं चलती हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "52d189b7b426",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पैठन जल विद्युत परियोजना किस राज्य में स्थित है?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "ओडिशा / Odisha",
+      "महाराष्ट्र / Maharashtra",
+      "बिहार / Bihar"
+    ],
+    "answer": 3,
+    "explanation": "पैठन जल विद्युत परियोजना महाराष्ट्र में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9567247e6779",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "आगरा किस नदी के तट पर स्थित है?",
+    "options": [
+      "नर्मदा / Narmada",
+      "यमुना / Yamuna",
+      "गोदावरी / Godavari",
+      "गंगा / Ganga"
+    ],
+    "answer": 2,
+    "explanation": "आगरा यमुना नदी के तट पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b247290f47c2",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल का सबसे गर्म ग्रह कौन सा है?",
+    "options": [
+      "बुध / Mercury",
+      "शुक्र / Venus",
+      "मंगल / Mars",
+      "पृथ्वी / Earth"
+    ],
+    "answer": 2,
+    "explanation": "शुक्र सौरमंडल का सबसे गर्म ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "875f13cfe414",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन सी घाटी हिमालय पर्वत श्रृंखला में स्थित नहीं है?",
+    "options": [
+      "करेवास / Karevas",
+      "भागीरथी / Bhagirathi",
+      "काठमांडू / Kathmandu",
+      "अराकु / Araku"
+    ],
+    "answer": 4,
+    "explanation": "अराकु घाटी हिमालय पर्वत श्रृंखला में स्थित नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6c36f4462dab",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "अहमदाबाद किस नदी के किनारे स्थित है?",
+    "options": [
+      "साबरमती / Sabarmati",
+      "गोदावरी / Godavari",
+      "नर्मदा / Narmada",
+      "कावेरी / Kaveri"
+    ],
+    "answer": 1,
+    "explanation": "अहमदाबाद साबरमती नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "790f3cc8e442",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह का एक दिन पृथ्वी के एक वर्ष के बराबर है?",
+    "options": [
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "बुध / Mercury",
+      "शनि / Saturn"
+    ],
+    "answer": 2,
+    "explanation": "शुक्र ग्रह का एक दिन पृथ्वी के एक वर्ष के बराबर होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b1ba70be11cf",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सी पर्वत श्रृंखला ठंडी साइबेरियाई हवाओं को भारत में प्रवेश करने से रोकती है?",
+    "options": [
+      "सतपुड़ा / Satpura",
+      "नीलगिरी / Nilgiri",
+      "विंध्याचल / Vindhyachal",
+      "हिमालय / Himalaya"
+    ],
+    "answer": 4,
+    "explanation": "हिमालय पर्वत श्रृंखला ठंडी साइबेरियाई हवाओं को भारत में प्रवेश करने से रोकती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "58521d33b294",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सूरत किस नदी के तट पर स्थित है?",
+    "options": [
+      "ब्रह्मपुत्र / Brahmaputra",
+      "साबरमती / Sabarmati",
+      "गोदावरी / Godavari",
+      "तापी / Tapi"
+    ],
+    "answer": 4,
+    "explanation": "सूरत तापी नदी के तट पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8e9cdfb2003f",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा ग्रह सबसे हल्का है?",
+    "options": [
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "मंगल / Mars",
+      "यूरेनस / Uranus"
+    ],
+    "answer": 2,
+    "explanation": "शनि ग्रह का घनत्व सबसे कम है, इसलिए यह सबसे हल्का है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0cc4894f8753",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कोलकाता किस नदी के किनारे स्थित है?",
+    "options": [
+      "हुगली / Hooghly",
+      "गोदावरी / Godavari",
+      "गंगा / Ganga",
+      "कावेरी / Kaveri"
+    ],
+    "answer": 1,
+    "explanation": "कोलकाता हुगली नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "617d714d8086",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पगलादिया बांध परियोजना किस राज्य में स्थित है?",
+    "options": [
+      "बिहार / Bihar",
+      "हरियाणा / Haryana",
+      "असम / Assam",
+      "केरल / Kerala"
+    ],
+    "answer": 3,
+    "explanation": "पगलादिया बांध परियोजना असम में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "edbd08edf642",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा ग्रह सूर्य से सबसे दूर है?",
+    "options": [
+      "नेपच्यून / Neptune",
+      "यूरेनस / Uranus",
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn"
+    ],
+    "answer": 1,
+    "explanation": "नेपच्यून सूर्य से सबसे दूर स्थित ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "59bd14319ec6",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "गुवाहाटी किस नदी के किनारे स्थित है?",
+    "options": [
+      "गंगा / Ganga",
+      "ब्रह्मपुत्र / Brahmaputra",
+      "यमुना / Yamuna",
+      "नर्मदा / Narmada"
+    ],
+    "answer": 2,
+    "explanation": "गुवाहाटी ब्रह्मपुत्र नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "de8dbf61ae7d",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "लद्दाख किसके बीच स्थित है?",
+    "options": [
+      "शिवालिक और जास्कर पर्वत / Shivalik and Zaskar Mountains",
+      "काराकोरम श्रृंखला और जास्कर पर्वत / Karakoram Range and Zanskar Mountains",
+      "मध्य हिमालय और शिवालिक / Central Himalaya and Shivalik",
+      "वृद्ध हिमालय और शिवानी / Old Himalaya and Shivani"
+    ],
+    "answer": 2,
+    "explanation": "लद्दाख काराकोरम श्रृंखला और जास्कर पर्वत के बीच स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "17ceafe1d7bf",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा ग्रह पृथ्वी से सबसे बड़ा है?",
+    "options": [
+      "मंगल / Mars",
+      "यूरेनस / Uranus",
+      "शुक्र / Venus",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 2,
+    "explanation": "यूरेनस ग्रह पृथ्वी से बड़ा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "d0a0f9a95166",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "जबलपुर किस नदी के किनारे स्थित है?",
+    "options": [
+      "गोदावरी / Godavari",
+      "नर्मदा / Narmada",
+      "तापी / Tapi",
+      "गंगा / Ganga"
+    ],
+    "answer": 2,
+    "explanation": "जबलपुर नर्मदा नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f8194f20d6b8",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सतलुज नदी बेसिन में जल विद्युत और सिंचाई के लिए कौन सी परियोजना बनाई गई है?",
+    "options": [
+      "भाखड़ा नांगल परियोजना / Bhakra Nangal Project",
+      "टिहरी बांध परियोजना / Tehri Dam Project",
+      "सेई परियोजना / Sei Project",
+      "रिहंद घाटी परियोजना / Rihand Valley Project"
+    ],
+    "answer": 1,
+    "explanation": "भाखड़ा नांगल परियोजना सतलुज नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b9bdfb8db285",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह के पास सूर्य से ज्यादा समय रहता है?",
+    "options": [
+      "मंगल / Mars",
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 2,
+    "explanation": "बृहस्पति ग्रह का सूर्य के चारों ओर परिक्रमण काल सबसे अधिक है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "435b0e56a783",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "भोपाल किस नदी के तट पर स्थित है?",
+    "options": [
+      "गंगा / Ganga",
+      "गोमती / Gomti",
+      "बेतवा / Betwa",
+      "सरस्वती / Saraswati"
+    ],
+    "answer": 3,
+    "explanation": "भोपाल बेतवा नदी के तट पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4b93e99fdc05",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "उत्तर और दक्षिण भारत को कौन सी पर्वत श्रृंखला अलग करती है?",
+    "options": [
+      "हिमालय / Himalaya",
+      "पश्चिमी घाट / Western Ghats",
+      "विंध्य / Vindhya",
+      "सतपुड़ा / Satpura"
+    ],
+    "answer": 3,
+    "explanation": "विंध्य पर्वत श्रृंखला उत्तर और दक्षिण भारत को अलग करती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a6484681e318",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह का नाम रोमन देवता के नाम पर रखा गया है?",
+    "options": [
+      "मंगल / Mars",
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "सभी / All of the above"
+    ],
+    "answer": 4,
+    "explanation": "मंगल, बृहस्पति और शनि तीनों ग्रहों के नाम रोमन देवताओं के नाम पर रखे गए हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c51ea7b9f462",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "हैदराबाद किस नदी के किनारे स्थित है?",
+    "options": [
+      "कृष्णा / Krishna",
+      "गोदावरी / Godavari",
+      "मूसी / Musi",
+      "तापी / Tapi"
+    ],
+    "answer": 3,
+    "explanation": "हैदराबाद मूसी नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "ff0374ad51ed",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "दिलवाड़ा और जरगा पर्वत चोटियां किस राज्य में स्थित है?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "ओडिशा / Odisha",
+      "केरल / Kerala",
+      "आंध्र प्रदेश / Andhra Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "दिलवाड़ा और जरगा पर्वत चोटियां राजस्थान में स्थित हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "353006f5f917",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह पर रात का समय सबसे लंबा होता है?",
+    "options": [
+      "शुक्र / Venus",
+      "यूरेनस / Uranus",
+      "नेपच्यून / Neptune",
+      "शनि / Saturn"
+    ],
+    "answer": 2,
+    "explanation": "यूरेनस ग्रह पर रात का समय सबसे लंबा होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "97843dcb5b0c",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पुणे किस नदी के किनारे स्थित है?",
+    "options": [
+      "गोदावरी / Godavari",
+      "नर्मदा / Narmada",
+      "कावेरी / Kaveri",
+      "मुठा / Mutha"
+    ],
+    "answer": 4,
+    "explanation": "पुणे मुठा नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3a83ccd26903",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "रिहंद नदी घाटी परियोजना किस राज्य में स्थित है?",
+    "options": [
+      "कर्नाटक / Karnataka",
+      "असम / Assam",
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "अरुणाचल प्रदेश / Arunachal Pradesh"
+    ],
+    "answer": 3,
+    "explanation": "रिहंद नदी घाटी परियोजना उत्तर प्रदेश में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "80be6dfdd53c",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह के पास सबसे ज्यादा चंद्रमा है?",
+    "options": [
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "मंगल / Mars",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 1,
+    "explanation": "बृहस्पति ग्रह के पास सबसे ज्यादा उपग्रह (चंद्रमा) हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "242497471dd1",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "चेन्नई किस नदी के तट पर स्थित है?",
+    "options": [
+      "कावेरी / Kaveri",
+      "कूवम / Cooum",
+      "कृष्णा / Krishna",
+      "गोदावरी / Godavari"
+    ],
+    "answer": 2,
+    "explanation": "चेन्नई कूवम नदी के तट पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4793e1e05049",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "काकरापार परमाणु ऊर्जा परियोजना किस राज्य में स्थित है?",
+    "options": [
+      "हरियाणा / Haryana",
+      "पंजाब / Punjab",
+      "गुजरात / Gujarat",
+      "ओडिशा / Odisha"
+    ],
+    "answer": 3,
+    "explanation": "काकरापार परमाणु ऊर्जा परियोजना गुजरात में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "ca8a400828e8",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह पर सबसे ज्यादा ज्वालामुखी है?",
+    "options": [
+      "शुक्र / Venus",
+      "मंगल / Mars",
+      "पृथ्वी / Earth",
+      "शनि / Saturn"
+    ],
+    "answer": 1,
+    "explanation": "शुक्र ग्रह पर सबसे ज्यादा ज्वालामुखी पाए जाते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "3e0001537d14",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "मदुरै किस नदी के किनारे स्थित है?",
+    "options": [
+      "कावेरी / Kaveri",
+      "नर्मदा / Narmada",
+      "गंगा / Ganga",
+      "वैगई / Vaigai"
+    ],
+    "answer": 4,
+    "explanation": "मदुरै वैगई नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "34a6c647822f",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "अरावली पर्वतमाला किस राज्य से नहीं गुजरती है?",
+    "options": [
+      "हरियाणा / Haryana",
+      "गुजरात / Gujarat",
+      "राजस्थान / Rajasthan",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 4,
+    "explanation": "अरावली पर्वतमाला महाराष्ट्र से नहीं गुजरती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "94326d5a28dc",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा ग्रह सूर्य से दूसरा सबसे निकटतम ग्रह है?",
+    "options": [
+      "बुध / Mercury",
+      "शुक्र / Venus",
+      "मंगल / Mars",
+      "पृथ्वी / Earth"
+    ],
+    "answer": 2,
+    "explanation": "शुक्र सूर्य से दूसरा सबसे निकटतम ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "552b59b2914d",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "तिरुचिरापल्ली किस नदी के तट पर स्थित है?",
+    "options": [
+      "तापी / Tapi",
+      "गोदावरी / Godavari",
+      "कृष्णा / Krishna",
+      "कावेरी / Kaveri"
+    ],
+    "answer": 4,
+    "explanation": "तिरुचिरापल्ली कावेरी नदी के तट पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4db4ed5a1b02",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "भाखड़ा नांगल परियोजना किस नदी पर स्थित है?",
+    "options": [
+      "गोदावरी / Godavari",
+      "साबरमती / Sabarmati",
+      "सतलुज / Satluj",
+      "गंडक / Gandak"
+    ],
+    "answer": 3,
+    "explanation": "भाखड़ा नांगल परियोजना सतलुज नदी पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a1c7ad1464ef",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह पर सबसे अधिक दिन की अवधि होती है?",
+    "options": [
+      "शुक्र / Venus",
+      "यूरेनस / Uranus",
+      "मंगल / Mars",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 1,
+    "explanation": "शुक्र ग्रह पर दिन की अवधि सबसे अधिक होती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a055489a1659",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "नागपुर किस नदी के किनारे स्थित है?",
+    "options": [
+      "नाग / Nag",
+      "तापी / Tapi",
+      "कावेरी / Kaveri",
+      "गोदावरी / Godavari"
+    ],
+    "answer": 1,
+    "explanation": "नागपुर नाग नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "af773f83d466",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "रुकुरा मध्य सिंचाई बांध परियोजना किस राज्य में स्थित है?",
+    "options": [
+      "तमिलनाडु / Tamil Nadu",
+      "झारखंड / Jharkhand",
+      "ओडिशा / Odisha",
+      "बिहार / Bihar"
+    ],
+    "answer": 3,
+    "explanation": "रुकुरा मध्य सिंचाई बांध परियोजना ओडिशा में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "1856f7bca03a",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह के वातावरण में मीथेन की मात्रा सबसे अधिक है?",
+    "options": [
+      "यूरेनस / Uranus",
+      "नेपच्यून / Neptune",
+      "शनि / Saturn",
+      "मंगल / Mars"
+    ],
+    "answer": 1,
+    "explanation": "यूरेनस ग्रह के वातावरण में मीथेन की मात्रा सबसे अधिक है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "15164b69be6f",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "श्रीनगर किस नदी के किनारे स्थित है?",
+    "options": [
+      "झेलम / Jhelum",
+      "गोदावरी / Godavari",
+      "गंगा / Ganga",
+      "यमुना / Yamuna"
+    ],
+    "answer": 1,
+    "explanation": "श्रीनगर झेलम नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "08a384abb731",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से किस पर्वत श्रृंखला की सर्वोच्च चोटियों में से एक महेंद्रगिरी चोटी है?",
+    "options": [
+      "जयंतियां पहाड़ियां / Jubilee hills",
+      "अरावली पहाड़ियां / Aravalli hills",
+      "पश्चिमी घाट / Western Ghats",
+      "पूर्वी घाट / Eastern Ghats"
+    ],
+    "answer": 4,
+    "explanation": "महेंद्रगिरी चोटी पूर्वी घाट की सर्वोच्च चोटियों में से एक है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "b549f262b8dd",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल का सबसे पुराना ग्रह कौन सा है?",
+    "options": [
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "नेपच्यून / Neptune",
+      "यूरेनस / Uranus"
+    ],
+    "answer": 1,
+    "explanation": "बृहस्पति सौरमंडल का सबसे पुराना ग्रह माना जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "76d605a1ef23",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "जम्मू किस नदी के किनारे स्थित है?",
+    "options": [
+      "गोदावरी / Godavari",
+      "नर्मदा / Narmada",
+      "तवी / Tawi",
+      "कावेरी / Kaveri"
+    ],
+    "answer": 3,
+    "explanation": "जम्मू तवी नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4cf9cfba8563",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "इनमें से कौन सी महान हिमालय या हिमाद्री में पर्वत शिखर नहीं है?",
+    "options": [
+      "माउंट कंचनजंगा / Mount Kanchenjunga",
+      "माउंट मकालू / Mount Makalu",
+      "माउंट नागा टिब्बा / Mount Nag Tibba",
+      "माउंट नंदा देवी / Mount Nanda Devi"
+    ],
+    "answer": 3,
+    "explanation": "माउंट नागा टिब्बा महान हिमालय में स्थित नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "eb3d6799d0ac",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल का सबसे छोटा ग्रह कौन सा है?",
+    "options": [
+      "बुध / Mercury",
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 1,
+    "explanation": "बुध सौरमंडल का सबसे छोटा ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "f6ba577655de",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा पर्वत भारत और नेपाल के बीच स्थित है?",
+    "options": [
+      "कंचनजंगा / Kanchenjunga",
+      "नंदा देवी / Nanda Devi",
+      "त्रिशूल / Trishul",
+      "अनामुडी / Anamudi"
+    ],
+    "answer": 1,
+    "explanation": "कंचनजंगा पर्वत भारत और नेपाल के बीच स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "548ed46a9a00",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "इन्दौर किस नदी के किनारे स्थित है?",
+    "options": [
+      "कावेरी / Kaveri",
+      "बेतवा / Betwa",
+      "गंगा / Ganga",
+      "खान / Khan"
+    ],
+    "answer": 4,
+    "explanation": "इन्दौर खान नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6cd394bc6969",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पृथ्वी सूर्य के चारों ओर घूमने में कितना समय लेती है?",
+    "options": [
+      "24 घंटे / 24 hours",
+      "30 दिन / 30 days",
+      "365 दिन / 365 days",
+      "100 दिन / 100 days"
+    ],
+    "answer": 3,
+    "explanation": "पृथ्वी सूर्य के चारों ओर घूमने में लगभग 365 दिन का समय लेती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "cc1737fad344",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल में सूर्य का कौन सा स्थान है?",
+    "options": [
+      "केंद्र / Center",
+      "किनारा / Edge",
+      "उत्तर / North",
+      "दक्षिण / South"
+    ],
+    "answer": 1,
+    "explanation": "सौरमंडल में सूर्य केंद्र में स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "ce501f0929df",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "विजयवाड़ा किस नदी के तट पर स्थित है?",
+    "options": [
+      "तापी / Tapi",
+      "कृष्णा / Krishna",
+      "नर्मदा / Narmada",
+      "गोदावरी / Godavari"
+    ],
+    "answer": 2,
+    "explanation": "विजयवाड़ा कृष्णा नदी के तट पर स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0332d03b7894",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "शनि ग्रह के चारों ओर क्या विशेषता है?",
+    "options": [
+      "वलय / Rings",
+      "चंद्रमा / Moon",
+      "धूल / Dust",
+      "बादल / Clouds"
+    ],
+    "answer": 1,
+    "explanation": "शनि ग्रह के चारों ओर वलय (Rings) पाए जाते हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5f36c1a41335",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल का सबसे ठंडा ग्रह कौन सा है?",
+    "options": [
+      "नेपच्यून / Neptune",
+      "यूरेनस / Uranus",
+      "शनि / Saturn",
+      "मंगल / Mars"
+    ],
+    "answer": 2,
+    "explanation": "यूरेनस सौरमंडल का सबसे ठंडा ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "90328f5f3589",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सूरत किस नदी के तट पर बसा है?",
+    "options": [
+      "गोदावरी / Godavari",
+      "तापी / Tapi",
+      "कृष्णा / Krishna",
+      "गंगा / Ganga"
+    ],
+    "answer": 2,
+    "explanation": "सूरत तापी नदी के तट पर बसा है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "1a9e89b21803",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह को लाल ग्रह कहते हैं?",
+    "options": [
+      "शुक्र / Venus",
+      "मंगल / Mars",
+      "बुध / Mercury",
+      "पृथ्वी / Earth"
+    ],
+    "answer": 2,
+    "explanation": "मंगल ग्रह को लाल ग्रह कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "0af5b408587d",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "शुक्र ग्रह की सतह का तापमान कैसा है?",
+    "options": [
+      "गर्म / Hot",
+      "ठंडा / Cold",
+      "सामान्य / Moderate",
+      "शून्य / Zero"
+    ],
+    "answer": 1,
+    "explanation": "शुक्र ग्रह की सतह का तापमान बहुत गर्म है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c566d8e3da0e",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "बेंगलुरु किस नदी के किनारे स्थित है?",
+    "options": [
+      "अर्कवती / Arkavathi",
+      "गोदावरी / Godavari",
+      "कावेरी / Kaveri",
+      "नर्मदा / Narmada"
+    ],
+    "answer": 1,
+    "explanation": "बेंगलुरु अर्कवती नदी के किनारे स्थित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "85a93e5ecc86",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पृथ्वी के सबसे निकट का ग्रह कौन है?",
+    "options": [
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "नेपच्यून / Neptune",
+      "शनि / Saturn"
+    ],
+    "answer": 2,
+    "explanation": "शुक्र ग्रह पृथ्वी के सबसे निकट है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "568658d99f1b",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन सी नदी सिंधु नदी की सहायक नदी नहीं है?",
+    "options": [
+      "चिनाब / Chenab",
+      "व्यास / Veas",
+      "रावी / Raavi",
+      "गोमती / Gomti"
+    ],
+    "answer": 4,
+    "explanation": "गोमती नदी सिंधु की सहायक नदी नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "bd553ac070c7",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सूर्य की ऊर्जा का मुख्य स्रोत क्या है?",
+    "options": [
+      "परमाणु संलयन / Nuclear Fusion",
+      "गुरुत्वाकर्षण / Gravity",
+      "रासायनिक प्रतिक्रिया / Chemical Reaction",
+      "विद्युत / Electricity"
+    ],
+    "answer": 1,
+    "explanation": "सूर्य की ऊर्जा का मुख्य स्रोत परमाणु संलयन है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7b5f2edd4da2",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "दूधसागर जलप्रपात किस नदी द्वारा निर्मित हुआ है?",
+    "options": [
+      "नर्मदा / Narmada",
+      "कावेरी / Kaveri",
+      "मांडवी / Mandavi",
+      "गोदावरी / Godavari"
+    ],
+    "answer": 3,
+    "explanation": "दूधसागर जलप्रपात मांडवी नदी द्वारा निर्मित है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8053f1540779",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "पृथ्वी का एकमात्र उपग्रह कौन सा है?",
+    "options": [
+      "चंद्रमा / Moon",
+      "शुक्र / Venus",
+      "मंगल / Mars",
+      "बुध / Mercury"
+    ],
+    "answer": 1,
+    "explanation": "चंद्रमा पृथ्वी का एकमात्र प्राकृतिक उपग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "840340f035a6",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन सी नदी बंगाल की खाड़ी में गिरती है?",
+    "options": [
+      "कृष्णा / Krishna",
+      "सतलुज / Satluj",
+      "तापी / Tapi",
+      "नर्मदा / Narmada"
+    ],
+    "answer": 1,
+    "explanation": "कृष्णा नदी बंगाल की खाड़ी में गिरती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9baf4b2a7f70",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल में सबसे अधिक चंद्रमा किस ग्रह के हैं?",
+    "options": [
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "मंगल / Mars",
+      "पृथ्वी / Earth"
+    ],
+    "answer": 1,
+    "explanation": "बृहस्पति ग्रह के पास सबसे अधिक उपग्रह हैं।",
+    "topic": "Geography"
+  },
+  {
+    "id": "a1a64e337c14",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौन सी नदी पंजाब से होकर नहीं गुजरती है?",
+    "options": [
+      "सतलुज / Satluj",
+      "रावी / Ravi",
+      "झेलम / Jhelum",
+      "गंगा / Ganga"
+    ],
+    "answer": 4,
+    "explanation": "गंगा नदी पंजाब से होकर नहीं गुजरती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "7017352bf502",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सूर्य और पृथ्वी के बीच औसत दूरी कितनी है?",
+    "options": [
+      "93 मिलियन मील / 93 million miles",
+      "50 मिलियन मील / 50 million miles",
+      "150 मिलियन मील / 150 million miles",
+      "200 मिलियन मील / 200 million miles"
+    ],
+    "answer": 1,
+    "explanation": "सूर्य और पृथ्वी के बीच औसत दूरी लगभग 93 मिलियन मील है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "442ad2858741",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौन सी नदी डेल्टा नहीं बनाती है?",
+    "options": [
+      "गंगा / Ganges",
+      "ब्रह्मपुत्र / Brahmaputra",
+      "गोदावरी / Godavari",
+      "तापी / Tapi"
+    ],
+    "answer": 4,
+    "explanation": "तापी नदी डेल्टा नहीं बनाती है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "62d48d6e9024",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल का सबसे घना ग्रह कौन सा है?",
+    "options": [
+      "बुध / Mercury",
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "पृथ्वी / Earth"
+    ],
+    "answer": 4,
+    "explanation": "पृथ्वी सौरमंडल का सबसे घना ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "28eb2dbbf228",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से किस नदी का उद्गम अरावली में नहीं है?",
+    "options": [
+      "साहिबी नदी / Sahibi River",
+      "बेड़च नदी / Bedach River",
+      "दोहन नदी / Dohan River",
+      "चिनाब नदी / Chenab River"
+    ],
+    "answer": 4,
+    "explanation": "चिनाब नदी का उद्गम अरावली में नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "68f3076e7037",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "कौन सा ग्रह अपनी धुरी पर सबसे तेज घूमता है?",
+    "options": [
+      "पृथ्वी / Earth",
+      "शनि / Saturn",
+      "बृहस्पति / Jupiter",
+      "मंगल / Mars"
+    ],
+    "answer": 3,
+    "explanation": "बृहस्पति ग्रह अपनी धुरी पर सबसे तेज घूमता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "98b1c1b914ab",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "काली और किस नदी के बीच के हिमालय के हिस्से को कुमाऊं हिमालय कहा जाता है?",
+    "options": [
+      "सतलुज / Sutlej",
+      "झेलम / Jhelum",
+      "ब्रह्मपुत्र / Brahmaputra",
+      "व्यास / Beas"
+    ],
+    "answer": 1,
+    "explanation": "काली और सतलुज नदी के बीच के हिमालय को कुमाऊं हिमालय कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "6d8a5e27b6cf",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "यूरेनस का रंग नीला-हरा क्यों होता है?",
+    "options": [
+      "मीथेन गैस / Methane gas",
+      "ऑक्सीजन गैस / Oxygen gas",
+      "धूल / Dust",
+      "नाइट्रोजन गैस / Nitrogen gas"
+    ],
+    "answer": 1,
+    "explanation": "मीथेन गैस की उपस्थिति के कारण यूरेनस का रंग नीला-हरा होता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "2edf00e28af5",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "महानंदा नदी किसकी सहायक नदी है?",
+    "options": [
+      "दामोदर / Damodar",
+      "सतलुज / Satluj",
+      "यमुना / Yamuna",
+      "गंगा / Ganges"
+    ],
+    "answer": 4,
+    "explanation": "महानंदा नदी गंगा की सहायक नदी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "37bf71bc9eec",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से कौन सा शहर किसी भी नदी के तट पर स्थित नहीं है?",
+    "options": [
+      "आगरा / Agra",
+      "भागलपुर / Bhagalpur",
+      "भोपाल / Bhopal",
+      "कानपुर / Kanpur"
+    ],
+    "answer": 3,
+    "explanation": "भोपाल किसी भी नदी के तट पर स्थित नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "fe643a0b652f",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सबसे चमकीला ग्रह कौन सा है?",
+    "options": [
+      "मंगल / Mars",
+      "शुक्र / Venus",
+      "बुध / Mercury",
+      "शनि / Saturn"
+    ],
+    "answer": 2,
+    "explanation": "शुक्र सौरमंडल का सबसे चमकीला ग्रह है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c96e6a260539",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन सी नदी यमुना की सहायक नदी नहीं है?",
+    "options": [
+      "बेतवा / Betwa",
+      "गंडक / Gandak",
+      "हिंडन / Hindon",
+      "चंबल / Chambal"
+    ],
+    "answer": 2,
+    "explanation": "गंडक नदी यमुना की सहायक नदी नहीं है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "33bedd8d3970",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सूर्य का कितना प्रतिशत द्रव्यमान सौर मंडल में है?",
+    "options": [
+      "99%",
+      "80%",
+      "70%",
+      "50%"
+    ],
+    "answer": 1,
+    "explanation": "सूर्य का लगभग 99% द्रव्यमान सौर मंडल में है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "5025ca276ab1",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "यूरोप की सबसे लंबी नदी कौन सी है?",
+    "options": [
+      "मिसूरी / Missouri",
+      "वोल्गा / Volga",
+      "नील / Nile",
+      "यांग्त्जे / Yangtze"
+    ],
+    "answer": 2,
+    "explanation": "वोल्गा यूरोप की सबसे लंबी नदी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "4d1f3511c234",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह को 'आइस जाइंट' कहा जाता है?",
+    "options": [
+      "नेपच्यून / Neptune",
+      "यूरेनस / Uranus",
+      "शनि / Saturn",
+      "मंगल / Mars"
+    ],
+    "answer": 2,
+    "explanation": "यूरेनस को 'आइस जाइंट' कहा जाता है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "8ba5143064a0",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन सी नदी गंगा नदी के उत्तरी तट की सहायक नदी है?",
+    "options": [
+      "सोन / Son",
+      "गंडक / Gandak",
+      "केन / Ken",
+      "बेतवा / Betwa"
+    ],
+    "answer": 2,
+    "explanation": "गंडक नदी गंगा के उत्तरी तट की सहायक नदी है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "c91e8f8d7bc6",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "मंगल ग्रह पर सबसे ऊंचा पर्वत कौन सा है?",
+    "options": [
+      "विन्सन मासिफ / Vinson Massif",
+      "एवरेस्ट / Everest",
+      "नंदा देवी / Nanda Devi",
+      "ओलंपस मॉन्स / Olympus Mons"
+    ],
+    "answer": 4,
+    "explanation": "ओलंपस मॉन्स मंगल ग्रह का सबसे ऊंचा पर्वत है।",
+    "topic": "Geography"
+  },
+  {
+    "id": "9eafef0db125",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.4 पार्थना कहाँ स्थित है?\nWhere is the Parthanan located?",
+    "options": [
+      "गीजा / Giza",
+      "टोक्यो / Tokyo",
+      "मास्को / Moscow",
+      "एथेंस / Athens"
+    ],
+    "answer": 3,
+    "explanation": "पार्थना मास्को में स्थित है।",
+    "topic": "History"
+  },
+  {
+    "id": "4cf8e411bb9a",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.1 When was the new Enfield Rifle with greased cartridges introduced in the British Indian Army?\nब्रिटिश भारतीय सेना में चर्बी लगे कारतूसों वाली नई एनफील्ड राइफल कब शामिल की गई थी?",
+    "options": [
+      "November 1856 / नवंबर 1856",
+      "December 1856 / दिसंबर 1856",
+      "January 1857 / जनवरी 1857",
+      "February 1857 / फरवरी 1857"
+    ],
+    "answer": 2,
+    "explanation": "चर्बी लगे कारतूसों वाली नई एनफील्ड राइफल दिसंबर 1856 में शामिल की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "2af94822e87a",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "2. The founder of the Indian National Congress was _________.\nभारतीय राष्ट्रीय कांग्रेस के संस्थापक एक _________ थे.",
+    "options": [
+      "Commander / कमांडर",
+      "Social Worker / सामाजिक कार्यकर्ता",
+      "Scientist / वैज्ञानिक",
+      "Civil Servant / सिविल सेवक"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस के संस्थापक ए.ओ. ह्यूम एक सिविल सेवक थे।",
+    "topic": "History"
+  },
+  {
+    "id": "f56d353cf2ba",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.3 गदर पार्टी की स्थापना कहाँ की गई थी?\nWhere was the Gadar Party established?",
+    "options": [
+      "अफगानिस्तान / Afghanistan",
+      "म्यांमार / Myanmar",
+      "इंग्लैंड / England",
+      "संयुक्त राज्य अमेरिका / United States of America"
+    ],
+    "answer": 4,
+    "explanation": "गदर पार्टी की स्थापना 1913 में संयुक्त राज्य अमेरिका के सैन फ्रांसिस्को में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "07387bae2201",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.4 भारतीय राष्ट्रीय कांग्रेस की स्थापना किसने की थी?\nWho was the founder of Indian National Congress?",
+    "options": [
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
+      "ए.ओ. ह्यूम / A.O. Hume",
+      "दादा भाई नौरोजी / Dadabhai Naoroji",
+      "सुरेंद्रनाथ बनर्जी / Surendranath Banerjee"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस की स्थापना ए.ओ. ह्यूम ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b25923d63e65",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.5 मंगल पांडे का संबंध किस विद्रोह से है?\nWith which uprising is Mangal Pandey associated?",
+    "options": [
+      "Barrackpore / बैरकपुर",
+      "Meerut / मेरठ",
+      "Delhi / दिल्ली",
+      "None of these / इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "मंगल पांडे का संबंध बैरकपुर छावनी से था।",
+    "topic": "History"
+  },
+  {
+    "id": "7d86ed7d181a",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "6. When was Indian National Congress set up?\nभारतीय राष्ट्रीय कांग्रेस की स्थापना कब हुई थी?",
+    "options": [
+      "1888",
+      "1887",
+      "1886",
+      "1885"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "00ae6d354053",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.7 मुजफ्फरपुर में किंग्सफोर्ड की हत्या का प्रयास कब किया गया था?\nWhen did the attempt of murder of Kingsford was made at Muzaffarpur?",
+    "options": [
+      "1908",
+      "1909",
+      "1907",
+      "1911"
+    ],
+    "answer": 1,
+    "explanation": "मुजफ्फरपुर में किंग्सफोर्ड की हत्या का प्रयास 1908 में किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "cb5d7381223e",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.8 अखिल भारतीय मुस्लिम लीग की स्थापना किसने की थी?\nWho founded the All India Muslim League?",
+    "options": [
+      "सर सैयद अहमद खान / Sir Syed Ahmed Khan",
+      "नवाब सलीमुल्लाह खान / Nawab Salimullah Khan",
+      "मोहम्मद अली जिन्ना / Muhammad Ali Jinnah",
+      "लाला लाजपत राय / Lala Lajpat Rai"
+    ],
+    "answer": 2,
+    "explanation": "अखिल भारतीय मुस्लिम लीग की स्थापना नवाब सलीमुल्लाह खान ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "f944dd6d86f3",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.9 Symbol of 1857 Independence struggle was _________.\n1857 के स्वतंत्रता संग्राम का प्रतीक था _________.",
+    "options": [
+      "Lotus and Chapattis / कमल और चपाती",
+      "Eagle / ईगल",
+      "Scarf / दुपट्टा",
+      "Two swords / दो तलवारें"
+    ],
+    "answer": 1,
+    "explanation": "1857 के स्वतंत्रता संग्राम का प्रतीक कमल और चपाती था।",
+    "topic": "History"
+  },
+  {
+    "id": "3c8ec549d832",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "10. Indian National Congress was established by _________.\nभारतीय राष्ट्रीय कांग्रेस की स्थापना _________ द्वारा की गई थी.",
+    "options": [
+      "Annie Besant / एनी बेसेंट",
+      "W.C. Banerjee / डब्ल्यू.सी. बनर्जी",
+      "Surendra Nath Banerjee / सुरेंद्र नाथ बनर्जी",
+      "A.O. Hume / ए.ओ. ह्यूम"
+    ],
+    "answer": 4,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस की स्थापना ए.ओ. ह्यूम द्वारा की गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "583ccc4e8bcf",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.11 मुस्लिम लीग की स्थापना कब हुई थी?\nWhen was the Muslim League founded?",
+    "options": [
+      "1906",
+      "1905",
+      "1901",
+      "1903"
+    ],
+    "answer": 1,
+    "explanation": "मुस्लिम लीग की स्थापना 1906 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "71537aa56d47",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.12 अभिनव भारत सोसाइटी की स्थापना किसने की थी?\nWho founded the Abhinav Bharat Society?",
+    "options": [
+      "वीर सावरकर / Veer Savarkar",
+      "लोकमान्य तिलक / Lokmanya Tilak",
+      "बिपिन चंद्र पाल / Bipin Chandra Pal",
+      "चंद्रशेखर आजाद / Chandrashekhar Azad"
+    ],
+    "answer": 1,
+    "explanation": "अभिनव भारत सोसाइटी की स्थापना वीर सावरकर ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "f2626c70e718",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.13 Which one of the following centres of the uprising of 1857 was recaptured by the English?\n1857 के विद्रोह के निम्नलिखित केंद्रों में से किस पर अंग्रेजों ने पुनः कब्जा कर लिया था?",
+    "options": [
+      "Ranchi / रांची",
+      "Meerut / मेरठ",
+      "Delhi / दिल्ली",
+      "Kanpur / कानपुर"
+    ],
+    "answer": 3,
+    "explanation": "अंग्रेजों ने दिल्ली पर पुनः कब्जा कर लिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "54e6287623f1",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "14. The precursor of Indian National Congress was _________.\nभारतीय राष्ट्रीय कांग्रेस के अग्रदूत _________ थे.",
+    "options": [
+      "Indian League / इंडियन लीग",
+      "Indian National Union / भारतीय राष्ट्रीय संघ",
+      "Indian Association / इंडियन एसोसिएशन",
+      "British Indian Association / ब्रिटिश इंडियन एसोसिएशन"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस के अग्रदूत इंडियन एसोसिएशन थे।",
+    "topic": "History"
+  },
+  {
+    "id": "7d1d5c97be43",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.15 कौन सा अधिनियम मोंटागु-चेम्सफोर्ड सुधार के नाम से जाना जाता है?\nWhich act is known as Montagu-Chelmsford reforms?",
+    "options": [
+      "भारतीय स्वतंत्रता अधिनियम, 1947 / Indian Independence Act, 1947",
+      "भारत सरकार अधिनियम, 1919 / Government Act, 1919",
+      "पिट्स इंडिया एक्ट, 1784 / Pits India Act, 1784",
+      "चार्टर अधिनियम, 1813 / Charter Act, 1813"
+    ],
+    "answer": 2,
+    "explanation": "भारत सरकार अधिनियम, 1919 को मोंटागु-चेम्सफोर्ड सुधार के नाम से जाना जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "37c94bf92d7e",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.16 स्वराज पार्टी की स्थापना किसने की थी?\nWho founded the Swaraj Party?",
+    "options": [
+      "सुभाष चंद्र बोस और भगत सिंह / Subhash Chandra Bose and Bhagat Singh",
+      "महात्मा गांधी और सरदार पटेल / Mahatma Gandhi and Sardar Patel",
+      "मोतीलाल नेहरू और चितरंजन दास / Motilal Nehru and Chittaranjan Das",
+      "लाला लाजपत राय और गोपाल कृष्ण गोखले / Lala Lajpat Rai and Gopal Krishna Gokhale"
+    ],
+    "answer": 3,
+    "explanation": "स्वराज पार्टी की स्थापना मोतीलाल नेहरू और चितरंजन दास ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "db9ca400c9a2",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.17 Who among the following was the leader of the revolt during 1857 at Bareilly?\nनिम्नलिखित में से कौन 1857 के दौरान बरेली में विद्रोह का नेता था?",
+    "options": [
+      "Khan Bahadur / खान बहादुर",
+      "Kunwar Singh / कुंवर सिंह",
+      "Maulvi Ahmad Shah / मौलवी अहमद शाह",
+      "Virzis Qadir / विरजिस कादिर"
+    ],
+    "answer": 1,
+    "explanation": "बरेली में विद्रोह का नेता खान बहादुर था।",
+    "topic": "History"
+  },
+  {
+    "id": "9dd703679661",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "18. How many representatives took part in the First Session of the Indian National Congress?\nभारतीय राष्ट्रीय कांग्रेस के प्रथम सत्र में कितने प्रतिनिधियों ने भाग लिया था?",
+    "options": [
+      "82",
+      "72",
+      "62",
+      "52"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस के प्रथम सत्र में 72 प्रतिनिधियों ने भाग लिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "0206f6620861",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.19 निम्नलिखित में से किस अधिवेशन में कांग्रेस का विभाजन हुआ?\nThe split of Congress occurred in which of the following sessions?",
+    "options": [
+      "कराची सत्र 1934 / Karachi Session 1934",
+      "लाहौर अधिवेशन 1927 / Lahore Session 1927",
+      "कानपुर अधिवेशन 1922 / Kanpur Session 1922",
+      "सूरत अधिवेशन 1907 / Surat Session 1907"
+    ],
+    "answer": 4,
+    "explanation": "कांग्रेस का विभाजन सूरत अधिवेशन 1907 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "15a8406db0a0",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.20 इंडियन एसोसिएशन की स्थापना किसने की थी?\nWho founded the Indian Association?",
+    "options": [
+      "रविंद्रनाथ टैगोर / Rabindranath Tagore",
+      "दादा भाई नौरोजी / Dadabhai Naoroji",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "सुरेंद्रनाथ बनर्जी / Surendranath Banerjee"
+    ],
+    "answer": 4,
+    "explanation": "इंडियन एसोसिएशन की स्थापना सुरेंद्रनाथ बनर्जी ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "927a7858f3c9",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.21 The Revolutionary woman who led the Revolution of 1857 in Oudh was\nनिम्नलिखित में से कौन 1857 के दौरान बरेली में विद्रोह का नेता था?",
+    "options": [
+      "Lakshmi Bai / लक्ष्मी बाई",
+      "Ahilya Bai / अहिल्या बाई",
+      "Aruna Asaf Ali / अरुणा आसफ अली",
+      "Begum Hazrat Mahal / बेगम हजरत महल"
+    ],
+    "answer": 4,
+    "explanation": "अवध में 1857 के विद्रोह का नेतृत्व बेगम हजरत महल ने किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "4d5818b8c7bf",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "22. The first conference of Indian National Congress held at _________.\nभारतीय राष्ट्रीय कांग्रेस का पहला सम्मेलन _________ में आयोजित हुआ.",
+    "options": [
+      "Pune / पुणे",
+      "Mumbai / मुंबई",
+      "Lahore / लाहौर",
+      "Kolkata / कोलकाता"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस का पहला सम्मेलन मुंबई में आयोजित हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "a53de4a11291",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.13 1909 में भारतीय राष्ट्रीय कांग्रेस के लाहौर अधिवेशन की अध्यक्षता निम्नलिखित में से किसने की?\nWho among the following presided over the Lahore Session of Indian National Congress in 1909?",
+    "options": [
+      "दादाभाई नौरोजी / Dadabhai Naoroji",
+      "रासबिहारी घोष / Rashbihari Ghosh",
+      "मदन मोहन मालवीय / Madan Mohan Malaviya",
+      "बिशन नारायण दार / Bishan Narayan Dar"
+    ],
+    "answer": 3,
+    "explanation": "1909 के लाहौर अधिवेशन की अध्यक्षता मदन मोहन मालवीय ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "d400f99357d4",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.24 होमरूल लीग की स्थापना किसने की थी?\nWho founded the Home Rule League?",
+    "options": [
+      "एनी बेसेंट और बाल गंगाधर तिलक / Annie Besant and Bal Gangadhar Tilak",
+      "महात्मा गांधी और सुभाष चंद्र बोस / Mahatma Gandhi and Subhash Chandra Bose",
+      "लाला लाजपत राय और चितरंजन दास / Lala Lajpat Rai and Chittaranjan Das",
+      "दादा भाई नौरोजी और सुरेंद्रनाथ बनर्जी / Dadabhai Naoroji and Surendranath Banerjee"
+    ],
+    "answer": 1,
+    "explanation": "होमरूल लीग की स्थापना एनी बेसेंट और बाल गंगाधर तिलक ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "62d7b202e764",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.25 Who among the following was the leader of the 1857 uprising at Allahabad?\nनिम्नलिखित में से कौन इलाहाबाद में 1857 के विद्रोह का नेता था?",
+    "options": [
+      "Nana Saheb / नाना साहब",
+      "Azimullah / अजीमुल्लाह",
+      "Tatya Tope / तात्या टोपे",
+      "Maulvi Liyaqat Ali / मौलवी लियाकत अली"
+    ],
+    "answer": 4,
+    "explanation": "इलाहाबाद में 1857 के विद्रोह का नेतृत्व मौलवी लियाकत अली ने किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "749f9d524619",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "26. Who was the first President of the Indian National Congress?\nभारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष कौन थे?",
+    "options": [
+      "A.O. Hume / ए.ओ. ह्यूम",
+      "Dadabhai Naoroji / दादाभाई नौरोजी",
+      "W.C. Banerjee / डब्ल्यू.सी. बनर्जी",
+      "None of the above / उपरोक्त में से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष डब्ल्यू.सी. बनर्जी थे।",
+    "topic": "History"
+  },
+  {
+    "id": "161dd2f604a1",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.27 कांग्रेस के उदारवादी नेतृत्व का काल कौन सा था?\nWhich was the period of Moderate leadership of Congress?",
+    "options": [
+      "1885-1905",
+      "1885-1906",
+      "1885-1920",
+      "1885-1947"
+    ],
+    "answer": 1,
+    "explanation": "कांग्रेस के उदारवादी नेतृत्व का काल 1885-1905 था।",
+    "topic": "History"
+  },
+  {
+    "id": "dd575d148d29",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.28 हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (HSRA) की स्थापना किसने की थी?\nWho founded the Hindustan Socialist Republican Association (HSRA)?",
+    "options": [
+      "भगत सिंह और चंद्रशेखर आजाद / Bhagat Singh and Chandrashekhar Azad",
+      "सुभाष चंद्र बोस और जयप्रकाश नारायण / Subhash Chandra Bose and Jayaprakash Narayan",
+      "वीर सावरकर और बाल गंगाधर तिलक / Veer Savarkar and Bal Gangadhar Tilak",
+      "महात्मा गांधी और नेहरू / Mahatma Gandhi and Nehru"
+    ],
+    "answer": 1,
+    "explanation": "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन की स्थापना भगत सिंह और चंद्रशेखर आजाद ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "bf363c8d51c5",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.29 Who was the commander in chief of Nana Saheb?\nनाना साहब का प्रधान सेनापति कौन था?",
+    "options": [
+      "Azimullah / अजीमुल्लाह",
+      "Birjis qadir / बिरजिस कादिर",
+      "Tatya Tope / तात्या टोपे",
+      "None of these / इनमें से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "नाना साहब का प्रधान सेनापति तात्या टोपे था।",
+    "topic": "History"
+  },
+  {
+    "id": "d50418d15ed3",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "30. First Muslim President of Indian National Congress was _________.\nभारतीय राष्ट्रीय कांग्रेस के पहले मुस्लिम अध्यक्ष _________ थे.",
+    "options": [
+      "Badruddin Tyyabji / बदरुद्दीन तैयबजी",
+      "M.A. Ansari / एम.ए. अंसारी",
+      "Rafi Ahmad Kidwai / रफी अहमद किदवई",
+      "Abul Kalam Azad / अबुल कलाम आजाद"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस के पहले मुस्लिम अध्यक्ष बदरुद्दीन तैयबजी थे।",
+    "topic": "History"
+  },
+  {
+    "id": "f5d87253b303",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.31 कांग्रेस के गरम दल का काल कौन सा था?\nWhich was the period of Extremist leadership of Congress?",
+    "options": [
+      "1885-1910",
+      "1905-1920",
+      "1905-1907",
+      "1900-1920"
+    ],
+    "answer": 2,
+    "explanation": "कांग्रेस के गरम दल का काल 1905-1920 था।",
+    "topic": "History"
+  },
+  {
+    "id": "902ef15828d7",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.32 भारतीय समाज पार्टी की स्थापना किसने की थी?\nWho founded the Indian Society Party?",
+    "options": [
+      "महात्मा गांधी / Mahatma Gandhi",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "लाला हरदयाल / Lala Hardayal",
+      "सुभाष चंद्र बोस / Subhash Chandra Bose"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय समाज पार्टी की स्थापना लाला हरदयाल ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "057fa2b75c83",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.33 With reference to the 'revolt of 1857' who of the following was betrayed by 'friend' captured and put to death by the British?\n1857 के विद्रोह के संदर्भ में निम्नलिखित में से किसको 'मित्र' ने धोखा दिया था जिसे अंग्रेजों ने पकड़ लिया और मौत की सजा दे दी?",
+    "options": [
+      "Nana Saheb / नाना साहब",
+      "Kunwar Singh / कुंवर सिंह",
+      "Khan bahadur khan / खान बहादुर खान",
+      "Tatya Tope / तात्या टोपे"
+    ],
+    "answer": 4,
+    "explanation": "तात्या टोपे को उनके मित्र ने धोखा दिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "fcba4b9d6501",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "34. The Indian National Congress was established during the viceroyalty of _________.\nभारतीय राष्ट्रीय कांग्रेस की स्थापना _________ के वायसराय काल के दौरान हुई थी.",
+    "options": [
+      "Lord Dufferin / लॉर्ड डफरिन",
+      "Lord Elgin II / लॉर्ड एल्गिन द्वितीय",
+      "Lord Lytton / लॉर्ड लिटन",
+      "Lord Ripon / लॉर्ड रिपन"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस की स्थापना लॉर्ड डफरिन के वायसराय काल के दौरान हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "600f5be33f8e",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.35 सूरत अधिवेशन के समय भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन थे?\nWho was the president of Indian National Congress at the time of Surat Session?",
+    "options": [
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
+      "बिपिन चंद्र पाल / Bipin Chandra Pal",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "रासबिहारी घोष / Rash Behari Bose"
+    ],
+    "answer": 4,
+    "explanation": "सूरत अधिवेशन के समय भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष रासबिहारी घोष थे।",
+    "topic": "History"
+  },
+  {
+    "id": "e2a3f5404cdc",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.36 गदर पार्टी की स्थापना कहाँ हुई थी?\nWhere was the Gadar Party founded?",
+    "options": [
+      "भारत / India",
+      "अमेरिका / USA",
+      "कनाडा / Canada",
+      "इंग्लैंड / England"
+    ],
+    "answer": 2,
+    "explanation": "गदर पार्टी की स्थापना अमेरिका में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b34684e3cdd2",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.37 Who was the leader of revolutionaries in Bihar during the revolt of 1857?\n1857 के विद्रोह के दौरान बिहार में क्रांतिकारियों का नेता कौन था?",
+    "options": [
+      "Namdar Khan / नामदार खान",
+      "Babu Kunwar Singh / बाबू कुंवर सिंह",
+      "Birsa Munda / बिरसा मुंडा",
+      "Shankar Shah / शंकर शाह"
+    ],
+    "answer": 2,
+    "explanation": "1857 के विद्रोह के दौरान बिहार में क्रांतिकारियों का नेता बाबू कुंवर सिंह थे।",
+    "topic": "History"
+  },
+  {
+    "id": "6575ed0eec5b",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "38. Who among the following was the youngest person to become the President of the Indian National Congress?\nनिम्नलिखित में से कौन भारतीय राष्ट्रीय कांग्रेस का अध्यक्ष बनने वाला सबसे कम उम्र का व्यक्ति था?",
+    "options": [
+      "Bhupendra Nath Bose / भूपेन्द्र नाथ बोस",
+      "Anand Mohan Bose / आनंद मोहन बोस",
+      "Abul Kalam Azad / अबुल कलाम आजाद",
+      "Jawaharlal Nehru / जवाहरलाल नेहरू"
+    ],
+    "answer": 3,
+    "explanation": "अबुल कलाम आजाद भारतीय राष्ट्रीय कांग्रेस का अध्यक्ष बनने वाले सबसे कम उम्र के व्यक्ति थे।",
+    "topic": "History"
+  },
+  {
+    "id": "ff82ac8c6bd1",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.39 1907 का कांग्रेस अधिवेशन किस नदी के तट पर हुआ था?\nThe Session of Congress of 1907 was held at the bank of which river?",
+    "options": [
+      "साबरमती / Sabarmati",
+      "लूनी / Looni",
+      "ताप्ती / Tapti",
+      "नर्मदा / Narmada"
+    ],
+    "answer": 3,
+    "explanation": "1907 का कांग्रेस अधिवेशन ताप्ती नदी के तट पर हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "abf93fe4ae1b",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.40 इंडियन नेशनल आर्मी (INA) किसने बनाई थी?\nWho formed the Indian National Army (INA)?",
+    "options": [
+      "महात्मा गांधी / Mahatma Gandhi",
+      "नेताजी सुभाष चंद्र बोस / Netaji Subhash Chandra Bose",
+      "भगत सिंह / Bhagat Singh",
+      "चंद्रशेखर आजाद / Chandrashekhar Azad"
+    ],
+    "answer": 2,
+    "explanation": "इंडियन नेशनल आर्मी नेताजी सुभाष चंद्र बोस ने बनाई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "28850950c12b",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.41 Modern Historian, who called the revolt of 1857 as the first Independence war was?\nआधुनिक इतिहासकार, जिसने 1857 के विद्रोह को प्रथम स्वतंत्रता संग्राम कहा था?",
+    "options": [
+      "Dr R C Majumdar / डॉ आर सी मजूमदार",
+      "Dr S N Sensation / डॉ एस एन सेंसेशन",
+      "V D Savarkar / वी डी सावरकर",
+      "Ashok Mehta / अशोक मेहता"
+    ],
+    "answer": 3,
+    "explanation": "वी डी सावरकर ने 1857 के विद्रोह को प्रथम स्वतंत्रता संग्राम कहा था।",
+    "topic": "History"
+  },
+  {
+    "id": "f89e666ad5fb",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.42 निम्नलिखित में से किसने 1909 में भारतीय राष्ट्रीय कांग्रेस के लाहौर अधिवेशन की अध्यक्षता की थी?\nWho among the following presided over the Lahore session of the Indian National Congress in 1909?",
+    "options": [
+      "दादाभाई नौरोजी / Dadabhai Naoroji",
+      "रासबिहारी घोष / Rashbihari Bose",
+      "मदन मोहन मालवीय / Madan Mohan Malviya",
+      "बिशन नारायण दार / Bishan Narayan Dar"
+    ],
+    "answer": 3,
+    "explanation": "1909 के लाहौर अधिवेशन की अध्यक्षता मदन मोहन मालवीय ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "d49e41a1e41b",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.43 भारत के सबसे कम उम्र के क्रांतिकारी स्वतंत्रता सेनानियों में से एक खुदीराम बोस को कब फांसी दी गई?\nWhen was Khudiram Bose, one of India's youngest revolutionary freedom fighters, hanged?",
+    "options": [
+      "1906",
+      "1907",
+      "1908",
+      "1909"
+    ],
+    "answer": 3,
+    "explanation": "खुदीराम बोस को 1908 में फांसी दी गई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "10bd9aed49d1",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.44 ब्राह्म समाज की स्थापना किसने की थी?\nWho founded the Brahmo Samaj?",
+    "options": [
+      "राजा राम मोहन राय / Raja Ram Mohan Roy",
+      "महात्मा गांधी / Mahatma Gandhi",
+      "दयानंद सरस्वती / Dayanand Saraswati",
+      "स्वामी विवेकानंद / Swami Vivekananda"
+    ],
+    "answer": 1,
+    "explanation": "ब्राह्म समाज की स्थापना राजा राम मोहन राय ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "2c96e0f007d7",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.45 When did Queen Victoria declared the taking over of Indian administration under British crown?\nमहारानी विक्टोरिया ने भारतीय प्रशासन को ब्रिटिश ताज के अधीन लेने की घोषणा कब की?",
+    "options": [
+      "1st November 1858 / 1 नवंबर 1858",
+      "31st December 1858 / 31 दिसंबर 1858",
+      "6th January 1858 / 6 जनवरी 1858",
+      "17th November 1859 / 17 नवंबर 1859"
+    ],
+    "answer": 3,
+    "explanation": "महारानी विक्टोरिया ने 6 जनवरी 1858 को भारतीय प्रशासन को ब्रिटिश ताज के अधीन लेने की घोषणा की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "184cec0ef7c8",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.46 निम्नलिखित में से किस अधिवेशन में कांग्रेस दो भागों (नरम दल और गरम दल) में विभाजित हो गयी थी?\nIn which of the following sessions, Congress was divided into two parts (moderate party and extremist party)?",
+    "options": [
+      "सूरत अधिवेशन / Surat session",
+      "नागपुर अधिवेशन / Nagpur session",
+      "बॉम्बे अधिवेशन / Bombay session",
+      "इलाहाबाद अधिवेशन / Allahabad session"
+    ],
+    "answer": 1,
+    "explanation": "कांग्रेस का विभाजन सूरत अधिवेशन में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "84b8acd6a47b",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.47 ब्रिटेन को आर्थिक हानि पहुँचाने और भारत के लोगों के लिये रोजगार सृजन करने के लिये स्वदेशी आंदोलन कब शुरू किया गया था?\nWhen was the Swadeshi movement started to cause economic loss to Britain and to create employment for the people of India?",
+    "options": [
+      "1903",
+      "1905",
+      "1907",
+      "1909"
+    ],
+    "answer": 2,
+    "explanation": "स्वदेशी आंदोलन 1905 में शुरू किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "9b921d38b9eb",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.48 आर्य समाज की स्थापना किसने की थी?\nWho founded the Arya Samaj?",
+    "options": [
+      "सुभाष चंद्र बोस / Subhash Chandra Bose",
+      "राजा राम मोहन राय / Raja Ram Mohan Roy",
+      "स्वामी दयानंद सरस्वती / Swami Dayanand Saraswati",
+      "लाला लाजपत राय / Lala Lajpat Rai"
+    ],
+    "answer": 3,
+    "explanation": "आर्य समाज की स्थापना स्वामी दयानंद सरस्वती ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "28ef7a06a388",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.49 निम्नलिखित में से कौन सा स्थान 1857 की क्रांति का केंद्र नहीं था?\nWhich amongst the following place was not a centre of the Revolution of 1857?",
+    "options": [
+      "अजमेर / Ajmer",
+      "जयपुर / Jaipur",
+      "नीमच / Neemuch",
+      "आउवा / Auwa"
+    ],
+    "answer": 2,
+    "explanation": "जयपुर 1857 की क्रांति का केंद्र नहीं था।",
+    "topic": "History"
+  },
+  {
+    "id": "d41d40ffbab6",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.50 निम्नलिखित में से कौन पहला ब्रिटिश था जिसने भारतीय राष्ट्रीय कांग्रेस की अध्यक्षता की थी?\nWho among the following was the first Britisher to preside over the Indian National Congress?",
+    "options": [
+      "जॉर्ज यूल / George Yule",
+      "विलियम वेडरबर्न / William Wedderburn",
+      "अल्फ्रेड वेब / Alfred Webb",
+      "हेनरी कॉटन / Henry Cotton"
+    ],
+    "answer": 1,
+    "explanation": "जॉर्ज यूल पहले ब्रिटिश थे जिन्होंने भारतीय राष्ट्रीय कांग्रेस की अध्यक्षता की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "dba1a0a2f13a",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.51 1857 का विद्रोह किस कवि ने देखा था?\nThe revolt of 1857 was witnessed by the poet",
+    "options": [
+      "मीर तकी मीर / Mir taqi Mir",
+      "जौक / Zauq",
+      "गालिब / Ghalib",
+      "इकबाल / Iqbal"
+    ],
+    "answer": 3,
+    "explanation": "1857 का विद्रोह गालिब ने देखा था।",
+    "topic": "History"
+  },
+  {
+    "id": "b6c563c1b599",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.52 इंडियन प्रेस एसोसिएशन की स्थापना किसने की थी?\nWho founded the Indian Press Association?",
+    "options": [
+      "सुरेंद्रनाथ बनर्जी / Surendranath Banerjee",
+      "दादा भाई नौरोजी / Dadabhai Naoroji",
+      "महात्मा गांधी / Mahatma Gandhi",
+      "रविंद्रनाथ टैगोर / Rabindranath Tagore"
+    ],
+    "answer": 1,
+    "explanation": "इंडियन प्रेस एसोसिएशन की स्थापना सुरेंद्रनाथ बनर्जी ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "b20a164c058f",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.53 भारतीय राष्ट्रीय आंदोलन 1905-1917 की अवधि को कहा जाता है-\nThe period of Indian National Movement 1905-1917 is called -",
+    "options": [
+      "उदारवादी चरण / Liberal Phase",
+      "उग्रवादी चरण / Extremist Phase",
+      "गांधी युग / Gandhi Era",
+      "इनमें से कोई नहीं / None of these"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय राष्ट्रीय आंदोलन 1905-1917 की अवधि को उग्रवादी चरण कहा जाता है।",
+    "topic": "History"
+  },
+  {
+    "id": "4eea0df9badd",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.54 भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में पूर्ण स्वराज के लिये प्रस्ताव पारित किया गया था?\nIn which session of the Indian National Congress was the resolution for complete Swaraj passed?",
+    "options": [
+      "मद्रास अधिवेशन / Madras session",
+      "कलकत्ता अधिवेशन / Calcutta session",
+      "लाहौर अधिवेशन / Lahore session",
+      "दिल्ली अधिवेशन / Delhi session"
+    ],
+    "answer": 3,
+    "explanation": "पूर्ण स्वराज के लिए प्रस्ताव लाहौर अधिवेशन में पारित किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "1662f5cedd27",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.55 भारत में शिक्षित मध्यम वर्ग ने -\nThe educated middle class in India",
+    "options": [
+      "1857 के विद्रोह का विरोध किया / opposed the revolt of 1857",
+      "1857 के विद्रोह का समर्थन किया / supported the revolt of 1857",
+      "1857 के विद्रोह के प्रति तटस्थ रहे / remained neutral to the revolt of 1857",
+      "देशी शासकों के खिलाफ लड़ाई लड़ी / fought against native rulers"
+    ],
+    "answer": 3,
+    "explanation": "भारत में शिक्षित मध्यम वर्ग 1857 के विद्रोह के प्रति तटस्थ रहे थे।",
+    "topic": "History"
+  },
+  {
+    "id": "0620cd72c4e5",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.56 यंग बंगाल मूवमेंट किसने शुरू किया?\nWho started the Young Bengal Movement?",
+    "options": [
+      "बंकिम चंद्र चट्टोपाध्याय / Bankim Chandra Chattopadhyay",
+      "राजा राम मोहन राय / Raja Ram Mohan Roy",
+      "हेनरी विवियन डेरोजियो / Henry Vivian Derozio",
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak"
+    ],
+    "answer": 3,
+    "explanation": "यंग बंगाल मूवमेंट हेनरी विवियन डेरोजियो ने शुरू किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "cecbe81865ff",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.57 बंगाल विभाजन के समय भारत में गवर्नर जनरल कौन था?\nWho was the Governor General of India at the time of Partition of Bengal?",
+    "options": [
+      "डलहौजी / Dalhousie",
+      "कैनिंग / Canning",
+      "कर्जन / Curzon",
+      "माउंटबेटन / Mountbeton"
+    ],
+    "answer": 3,
+    "explanation": "बंगाल विभाजन के समय भारत में गवर्नर जनरल कर्जन था।",
+    "topic": "History"
+  },
+  {
+    "id": "da2cdb1b4701",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.58 भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में वंदे मातरम को पहली बार गाया गया था?\nIn which session of the Indian National Congress was Vande Mataram sung for the first time?",
+    "options": [
+      "1887 का मद्रास अधिवेशन / Madras session of 1887",
+      "1883 का इलाहाबाद अधिवेशन / Allahabad session of 1883",
+      "1907 का सूरत अधिवेशन / Surat session of 1907",
+      "1896 का कलकत्ता अधिवेशन / Calcutta session of 1896"
+    ],
+    "answer": 4,
+    "explanation": "वंदे मातरम को पहली बार 1896 के कलकत्ता अधिवेशन में गाया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "a95f4fa464ac",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.59 1857 के विद्रोह के दौरान भारत का गवर्नर जनरल कौन था?\nWho was the Governor General of India during the revolt of 1857?",
+    "options": [
+      "डलहौजी / Dalhousie",
+      "मिंटो / Minto",
+      "कैनिंग / Canning",
+      "विलियम बेंटिक / William Bentinck"
+    ],
+    "answer": 3,
+    "explanation": "1857 के विद्रोह के दौरान भारत का गवर्नर जनरल कैनिंग था।",
+    "topic": "History"
+  },
+  {
+    "id": "d207272880f7",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.60 द सर्वेंट्स ऑफ इंडिया सोसाइटी किसने स्थापित की थी?\nWho founded the Servants of India Society?",
+    "options": [
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "महात्मा गांधी / Mahatma Gandhi",
+      "सुभाष चंद्र बोस / Subhash Chandra Bose",
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak"
+    ],
+    "answer": 1,
+    "explanation": "द सर्वेंट्स ऑफ इंडिया सोसाइटी गोपाल कृष्ण गोखले ने स्थापित की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "d55448df885d",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.61 बंगाल विभाजन किस वर्ष में हुआ था?\nIn which year did the Partition of Bengal take place?",
+    "options": [
+      "1905",
+      "1906",
+      "1911",
+      "1915"
+    ],
+    "answer": 1,
+    "explanation": "बंगाल विभाजन 1905 में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "4b5d0ae9d0b9",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.62 स्वतंत्रता के बाद जयपुर में आयोजित भारतीय राष्ट्रीय कांग्रेस अधिवेशन के अध्यक्ष कौन थे?\nWho was the President of the Indian National Congress session held in Jaipur after independence?",
+    "options": [
+      "पंडित जवाहरलाल नेहरू / Pandit Jawaharlal Nehru",
+      "आचार्य जे बी कृपलानी / Acharya J.B. Kripalani",
+      "डॉ. पट्टाभि सीतारमैय्या / Dr. Pattabhi Sitaramayya",
+      "सरोजिनी नायडू / Sarojini Naidu"
+    ],
+    "answer": 3,
+    "explanation": "स्वतंत्रता के बाद जयपुर में आयोजित भारतीय राष्ट्रीय कांग्रेस अधिवेशन के अध्यक्ष डॉ. पट्टाभि सीतारमैय्या थे।",
+    "topic": "History"
+  },
+  {
+    "id": "8a9aab8f06ad",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.63 1857 के विद्रोह के समय बैरकपुर में ब्रिटिश कमांडिंग ऑफिसर कौन था?\nAt the time of revolt of 1857 who was the British Commanding Officer at Barrackpore?",
+    "options": [
+      "हेनरी लॉरेंस / Henry Lawrence",
+      "कर्नल फिनिस / Colonel Finnis",
+      "हर्सी / Hearsey",
+      "सर ह्यू व्हीलर / Sir Hugh Wheeler"
+    ],
+    "answer": 2,
+    "explanation": "1857 के विद्रोह के समय बैरकपुर में ब्रिटिश कमांडिंग ऑफिसर कर्नल फिनिस था।",
+    "topic": "History"
+  },
+  {
+    "id": "ee2e773d9943",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.65 सूरत विभाजन भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में हुआ?\nIn which session of the Indian National Congress did the Surat split occur?",
+    "options": [
+      "1905",
+      "1906",
+      "1907",
+      "1908"
+    ],
+    "answer": 3,
+    "explanation": "सूरत विभाजन 1907 के अधिवेशन में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "38e146b396de",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.66 सुभाष चंद्र बोस ने कांग्रेस के किस अधिवेशन के बाद इसके अध्यक्ष पद से त्याग पत्र दे दिया था?\nAfter which session of Congress did Subhash Chandra Bose resign from the post of its President?",
+    "options": [
+      "लखनऊ / Lucknow",
+      "त्रिपुरी / Tripuri",
+      "फैजपुर / Faizpur",
+      "कराची / Karachi"
+    ],
+    "answer": 2,
+    "explanation": "सुभाष चंद्र बोस ने त्रिपुरी अधिवेशन के बाद अध्यक्ष पद से त्याग पत्र दे दिया था।",
+    "topic": "History"
+  },
+  {
+    "id": "573fa130251e",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.67 बंगाल विभाजन के पीछे मुख्य उद्देश्य क्या था?\nWhat was the main objective behind the Partition of Bengal?",
+    "options": [
+      "बंगाल का प्रशासनिक सुधार / Administrative reform of Bengal",
+      "कृषकों को सहायता देना / Aid to peasants",
+      "व्यापार का विस्तार करना / Expand trade",
+      "हिंदू और मुसलमानों को विभाजित करना / Divide Hindus and Muslims"
+    ],
+    "answer": 4,
+    "explanation": "बंगाल विभाजन के पीछे मुख्य उद्देश्य हिंदू और मुसलमानों को विभाजित करना था।",
+    "topic": "History"
+  },
+  {
+    "id": "8e33e90bd258",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.68 हिंदू महासभा की स्थापना किसने की थी?\nWho founded the Hindu Mahasabha?",
+    "options": [
+      "लाला लाजपत राय / Lala Lajpat Rai",
+      "सावरकर भाई / Savarkar Brothers",
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
+      "मदन मोहन मालवीय / Madan Mohan Malaviya"
+    ],
+    "answer": 4,
+    "explanation": "हिंदू महासभा की स्थापना मदन मोहन मालवीय ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "bed4f4e13712",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.69 1857 के विद्रोह के दौरान ब्रिटिश प्रधान मंत्री कौन थे?\nWho was the British Prime Minister during the revolt of 1857?",
+    "options": [
+      "चर्चिल / Churchill",
+      "पामर्स्टन / Palmerston",
+      "एटली / Atlee",
+      "ग्लैडस्टोन / Gladstone"
+    ],
+    "answer": 2,
+    "explanation": "1857 के विद्रोह के दौरान ब्रिटिश प्रधान मंत्री पामर्स्टन थे।",
+    "topic": "History"
+  },
+  {
+    "id": "fc2c41996561",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.70 भारतीय राष्ट्रीय कांग्रेस ने 'असहयोग' (non cooperation) का अपना प्रसिद्ध प्रस्ताव 1920 ई. में कहाँ आयोजित अपने अधिवेशन में पारित किया था?\nWhere did the Indian National Congress pass its famous resolution of 'non-cooperation' in its session held in 1920?",
+    "options": [
+      "बम्बई / Bombay",
+      "अमृतसर / Amritsar",
+      "बनारस / Banaras",
+      "कानपुर / Kanpur"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस ने असहयोग का प्रस्ताव बम्बई अधिवेशन में पारित किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "be5e3031ba39",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.71 सूरत विभाजन के दौरान भारत का वायसराय कौन था?\nWho was the Viceroy of India during the Partition of Surat?",
+    "options": [
+      "कर्जन / Curzon",
+      "मिंटो / Minto",
+      "हार्डिंग / Hardinge",
+      "रिपन / Ripon"
+    ],
+    "answer": 2,
+    "explanation": "सूरत विभाजन के दौरान भारत का वायसराय मिंटो था।",
+    "topic": "History"
+  },
+  {
+    "id": "4b2ba18918f5",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.72 इंडियन पीपल्स थिएटर एसोसिएशन की स्थापना कब हुई?\nWhen was the Indian People's Theatre Association founded?",
+    "options": [
+      "1930",
+      "1943",
+      "1919",
+      "1922"
+    ],
+    "answer": 2,
+    "explanation": "इंडियन पीपल्स थिएटर एसोसिएशन की स्थापना 1943 में हुई थी।",
+    "topic": "History"
+  },
+  {
+    "id": "1d1e15ee070c",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.73 1857 के स्वतंत्रता आंदोलन के दौरान किस राजवंश ने ब्रिटिश मैक्सिम का समर्थन किया था?\nWhich dynasty supported British Maxim during 1857 freedom movement?",
+    "options": [
+      "ग्वालियर के सिंधिया / Scindias of Gwalior",
+      "इंदौर के होल्कर / Holkers of Indore",
+      "नागपुर के भोंसले / Bhonsles of Nagpur",
+      "रामगढ़ के लोधी / Lodhis of Ramgarh"
+    ],
+    "answer": 1,
+    "explanation": "1857 के स्वतंत्रता आंदोलन के दौरान ग्वालियर के सिंधिया ने ब्रिटिश मैक्सिम का समर्थन किया था।",
+    "topic": "History"
+  },
+  {
+    "id": "c58459143ef1",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.74 गांधीजी की अध्यक्षता में एकमात्र कांग्रेस अधिवेशन का आयोजन कब किया गया?\nWhen was the only Congress session organized under the chairmanship of Gandhiji?",
+    "options": [
+      "1924",
+      "1925",
+      "1929",
+      "1931"
+    ],
+    "answer": 1,
+    "explanation": "गांधीजी की अध्यक्षता में एकमात्र कांग्रेस अधिवेशन 1924 में आयोजित किया गया था।",
+    "topic": "History"
+  },
+  {
+    "id": "dafe0a6228a3",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.75 बंगाल विभाजन के विरोध में शुरू किया गया आंदोलन क्या कहलाया?\nWhat was the movement against the Partition of Bengal called?",
+    "options": [
+      "होम रूल आंदोलन / Home Rule Movement",
+      "स्वदेशी आंदोलन / Swadeshi Movement",
+      "सविनय अवज्ञा आंदोलन / Civil Disobedience Movement",
+      "खिलाफत आंदोलन / Khilafat Movement"
+    ],
+    "answer": 2,
+    "explanation": "बंगाल विभाजन के विरोध में शुरू किया गया आंदोलन स्वदेशी आंदोलन कहलाया।",
+    "topic": "History"
+  },
+  {
+    "id": "6bb264c9a5fb",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.76 बनारस हिंदू विश्वविद्यालय की स्थापना किसने की थी?\nWho founded Banaras Hindu University?",
+    "options": [
+      "राजा राम मोहन राय / Raja Ram Mohan Roy",
+      "मदन मोहन मालवीय / Madan Mohan Malaviya",
+      "दयानंद सरस्वती / Dayanand Saraswati",
+      "महात्मा गांधी / Mahatma Gandhi"
+    ],
+    "answer": 2,
+    "explanation": "बनारस हिंदू विश्वविद्यालय की स्थापना मदन मोहन मालवीय ने की थी।",
+    "topic": "History"
+  },
+  {
+    "id": "e7f887aa0dd5",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.77 असम में 1857 की क्रांति का नेता निम्नलिखित में से कौन था?\nWho among the following was the leader of the Revolution of 1857 in Assam?",
+    "options": [
+      "दीवान मनीराम दत्ता / Diwan Maniram Dutta",
+      "कंदर्पेश्वर सिंह / Kandarpeshwar Singh",
+      "पुरंदर सिंह / Purandar Singh",
+      "पियाली बरुआ / Piali Barua"
+    ],
+    "answer": 1,
+    "explanation": "असम में 1857 की क्रांति का नेता दीवान मनीराम दत्ता थे।",
+    "topic": "History"
+  },
+  {
+    "id": "2ed3ed38fff4",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.78 भारतीय मूल की पहली विदेशी महिला अध्यक्ष कौन थी जिनकी अध्यक्षता में 1933 भारतीय राष्ट्रीय कांग्रेस का अधिवेशन किया गया?\nWho was the first foreign woman president of Indian origin under whose chairmanship the 1933 session of the Indian National Congress was held?",
+    "options": [
+      "एनी बेसेंट / Anne Besant",
+      "नलिनी सेन गुप्ता / Nalini Sen Gupta",
+      "रोहिणी वर्मा / Rohini Verma",
+      "विजयलक्ष्मी पंडित / Vijay Lakshmi Pandit"
+    ],
+    "answer": 2,
+    "explanation": "भारतीय मूल की पहली विदेशी महिला अध्यक्ष नलिनी सेन गुप्ता थीं।",
+    "topic": "History"
+  },
+  {
+    "id": "6936adc8a6b6",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.79 सूरत अधिवेशन के दौरान कांग्रेस का विभाजन किन दो गुटों में हुआ?\nDuring the Surat session, Congress split into which two groups?",
+    "options": [
+      "हिंदू और मुसलमान / Hindus and Muslims",
+      "दक्षिणपंथी और वामपंथी / Right-wing and Left-wing",
+      "राष्ट्रवादी और उदारवादी / Extremists and Moderates",
+      "युवा और वरिष्ठ / Young and Senior"
+    ],
+    "answer": 3,
+    "explanation": "सूरत अधिवेशन के दौरान कांग्रेस का विभाजन राष्ट्रवादी और उदारवादी गुटों में हुआ था।",
+    "topic": "History"
+  },
+  {
+    "id": "6b626061daf3",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.80 ऑल इंडिया वुमेन कॉन्फ्रेंस की स्थापना किसने की थी?\nWho founded the All India Women's Conference (AIWC)?",
+    "options": [
+      "एनी बेसेंट / Annie Besant",
+      "सरोजिनी नायडू / Sarojini Naidu",
+      "मार्गेट कजिन्स / Margaret Cousins",
+      "कमला नेहरू / Kamala Nehru"
+    ],
+    "answer": 3,
+    "explanation": "ऑल इंडिया वुमेन कॉन्फ्रेंस की स्थापना मार्गेट कजिन्स ने की थी।",
+    "topic": "History"
   }
 ]

@@ -1,30 +1,226 @@
 {
   "8e74bc03d076": {
-    "tries": 1,
-    "why": "arth: Question meaning changed; options do not match source meaning."
+    "tries": 2,
+    "why": "arth: Options do not match source meaning"
   },
-  "f262f57dc780": {
-    "tries": 1,
-    "why": "arth: Translation of bullfight is incorrect and confusing"
-  },
-  "5819d15b1328": {
+  "cff722af908b": {
     "tries": 1,
     "why": "sawal me English shabd"
   },
-  "9184218d95ff": {
+  "8efdd17e67e3": {
     "tries": 1,
-    "why": "arth: Option 1 translation is unnatural; should be swimming/पोहायला किंवा जलतरण"
+    "why": "arth: Question asks for 'when' instead of 'who' (Lord)."
   },
-  "a13a9ec79a02": {
+  "9d1981d80648": {
     "tries": 1,
-    "why": "arth: Option 1 translation is incorrect (Swimming vs Swimming action)"
+    "why": "options repeat"
   },
-  "4b54fc873539": {
-    "tries": 1,
-    "why": "arth: Option 1 translation is incorrect; source says Not bladder/Gall bladder."
-  },
-  "d60139ce6617": {
+  "78d56ff95ed6": {
     "tries": 1,
     "why": "sawal me English shabd"
+  },
+  "bd553ac070c7": {
+    "tries": 1,
+    "why": "arth: अणुसंमेलन (Nuclear meeting) is wrong translation for Nuclear Fusion (अणुसंलयन)."
+  },
+  "9eafef0db125": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "4cf8e411bb9a": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "f56d353cf2ba": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "07387bae2201": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "b25923d63e65": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "00ae6d354053": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "cb5d7381223e": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "f944dd6d86f3": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "583ccc4e8bcf": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "71537aa56d47": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "f2626c70e718": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "7d1d5c97be43": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "37c94bf92d7e": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "db9ca400c9a2": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "0206f6620861": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "15a8406db0a0": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "a53de4a11291": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "d400f99357d4": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "62d7b202e764": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "161dd2f604a1": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "dd575d148d29": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "bf363c8d51c5": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "f5d87253b303": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "057fa2b75c83": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "600f5be33f8e": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "e2a3f5404cdc": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "b34684e3cdd2": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "ff82ac8c6bd1": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "abf93fe4ae1b": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "28850950c12b": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "f89e666ad5fb": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "d49e41a1e41b": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "10bd9aed49d1": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "2c96e0f007d7": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "184cec0ef7c8": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "84b8acd6a47b": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "9b921d38b9eb": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "28ef7a06a388": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "d41d40ffbab6": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "dba1a0a2f13a": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "b20a164c058f": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "4eea0df9badd": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "1662f5cedd27": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "0620cd72c4e5": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "cecbe81865ff": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "da2cdb1b4701": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "a95f4fa464ac": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "d207272880f7": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "d55448df885d": {
+    "tries": 1,
+    "why": "numbers badle"
+  },
+  "4b5d0ae9d0b9": {
+    "tries": 1,
+    "why": "numbers badle"
   }
 }

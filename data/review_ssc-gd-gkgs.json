@@ -624,5 +624,1013 @@
       "video_answer": 2,
       "note": ""
     }
+  },
+  {
+    "id": "18d69b9bbf87",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित का मिलान करें - 1. मिडनाइट चिल्ड्रन 2. द इनहेरिटेंस ऑफ लॉस 3. गॉड ऑफ स्माल थिंग्स 4. द व्हाइट टाइगर",
+    "options": [
+      "i-iii, ii-ii, iii-iv, iv-i",
+      "i-iii, ii-ii, iii-i, iv-iv",
+      "i-iv, ii-ii, iii-iii, iv-i",
+      "i-iii, ii-iv, iii-ii, iv-i"
+    ],
+    "answer": 1,
+    "explanation": "मिडनाइट चिल्ड्रन सलमान रुश्दी, द इनहेरिटेंस ऑफ लॉस किरण देसाई, गॉड ऑफ स्माल थिंग्स अरुंधति रॉय और द व्हाइट टाइगर अरविन्द अडिगा द्वारा रचित है।",
+    "topic": "Literature",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The list of authors to match with the books is missing."
+    }
+  },
+  {
+    "id": "7107e8a58f8d",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "बिग डिजिटल टी.वी., डी.टी.एच. एक सहायक इकाई है -",
+    "options": [
+      "Bhartiya Airtel/भारतीय एयरटेल",
+      "Dish TV/डिश टी.वी.",
+      "Reliance Communication/रिलायंस कम्युनिकेशन",
+      "Tata Sky/टाटा स्काई"
+    ],
+    "answer": 3,
+    "explanation": "बिग डिजिटल टी.वी. रिलायंस कम्युनिकेशन की इकाई है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": "Reliance Digital TV is now defunct/acquired."
+    }
+  },
+  {
+    "id": "5c8fdf64e241",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "चाय उत्पादन में भारत का कौनसा स्थान है ?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "चाय उत्पादन में भारत का पहला स्थान है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "India's rank in tea production fluctuates."
+    }
+  },
+  {
+    "id": "521603e03217",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "युवा लेखकों को सलाह देने के लिए सरकार द्वारा शुरू की गई नई प्रधानमंत्री योजना का नाम क्या है ?",
+    "options": [
+      "YUVA/युवा",
+      "LAKSHYA/लक्ष्य",
+      "GURU/गुरु",
+      "UNNATI/उन्नति"
+    ],
+    "answer": 1,
+    "explanation": "युवा लेखकों के लिए युवा योजना शुरू की गई है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "58a4173c1722",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत की प्रथम महिला उड़ान परीक्षण इंजीनियर कौन बनी है ?",
+    "options": [
+      "Ayesha Aziz/आयशा अजीज",
+      "Bhavna Kanth/भावना कंठ",
+      "Ashrita V Moletti/आश्रिता वी मोलेटी",
+      "PT Usha/पी टी उषा"
+    ],
+    "answer": 3,
+    "explanation": "आश्रिता वी मोलेटी भारत की प्रथम महिला उड़ान परीक्षण इंजीनियर बनी हैं।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "0d3016afa500",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "दुनिया के सबसे बड़े संग्रहालय 'लौवर संग्रहालय' की प्रथम महिला अध्यक्ष बनी हैं ?",
+    "options": [
+      "Victoria Day/विक्टोरिया डे",
+      "Iylona Smith/आईलोना स्मिथ",
+      "Laurence Des Kars/लॉरेंस डेस कार्स",
+      "Guberni Tyoo/गबर्नी ट्यो"
+    ],
+    "answer": 3,
+    "explanation": "लॉरेंस डेस कार्स लौवर संग्रहालय की प्रथम महिला अध्यक्ष बनी हैं।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "f1e460441536",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "दुनिया का पहला नैनो यूरिया लिक्विड किस भारतीय कंपनी ने पेश किया है ?",
+    "options": [
+      "Renault/रेनॉल्ट",
+      "Indigo/इंडिगो",
+      "IFFCO/इफको",
+      "Cipla/सिप्ला"
+    ],
+    "answer": 3,
+    "explanation": "इफको ने दुनिया का पहला नैनो यूरिया लिक्विड पेश किया है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "38497a28c53b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "'स्टारगेजिंग: द प्लेयर्स इन माई लाइफ' पुस्तक किस भारतीय क्रिकेटर ने लिखी है ?",
+    "options": [
+      "Sunil Gavaskar/सुनील गावस्कर",
+      "Ravi Shastri/रवी शास्त्री",
+      "Kapil Dev/कपिल देव",
+      "Sachin Tendulkar/सचिन तेंदुलकर"
+    ],
+    "answer": 2,
+    "explanation": "यह पुस्तक रवी शास्त्री ने लिखी है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "e2a23f747c22",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "UAE सरकार से गोल्डन वीजा पाने वाले प्रथम भारतीय एक्टर कौन बने हैं ?",
+    "options": [
+      "Sunil Shetty/सुनील शेट्टी",
+      "Akshay Kumar/अक्षय कुमार",
+      "Salman Khan/सलमान खान",
+      "Sanjay Dutt/संजय दत्त"
+    ],
+    "answer": 4,
+    "explanation": "संजय दत्त को UAE का गोल्डन वीजा मिला है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "117531dd3394",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "एशियाई मुक्केबाजी चैंपियनशिप 2021 में किस भारतीय महिला बॉक्सर ने स्वर्ण पदक हासिल किया है ?",
+    "options": [
+      "Poojaa Rani/पूजा रानी",
+      "Mary Kom/मैरी कॉम",
+      "Junko Tabai/जुंको तबाई",
+      "Benazir Bhutto/बेनजीर भुट्टो"
+    ],
+    "answer": 1,
+    "explanation": "पूजा रानी ने स्वर्ण पदक हासिल किया है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "892ff2044452",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में टेनिस टूर्नामेंट 'बेलग्रेड ओपन 2021' को जीतने वाले खिलाड़ी हैं ?",
+    "options": [
+      "Naomi Osaka/नाओमी ओसाका",
+      "Rafel Nadal/राफेल नडाल",
+      "Novak Djokovic/नोवाक जोकोविच",
+      "Roger Federer/रोजर फेडरर"
+    ],
+    "answer": 3,
+    "explanation": "नोवाक जोकोविच ने बेलग्रेड ओपन 2021 जीता है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "58b4d7925773",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "सावरकर: ए कांस्टेंट लिगेसी (1924-1966) नामक पुस्तक किसने लिखी है ?",
+    "options": [
+      "Amitabh Bachchan/अमिताभ बच्चन",
+      "Ruskin Bond/रस्किन बॉन्ड",
+      "Vikram Sampath/विक्रम संपथ",
+      "Rohit Sharma/रोहित शर्मा"
+    ],
+    "answer": 3,
+    "explanation": "यह पुस्तक विक्रम संपथ ने लिखी है।",
+    "topic": "Literature",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "c3e26e769fb1",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किस कंपनी ने 'टास्क मेट' ऐप लॉन्च किया है ?",
+    "options": [
+      "Wipro/विप्रो",
+      "Adani/अदानी",
+      "TCS/टीसीएस",
+      "Google/गूगल"
+    ],
+    "answer": 4,
+    "explanation": "गूगल ने टास्क मेट ऐप लॉन्च किया है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "89b13f4ca332",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "असम के नए मुख्यमंत्री कौन बने हैं ?",
+    "options": [
+      "Sarbananda Sonewal/सर्बानंद सोनोवाल",
+      "Himanta Bista Sarma/हिमंत बिस्ता सरमा",
+      "Jagdish Mohan/जगदीश मोहन",
+      "N. Rangasamy/एन. रंगासामी"
+    ],
+    "answer": 2,
+    "explanation": "हिमंत बिस्ता सरमा असम के मुख्यमंत्री बने हैं।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "a822a461129a",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से उन सुल्तानों की पहचान कीजिए, जिन्होंने कृषकों से भूमिकर के रूप में 50% कर वसूला.",
+    "options": [
+      "1, 2",
+      "2, 5",
+      "2, 3",
+      "3, 4, 5"
+    ],
+    "answer": 3,
+    "explanation": "अलाउद्दीन खिलजी और मोहम्मद बिन तुगलक ने 50% कर वसूला था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Options refer to missing list items 1-5."
+    }
+  },
+  {
+    "id": "74e7db2fb32e",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "ICC टेस्ट रैंकिंग में बैटिंग में प्रथम स्थान पर कौन हैं ?",
+    "options": [
+      "Steve Smith/स्टीव स्मिथ",
+      "Rahul Dravid/राहुल द्रविड़",
+      "Kane Williamson/केन विलियमसन",
+      "Virat Kohli/विराट कोहली"
+    ],
+    "answer": 3,
+    "explanation": "केन विलियमसन ICC टेस्ट रैंकिंग में प्रथम स्थान पर थे।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Ranking changes frequently."
+    }
+  },
+  {
+    "id": "32ad86183ec3",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में आयुष - 64 किसके द्वारा विकसित की गई है ?",
+    "options": [
+      "IIT-Bombay/आईआईटी-बॉम्बे",
+      "IIT-Kharagpur/आईआईटी-खड़गपुर",
+      "CCRAS",
+      "IIT-Kanpur/आईआईटी-कानपुर"
+    ],
+    "answer": 3,
+    "explanation": "आयुष-64 CCRAS द्वारा विकसित की गई है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "5ea3de984418",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में 12 या इससे अधिक उम्र के बच्चों को काइजर - बायोटेक वैक्सीन को मंजूरी देने वाला देश कौन है ?",
+    "options": [
+      "Canada/कनाडा",
+      "America/अमेरिका",
+      "Pakistan/पाकिस्तान",
+      "India/भारत"
+    ],
+    "answer": 1,
+    "explanation": "कनाडा ने 12 वर्ष से अधिक उम्र के बच्चों के लिए वैक्सीन को मंजूरी दी है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "a5eb49a0130e",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "किसने मैड्रिड ओपन 2021 में पुरुष ओपन का खिताब जीता है ?",
+    "options": [
+      "Dominic Thiem/डोमिनिक थिम",
+      "Rafael Nadal/राफेल नडाल",
+      "Naomi Osaka/नाओमी ओसाका",
+      "Alexander Zverev/अलेक्जेंडर ज्वेरेव"
+    ],
+    "answer": 4,
+    "explanation": "अलेक्जेंडर ज्वेरेव ने मैड्रिड ओपन 2021 जीता है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "365a208fe628",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "माउंट एवरेस्ट पर 25 बार चढ़ने वाले दुनिया के पहले पर्वतारोही कौन बने हैं ?",
+    "options": [
+      "Kami Rita Sherpa/कमी रीता शेरपा",
+      "Arunima Sinha/अरुणिमा सिन्हा",
+      "Durba Banerjee/दुर्बा बनर्जी",
+      "Reena Kaushal Dharmashaktu/रीना कौशल धर्मशक्तु"
+    ],
+    "answer": 1,
+    "explanation": "कमी रीता शेरपा ने माउंट एवरेस्ट पर 25 बार चढ़ाई की है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "d42a8317eb34",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "2021 लॉरियस वर्ल्ड स्पोर्ट्स अवार्ड्स में स्पोर्ट्स वुमन ऑफ द ईयर का खिताब किसने जीता है ?",
+    "options": [
+      "Naomi Osaka/नाओमी ओसाका",
+      "Sophia canin/सोफिया केनिन",
+      "PV Sindhu/पीवी सिंधु",
+      "Sania Mirza/सानिया मिर्जा"
+    ],
+    "answer": 1,
+    "explanation": "नाओमी ओसाका ने स्पोर्ट्स वुमन ऑफ द ईयर का खिताब जीता है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "75d558d7076b",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में भारत, फ्रांस और किस देश ने पहली त्रिपक्षीय वार्ता का आयोजन किया है ?",
+    "options": [
+      "Japan/जापान",
+      "Australia/ऑस्ट्रेलिया",
+      "Pakistan/पाकिस्तान",
+      "China/चीन"
+    ],
+    "answer": 2,
+    "explanation": "भारत, फ्रांस और ऑस्ट्रेलिया ने त्रिपक्षीय वार्ता की है।",
+    "topic": "International Organizations",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "63fe42b60f58",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में विमोचित 'लाइफ इन द क्लॉक टावर वैली' बुक नामक उपन्यास किसके द्वारा लिखा गया है ?",
+    "options": [
+      "Jhumpa Lahiri/झुम्पा लाहिड़ी",
+      "Shashi Tharoor/शशि थरूर",
+      "Sakur Rathar/सकूर राथर",
+      "Andre Agassi/आन्द्रे अगासी"
+    ],
+    "answer": 3,
+    "explanation": "यह पुस्तक सकूर राथर द्वारा लिखी गई है।",
+    "topic": "Literature",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "993f2ff13d01",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "हाल ही में किसने लगातार 5 वें वर्ष फार्मूला - 1 'स्पेनिश ग्रैंड प्रिक्स' जीता है ?",
+    "options": [
+      "Walteri Bottas/वाल्टेरी बोटास",
+      "Max Verstappen/मैक्स वर्स्टप्पेन",
+      "Charles Lecler/चार्ल्स लेक्लेर",
+      "Lewis Hamilton/लुईस हैमिल्टन"
+    ],
+    "answer": 4,
+    "explanation": "लुईस हैमिल्टन ने स्पेनिश ग्रैंड प्रिक्स जीता है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "b38f01530968",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "जाने-माने रेडियोलॉजिस्ट का नाम क्या है जिनका निधन हो गया है ?",
+    "options": [
+      "Vishnunarayanan Namboothiri/विष्णुनारायण नम्बोत्री",
+      "Rajiv Kapoor/राजीव कपूर",
+      "Manu Bhaker/मनु भाकर",
+      "Dr. Kakarla Subba Rao/डॉ काकरला सुब्बा राव"
+    ],
+    "answer": 4,
+    "explanation": "डॉ काकरला सुब्बा राव एक प्रसिद्ध रेडियोलॉजिस्ट थे।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "840c9d0f8472",
+    "video": "ltMFa0X8KWs",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत और किर्गिस्तान के विशेष बलों ने बिश्केक में सैन्य अभ्यास का आठवां संस्करण का आयोजन किया। अभ्यास का नाम क्या है ?",
+    "options": [
+      "Khanjar/खंजर",
+      "Desert Flag/डेजर्ट फ्लैग",
+      "Shantir Ogroshena/शांतिर ओग्रोशेना",
+      "Dustlik/डस्टलिक"
+    ],
+    "answer": 1,
+    "explanation": "भारत और किर्गिस्तान के बीच सैन्य अभ्यास का नाम खंजर है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "7e95a531f111",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "38 वें राष्ट्रीय खेल का आयोजन किस राज्य में किया जाएगा? / In which state the 38th National Games will be organized?",
+    "options": [
+      "उत्तराखंड / Uttarakhand",
+      "गोवा / Goa",
+      "कर्नाटक / Karnataka",
+      "उत्तर प्रदेश / Uttar Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "38वें राष्ट्रीय खेलों का आयोजन उत्तराखंड में किया जाएगा।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "0e5e2c651bf4",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूनिवर्सिटी गेम्स 2024 में सर्वश्रेष्ठ पुरुष एथलीट माइकल डिसूजा का संबंध किस खेल से है? / Michael D'souza, the best male athlete at Khelo India University Games 2024, belongs to which sport?",
+    "options": [
+      "शूटिंग / Shooting",
+      "टेनिस / Tennis",
+      "तैराकी / Swimming",
+      "कुश्ती / Wrestling"
+    ],
+    "answer": 3,
+    "explanation": "माइकल डिसूजा एक तैराक हैं जिन्हें खेलो इंडिया यूनिवर्सिटी गेम्स 2024 में सर्वश्रेष्ठ पुरुष एथलीट चुना गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "aaebf99bb0e8",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत में दालों का सबसे बड़ा उत्पादक राज्य कौन सा है? / Which state is the largest producer of pulses in India?",
+    "options": [
+      "उत्तर प्रदेश / Uttar Pradesh",
+      "पंजाब / Punjab",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "हरियाणा / Haryana"
+    ],
+    "answer": 3,
+    "explanation": "मध्य प्रदेश भारत में दालों का सबसे बड़ा उत्पादक राज्य है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "04bd88a2a798",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूथ गेम्स 2024 का आयोजन कहाँ किया गया था? / Where was Khelo India Youth Games 2024 held?",
+    "options": [
+      "तमिलनाडु / Tamil Nadu",
+      "ओडिशा / Odisha",
+      "गुजरात / Gujarat",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 1,
+    "explanation": "खेलो इंडिया यूथ गेम्स 2024 का आयोजन तमिलनाडु के चार शहरों में किया गया था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "8c1dd9b09b42",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "69 वें फिल्म फेयर अवार्ड्स 2024 में लाइफ टाइम अचीवमेंट अवार्ड किसने जीता है? / Who has won the Life Time Achievement Award at the 69th Filmfare Awards 2024?",
+    "options": [
+      "डेविड धवन / David Dhawan",
+      "अनुराग कश्यप / Anurag Kashyap",
+      "अमिताभ बच्चन / Amitabh Bachchan",
+      "जॉनी लीवर / Johny Lever"
+    ],
+    "answer": 1,
+    "explanation": "69वें फिल्मफेयर अवार्ड्स 2024 में डेविड धवन को लाइफटाइम अचीवमेंट अवार्ड दिया गया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The correct winner David Dhawan is not in the options."
+    }
+  },
+  {
+    "id": "0b440ac313b1",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "69 वें फिल्म फेयर अवार्ड्स में सर्वश्रेष्ठ अभिनेत्री का अवार्ड किसे दिया गया है? / Who has been awarded the Best Actress Award at the 69th Filmfare Awards?",
+    "options": [
+      "नीना गुप्ता / Neena Gupta",
+      "आलिया भट्ट / Alia Bhatt",
+      "रानी मुखर्जी / Rani Mukherjee",
+      "तृप्ति डिमरी / Tripti Dimri"
+    ],
+    "answer": 2,
+    "explanation": "69वें फिल्मफेयर अवार्ड्स में आलिया भट्ट को सर्वश्रेष्ठ अभिनेत्री का पुरस्कार मिला।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "9953f15631f1",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "वर्ष 2024 में आयोजित हुए ग्रैमी अवार्ड का यह कौन सा संस्करण था? / Which edition of the Grammy Awards was held in the year 2024?",
+    "options": [
+      "64 वाँ / 64th",
+      "65 वाँ / 65th",
+      "66 वाँ / 66th",
+      "67 वाँ / 67th"
+    ],
+    "answer": 3,
+    "explanation": "वर्ष 2024 में आयोजित ग्रैमी अवार्ड्स का यह 66वां संस्करण था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "8264b0a7dbe7",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से किसने सर्वश्रेष्ठ मुख्य अभिनेता के लिए ऑस्कर अवार्ड 2024 जीता है? / Who among the following has won the Oscar Award 2024 for Best Lead Actor?",
+    "options": [
+      "कोलमेन डोमिंगो / Colman Domingo",
+      "पॉल जियामाटी / Paul Giamatti",
+      "सिलियन मर्फी / Cillian Murphy",
+      "जेफरी राइट / Jeffrey Wright"
+    ],
+    "answer": 3,
+    "explanation": "सिलियन मर्फी ने फिल्म 'ओपेनहाइमर' के लिए 2024 का सर्वश्रेष्ठ अभिनेता का ऑस्कर जीता।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "48e0cb454c52",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से किसने सर्वश्रेष्ठ मुख्य अभिनेत्री का ऑस्कर अवार्ड 2024 जीता है? / Who among the following has won the Oscar Award for Best Lead Actress 2024?",
+    "options": [
+      "लिली ग्लैडस्टोन / Lily Gladstone",
+      "सैंड्रा हुलर / Sandra Huller",
+      "केरी मुलिगन / Carey Mulligan",
+      "एम्मा स्टोन / Emma Stone"
+    ],
+    "answer": 4,
+    "explanation": "एम्मा स्टोन ने फिल्म 'पुअर थिंग्स' के लिए 2024 का सर्वश्रेष्ठ अभिनेत्री का ऑस्कर जीता।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "90c6f68592ed",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्न में से किसे 70 वें नेशनल फिल्म अवार्ड्स में सर्वश्रेष्ठ अभिनेता का पुरस्कार दिया गया है? / Who among the following has been awarded the Best Actor award at the 70th National Film Awards?",
+    "options": [
+      "अल्लू अर्जुन / Allu Arjun",
+      "ऋषभ शेट्टी / Rishabh Shetty",
+      "शाहरुख खान / Shahrukh Khan",
+      "रणवीर कपूर / Ranveer Kapoor"
+    ],
+    "answer": 2,
+    "explanation": "ऋषभ शेट्टी को फिल्म 'कांतारा' के लिए 70वें राष्ट्रीय फिल्म पुरस्कारों में सर्वश्रेष्ठ अभिनेता का पुरस्कार मिला।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "93df684c1d92",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "70 वें नेशनल फिल्म अवार्ड्स में बेस्ट पॉपुलर फिल्म का अवार्ड किसने जीता है? / Who has won the Best Popular Film award at the 70th National Film Awards?",
+    "options": [
+      "ब्रह्मास्त्र / Brahmastra",
+      "कच्छ एक्सप्रेस / Cutch Express",
+      "पुष्पा द राइज / Pushpa the Rise",
+      "कांतारा / Kantara"
+    ],
+    "answer": 4,
+    "explanation": "70वें राष्ट्रीय फिल्म पुरस्कारों में 'कांतारा' को सर्वश्रेष्ठ लोकप्रिय फिल्म का पुरस्कार मिला।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "44108f80cda6",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत के किस राज्य में सबसे अधिक जिले हैं? / Which state of India has the maximum number of districts?",
+    "options": [
+      "राजस्थान / Rajasthan",
+      "पश्चिम बंगाल / West Bengal",
+      "मध्य प्रदेश / Madhya Pradesh",
+      "उत्तर प्रदेश / Uttar Pradesh"
+    ],
+    "answer": 4,
+    "explanation": "उत्तर प्रदेश में भारत के किसी भी राज्य की तुलना में सबसे अधिक (75) जिले हैं।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "f47c52c4e7cf",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूथ गेम्स का 2024 में कौन सा संस्करण था? / Which edition of Khelo India Youth Games was in 2024?",
+    "options": [
+      "तीसरा / Third",
+      "चौथा / Fourth",
+      "पांचवां / Fifth",
+      "छठा / Sixth"
+    ],
+    "answer": 4,
+    "explanation": "2024 में आयोजित खेलो इंडिया यूथ गेम्स का यह छठा संस्करण था।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "35d99f7d1fda",
+    "video": "dF5LGuRIEo4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस राज्य ने खेलो इंडिया यूथ गेम्स 2024 पदक तालिका में पहला स्थान प्राप्त किया? / Which state ranked first in the Khelo India Youth Games 2024 medal tally?",
+    "options": [
+      "मध्य प्रदेश / Madhya Pradesh",
+      "महाराष्ट्र / Maharashtra",
+      "तमिलनाडु / Tamil Nadu",
+      "हरियाणा / Haryana"
+    ],
+    "answer": 2,
+    "explanation": "महाराष्ट्र ने खेलो इंडिया यूथ गेम्स 2024 की पदक तालिका में शीर्ष स्थान प्राप्त किया।",
+    "topic": "Current Affairs",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "b9bdfb8db285",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह के पास सूर्य से ज्यादा समय रहता है?",
+    "options": [
+      "मंगल / Mars",
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 2,
+    "explanation": "बृहस्पति ग्रह का सूर्य के चारों ओर परिक्रमण काल सबसे अधिक है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question is ambiguous; all planets have same solar year duration."
+    }
+  },
+  {
+    "id": "435b0e56a783",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "भोपाल किस नदी के तट पर स्थित है?",
+    "options": [
+      "गंगा / Ganga",
+      "गोमती / Gomti",
+      "बेतवा / Betwa",
+      "सरस्वती / Saraswati"
+    ],
+    "answer": 3,
+    "explanation": "भोपाल बेतवा नदी के तट पर स्थित है।",
+    "topic": "Geography",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Bhopal is near lakes, not a major river listed."
+    }
+  },
+  {
+    "id": "80be6dfdd53c",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "किस ग्रह के पास सबसे ज्यादा चंद्रमा है?",
+    "options": [
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "मंगल / Mars",
+      "नेपच्यून / Neptune"
+    ],
+    "answer": 1,
+    "explanation": "बृहस्पति ग्रह के पास सबसे ज्यादा उपग्रह (चंद्रमा) हैं।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "9baf4b2a7f70",
+    "video": "NwM3NFoMkz8",
+    "book": "ssc-gd-gkgs",
+    "q": "सौरमंडल में सबसे अधिक चंद्रमा किस ग्रह के हैं?",
+    "options": [
+      "बृहस्पति / Jupiter",
+      "शनि / Saturn",
+      "मंगल / Mars",
+      "पृथ्वी / Earth"
+    ],
+    "answer": 1,
+    "explanation": "बृहस्पति ग्रह के पास सबसे अधिक उपग्रह हैं।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "Moon counts change with new discoveries."
+    }
+  },
+  {
+    "id": "927a7858f3c9",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.21 The Revolutionary woman who led the Revolution of 1857 in Oudh was\nनिम्नलिखित में से कौन 1857 के दौरान बरेली में विद्रोह का नेता था?",
+    "options": [
+      "Lakshmi Bai / लक्ष्मी बाई",
+      "Ahilya Bai / अहिल्या बाई",
+      "Aruna Asaf Ali / अरुणा आसफ अली",
+      "Begum Hazrat Mahal / बेगम हजरत महल"
+    ],
+    "answer": 4,
+    "explanation": "अवध में 1857 के विद्रोह का नेतृत्व बेगम हजरत महल ने किया था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": "Question text in English and Hindi refer to different locations."
+    }
+  },
+  {
+    "id": "902ef15828d7",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.32 भारतीय समाज पार्टी की स्थापना किसने की थी?\nWho founded the Indian Society Party?",
+    "options": [
+      "महात्मा गांधी / Mahatma Gandhi",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale",
+      "लाला हरदयाल / Lala Hardayal",
+      "सुभाष चंद्र बोस / Subhash Chandra Bose"
+    ],
+    "answer": 3,
+    "explanation": "भारतीय समाज पार्टी की स्थापना लाला हरदयाल ने की थी।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Indian Society Party is not a standard historical entity."
+    }
+  },
+  {
+    "id": "b6c563c1b599",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.52 इंडियन प्रेस एसोसिएशन की स्थापना किसने की थी?\nWho founded the Indian Press Association?",
+    "options": [
+      "सुरेंद्रनाथ बनर्जी / Surendranath Banerjee",
+      "दादा भाई नौरोजी / Dadabhai Naoroji",
+      "महात्मा गांधी / Mahatma Gandhi",
+      "रविंद्रनाथ टैगोर / Rabindranath Tagore"
+    ],
+    "answer": 1,
+    "explanation": "इंडियन प्रेस एसोसिएशन की स्थापना सुरेंद्रनाथ बनर्जी ने की थी।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The Indian Press Association was not founded by these individuals."
+    }
+  },
+  {
+    "id": "fc2c41996561",
+    "video": "MW2urd7T_ZM",
+    "book": "ssc-gd-gkgs",
+    "q": "Q.70 भारतीय राष्ट्रीय कांग्रेस ने 'असहयोग' (non cooperation) का अपना प्रसिद्ध प्रस्ताव 1920 ई. में कहाँ आयोजित अपने अधिवेशन में पारित किया था?\nWhere did the Indian National Congress pass its famous resolution of 'non-cooperation' in its session held in 1920?",
+    "options": [
+      "बम्बई / Bombay",
+      "अमृतसर / Amritsar",
+      "बनारस / Banaras",
+      "कानपुर / Kanpur"
+    ],
+    "answer": 1,
+    "explanation": "भारतीय राष्ट्रीय कांग्रेस ने असहयोग का प्रस्ताव बम्बई अधिवेशन में पारित किया था।",
+    "topic": "History",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The 1920 special session was in Calcutta, regular in Nagpur."
+    }
   }
 ]
