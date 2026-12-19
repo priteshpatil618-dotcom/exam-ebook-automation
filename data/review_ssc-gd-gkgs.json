@@ -2443,5 +2443,171 @@
       "status": "rule",
       "note": "options repeat"
     }
+  },
+  {
+    "id": "1e8eb482ce50",
+    "video": "t2poQ9jRpIg",
+    "book": "ssc-gd-gkgs",
+    "q": "अंतर्राष्ट्रीय लुसोफोन महोत्सव किस भारतीय राज्य में आयोजित किया जाता है? / In which Indian state is the 'International Lusophone Festival' held?",
+    "options": [
+      "केरल / Kerala",
+      "गोवा / Goa",
+      "राजस्थान / Rajasthan",
+      "महाराष्ट्र / Maharashtra"
+    ],
+    "answer": 2,
+    "explanation": "अंतर्राष्ट्रीय लुसोफोन महोत्सव गोवा राज्य में आयोजित किया जाता है।",
+    "topic": "GK/GS",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "9088f13de226",
+    "video": "t2poQ9jRpIg",
+    "book": "ssc-gd-gkgs",
+    "q": "संगाई फेस्टिवल निम्न में से किस राज्य में मनाया जाता है? / Sangai Festival 2025 was celebrated in which of the following states?",
+    "options": [
+      "मणिपुर / Manipur",
+      "ओडिशा / Odisha",
+      "तेलंगाना / Telangana",
+      "आंध्र प्रदेश / Andhra Pradesh"
+    ],
+    "answer": 1,
+    "explanation": "संगाई फेस्टिवल मणिपुर राज्य में मनाया जाता है।",
+    "topic": "GK/GS",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "9e225c3f8eb2",
+    "video": "Dpz73uowbbs",
+    "book": "ssc-gd-gkgs",
+    "q": "पास्कल किसकी इकाई है?",
+    "options": [
+      "दूरी की / Distance",
+      "समय की / Time",
+      "प्रकाश की चमक की / Brightness of light",
+      "चुंबकीय बल की / Magnetic force"
+    ],
+    "answer": 1,
+    "explanation": "पास्कल दूरी की इकाई है।",
+    "topic": "Physics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Pascal is unit of pressure, not listed in options."
+    }
+  },
+  {
+    "id": "f4c92fa1d468",
+    "video": "Dpz73uowbbs",
+    "book": "ssc-gd-gkgs",
+    "q": "आदर्श अमीटर का प्रतिरोध होता है",
+    "options": [
+      "शून्य / Zero",
+      "5 ओम / 5 ohm",
+      "100 ओम / 100 ohm",
+      "100 ओम / 100 ohm"
+    ],
+    "answer": 1,
+    "explanation": "आदर्श अमीटर का प्रतिरोध शून्य होता है।",
+    "topic": "Physics",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "b1312b58f856",
+    "video": "Dpz73uowbbs",
+    "book": "ssc-gd-gkgs",
+    "q": "न्यूक्लियर रिएक्टर में मॉडरेटर का कार्य होता है?",
+    "options": [
+      "रिएक्टर शक्ति स्तर में परिवर्तन करना / Changing reactor power level",
+      "न्यूट्रॉनों के लोड को कम करना / Reducing neutron load",
+      "रिएक्टर की विखंडन अभिक्रिया की ताप को बाहर निकालना / Removing heat of fission reaction",
+      "उपरोक्त सभी / All of the above"
+    ],
+    "answer": 2,
+    "explanation": "न्यूक्लियर रिएक्टर में मॉडरेटर का कार्य न्यूट्रॉनों की गति को कम करना है।",
+    "topic": "Physics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Moderator slows down neutrons, not listed correctly in options."
+    }
+  },
+  {
+    "id": "01669b2bf28f",
+    "video": "Dpz73uowbbs",
+    "book": "ssc-gd-gkgs",
+    "q": "किस तत्व की इलेक्ट्रॉन बंधुता सर्वाधिक है?",
+    "options": [
+      "F",
+      "C",
+      "Br",
+      "I"
+    ],
+    "answer": 2,
+    "explanation": "कार्बन की इलेक्ट्रॉन बंधुता सर्वाधिक है।",
+    "topic": "Chemistry",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Chlorine has the highest electron affinity, not listed correctly."
+    }
+  },
+  {
+    "id": "a8c86b4d0fea",
+    "video": "Dpz73uowbbs",
+    "book": "ssc-gd-gkgs",
+    "q": "निम्नलिखित में से कौन सा एसिड चांदी के काटने में मौजूद होता है?",
+    "options": [
+      "नाइट्रिक एसिड / Nitric acid",
+      "मैलिक एसिड / Malic acid",
+      "फॉर्मिक एसिड / Formic acid",
+      "परक्लोरिक एसिड / Perchloric acid"
+    ],
+    "answer": 3,
+    "explanation": "चांदी के काटने में फॉर्मिक एसिड मौजूद होता है।",
+    "topic": "Chemistry",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Silver does not contain an acid; question is scientifically incorrect."
+    }
+  },
+  {
+    "id": "657e4fc61c91",
+    "video": "Dpz73uowbbs",
+    "book": "ssc-gd-gkgs",
+    "q": "फूलों के अध्ययन को क्या कहते हैं?",
+    "options": [
+      "हॉर्टिकल्चर / Horticulture",
+      "होरोलॉजी / Horology",
+      "पोमोलॉजी / Pomology",
+      "फ्रेनोलॉजी / Phrenology"
+    ],
+    "answer": 3,
+    "explanation": "फूलों के अध्ययन को पोमोलॉजी कहा जाता है।",
+    "topic": "Biology",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The correct term is Anthology, not listed in options."
+    }
   }
 ]

@@ -1,102 +1,522 @@
 {
   "8e74bc03d076": {
-    "tries": 4,
+    "tries": 5,
     "why": "arth: Options do not match source meaning and terminology."
   },
   "cff722af908b": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "9d1981d80648": {
-    "tries": 3,
+    "tries": 4,
     "why": "options repeat"
   },
   "78d56ff95ed6": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "bd553ac070c7": {
-    "tries": 3,
+    "tries": 4,
     "why": "arth: Option 1 is misspelled as atom meeting instead of nuclear fusion."
   },
   "9eafef0db125": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "4cf8e411bb9a": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "f56d353cf2ba": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "07387bae2201": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "b25923d63e65": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "00ae6d354053": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "cb5d7381223e": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "f944dd6d86f3": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "583ccc4e8bcf": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "28850950c12b": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "71ed71be289b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
-  "25dec1eecf3f": {
-    "tries": 2,
-    "why": "arth: Translation of 'सूर्य की आँख' is unnatural and incorrect."
-  },
   "8e2af902e94b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "9b06332b7ff9": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "560156320e7f": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "5d1ebd47b64d": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "67c9c60698b0": {
+    "tries": 2,
+    "why": "sawal me English shabd"
+  },
+  "af81c76b731f": {
+    "tries": 2,
+    "why": "arth: Question is in Hindi, not Marathi."
+  },
+  "fb24e8d48698": {
+    "tries": 1,
+    "why": "arth: Source asks for city, Marathi asks for state."
+  },
+  "111e847c36e8": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "8ab3871e92f6": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "1f11d828ad13": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "6296c231c671": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ae62e1e29f6f": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "e6982ac16fb1": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "87c4859fc825": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "0366b3513880": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "8becdb53b07f": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ba4062978a4c": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "d9a11feb227a": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "929aa0a4786d": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ba66a87b27fe": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "24354a5e5b34": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "651ab7aaa87c": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "6cb366355f54": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "2a45a0046a98": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "63d7975674e4": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "81c24d043ae0": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "25faac4d9305": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "267cc78552e7": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "7cfd9adb22c0": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "9f23f262cb19": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "8294022595dc": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "8bf2de26d51d": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "1e1f649d8e0d": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3ea923f514fb": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "8ce5f034c354": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "a2117cd5e0b9": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ad7d5135990b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "c92eb622abd1": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "b373b3169871": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "88087ffcb867": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "840b3d2d9df5": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "190f6b2410e9": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "0b98b1f519aa": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "e1a7f8a11670": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "70a220095c99": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "b7701684dbf1": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "03ea7f8345c1": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "f5c286625b58": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ae19f5799184": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "18fdf26e4b0b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "85a05e1fde83": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "7e9d0bfb825c": {
     "tries": 1,
     "why": "sawal me English shabd"
   },
-  "f3203915de44": {
+  "0c78d9e5a035": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "74c15781d32b": {
     "tries": 1,
     "why": "options me English shabd"
   },
-  "a6ba44322822": {
+  "9a9cbfbc2aa7": {
     "tries": 1,
     "why": "options me English shabd"
   },
-  "af81c76b731f": {
+  "acae9f371581": {
     "tries": 1,
-    "why": "arth: Marathi question contains Hindi words instead of Marathi."
+    "why": "options me English shabd"
+  },
+  "d1fe0a9d4324": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "990ab0ca968f": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "35e0ebc67930": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "756f7af0a7b4": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "c85d3fe72ed1": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "c4560a79a533": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "31aeb979c6e2": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "0b17baa3e695": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "d8884ab82969": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3e90ca4f50df": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ca5eef38824c": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "f41c511b2a3c": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "a5aa04db0089": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "0163074d5e61": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "5d46ed6f8df2": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3625183989b7": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "a9031fc5e741": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "008cbde8a820": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "1e0a6aa1d911": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "069edabdf49e": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "ea5a1913ef67": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "b48ec44a5856": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "fd6690310150": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "a7d0905d8c5f": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "1fefcaa89e4e": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "993e570ee8ba": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "39ae077745bc": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "9bd8ad7f4b61": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "d4bfdb9f6a6e": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "765136f91fc7": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ff774dc09ddf": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "1e6301411924": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "57199165d8c0": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "cbf084c8aade": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "3f76ef509c16": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "2d24210f0289": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "a4b985805602": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "f993df7e08e1": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ceb8373fd9e3": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ab897d2a4f69": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ea27b9836166": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "93bf839a22bb": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "648b6df3068e": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "12514b043542": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "c140d8be1a63": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "cd947cbd42bc": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "87013609bf0c": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "edb67c9b0d61": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "b40d07f2e9ee": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "4c871b4095d2": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "40e0568de095": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "1c2a36c34fa6": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "8963310e4046": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "f39764062eb4": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "77a2d6bda43b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "645746d951fb": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "80e536c84d01": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "0e654fa2c498": {
+    "tries": 1,
+    "why": "options me English shabd"
   }
 }

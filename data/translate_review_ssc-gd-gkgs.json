@@ -2,7 +2,7 @@
   {
     "id": "8e74bc03d076",
     "why": "arth: Options do not match source meaning and terminology.",
-    "tries": 4,
+    "tries": 5,
     "q": "The provision of the Preamble, which provides the right to vote to all adult citizens, is called- प्रस्तावना का वह प्रावधान, जो सभी वयस्क नागरिकों को मतदान का अधिकार प्रदान करता, कहलाता है -",
     "options": [
       "Secularism/पंथनिरपेक्षता",
@@ -14,7 +14,7 @@
   {
     "id": "cff722af908b",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "'कॉन्क्वेस्ट ऑफ सेल्फ' (Conquest of Self) के लेखक कौन हैं ?",
     "options": [
       "Mahatma Gandhi/महात्मा गांधी",
@@ -26,7 +26,7 @@
   {
     "id": "9d1981d80648",
     "why": "options repeat",
-    "tries": 3,
+    "tries": 4,
     "q": "भारत के अंतिम गवर्नर जनरल कौन थे? / Who was the last Governor General of India?",
     "options": [
       "डलहौजी / Dalhauji",
@@ -38,7 +38,7 @@
   {
     "id": "78d56ff95ed6",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "किस राज्य को भारत की रोटी की टोकरी कहा जाता है? / Which state is called the bread basket of India?",
     "options": [
       "पंजाब / Punjab",
@@ -50,7 +50,7 @@
   {
     "id": "bd553ac070c7",
     "why": "arth: Option 1 is misspelled as atom meeting instead of nuclear fusion.",
-    "tries": 3,
+    "tries": 4,
     "q": "सूर्य की ऊर्जा का मुख्य स्रोत क्या है?",
     "options": [
       "परमाणु संलयन / Nuclear Fusion",
@@ -62,7 +62,7 @@
   {
     "id": "9eafef0db125",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.4 पार्थना कहाँ स्थित है?\nWhere is the Parthanan located?",
     "options": [
       "गीजा / Giza",
@@ -74,7 +74,7 @@
   {
     "id": "4cf8e411bb9a",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.1 When was the new Enfield Rifle with greased cartridges introduced in the British Indian Army?\nब्रिटिश भारतीय सेना में चर्बी लगे कारतूसों वाली नई एनफील्ड राइफल कब शामिल की गई थी?",
     "options": [
       "November 1856 / नवंबर 1856",
@@ -86,7 +86,7 @@
   {
     "id": "f56d353cf2ba",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.3 गदर पार्टी की स्थापना कहाँ की गई थी?\nWhere was the Gadar Party established?",
     "options": [
       "अफगानिस्तान / Afghanistan",
@@ -98,7 +98,7 @@
   {
     "id": "07387bae2201",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.4 भारतीय राष्ट्रीय कांग्रेस की स्थापना किसने की थी?\nWho was the founder of Indian National Congress?",
     "options": [
       "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
@@ -110,7 +110,7 @@
   {
     "id": "b25923d63e65",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.5 मंगल पांडे का संबंध किस विद्रोह से है?\nWith which uprising is Mangal Pandey associated?",
     "options": [
       "Barrackpore / बैरकपुर",
@@ -122,7 +122,7 @@
   {
     "id": "00ae6d354053",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.7 मुजफ्फरपुर में किंग्सफोर्ड की हत्या का प्रयास कब किया गया था?\nWhen did the attempt of murder of Kingsford was made at Muzaffarpur?",
     "options": [
       "1908",
@@ -134,7 +134,7 @@
   {
     "id": "cb5d7381223e",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.8 अखिल भारतीय मुस्लिम लीग की स्थापना किसने की थी?\nWho founded the All India Muslim League?",
     "options": [
       "सर सैयद अहमद खान / Sir Syed Ahmed Khan",
@@ -146,7 +146,7 @@
   {
     "id": "f944dd6d86f3",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.9 Symbol of 1857 Independence struggle was _________.\n1857 के स्वतंत्रता संग्राम का प्रतीक था _________.",
     "options": [
       "Lotus and Chapattis / कमल और चपाती",
@@ -158,7 +158,7 @@
   {
     "id": "583ccc4e8bcf",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.11 मुस्लिम लीग की स्थापना कब हुई थी?\nWhen was the Muslim League founded?",
     "options": [
       "1906",
@@ -170,7 +170,7 @@
   {
     "id": "28850950c12b",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Q.41 Modern Historian, who called the revolt of 1857 as the first Independence war was?\nआधुनिक इतिहासकार, जिसने 1857 के विद्रोह को प्रथम स्वतंत्रता संग्राम कहा था?",
     "options": [
       "Dr R C Majumdar / डॉ आर सी मजूमदार",
@@ -182,7 +182,7 @@
   {
     "id": "71ed71be289b",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "The large basin is located at",
     "options": [
       "In USA",
@@ -192,21 +192,9 @@
     ]
   },
   {
-    "id": "25dec1eecf3f",
-    "why": "arth: Translation of 'सूर्य की आँख' is unnatural and incorrect.",
-    "tries": 2,
-    "q": "सूर्य की आँख से दिखाई पड़ने वाली परत कहलाती है -",
-    "options": [
-      "प्रकाशमंडल",
-      "स्थलमंडल",
-      "वायुमंडल",
-      "आयनमंडल"
-    ]
-  },
-  {
     "id": "8e2af902e94b",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "पुस्तक 'अ सेंचुरी इज़ नॉट इनफ' (A Century is not Enough) किसने लिखी?",
     "options": [
       "रविचंद्रन अश्विन",
@@ -218,7 +206,7 @@
   {
     "id": "9b06332b7ff9",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "पश्च पीयूष ग्रंथि (Posterior Pituitary Gland) क्या स्रावित करती है?",
     "options": [
       "प्रोजेस्टेरोन",
@@ -230,7 +218,7 @@
   {
     "id": "560156320e7f",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "टोंगा खाई (Trench) किस महासागर में स्थित है?",
     "options": [
       "प्रशांत महासागर",
@@ -242,7 +230,7 @@
   {
     "id": "5d1ebd47b64d",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "नदियों द्वारा निर्मित द्रोणियाँ (drained area) क्या कहलाती है?",
     "options": [
       "कुएँ",
@@ -254,7 +242,7 @@
   {
     "id": "67c9c60698b0",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "'एस अगेंस्ट ऑड्स' (Ace Against Odds) पुस्तक किसने लिखी है?",
     "options": [
       "सुनीता राव",
@@ -264,39 +252,1311 @@
     ]
   },
   {
-    "id": "f3203915de44",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "सूर्य और शुक्र ग्रह के बीच की दूरी कितनी है?",
-    "options": [
-      "108.2 million km",
-      "129.2 million km",
-      "69.2 million km",
-      "58.2 million km"
-    ]
-  },
-  {
-    "id": "a6ba44322822",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "भूतल और समुद्र के बीच की सीमा रेखा कहलाती है -",
-    "options": [
-      "समुद्र तट",
-      "बंजर (Arid)",
-      "तंग घाटी (Gorge)",
-      "टापू"
-    ]
-  },
-  {
     "id": "af81c76b731f",
-    "why": "arth: Marathi question contains Hindi words instead of Marathi.",
-    "tries": 1,
+    "why": "arth: Question is in Hindi, not Marathi.",
+    "tries": 2,
     "q": "प्रधानमंत्री मुद्रा योजना कब शुरू की गई थी?",
     "options": [
       "2015",
       "2016",
       "2017",
       "2018"
+    ]
+  },
+  {
+    "id": "fb24e8d48698",
+    "why": "arth: Source asks for city, Marathi asks for state.",
+    "tries": 1,
+    "q": "रंगनाथ मंदिर किस शहर में स्थित है? / In which city is Ranganath Temple located?",
+    "options": [
+      "ओडिशा / Odisha",
+      "तमिलनाडु / Tamilnadu",
+      "गुजरात / Gujarat",
+      "राजस्थान / Rajasthan"
+    ]
+  },
+  {
+    "id": "111e847c36e8",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से कौन सी अदिश राशि है?",
+    "options": [
+      "बल / Force",
+      "दाब / Pressure",
+      "वेग / Velocity",
+      "त्वरण / Acceleration"
+    ]
+  },
+  {
+    "id": "8ab3871e92f6",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "आपेक्षिक घनत्व का मात्रक क्या है?",
+    "options": [
+      "किग्रा/मीटर^3 / kg/m^3",
+      "ग्रा/मीटर^3 / g/m^3",
+      "मिली ग्रा/मिली. मी^3 / mg/mm^3",
+      "कोई मात्रक नहीं / No unit"
+    ]
+  },
+  {
+    "id": "1f11d828ad13",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "वह भौतिक राशि है, जो कभी भी ऋणात्मक नहीं हो सकती।",
+    "options": [
+      "बल / Force",
+      "वेग / Velocity",
+      "त्वरण / Acceleration",
+      "दूरी / Distance"
+    ]
+  },
+  {
+    "id": "6296c231c671",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "समय के साथ विस्थापन में परिवर्तन की दर को क्या कहा जाता है?",
+    "options": [
+      "त्वरण / Acceleration",
+      "बल / Force",
+      "चाल / Speed",
+      "वेग / Velocity"
+    ]
+  },
+  {
+    "id": "ae62e1e29f6f",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "किसी उपग्रह में किसी अंतरिक्ष यात्री द्वारा गिराया गया चम्मच",
+    "options": [
+      "फर्श पर गिर जाएगा / Will fall on the floor.",
+      "अचल रहेगा / Will remain stationary.",
+      "उपग्रह की गति का अनुसरण करता रहेगा / Will continue to follow the motion of the satellite.",
+      "स्पर्श रेखीय दिशा में चला जाएगा / Will move in tangential direction."
+    ]
+  },
+  {
+    "id": "e6982ac16fb1",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्न में से किसका घनत्व जल के घनत्व से अधिक होता है?",
+    "options": [
+      "लोहे की कील / Iron nail",
+      "बर्फ / Ice",
+      "कॉर्क / Cork",
+      "थर्माकोल / Thermocol"
+    ]
+  },
+  {
+    "id": "87c4859fc825",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जब पानी जम जाता है, तो उसका घनत्व",
+    "options": [
+      "बढ़ जाता है / Increases",
+      "घट जाता है / Decreases",
+      "नियत रहता है / Remains constant",
+      "शून्य हो जाता है / Becomes zero"
+    ]
+  },
+  {
+    "id": "0366b3513880",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "उत्प्लावकता से संबंधित वैज्ञानिक है",
+    "options": [
+      "आर्किमिडीज / Archimedes",
+      "न्यूटन / Newton",
+      "लुई पाश्चर / Louis Pasteur",
+      "ये सभी / All of these"
+    ]
+  },
+  {
+    "id": "8becdb53b07f",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "नियत चाल से गति करने वाली वस्तु का दूरी समय ग्राफ एक ______ होता है।",
+    "options": [
+      "बिंदु / Point",
+      "वृत्त / Circle",
+      "सरल रेखा / Straight line",
+      "वक्र / Curve"
+    ]
+  },
+  {
+    "id": "ba4062978a4c",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "न्यूटन के गति का पहला नियम क्या है?",
+    "options": [
+      "गुरुत्वाकर्षण / Gravitation",
+      "जड़ता का नियम / Law of inertia",
+      "संवेग के संरक्षण का नियम / Law of conservation of momentum",
+      "उध्र्वाधर गति / Vertical motion"
+    ]
+  },
+  {
+    "id": "d9a11feb227a",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "रॉकेट किस सिद्धांत पर कार्य करता है?",
+    "options": [
+      "न्यूटन का तृतीय नियम / Newton's third law",
+      "न्यूटन का प्रथम नियम / Newton's first law",
+      "न्यूटन का द्वितीय नियम / Newton's second law",
+      "आर्किमिडीज का सिद्धांत / Archimedes principle"
+    ]
+  },
+  {
+    "id": "929aa0a4786d",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "बल * विस्थापन ______ के बराबर होता है।",
+    "options": [
+      "उत्क्षेप / Impulse",
+      "ऊर्जा / Energy",
+      "दाब / Pressure",
+      "कार्य / Work"
+    ]
+  },
+  {
+    "id": "ba66a87b27fe",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "चलती गाड़ी में बैठे आदमी की ऊर्जा होगी",
+    "options": [
+      "गतिज / Kinetic",
+      "स्थितिज / Potential",
+      "गतिज व स्थितिज दोनों / Both kinetic and potential",
+      "शून्य / Zero"
+    ]
+  },
+  {
+    "id": "24354a5e5b34",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विद्युत मोटर में",
+    "options": [
+      "ऊष्मा को विद्युत ऊर्जा में बदला जाता है / Heat is converted into electrical energy.",
+      "विद्युत ऊर्जा को ऊष्मा में बदला जाता है / Electrical energy is converted into heat.",
+      "विद्युत ऊर्जा को यांत्रिक ऊर्जा में बदला जाता है / Electrical energy is converted into mechanical energy.",
+      "उपरोक्त में से कोई नहीं / None of the above"
+    ]
+  },
+  {
+    "id": "651ab7aaa87c",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "मनुष्य की श्रव्यता की सीमा क्या है?",
+    "options": [
+      "20 - 20000 हर्ट्ज / 20 - 20000 Hz",
+      "80 - 100 हर्ट्ज / 80 - 100 Hz",
+      "2 लाख - 4 लाख हर्ट्ज / 2 lakh - 4 lakh Hz",
+      "0 - 20 हर्ट्ज / 0 - 20 Hz"
+    ]
+  },
+  {
+    "id": "6cb366355f54",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जल का घनत्व",
+    "options": [
+      "0°C पर अधिकतम होता है / Is maximum at 0°C.",
+      "0°C पर न्यूनतम होता है / Is minimum at 0°C.",
+      "4°C पर अधिकतम होता है / Is maximum at 4°C.",
+      "-4°C पर न्यूनतम होता है / Is minimum at -4°C."
+    ]
+  },
+  {
+    "id": "2a45a0046a98",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से किसमें अधिक विशिष्ट ऊष्मा का मान होता है?",
+    "options": [
+      "कांच / Glass",
+      "तांबा / Copper",
+      "सीसा / Lead",
+      "जल / Water"
+    ]
+  },
+  {
+    "id": "63d7975674e4",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "द्रव का पृष्ठ तनाव",
+    "options": [
+      "पृष्ठ क्षेत्रफल के साथ बढ़ता है / Increases with surface area.",
+      "पृष्ठ क्षेत्रफल के साथ घटता है / Decreases with surface area.",
+      "ताप के साथ बढ़ता है / Increases with temperature.",
+      "ताप के साथ घटता है / Decreases with temperature."
+    ]
+  },
+  {
+    "id": "81c24d043ae0",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "साबुन के द्वारा सतहों को साफ करने का सिद्धांत आधारित है",
+    "options": [
+      "श्यानता पर / Viscosity",
+      "प्लावन पर / Floatation",
+      "प्रत्यास्थता पर / Elasticity",
+      "पृष्ठ तनाव पर / Surface tension"
+    ]
+  },
+  {
+    "id": "25faac4d9305",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सरल लोलक का आवर्तकाल दोगुना हो जाएगा, यदि",
+    "options": [
+      "इसकी लंबाई दोगुनी कर दी जाए / Its length is doubled",
+      "लोलक का द्रव्यमान दोगुना कर दिया जाए / Mass of the pendulum is doubled",
+      "लंबाई चार गुनी कर दी जाए / Length is made four times",
+      "उपरोक्त में से कोई नहीं / None of the above"
+    ]
+  },
+  {
+    "id": "267cc78552e7",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "हर्ट्ज क्या मापने की यूनिट है?",
+    "options": [
+      "तरंगों की आवृत्ति / Frequency of waves",
+      "तरंगदैर्ध्य / Wavelength",
+      "तरंगों की तीव्रता / Intensity of waves",
+      "तरंगों की स्पष्टता / Clarity of waves"
+    ]
+  },
+  {
+    "id": "7cfd9adb22c0",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विद्युत धारा किस उपकरण से नापी जाती है?",
+    "options": [
+      "वोल्टमीटर / Voltameter",
+      "ऐमीटर / Ammeter",
+      "वोल्टमीटर / Voltmeter",
+      "पोटेंशियोमीटर / Potentiometer"
+    ]
+  },
+  {
+    "id": "9f23f262cb19",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "बैटरी का आविष्कार किसने किया?",
+    "options": [
+      "फैराडे / Faraday",
+      "वोल्टा / Volta",
+      "मैक्सवेल / Maxwell",
+      "रोएंटजन / Roentgen"
+    ]
+  },
+  {
+    "id": "8294022595dc",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "आपेक्षिक आर्द्रता को किस रूप में व्यक्त किया जाता है?",
+    "options": [
+      "ग्राम / Gram",
+      "किलोग्राम / Kilogram",
+      "प्रतिशत / Percentage",
+      "अनुपात / Ratio"
+    ]
+  },
+  {
+    "id": "8bf2de26d51d",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "तारों का रंग किस पर निर्भर करता है?",
+    "options": [
+      "तापमान / Temperature",
+      "दूरी / Distance",
+      "रेडियस / Radius",
+      "वायुमंडलीय दाब / Atmospheric pressure"
+    ]
+  },
+  {
+    "id": "1e1f649d8e0d",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विद्युत आवेश के संरक्षण के नियम की खोज किसने की?",
+    "options": [
+      "माइकल फैराडे / Michael Faraday",
+      "गुग्लिएल्मो मार्कोनी / Guglielmo Marconi",
+      "बेंजामिन फ्रैंकलिन / Benjamin Franklin",
+      "आइजक न्यूटन / Isaac Newton"
+    ]
+  },
+  {
+    "id": "3ea923f514fb",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विद्युत विभवान्तर की SI इकाई है",
+    "options": [
+      "कूलॉम / Coulomb",
+      "वोल्ट / Volt",
+      "ऐम्पियर / Ampere",
+      "ओम / Ohm"
+    ]
+  },
+  {
+    "id": "8ce5f034c354",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "आदर्श वोल्टमीटर की प्रतिरोधिता कितनी होती है?",
+    "options": [
+      "असीमित / Infinite",
+      "शून्य / Zero",
+      "उच्च / High",
+      "निम्न / Low"
+    ]
+  },
+  {
+    "id": "a2117cd5e0b9",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "तीन-पिन बिजली के प्लग में सबसे लंबी पिन को जोड़ना चाहिए",
+    "options": [
+      "आधार सिरे से / Earth terminal",
+      "सजीव सिरे से / Live terminal",
+      "उदासीन सिरे से / Neutral terminal",
+      "किसी भी सिरे से / Any terminal"
+    ]
+  },
+  {
+    "id": "ad7d5135990b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "यदि किसी चुंबक का तीसरा ध्रुव हो, तो तीसरा ध्रुव कहलाता है",
+    "options": [
+      "अतिरिक्त ध्रुव / Additional pole",
+      "यादृच्छिक ध्रुव / Random pole",
+      "दोषपूर्ण ध्रुव / Defective pole",
+      "परिणामी ध्रुव / Resultant pole"
+    ]
+  },
+  {
+    "id": "c92eb622abd1",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "चुंबकीय कंपास की सुई किस ओर संकेत करती है?",
+    "options": [
+      "चुंबकीय उत्तर / Magnetic north",
+      "चुंबकीय दक्षिण / Magnetic south",
+      "चुंबकीय उत्तर व दक्षिण / Magnetic north and south",
+      "उपरोक्त में से कोई नहीं / None of the above"
+    ]
+  },
+  {
+    "id": "b373b3169871",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "मुक्त रूप से निलंबित चुंबकीय सुई किस दिशा में टिकती है?",
+    "options": [
+      "उत्तर-पश्चिम दिशा / North-west direction",
+      "उत्तर-दक्षिण दिशा / North-south direction",
+      "उत्तर-पूर्व दिशा / North-east direction",
+      "दक्षिण-पश्चिम दिशा / South-west direction"
+    ]
+  },
+  {
+    "id": "88087ffcb867",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "हेनरी इकाई है",
+    "options": [
+      "विद्युत धारिता / Electric capacitance",
+      "चुंबकीय क्षेत्र / Magnetic field",
+      "स्व-प्रेरकत्व / Self inductance",
+      "प्रतिरोध / Resistance"
+    ]
+  },
+  {
+    "id": "840b3d2d9df5",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "ट्रांसफॉर्मर का प्रयोग होता है",
+    "options": [
+      "फ्यूज के रूप में / As a fuse",
+      "धारा को फिल्टर करने में / Filtering current",
+      "वोल्टेज चेंज करने में / Changing voltage",
+      "धारा को प्रवाहित करने में / Passing current"
+    ]
+  },
+  {
+    "id": "190f6b2410e9",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "डायनेमो इसे परिवर्तित करता है",
+    "options": [
+      "यांत्रिक ऊर्जा को विद्युत ऊर्जा में / Mechanical energy into electrical energy",
+      "यांत्रिक ऊर्जा को चुंबकीय ऊर्जा में / Mechanical energy into magnetic energy",
+      "विद्युत ऊर्जा को यांत्रिक ऊर्जा में / Electrical energy into mechanical energy",
+      "उपरोक्त में से कोई नहीं / None of the above"
+    ]
+  },
+  {
+    "id": "0b98b1f519aa",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "उत्तल और अवतल दर्पण किसके उदाहरण हैं?",
+    "options": [
+      "समतल दर्पण / Plane mirror",
+      "गोलीय दर्पण / Spherical mirror",
+      "उल्टा दर्पण / Inverted mirror",
+      "सीधा दर्पण / Straight mirror"
+    ]
+  },
+  {
+    "id": "e1a7f8a11670",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "प्रकाशीय फाइबर किस सिद्धांत पर कार्य करता है?",
+    "options": [
+      "अपवर्तन / Refraction",
+      "प्रकीर्णन / Scattering",
+      "व्यतिकरण / Interference",
+      "पूर्ण आंतरिक परावर्तन / Total internal reflection"
+    ]
+  },
+  {
+    "id": "70a220095c99",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "मृग मरीचिका बनाने वाली घटना को क्या कहते हैं?",
+    "options": [
+      "पूर्ण आंतरिक परावर्तन / Total internal reflection",
+      "विवर्तन / Diffraction",
+      "ध्रुवीकरण / Polarization",
+      "व्यतिकरण / Interference"
+    ]
+  },
+  {
+    "id": "b7701684dbf1",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "एक अंतरिक्ष यात्री को अंतरिक्ष में आकाश कैसा दिखाई देगा?",
+    "options": [
+      "लाल / Red",
+      "नीला / Blue",
+      "काला / Black",
+      "बैंगनी / Violet"
+    ]
+  },
+  {
+    "id": "03ea7f8345c1",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "नाभिक में कितने प्रकार के मूल कण पाए जाते हैं?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "अनंत / Infinite"
+    ]
+  },
+  {
+    "id": "f5c286625b58",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "नाभिकीय रिएक्टर में न्यूट्रॉन को शोषित करने वाला तत्व है?",
+    "options": [
+      "कैडमियम / Cadmium",
+      "जस्ता / Zinc",
+      "यूरेनियम / Uranium",
+      "सीसा / Lead"
+    ]
+  },
+  {
+    "id": "ae19f5799184",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "हाइड्रोजन बम आधारित है",
+    "options": [
+      "नाभिकीय संलयन पर / Nuclear fusion",
+      "नाभिकीय विखंडन पर / Nuclear fission",
+      "रेडियोएक्टिव विघटन पर / Radioactive decay",
+      "उपर्युक्त सभी पर / All of the above"
+    ]
+  },
+  {
+    "id": "18fdf26e4b0b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जेनर डायोड का उपयोग होता है",
+    "options": [
+      "अर्ध तरंग दिष्टकारी के रूप में / Half wave rectifier",
+      "पूर्ण तरंग दिष्टकारी के रूप में / Full wave rectifier",
+      "वोल्टेज नियंत्रक के रूप में / Voltage regulator",
+      "उपरोक्त में से कोई नहीं / None of the above"
+    ]
+  },
+  {
+    "id": "85a05e1fde83",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "LED का पूर्णरूप है",
+    "options": [
+      "लाइट इमिटिंग डायोड / Light Emitting Diode",
+      "लाइट इमिटिंग डिवाइस / Light Emitting Device",
+      "लाइट इनहान्सिंग डिवाइस / Light Enhancing Device",
+      "लाइट इनहान्सिंग डायोड / Light Enhancing Diode"
+    ]
+  },
+  {
+    "id": "7e9d0bfb825c",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "रेडियोएक्टिवता का आविष्कार किसने किया था?",
+    "options": [
+      "रदरफोर्ड / Rutherford",
+      "बोर / Bohr",
+      "बेकुरेल / Becquerel",
+      "मैडम क्यूरी / Madam Curie"
+    ]
+  },
+  {
+    "id": "0c78d9e5a035",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "निम्न में से कौन सा तत्व सर्वाधिक विद्युत ऋणात्मक है?",
+    "options": [
+      "फ्लुओरीन / Fluorine",
+      "सोडियम / Sodium",
+      "क्लोरीन / Chlorine",
+      "ऑक्सीजन / Oxygen"
+    ]
+  },
+  {
+    "id": "74c15781d32b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित तत्वों में से कौन सा एक सामान्य ताप पर द्रव अवस्था में रहता है?",
+    "options": [
+      "पारा / Mercury",
+      "सीसा / Lead",
+      "सोडियम / Sodium",
+      "कैल्शियम / Calcium"
+    ]
+  },
+  {
+    "id": "9a9cbfbc2aa7",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सोडियम कार्बोनेट का रासायनिक सूत्र क्या है?",
+    "options": [
+      "Na2CO3",
+      "NaCO4",
+      "Na2CO2",
+      "NaCO2"
+    ]
+  },
+  {
+    "id": "acae9f371581",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "चाकू से काटी जा सकने वाली धातु है",
+    "options": [
+      "सीसा / Lead",
+      "लोहा / Iron",
+      "तांबा / Copper",
+      "सोडियम / Sodium"
+    ]
+  },
+  {
+    "id": "d1fe0a9d4324",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सीमेंट का मुख्य अवयव है?",
+    "options": [
+      "जिप्सम / Gypsum",
+      "चूना पत्थर / Limestone",
+      "बालू / Sand",
+      "भस्म (राख) / Ash"
+    ]
+  },
+  {
+    "id": "990ab0ca968f",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "फिटकरी का प्रयोग किस रूप में होता है?",
+    "options": [
+      "पीड़ाहारी / Pain reliever",
+      "उर्वरक / Fertilizer",
+      "रोगाणुनाशी / Disinfectant",
+      "जलशोधक / Water purifier"
+    ]
+  },
+  {
+    "id": "35e0ebc67930",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "एल्युमिनियम का अयस्क है",
+    "options": [
+      "फ्लोओस्पार / Fluorspar",
+      "बॉक्साइट / Bauxite",
+      "कैल्फो पायराइट / Calco pyrites",
+      "हेमेटाइट / Hematite"
+    ]
+  },
+  {
+    "id": "756f7af0a7b4",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "संतृप्त हाइड्रोकार्बन को ______ कहा जाता है",
+    "options": [
+      "एल्केन / Alkane",
+      "समस्थानिक / Isotope",
+      "एल्काइन / Alkyne",
+      "एल्कीन / Alkene"
+    ]
+  },
+  {
+    "id": "c85d3fe72ed1",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सिरका में मुख्य रूप से कौन सा रसायन मौजूद होता है?",
+    "options": [
+      "मैलिक एसिड / Malic acid",
+      "एथेनोइक एसिड / Ethanoic acid",
+      "फॉर्मिक एसिड / Formic acid",
+      "सल्फ्यूरिक एसिड / Sulphuric acid"
+    ]
+  },
+  {
+    "id": "c4560a79a533",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सेब में निम्नलिखित में से कौन सा एसिड पाया जाता है?",
+    "options": [
+      "फॉर्मिक एसिड / Formic acid",
+      "नाइट्रिक एसिड / Nitric acid",
+      "मैलिक एसिड / Malic acid",
+      "सल्फ्यूरिक एसिड / Sulphuric acid"
+    ]
+  },
+  {
+    "id": "31aeb979c6e2",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "ठोस कार्बन डाइऑक्साइड का अधिक सामान्य नाम क्या है?",
+    "options": [
+      "पारद (क्विक सिल्वर) / Quicksilver",
+      "पोटाश / Potash",
+      "शुष्क बर्फ / Dry ice",
+      "इप्सम / Epsom"
+    ]
+  },
+  {
+    "id": "0b17baa3e695",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "रंगलेपों (पेंट) में योजक के रूप में निम्नलिखित में से किसे प्रयुक्त किया जाता है?",
+    "options": [
+      "टाइटेनियम डाइऑक्साइड / Titanium dioxide",
+      "नोबोलेक / Novolac",
+      "थैलोसायनिन / Phthalocyanine",
+      "सिलिकॉन / Silicon"
+    ]
+  },
+  {
+    "id": "d8884ab82969",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से कौन सी गैस अक्रिय गैस नहीं है?",
+    "options": [
+      "हीलियम / Helium",
+      "नियोन / Neon",
+      "रेडॉन / Radon",
+      "हाइड्रोजन / Hydrogen"
+    ]
+  },
+  {
+    "id": "3e90ca4f50df",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से क्या लोह का अयस्क नहीं है?",
+    "options": [
+      "हेमेटाइट / Hematite",
+      "मैग्नेटाइट / Magnetite",
+      "सिडेराइट / Siderite",
+      "क्युप्राइट / Cuprite"
+    ]
+  },
+  {
+    "id": "ca5eef38824c",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जंतु विज्ञान के जनक थे",
+    "options": [
+      "अरस्तू / Aristotle",
+      "लैमार्क / Lamarck",
+      "ल्यूवेनहॉक / Leeuwenhoek",
+      "थियोफ्रेस्टस / Theophrastus"
+    ]
+  },
+  {
+    "id": "f41c511b2a3c",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "जैव वर्गीकी शब्द किसके द्वारा प्रतिपादित किया गया था?",
+    "options": [
+      "बेंथम एवं हुकर / Bentham and Hooker",
+      "लिनियस / Linnaeus",
+      "एंगलर एवं प्रंटल / Engler and Prantl",
+      "कैम्प एवं गिल्ली / Camp and Gilly"
+    ]
+  },
+  {
+    "id": "a5aa04db0089",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से कौन सा एक यूकैरियोटिक जीव का उदाहरण नहीं है?",
+    "options": [
+      "खमीर (यीस्ट) / Yeast",
+      "जीवाणु / Bacteria",
+      "पादप / Plant",
+      "मानव / Human"
+    ]
+  },
+  {
+    "id": "0163074d5e61",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से कौन-सा एक कपि नहीं है?",
+    "options": [
+      "गिब्बन / Gibbon",
+      "गोरिल्ला / Gorilla",
+      "लंगूर / Langur",
+      "ओरांग-उटान / Orangutan"
+    ]
+  },
+  {
+    "id": "5d46ed6f8df2",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जीवन की इकाई है",
+    "options": [
+      "जीन / Gene",
+      "DNA",
+      "जीव / Organism",
+      "कोशिका / Cell"
+    ]
+  },
+  {
+    "id": "3625183989b7",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से सर्वप्रथम किसने कोशिका की खोज की थी?",
+    "options": [
+      "रॉबर्ट ब्राउन / Robert Brown",
+      "रॉबर्ट हुक / Robert Hooke",
+      "ल्यूवेनहॉक / Leeuwenhoek",
+      "रुडोल्फ विरचोव / Rudolf Virchow"
+    ]
+  },
+  {
+    "id": "a9031fc5e741",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से सबसे छोटी कोशिका है",
+    "options": [
+      "माइकोप्लाज्मा / Mycoplasma",
+      "अमीबा / Amoeba",
+      "श्वेत रुधिर कणिका / White blood cell",
+      "लाल रुधिर कणिका / Red blood cell"
+    ]
+  },
+  {
+    "id": "008cbde8a820",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "जीवद्रव्य शब्द का सर्वप्रथम प्रयोग किया था?",
+    "options": [
+      "रॉबर्ट हुक ने / Robert Hooke",
+      "रॉबर्ट ब्राउन ने / Robert Brown",
+      "डुजार्डिन ने / Dujardin",
+      "पुरकिंजे ने / Purkinje"
+    ]
+  },
+  {
+    "id": "1e0a6aa1d911",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जीवन का भौतिक आधार क्या है?",
+    "options": [
+      "केन्द्रक / Nucleus",
+      "प्रोटोप्लाज्म / Protoplasm",
+      "भोजन / Food",
+      "कोशिका / Cell"
+    ]
+  },
+  {
+    "id": "069edabdf49e",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "गुणसूत्र शब्द प्रदान किया था?",
+    "options": [
+      "हॉफमिस्टर में / Hofmeister",
+      "वाल्डेयर ने / Waldeyer",
+      "सुटन ने / Sutton",
+      "वेगनर ने / Wegener"
+    ]
+  },
+  {
+    "id": "ea5a1913ef67",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "लवक की खोज की",
+    "options": [
+      "हैकल ने / Haeckel",
+      "डुजार्डिन ने / Dujardin",
+      "पुरकिंजे ने / Purkinje",
+      "ल्यूवेनहॉक ने / Leeuwenhoek"
+    ]
+  },
+  {
+    "id": "b48ec44a5856",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "हरितलवक की खोज किसने की?",
+    "options": [
+      "शिम्पर ने / Schimper",
+      "डी डुवे ने / De Duve",
+      "श्वान ने / Schwann",
+      "इनमें से कोई नहीं / None of these"
+    ]
+  },
+  {
+    "id": "fd6690310150",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जैन्थोंफिल वर्णक है",
+    "options": [
+      "रंगहीन वर्णक / Colorless pigment",
+      "रंगीन वर्णक / Colored pigment",
+      "लाल रंग के वर्णक / Red pigment",
+      "पीले रंग के वर्णक / Yellow pigment"
+    ]
+  },
+  {
+    "id": "a7d0905d8c5f",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "निम्नलिखित में से कौन सा कोशिका अंगक किसी कोशिका के सुसाइड बैग्स के रूप में जाना जाता है?",
+    "options": [
+      "लाइसोसोम / Lysosome",
+      "प्लास्टिड्स / Plastids",
+      "अन्तः प्रद्रव्यी जालिका / Endoplasmic reticulum",
+      "माइटोकॉन्ड्रिया / Mitochondria"
+    ]
+  },
+  {
+    "id": "1fefcaa89e4e",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "हम पौधे के किस भाग से हल्दी प्राप्त करते हैं?",
+    "options": [
+      "तना से / Stem",
+      "जड़ से / Root",
+      "फल से / Fruit",
+      "फूल से / Flower"
+    ]
+  },
+  {
+    "id": "993e570ee8ba",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "अदरक किसमें रूपांतरित होता है?",
+    "options": [
+      "मूल / Root",
+      "पत्ती / Leaf",
+      "प्रतान / Runner",
+      "तना / Stem"
+    ]
+  },
+  {
+    "id": "39ae077745bc",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "लाल रुधिर कोशिकाओं के निर्माण के लिए शरीर का कौन सा अंग जिम्मेदार है?",
+    "options": [
+      "मस्तिष्क / Brain",
+      "फेफड़े / Lungs",
+      "अस्थि मज्जा / Bone marrow",
+      "हृदय / Heart"
+    ]
+  },
+  {
+    "id": "9bd8ad7f4b61",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "ड्यूओडेनम ______ का भाग है।",
+    "options": [
+      "छोटी आंत / Small intestine",
+      "बड़ी आंत / Large intestine",
+      "पित्ताशय / Gall bladder",
+      "अंडाशय / Ovary"
+    ]
+  },
+  {
+    "id": "d4bfdb9f6a6e",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "मनुष्य के रक्त का पीएच ______ होता है।",
+    "options": [
+      "कम अम्लीय / Less acidic",
+      "अधिक अम्लीय / More acidic",
+      "कम क्षारीय / Less alkaline",
+      "अधिक क्षारीय / More alkaline"
+    ]
+  },
+  {
+    "id": "765136f91fc7",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "न्यूरॉन क्या होता है?",
+    "options": [
+      "ऊर्जा की आधारभूत इकाई / Basic unit of energy",
+      "रेडियोधर्मिता के दौरान निर्मुक्त कण / Particle released during radioactivity",
+      "न्यूट्रॉन के प्रतिकण / Antiparticle of neutron",
+      "तंत्रिका तंत्र की आधारभूत इकाई / Basic unit of nervous system"
+    ]
+  },
+  {
+    "id": "ff774dc09ddf",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निकटदृष्टि (मायोपिया) रोग का सम्बन्ध किससे है?",
+    "options": [
+      "फेफड़े / Lungs",
+      "हृदय / Heart",
+      "कान / Ear",
+      "आँख / Eye"
+    ]
+  },
+  {
+    "id": "1e6301411924",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "जैकब्सन अंग निम्नलिखित में से किसके साथ सम्बद्ध है?",
+    "options": [
+      "देखना / Seeing",
+      "सुनना / Hearing",
+      "सूंघना / Smelling",
+      "चबाना / Chewing"
+    ]
+  },
+  {
+    "id": "57199165d8c0",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "निम्न में से कौन विटामिन A का प्रमुख स्रोत है?",
+    "options": [
+      "नींबू / Lemon",
+      "पालक / Spinach",
+      "दूध / Milk",
+      "गाजर / Carrot"
+    ]
+  },
+  {
+    "id": "cbf084c8aade",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन K का रासायनिक नाम क्या है?",
+    "options": [
+      "थायमीन / Thiamin",
+      "फाइलोक्विनोन / Phylloquinone",
+      "टोकोफेरोल / Tocopherol",
+      "कैल्सिफेरोल / Calciferol"
+    ]
+  },
+  {
+    "id": "3f76ef509c16",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "मिर्गी किस अंग से संबंधित है?",
+    "options": [
+      "फेफड़े / Lungs",
+      "मस्तिष्क / Brain",
+      "आँख / Eye",
+      "त्वचा / Skin"
+    ]
+  },
+  {
+    "id": "2d24210f0289",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन E का रासायनिक नाम क्या है?",
+    "options": [
+      "रेटिनॉल / Retinol",
+      "थायमीन / Thiamine",
+      "टोकोफेरोल / Tocopherol",
+      "एस्कॉर्बिक एसिड / Ascorbic Acid"
+    ]
+  },
+  {
+    "id": "a4b985805602",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन C का रासायनिक नाम क्या है?",
+    "options": [
+      "रेटिनॉल / Retinol",
+      "एस्कॉर्बिक एसिड / Ascorbic acid",
+      "कोलीकैल्सिफेरोल / Cholecalciferol",
+      "थायमीन / Thiamine"
+    ]
+  },
+  {
+    "id": "f993df7e08e1",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन B12 का रासायनिक नाम क्या है?",
+    "options": [
+      "थायमीन / Thiamine",
+      "राइबोफ्लेविन / Riboflavin",
+      "पाइरिडोक्सिन / Pyridoxine",
+      "साइनोकोबालामिन / Cyanocobalamin"
+    ]
+  },
+  {
+    "id": "ceb8373fd9e3",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन B9 का रासायनिक नाम क्या है?",
+    "options": [
+      "थायमीन / Thiamine",
+      "फोलिक एसिड / Folic Acid",
+      "बायोटिन / Biotin",
+      "पाइरिडोक्सिन / Pyridoxine"
+    ]
+  },
+  {
+    "id": "ab897d2a4f69",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "हैजा से शरीर का कौन सा हिस्सा प्रभावित होता है?",
+    "options": [
+      "हृदय / Heart",
+      "आँतें / Intestines",
+      "दिमाग / Brain",
+      "फेफड़े / Lungs"
+    ]
+  },
+  {
+    "id": "ea27b9836166",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन B7 का रासायनिक नाम क्या है?",
+    "options": [
+      "पाइरिडोक्सिन / Pyridoxine",
+      "बायोटिन / Biotin",
+      "फोलिक एसिड / Folic Acid",
+      "साइनोकोबालामिन / Cyanocobalamin"
+    ]
+  },
+  {
+    "id": "93bf839a22bb",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन B6 का रासायनिक नाम क्या है?",
+    "options": [
+      "पाइरिडोक्सिन / Pyridoxine",
+      "थायमीन / Thiamine",
+      "कैल्सिफेरोल / Calciferol",
+      "राइबोफ्लेविन / Riboflavin"
+    ]
+  },
+  {
+    "id": "648b6df3068e",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "मलेरिया का कारण कौन सा प्रोटोजोआ है?",
+    "options": [
+      "प्लाज्मोडियम / Plasmodium",
+      "ट्राइपोनोसोमा / Trypanosoma",
+      "अमीबा / Amoeba",
+      "गार्डिया / Giardia"
+    ]
+  },
+  {
+    "id": "12514b043542",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन B5 का रासायनिक नाम क्या है?",
+    "options": [
+      "पैंटोथेनिक एसिड / Pantothenic acid",
+      "रेटिनॉल / Retinol",
+      "कैल्सिफेरोल / Calciferol",
+      "टोकोफेरोल / Tocopherol"
+    ]
+  },
+  {
+    "id": "c140d8be1a63",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "खसरा से शरीर का कौन सा हिस्सा प्रभावित होता है?",
+    "options": [
+      "फेफड़े / Lungs",
+      "हृदय / Heart",
+      "त्वचा और श्वसन प्रणाली / Skin and respiratory system",
+      "पेट / Stomach"
+    ]
+  },
+  {
+    "id": "cd947cbd42bc",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "इन्फ्लुएंजा रोग किसके कारण होता है?",
+    "options": [
+      "फंगस / Fungus",
+      "प्रोटोजोआ / Protozoa",
+      "विषाणु / Virus",
+      "शैवाल / Algae"
+    ]
+  },
+  {
+    "id": "87013609bf0c",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "कौन सी बीमारी बैक्टीरिया द्वारा होती है?",
+    "options": [
+      "मलेरिया / Malaria",
+      "ट्यूबरकुलोसिस / Tuberculosis",
+      "एचआईवी / HIV",
+      "जुकाम / Cold"
+    ]
+  },
+  {
+    "id": "edb67c9b0d61",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन B2 का रासायनिक नाम क्या है?",
+    "options": [
+      "थायमीन / Thiamine",
+      "राइबोफ्लेविन / Riboflavin",
+      "पाइरिडोक्सिन / Pyridoxine",
+      "साइनोकोबालामिन / Cyanocobalamin"
+    ]
+  },
+  {
+    "id": "b40d07f2e9ee",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "पोलियो वायरस किस अंग को प्रभावित करता है?",
+    "options": [
+      "हृदय / Heart",
+      "मस्तिष्क / Brain",
+      "रीढ़ की हड्डी / Spinal Cord",
+      "फेफड़े / Lungs"
+    ]
+  },
+  {
+    "id": "4c871b4095d2",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "चेचक से शरीर का कौन सा हिस्सा प्रभावित होता है?",
+    "options": [
+      "जिगर / Liver",
+      "त्वचा / Skin",
+      "गुर्दी / Kidney",
+      "मांसपेशियां / Muscles"
+    ]
+  },
+  {
+    "id": "40e0568de095",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "अस्थमा किस अंग से संबंधित है?",
+    "options": [
+      "फेफड़े / Lungs",
+      "हृदय / Heart",
+      "गुर्दी / Kidney",
+      "मस्तिष्क / Brain"
+    ]
+  },
+  {
+    "id": "1c2a36c34fa6",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "एड्स का कारण कौन सा वायरस है?",
+    "options": [
+      "एचआईवी / HIV",
+      "हेपेटाइटिस / Hepatitis",
+      "कोरोना / Corona",
+      "मीजल्स / Measles"
+    ]
+  },
+  {
+    "id": "8963310e4046",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सिफलिस से शरीर का कौन सा हिस्सा प्रभावित होता है?",
+    "options": [
+      "त्वचा / Skin",
+      "हड्डियां / Bones",
+      "नर्वस सिस्टम / Nervous system",
+      "आँखें / Eyes"
+    ]
+  },
+  {
+    "id": "f39764062eb4",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "बैक्टीरिया से कौन सी बीमारी होती है?",
+    "options": [
+      "टाइफाइड / Typhoid",
+      "पायरिया / Pyria",
+      "वायरस / Virus",
+      "इनमें से कोई नहीं / NOT"
+    ]
+  },
+  {
+    "id": "77a2d6bda43b",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "हेपेटाइटिस किस अंग को प्रभावित करता है?",
+    "options": [
+      "आँख / Eyes",
+      "यकृत / Liver",
+      "फेफड़ा / Lungs",
+      "मस्तिष्क / Brain"
+    ]
+  },
+  {
+    "id": "645746d951fb",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "वायरस के कारण होने वाली बीमारी कौन सी है?",
+    "options": [
+      "ट्यूबरकुलोसिस / Tuberculosis",
+      "मलेरिया / Malaria",
+      "इन्फ्लुएंजा / Influenza",
+      "मछली का रोग / Fish disease"
+    ]
+  },
+  {
+    "id": "80e536c84d01",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "टेटनस से शरीर का कौन सा हिस्सा प्रभावित होता है?",
+    "options": [
+      "मस्तिष्क / Brain",
+      "फेफड़े / Lungs",
+      "तंत्रिकाएं / Nerves",
+      "दिल / Heart"
+    ]
+  },
+  {
+    "id": "0e654fa2c498",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "विटामिन B1 का रासायनिक नाम क्या है?",
+    "options": [
+      "थायमीन / Thiamine",
+      "राइबोफ्लेविन / Riboflavin",
+      "पाइरिडोक्सिन / Pyridoxine",
+      "साइनोकोबालामिन / Cyanocobalamin"
     ]
   }
 ]
