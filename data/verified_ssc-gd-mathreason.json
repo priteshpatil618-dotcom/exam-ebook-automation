@@ -628,5 +628,291 @@
     "video_answer": 3,
     "note": "",
     "exp_answer": 1
+  },
+  "3cbadaac202e": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "603bcb0a203c": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "91d4f928b9a0": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "df625f42619a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "3d8bb7a1fa6e": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "a8b3299fc8fc": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "844d7eb4ce0f": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "473ed07d4280": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "50b68bfe670e": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "dc2010443c25": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "8b64c6838251": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "f109aca4c354": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "2be712675594": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "20cf1c550fcc": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "14b0053a66d3": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "dd0cb1527774": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "f9b7ee34d713": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "d8d6696bf89b": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "919dae17dfb5": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "1f2d9701a88b": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "68de6d9abad5": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "4c19c850d2d9": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "00c737a6f0a9": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "71375f178ca3": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "ca0d8e681eab": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "bfab0c8b7898": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "86c3576e183e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "09c4f17d9122": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "b7c35547a7e8": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "861eb256849f": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "be2dcf020f01": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "0378eef1594a": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "0f07b80a3951": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "672a3e49f4d9": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The equation structure is mathematically inconsistent and results in non-integer values."
+  },
+  "82030c7ce026": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "d1b49d4699e3": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "e75a105930a8": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "b4d107fd6e60": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "d6f8095d0fbf": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "53e8df15294d": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "6c0a7d1ef5a5": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "73e40e410428": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "de2d7f825e57": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "0571905cfa33": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "de31ed8362c8": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
   }
 }

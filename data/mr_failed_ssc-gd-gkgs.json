@@ -1,110 +1,102 @@
 {
   "8e74bc03d076": {
-    "tries": 3,
-    "why": "arth: Options 2 and 4 are swapped in meaning and order."
+    "tries": 4,
+    "why": "arth: Options do not match source meaning and terminology."
   },
   "cff722af908b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "9d1981d80648": {
-    "tries": 2,
+    "tries": 3,
     "why": "options repeat"
   },
   "78d56ff95ed6": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "bd553ac070c7": {
-    "tries": 2,
-    "why": "arth: Option 1 translation is incorrect; should be अणुसंलयन."
+    "tries": 3,
+    "why": "arth: Option 1 is misspelled as atom meeting instead of nuclear fusion."
   },
   "9eafef0db125": {
-    "tries": 2,
-    "why": "sawal me English shabd"
+    "tries": 3,
+    "why": "numbers badle"
   },
   "4cf8e411bb9a": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "f56d353cf2ba": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "07387bae2201": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "b25923d63e65": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "00ae6d354053": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "cb5d7381223e": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "f944dd6d86f3": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "583ccc4e8bcf": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "28850950c12b": {
-    "tries": 2,
-    "why": "arth: Option 2 name is incorrect (Sensation instead of Sen)"
+    "tries": 3,
+    "why": "numbers badle"
   },
   "71ed71be289b": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
-  "c257ecef8158": {
-    "tries": 1,
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही."
-  },
-  "58c5750372b0": {
-    "tries": 1,
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही."
-  },
-  "dc541facf53d": {
-    "tries": 1,
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही."
-  },
-  "956e76100c8c": {
-    "tries": 1,
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही."
-  },
-  "d84eb2f6982f": {
-    "tries": 1,
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही."
-  },
-  "668f617adc7c": {
-    "tries": 1,
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही."
-  },
   "25dec1eecf3f": {
-    "tries": 1,
-    "why": "arth: Translation of 'सूर्य की आँख' is literal and incorrect."
+    "tries": 2,
+    "why": "arth: Translation of 'सूर्य की आँख' is unnatural and incorrect."
   },
   "8e2af902e94b": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "9b06332b7ff9": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "560156320e7f": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "5d1ebd47b64d": {
+    "tries": 2,
+    "why": "sawal me English shabd"
+  },
+  "67c9c60698b0": {
     "tries": 1,
     "why": "sawal me English shabd"
+  },
+  "f3203915de44": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "a6ba44322822": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "af81c76b731f": {
+    "tries": 1,
+    "why": "arth: Marathi question contains Hindi words instead of Marathi."
   }
 }

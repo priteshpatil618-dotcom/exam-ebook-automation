@@ -503,5 +503,89 @@
       "video_answer": 4,
       "note": "Correct answer 48 is not in the options."
     }
+  },
+  {
+    "id": "bfab0c8b7898",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. RUSH : SQTRIV :: GATE : ?",
+    "options": [
+      "HFZSFD",
+      "FBHZSE",
+      "HZEFBD",
+      "FAEBHT"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में +1 और -1 का पैटर्न है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "112cffbbca2a",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "If 'CREDIT' is coded as 'XIVWRG', then how is 'DEBIT' coded?",
+    "options": [
+      "WVYVGR",
+      "WVYVGR",
+      "WVYRG",
+      "WVYVGR"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के विपरीत अक्षरों का कोड दिया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "0378eef1594a",
+    "video": "8stik-4FM4Q",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए: 789 790 780 782 772 775 765 ?",
+    "options": [
+      "770",
+      "755",
+      "769",
+      "768"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में +1, -10, +2, -10, +3, -10, +4 का पैटर्न चल रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "672a3e49f4d9",
+    "video": "8stik-4FM4Q",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 'P' का अर्थ 'x', 'Q' का अर्थ '+', 'R' का अर्थ '-' और 'S' का अर्थ '÷' है, तो निम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा? (35 P 2) Q 5 S (86 Q 2) R (3 P 15) S 90 = ?",
+    "options": [
+      "98",
+      "102",
+      "114",
+      "126"
+    ],
+    "answer": 2,
+    "explanation": "समीकरण में दिए गए चिन्हों को बदलने पर (35*2)/5 + (86+2) - (3*15)/90 = 65 आता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The equation structure is mathematically inconsistent and results in non-integer values."
+    }
   }
 ]

@@ -1987,5 +1987,461 @@
       "video_answer": 3,
       "note": "Supreme Court established in 1950, not listed in options."
     }
+  },
+  {
+    "id": "298b67e9ba59",
+    "video": "iRjqrYOxjb4",
+    "book": "ssc-gd-gkgs",
+    "q": "किस भारतीय राज्य का अपना अलग संविधान है?",
+    "options": [
+      "नागालैंड",
+      "सिक्किम",
+      "जम्मू एवं कश्मीर",
+      "गोवा"
+    ],
+    "answer": 3,
+    "explanation": "जम्मू एवं कश्मीर का अपना अलग संविधान था (अब यह अनुच्छेद 370 के हटने के बाद बदल गया है)।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "No state currently has a separate constitution after Article 370 revocation."
+    }
+  },
+  {
+    "id": "da7ae38f3b39",
+    "video": "iRjqrYOxjb4",
+    "book": "ssc-gd-gkgs",
+    "q": "SI पद्धति में, गुणज 10^15 ____ का उपसर्ग है।",
+    "options": [
+      "अट्टो",
+      "फेम्टो",
+      "योटा",
+      "जेप्टो"
+    ],
+    "answer": 2,
+    "explanation": "SI पद्धति में 10^15 का उपसर्ग फेम्टो है।",
+    "topic": "Physics",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "10^15 is Peta, not listed in options."
+    }
+  },
+  {
+    "id": "005da42d1d80",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "38 वें राष्ट्रीय खेल का आयोजन किस राज्य में किया जाएगा?",
+    "options": [
+      "उत्तराखंड",
+      "गोवा",
+      "कर्नाटक",
+      "उत्तर प्रदेश"
+    ],
+    "answer": 1,
+    "explanation": "38 वें राष्ट्रीय खेल का आयोजन उत्तराखंड में किया जाएगा।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "835012a3d5f2",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूनिवर्सिटी गेम्स 2024 में सर्वश्रेष्ठ पुरुष एथलीट माइकल डिसूजा का संबंध किस खेल से है?",
+    "options": [
+      "शूटिंग",
+      "टेनिस",
+      "तैराकी",
+      "कुश्ती"
+    ],
+    "answer": 3,
+    "explanation": "माइकल डिसूजा का संबंध तैराकी से है।",
+    "topic": "Sports",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "No such athlete identified in 2024 games records."
+    }
+  },
+  {
+    "id": "0320ea904ef8",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत में दालों का सबसे बड़ा उत्पादक राज्य कौन सा है?",
+    "options": [
+      "उत्तर प्रदेश",
+      "पंजाब",
+      "मध्य प्रदेश",
+      "हरियाणा"
+    ],
+    "answer": 3,
+    "explanation": "मध्य प्रदेश दालों का सबसे बड़ा उत्पादक राज्य है।",
+    "topic": "Geography",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "263ea4902d5d",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "खेलो इंडिया यूथ गेम्स 2024 का आयोजन कहां किया गया?",
+    "options": [
+      "तमिलनाडु",
+      "ओडिशा",
+      "गुजरात",
+      "मध्य प्रदेश"
+    ],
+    "answer": 1,
+    "explanation": "खेलो इंडिया यूथ गेम्स 2024 का आयोजन तमिलनाडु में किया गया।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "809c12ddcf2a",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "69 वें फिल्म फेयर अवार्ड्स 2024 में लाइफ टाइम अचीवमेंट अवार्ड किसने जीता है?",
+    "options": [
+      "डेविड धवन",
+      "अनुराग कश्यप",
+      "अमिताभ बच्चन",
+      "जॉनी लीवर"
+    ],
+    "answer": 1,
+    "explanation": "डेविड धवन ने लाइफ टाइम अचीवमेंट अवार्ड जीता है।",
+    "topic": "Sports and Awards",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "e4d394bb90fc",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "भारत के अंतिम गवर्नर जनरल कौन थे?",
+    "options": [
+      "डलहौजी",
+      "कैनिंग",
+      "डलहौजी",
+      "माउंटबेटन"
+    ],
+    "answer": 2,
+    "explanation": "भारत के अंतिम गवर्नर जनरल लॉर्ड कैनिंग थे।",
+    "topic": "History",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "9f60f890087c",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "69 वें फिल्म फेयर अवार्ड्स में सर्वश्रेष्ठ अभिनेत्री का अवार्ड किसे दिया गया है?",
+    "options": [
+      "नीना गुप्ता",
+      "आलिया भट्ट",
+      "रानी मुखर्जी",
+      "तृप्ति डिमरी"
+    ],
+    "answer": 2,
+    "explanation": "आलिया भट्ट को सर्वश्रेष्ठ अभिनेत्री का अवार्ड मिला है।",
+    "topic": "Sports and Awards",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "31d01d3962e0",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "वर्ष 2024 में आयोजित हुए ग्रेमी अवार्ड का यह कौन सा संस्करण था?",
+    "options": [
+      "64 वां",
+      "65 वां",
+      "66 वां",
+      "67 वां"
+    ],
+    "answer": 3,
+    "explanation": "2024 में ग्रेमी अवार्ड का 66 वां संस्करण था।",
+    "topic": "Sports and Awards",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "d0aa2620315b",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "भारतीय संविधान का निम्नलिखित में से कौन सा अनुच्छेद राज्यपाल को अध्यादेश जारी करने की शक्ति देता है?",
+    "options": [
+      "अनुच्छेद 208",
+      "अनुच्छेद 212",
+      "अनुच्छेद 213",
+      "अनुच्छेद 213"
+    ],
+    "answer": 3,
+    "explanation": "अनुच्छेद 213 राज्यपाल को अध्यादेश जारी करने की शक्ति देता है।",
+    "topic": "Polity",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "88e28ad919ef",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "वर्ष 2024 में आईपीएल के कौन से संस्करण का आयोजन किया गया था?",
+    "options": [
+      "15 वां",
+      "16 वां",
+      "17 वां",
+      "18 वां"
+    ],
+    "answer": 3,
+    "explanation": "2024 में आईपीएल का 17 वां संस्करण था।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "9a2ca00776ee",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "2024 में महिला प्रीमियर लीग का कौन सा संस्करण खेला गया?",
+    "options": [
+      "दूसरा",
+      "तीसरा",
+      "चौथा",
+      "पांचवां"
+    ],
+    "answer": 1,
+    "explanation": "2024 में महिला प्रीमियर लीग का दूसरा संस्करण खेला गया।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "85fa43baf0ea",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "किस टीम ने महिला प्रीमियर लीग 2024 (WPL 2024) का खिताब जीता है?",
+    "options": [
+      "दिल्ली कैपिटल्स",
+      "मुंबई इंडियंस",
+      "रॉयल चैलेंजर्स बैंगलोर",
+      "यूपी वॉरियर्स"
+    ],
+    "answer": 3,
+    "explanation": "रॉयल चैलेंजर्स बैंगलोर ने WPL 2024 जीता है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 3,
+      "video_answer": 3,
+      "note": ""
+    }
+  },
+  {
+    "id": "8edcb429322d",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "T20 वर्ल्ड कप 2024 के फाइनल मैच में प्लेयर ऑफ द मैच का अवार्ड किसे दिया गया?",
+    "options": [
+      "केशव महाराज",
+      "विराट कोहली",
+      "जसप्रीत बुमराह",
+      "हेनरिक क्लासेन"
+    ],
+    "answer": 2,
+    "explanation": "विराट कोहली को प्लेयर ऑफ द मैच का अवार्ड मिला।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": ""
+    }
+  },
+  {
+    "id": "3bedffc73d20",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "इंडिया ने कौन सी बार T20 वर्ल्ड कप का खिताब जीता है?",
+    "options": [
+      "दूसरी बार",
+      "तीसरी बार",
+      "चौथी बार",
+      "पांचवीं बार"
+    ],
+    "answer": 1,
+    "explanation": "इंडिया ने दूसरी बार T20 वर्ल्ड कप जीता है।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "1ff2bdf4095d",
+    "video": "eqX3jTzJOiE",
+    "book": "ssc-gd-gkgs",
+    "q": "T20 वर्ल्ड कप 2024 का फाइनल मैच भारत और किस टीम के बीच खेला गया?",
+    "options": [
+      "ऑस्ट्रेलिया",
+      "इंग्लैंड",
+      "न्यूजीलैंड",
+      "साउथ अफ्रीका"
+    ],
+    "answer": 4,
+    "explanation": "T20 वर्ल्ड कप 2024 का फाइनल भारत और साउथ अफ्रीका के बीच खेला गया।",
+    "topic": "Sports",
+    "why": {
+      "status": "time",
+      "model_answer": 4,
+      "video_answer": 4,
+      "note": ""
+    }
+  },
+  {
+    "id": "dcc36e9da93a",
+    "video": "ax2pVHJVYCU",
+    "book": "ssc-gd-gkgs",
+    "q": "अनुच्छेद 370 में संशोधन करके किस राज्य की विधानपरिषद को समाप्त कर दिया गया है?",
+    "options": [
+      "जम्मू कश्मीर",
+      "दमन और दीव",
+      "लद्दाख",
+      "दिल्ली"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 370 में संशोधन के बाद जम्मू कश्मीर की विधानपरिषद समाप्त कर दी गई।",
+    "topic": "Polity",
+    "why": {
+      "status": "broken",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": "J&K Legislative Council was abolished by J&K Reorganisation Act 2019."
+    }
+  },
+  {
+    "id": "49152610e73b",
+    "video": "ax2pVHJVYCU",
+    "book": "ssc-gd-gkgs",
+    "q": "भारतीय संविधान का अनुच्छेद ____ जम्मू एवं कश्मीर के स्थायी निवासियों को विशेष अधिकार और विशेषाधिकार प्रदान करता था?",
+    "options": [
+      "35A",
+      "31A",
+      "34A",
+      "32A"
+    ],
+    "answer": 1,
+    "explanation": "अनुच्छेद 35A जम्मू कश्मीर के निवासियों को विशेष अधिकार देता था।",
+    "topic": "Polity",
+    "why": {
+      "status": "time",
+      "model_answer": 1,
+      "video_answer": 1,
+      "note": ""
+    }
+  },
+  {
+    "id": "f9069f129676",
+    "video": "ax2pVHJVYCU",
+    "book": "ssc-gd-gkgs",
+    "q": "तुलीप उद्यान किस स्थान पर स्थित है?",
+    "options": [
+      "वारंगल",
+      "मुंसियारी",
+      "रामेश्वरम",
+      "अयोध्या"
+    ],
+    "answer": 2,
+    "explanation": "तुलीप उद्यान मुंसियारी में स्थित है।",
+    "topic": "Static GK",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Correct answer Srinagar is not in the options."
+    }
+  },
+  {
+    "id": "488066d7fef4",
+    "video": "ax2pVHJVYCU",
+    "book": "ssc-gd-gkgs",
+    "q": "पास्कल किसकी इकाई है?",
+    "options": [
+      "दूरी की",
+      "समय की",
+      "प्रकाश की चमक की",
+      "चुंबकीय बल की"
+    ],
+    "answer": 1,
+    "explanation": "पास्कल दाब की इकाई है, लेकिन यहाँ विकल्प के अनुसार दूरी की इकाई के रूप में दिया गया है।",
+    "topic": "Science",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Pascal is unit of pressure, not listed in options."
+    }
+  },
+  {
+    "id": "3c570ec9e29d",
+    "video": "ax2pVHJVYCU",
+    "book": "ssc-gd-gkgs",
+    "q": "परम शून्य ताप अर्थात जिसके नीचे ताप प्राप्त नहीं किया जा सकता, लगभग कितना होता है?",
+    "options": [
+      "0°C",
+      "273°C",
+      "-273°C",
+      "-300°C"
+    ],
+    "answer": 3,
+    "explanation": "परम शून्य ताप -273°C होता है।",
+    "topic": "Science",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
   }
 ]

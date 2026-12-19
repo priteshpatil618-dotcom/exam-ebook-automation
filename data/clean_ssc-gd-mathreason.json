@@ -1200,5 +1200,635 @@
     "explanation": "कुल दूरी = 320 + 380 = 700 मीटर। सापेक्ष गति = 84 - 42 = 42 किमी/घंटा। समय निकालने पर 60 या संबंधित मान प्राप्त होता है।",
     "topic": "Time, Speed and Distance",
     "fixed": true
+  },
+  {
+    "id": "3cbadaac202e",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 17 फरवरी, 2013 को रविवार था, तो 17 फरवरी, 2015 को कौन-सा दिन था?",
+    "options": [
+      "Sunday (रविवार)",
+      "Monday (सोमवार)",
+      "Tuesday (मंगलवार)",
+      "Wednesday (बुधवार)"
+    ],
+    "answer": 3,
+    "explanation": "2013 से 2015 के बीच 2 साल का अंतर है और कोई लीप वर्ष नहीं है, इसलिए रविवार में 2 दिन जोड़ने पर मंगलवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "603bcb0a203c",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दिन में घड़ी की सुइयों के बीच में कितनी बार समकोण बनता है?",
+    "options": [
+      "12",
+      "24",
+      "48",
+      "44"
+    ],
+    "answer": 4,
+    "explanation": "घड़ी की सुइयां एक घंटे में दो बार समकोण बनाती हैं, लेकिन 12 घंटे में 22 बार और 24 घंटे में 44 बार समकोण बनाती हैं।",
+    "topic": "Clock"
+  },
+  {
+    "id": "91d4f928b9a0",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "आज शुक्रवार है 55 दिनों के बाद होगा:",
+    "options": [
+      "Tuesday (मंगलवार)",
+      "Thursday (गुरुवार)",
+      "Wednesday (बुधवार)",
+      "Monday (सोमवार)"
+    ],
+    "answer": 2,
+    "explanation": "55 को 7 से भाग देने पर 6 शेषफल बचता है, शुक्रवार में 6 दिन जोड़ने पर गुरुवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "df625f42619a",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "दर्पण में देखने पर लगता है कि घड़ी 6:30 दर्शा रही है। घड़ी का वास्तविक समय बताइये?",
+    "options": [
+      "6:30",
+      "5:30",
+      "6:00",
+      "5:00"
+    ],
+    "answer": 2,
+    "explanation": "दर्पण प्रतिबिंब निकालने के लिए समय को 11:60 से घटाया जाता है, 11:60 - 6:30 = 5:30।",
+    "topic": "Clock"
+  },
+  {
+    "id": "3d8bb7a1fa6e",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 24 जुलाई 1999 को शनिवार था, तो 28 जुलाई 2003 को सप्ताह का कौन सा दिन था?",
+    "options": [
+      "Saturday (शनिवार)",
+      "Thursday (गुरुवार)",
+      "Monday (सोमवार)",
+      "Sunday (रविवार)"
+    ],
+    "answer": 3,
+    "explanation": "वर्षों के अंतर और लीप वर्ष के दिनों को जोड़कर 7 से भाग देने पर 2 शेषफल बचता है, शनिवार में 2 दिन जोड़ने पर सोमवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "a8b3299fc8fc",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि किसी घड़ी में 7 बजकर 50 मिनट हो रहे हैं तो इस स्थिति में घंटा और मिनट की सुई के बीच कोण का माप क्या होगा?",
+    "options": [
+      "95°",
+      "75°",
+      "65°",
+      "105°"
+    ],
+    "answer": 3,
+    "explanation": "कोण निकालने का सूत्र 30H - 11M/2 है, 30*7 - 11*50/2 = 210 - 275 = 65°।",
+    "topic": "Clock"
+  },
+  {
+    "id": "844d7eb4ce0f",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित में से कौन सा एक लीप वर्ष है?",
+    "options": [
+      "1076",
+      "1675",
+      "1354",
+      "1998"
+    ],
+    "answer": 1,
+    "explanation": "लीप वर्ष वह होता है जो 4 से पूरी तरह विभाजित हो जाए, 1076 को 4 से भाग देने पर शेषफल 0 आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "473ed07d4280",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "5 अगस्त, 1987 को कौन सा दिन था?",
+    "options": [
+      "Tuesday (मंगलवार)",
+      "Thursday (गुरुवार)",
+      "Saturday (शनिवार)",
+      "Wednesday (बुधवार)"
+    ],
+    "answer": 4,
+    "explanation": "दिन निकालने के लिए वर्षों और महीनों के विषम दिनों की गणना की जाती है, जिसका योग 7 से भाग देने पर 3 शेषफल देता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "50b68bfe670e",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि कल सोमवार था, तो आज से 89 दिन बाद सप्ताह का कौन सा दिन होगा?",
+    "options": [
+      "Saturday (शनिवार)",
+      "Thursday (गुरुवार)",
+      "Tuesday (मंगलवार)",
+      "Sunday (रविवार)"
+    ],
+    "answer": 4,
+    "explanation": "कल सोमवार था तो आज मंगलवार है, 89 को 7 से भाग देने पर 5 शेषफल बचता है, मंगलवार में 5 दिन जोड़ने पर रविवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "dc2010443c25",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "दर्पण में देखने पर एक घड़ी, समय 10:10 दिखलाती है। घड़ी में वास्तविक समय क्या है?",
+    "options": [
+      "1:30",
+      "2:00",
+      "6:30",
+      "1:50"
+    ],
+    "answer": 4,
+    "explanation": "दर्पण प्रतिबिंब के लिए 11:60 से घटाने पर 11:60 - 10:10 = 1:50 आता है।",
+    "topic": "Clock"
+  },
+  {
+    "id": "8b64c6838251",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 31 अगस्त 2008 को रविवार था, तो 30 अगस्त 2012 को सप्ताह का कौन-सा दिन था?",
+    "options": [
+      "Wednesday (बुधवार)",
+      "Monday (सोमवार)",
+      "Tuesday (मंगलवार)",
+      "Thursday (गुरुवार)"
+    ],
+    "answer": 4,
+    "explanation": "वर्षों के अंतर और लीप वर्ष के दिनों को जोड़कर 7 से भाग देने पर 4 शेषफल बचता है, रविवार में 4 दिन जोड़ने पर गुरुवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "f109aca4c354",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दिन / 24 घंटे घड़ी के दोनों सुइयां (मिनट और घंटा) स्ट्रेट लाइन (सीधी रेखा) में कितनी बार होती हैं?",
+    "options": [
+      "22 बार",
+      "44 बार",
+      "24 बार",
+      "48 बार"
+    ],
+    "answer": 2,
+    "explanation": "सीधी रेखा में 0 डिग्री और 180 डिग्री दोनों स्थितियां शामिल होती हैं, जो 24 घंटे में कुल 44 बार होती हैं।",
+    "topic": "Clock"
+  },
+  {
+    "id": "2be712675594",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "3 मई, 2008 को कौन-सा दिन था?",
+    "options": [
+      "Sunday (रविवार)",
+      "Wednesday (बुधवार)",
+      "Saturday (शनिवार)",
+      "Monday (सोमवार)"
+    ],
+    "answer": 3,
+    "explanation": "दिन निकालने के लिए वर्षों और महीनों के विषम दिनों की गणना की जाती है, जिसका योग 7 से भाग देने पर 6 शेषफल देता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "20cf1c550fcc",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "एक मानक घड़ी के लिए, घंटे की सुई और मिनट की सुई के बीच का कोण क्या है, जब घड़ी 4:30 AM दर्शाती है?",
+    "options": [
+      "90°",
+      "75°",
+      "60°",
+      "45°"
+    ],
+    "answer": 4,
+    "explanation": "कोण निकालने का सूत्र 30H - 11M/2 है, 30*4 - 11*30/2 = 120 - 165 = 45°।",
+    "topic": "Clock"
+  },
+  {
+    "id": "14b0053a66d3",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "नौ दिन पहले मोहिनी सिनेमा देखने गई। वह केवल गुरुवार को ही सिनेमा देखने जाती है। आज सप्ताह का कौन सा दिन है?",
+    "options": [
+      "Saturday (शनिवार)",
+      "Thursday (गुरुवार)",
+      "Sunday (रविवार)",
+      "Tuesday (मंगलवार)"
+    ],
+    "answer": 1,
+    "explanation": "9 दिन पहले गुरुवार था, 9 को 7 से भाग देने पर 2 शेषफल बचता है, गुरुवार में 2 दिन जोड़ने पर शनिवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "dd0cb1527774",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि घड़ी में समय 7:35 है, तो जल में समय क्या होगा?",
+    "options": [
+      "11:35",
+      "10:35",
+      "10:05",
+      "10:55"
+    ],
+    "answer": 4,
+    "explanation": "जल प्रतिबिंब के लिए समय को 18:30 से घटाया जाता है, 18:30 - 7:35 = 10:55।",
+    "topic": "Clock"
+  },
+  {
+    "id": "f9b7ee34d713",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 13 अगस्त, 2017 को बृहस्पतिवार है, तो 27 अगस्त, 2023 को सप्ताह का कौन-सा दिन होगा?",
+    "options": [
+      "Friday (शुक्रवार)",
+      "Saturday (शनिवार)",
+      "Sunday (रविवार)",
+      "Thursday (बृहस्पतिवार)"
+    ],
+    "answer": 4,
+    "explanation": "वर्षों के अंतर और लीप वर्ष के दिनों को जोड़कर 7 से भाग देने पर 0 शेषफल बचता है, इसलिए बृहस्पतिवार ही होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "d8d6696bf89b",
+    "video": "1FUyw_Vjbok",
+    "book": "ssc-gd-mathreason",
+    "q": "7:30 बजे दोनों सुई के बीच का कोण बताएं?",
+    "options": [
+      "35°",
+      "45°",
+      "37.5°",
+      "47.5°"
+    ],
+    "answer": 2,
+    "explanation": "कोण निकालने का सूत्र 30H - 11M/2 है, 30*7 - 11*30/2 = 210 - 165 = 45°।",
+    "topic": "Clock"
+  },
+  {
+    "id": "919dae17dfb5",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ? 12, 31, 59, 114, 214, ?",
+    "options": [
+      "377",
+      "307",
+      "368",
+      "386"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर का अंतर 9, 27, 45, 63 के गुणज में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "1f2d9701a88b",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'get the book' is coded as 'as pg nk' and 'book is good' is coded as 'nk ml bt'. How is 'book' coded in the given language?",
+    "options": [
+      "as",
+      "pg",
+      "bt",
+      "nk"
+    ],
+    "answer": 4,
+    "explanation": "दोनों वाक्यों में 'book' शब्द कॉमन है और कोड में 'nk' कॉमन है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "68de6d9abad5",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '+' and 'x' are interchanged and '-' and '÷' are interchanged? 18 ÷ 90 - 5 x 11 + 2 = ?",
+    "options": [
+      "15",
+      "27",
+      "18",
+      "22"
+    ],
+    "answer": 4,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण 18 - 90 ÷ 5 + 11 x 2 = 22 हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "4c19c850d2d9",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "SBFU is related to VDHX in a certain way based on the English alphabetical order. In the same way, HOXA is related to KQZD. To which of the given options is ZEPI related, following the same logic?",
+    "options": [
+      "DHSN",
+      "BHTM",
+      "CGRL",
+      "DISK"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "00c737a6f0a9",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All balms are ears. II. All balms are legs. III. Some legs are fingers. Conclusion: I. Some fingers are balms. II. Some legs are ears.",
+    "options": [
+      "Neither conclusion (I) nor (II) follows.",
+      "Only conclusion (I) follows.",
+      "Both conclusions (I) and (II) follow",
+      "Only conclusion (II) follows."
+    ],
+    "answer": 4,
+    "explanation": "वेन आरेख के अनुसार केवल निष्कर्ष (II) सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "71375f178ca3",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "Which set of letters when sequentially placed at the gaps in the given letter series shall complete it? _ D G I K _ J L N J _ O Q M P _ T P S _",
+    "options": [
+      "HFMSU",
+      "EGNRV",
+      "HGMRU",
+      "EFNSV"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "ca0d8e681eab",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "USA : Congress :: Iran : ?",
+    "options": [
+      "Althing/अल्थिंग",
+      "Parliament/संसद",
+      "Majlis/मजलिस",
+      "Cortes/कोर्टेस"
+    ],
+    "answer": 3,
+    "explanation": "ईरान की संसद को मजलिस कहा जाता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "86c3576e183e",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "In a row of students, Sita is 12th from the right end. If she shifts 5 positions to her left, she becomes 18th from the left end. What is the total number of students in the row?",
+    "options": [
+      "34",
+      "35",
+      "33",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "सीता की नई स्थिति दाएं से 17वीं और बाएं से 18वीं है, कुल छात्र = 17+18-1 = 34।",
+    "topic": "Order and Ranking"
+  },
+  {
+    "id": "09c4f17d9122",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "X is the son of Y. Y's sister is Z. Z's husband is W. How is W related to X?",
+    "options": [
+      "Father",
+      "Uncle",
+      "Grandfather",
+      "Nephew"
+    ],
+    "answer": 2,
+    "explanation": "W, X की माँ के भाई का पति है, इसलिए वह X का अंकल है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "b7c35547a7e8",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? 64 : 729 :: 49 : ?",
+    "options": [
+      "512",
+      "645",
+      "489",
+      "558"
+    ],
+    "answer": 1,
+    "explanation": "8^2 : 9^3 :: 7^2 : 8^3",
+    "topic": "Analogy"
+  },
+  {
+    "id": "861eb256849f",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "Water image of a clock is showing time 4 : 42 what is the realtime?",
+    "options": [
+      "1:48",
+      "2:48",
+      "12:48",
+      "12:42"
+    ],
+    "answer": 1,
+    "explanation": "जल प्रतिबिंब के लिए समय को 18:30 से घटाया जाता है।",
+    "topic": "Clock"
+  },
+  {
+    "id": "be2dcf020f01",
+    "video": "Ze25-gwvwQ4",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. Some 5 is 6. II. All 6 is 7. Conclusion: I. Some 5 is 7. II. Some 7 is 6. III. All 7 is 5",
+    "options": [
+      "Only Conclusion I follows",
+      "Both Conclusions II and III follow",
+      "Both Conclusions I and II follow",
+      "None follows"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार निष्कर्ष I और II सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "0f07b80a3951",
+    "video": "8stik-4FM4Q",
+    "book": "ssc-gd-mathreason",
+    "q": "सादृश्यता को पूर्ण कीजिए: 7 : 1000 :: 4 : ? :: 12 : 3375",
+    "options": [
+      "144",
+      "194",
+      "343",
+      "282"
+    ],
+    "answer": 3,
+    "explanation": "यहाँ (x+3)^3 का पैटर्न है, जैसे (7+3)^3 = 1000 और (4+3)^3 = 343।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "82030c7ce026",
+    "video": "8stik-4FM4Q",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए विकल्पों में से विषम पद ज्ञात कीजिए।",
+    "options": [
+      "SMS",
+      "Money Order",
+      "Speed Post",
+      "Letter"
+    ],
+    "answer": 1,
+    "explanation": "SMS एक इलेक्ट्रॉनिक माध्यम है, जबकि अन्य सभी डाकघर के माध्यम हैं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "d1b49d4699e3",
+    "video": "8stik-4FM4Q",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए: 22 27 37 52 72 ?",
+    "options": [
+      "94",
+      "98",
+      "100",
+      "97"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में +5, +10, +15, +20, +25 का अंतर है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "e75a105930a8",
+    "video": "8stik-4FM4Q",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा, यदि '+' और '-' को आपस में बदल दिया जाए तथा '÷' और 'x' को आपस में बदल दिया जाए? 13 ÷ 4 + 16 x 2 - 21 = ?",
+    "options": [
+      "42",
+      "61",
+      "59",
+      "65"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को बदलने पर समीकरण 13*4-16/2+21 = 65 हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "b4d107fd6e60",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "A एक काम को 5 दिनों में कर सकता है और B उसी काम को 10 दिनों में पूरा करता है। दोनों मिलकर उस काम को कितने दिनों में पूरा करेंगे?",
+    "options": [
+      "5 दिन",
+      "3 1/3 दिन",
+      "3 दिन",
+      "6 दिन"
+    ],
+    "answer": 2,
+    "explanation": "A और B की कार्यक्षमता का योग 3 है, इसलिए वे मिलकर 10/3 = 3 1/3 दिनों में काम पूरा करेंगे।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "d6f8095d0fbf",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "A does a work in 10 days and B can do the same work in 15 days. In how many days will both of them together finish the same work?",
+    "options": [
+      "5 दिन",
+      "6 दिन",
+      "8 दिन",
+      "9 दिन"
+    ],
+    "answer": 2,
+    "explanation": "A और B की कार्यक्षमता का योग 5 है, इसलिए वे मिलकर 30/5 = 6 दिनों में काम पूरा करेंगे।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "53e8df15294d",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "X and Y can do a work in 12 days, Y and Z in 15 days and Z and X in 20 days. If all three work together, then in how many days will the work be completed?",
+    "options": [
+      "7 1/2 दिन",
+      "8 दिन",
+      "9 दिन",
+      "10 दिन"
+    ],
+    "answer": 4,
+    "explanation": "तीनों की संयुक्त कार्यक्षमता 6 है, इसलिए वे मिलकर 60/6 = 10 दिनों में काम पूरा करेंगे।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "6c0a7d1ef5a5",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "A and B together do a piece of work in 72 days, B and C together do the same work in 120 days and A and C together do the same work in 90 days. Then in how many days will A alone do that work?",
+    "options": [
+      "120",
+      "90",
+      "220",
+      "125"
+    ],
+    "answer": 1,
+    "explanation": "A, B और C की संयुक्त कार्यक्षमता 6 है, और B+C की कार्यक्षमता 3 है, इसलिए A की कार्यक्षमता 3 है। A अकेले 360/3 = 120 दिनों में काम पूरा करेगा।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "73e40e410428",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "A और B किसी काम को 10 तथा 12 दिन में पूरा करते हैं। दोनों उसी काम को एक साथ शुरू करते हैं तथा 3 दिन बाद A काम छोड़कर चला जाता है, तो काम कितने दिनों में पूरा होगा?",
+    "options": [
+      "8 2/5 दिन",
+      "5 दिन",
+      "15 दिन",
+      "10 दिन"
+    ],
+    "answer": 1,
+    "explanation": "A और B ने 3 दिनों में 33 काम किया, शेष 27 काम B ने 27/5 = 5 2/5 दिनों में किया। कुल समय 3 + 5 2/5 = 8 2/5 दिन है।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "de2d7f825e57",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "A और B किसी काम को 10 तथा 15 दिन में पूरा करते हैं। दोनों उसी काम को एक साथ शुरू करते हैं तथा 2 दिन बाद A काम छोड़कर चला जाता है, तो काम कितने दिनों में पूरा होगा?",
+    "options": [
+      "12 दिन",
+      "5 दिन",
+      "15 दिन",
+      "10 दिन"
+    ],
+    "answer": 1,
+    "explanation": "A और B ने 2 दिनों में 10 काम किया, शेष 20 काम B ने 20/2 = 10 दिनों में किया। कुल समय 2 + 10 = 12 दिन है।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "0571905cfa33",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "A और B किसी काम को 20 दिन तथा 30 दिन में पूरा कर सकते हैं। दोनों मिलकर कार्य आरम्भ करते हैं किन्तु कुछ समय बाद B काम को छोड़ देता है और पूरा काम 16 दिनों में समाप्त हो जाता है। B ने काम को कितने दिन बाद छोड़ा?",
+    "options": [
+      "12",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "A ने 16 दिनों में 48 काम किया, शेष 12 काम B ने 12/2 = 6 दिनों में किया।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "de31ed8362c8",
+    "video": "_UDVSwu2oYo",
+    "book": "ssc-gd-mathreason",
+    "q": "A और B किसी कार्य को 24 दिन व 32 दिन में पूरा कर सकते हैं। दोनों मिलकर कार्य आरम्भ करते हैं, तो सात करे B कितने दिन बाद काम छोड़ दे ताकि पूरा कार्य 18 दिन में समाप्त हो जाये?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "A ने 18 दिनों में 72 काम किया, शेष 24 काम B ने 24/3 = 8 दिनों में किया।",
+    "topic": "Time and Work"
   }
 ]

@@ -1,8 +1,8 @@
 [
   {
     "id": "8e74bc03d076",
-    "why": "arth: Options 2 and 4 are swapped in meaning and order.",
-    "tries": 3,
+    "why": "arth: Options do not match source meaning and terminology.",
+    "tries": 4,
     "q": "The provision of the Preamble, which provides the right to vote to all adult citizens, is called- प्रस्तावना का वह प्रावधान, जो सभी वयस्क नागरिकों को मतदान का अधिकार प्रदान करता, कहलाता है -",
     "options": [
       "Secularism/पंथनिरपेक्षता",
@@ -14,7 +14,7 @@
   {
     "id": "cff722af908b",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "'कॉन्क्वेस्ट ऑफ सेल्फ' (Conquest of Self) के लेखक कौन हैं ?",
     "options": [
       "Mahatma Gandhi/महात्मा गांधी",
@@ -26,7 +26,7 @@
   {
     "id": "9d1981d80648",
     "why": "options repeat",
-    "tries": 2,
+    "tries": 3,
     "q": "भारत के अंतिम गवर्नर जनरल कौन थे? / Who was the last Governor General of India?",
     "options": [
       "डलहौजी / Dalhauji",
@@ -38,7 +38,7 @@
   {
     "id": "78d56ff95ed6",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "किस राज्य को भारत की रोटी की टोकरी कहा जाता है? / Which state is called the bread basket of India?",
     "options": [
       "पंजाब / Punjab",
@@ -49,8 +49,8 @@
   },
   {
     "id": "bd553ac070c7",
-    "why": "arth: Option 1 translation is incorrect; should be अणुसंलयन.",
-    "tries": 2,
+    "why": "arth: Option 1 is misspelled as atom meeting instead of nuclear fusion.",
+    "tries": 3,
     "q": "सूर्य की ऊर्जा का मुख्य स्रोत क्या है?",
     "options": [
       "परमाणु संलयन / Nuclear Fusion",
@@ -61,8 +61,8 @@
   },
   {
     "id": "9eafef0db125",
-    "why": "sawal me English shabd",
-    "tries": 2,
+    "why": "numbers badle",
+    "tries": 3,
     "q": "Q.4 पार्थना कहाँ स्थित है?\nWhere is the Parthanan located?",
     "options": [
       "गीजा / Giza",
@@ -74,7 +74,7 @@
   {
     "id": "4cf8e411bb9a",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.1 When was the new Enfield Rifle with greased cartridges introduced in the British Indian Army?\nब्रिटिश भारतीय सेना में चर्बी लगे कारतूसों वाली नई एनफील्ड राइफल कब शामिल की गई थी?",
     "options": [
       "November 1856 / नवंबर 1856",
@@ -86,7 +86,7 @@
   {
     "id": "f56d353cf2ba",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.3 गदर पार्टी की स्थापना कहाँ की गई थी?\nWhere was the Gadar Party established?",
     "options": [
       "अफगानिस्तान / Afghanistan",
@@ -98,7 +98,7 @@
   {
     "id": "07387bae2201",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.4 भारतीय राष्ट्रीय कांग्रेस की स्थापना किसने की थी?\nWho was the founder of Indian National Congress?",
     "options": [
       "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
@@ -110,7 +110,7 @@
   {
     "id": "b25923d63e65",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.5 मंगल पांडे का संबंध किस विद्रोह से है?\nWith which uprising is Mangal Pandey associated?",
     "options": [
       "Barrackpore / बैरकपुर",
@@ -122,7 +122,7 @@
   {
     "id": "00ae6d354053",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.7 मुजफ्फरपुर में किंग्सफोर्ड की हत्या का प्रयास कब किया गया था?\nWhen did the attempt of murder of Kingsford was made at Muzaffarpur?",
     "options": [
       "1908",
@@ -134,7 +134,7 @@
   {
     "id": "cb5d7381223e",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.8 अखिल भारतीय मुस्लिम लीग की स्थापना किसने की थी?\nWho founded the All India Muslim League?",
     "options": [
       "सर सैयद अहमद खान / Sir Syed Ahmed Khan",
@@ -146,7 +146,7 @@
   {
     "id": "f944dd6d86f3",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.9 Symbol of 1857 Independence struggle was _________.\n1857 के स्वतंत्रता संग्राम का प्रतीक था _________.",
     "options": [
       "Lotus and Chapattis / कमल और चपाती",
@@ -158,7 +158,7 @@
   {
     "id": "583ccc4e8bcf",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Q.11 मुस्लिम लीग की स्थापना कब हुई थी?\nWhen was the Muslim League founded?",
     "options": [
       "1906",
@@ -169,8 +169,8 @@
   },
   {
     "id": "28850950c12b",
-    "why": "arth: Option 2 name is incorrect (Sensation instead of Sen)",
-    "tries": 2,
+    "why": "numbers badle",
+    "tries": 3,
     "q": "Q.41 Modern Historian, who called the revolt of 1857 as the first Independence war was?\nआधुनिक इतिहासकार, जिसने 1857 के विद्रोह को प्रथम स्वतंत्रता संग्राम कहा था?",
     "options": [
       "Dr R C Majumdar / डॉ आर सी मजूमदार",
@@ -182,7 +182,7 @@
   {
     "id": "71ed71be289b",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "The large basin is located at",
     "options": [
       "In USA",
@@ -192,81 +192,9 @@
     ]
   },
   {
-    "id": "c257ecef8158",
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
-    "tries": 1,
-    "q": "मौर्य वंश का संस्थापक कौन था?",
-    "options": [
-      "चंद्रगुप्त मौर्य",
-      "अशोक",
-      "ब्रह्मगुप्त",
-      "विष्णुगुप्त"
-    ]
-  },
-  {
-    "id": "58c5750372b0",
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
-    "tries": 1,
-    "q": "चौसा का युद्ध किसके बीच लड़ा गया था?",
-    "options": [
-      "बाबर और राणा सांगा",
-      "हुमायूं और राणा सांगा",
-      "अकबर और हेमू",
-      "हुमायूं और शेरशाह सूरी"
-    ]
-  },
-  {
-    "id": "dc541facf53d",
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
-    "tries": 1,
-    "q": "सिकंदर ए सानी किसे कहा जाता है?",
-    "options": [
-      "कुतुबुद्दीन ऐबक",
-      "बलबन",
-      "इल्तुतमिश",
-      "अलाउद्दीन खिलजी"
-    ]
-  },
-  {
-    "id": "956e76100c8c",
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
-    "tries": 1,
-    "q": "नौजवान सभा की स्थापना किसने की थी?",
-    "options": [
-      "सुभाष चंद्र बोस",
-      "लाला हरदयाल",
-      "भगत सिंह",
-      "बाल कृष्ण गोखले"
-    ]
-  },
-  {
-    "id": "d84eb2f6982f",
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
-    "tries": 1,
-    "q": "इनमें से किसे शाहजहां ने 'शाह बुलंद इकबाल' की पदवी दी थी?",
-    "options": [
-      "दाराशिकोह",
-      "शाहशुजा",
-      "औरंगजेब",
-      "मुराद"
-    ]
-  },
-  {
-    "id": "668f617adc7c",
-    "why": "arth: प्रश्न हिंदीत आहे, मराठीत नाही.",
-    "tries": 1,
-    "q": "नेहरू रिपोर्ट कब प्रकाशित हुई थी?",
-    "options": [
-      "1927",
-      "1928",
-      "1944",
-      "1930"
-    ]
-  },
-  {
     "id": "25dec1eecf3f",
-    "why": "arth: Translation of 'सूर्य की आँख' is literal and incorrect.",
-    "tries": 1,
+    "why": "arth: Translation of 'सूर्य की आँख' is unnatural and incorrect.",
+    "tries": 2,
     "q": "सूर्य की आँख से दिखाई पड़ने वाली परत कहलाती है -",
     "options": [
       "प्रकाशमंडल",
@@ -278,7 +206,7 @@
   {
     "id": "8e2af902e94b",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "पुस्तक 'अ सेंचुरी इज़ नॉट इनफ' (A Century is not Enough) किसने लिखी?",
     "options": [
       "रविचंद्रन अश्विन",
@@ -290,7 +218,7 @@
   {
     "id": "9b06332b7ff9",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "पश्च पीयूष ग्रंथि (Posterior Pituitary Gland) क्या स्रावित करती है?",
     "options": [
       "प्रोजेस्टेरोन",
@@ -302,7 +230,7 @@
   {
     "id": "560156320e7f",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "टोंगा खाई (Trench) किस महासागर में स्थित है?",
     "options": [
       "प्रशांत महासागर",
@@ -314,13 +242,61 @@
   {
     "id": "5d1ebd47b64d",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "नदियों द्वारा निर्मित द्रोणियाँ (drained area) क्या कहलाती है?",
     "options": [
       "कुएँ",
       "बेसिन",
       "झील",
       "लैगून"
+    ]
+  },
+  {
+    "id": "67c9c60698b0",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "'एस अगेंस्ट ऑड्स' (Ace Against Odds) पुस्तक किसने लिखी है?",
+    "options": [
+      "सुनीता राव",
+      "सानिया मिर्जा",
+      "निरुपमा संजीव",
+      "रश्मि चक्रवर्ती"
+    ]
+  },
+  {
+    "id": "f3203915de44",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "सूर्य और शुक्र ग्रह के बीच की दूरी कितनी है?",
+    "options": [
+      "108.2 million km",
+      "129.2 million km",
+      "69.2 million km",
+      "58.2 million km"
+    ]
+  },
+  {
+    "id": "a6ba44322822",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "भूतल और समुद्र के बीच की सीमा रेखा कहलाती है -",
+    "options": [
+      "समुद्र तट",
+      "बंजर (Arid)",
+      "तंग घाटी (Gorge)",
+      "टापू"
+    ]
+  },
+  {
+    "id": "af81c76b731f",
+    "why": "arth: Marathi question contains Hindi words instead of Marathi.",
+    "tries": 1,
+    "q": "प्रधानमंत्री मुद्रा योजना कब शुरू की गई थी?",
+    "options": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
     ]
   }
 ]
