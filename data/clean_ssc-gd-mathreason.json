@@ -2236,5 +2236,1656 @@
     "answer": 4,
     "explanation": "पहले चाल निकालते हैं, फिर समय = दूरी/चाल का उपयोग करते हैं।",
     "topic": "Speed, Time & Distance"
+  },
+  {
+    "id": "19d01caeb3fe",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q4. 72 किमी/घंटा की चाल से जा रही 60m लंबी रेलगाड़ी एक बिजली के खंभे को कितनी देर में पार करेगी:",
+    "options": [
+      "2 seconds",
+      "3 seconds",
+      "4 seconds",
+      "5 seconds"
+    ],
+    "answer": 2,
+    "explanation": "ट्रेन की लंबाई को उसकी चाल से भाग देने पर समय प्राप्त होता है।",
+    "topic": "Train"
+  },
+  {
+    "id": "c7e3d7f6b16e",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q6. एक ट्रेन को 900 किमी. की दूरी 25 घंटे में तय करनी है तो उसकी औसत गति मीटर/सेकंड में क्या होनी चाहिए:",
+    "options": [
+      "20 meters/second",
+      "10 meters/second",
+      "18 meters/second",
+      "36 meters/second"
+    ],
+    "answer": 2,
+    "explanation": "दूरी को समय से भाग देने पर चाल किमी/घंटा में आती है, जिसे मीटर/सेकंड में बदलने के लिए 5/18 से गुणा किया गया है।",
+    "topic": "Train"
+  },
+  {
+    "id": "4e1bf13e20ad",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q7. कितने समय में 280 मी लंबी रेलगाड़ी किसी व्यक्ति को पार करेगी, यदि रेलगाड़ी की गति 63 किमी/घंटे है:",
+    "options": [
+      "12 seconds",
+      "16 seconds",
+      "20 seconds",
+      "24 seconds"
+    ],
+    "answer": 2,
+    "explanation": "ट्रेन की लंबाई को उसकी चाल से भाग देने पर समय प्राप्त होता है।",
+    "topic": "Train"
+  },
+  {
+    "id": "500ad644a7a2",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q8. एक रेलगाड़ी एक बिजली के खंभे को 18 सेकंड में पार करती है। यदि रेलगाड़ी की गति 75 किमी/घंटे है, तो रेलगाड़ी की लंबाई ज्ञात कीजिये:",
+    "options": [
+      "400 meters",
+      "275 meters",
+      "300 meters",
+      "375 meters"
+    ],
+    "answer": 4,
+    "explanation": "ट्रेन की चाल को समय से गुणा करने पर ट्रेन की लंबाई प्राप्त होती है।",
+    "topic": "Train"
+  },
+  {
+    "id": "2369aff2dc12",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. 800 मी. लंबी एक ट्रेन 126 किमी/घंटा के चाल से चलते हुए एक सुरंग को 61 सेकंड में पार करती है। उस सुरंग की लंबाई ज्ञात करें:",
+    "options": [
+      "1235 meters",
+      "1435 meters",
+      "1535 meters",
+      "1335 meters"
+    ],
+    "answer": 4,
+    "explanation": "ट्रेन की चाल और समय के गुणनफल में से ट्रेन की लंबाई घटाने पर सुरंग की लंबाई प्राप्त होती है।",
+    "topic": "Train"
+  },
+  {
+    "id": "f59e163620ce",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q11. 90 किमी/घंटा की गति से चलने वाली, 750 मी की लंबाई वाली एक ट्रेन 59 सेकंड में एक सुरंग को पार करती है। सुरंग की लंबाई ज्ञात कीजिए:",
+    "options": [
+      "729 meters",
+      "733 meters",
+      "725 meters",
+      "721 meters"
+    ],
+    "answer": 3,
+    "explanation": "ट्रेन की चाल और समय के गुणनफल में से ट्रेन की लंबाई घटाने पर सुरंग की लंबाई प्राप्त होती है।",
+    "topic": "Train"
+  },
+  {
+    "id": "6fd99c3f6509",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q12. 95 किमी/घंटा की गति से चलने वाली एक ट्रेन 18 सेकंड में एक खंभे को पार करती है। ट्रेन की लंबाई मीटर में कितनी है?",
+    "options": [
+      "475 meters",
+      "465 meters",
+      "455 meters",
+      "480 meters"
+    ],
+    "answer": 1,
+    "explanation": "ट्रेन की चाल को समय से गुणा करने पर ट्रेन की लंबाई प्राप्त होती है।",
+    "topic": "Train"
+  },
+  {
+    "id": "0ee08c293726",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q13. 72 किमी/घंटा की गति से यात्रा करने वाली एक ट्रेन 12 सेकंड में एक खंभे को पार करती है। ट्रेन की लंबाई कितनी है?",
+    "options": [
+      "240 meters",
+      "180 meters",
+      "200 meters",
+      "225 meters"
+    ],
+    "answer": 1,
+    "explanation": "ट्रेन की चाल को समय से गुणा करने पर ट्रेन की लंबाई प्राप्त होती है।",
+    "topic": "Train"
+  },
+  {
+    "id": "b8f3175d53e8",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q1. √6, √8 और 21 का चौथा समानुपाती क्या है?",
+    "options": [
+      "3√7",
+      "5√7",
+      "8√7",
+      "2√7"
+    ],
+    "answer": 4,
+    "explanation": "चौथा समानुपाती = (√8 * √21) / √6 = 2√7",
+    "topic": "Ratio"
+  },
+  {
+    "id": "810c3b3ee5e7",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q3. 7, 5 और 3 के चौथे समानुपाती तथा 7 और 13 के तीसरे समानुपाती के बीच का अनुपात ____ है:",
+    "options": [
+      "25 : 21",
+      "21 : 25",
+      "15 : 169",
+      "75 : 448"
+    ],
+    "answer": 3,
+    "explanation": "चौथा समानुपाती 15/7 है और तीसरा समानुपाती 169/7 है, जिनका अनुपात 15:169 है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "4cec05e5a0f0",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q4. यदि A : B = 5 : 6 और B : C = 6 : 7, तो (A+B) : (B+C) : (C+A) का मान ज्ञात कीजिए।",
+    "options": [
+      "11 : 12 : 13",
+      "12 : 13 : 11",
+      "11 : 13 : 12",
+      "13 : 11 : 12"
+    ],
+    "answer": 3,
+    "explanation": "A:B:C = 5:6:7 है, जिससे (A+B):(B+C):(C+A) = 11:13:12 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "dcea388823f4",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q5. 24 और 36 का तृतीय समानुपाती क्या होगा?",
+    "options": [
+      "64",
+      "45",
+      "54",
+      "46"
+    ],
+    "answer": 3,
+    "explanation": "तृतीय समानुपाती = (36 * 36) / 24 = 54",
+    "topic": "Ratio"
+  },
+  {
+    "id": "5e3c9fb52761",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q6. 0.64 और 0.81 के बीच का मध्य अनुपात ज्ञात कीजिए।",
+    "options": [
+      "0.68",
+      "0.66",
+      "0.72",
+      "0.70"
+    ],
+    "answer": 3,
+    "explanation": "मध्य अनुपात = √(0.64 * 0.81) = 0.8 * 0.9 = 0.72",
+    "topic": "Ratio"
+  },
+  {
+    "id": "4324661a6776",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q7. दो संख्याएं 3 : 8 के अनुपात में हैं। यदि प्रत्येक संख्या में 8 जोड़ दिया जाए, तो अनुपात 1 : 2 हो जाता है। यदि प्रत्येक संख्या में से 4 घटा दिया जाए, तो अनुपात क्या हो जाएगा?",
+    "options": [
+      "8 : 3",
+      "7 : 2",
+      "3 : 8",
+      "2 : 7"
+    ],
+    "answer": 4,
+    "explanation": "संख्याएं 12 और 32 हैं, जिनमें से 4 घटाने पर अनुपात 8:28 यानी 2:7 हो जाता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "b26aa12369f9",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q8. किसी समानुपात में प्रथम और चतुर्थ पद का गुणनफल 70 है और द्वितीय और तृतीय पद का गुणनफल 3.5x है। x का मान ____ है:",
+    "options": [
+      "2",
+      "20",
+      "35",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "समानुपात के नियम से 70 = 3.5x, जिससे x = 20 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "af3a7afa05ec",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q9. दो संख्याओं के बीच का अंतर उनके योग का 15% है। छोटी संख्या और बड़ी संख्या का अनुपात ज्ञात करें।",
+    "options": [
+      "17/23",
+      "23/17",
+      "13/17",
+      "17/13"
+    ],
+    "answer": 1,
+    "explanation": "अंतर/योग = 15/100 = 3/20, जिससे छोटी और बड़ी संख्या का अनुपात 17:23 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "b29140996a5d",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. यदि a + b = 25 और a - b = 7, तो a और b का मध्यनुपाती ज्ञात करें।",
+    "options": [
+      "12",
+      "6",
+      "15",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "a=16 और b=9 है, तो मध्यनुपाती = √(16 * 9) = 12",
+    "topic": "Ratio"
+  },
+  {
+    "id": "867fcd3cb93e",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q12. एक पुस्तकालय में गणित की पुस्तकों की संख्या का 25%, भौतिकी की पुस्तकों की संख्या के दो-तिहाई के बराबर है। पुस्तकालय में गणित की पुस्तकों की संख्या और भौतिकी की पुस्तकों की संख्या का अनुपात क्या है?",
+    "options": [
+      "7 : 4",
+      "3 : 8",
+      "4 : 7",
+      "8 : 3"
+    ],
+    "answer": 4,
+    "explanation": "गणित * 1/4 = भौतिकी * 2/3, जिससे गणित/भौतिकी = 8/3 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "a7b51aa130aa",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q13. 9 और 25 के बीच मध्यनुपाती ज्ञात कीजिए।",
+    "options": [
+      "23",
+      "26",
+      "15",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "मध्यनुपाती = √(9 * 25) = 3 * 5 = 15",
+    "topic": "Ratio"
+  },
+  {
+    "id": "af56d0129681",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q14. 3 और 27 के बीच मध्यनुपाती ज्ञात कीजिए।",
+    "options": [
+      "5",
+      "10",
+      "9",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "मध्यनुपाती = √(3 * 27) = √81 = 9",
+    "topic": "Ratio"
+  },
+  {
+    "id": "f14438919d5b",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q15. एक पिज्जा के लिए चीज और सॉस का अनुपात 1 कप और 1/2 कप है। यदि रमा ने एक निश्चित संख्या में पिज्जा बनाने के लिए 15 कप सॉस का इस्तेमाल किया, तो उसने उस पिज्जा पर कितने कप चीज का इस्तेमाल किया?",
+    "options": [
+      "20",
+      "30",
+      "25",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "सॉस का 1/2 कप = 15, तो 1 कप चीज = 30",
+    "topic": "Ratio"
+  },
+  {
+    "id": "15c44e1d88ee",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q17. गीता और राधा के पास रुपयों का अनुपात 7 : 15 है तथा राधा और सविता के पास रुपयों का अनुपात 7 : 16 है। यदि गीता के पास ₹980 है, तो सविता के पास कितने रुपये है?",
+    "options": [
+      "₹2100",
+      "₹9800",
+      "₹2400",
+      "₹4800"
+    ],
+    "answer": 4,
+    "explanation": "गीता:राधा:सविता = 49:105:240 है, 49 यूनिट = 980, तो 240 यूनिट = 4800",
+    "topic": "Ratio"
+  },
+  {
+    "id": "b333941bf9e6",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q18. 15 मजदूरों में ₹12,600 बांटे जाते हैं। इनमें 7 पुरुष, 3 महिलाएं और 5 लड़के हैं। यदि प्रत्येक महिला प्रत्येक लड़के का तिगुना प्राप्त करती है और प्रत्येक पुरुष प्रत्येक लड़के का सात गुना प्राप्त करता है, तो प्रत्येक महिला का हिस्सा कितना है?",
+    "options": [
+      "₹900",
+      "₹1,200",
+      "₹600",
+      "₹800"
+    ],
+    "answer": 3,
+    "explanation": "कुल 63 यूनिट = 12600, 1 यूनिट = 200, तो महिला का हिस्सा 3 यूनिट = 600",
+    "topic": "Ratio"
+  },
+  {
+    "id": "2e22e7a50518",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q19. यदि 3 : 5 = x : 75 है, तो x का मान क्या है?",
+    "options": [
+      "45",
+      "42",
+      "30",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "5x = 75 * 3, जिससे x = 45 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "ba4c017cd29b",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q20. संख्या 36, 48 और 90 का चतुर्थनुपाती ज्ञात कीजिए।",
+    "options": [
+      "40",
+      "67.5",
+      "120",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "चतुर्थनुपाती = (48 * 90) / 36 = 120",
+    "topic": "Ratio"
+  },
+  {
+    "id": "e3d4e727c7af",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q21. 3, 12, 14 का चौथा समानुपाती है:",
+    "options": [
+      "56",
+      "28",
+      "49",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "चौथा समानुपाती = (12 * 14) / 3 = 56",
+    "topic": "Ratio"
+  },
+  {
+    "id": "781eb9773391",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q22. 5 और 12 के तृतीयनुपाती का 5, 8 और 9 के चतुर्थनुपाती से क्या अनुपात है?",
+    "options": [
+      "2 : 3",
+      "3 : 2",
+      "2 : 1",
+      "1 : 2"
+    ],
+    "answer": 3,
+    "explanation": "तृतीयनुपाती 144/5 है और चतुर्थनुपाती 72/5 है, जिनका अनुपात 2:1 है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "b841abb0bed6",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q23. यदि A : B = 5 : 8 और B : C = 4 : 7 है, तो A : B : C का मान ज्ञात कीजिए।",
+    "options": [
+      "5 : 8 : 14",
+      "5 : 8 : 10",
+      "7 : 8 : 14",
+      "4 : 9 : 15"
+    ],
+    "answer": 1,
+    "explanation": "A:B:C = 5:8:14",
+    "topic": "Ratio"
+  },
+  {
+    "id": "ee71c8976f94",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q24. जब 7, 9, 11 और 15 प्रत्येक में से समान संख्या घटा दी जाती है, तो परिणामी संख्याएं समानुपात में होती हैं। घटाई गई संख्या ____ है:",
+    "options": [
+      "4",
+      "2",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "विकल्पों से जांचने पर, 2 घटाने पर 5, 7, 9, 13 प्राप्त होता है जो समानुपात में है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "acd95483b729",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q25. 3, 5, 9 का चतुर्थनुपाती ____ है:",
+    "options": [
+      "135",
+      "15",
+      "45",
+      "27"
+    ],
+    "answer": 2,
+    "explanation": "चतुर्थनुपाती = (5 * 9) / 3 = 15",
+    "topic": "Ratio",
+    "fixed": true
+  },
+  {
+    "id": "ee98f65e60f3",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q26. 256 और 484 के बीच मध्यनुपाती ज्ञात कीजिए।",
+    "options": [
+      "323",
+      "552",
+      "360",
+      "352"
+    ],
+    "answer": 4,
+    "explanation": "मध्यनुपाती = √(256 * 484) = 16 * 22 = 352",
+    "topic": "Ratio"
+  },
+  {
+    "id": "fffcbbcfe3a0",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q27. चार कुर्सियों की कीमत दो मेजों की कीमत के बराबर है। चार मेजों की कीमत दो बोर्ड की कीमत के बराबर है और चार बोर्ड की कीमत दो पंखों की कीमत के बराबर है। यदि एक पंखे की कीमत ₹850 है, तो एक कुर्सी की कीमत ____ है:",
+    "options": [
+      "106.25",
+      "475",
+      "237.50",
+      "425"
+    ],
+    "answer": 1,
+    "explanation": "पंखे की कीमत 850 है, तो बोर्ड 425, मेज 212.5, और कुर्सी 106.25 होगी।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "05f04cc74625",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd figure out: 84 - 24, 21 - 6, 42 - 12, 46 - 16",
+    "options": [
+      "84 - 24",
+      "21 - 6",
+      "42 - 12",
+      "46 - 16"
+    ],
+    "answer": 4,
+    "explanation": "संख्या को पलटने के बाद 2 से भाग देने पर दूसरी संख्या प्राप्त होती है, लेकिन 46-16 में यह पैटर्न नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "2971a6ed2b0a",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Manoj is the father of Kapil. Kapil is the only son of Maya. Kavya is the daughter of Maya. Neha is the only daughter of Kavya. How is Kapil related to Neha?",
+    "options": [
+      "Brother",
+      "Father",
+      "Paternal Grandfather",
+      "Maternal uncle"
+    ],
+    "answer": 4,
+    "explanation": "कपिल, नेहा की माँ का भाई है, इसलिए वह नेहा का मामा है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "5dac499db5c2",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class: 50, 52, 56, 64, 80, ?",
+    "options": [
+      "115",
+      "112",
+      "120",
+      "130"
+    ],
+    "answer": 2,
+    "explanation": "अंतर 2, 4, 8, 16, 32 के क्रम में बढ़ रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "7c41551e3cfe",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd figure out: Violin, Flute, Guitar, Veena",
+    "options": [
+      "Violin",
+      "Flute",
+      "Guitar",
+      "Veena"
+    ],
+    "answer": 2,
+    "explanation": "बाँसुरी मुँह से बजाई जाती है, जबकि अन्य वाद्ययंत्र हाथों से बजाए जाते हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "af2cd12491d6",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "If 11th April 2016 was Monday, then what day of the week was it on 20th May 2016?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Saturday",
+      "Friday"
+    ],
+    "answer": 4,
+    "explanation": "11 अप्रैल से 20 मई के बीच कुल दिनों की संख्या के आधार पर गणना करने पर शुक्रवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "b2d6ab7a6882",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "In a truck, there are some Buffaloes and Pigeons. If legs and heads are counted, then there are 320 legs and 105 heads. How many Pigeons are there?",
+    "options": [
+      "230",
+      "280",
+      "95",
+      "50"
+    ],
+    "answer": 4,
+    "explanation": "दो पैरों वाले जानवरों की संख्या निकालने के लिए (2*सिर - पैर/2) का सूत्र प्रयोग किया गया है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "e59d775fd13e",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'FOUGHT' is written as 'GSTFLU', 'JACKET' is written as 'GVPXZQ'. What is the code for 'NICELY' in that code language?",
+    "options": [
+      "BOVXRM",
+      "BOVXMR",
+      "OBVXMR",
+      "BOVYRM"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के विपरीत अक्षरों में +6 का पैटर्न जोड़ा गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "52fb8890ef4b",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class: 164, 139, 114, 89, 64, ?",
+    "options": [
+      "29",
+      "40",
+      "49",
+      "39"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक संख्या में से 25 घटाया जा रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "10973f15e911",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "What external angle is made by the hands of a clock at 9:26?",
+    "options": [
+      "127°",
+      "333°",
+      "233°",
+      "192°"
+    ],
+    "answer": 2,
+    "explanation": "घड़ी की सुइयों के बीच का कोण निकालने के बाद 360° में से घटाकर बाह्य कोण निकाला गया है।",
+    "topic": "Clock"
+  },
+  {
+    "id": "67034968451b",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd figure out: Valve, Nerves, Artery, Aorta",
+    "options": [
+      "Valve",
+      "Nerves",
+      "Artery",
+      "Aorta"
+    ],
+    "answer": 2,
+    "explanation": "तंत्रिका को छोड़कर अन्य सभी रक्त संचार प्रणाली से संबंधित हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "943c290c82b2",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'PLANE' is written as 'VQEQG'. What is the code for 'ROUGH' in that code language?",
+    "options": [
+      "XTYJI",
+      "WTYIJ",
+      "XTYJJ",
+      "XSYIJ"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में +6 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "f33330913907",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q1. 4000, 7000, 11000, 5000, 8000 औसत = ?",
+    "options": [
+      "6500",
+      "7000",
+      "6550",
+      "9500"
+    ],
+    "answer": 2,
+    "explanation": "सभी संख्याओं का योग 35000 है और कुल संख्या 5 है, इसलिए औसत 35000/5 = 7000 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "f5c9d9c5938f",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q2. 20, 25, 35 औसत",
+    "options": [
+      "26 2/3",
+      "26 2/5",
+      "27",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "तीनों संख्याओं का योग 80 है और कुल संख्या 3 है, इसलिए औसत 80/3 = 26 2/3 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "5609f0b69b72",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q3. 2 संख्याओं का औसत 47 तथा 3 संख्याओं का औसत 53 है तो सभी का संयुक्त औसत ज्ञात करो",
+    "options": [
+      "50.5",
+      "50.6",
+      "51.5",
+      "Not."
+    ],
+    "answer": 2,
+    "explanation": "कुल योग (2*47 + 3*53) = 94 + 159 = 253 है और कुल संख्या 5 है, इसलिए औसत 253/5 = 50.6 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "e76c90d17eaf",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q4. 84, 97, 53, 59, 79, का औसत ज्ञात करो :",
+    "options": [
+      "75.5",
+      "74.4",
+      "76.9",
+      "Not."
+    ],
+    "answer": 2,
+    "explanation": "सभी संख्याओं का योग 372 है और कुल संख्या 5 है, इसलिए औसत 372/5 = 74.4 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "771ad4ceb170",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q5. जुलाई, अगस्त, सितम्बर और अक्टूबर महीने में किसी स्थान पर वर्षा क्रमशः 70 cm, 65 cm, 55 cm, 90 cm, हुई उस स्थान पर औसत वर्षा कितनी हुई :",
+    "options": [
+      "65",
+      "70",
+      "75",
+      "85"
+    ],
+    "answer": 2,
+    "explanation": "कुल वर्षा 280 cm है और कुल महीने 4 हैं, इसलिए औसत वर्षा 280/4 = 70 cm होगी।",
+    "topic": "Average"
+  },
+  {
+    "id": "eda467100fae",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q11. रीता, गीता, संगीता तीन बहनों का भार क्रमशः 35.5 kg, 28.5 kg और 24 kg है। तीनों बहनों का औसत भार ज्ञात करें:",
+    "options": [
+      "29.5",
+      "40.5",
+      "42",
+      "Not."
+    ],
+    "answer": 1,
+    "explanation": "कुल भार 88 kg है और कुल बहनें 3 हैं, इसलिए औसत भार 88/3 = 29.33 kg होगा, जो 29.5 के करीब है।",
+    "topic": "Average"
+  },
+  {
+    "id": "b3f4a93500c0",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q12. रीता ने 2250 ₹ के औसत मूल्य से 5 साड़ियां खरीदी यदि उसने तीन और साड़ियां 2750 के औसत मूल्य से खरीदी तो सभी साड़ियों का औसत मूल्य क्या होगा ?",
+    "options": [
+      "2437.5",
+      "2500",
+      "2450",
+      "2332.5"
+    ],
+    "answer": 1,
+    "explanation": "कुल मूल्य (2250*5 + 2750*3) = 11250 + 8250 = 19500 है और कुल साड़ियां 8 हैं, इसलिए औसत 19500/8 = 2437.5 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "5dcf053fa23e",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q13. महेश 1250 ₹ के औसत मूल्य से तीन शर्ट खरीदता है। यदि वह 1450 रुपयों के औसत मूल्य से दो और शर्ट खरीदता है तो खरीदे गए सभी पांचों शर्टों का औसत मूल्य क्या होगा ?",
+    "options": [
+      "1300",
+      "1350",
+      "1330",
+      "1200"
+    ],
+    "answer": 3,
+    "explanation": "कुल मूल्य (1250*3 + 1450*2) = 3750 + 2900 = 6650 है और कुल शर्ट 5 हैं, इसलिए औसत 6650/5 = 1330 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "a2b16a4b3d3d",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q14. एक कक्षा में 39 लड़कियों के औसत अंक 113 हैं। जबकि उसी कक्षा के 26 लड़कों का औसत अंक 89 है तो पूरी कक्षा का संयुक्त औसत ज्ञात करो।",
+    "options": [
+      "110.5",
+      "105.8",
+      "10.4",
+      "107.8"
+    ],
+    "answer": 4,
+    "explanation": "कुल योग (39*113 + 26*89) = 4407 + 2314 = 6721 है और कुल छात्र 65 हैं, इसलिए औसत 6721/65 = 103.4 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "78c797b73c04",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q16. पहले 100 धनात्मक पूर्णांक संख्या का औसत क्या है ?",
+    "options": [
+      "100",
+      "51",
+      "50.5",
+      "49.5"
+    ],
+    "answer": 3,
+    "explanation": "प्रथम n प्राकृत संख्याओं का औसत (n+1)/2 होता है, इसलिए 101/2 = 50.5 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "6b2b3285de07",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q17. पांच क्रमागत सम संख्याओं का औसत 40 है। इन संख्याओं में से सबसे छोटी संख्या का मान ज्ञात कीजिए।",
+    "options": [
+      "35",
+      "36",
+      "44",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "औसत 40 है, तो पांच क्रमागत सम संख्याएं 36, 38, 40, 42, 44 होंगी, जिनमें सबसे छोटी 36 है।",
+    "topic": "Average"
+  },
+  {
+    "id": "5e3fa763e2a1",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q18. 100 तक की सभी विषम संख्याओं का औसत होगा-",
+    "options": [
+      "50.5",
+      "50",
+      "49.5",
+      "49"
+    ],
+    "answer": 2,
+    "explanation": "100 तक की विषम संख्याओं का औसत (प्रथम + अंतिम)/2 = (1+99)/2 = 50 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "ca836bc12d66",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q19. 37 लगातार संख्याओं का औसत 54 है। इन संख्याओं में सबसे बड़ी संख्या क्या है ?",
+    "options": [
+      "74",
+      "73",
+      "72",
+      "71"
+    ],
+    "answer": 3,
+    "explanation": "औसत 54 है, तो सबसे बड़ी संख्या 54 + 18 = 72 होगी।",
+    "topic": "Average"
+  },
+  {
+    "id": "39fbb5877a5c",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q1. 20, 25, X = 30 तीसरा आकड़ा क्या है ?",
+    "options": [
+      "40",
+      "45",
+      "30",
+      "35"
+    ],
+    "answer": 2,
+    "explanation": "कुल योग 3*30 = 90 है, तो 20+25+X = 90, इसलिए X = 45 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "865c06896a65",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q3. 31, 39, 27, 63, 51 X = 43 तो X का मान क्या होगा ?",
+    "options": [
+      "45",
+      "46",
+      "47",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "कुल योग 6*43 = 258 है, तो 31+39+27+63+51+X = 258, इसलिए X = 47 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "a58ae13ce41b",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q4. ABCD चार लगातार विषम संख्याओं का औसत 42 तो BXD का गुणनफल बताओँ ?",
+    "options": [
+      "1890",
+      "1750",
+      "1845",
+      "1900"
+    ],
+    "answer": 3,
+    "explanation": "औसत 42 है, तो विषम संख्याएं 39, 41, 43, 45 हैं। B*D = 41*45 = 1845 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "21a7fec73ed7",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q5. चार लगातार आने वाली सम संख्याओं का औसत 27 है तो सबसे छोटी संख्या :",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "औसत 27 है, तो सम संख्याएं 24, 26, 28, 30 हैं, जिनमें सबसे छोटी 24 है।",
+    "topic": "Average"
+  },
+  {
+    "id": "e1372710cbf7",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter in the word \"EDUCATION\" is equidistant from both ends?",
+    "options": [
+      "N",
+      "O",
+      "A",
+      "T"
+    ],
+    "answer": 3,
+    "explanation": "EDUCATION शब्द में 9 अक्षर हैं, इसलिए बीच का अक्षर A दोनों सिरों से समान दूरी पर है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "005c57ba9006",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the odd one from the following.",
+    "options": [
+      "PRT",
+      "VXZ",
+      "HJL",
+      "CFG"
+    ],
+    "answer": 4,
+    "explanation": "अन्य विकल्पों में अक्षरों के बीच 2 का अंतर है, जबकि CFG में C और F के बीच 3 का अंतर है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "ed6c8d90aaf6",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 9: 100 :: 13 : ?",
+    "options": [
+      "130",
+      "144",
+      "196",
+      "169"
+    ],
+    "answer": 3,
+    "explanation": "9+1=10, 10^2=100. इसी प्रकार 13+1=14, 14^2=196.",
+    "topic": "Analogy"
+  },
+  {
+    "id": "93f614e26432",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Four words have been given out of which three are alike in some manner, while one is different. Choose the odd one.",
+    "options": [
+      "Volume",
+      "Force",
+      "Volt",
+      "Power"
+    ],
+    "answer": 3,
+    "explanation": "आयतन, बल और शक्ति भौतिक राशियाँ हैं, जबकि वोल्ट विभवांतर का मात्रक है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "0470686f526a",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Which two signs need to be interchanged to make the given equation correct? 20 ÷ 10 × 100 - 10 + 100 = 110",
+    "options": [
+      "+ and ×",
+      "+ and -",
+      "÷ and -",
+      "÷ and ×"
+    ],
+    "answer": 4,
+    "explanation": "भाग और गुणा के चिन्हों को आपस में बदलने पर समीकरण संतुलित हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "47efc9b52668",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All balls are boats. II. All boats are cars. Conclusion: I. Some cars are balls. II. All balls are cars. III. All cars are balls.",
+    "options": [
+      "All the conclusions follow.",
+      "Only conclusion III follows.",
+      "Only conclusions II and III follow.",
+      "Only conclusions I and II follow."
+    ],
+    "answer": 4,
+    "explanation": "वेन आरेख के अनुसार, कुछ कारें गेंदें हैं और सभी गेंदें कारें हैं, इसलिए निष्कर्ष I और II सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "8f388e5e260b",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the related word/letters/number from the given alternatives. France: Paris",
+    "options": [
+      "Iran: Rial",
+      "India: Mumbai",
+      "Cuba: Havana",
+      "China: Yuan"
+    ],
+    "answer": 3,
+    "explanation": "फ्रांस की राजधानी पेरिस है, उसी प्रकार क्यूबा की राजधानी हवाना है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "086e1b140977",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Five friends A, B, C, D, and E are sitting in a row facing north. E is immediately to the right of D, and A is at the left end. C is exactly in the middle of A and D. Who will be immediately to the right of E?",
+    "options": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 3,
+    "explanation": "बैठने का क्रम A, C, D, E, B है, इसलिए E के दाईं ओर B बैठा है।",
+    "topic": "Sitting Arrangement"
+  },
+  {
+    "id": "d4903eb9736a",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Kapil is a student of 12th class. In his class, his position is 14th from the top and 48th from the bottom. What is the total number of the students in the class?",
+    "options": [
+      "63",
+      "64",
+      "61",
+      "62"
+    ],
+    "answer": 3,
+    "explanation": "कुल छात्र = (ऊपर से स्थान + नीचे से स्थान) - 1 = (14 + 48) - 1 = 61.",
+    "topic": "Ranking Test"
+  },
+  {
+    "id": "0fc6e130876f",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "If D = 3, G = 6, और FUN = 38, तो PRESIDENT = ?",
+    "options": [
+      "119",
+      "110",
+      "100",
+      "101"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के स्थान मान में से 1 घटाकर उनका योग करने पर PRESIDENT का मान 101 आता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "43861b00ae73",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd one out of the given options.",
+    "options": [
+      "216",
+      "8",
+      "125",
+      "65"
+    ],
+    "answer": 4,
+    "explanation": "216, 8 और 125 पूर्ण घन संख्याएँ हैं, जबकि 65 पूर्ण घन नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "15ed08fae1ae",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "1, 9, 7, 3, 5, 5, 6, 4, 2, 8 का औसत ज्ञात कीजिए।",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "सभी संख्याओं का योग 50 है और कुल संख्या 10 है, इसलिए औसत 50/10 = 5 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "c5906ef77ca9",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "पहली 5 भाज्य संख्याओं के माध्य तथा पहली 5 अभाज्य संख्याओं के माध्य का अंतर कितना होगा?",
+    "options": [
+      "2.4",
+      "2.6",
+      "1.6",
+      "1.8"
+    ],
+    "answer": 4,
+    "explanation": "पहली 5 भाज्य संख्याओं का माध्य 7.4 है और पहली 5 अभाज्य संख्याओं का माध्य 5.6 है, जिनका अंतर 1.8 है।",
+    "topic": "Average"
+  },
+  {
+    "id": "460d64f81beb",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "प्रथम आठ विषम प्राकृतिक संख्याओं का माध्य कितना होगा?",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "प्रथम n विषम प्राकृतिक संख्याओं का माध्य n होता है, इसलिए प्रथम 8 विषम संख्याओं का माध्य 8 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "3dda3c25159d",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "सात छात्रों द्वारा प्राप्त अंक 70, 85, 95, 86, 74, 83, और 67 हैं। उनके द्वारा प्राप्त औसत अंक क्या है?",
+    "options": [
+      "50",
+      "80",
+      "60",
+      "70"
+    ],
+    "answer": 2,
+    "explanation": "सभी अंकों का योग 560 है और छात्रों की संख्या 7 है, इसलिए औसत 560/7 = 80 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "c759e2d0e348",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "35, 39, 41, 46, 27 तथा X का औसत 38 है। X का मान क्या है?",
+    "options": [
+      "40",
+      "44",
+      "42",
+      "38"
+    ],
+    "answer": 1,
+    "explanation": "6 संख्याओं का औसत 38 है, इसलिए उनका योग 228 है। X का मान 228 - 188 = 40 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "f7fba2be6ba9",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "प्रथम 9 अभाज्य संख्याओं का औसत ज्ञात कीजिए।",
+    "options": [
+      "98/9",
+      "10 2/9",
+      "11 2/9",
+      "11 1/9"
+    ],
+    "answer": 4,
+    "explanation": "प्रथम 9 अभाज्य संख्याओं का योग 100 है, इसलिए औसत 100/9 = 11 1/9 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "e458f6da8772",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "9 आंकड़ों का औसत 87 है। यदि पहले 5 आंकड़ों का औसत 79 व अगले 3 आंकड़ों का औसत 92 है तो 9 वां आंकड़ा ज्ञात करो:-",
+    "options": [
+      "13",
+      "115",
+      "16",
+      "112"
+    ],
+    "answer": 4,
+    "explanation": "9 आंकड़ों का कुल योग 783 है, पहले 5 का योग 395 है और अगले 3 का योग 276 है। 9 वां आंकड़ा 783 - (395 + 276) = 112 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "c725e46ade0b",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "7 आंकड़ों का औसत 34 है पहले 3 आंकड़ों का औसत 28 है व अगले 2 आंकड़ों का औसत 47 है तो अंतिम दो आंकड़ों का औसत ज्ञात करो:-",
+    "options": [
+      "30",
+      "105",
+      "16",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "7 आंकड़ों का कुल योग 238 है, पहले 3 का योग 84 है और अगले 2 का योग 94 है। अंतिम दो का योग 60 है, इसलिए औसत 30 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "339cc85931c1",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "सबसे छोटी 5 अभाज्य संख्याओं का औसत क्या है?",
+    "options": [
+      "7",
+      "3.6",
+      "5.6",
+      "7.8"
+    ],
+    "answer": 3,
+    "explanation": "सबसे छोटी 5 अभाज्य संख्याएं 2, 3, 5, 7, 11 हैं, जिनका योग 28 है और औसत 28/5 = 5.6 है।",
+    "topic": "Average"
+  },
+  {
+    "id": "9314723e3931",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "5 क्रमागत संख्याओं का औसत 100 है, तो सबसे बड़ी तथा सबसे छोटी संख्याओं के वर्गों का अन्तर होगा:",
+    "options": [
+      "800",
+      "990",
+      "900",
+      "1000"
+    ],
+    "answer": 1,
+    "explanation": "सबसे बड़ी संख्या 102 और सबसे छोटी 98 है। उनके वर्गों का अंतर 102^2 - 98^2 = (102+98)(102-98) = 200 * 4 = 800 होगा।",
+    "topic": "Average"
+  },
+  {
+    "id": "7bda6eb804b6",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "प्रथम चार विषम अभाज्य संख्याओं का औसत कितना होगा?",
+    "options": [
+      "6",
+      "6.5",
+      "4",
+      "4.6"
+    ],
+    "answer": 2,
+    "explanation": "प्रथम चार विषम अभाज्य संख्याएं 3, 5, 7, 11 हैं, जिनका योग 26 है और औसत 26/4 = 6.5 है।",
+    "topic": "Average"
+  },
+  {
+    "id": "34436693a292",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q5. रिया 30% की छूट या 25% और 5% की दो क्रमिक छूटों के बीच निर्णय नहीं ले पा रही थी, दोनों को ₹3,840 की खरीदारी पर दिया जा रहा था। दोनों छूटों में क्या अंतर है?",
+    "options": [
+      "₹44",
+      "₹48",
+      "₹42",
+      "₹46"
+    ],
+    "answer": 2,
+    "explanation": "दोनों छूटों का अंतर 1.25% है, इसलिए 3840 का 1.25% निकालने पर 48 प्राप्त होता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "30c5ac5fb159",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q6. एक दुकानदार एक वस्तु को 10% और 20% की क्रमिक छूट पर बेचने पर 44% का शुद्ध लाभ अर्जित करता है। यदि दुकानदार उसी वस्तु को 15% की छूट पर बेचता है, तो शुद्ध लाभ प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "50%",
+      "70%",
+      "30%",
+      "40%"
+    ],
+    "answer": 2,
+    "explanation": "10% और 20% की क्रमिक छूट 32% के बराबर है, जिससे क्रय मूल्य और अंकित मूल्य का अनुपात 72:100 आता है। 15% की छूट देने पर 70% का लाभ होता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "c5dfd3b49d29",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q7. एक वस्तु पर 15% और 12% की दो क्रमागत छूट किस एकल छूट के बराबर है?",
+    "options": [
+      "3%",
+      "25.2%",
+      "74.8%",
+      "27%"
+    ],
+    "answer": 2,
+    "explanation": "क्रमागत छूट का सूत्र लगाने पर 15+12-(15*12/100) = 25.2% प्राप्त होता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "3bba6a362a2d",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q8. एक निश्चित बिल पर 25% की छूट और 15% और 10% की दो क्रमिक छूटों के बीच का अंतर ₹25 था। बिल की राशि ज्ञात कीजिए।",
+    "options": [
+      "₹3,333.33",
+      "₹2,500",
+      "₹833.33",
+      "₹1,666.67"
+    ],
+    "answer": 4,
+    "explanation": "दोनों छूटों का अंतर 1.5% है, जो 25 के बराबर है, इसलिए 100% का मान 1666.67 होगा।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "a097ca4be550",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q9. एक दुकानदार खरीदारों के लिए तीन प्रकार की छूट स्कीम प्रदान करता है। इनमें से किस स्कीम का छूट प्रतिशत सबसे अधिक है?\nI. 10% की दो क्रमिक छूट।\nII. 15% और 5% की क्रमिक छूट।\nIII. 20% छूट।",
+    "options": [
+      "केवल स्कीम I",
+      "केवल स्कीम II",
+      "केवल स्कीम III",
+      "सभी समान छूट प्रदान करते हैं"
+    ],
+    "answer": 3,
+    "explanation": "तीसरी स्कीम में 20% की सीधी छूट है, जो अन्य दो स्कीमों से अधिक है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "92c17879dd10",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. एक दुकानदार निम्नलिखित तीन स्कीमों की पेशकश करता है।\nयोजना-I: 15% और 25% की दो क्रमिक छूट\nयोजना-II: 5 खरीदें, 3 मुफ्त पाएं\nयोजना-III: 4 खरीदें, 6 पाएं\nग्राहकों के लिए सबसे अच्छी स्कीम कौन-सी है?",
+    "options": [
+      "स्कीम I",
+      "स्कीम III",
+      "स्कीम II",
+      "सभी स्कीम बराबर हैं"
+    ],
+    "answer": 3,
+    "explanation": "योजना-II में 37.5% की छूट मिलती है, जो अन्य योजनाओं से अधिक है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "ff708eb3a1f6",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q11. एक निश्चित बिल पर 40% की छूट तथा 30% की दो क्रमिक छूटों का अंतर ₹220 था। बिल की राशि (₹ में) ज्ञात कीजिए।",
+    "options": [
+      "2200",
+      "1100",
+      "1000",
+      "2000"
+    ],
+    "answer": 4,
+    "explanation": "दोनों छूटों का अंतर 11% है, जो 220 के बराबर है, इसलिए 100% का मान 2000 होगा।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "d3ead5fc3881",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q12. एक व्यापारी रेफ्रिजरेटर की खरीद पर निम्नलिखित छूट योजनाएं प्रदान करता है। किस योजना में विक्रय मूल्य सबसे कम है?\n(i) 10% की छूट के बाद 8% की छूट\n(ii) 12% और 10% की क्रमिक छूट\n(iii) 12% की दो क्रमिक छूट\n(iv) 20% की छूट",
+    "options": [
+      "(iv)",
+      "(i)",
+      "(ii)",
+      "(iii)"
+    ],
+    "answer": 4,
+    "explanation": "तीसरी योजना में सबसे अधिक छूट (22.56%) मिलती है, इसलिए विक्रय मूल्य सबसे कम होगा।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "d282fdfea58c",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q13. एक दुकानदार खरीदारों के लिए निम्नलिखित छूट स्कीम प्रदान करता है:\nI. 15% और 20% की दो क्रमिक छूट\nII. 25% और 10% की क्रमिक छूट\nIII. 33% की छूट\nकिस योजना के अंतर्गत विक्रय मूल्य न्यूनतम होगा?",
+    "options": [
+      "I",
+      "II",
+      "III",
+      "I या II"
+    ],
+    "answer": 3,
+    "explanation": "तीसरी योजना में 33% की छूट है, जो अन्य योजनाओं से अधिक है, इसलिए विक्रय मूल्य न्यूनतम होगा।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "0f455af4bc88",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q15. एकल छूट 60%, 70% और 80% की श्रृंखला छूट के समतुल्य है।",
+    "options": [
+      "97.6%",
+      "70%",
+      "85%",
+      "95.5%"
+    ],
+    "answer": 1,
+    "explanation": "क्रमिक छूट का सूत्र लगाने पर 97.6% की एकल छूट प्राप्त होती है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "eca8ddd1efbe",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q16. 15%, 20% और 5% की छूट श्रृंखला के समतुल्य एकल छूट है:",
+    "options": [
+      "35.4%",
+      "20%",
+      "32%",
+      "32.5%"
+    ],
+    "answer": 3,
+    "explanation": "क्रमिक छूट का सूत्र लगाने पर 32% की एकल छूट प्राप्त होती है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "f6f300991ccb",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q17. किसी चालान पर 10% और 16% की छूट श्रृंखला एकल छूट के समान है:",
+    "options": [
+      "24.4%",
+      "22.4%",
+      "21.4%",
+      "23.4%"
+    ],
+    "answer": 1,
+    "explanation": "क्रमिक छूट का सूत्र लगाने पर 24.4% की एकल छूट प्राप्त होती है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "3733e57bb416",
+    "video": "fKcjZEF2BgY",
+    "book": "ssc-gd-mathreason",
+    "q": "Q18. 20%, 10% और 8% की क्रमिक छूट एक एकल छूट के बराबर है:",
+    "options": [
+      "66.24%",
+      "32.84%",
+      "38%",
+      "33.76%"
+    ],
+    "answer": 4,
+    "explanation": "क्रमिक छूट का सूत्र लगाने पर 33.76% की एकल छूट प्राप्त होती है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "7e60cde656cf",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 4% वार्षिक ब्याज दर पर तीन वर्षों के चक्रवृद्धि ब्याज तथा साधारण ब्याज का अंतर ₹228 है, तो मूलधन (₹ में) ज्ञात कीजिए।",
+    "options": [
+      "47295",
+      "46875",
+      "48075",
+      "46300"
+    ],
+    "answer": 2,
+    "explanation": "4% का मतलब 1/25 है। 3 साल के लिए 25 का क्यूब 15625 है। अंतर 76 यूनिट है, जो 228 के बराबर है, इसलिए 1 यूनिट 3 के बराबर है। 15625 * 3 = 46875।",
+    "topic": "Compound Interest"
+  },
+  {
+    "id": "3f8ae287e5c1",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "पेट्रोल के मूल्य में (प्रति लीटर) 60% की वृद्धि होती है। इसकी खपत में कितने प्रतिशत की कमी कर दी जाए कि इस पर होने वाले व्यय में केवल 12% की वृद्धि हो?",
+    "options": [
+      "36%",
+      "30%",
+      "66%",
+      "70%"
+    ],
+    "answer": 2,
+    "explanation": "मूल्य 100 से 160 हो गया और व्यय 100 से 112 हो गया। खपत में 48 की कमी 160 पर हुई, जो 30% है।",
+    "topic": "Percentage"
+  },
+  {
+    "id": "c65f8746674f",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "राजेश्वर एक कार्य को 12 दिनों में, विक्रम 6 दिनों में और टाइगर 15 दिनों में पूरा कर सकता है। वे सभी एक साथ कार्य करना शुरू करते हैं, लेकिन राजेश्वर 2 दिन बाद कार्य करना छोड़ देता है और विक्रम कार्य पूरा होने से 3 दिन पहले कार्य करना छोड़ देता है। कार्य कितने दिनों में पूरा होगा?",
+    "options": [
+      "5 5/7",
+      "5 3/7",
+      "5 6/7",
+      "5 2/7"
+    ],
+    "answer": 3,
+    "explanation": "कुल कार्य 60 है। राजेश्वर ने 2 दिन में 10 काम किया और विक्रम ने 3 दिन पहले काम छोड़ा, तो उसका 3 दिन का काम 30 जोड़कर कुल काम 52 हुआ। 52 को 14 से भाग देने पर 5 6/7 दिन आता है।",
+    "topic": "Time and Work"
+  },
+  {
+    "id": "ecb73ece3da0",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "मूल्यांकन कीजिए: 16 + 10 ÷ 5 - 2 × 3",
+    "options": [
+      "12",
+      "15",
+      "14",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "बोर्डमास नियम का पालन करते हुए, 10 को 5 से भाग देने पर 2 आता है, और 2 को 3 से गुणा करने पर 6 आता है। 16 + 2 - 6 = 12।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "9560f9f045d7",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "एक बेईमान दुकानदार अपने सामान को क्रय मूल्य पर बेचने का दावा करता है। हालाँकि, वह एक ऐसे बाट का उपयोग करता है जिसका वजन वास्तव में उस पर लिखे वजन से 26% कम है। उसका लाभ प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "36 6/37%",
+      "37 10/37%",
+      "34 5/37%",
+      "35 3/37%"
+    ],
+    "answer": 2,
+    "explanation": "दुकानदार 100 ग्राम के बजाय 74 ग्राम देता है। लाभ 26 ग्राम का 74 ग्राम पर होता है, जो 1300/37% यानी 37 10/37% है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "c3875f0ecc1e",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित का मान ज्ञात कीजिए। [(84 ÷ 6) × {91/7 + 16/2 × (8 - 6)}]",
+    "options": [
+      "400",
+      "426",
+      "409",
+      "406"
+    ],
+    "answer": 4,
+    "explanation": "कोष्ठक को हल करने पर 14 * (13 + 16) प्राप्त होता है, जो 14 * 29 = 406 है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "124e4c041edb",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार ने ₹520 में एक वस्तु खरीदी। 10% लाभ प्राप्त करने के लिए उसे वस्तु को किस मूल्य (₹ में) पर बेचना चाहिए?",
+    "options": [
+      "584",
+      "468",
+      "560",
+      "572"
+    ],
+    "answer": 4,
+    "explanation": "520 का 110% निकालने पर 572 प्राप्त होता है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "a2cf566809ee",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि A : B = 5 : 8 और B : C = 4 : 7, तो A : B : C का मान ज्ञात कीजिए।",
+    "options": [
+      "5:8:14",
+      "5:8:10",
+      "7:8:12",
+      "4:9:15"
+    ],
+    "answer": 1,
+    "explanation": "अनुपात को संतुलित करने पर A:B:C = 20:32:56 प्राप्त होता है, जिसे 4 से काटने पर 5:8:14 आता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "9aa8541c7512",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "28 और 112 का तृतीयानुपाती कितना होगा?",
+    "options": [
+      "224",
+      "84",
+      "448",
+      "336"
+    ],
+    "answer": 3,
+    "explanation": "तृतीयानुपाती b^2/a होता है, जो 112 * 112 / 28 = 448 है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "84614f020387",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "वह सबसे बड़ी संख्या कौन-सी है जिससे, 92 और 215 को भाग देने पर शेषफल क्रमशः 7 और 11 प्राप्त होता है?",
+    "options": [
+      "23",
+      "21",
+      "17",
+      "19"
+    ],
+    "answer": 3,
+    "explanation": "92-7=85 और 215-11=204 का महत्तम समापवर्तक (HCF) 17 है।",
+    "topic": "HCF and LCM"
+  },
+  {
+    "id": "e970059b1ac4",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि '+' और '×' को परस्पर बदल दिया जाए तथा '-' और '÷' को परस्पर बदल दिया जाए, तो निम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा? 18 ÷ 90 - 5 × 11 + 2 = ?",
+    "options": [
+      "22",
+      "18",
+      "27",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "चिह्नों को बदलने पर समीकरण 18 - 18 + 22 बनता है, जो 22 के बराबर है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "e155cc2be04e",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "एक गोले का पृष्ठीय क्षेत्रफल (cm^2 में) ज्ञात कीजिए जिसका व्यास 21 cm है।",
+    "options": [
+      "1316",
+      "1386",
+      "1346",
+      "1286"
+    ],
+    "answer": 2,
+    "explanation": "गोले का पृष्ठीय क्षेत्रफल 4πr^2 होता है, जहाँ r = 10.5 cm है। गणना करने पर 1386 प्राप्त होता है।",
+    "topic": "Mensuration"
+  },
+  {
+    "id": "d9f28c8a9b09",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "एक खाद्य पदार्थ पर 30% और 20% की दो क्रमिक छूट प्रदान की गई। एक व्यक्ति ने खाद्य पदार्थ के लिए ₹840 का भुगतान किया। खाद्य पदार्थ की बिल राशि (₹ में) ज्ञात कीजिए।",
+    "options": [
+      "1800",
+      "1500",
+      "1200",
+      "2000"
+    ],
+    "answer": 2,
+    "explanation": "छूट के बाद 28 यूनिट 840 के बराबर है, इसलिए 1 यूनिट 30 के बराबर है। 50 यूनिट का मान 1500 है।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "4ca1ce50da14",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित का मान ज्ञात कीजिए। [(27 × 3) ÷ 3 × (19 - 15)/4]",
+    "options": [
+      "67",
+      "80",
+      "81",
+      "72"
+    ],
+    "answer": 3,
+    "explanation": "कोष्ठक को हल करने पर 81 * 1 * 1 प्राप्त होता है, जो 81 है।",
+    "topic": "Simplification"
+  },
+  {
+    "id": "592056845266",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार ने ₹500 में एक वस्तु खरीदी। 26% लाभ प्राप्त करने के लिए उसे वस्तु को किस मूल्य (₹ में) पर बेचना चाहिए?",
+    "options": [
+      "370",
+      "630",
+      "618",
+      "642"
+    ],
+    "answer": 2,
+    "explanation": "500 का 126% निकालने पर 630 प्राप्त होता है।",
+    "topic": "Profit and Loss"
   }
 ]

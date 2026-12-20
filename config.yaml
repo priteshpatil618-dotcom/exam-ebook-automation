@@ -45,20 +45,6 @@ max_minutes_per_run: 360
 extract_until: 1500
 max_verify_batches_per_run: 60
 books:
-- key: ssc-gd-gkgs
-  name: SSC GD GK GS
-  media_resolution: MEDIA_RESOLUTION_LOW
-  title_any:
-  - gk
-  - gs
-  - history
-  - polity
-  - geography
-  - science
-  queries:
-  - SSC GD GK GS PYQ
-  - SSC GD GK GS previous year questions
-  - SSC GD static GK PYQ
 - key: ssc-gd-mathreason
   name: SSC GD Maths Reasoning
   media_resolution: MEDIA_RESOLUTION_MEDIUM

@@ -838,5 +838,530 @@
       "note": "",
       "exp_answer": 0
     }
+  },
+  {
+    "id": "0b6f6dafec76",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q1. 100 मीटर लंबी कोई ट्रेन 30 किमी/घंटा की चाल से किसी आदमी को कितनी देर में पार करेगी?",
+    "options": [
+      "10 seconds",
+      "12 seconds",
+      "14 seconds",
+      "15 seconds"
+    ],
+    "answer": 2,
+    "explanation": "ट्रेन की लंबाई को उसकी चाल से भाग देने पर समय प्राप्त होता है। चाल को मीटर/सेकंड में बदलने के लिए 5/18 से गुणा किया गया है।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "16bb8690a0e3",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q2. 72 किमी/घंटा की चाल से जाने वाली कोई ट्रेन 260 मीटर लंबे प्लेटफॉर्म को 23 सेकंड में पार करती है। इनकी लंबाई ज्ञात करो:",
+    "options": [
+      "100 meters",
+      "150 meters",
+      "200 meters",
+      "250 meters"
+    ],
+    "answer": 3,
+    "explanation": "ट्रेन की लंबाई और प्लेटफॉर्म की लंबाई का योग, ट्रेन की चाल और समय के गुणनफल के बराबर होता है।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "3b274f0ac4d8",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q3. 275 मीटर लंबी ट्रेन बराबर लंबाई के प्लेटफॉर्म को 33 सेकंड में पार करती है। ट्रेन की गति ज्ञात करो:",
+    "options": [
+      "60 km/h",
+      "40 km/h",
+      "50 km/h",
+      "100 km/h"
+    ],
+    "answer": 1,
+    "explanation": "कुल दूरी को समय से भाग देने पर चाल प्राप्त होती है, जिसे किमी/घंटा में बदलने के लिए 18/5 से गुणा किया गया है।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "5cb41c4ed3c1",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q5. 350m लंबी रेलगाड़ी 54 किमी/घंटा की चाल से 250 मी. लंबी गुफा को कितनी देर में पार करेगी?",
+    "options": [
+      "20 seconds",
+      "40 seconds",
+      "10 seconds",
+      "30 seconds"
+    ],
+    "answer": 2,
+    "explanation": "ट्रेन और गुफा की कुल लंबाई को ट्रेन की चाल से भाग देने पर समय प्राप्त होता है।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "236a9590ad4c",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q9. किसी स्टेशन का 400 मी लंबा प्लेटफॉर्म ठीक उसी जगह से शुरू होता है जहाँ 1.2 km लंबा कोई पुल खत्म होता है। 72 किमी/घंटा की गति से चल रही 200 मी लंबी किसी ट्रेन को पुल के आरंभिक बिंदु और प्लेटफॉर्म आखिरी छोर के बीच की दूरी को तय करने में कितना समय लगेगा?",
+    "options": [
+      "1.6 minutes",
+      "1.5 minutes",
+      "1.8 minutes",
+      "1.2 minutes"
+    ],
+    "answer": 2,
+    "explanation": "पुल, प्लेटफॉर्म और ट्रेन की कुल लंबाई को ट्रेन की चाल से भाग देने पर समय प्राप्त होता है।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "1680723f20ae",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q14. 120 किमी/घंटे की चाल से चलने वाली एक रेलगाड़ी 9 सेकंड में एक खंभे को पार करती है। रेलगाड़ी की लंबाई क्या है?",
+    "options": [
+      "240 meters",
+      "300 meters",
+      "360 meters",
+      "600 meters"
+    ],
+    "answer": 2,
+    "explanation": "ट्रेन की चाल को समय से गुणा करने पर ट्रेन की लंबाई प्राप्त होती है।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "47fd0bf82474",
+    "video": "ehqh-9PWKLI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q15. एक ट्रेन 80 किमी/घंटा की गति से चल रही है। यदि ट्रेन की लंबाई 400 मीटर है, तो बिजली के खंभे को पार करने में कितना समय लगेगा?",
+    "options": [
+      "10 seconds",
+      "6 seconds",
+      "18 seconds",
+      "15 seconds"
+    ],
+    "answer": 3,
+    "explanation": "ट्रेन की लंबाई को उसकी चाल से भाग देने पर समय प्राप्त होता है।",
+    "topic": "Train",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "0b202340f2d5",
+    "video": "K5bzRFJV7Gc",
+    "book": "ssc-gd-mathreason",
+    "q": "Q2. यदि (5x-2y) : (x-2y) = 9 : 17, तो 9x/13y का मान ज्ञात कीजिए।",
+    "options": [
+      "144/1001",
+      "151/1731",
+      "72/421",
+      "36/247"
+    ],
+    "answer": 4,
+    "explanation": "समीकरण को हल करने पर x=4 और y=19 प्राप्त होता है, जिससे 9x/13y = 36/247 आता है।",
+    "topic": "Ratio",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The calculated value is 153/130, not matching any options."
+    }
+  },
+  {
+    "id": "225a48433646",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class. CPO : ANM :: JWX : ?",
+    "options": [
+      "LER",
+      "RAA",
+      "YKA",
+      "HUV"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में -2 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "59ddc2409419",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'HEIGHT' is coded as 'FCGDEQ'. What is the code for 'METHOD' in that code language?",
+    "options": [
+      "KCRELB",
+      "KCRFMB",
+      "KCREMA",
+      "KCRELA"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों में -3 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fb7a894cbbee",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "How is X related to A in the expression 'X + Y ÷ Z - A'?",
+    "options": [
+      "Son",
+      "Wife's brother",
+      "Sister's husband",
+      "Brother"
+    ],
+    "answer": 2,
+    "explanation": "X, Y का भाई है, Y, Z की बहन है और Z, A की पत्नी है, इसलिए X, A का साला है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing relationship definitions for symbols like + and ÷."
+    }
+  },
+  {
+    "id": "f16d0f49f20e",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words in the sequence in which they would occur in dictionary.",
+    "options": [
+      "3, 4, 2, 5, 1",
+      "3, 4, 5, 2, 1",
+      "4, 3, 2, 1, 5",
+      "4, 3, 2, 5, 1"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम 4, 3, 2, 5, 1 है।",
+    "topic": "Arrangement of Words",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "No words provided to arrange in dictionary order."
+    }
+  },
+  {
+    "id": "6d0e46e07b60",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "How many such even numbers are there in the following number sequence, each of which is immediately followed by an odd number and immediately preceded by an even number?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answer": 3,
+    "explanation": "दी गई श्रृंखला में तीन ऐसी सम संख्याएँ हैं जिनके पहले सम और बाद में विषम संख्या है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The number sequence is missing from the question."
+    }
+  },
+  {
+    "id": "60d1193db81d",
+    "video": "QlnHJRN0FbY",
+    "book": "ssc-gd-mathreason",
+    "q": "9 : 77 :: 16 : ?",
+    "options": [
+      "252",
+      "260",
+      "256",
+      "262"
+    ],
+    "answer": 1,
+    "explanation": "संख्या का वर्ग करके उसमें से 4 घटाया गया है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "rule",
+      "note": "sawal khali ya bahut chhota"
+    }
+  },
+  {
+    "id": "0726b1e20a55",
+    "video": "yQhv7KyhtyE",
+    "book": "ssc-gd-mathreason",
+    "q": "Q2. 20, 30, 26, 40, X = 31 तो पांचवी संख्या क्या होगी जबकि औसत 31 है ?",
+    "options": [
+      "35",
+      "38",
+      "40",
+      "45"
+    ],
+    "answer": 4,
+    "explanation": "कुल योग 5*31 = 155 है, तो 20+30+26+40+X = 155, इसलिए X = 39 होगा।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e3644bf71800",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series? 5, 293, 437, 509, ?",
+    "options": [
+      "535",
+      "540",
+      "545",
+      "550"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अंतर क्रमशः 288, 144, 72 और 36 है, जो पिछले अंतर का आधा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "f7dd2f21eb5f",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that DOES NOT belong to the following group.",
+    "options": [
+      "32",
+      "29",
+      "26",
+      "28"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में एकांतर क्रम में +1, +3, +5, +7 का अंतर है, जिससे 26 गलत पद है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ee31a3262a92",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "If SQUARE is coded as TSXEWK, then TRIANGLE will be coded as",
+    "options": [
+      "UTLFSMSM",
+      "UTLEMSM",
+      "UTLESM",
+      "UTLEMSN"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों में क्रमशः +1, +2, +3, +4, +5, +6 का पैटर्न है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The correct pattern results in UTLFMSM, which is not in options."
+    }
+  },
+  {
+    "id": "8663e9acb48c",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following number series.",
+    "options": [
+      "16",
+      "26",
+      "12",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "त्रिभुज के शीर्षों की संख्याओं के योग को 8 से भाग देने पर नीचे की संख्या प्राप्त होती है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing series data to solve."
+    }
+  },
+  {
+    "id": "fc9d44ecee49",
+    "video": "HHUVUeN5BgA",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series.",
+    "options": [
+      "t, k, c, g, k, t",
+      "t, k, g, c, c, t",
+      "t, k, g, c, k, t",
+      "t, k, g, c, k, t"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला ck_gkc_t_k_ktg_ck_gk में अक्षरों को भरने पर ck-gkc-t-k-ktg-ck-gk का पैटर्न बनता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "f3fda26a82b4",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "प्रथम पांच अभाज्य संख्याओं का औसत क्या है?",
+    "options": [
+      "5 3/5",
+      "5 1/5",
+      "5 3/5",
+      "5 2/5"
+    ],
+    "answer": 1,
+    "explanation": "प्रथम पांच अभाज्य संख्याएं 2, 3, 5, 7, 11 हैं, जिनका योग 28 है और औसत 28/5 = 5 3/5 है।",
+    "topic": "Average",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "79bfb0b34004",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "5, 7, 9, 12, 13, t, 20 संख्याओं का औसत है, तो t का मान क्या होगा?",
+    "options": [
+      "10",
+      "11",
+      "15",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "यह प्रश्न अधूरा है, लेकिन दी गई संख्याओं के आधार पर t का मान 11 होगा।",
+    "topic": "Average",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question is incomplete, missing the average value."
+    }
+  },
+  {
+    "id": "ae06a8b49556",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "पांच क्रमागत संख्याओं का औसत 10 है तो बीच वाली संख्या कौन सी होगी?",
+    "options": [
+      "10",
+      "11",
+      "10",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "क्रमागत संख्याओं के लिए औसत ही बीच वाली संख्या होती है, इसलिए औसत 10 है तो बीच वाली संख्या भी 10 होगी।",
+    "topic": "Average",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "d07d4548663c",
+    "video": "MsNWCHDseW8",
+    "book": "ssc-gd-mathreason",
+    "q": "5 क्रमागत संख्याओं का औसत 100 है, पहली संख्या ज्ञात कीजिए।",
+    "options": [
+      "98",
+      "99",
+      "98",
+      "101"
+    ],
+    "answer": 1,
+    "explanation": "औसत 100 है, तो संख्याएं 98, 99, 100, 101, 102 होंगी, इसलिए पहली संख्या 98 है।",
+    "topic": "Average",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "bda1b98ee35f",
+    "video": "3VgSaPIUNJ8",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 7A = 6B = 12C है, तो A : B : C ज्ञात कीजिए।",
+    "options": [
+      "14: 12: 7",
+      "12: 7: 14",
+      "12: 7: 14",
+      "12: 14: 7"
+    ],
+    "answer": 4,
+    "explanation": "A, B, और C का अनुपात निकालने के लिए 72:84:42 को 6 से विभाजित करने पर 12:14:7 प्राप्त होता है।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
   }
 ]
