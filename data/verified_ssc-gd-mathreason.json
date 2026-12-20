@@ -1944,5 +1944,708 @@
     "model_answer": 2,
     "video_answer": 2,
     "note": ""
+  },
+  "8f605f70d64a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "77ba7be3feff": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "e6d0b32b41ab": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "eb0539cc7249": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "9d35946c9459": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "7a1974e980b0": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "fd88073218de": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "121c057e891f": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "8599b6b1a280": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "6f26eec9ab4d": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "0ee691151adf": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "c295cb677b87": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "6d38ac4237f3": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "4fd281e56ba9": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "b13b866f6b04": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "c24e0c1353a3": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "27839fa5a468": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The question lacks the necessary dice images or face values."
+  },
+  "86cceac1d1c8": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "26e99ea46066": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "6bfd27800202": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "2f14d72b9771": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "31a11c851d49": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "8d76797eeb94": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "3b5f1371b708": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "0dfcae9a2661": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "20ffc7fadf70": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "b8508a63404a": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "939b5cfd7206": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "f4c5bc5c3ce0": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "a79553347325": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "97fe8deb9386": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "fd31150c89c4": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "d14d17e7d0ba": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "41d6b2a734d7": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "966dfe9cb552": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The question lacks the necessary dice images or face values."
+  },
+  "8b834086c6c7": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "d90f3e8843e8": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "7293c9f250e5": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "5013ecbfe1b8": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing visual diagram options."
+  },
+  "9b9a7c55aca3": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "e9b6b19ff826": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "437e8a887cda": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "593d84e4c9e7": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "426706df50fa": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing visual diagram."
+  },
+  "0d56873a8fee": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "19558d8c1fbc": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Missing visual diagram."
+  },
+  "a4d2a1d9aacd": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "d47ad9fc90f5": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Missing visual diagram."
+  },
+  "5f61780a6849": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Missing visual diagram."
+  },
+  "276b49842fb7": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing visual diagram."
+  },
+  "6035141de9e6": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "612014d6d37c": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "f6b62f7710cb": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "1ae42b0d6975": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "68744b58d6d5": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "d5654164d1bf": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "9e32ecbf6100": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "6dd3982f9d6b": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The options are just numbers 1-4 without the corresponding diagrams."
+  },
+  "27bc58288e87": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The sequence provided is unclear and symbols are not clearly defined."
+  },
+  "9c4a35e21a7b": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "977af79771b9": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "8f27bed7139f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "b80223500f42": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "c0cb4c0016ca": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "The question refers to a missing image or diagram."
+  },
+  "2b0e6cdeeee5": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "1a55f208a0d6": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "42429dc48909": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "c1b1401d481a": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "46fd9b69b649": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "233ab6fe9a29": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The options do not match the correct dictionary order."
+  },
+  "9e207d8fa4f3": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "f2111b1aeb6b": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "e390d43d3d42": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "e1cdaed1ac40": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "2f0fb3b0373f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "919230f996e6": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "eb09f4250a7f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "8ba72e71d125": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "417aeb70644d": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "488ddff8ca9a": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "a5cb37b3a4d9": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "172f93b44435": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "781a6d9f24a4": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "083e80e6821e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "84d3fafb4450": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "73c5d6b2c93a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "dc4fa7c47b07": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "88e9b3d801b4": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "607f0ed8838f": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "4128921280b0": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "c82d40efaea3": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "20ed3570a349": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "8c13f7976bcb": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "51182a499028": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Options do not represent a valid time format."
+  },
+  "43e7550a128b": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "4360b6b29a35": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "afb6f86e581d": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The pattern logic is inconsistent and options do not match."
+  },
+  "6def6b44f9ac": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "faba57809caa": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Diagrams are missing from the question."
+  },
+  "a6eb3fb902db": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "Missing image or context for the cube faces."
+  },
+  "5fb16474f042": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "d73e0f3da036": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "324c9c13eb45": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The logic for the given examples is unclear."
+  },
+  "5a6ebfb5e723": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "dc1abad51eff": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "9e0ee8ef8ce0": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "062a9e9cd5ec": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "2caf50d77172": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "feca5331698b": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "5ed9bec5729b": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "36f51bf28d0f": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "b2c2630d91cb": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "042add38e32e": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
   }
 }

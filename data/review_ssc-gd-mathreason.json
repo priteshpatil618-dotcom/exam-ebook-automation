@@ -1363,5 +1363,664 @@
       "status": "rule",
       "note": "options repeat"
     }
+  },
+  {
+    "id": "4fd281e56ba9",
+    "video": "TK5eU5bzC6Y",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language if GATE is written as AGET, how will BOOK be written in the same code language? एक निश्चित कूट भाषा में यदि GATE को AGET के रूप में लिखा जाता है, तो उसी कूट भाषा में BOOK को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "OOBK",
+      "OKBO",
+      "OKOB",
+      "OBOK"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के स्थान को आपस में बदलकर कूट बनाया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ea25da4350f9",
+    "video": "TK5eU5bzC6Y",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'STORY' is written as 'ZSPUT' and 'MUSIC' is written as 'DJTVN'. How will 'PRINT' be written in that language? एक निश्चित कूट भाषा में, 'STORY' को 'ZSPUT' के रूप में लिखा जाता है और 'MUSIC' को 'DJTVN' के रूप में लिखा जाता है। उस भाषा में 'PRINT' कैसे लिखा जाएगा?",
+    "options": [
+      "QSJOU",
+      "UOJSQ",
+      "UOJSQ",
+      "UOJTQ"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +1 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "27839fa5a468",
+    "video": "TK5eU5bzC6Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will be on the face opposite to the one showing '16'. उस संख्या का चयन कीजिए जो संख्या '16' दर्शाने वाले फलक के विपरीत फलक पर होगी।",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": 4,
+    "explanation": "दो फलक समान होने पर शेष फलक एक-दूसरे के विपरीत होते हैं।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The question lacks the necessary dice images or face values."
+    }
+  },
+  {
+    "id": "8d76797eeb94",
+    "video": "jp9HEKoMSb8",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? कौन सी अक्षर समूह नीचे दिए गए संबंध को सर्वोत्तम ढंग से पूर्ण करेगी? EXTEND : GTZWXR :: MARKED : OWXCOR :: HIDDEN : ?",
+    "options": [
+      "JEJVOB",
+      "JEEOVB",
+      "BOJEOV",
+      "JEOVOC"
+    ],
+    "answer": 1,
+    "explanation": "इस कोडिंग में अक्षरों के स्थान में +6 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "41d6b2a734d7",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित विकल्पों में से उस शब्द का चयन कीजिए, जिसे दिए गए शब्द के अक्षरों का प्रयोग करके बनाया जा सकता है। ANAESTHETIZED",
+    "options": [
+      "Anatomize",
+      "Anima",
+      "Dentist",
+      "Anzio"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए शब्द ANAESTHETIZED में 'O', 'M' अक्षर नहीं हैं, इसलिए अन्य विकल्प नहीं बन सकते।",
+    "topic": "Word Formation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "966dfe9cb552",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "एक पासे की दो स्थितियां नीचे दी गई हैं। कौन-सी संख्या 2 के विपरीत होगी?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "दोनों पासों में 1 कॉमन है, घड़ी की दिशा में घूमने पर 2 के विपरीत 3 आता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The question lacks the necessary dice images or face values."
+    }
+  },
+  {
+    "id": "d90f3e8843e8",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "जन्मदिन की पार्टी में लड़के का परिचय देते हुए काजल ने कहा, \"इस आदमी के बेटे की बहन मेरे पति की मां है\" काजल का पति उस आदमी से किस प्रकार संबंधित है?",
+    "options": [
+      "भतीजा/भांजा",
+      "जीजा/साला",
+      "पुत्र",
+      "ससुर"
+    ],
+    "answer": 1,
+    "explanation": "काजल का पति उस आदमी का पोता है, इसलिए वह उसका पोता है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "5013ecbfe1b8",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित में से कौन सा आरेख \"पति, परिवार, पत्नी\" के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "पति और पत्नी अलग-अलग जेंडर हैं और दोनों परिवार का हिस्सा हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing visual diagram options."
+    }
+  },
+  {
+    "id": "9b9a7c55aca3",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "उस समूह का चयन कीजिए जिसमें संख्याएं उसी तरह से संबंधित हैं जैसे कि निम्नलिखित समूह की संख्याएं हैं। (4, 10, 23)",
+    "options": [
+      "(7, 23, 49)",
+      "(4, 12, 21)",
+      "(3, 7, 17)",
+      "(2, 6, 15)"
+    ],
+    "answer": 4,
+    "explanation": "पैटर्न (x*2+2, y*2+3) का पालन हो रहा है।",
+    "topic": "Number Set",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "426706df50fa",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए पैटर्न का ध्यानपूर्वक अध्ययन करें और उस संख्या का चयन करें जो प्रश्न चिह्न (?) को प्रतिस्थापित कर सके",
+    "options": [
+      "24",
+      "15",
+      "32",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "पैटर्न (पहली संख्या + तीसरी संख्या) / 2 = दूसरी संख्या है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing visual diagram."
+    }
+  },
+  {
+    "id": "19558d8c1fbc",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि दर्पण को दर्शाए गए अनुसार MN पर रखा जाए तो दी गई आकृति की सही दर्पण छवि का चयन कीजिए।",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 4,
+    "explanation": "दर्पण छवि में आकृति का दायां हिस्सा बायां हो जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing visual diagram."
+    }
+  },
+  {
+    "id": "d47ad9fc90f5",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "दी गई शीट को मोड़कर एक घन बनाया जाता है। इस प्रकार बने घन में विपरीत फलकों पर अक्षरों का कौन-सा युग्म होगा?",
+    "options": [
+      "E and D",
+      "E and H",
+      "C and H",
+      "C and F"
+    ],
+    "answer": 2,
+    "explanation": "खुले पासे में एक छोड़कर अगला फलक विपरीत होता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing visual diagram."
+    }
+  },
+  {
+    "id": "5f61780a6849",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए संयोजन की सही दर्पण छवि का चयन करें जब दर्पण को 'PQ' पर रखा गया है जैसा कि दिखाया गया है। REASONING",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "दर्पण छवि में शब्द उल्टा हो जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing visual diagram."
+    }
+  },
+  {
+    "id": "276b49842fb7",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "दी गई आकृति में त्रिभुजों की संख्या ज्ञात कीजिए",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "आकृति में कुल 9 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing visual diagram."
+    }
+  },
+  {
+    "id": "6035141de9e6",
+    "video": "-4XBC5u7qLs",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए विकल्पों में से संबंधित शब्द/अक्षर/संख्या/आकृति को चुनिए। DGI : LIE :: RUW : ZWS :: OSV : ?",
+    "options": [
+      "PQR",
+      "YUP",
+      "YPU",
+      "VTX"
+    ],
+    "answer": 2,
+    "explanation": "पैटर्न में अक्षरों के बीच +1, +2, +3 का अंतर है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6dd3982f9d6b",
+    "video": "Jb0ywLs9-Fw",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Human, Man, Politician निम्नलिखित में से कौन सा आरेख 'मानव, पुरुष, राजनेता के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "सभी पुरुष मानव होते हैं और कुछ पुरुष या मानव राजनेता हो सकते हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The options are just numbers 1-4 without the corresponding diagrams."
+    }
+  },
+  {
+    "id": "27bc58288e87",
+    "video": "Jb0ywLs9-Fw",
+    "book": "ssc-gd-mathreason",
+    "q": "How many such symbols are there each of which is immediately preceded by a number and also immediately followed by another number? ऐसे कितने प्रतीक हैं जिनमें से प्रत्येक के ठीक पहले एक संख्या है और ठीक बाद में एक और संख्या है? 4 6 & 8 7 & 3 9 # % 4 6 @ £ 5 Ω 9 # 1 * 7 (बाएं)",
+    "options": [
+      "Three",
+      "Five",
+      "Four",
+      "Six"
+    ],
+    "answer": 4,
+    "explanation": "दी गई श्रृंखला में 6 ऐसे प्रतीक हैं जिनके दोनों तरफ संख्या है।",
+    "topic": "Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The sequence provided is unclear and symbols are not clearly defined."
+    }
+  },
+  {
+    "id": "c0cb4c0016ca",
+    "video": "Jb0ywLs9-Fw",
+    "book": "ssc-gd-mathreason",
+    "q": "Which face is opposite to face k? कौन सा फलक फलक k के विपरीत है?",
+    "options": [
+      "A",
+      "N",
+      "S",
+      "T"
+    ],
+    "answer": 1,
+    "explanation": "दिए गए पासे में 'A' फलक 'K' के विपरीत है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The question refers to a missing image or diagram."
+    }
+  },
+  {
+    "id": "ff7ff3acbc74",
+    "video": "Jb0ywLs9-Fw",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code, 48 means \"which school\" and 968 means \"college and school\". What is the code for school? एक निश्चित कूट में, 48 का अर्थ है \"which school\" और 968 का अर्थ है \"college and school\"। school के लिए कूट क्या है?",
+    "options": [
+      "6",
+      "4",
+      "9",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "दोनों वाक्यों में 'school' कॉमन है और दोनों कूट में '8' कॉमन है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "akshar garbled"
+    }
+  },
+  {
+    "id": "1a55f208a0d6",
+    "video": "Jb0ywLs9-Fw",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? कौन सी अक्षर समूह नीचे दिए गए संबंध को सर्वोत्तम ढंग से पूर्ण करेगी? 79218 : 44 :: 50442 : ?",
+    "options": [
+      "23",
+      "19",
+      "12",
+      "18"
+    ],
+    "answer": 3,
+    "explanation": "पहली तीन संख्याओं को अंतिम दो संख्याओं से भाग देने पर परिणाम प्राप्त होता है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c1b1401d481a",
+    "video": "Jb0ywLs9-Fw",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number from among the given options that can replace the question mark(?) in the following series. दिए गए विकल्पों में से उस संख्या का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित कर सकती है। 47, 64, 448, ?, 2315, 2328, 6987",
+    "options": [
+      "459",
+      "463",
+      "461",
+      "465"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में वैकल्पिक रूप से छोटे और बड़े अंतर का पैटर्न है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "233ab6fe9a29",
+    "video": "Jb0ywLs9-Fw",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the given words in the sequence in which they occur the dictionary. निम्न शब्दों को उनके शब्दकोश के क्रम में व्यवस्थित कीजिये। 1. Poverty 2. Population 3. Death 4. Unemployment 5. Disease",
+    "options": [
+      "2,3,4,5,1",
+      "3,4,2,5,1",
+      "2,4,1,5,3",
+      "1,2,3,4,5"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के अनुसार शब्दों का सही क्रम 3, 4, 2, 5, 1 है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The options do not match the correct dictionary order."
+    }
+  },
+  {
+    "id": "8ba72e71d125",
+    "video": "eMGSjDAphcw",
+    "book": "ssc-gd-mathreason",
+    "q": "मोहम्मद, आशीष और किरण का औसत वजन 46 kg है। यदि मोहम्मद और आशीष का औसत वजन 40 kg है और आशीष और किरण का औसत वजन 42 kg है, तो आशीष का वजन (kg में) ज्ञात कीजिए।",
+    "options": [
+      "36",
+      "46",
+      "26",
+      "41"
+    ],
+    "answer": 3,
+    "explanation": "औसत के योग का उपयोग करके आशीष का वजन निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "417aeb70644d",
+    "video": "eMGSjDAphcw",
+    "book": "ssc-gd-mathreason",
+    "q": "वह बड़ी से बड़ी संख्या ज्ञात कीजिए, जिससे 1938 और 2337 को भाग देने पर क्रमशः 0 और 3 शेषफल प्राप्त हो।",
+    "options": [
+      "6",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "दी गई संख्याओं में से शेषफल घटाकर उनका महत्तम समापवर्तक (HCF) निकाला गया है।",
+    "topic": "HCF",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "4128921280b0",
+    "video": "wYKpjsrwpkg",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. अक्षरों के उस संयोजन का चयन कीजिए जो दी गई श्रृंखला के रिक्त स्थानों में क्रमवार रखे जाने पर श्रृंखला को पूर्ण करेगा। A _ _ B _ _ AB _ CA _ BBC",
+    "options": [
+      "B, C, A, A, A, B",
+      "B, A, B, A, C, B",
+      "A, B, C, A, B, A",
+      "B, B, C, C, A, B"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला को 5-5 के समूहों में विभाजित करने पर, पैटर्न AABBC बनता है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "51182a499028",
+    "video": "wYKpjsrwpkg",
+    "book": "ssc-gd-mathreason",
+    "q": "If reflecting time is 3 : 43 then the real time of clock is? यदि परावर्तित समय 3 : 43 तो घड़ी का वास्तविक समय क्या होगा?",
+    "options": [
+      "68",
+      "85",
+      "98",
+      "102"
+    ],
+    "answer": 2,
+    "explanation": "वास्तविक समय निकालने के लिए 11:60 में से 3:43 घटाने पर 8:17 प्राप्त होता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Options do not represent a valid time format."
+    }
+  },
+  {
+    "id": "afb6f86e581d",
+    "video": "wYKpjsrwpkg",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, GAME is written as TUZANOVW and CAR is written as XYZAIJ. How will POST be written in that language? एक निश्चित कूट भाषा में GAME को TUZANOVW और CAR को XYZAIJ लिखा जाता है। उस भाषा में POST कैसे लिखा जाएगा?",
+    "options": [
+      "OQNPRTSV",
+      "QRPQTUUV",
+      "KLLMHIGH",
+      "KLMNJKGH"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर के लिए दो अक्षर कोडित किए गए हैं।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The pattern logic is inconsistent and options do not match."
+    }
+  },
+  {
+    "id": "6def6b44f9ac",
+    "video": "wYKpjsrwpkg",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following equation, which two signs should be interchanged to make the equation correct? निम्नलिखित समीकरण में, समीकरण को सही बनाने के लिए किन दो चिन्हों को परस्पर बदलना चाहिए? 67 - 15 + 9 ÷ 6 * 30 = 37",
+    "options": [
+      "* and +",
+      "* and -",
+      "* and ÷",
+      "+ and -"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को बदलने पर 67 + 15 - 9 ÷ 6 * 30 = 67 + 15 - 45 = 37 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "faba57809caa",
+    "video": "wYKpjsrwpkg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between School, Teacher, Employee निम्नलिखित में से कौन सा आरेख \"स्कूल, शिक्षक, कर्मचारी\" के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "शिक्षक कर्मचारी होते हैं और कुछ शिक्षक स्कूल में काम करते हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Diagrams are missing from the question."
+    }
+  },
+  {
+    "id": "a6eb3fb902db",
+    "video": "wYKpjsrwpkg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find which of the following element can be on opposite surface of the surface having YELLOW. ज्ञात कीजिए कि निम्नलिखित में से कौन-सा तत्व पीले वाले फलक के विपरीत फलक पर हो सकता है।",
+    "options": [
+      "Red",
+      "Black",
+      "Grey",
+      "Blue"
+    ],
+    "answer": 3,
+    "explanation": "पासे को घुमाने पर पीले के विपरीत ग्रे रंग आता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing image or context for the cube faces."
+    }
+  },
+  {
+    "id": "324c9c13eb45",
+    "video": "wYKpjsrwpkg",
+    "book": "ssc-gd-mathreason",
+    "q": "If CPHUDQ = 6 and BOY = 6, then which of the given options will FUNDAMENTAL be equal to? यदि CPHUDQ = 6 और BOY = 6 है, तब दिए गए विकल्पों में से FUNDAMENTAL किसके बराबर होगा?",
+    "options": [
+      "111",
+      "16",
+      "3",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के मानों का योग करने पर और फिर उसे एकल अंक में बदलने पर 6 प्राप्त होता है। FUNDAMENTAL के लिए भी यही प्रक्रिया अपनाने पर 3 प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The logic for the given examples is unclear."
+    }
   }
 ]
