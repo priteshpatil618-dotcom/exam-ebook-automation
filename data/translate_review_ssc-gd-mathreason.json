@@ -24,105 +24,9 @@
     ]
   },
   {
-    "id": "3659de8de5e6",
-    "why": "options me English shabd",
-    "tries": 4,
-    "q": "Q11. 140 मी और 160 मी लंबी दो ट्रेनें समानांतर लाइनों पर एक 40 किमी/घंटा की चाल से और दूसरी 50 किमी/घंटा की चाल से एक-दूसरे की ओर दौड़ रही हैं। जिस क्षण वे दोनों ट्रेनें आपस में मिलेंगी, उसके बाद कितने समय में वे एक-दूसरे को पार कर लेंगी?",
-    "options": [
-      "15 sec",
-      "12 sec",
-      "10 sec",
-      "13 sec"
-    ]
-  },
-  {
-    "id": "c7e3d7f6b16e",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "Q6. एक ट्रेन को 900 किमी. की दूरी 25 घंटे में तय करनी है तो उसकी औसत गति मीटर/सेकंड में क्या होनी चाहिए:",
-    "options": [
-      "20 meters/second",
-      "10 meters/second",
-      "18 meters/second",
-      "36 meters/second"
-    ]
-  },
-  {
-    "id": "4e1bf13e20ad",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "Q7. कितने समय में 280 मी लंबी रेलगाड़ी किसी व्यक्ति को पार करेगी, यदि रेलगाड़ी की गति 63 किमी/घंटे है:",
-    "options": [
-      "12 seconds",
-      "16 seconds",
-      "20 seconds",
-      "24 seconds"
-    ]
-  },
-  {
-    "id": "500ad644a7a2",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "Q8. एक रेलगाड़ी एक बिजली के खंभे को 18 सेकंड में पार करती है। यदि रेलगाड़ी की गति 75 किमी/घंटे है, तो रेलगाड़ी की लंबाई ज्ञात कीजिये:",
-    "options": [
-      "400 meters",
-      "275 meters",
-      "300 meters",
-      "375 meters"
-    ]
-  },
-  {
-    "id": "2369aff2dc12",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "Q10. 800 मी. लंबी एक ट्रेन 126 किमी/घंटा के चाल से चलते हुए एक सुरंग को 61 सेकंड में पार करती है। उस सुरंग की लंबाई ज्ञात करें:",
-    "options": [
-      "1235 meters",
-      "1435 meters",
-      "1535 meters",
-      "1335 meters"
-    ]
-  },
-  {
-    "id": "f59e163620ce",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "Q11. 90 किमी/घंटा की गति से चलने वाली, 750 मी की लंबाई वाली एक ट्रेन 59 सेकंड में एक सुरंग को पार करती है। सुरंग की लंबाई ज्ञात कीजिए:",
-    "options": [
-      "729 meters",
-      "733 meters",
-      "725 meters",
-      "721 meters"
-    ]
-  },
-  {
-    "id": "6fd99c3f6509",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "Q12. 95 किमी/घंटा की गति से चलने वाली एक ट्रेन 18 सेकंड में एक खंभे को पार करती है। ट्रेन की लंबाई मीटर में कितनी है?",
-    "options": [
-      "475 meters",
-      "465 meters",
-      "455 meters",
-      "480 meters"
-    ]
-  },
-  {
-    "id": "0ee08c293726",
-    "why": "options me English shabd",
-    "tries": 3,
-    "q": "Q13. 72 किमी/घंटा की गति से यात्रा करने वाली एक ट्रेन 12 सेकंड में एक खंभे को पार करती है। ट्रेन की लंबाई कितनी है?",
-    "options": [
-      "240 meters",
-      "180 meters",
-      "200 meters",
-      "225 meters"
-    ]
-  },
-  {
     "id": "67034968451b",
-    "why": "sawal me English shabd",
-    "tries": 3,
+    "why": "sawal Devanagari me nahi",
+    "tries": 4,
     "q": "Select the odd figure out: Valve, Nerves, Artery, Aorta",
     "options": [
       "Valve",
@@ -134,7 +38,7 @@
   {
     "id": "eda467100fae",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q11. रीता, गीता, संगीता तीन बहनों का भार क्रमशः 35.5 kg, 28.5 kg और 24 kg है। तीनों बहनों का औसत भार ज्ञात करें:",
     "options": [
       "29.5",
@@ -146,7 +50,7 @@
   {
     "id": "0fc6e130876f",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "If D = 3, G = 6, और FUN = 38, तो PRESIDENT = ?",
     "options": [
       "119",
@@ -158,7 +62,7 @@
   {
     "id": "d3ead5fc3881",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q12. एक व्यापारी रेफ्रिजरेटर की खरीद पर निम्नलिखित छूट योजनाएं प्रदान करता है। किस योजना में विक्रय मूल्य सबसे कम है?\n(i) 10% की छूट के बाद 8% की छूट\n(ii) 12% और 10% की क्रमिक छूट\n(iii) 12% की दो क्रमिक छूट\n(iv) 20% की छूट",
     "options": [
       "(iv)",
@@ -170,7 +74,7 @@
   {
     "id": "6f26eec9ab4d",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "TDS, SIJ, RNA, QSR, ?",
     "options": [
       "PXI",
@@ -182,7 +86,7 @@
   {
     "id": "b8508a63404a",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "In a code language, if 'dish is tasty' is written as 'lam kam dam', 'it is sweet' is written as 'ram sam kam', and 'it ate dish' is written as 'ram dam pam', then how would 'tasty sweet' be written in this language? तो इसी भाषा में 'tasty sweet' किस प्रकार लिखा जाएगा?",
     "options": [
       "sam lam",
@@ -194,7 +98,7 @@
   {
     "id": "1ae42b0d6975",
     "why": "options repeat",
-    "tries": 2,
+    "tries": 3,
     "q": "विजय के इकलौते बेटे शिवेश की मां आनंदी की बहन अंबिगा की मां अमुथा है। अमुथा का शिवेश से क्या संबंध है?",
     "options": [
       "दादा",
@@ -205,8 +109,8 @@
   },
   {
     "id": "607f0ed8838f",
-    "why": "sawal Hindi me hai",
-    "tries": 2,
+    "why": "numbers badle",
+    "tries": 3,
     "q": "Six friends are sitting in a straight line. E is 4th from the right. E is between B and D. A is adjacent to B. D is adjacent to C. D is between E and C. F is adjacent to C. Who is sitting between F and D? छह मित्र एक सीधी पंक्ति में बैठे हैं। E दायें से चौथे स्थान पर है। E, B और D के बीच में है, A, B के आसन है। D, C के आसन है। D, E और C के बीच में है। F, C के आसन है। F और D के बीच में कौन बैठा है?",
     "options": [
       "A",
@@ -218,7 +122,7 @@
   {
     "id": "c82d40efaea3",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "If the following words are arranged in the order as they would appear in an English dictionary, which word would come at the third place? यदि निम्नलिखित शब्दों को उसी क्रम में व्यवस्थित किया जाए जैसे वे अंग्रेजी शब्दकोश में दिखाई देते हैं, तो कौन सा शब्द तीसरे स्थान पर आएगा? 1. Dermatitis 2. Desistance 3. Derogation 4. Descendant 5. Dereliction",
     "options": [
       "5, 4, 1, 3, 2",
@@ -228,21 +132,9 @@
     ]
   },
   {
-    "id": "78d5f59e2264",
-    "why": "arth: Option 2 contains Hindi word 'और' instead of Marathi 'आणि'.",
-    "tries": 1,
-    "q": "Statements:\nI. All W are C.\nII. Some P are W.\nConclusion\nI. Some C are P.\nII. No P is C.\nIII. Some C are W.",
-    "options": [
-      "Both conclusions II and III follows",
-      "Both conclusions I and II follows",
-      "Both conclusions I and III follows",
-      "Only conclusion II follows"
-    ]
-  },
-  {
     "id": "4dd8b6915f7b",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Select the word which is different from the rest.\nउस शब्द का चयन कीजिए जो अन्य से अलग है।\n1. Plotter\n2. Joystick\n3. Stylus\n4. Trackball",
     "options": [
       "Plotter",
@@ -254,7 +146,7 @@
   {
     "id": "a13dafefd215",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Complete the following series from the given options.\nदिए गए विकल्पों में से निम्नलिखित श्रृंखला को पूरा कीजिए।\nm_pq_rpqm_pqmrp_",
     "options": [
       "rmrq",
@@ -266,7 +158,7 @@
   {
     "id": "b148a9d81e29",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In a certain code language, 'table chair lamp' is written as 'ek, mp, su', 'lamp clock pen' is written as 'su, yz, op' and 'table pen book' is written as 'ek, op, uv'. How is 'clock' written in that language?\nएक निश्चित कूट भाषा में, 'table chair lamp' को 'ek, mp, su' के रूप में लिखा जाता है, 'lamp clock pen' को 'su, yz, op' के रूप में लिखा जाता है और 'table pen book' को 'ek, op, uv' के रूप में लिखा जाता है। उस भाषा में 'clock' को किस प्रकार लिखा जाएगा?",
     "options": [
       "ek",
@@ -278,7 +170,7 @@
   {
     "id": "c5109612335f",
     "why": "numbers badle",
-    "tries": 1,
+    "tries": 2,
     "q": "When all the alphabets of 'IMPLEMENTATION' are arranged in the reverse alphabetical order from left to right, then which alphabet is 6th to the right of 13th alphabet from the right end of the new word formed?\nजब 'IMPLEMENTATION' के सभी अक्षरों को बायें से दायें उल्टे वर्णमाला क्रम में व्यवस्थित किया जाता है, तो बनने वाले नए शब्द के दायें छोर से तेरहवें अक्षर के दायें छठा अक्षर कौन-सा होगा?",
     "options": [
       "A",
@@ -290,7 +182,7 @@
   {
     "id": "1ab7ab71e408",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Arrange the following words as per order in the dictionary. निम्नलिखित शब्दों को शब्दकोश के क्रम के अनुसार व्यवस्थित कीजिये। 1 fondant 2 fountain 3 follow 4 forgive 5 forget",
     "options": [
       "3, 5, 1, 2, 4",
@@ -302,7 +194,7 @@
   {
     "id": "34a99f5c0beb",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Arrange the following words as per order in the dictionary.\n1. Convert\n2. Convex\n3. Convect\n4. Convent\n5. Convict",
     "options": [
       "3, 4, 1, 2, 5",
@@ -314,7 +206,7 @@
   {
     "id": "c34482815eed",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Which number will best complete the relationship given below?\nIron : Fe :: Silver : ?",
     "options": [
       "Na",
@@ -326,7 +218,7 @@
   {
     "id": "5113233fb850",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "Which number will best complete the relationship given below?\nEarth : Blue Planet :: Planet Mars : ______ ?",
     "options": [
       "Black",
@@ -336,45 +228,9 @@
     ]
   },
   {
-    "id": "47bbcaf8fa32",
-    "why": "sawal Devanagari me nahi",
-    "tries": 1,
-    "q": "Arrange the words given below in a meaningful sequence.\nI. Presentation\nII. Recommendation\nIII. Arrival\nIV. Discussion\nV. Introduction",
-    "options": [
-      "III, I, IV, II, V",
-      "III, V, I, IV, II",
-      "III, V, I, II, IV",
-      "II, IV, V, I, III"
-    ]
-  },
-  {
-    "id": "04fd4ef15983",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "Three of the following four options are related in a particular way. Select the option that is different or does not belong to the group.",
-    "options": [
-      "Kohima",
-      "Gangtok",
-      "Odisha",
-      "Patna"
-    ]
-  },
-  {
-    "id": "2f80815c0d67",
-    "why": "options me English shabd",
-    "tries": 1,
-    "q": "Select the option that is different or does not belong to the group.",
-    "options": [
-      "Heart",
-      "Eyes",
-      "Hands",
-      "Nose"
-    ]
-  },
-  {
     "id": "4127624969e4",
-    "why": "arth: Options are letter strings, not numbers. Question says odd number.",
-    "tries": 1,
+    "why": "arth: Source asks for odd word/letter, Marathi asks for odd number.",
+    "tries": 2,
     "q": "Choose the odd number out of the given options.",
     "options": [
       "IGMJ",
@@ -386,7 +242,7 @@
   {
     "id": "548d8c2d433b",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "अक्षरों के उस संयोजन का चयन करें जिन्हें दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखने पर श्रृंखला पूरी हो जाएगी। a_dc_aad__cadd_ca",
     "options": [
       "dcdcac",
@@ -398,7 +254,7 @@
   {
     "id": "bdbe2fcde30d",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "सादृश्यता को पूर्ण कीजिए। SHIRT : DRESS :: NECKLACE : ?",
     "options": [
       "chains (जंजीर)",
@@ -408,21 +264,9 @@
     ]
   },
   {
-    "id": "4c28663c746e",
-    "why": "arth: Question asks for odd number but options are body parts",
-    "tries": 1,
-    "q": "निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम संख्या को चुनिए।",
-    "options": [
-      "hand (हाथ)",
-      "nose (नाक)",
-      "heart (दिल)",
-      "eye (आँख)"
-    ]
-  },
-  {
     "id": "b33680355c06",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In a certain code language, 'what where how' is written as 'aa dd ff'; 'where there that' is written as 'dd zz pp' and 'which what here' is written as 'ff kk ll'. How is 'how' written in that language?",
     "options": [
       "aa",
@@ -433,14 +277,230 @@
   },
   {
     "id": "b866ded4842d",
-    "why": "arth: Question asks for missing term but Marathi says wrong term.",
-    "tries": 1,
+    "why": "arth: Source asks for missing term, Marathi asks for wrong term.",
+    "tries": 2,
     "q": "Find the missing term in the following series? 6, 16, 36, 76, ?, 316",
     "options": [
       "156",
       "152",
       "168",
       "146"
+    ]
+  },
+  {
+    "id": "7f0f6b9129f3",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In a code language, 'weather is cool' is written as 'nu vu du', 'temperature cool now' is written as 'hu du ru' and 'temperature is high' is written as 'tu vu ru'. What is the code for the word 'high' in that language?\nउस भाषा में 'high' शब्द का कोड क्या है?",
+    "options": [
+      "hu",
+      "vu",
+      "tu",
+      "du"
+    ]
+  },
+  {
+    "id": "3eeb674652bc",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Q39. Experiment is related to 'Invention' in the same way as Read is related to.............\nप्रयोग का 'नवाचार' से ठीक वही संबंध है जो संबंध 'अध्ययन' का.............से है।",
+    "options": [
+      "Invention / आविष्कार",
+      "CONCENTRATION / एकाग्रता",
+      "Learn / सीखना",
+      "Evaluation / मूल्यांकन"
+    ]
+  },
+  {
+    "id": "c2bbdd8e95c1",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "'Chickenpox' is related to 'Virus' in the same way as 'Ringworm' is related to.............\n'चेचक' का 'विषाणु' से ठीक वही संबंध है जो संबंध 'दाद' का.............से है।",
+    "options": [
+      "1. Protozoan / प्रोटोजोआ",
+      "2. Bacterium / जीवाणु",
+      "3. Nematodes / निमेटोड",
+      "4. Fungus / कवक"
+    ]
+  },
+  {
+    "id": "07e3c8e5544c",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Find the missing term in the following series ?\n3, 4, 5, 6, 9, 10, 11, 12, 15, ?",
+    "options": [
+      "1. 16",
+      "2. 17",
+      "3. 14",
+      "4. 18"
+    ]
+  },
+  {
+    "id": "fdd19ca3512b",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Complete the analogy.\nMetal : Ore :: Rubber : ?\nधातु : अयस्क :: रबर : ?",
+    "options": [
+      "1. Fibre / रेशा",
+      "2. Latex / लाटेक्स",
+      "3. Flare / चमक",
+      "4. Jute / जूट"
+    ]
+  },
+  {
+    "id": "7d625aa058f2",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "Statements:\nAll rocks are bangles.\nNo bangle is ring.\nSome rings are chains.\nConclusion\nI. Some bangles are rocks.\nII. Some chains are bangles.\nकथन:\nसभी चट्टानें, चूड़ियाँ हैं।\nकोई चूड़ी, अंगूठी नहीं है।\nकुछ अंगूठी, चेन हैं।\nनिष्कर्ष\nI. कुछ चूड़ियाँ, चट्टानें हैं।\nII. कुछ चेन, चूड़ियाँ हैं।",
+    "options": [
+      "1. Both conclusions I and II follow",
+      "2. Only conclusions I follows",
+      "3. Neither conclusions I nor II follows",
+      "4. Only conclusions II follows"
+    ]
+  },
+  {
+    "id": "9eba831d863f",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "If 6 July 2011 is a Wednesday, then what was the day of the week on 16 February 2010?\nयदि 6 जुलाई 2011 को बुधवार है, तो 16 फरवरी 2010 को सप्ताह का कौन-सा दिन था?",
+    "options": [
+      "1. Monday / सोमवार",
+      "2. Thursday / गुरुवार",
+      "3. Tuesday / मंगलवार",
+      "4. Saturday / शनिवार"
+    ]
+  },
+  {
+    "id": "1216d64c7fe0",
+    "why": "arth: विधाने मधील पहिली ओळ चुकीची आहे, मांजर मांजर नाही असे लिहिले आहे.",
+    "tries": 1,
+    "q": "Statements: No cat is a monkey. No monkey is a cow. Conclusion: I. No cat is a cow. II. Some cows are monkeys. कथन: कोई बिल्ली, बंदर नहीं है। कोई बंदर, गाय नहीं है। निष्कर्ष: I. कोई बिल्ली, गाय नहीं है। II. कुछ गाय, बंदर हैं।",
+    "options": [
+      "Only conclusion I follows.",
+      "Only conclusion II follows.",
+      "Neither conclusion I nor conclusion II follows.",
+      "Both conclusions I and II follow."
+    ]
+  },
+  {
+    "id": "25c2cbcf321f",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Select the option which is different from the rest. उस विकल्प का चयन कीजिए, जो अन्य से भिन्न है। 1. butter (मक्खन) 2. cream (क्रीम) 3. chocolate (चॉकलेट) 4. cheese (चीज)",
+    "options": [
+      "butter (मक्खन)",
+      "cream (क्रीम)",
+      "chocolate (चॉकलेट)",
+      "cheese (चीज)"
+    ]
+  },
+  {
+    "id": "d9fbe4728374",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In the following question, select the odd number from the given alternatives. निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम संख्या को चुनिन 1. Taiwan (ताइवान) 2. Singapore (सिंगापुर) 3. India (भारत) 4. Japan (जापान)",
+    "options": [
+      "Taiwan (ताइवान)",
+      "Singapore (सिंगापुर)",
+      "India (भारत)",
+      "Japan (जापान)"
+    ]
+  },
+  {
+    "id": "5651f2029ed2",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। Lion : Pride :: Wolf : ?",
+    "options": [
+      "Pack",
+      "Herd",
+      "Pod",
+      "Flock"
+    ]
+  },
+  {
+    "id": "1b1ef3e0edfb",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "In the following question, select the odd number from the given alternatives. निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम संख्या को चुनिए।",
+    "options": [
+      "Vulture (गिद्ध)",
+      "Penguin (पेंगुइन)",
+      "Emu (ईमू)",
+      "Ostrich (शुतुरमुर्ग)"
+    ]
+  },
+  {
+    "id": "beb6a9b9a86d",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "If all the letters in the word UTKARSH are arranged in alphabetical order from left to right in such a way that vowels are arranged first followed by consonants, then how many letters are there in between A and T after the rearrangement? यदि शब्द UTKARSH के सभी अक्षरों को बाएं से दाएं वर्णमाला क्रम में इस तरह व्यवस्थित किया जाए कि पहले स्वर और उसके बाद व्यंजन व्यवस्थित हों, तो पुनर्व्यवस्था के बाद A और T के बीच कितने अक्षर होंगे?",
+    "options": [
+      "Five",
+      "Four",
+      "Two",
+      "One"
+    ]
+  },
+  {
+    "id": "ac3c167439c8",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। River : Bank :: Sea : ?",
+    "options": [
+      "Shore",
+      "Creek",
+      "Bay",
+      "Sand"
+    ]
+  },
+  {
+    "id": "2c434f320659",
+    "why": "arth: Marathi options use Hindi direction names instead of Marathi equivalents",
+    "tries": 1,
+    "q": "Sundar and Prakash are playing carrom. If Prakash is facing the south-east direction, then in which direction is his opponent, Sundar, facing? सुंदर और प्रकाश कैरम खेल रहे हैं। यदि प्रकाश कामुख दक्षिण-पूर्व दिशा में है, तब उसके प्रतियोगी सुंदरका मुख किस दिशा में है?",
+    "options": [
+      "दक्षिण-पूर्व",
+      "उत्तर-पूर्व",
+      "दक्षिण-पश्चिम",
+      "उत्तर-पश्चिम"
+    ]
+  },
+  {
+    "id": "dadb35c9d488",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "LK : GE :: ? : YD :: FG : AA",
+    "options": [
+      "DI",
+      "CK",
+      "DJ",
+      "BJ"
+    ]
+  },
+  {
+    "id": "a8eb345400bf",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In a certain code language, 'human react space' is coded as 'pa ps tq' and 'space has possibilities' is coded as 'tq tm pm'. How will 'space' be coded in that code language? एक विशिष्ट कोड भाषा में, 'human react space' को 'pa ps tq' लिखा जाता है तथा 'space has possibilities' को 'tq tm pm' लिखा जाता है। इस कोड भाषा में 'space' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "tq",
+      "pm",
+      "pa",
+      "ps"
+    ]
+  },
+  {
+    "id": "d4e1abd6b4d4",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Statements: L = F < D ≤ R; Y = T ≥ Q = L Assumptions: I. T > F II. F ≤ Y कथन: L = F < D ≤ R; Y = T ≥ Q = L अनुमान: I. T > F II. F ≤ Y",
+    "options": [
+      "Only conclusion I is true",
+      "Both conclusions I and II are true",
+      "Only conclusion II is true",
+      "Neither conclusion I nor II is true"
     ]
   }
 ]

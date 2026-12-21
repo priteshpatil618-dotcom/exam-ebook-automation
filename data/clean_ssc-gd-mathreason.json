@@ -5344,6 +5344,66 @@
     "topic": "Ranking Test"
   },
   {
+    "id": "dbfdd0e753c8",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "There are twelve dozen of apples in a basket. Two dozen are added later. Ten apples got spoilt and are removed. The remaining are transferred equally into two baskets. How many are there in each?",
+    "options": [
+      "168",
+      "89",
+      "158",
+      "79"
+    ],
+    "answer": 4,
+    "explanation": "कुल सेबों की संख्या 168 है, 10 खराब होने के बाद 158 बचे, जिन्हें दो टोकरियों में बांटने पर 79 सेब प्रति टोकरी होंगे।",
+    "topic": "Arithmetic"
+  },
+  {
+    "id": "7c94518defec",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\n11 : 169 :: 13 : 225 :: ? : 361",
+    "options": [
+      "17",
+      "19",
+      "21",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "संख्या में 2 जोड़कर उसका वर्ग किया गया है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "b0ecf6d31b88",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\n4, 22, 43, 69, 102, 144, ?",
+    "options": [
+      "199",
+      "197",
+      "179",
+      "177"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं के बीच का अंतर 18, 21, 26, 33, 42 है, जिसमें आगे 53 जोड़ने पर 197 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "d843f640e452",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "What was the day of the week on October 18, 1947?",
+    "options": [
+      "Monday",
+      "Sunday",
+      "Saturday",
+      "Tuesday"
+    ],
+    "answer": 3,
+    "explanation": "कैलेंडर के नियमों के अनुसार 18 अक्टूबर 1947 को शनिवार था।",
+    "topic": "Calendar"
+  },
+  {
     "id": "0ec005956203",
     "video": "neWtArv04ak",
     "book": "ssc-gd-mathreason",
@@ -6482,5 +6542,680 @@
     "answer": 1,
     "explanation": "तुलना करने पर 'how' का कोड 'aa' निकलता है।",
     "topic": "Coding-Decoding"
+  },
+  {
+    "id": "2c244e4a7073",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. उस विकल्प का चयन करें जो तीसरे पद से उसी प्रकार संबंधित है जिस प्रकार दूसरा पद पहले पद से संबंधित है। 5/6 : 121 :: 8/9 : ?",
+    "options": [
+      "145",
+      "300",
+      "289",
+      "356"
+    ],
+    "answer": 3,
+    "explanation": "5+6=11 और 11 का वर्ग 121 है। इसी प्रकार 8+9=17 और 17 का वर्ग 289 है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "f75243d204db",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All papers are books. All books are papaya. Conclusion: I. All papers are papaya. II. Some papayas are papers. कथन: सभी कागज, किताबें हैं। सभी किताबें, पपीता हैं। निष्कर्ष: I. सभी कागज, पपीता हैं। II. कुछ पपीते, कागज हैं।",
+    "options": [
+      "Only conclusion I follows.",
+      "Neither conclusion I nor conclusion II follows.",
+      "Only conclusion II follows.",
+      "Both conclusions I and II follow."
+    ],
+    "answer": 4,
+    "explanation": "सभी कागज, किताबें हैं और सभी किताबें, पपीता हैं, इसलिए सभी कागज, पपीता हैं और कुछ पपीते, कागज हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "75feb0ec9c75",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd word pair from the given alternatives. दिए गए विकल्पों में से विषम शब्द युग्म ज्ञात कीजिए।",
+    "options": [
+      "EV",
+      "KP",
+      "DX",
+      "HS"
+    ],
+    "answer": 3,
+    "explanation": "बाकी सभी विकल्प विपरीत अक्षर युग्म हैं, जबकि DX विपरीत नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "2b6ec6b3d01c",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "Ramesh goes towards North, turns right, then turns right again and then goes to the left. Which direction is Ramesh facing now? रमेश उत्तर की ओर जाता है, दायें मुड़ता है, फिर दायें मुड़ता है और फिर बांये जाता है। रमेश अब किस दिशा के सम्मुख है?",
+    "options": [
+      "East पूर्व",
+      "West पश्चिम",
+      "North उत्तरी",
+      "South दक्षिण"
+    ],
+    "answer": 1,
+    "explanation": "रमेश उत्तर की ओर गया, फिर दायें मुड़ा (पूर्व), फिर दायें मुड़ा (दक्षिण), और फिर बांये मुड़ा (पूर्व)।",
+    "topic": "Direction Sense"
+  },
+  {
+    "id": "178f2e5c3f16",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the most appropriate option to solve the equation. समीकरण को हल करने के लिए सबसे उपयुक्त विकल्प का चयन कीजिए। 60 ÷ 5 × (16 - 8 ÷ 2) ÷ 3 = ?",
+    "options": [
+      "48",
+      "16",
+      "1",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "बोर्डमास नियम का पालन करते हुए, कोष्ठक को हल करने पर 12 और फिर 4*12=48 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "52afb84e5a32",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. उस विकल्प का चयन करें जो तीसरे पद से उसी प्रकार संबंधित है जिस प्रकार दूसरा पद पहले पद से संबंधित है। ACE : EIM :: DFH : ?",
+    "options": [
+      "PLH",
+      "HPL",
+      "PHL",
+      "HLP"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक अक्षर में +4, +6, +8 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "1216d64c7fe0",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: No cat is a monkey. No monkey is a cow. Conclusion: I. No cat is a cow. II. Some cows are monkeys. कथन: कोई बिल्ली, बंदर नहीं है। कोई बंदर, गाय नहीं है। निष्कर्ष: I. कोई बिल्ली, गाय नहीं है। II. कुछ गाय, बंदर हैं।",
+    "options": [
+      "Only conclusion I follows.",
+      "Only conclusion II follows.",
+      "Neither conclusion I nor conclusion II follows.",
+      "Both conclusions I and II follow."
+    ],
+    "answer": 3,
+    "explanation": "कथन नकारात्मक हैं, इसलिए कोई सकारात्मक निष्कर्ष नहीं निकलेगा।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "42c72335cca9",
+    "video": "5pk4IexdDVk",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, FILE is written as 7465 and IDEAL is written as 43586. How will DEAF be written in that code language? किसी विशिष्ट कूट भाषा में, FILE को 7465 के रूप में लिखा जाता है और IDEAL को 43586 के रूप में लिखा जाता है। तो उसी कूट भाषा में DEAF को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "1478",
+      "1588",
+      "3587",
+      "1578"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए शब्दों के अक्षरों के कूट का उपयोग करके DEAF का कूट 3587 होगा।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c74156f1c0d3",
+    "video": "TI7n7w3moyM",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd one out from the following.?\nनिम्नलिखित में से विषम का चयन कीजिए।",
+    "options": [
+      "शेर (Lion)",
+      "चीता (Cheetah)",
+      "घोड़ा (Horse)",
+      "जिराफ (Giraffe)"
+    ],
+    "answer": 3,
+    "explanation": "शेर, चीता और जिराफ जंगली जानवर हैं, जबकि घोड़ा एक पालतू जानवर है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "52abafa3fa10",
+    "video": "TI7n7w3moyM",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\nसादृश्यता को पूर्ण कीजिए।\n9:20 :: 21 : ?",
+    "options": [
+      "131",
+      "102",
+      "97",
+      "44"
+    ],
+    "answer": 4,
+    "explanation": "9*2+2=20, इसी प्रकार 21*2+2=44.",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7f0f6b9129f3",
+    "video": "TI7n7w3moyM",
+    "book": "ssc-gd-mathreason",
+    "q": "In a code language, 'weather is cool' is written as 'nu vu du', 'temperature cool now' is written as 'hu du ru' and 'temperature is high' is written as 'tu vu ru'. What is the code for the word 'high' in that language?\nउस भाषा में 'high' शब्द का कोड क्या है?",
+    "options": [
+      "hu",
+      "vu",
+      "tu",
+      "du"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए वाक्यों की तुलना करने पर 'high' का कोड 'tu' निकलता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "160791f8684a",
+    "video": "TI7n7w3moyM",
+    "book": "ssc-gd-mathreason",
+    "q": "Solar is related to the Sun in the same way that lunar is related to which of the following?\nसोलर सूर्य से संबंधित है, वैसे ही लूनर किससे संबंधित है?",
+    "options": [
+      "ल्यूनेटिक (Lunatic)",
+      "ग्रह (Planet)",
+      "चंद्रमा (Moon)",
+      "तारा (Star)"
+    ],
+    "answer": 3,
+    "explanation": "सोलर सूर्य से संबंधित है, वैसे ही लूनर चंद्रमा से संबंधित है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "8614b4e6ef20",
+    "video": "TI7n7w3moyM",
+    "book": "ssc-gd-mathreason",
+    "q": "If 10 July, 1965 is on Wednesday then what day will be on 10 July, 1966?\nयदि 10 जुलाई, 1965 को बुधवार है तो 10 जुलाई, 1966 को कौन सा दिन होगा?",
+    "options": [
+      "Friday (शुक्रवार)",
+      "Thursday (गुरुवार)",
+      "Saturday (शनिवार)",
+      "Monday (सोमवार)"
+    ],
+    "answer": 2,
+    "explanation": "एक साधारण वर्ष में एक दिन आगे बढ़ जाता है, इसलिए बुधवार के बाद गुरुवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "5ae1056f0190",
+    "video": "TI7n7w3moyM",
+    "book": "ssc-gd-mathreason",
+    "q": "A shoal is related to fish in the same way that a colony is related to ________.\nमत्स्य-झुंड का संबंध मछली से वही है, जो कॉलोनी का ________ से है.",
+    "options": [
+      "चींटियों (Ants)",
+      "गाय (Cow)",
+      "घर (House)",
+      "जिंदगी (Life)"
+    ],
+    "answer": 1,
+    "explanation": "मछलियों के समूह को मत्स्य-झुंड कहते हैं, वैसे ही चींटियों के समूह को कॉलोनी कहते हैं।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "efc8d071dadf",
+    "video": "MAudVL428PM",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, if the code for TAKE is 7915 and the code for CAT is 297, then how would CAKE be written?",
+    "options": [
+      "5179",
+      "7951",
+      "2915",
+      "5791"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए शब्दों के अक्षरों के कोड को सीधे उठाकर CAKE का कोड बनाया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "3eeb674652bc",
+    "video": "MAudVL428PM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q39. Experiment is related to 'Invention' in the same way as Read is related to.............\nप्रयोग का 'नवाचार' से ठीक वही संबंध है जो संबंध 'अध्ययन' का.............से है।",
+    "options": [
+      "Invention / आविष्कार",
+      "CONCENTRATION / एकाग्रता",
+      "Learn / सीखना",
+      "Evaluation / मूल्यांकन"
+    ],
+    "answer": 3,
+    "explanation": "प्रयोग करने से नवाचार होता है, वैसे ही अध्ययन करने से ज्ञान प्राप्त होता है यानी सीखना।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "c2bbdd8e95c1",
+    "video": "MAudVL428PM",
+    "book": "ssc-gd-mathreason",
+    "q": "'Chickenpox' is related to 'Virus' in the same way as 'Ringworm' is related to.............\n'चेचक' का 'विषाणु' से ठीक वही संबंध है जो संबंध 'दाद' का.............से है।",
+    "options": [
+      "1. Protozoan / प्रोटोजोआ",
+      "2. Bacterium / जीवाणु",
+      "3. Nematodes / निमेटोड",
+      "4. Fungus / कवक"
+    ],
+    "answer": 4,
+    "explanation": "चेचक विषाणु से होता है और दाद कवक (Fungus) से होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "07e3c8e5544c",
+    "video": "MAudVL428PM",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\n3, 4, 5, 6, 9, 10, 11, 12, 15, ?",
+    "options": [
+      "1. 16",
+      "2. 17",
+      "3. 14",
+      "4. 18"
+    ],
+    "answer": 1,
+    "explanation": "यह एक अल्टरनेट श्रृंखला है जिसमें +2 और +4 का पैटर्न चल रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "fdd19ca3512b",
+    "video": "MAudVL428PM",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\nMetal : Ore :: Rubber : ?\nधातु : अयस्क :: रबर : ?",
+    "options": [
+      "1. Fibre / रेशा",
+      "2. Latex / लाटेक्स",
+      "3. Flare / चमक",
+      "4. Jute / जूट"
+    ],
+    "answer": 2,
+    "explanation": "धातु अयस्क से प्राप्त होती है, वैसे ही रबर लाटेक्स से प्राप्त होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7d625aa058f2",
+    "video": "MAudVL428PM",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements:\nAll rocks are bangles.\nNo bangle is ring.\nSome rings are chains.\nConclusion\nI. Some bangles are rocks.\nII. Some chains are bangles.\nकथन:\nसभी चट्टानें, चूड़ियाँ हैं।\nकोई चूड़ी, अंगूठी नहीं है।\nकुछ अंगूठी, चेन हैं।\nनिष्कर्ष\nI. कुछ चूड़ियाँ, चट्टानें हैं।\nII. कुछ चेन, चूड़ियाँ हैं।",
+    "options": [
+      "1. Both conclusions I and II follow",
+      "2. Only conclusions I follows",
+      "3. Neither conclusions I nor II follows",
+      "4. Only conclusions II follows"
+    ],
+    "answer": 2,
+    "explanation": "चट्टानें चूड़ियों के अंदर हैं, इसलिए कुछ चूड़ियाँ चट्टानें हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "9eba831d863f",
+    "video": "MAudVL428PM",
+    "book": "ssc-gd-mathreason",
+    "q": "If 6 July 2011 is a Wednesday, then what was the day of the week on 16 February 2010?\nयदि 6 जुलाई 2011 को बुधवार है, तो 16 फरवरी 2010 को सप्ताह का कौन-सा दिन था?",
+    "options": [
+      "1. Monday / सोमवार",
+      "2. Thursday / गुरुवार",
+      "3. Tuesday / मंगलवार",
+      "4. Saturday / शनिवार"
+    ],
+    "answer": 3,
+    "explanation": "दिनों की गणना पीछे की ओर करने पर मंगलवार प्राप्त होता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "bc4a562ef465",
+    "video": "nHgQyHxhI_M",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in place of question mark (?) in the following series question? निम्नलिखित श्रृंखला के प्रश्न में प्रश्नचिह्न (?) के स्थान पर क्या आएगा? 9, 14, 24, 41, 67, ?",
+    "options": [
+      "97",
+      "89",
+      "104",
+      "110"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अंतर के अंतर का वर्ग है। 67 + 37 = 104",
+    "topic": "Number Series"
+  },
+  {
+    "id": "25c2cbcf321f",
+    "video": "nHgQyHxhI_M",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option which is different from the rest. उस विकल्प का चयन कीजिए, जो अन्य से भिन्न है। 1. butter (मक्खन) 2. cream (क्रीम) 3. chocolate (चॉकलेट) 4. cheese (चीज)",
+    "options": [
+      "butter (मक्खन)",
+      "cream (क्रीम)",
+      "chocolate (चॉकलेट)",
+      "cheese (चीज)"
+    ],
+    "answer": 3,
+    "explanation": "मक्खन, क्रीम और चीज दूध से बनते हैं, जबकि चॉकलेट अलग है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "f60bb42c19ab",
+    "video": "nHgQyHxhI_M",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, YES is written as 435 and TOP is written as 709. Then, how will POST be written in the same language? किसी कूट भाषा में, YES को 435 लिखा गया है और TOP को 709 लिखा गया है। तो, उसी भाषा में POST कोकैसे लिखा जाएगा??",
+    "options": [
+      "6057",
+      "9057",
+      "9035",
+      "9052"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के कूट का उपयोग करके POST का मान 9057 होगा।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d9fbe4728374",
+    "video": "nHgQyHxhI_M",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the odd number from the given alternatives. निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम संख्या को चुनिन 1. Taiwan (ताइवान) 2. Singapore (सिंगापुर) 3. India (भारत) 4. Japan (जापान)",
+    "options": [
+      "Taiwan (ताइवान)",
+      "Singapore (सिंगापुर)",
+      "India (भारत)",
+      "Japan (जापान)"
+    ],
+    "answer": 3,
+    "explanation": "ताइवान, सिंगापुर और जापान द्वीपीय देश हैं, जबकि भारत एक द्वीपीय देश नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "26e9af9d5ff1",
+    "video": "nHgQyHxhI_M",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct option that will fill in the blank and complete the series.उस सही विकल्प का चयन करें, जो सही रूप में रिक्त स्थान को भरें और श्रृंखला को पूरा करें। 2, 0, 10, 2, 30, 6, 68, 12, ?, ?",
+    "options": [
+      "130, 20",
+      "98, 24",
+      "130, 30",
+      "120, 20"
+    ],
+    "answer": 1,
+    "explanation": "यह दो अलग-अलग श्रृंखलाओं का मिश्रण है। 68+62=130 और 12+8=20",
+    "topic": "Number Series"
+  },
+  {
+    "id": "13284a9164bf",
+    "video": "nHgQyHxhI_M",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the letter will replace the question mark (?) in the following series. निम्नलिखित श्रृंखला में प्रश्न-चिह्न (?) की जगह आने वाले अक्षर का चयन करें। 18, 23, ?, 41, 54, 71",
+    "options": [
+      "29",
+      "30",
+      "32",
+      "34"
+    ],
+    "answer": 2,
+    "explanation": "यह अभाज्य संख्याओं के अंतर की श्रृंखला है। 23+7=30",
+    "topic": "Number Series"
+  },
+  {
+    "id": "17b0d3e769dd",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। J, L, O, S, ?, ?",
+    "options": [
+      "Y, B",
+      "X, Z",
+      "X, D",
+      "A, B"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अक्षरों के बीच का अंतर +2, +3, +4, +5, +6 के क्रम में बढ़ रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "5651f2029ed2",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। Lion : Pride :: Wolf : ?",
+    "options": [
+      "Pack",
+      "Herd",
+      "Pod",
+      "Flock"
+    ],
+    "answer": 1,
+    "explanation": "शेरों के समूह को प्राइड कहते हैं, वैसे ही भेड़ियों के समूह को पैक कहते हैं।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "2c434f320659",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Sundar and Prakash are playing carrom. If Prakash is facing the south-east direction, then in which direction is his opponent, Sundar, facing? सुंदर और प्रकाश कैरम खेल रहे हैं। यदि प्रकाश कामुख दक्षिण-पूर्व दिशा में है, तब उसके प्रतियोगी सुंदरका मुख किस दिशा में है?",
+    "options": [
+      "दक्षिण-पूर्व",
+      "उत्तर-पूर्व",
+      "दक्षिण-पश्चिम",
+      "उत्तर-पश्चिम"
+    ],
+    "answer": 4,
+    "explanation": "कैरम में प्रतियोगी एक-दूसरे के विपरीत दिशा में बैठते हैं, इसलिए दक्षिण-पूर्व का विपरीत उत्तर-पश्चिम होगा।",
+    "topic": "Direction"
+  },
+  {
+    "id": "1b1ef3e0edfb",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the odd number from the given alternatives. निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम संख्या को चुनिए।",
+    "options": [
+      "Vulture (गिद्ध)",
+      "Penguin (पेंगुइन)",
+      "Emu (ईमू)",
+      "Ostrich (शुतुरमुर्ग)"
+    ],
+    "answer": 1,
+    "explanation": "गिद्ध उड़ सकता है, जबकि अन्य तीन पक्षी नहीं उड़ सकते।",
+    "topic": "Classification"
+  },
+  {
+    "id": "beb6a9b9a86d",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "If all the letters in the word UTKARSH are arranged in alphabetical order from left to right in such a way that vowels are arranged first followed by consonants, then how many letters are there in between A and T after the rearrangement? यदि शब्द UTKARSH के सभी अक्षरों को बाएं से दाएं वर्णमाला क्रम में इस तरह व्यवस्थित किया जाए कि पहले स्वर और उसके बाद व्यंजन व्यवस्थित हों, तो पुनर्व्यवस्था के बाद A और T के बीच कितने अक्षर होंगे?",
+    "options": [
+      "Five",
+      "Four",
+      "Two",
+      "One"
+    ],
+    "answer": 1,
+    "explanation": "वर्णमाला क्रम में व्यवस्थित करने पर शब्द AUHKRST बनता है, जिसमें A और T के बीच 5 अक्षर हैं।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "ac3c167439c8",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। River : Bank :: Sea : ?",
+    "options": [
+      "Shore",
+      "Creek",
+      "Bay",
+      "Sand"
+    ],
+    "answer": 1,
+    "explanation": "नदी के किनारे को बैंक कहते हैं, वैसे ही समुद्र के किनारे को शोर कहते हैं।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "c13d55e98149",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। 22P, 2Z, 24Q, 4Y, 26R, ?",
+    "options": [
+      "6S",
+      "24S",
+      "6X",
+      "24X"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं और अक्षरों की दो अलग-अलग श्रृंखलाएं चल रही हैं।",
+    "topic": "Series"
+  },
+  {
+    "id": "884d63cd7335",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। THE COLOSSEUM : ITALY :: PETRA : ?",
+    "options": [
+      "MEXICO",
+      "JORDAN",
+      "GERMANY",
+      "BRAZIL"
+    ],
+    "answer": 2,
+    "explanation": "कोलोसियम इटली का ऐतिहासिक स्थल है, वैसे ही पेट्रा जॉर्डन का ऐतिहासिक स्थल है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "ce04073fa909",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 3 : 243 :: 5 : ?",
+    "options": [
+      "625",
+      "465",
+      "3125",
+      "425"
+    ],
+    "answer": 3,
+    "explanation": "3 की घात 5 करने पर 243 आता है, वैसे ही 5 की घात 5 करने पर 3125 आता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "e3371a2848e0",
+    "video": "uAxNSQY973Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। 4U, 6V, 10W, 16X, ?",
+    "options": [
+      "15 B",
+      "25 C",
+      "20 M",
+      "24 Y"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं में +2, +4, +6, +8 का अंतर है और अक्षरों में वर्णमाला का अगला अक्षर है।",
+    "topic": "Series"
+  },
+  {
+    "id": "dadb35c9d488",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "LK : GE :: ? : YD :: FG : AA",
+    "options": [
+      "DI",
+      "CK",
+      "DJ",
+      "BJ"
+    ],
+    "answer": 3,
+    "explanation": "दोनों अक्षरों के बीच का अंतर -5 और -6 है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7ed31dd3db48",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd number/ word/ letter from the given alternatives. दिए गए विकल्पों में से विषम संख्या/ शब्द/ अक्षर को चुनिए। 1. Lakshadweep/लक्षद्वीप 2. Jammu and Kashmir/जम्मू और कश्मीर 3. Chandigarh/चंडीगढ़ 4. Jaipur/जयपुर",
+    "options": [
+      "Lakshadweep/लक्षद्वीप",
+      "Jammu and Kashmir/जम्मू और कश्मीर",
+      "Chandigarh/चंडीगढ़",
+      "Jaipur/जयपुर"
+    ],
+    "answer": 4,
+    "explanation": "जयपुर केंद्र शासित प्रदेश नहीं है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "778da659dacc",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "What was the first day of the year 1666? वर्ष 1666 का पहला दिन कौन सा था?",
+    "options": [
+      "Sunday/रविवार",
+      "Saturday/शनिवार",
+      "Friday/शुक्रवार",
+      "Thursday/गुरुवार"
+    ],
+    "answer": 3,
+    "explanation": "कैलेंडर की गणना के अनुसार 1 जनवरी 1666 को शुक्रवार था।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "6a4a27bfe605",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "By rearranging the letters of the word 'EAGLES', which of the following words can be formed? 'EAGLES' शब्द के अक्षरों को फिर से व्यवस्थित करके, निम्नलिखित में से कौन-सा शब्द बनाया जा सकता है?",
+    "options": [
+      "SAGE",
+      "LEGS",
+      "GALE",
+      "ALL OF THESE"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए सभी शब्द 'EAGLES' के अक्षरों से बनाए जा सकते हैं।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "c19b7402b10c",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All the trains are cats. Some bikes are cats. Assumptions: I. All the trains are bikes. II. Some bikes are trains. कथन: सभी रेलगाड़ियां, बिल्लियां हैं। कुछ बाइक, बिल्लियां हैं। अनुमान: I. सभी रेलगाड़ियां, बाइक हैं। II. कुछ बाइक, रेलगाड़ियां हैं।",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 4,
+    "explanation": "कथन के अनुसार कोई भी निष्कर्ष सही नहीं है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "a8eb345400bf",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'human react space' is coded as 'pa ps tq' and 'space has possibilities' is coded as 'tq tm pm'. How will 'space' be coded in that code language? एक विशिष्ट कोड भाषा में, 'human react space' को 'pa ps tq' लिखा जाता है तथा 'space has possibilities' को 'tq tm pm' लिखा जाता है। इस कोड भाषा में 'space' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "tq",
+      "pm",
+      "pa",
+      "ps"
+    ],
+    "answer": 1,
+    "explanation": "दोनों वाक्यों में 'space' शब्द कॉमन है, जिसका कोड 'tq' है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d4e1abd6b4d4",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: L = F < D ≤ R; Y = T ≥ Q = L Assumptions: I. T > F II. F ≤ Y कथन: L = F < D ≤ R; Y = T ≥ Q = L अनुमान: I. T > F II. F ≤ Y",
+    "options": [
+      "Only conclusion I is true",
+      "Both conclusions I and II are true",
+      "Only conclusion II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "answer": 3,
+    "explanation": "कथन के अनुसार केवल दूसरा निष्कर्ष सही है।",
+    "topic": "Inequality"
+  },
+  {
+    "id": "1e44db8a9f67",
+    "video": "6eh5xN34mH0",
+    "book": "ssc-gd-mathreason",
+    "q": "Bats: Screech :: Kangaroos:? चमगादड़: चीख़ :: कंगारू:?",
+    "options": [
+      "chatter/चचचहाना",
+      "snort/खर्राटा",
+      "chortle/चोर्टल",
+      "whoop/वूप"
+    ],
+    "answer": 3,
+    "explanation": "कंगारू की आवाज को चोर्टल कहा जाता है।",
+    "topic": "Analogy"
   }
 ]
