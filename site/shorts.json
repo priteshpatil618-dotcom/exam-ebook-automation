@@ -2,28 +2,35 @@
   "channel_name": "Marathi Exam PYQ",
   "allow_gtts": false,
   "q_char_budget": 460,
-  "fallback_book": "ssc-cgl-gkgs",
+  "fallback_book": "ssc-chsl-mathreason",
   "slots": [
     {
       "name": "morning-test",
-      "book": "ssc-cgl-gkgs",
+      "book": "ssc-chsl-mathreason",
       "ist": "09:00"
     }
   ],
   "books": {
-    "ssc-cgl-gkgs": {
-      "state_key": "ssc-cgl-gkgs",
-      "data": "data/book_ssc-cgl-gkgs.json",
-      "title": "SSC CGL",
-      "sub": "GK / GS",
-      "label": "SSC CGL · GK GS"
-    },
-    "ssc-mts-mathreason": {
-      "state_key": "ssc-mts-mathreason",
-      "data": "data/book_ssc-mts-mathreason.json",
-      "title": "SSC MTS",
+    "ssc-chsl-mathreason": {
+      "state_key": "ssc-chsl-mathreason",
+      "data": "data/book_mathreason.json",
+      "title": "SSC CHSL",
       "sub": "गणित + बुद्धिमत्ता",
-      "label": "SSC MTS · Maths Reasoning"
+      "label": "SSC CHSL · Maths Reasoning"
+    },
+    "ssc-chsl-gkgs": {
+      "state_key": "ssc-chsl-gkgs",
+      "data": "data/book_ssc-chsl-gkgs.json",
+      "title": "SSC CHSL",
+      "sub": "GK / GS",
+      "label": "SSC CHSL · GK GS"
+    },
+    "ssc-gd-gkgs": {
+      "state_key": "ssc-gd-gkgs",
+      "data": "data/book_ssc-gd-gkgs.json",
+      "title": "SSC GD",
+      "sub": "GK / GS",
+      "label": "SSC GD · GK GS"
     }
   }
 }
