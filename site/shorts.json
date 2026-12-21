@@ -103,13 +103,5 @@
       "title": "SSC CGL",
       "sub": "GK / GS",
       "label": "SSC CGL · GK GS"
-    },
-    "ssc-cgl-mathreason": {
-      "state_key": "ssc-cgl-mathreason",
-      "data": "data/book_ssc-cgl-mathreason.json",
-      "title": "SSC CGL",
-      "sub": "गणित + बुद्धिमत्ता",
-      "label": "SSC CGL · Maths Reasoning"
     }
-  }
-}
+    
