@@ -14,7 +14,7 @@
   {
     "id": "1f2d9701a88b",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "In a certain code language, 'get the book' is coded as 'as pg nk' and 'book is good' is coded as 'nk ml bt'. How is 'book' coded in the given language?",
     "options": [
       "as",
@@ -26,7 +26,7 @@
   {
     "id": "3659de8de5e6",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q11. 140 मी और 160 मी लंबी दो ट्रेनें समानांतर लाइनों पर एक 40 किमी/घंटा की चाल से और दूसरी 50 किमी/घंटा की चाल से एक-दूसरे की ओर दौड़ रही हैं। जिस क्षण वे दोनों ट्रेनें आपस में मिलेंगी, उसके बाद कितने समय में वे एक-दूसरे को पार कर लेंगी?",
     "options": [
       "15 sec",
@@ -38,7 +38,7 @@
   {
     "id": "c7e3d7f6b16e",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q6. एक ट्रेन को 900 किमी. की दूरी 25 घंटे में तय करनी है तो उसकी औसत गति मीटर/सेकंड में क्या होनी चाहिए:",
     "options": [
       "20 meters/second",
@@ -50,7 +50,7 @@
   {
     "id": "4e1bf13e20ad",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q7. कितने समय में 280 मी लंबी रेलगाड़ी किसी व्यक्ति को पार करेगी, यदि रेलगाड़ी की गति 63 किमी/घंटे है:",
     "options": [
       "12 seconds",
@@ -62,7 +62,7 @@
   {
     "id": "500ad644a7a2",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q8. एक रेलगाड़ी एक बिजली के खंभे को 18 सेकंड में पार करती है। यदि रेलगाड़ी की गति 75 किमी/घंटे है, तो रेलगाड़ी की लंबाई ज्ञात कीजिये:",
     "options": [
       "400 meters",
@@ -74,7 +74,7 @@
   {
     "id": "2369aff2dc12",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q10. 800 मी. लंबी एक ट्रेन 126 किमी/घंटा के चाल से चलते हुए एक सुरंग को 61 सेकंड में पार करती है। उस सुरंग की लंबाई ज्ञात करें:",
     "options": [
       "1235 meters",
@@ -86,7 +86,7 @@
   {
     "id": "f59e163620ce",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q11. 90 किमी/घंटा की गति से चलने वाली, 750 मी की लंबाई वाली एक ट्रेन 59 सेकंड में एक सुरंग को पार करती है। सुरंग की लंबाई ज्ञात कीजिए:",
     "options": [
       "729 meters",
@@ -98,7 +98,7 @@
   {
     "id": "6fd99c3f6509",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q12. 95 किमी/घंटा की गति से चलने वाली एक ट्रेन 18 सेकंड में एक खंभे को पार करती है। ट्रेन की लंबाई मीटर में कितनी है?",
     "options": [
       "475 meters",
@@ -110,7 +110,7 @@
   {
     "id": "0ee08c293726",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q13. 72 किमी/घंटा की गति से यात्रा करने वाली एक ट्रेन 12 सेकंड में एक खंभे को पार करती है। ट्रेन की लंबाई कितनी है?",
     "options": [
       "240 meters",
@@ -121,8 +121,8 @@
   },
   {
     "id": "67034968451b",
-    "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "why": "sawal me English shabd",
+    "tries": 3,
     "q": "Select the odd figure out: Valve, Nerves, Artery, Aorta",
     "options": [
       "Valve",
@@ -134,7 +134,7 @@
   {
     "id": "eda467100fae",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q11. रीता, गीता, संगीता तीन बहनों का भार क्रमशः 35.5 kg, 28.5 kg और 24 kg है। तीनों बहनों का औसत भार ज्ञात करें:",
     "options": [
       "29.5",
@@ -146,7 +146,7 @@
   {
     "id": "0fc6e130876f",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "If D = 3, G = 6, और FUN = 38, तो PRESIDENT = ?",
     "options": [
       "119",
@@ -158,7 +158,7 @@
   {
     "id": "d3ead5fc3881",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "Q12. एक व्यापारी रेफ्रिजरेटर की खरीद पर निम्नलिखित छूट योजनाएं प्रदान करता है। किस योजना में विक्रय मूल्य सबसे कम है?\n(i) 10% की छूट के बाद 8% की छूट\n(ii) 12% और 10% की क्रमिक छूट\n(iii) 12% की दो क्रमिक छूट\n(iv) 20% की छूट",
     "options": [
       "(iv)",
@@ -170,7 +170,7 @@
   {
     "id": "6f26eec9ab4d",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "TDS, SIJ, RNA, QSR, ?",
     "options": [
       "PXI",
@@ -182,7 +182,7 @@
   {
     "id": "b8508a63404a",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "In a code language, if 'dish is tasty' is written as 'lam kam dam', 'it is sweet' is written as 'ram sam kam', and 'it ate dish' is written as 'ram dam pam', then how would 'tasty sweet' be written in this language? तो इसी भाषा में 'tasty sweet' किस प्रकार लिखा जाएगा?",
     "options": [
       "sam lam",
@@ -194,7 +194,7 @@
   {
     "id": "1ae42b0d6975",
     "why": "options repeat",
-    "tries": 1,
+    "tries": 2,
     "q": "विजय के इकलौते बेटे शिवेश की मां आनंदी की बहन अंबिगा की मां अमुथा है। अमुथा का शिवेश से क्या संबंध है?",
     "options": [
       "दादा",
@@ -204,21 +204,9 @@
     ]
   },
   {
-    "id": "919230f996e6",
-    "why": "sawal me English shabd",
-    "tries": 1,
-    "q": "यदि दो बेलनों के आधारों की त्रिज्याओं का अनुपात 4:5 है तथा उनकी ऊंचाइयों का अनुपात 5:2 है, तो उनके आयतनों का अनुपात क्या होगा?",
-    "options": [
-      "6:5",
-      "4:3",
-      "5:3",
-      "8:5"
-    ]
-  },
-  {
     "id": "607f0ed8838f",
-    "why": "numbers badle",
-    "tries": 1,
+    "why": "sawal Hindi me hai",
+    "tries": 2,
     "q": "Six friends are sitting in a straight line. E is 4th from the right. E is between B and D. A is adjacent to B. D is adjacent to C. D is between E and C. F is adjacent to C. Who is sitting between F and D? छह मित्र एक सीधी पंक्ति में बैठे हैं। E दायें से चौथे स्थान पर है। E, B और D के बीच में है, A, B के आसन है। D, C के आसन है। D, E और C के बीच में है। F, C के आसन है। F और D के बीच में कौन बैठा है?",
     "options": [
       "A",
@@ -230,13 +218,229 @@
   {
     "id": "c82d40efaea3",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "If the following words are arranged in the order as they would appear in an English dictionary, which word would come at the third place? यदि निम्नलिखित शब्दों को उसी क्रम में व्यवस्थित किया जाए जैसे वे अंग्रेजी शब्दकोश में दिखाई देते हैं, तो कौन सा शब्द तीसरे स्थान पर आएगा? 1. Dermatitis 2. Desistance 3. Derogation 4. Descendant 5. Dereliction",
     "options": [
       "5, 4, 1, 3, 2",
       "5, 1, 3, 2, 4",
       "5, 2, 1, 3, 4",
       "5, 1, 3, 4, 2"
+    ]
+  },
+  {
+    "id": "78d5f59e2264",
+    "why": "arth: Option 2 contains Hindi word 'और' instead of Marathi 'आणि'.",
+    "tries": 1,
+    "q": "Statements:\nI. All W are C.\nII. Some P are W.\nConclusion\nI. Some C are P.\nII. No P is C.\nIII. Some C are W.",
+    "options": [
+      "Both conclusions II and III follows",
+      "Both conclusions I and II follows",
+      "Both conclusions I and III follows",
+      "Only conclusion II follows"
+    ]
+  },
+  {
+    "id": "4dd8b6915f7b",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Select the word which is different from the rest.\nउस शब्द का चयन कीजिए जो अन्य से अलग है।\n1. Plotter\n2. Joystick\n3. Stylus\n4. Trackball",
+    "options": [
+      "Plotter",
+      "Joystick",
+      "Stylus",
+      "Trackball"
+    ]
+  },
+  {
+    "id": "a13dafefd215",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Complete the following series from the given options.\nदिए गए विकल्पों में से निम्नलिखित श्रृंखला को पूरा कीजिए।\nm_pq_rpqm_pqmrp_",
+    "options": [
+      "rmrq",
+      "rmrp",
+      "mmrq",
+      "mrpq"
+    ]
+  },
+  {
+    "id": "b148a9d81e29",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In a certain code language, 'table chair lamp' is written as 'ek, mp, su', 'lamp clock pen' is written as 'su, yz, op' and 'table pen book' is written as 'ek, op, uv'. How is 'clock' written in that language?\nएक निश्चित कूट भाषा में, 'table chair lamp' को 'ek, mp, su' के रूप में लिखा जाता है, 'lamp clock pen' को 'su, yz, op' के रूप में लिखा जाता है और 'table pen book' को 'ek, op, uv' के रूप में लिखा जाता है। उस भाषा में 'clock' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "ek",
+      "yz",
+      "mp",
+      "uv"
+    ]
+  },
+  {
+    "id": "c5109612335f",
+    "why": "numbers badle",
+    "tries": 1,
+    "q": "When all the alphabets of 'IMPLEMENTATION' are arranged in the reverse alphabetical order from left to right, then which alphabet is 6th to the right of 13th alphabet from the right end of the new word formed?\nजब 'IMPLEMENTATION' के सभी अक्षरों को बायें से दायें उल्टे वर्णमाला क्रम में व्यवस्थित किया जाता है, तो बनने वाले नए शब्द के दायें छोर से तेरहवें अक्षर के दायें छठा अक्षर कौन-सा होगा?",
+    "options": [
+      "A",
+      "N",
+      "M",
+      "L"
+    ]
+  },
+  {
+    "id": "1ab7ab71e408",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Arrange the following words as per order in the dictionary. निम्नलिखित शब्दों को शब्दकोश के क्रम के अनुसार व्यवस्थित कीजिये। 1 fondant 2 fountain 3 follow 4 forgive 5 forget",
+    "options": [
+      "3, 5, 1, 2, 4",
+      "3, 1, 5, 4, 2",
+      "3, 4, 1, 5, 2",
+      "3, 1, 4, 5, 2"
+    ]
+  },
+  {
+    "id": "34a99f5c0beb",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Arrange the following words as per order in the dictionary.\n1. Convert\n2. Convex\n3. Convect\n4. Convent\n5. Convict",
+    "options": [
+      "3, 4, 1, 2, 5",
+      "3, 4, 1, 5, 2",
+      "3, 1, 4, 2, 5",
+      "4, 3, 1, 2, 5"
+    ]
+  },
+  {
+    "id": "c34482815eed",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Which number will best complete the relationship given below?\nIron : Fe :: Silver : ?",
+    "options": [
+      "Na",
+      "Cl",
+      "Ag",
+      "K"
+    ]
+  },
+  {
+    "id": "5113233fb850",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Which number will best complete the relationship given below?\nEarth : Blue Planet :: Planet Mars : ______ ?",
+    "options": [
+      "Black",
+      "Red",
+      "Green",
+      "Brown"
+    ]
+  },
+  {
+    "id": "47bbcaf8fa32",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "Arrange the words given below in a meaningful sequence.\nI. Presentation\nII. Recommendation\nIII. Arrival\nIV. Discussion\nV. Introduction",
+    "options": [
+      "III, I, IV, II, V",
+      "III, V, I, IV, II",
+      "III, V, I, II, IV",
+      "II, IV, V, I, III"
+    ]
+  },
+  {
+    "id": "04fd4ef15983",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "Three of the following four options are related in a particular way. Select the option that is different or does not belong to the group.",
+    "options": [
+      "Kohima",
+      "Gangtok",
+      "Odisha",
+      "Patna"
+    ]
+  },
+  {
+    "id": "2f80815c0d67",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "Select the option that is different or does not belong to the group.",
+    "options": [
+      "Heart",
+      "Eyes",
+      "Hands",
+      "Nose"
+    ]
+  },
+  {
+    "id": "4127624969e4",
+    "why": "arth: Options are letter strings, not numbers. Question says odd number.",
+    "tries": 1,
+    "q": "Choose the odd number out of the given options.",
+    "options": [
+      "IGMJ",
+      "SPVT",
+      "DBHE",
+      "NLRO"
+    ]
+  },
+  {
+    "id": "548d8c2d433b",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "अक्षरों के उस संयोजन का चयन करें जिन्हें दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखने पर श्रृंखला पूरी हो जाएगी। a_dc_aad__cadd_ca",
+    "options": [
+      "dcdcac",
+      "dcdcab",
+      "adadac",
+      "cddcac"
+    ]
+  },
+  {
+    "id": "bdbe2fcde30d",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "सादृश्यता को पूर्ण कीजिए। SHIRT : DRESS :: NECKLACE : ?",
+    "options": [
+      "chains (जंजीर)",
+      "gold (सोना)",
+      "jewellery (आभूषण)",
+      "neck (गर्दन)"
+    ]
+  },
+  {
+    "id": "4c28663c746e",
+    "why": "arth: Question asks for odd number but options are body parts",
+    "tries": 1,
+    "q": "निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम संख्या को चुनिए।",
+    "options": [
+      "hand (हाथ)",
+      "nose (नाक)",
+      "heart (दिल)",
+      "eye (आँख)"
+    ]
+  },
+  {
+    "id": "b33680355c06",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "In a certain code language, 'what where how' is written as 'aa dd ff'; 'where there that' is written as 'dd zz pp' and 'which what here' is written as 'ff kk ll'. How is 'how' written in that language?",
+    "options": [
+      "aa",
+      "kk",
+      "zz",
+      "ff"
+    ]
+  },
+  {
+    "id": "b866ded4842d",
+    "why": "arth: Question asks for missing term but Marathi says wrong term.",
+    "tries": 1,
+    "q": "Find the missing term in the following series? 6, 16, 36, 76, ?, 316",
+    "options": [
+      "156",
+      "152",
+      "168",
+      "146"
     ]
   }
 ]

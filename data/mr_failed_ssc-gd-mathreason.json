@@ -4,79 +4,147 @@
     "why": "sawal me English shabd"
   },
   "1f2d9701a88b": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "3659de8de5e6": {
-    "tries": 3,
+    "tries": 4,
     "why": "options me English shabd"
   },
   "c7e3d7f6b16e": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "4e1bf13e20ad": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "500ad644a7a2": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "2369aff2dc12": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "f59e163620ce": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "6fd99c3f6509": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "0ee08c293726": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "67034968451b": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
+    "tries": 3,
+    "why": "sawal me English shabd"
   },
   "eda467100fae": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "0fc6e130876f": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "d3ead5fc3881": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "6f26eec9ab4d": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "b8508a63404a": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "1ae42b0d6975": {
-    "tries": 1,
+    "tries": 2,
     "why": "options repeat"
   },
-  "919230f996e6": {
+  "607f0ed8838f": {
+    "tries": 2,
+    "why": "sawal Hindi me hai"
+  },
+  "c82d40efaea3": {
+    "tries": 2,
+    "why": "sawal me English shabd"
+  },
+  "78d5f59e2264": {
+    "tries": 1,
+    "why": "arth: Option 2 contains Hindi word 'और' instead of Marathi 'आणि'."
+  },
+  "4dd8b6915f7b": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "a13dafefd215": {
     "tries": 1,
     "why": "sawal me English shabd"
   },
-  "607f0ed8838f": {
+  "b148a9d81e29": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "c5109612335f": {
     "tries": 1,
     "why": "numbers badle"
   },
-  "c82d40efaea3": {
+  "1ab7ab71e408": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "34a99f5c0beb": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "c34482815eed": {
     "tries": 1,
     "why": "sawal me English shabd"
+  },
+  "5113233fb850": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "47bbcaf8fa32": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "04fd4ef15983": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "2f80815c0d67": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "4127624969e4": {
+    "tries": 1,
+    "why": "arth: Options are letter strings, not numbers. Question says odd number."
+  },
+  "548d8c2d433b": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "bdbe2fcde30d": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "4c28663c746e": {
+    "tries": 1,
+    "why": "arth: Question asks for odd number but options are body parts"
+  },
+  "b33680355c06": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "b866ded4842d": {
+    "tries": 1,
+    "why": "arth: Question asks for missing term but Marathi says wrong term."
   }
 }

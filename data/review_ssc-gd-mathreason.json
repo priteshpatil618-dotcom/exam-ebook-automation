@@ -1406,6 +1406,48 @@
     }
   },
   {
+    "id": "252aab118375",
+    "video": "TK5eU5bzC6Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing character from the given alternatives. दिए गए विकल्पों में से लुप्त पदकीजिए।",
+    "options": [
+      "395",
+      "409",
+      "341",
+      "424"
+    ],
+    "answer": 4,
+    "explanation": "ऊपरी और निचली संख्याओं का गुणा करने पर नीचे की संख्या प्राप्त होती है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The question is missing the visual or textual series/grid."
+    }
+  },
+  {
+    "id": "9ba2a27595f1",
+    "video": "TK5eU5bzC6Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following number series. निम्नलिखित संख्या श्रृंखला में लुप्त पद ज्ञात कीजिए।",
+    "options": [
+      "35",
+      "57",
+      "39",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "क्रॉस में संख्याओं का गुणा करने पर बीच की संख्या प्राप्त होती है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The number series is missing from the question text."
+    }
+  },
+  {
     "id": "27839fa5a468",
     "video": "TK5eU5bzC6Y",
     "book": "ssc-gd-mathreason",
@@ -2021,6 +2063,407 @@
       "model_answer": 0,
       "video_answer": 3,
       "note": "The logic for the given examples is unclear."
+    }
+  },
+  {
+    "id": "a8b4b05c50f5",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "If the time in the mirror image of a 12-hour clock is 3:55, what is the actual time?",
+    "options": [
+      "7:25",
+      "7:25",
+      "8:05",
+      "8:05"
+    ],
+    "answer": 3,
+    "explanation": "दर्पण प्रतिबिंब का समय निकालने के लिए 11:60 से घटाया जाता है।",
+    "topic": "Clock",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "ef95155cf1fc",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that represents the letters, when sequentially placed from left to right in the blanks below, that will complete the letter series.",
+    "options": [
+      "LEDT",
+      "LDDM",
+      "LDET",
+      "LDDT"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला DELT के पैटर्न का पालन करती है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The question is missing the letter series pattern to complete."
+    }
+  },
+  {
+    "id": "74c41aaa890a",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "In certain code \"CHURCH\" is coded as \"SXIFSX\", how would \"TEMPLE\" be written in that code?",
+    "options": [
+      "VGKNVO",
+      "VGKNVO",
+      "GNVKOV",
+      "GVNKOV"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों को उनके विपरीत अक्षरों से बदला गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "387391f3b312",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it.",
+    "options": [
+      "210",
+      "250",
+      "230",
+      "240"
+    ],
+    "answer": 4,
+    "explanation": "पैटर्न के अनुसार कोनों की संख्याओं का गुणनफल बीच की संख्या के बराबर है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The pattern/image is missing from the question."
+    }
+  },
+  {
+    "id": "e7321c09714a",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "What comes next in the following series??\nनिम्नलिखित श्रृंखला में अगले स्थान पर इनमें से कौन-सा विकल्प आएगा?\nZ4, Y9, X25, W49, V121, ?",
+    "options": [
+      "V169",
+      "U169",
+      "T289",
+      "U289"
+    ],
+    "answer": 2,
+    "explanation": "अक्षर उल्टे क्रम में हैं और संख्याएं अभाज्य संख्याओं के वर्ग हैं।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d90a04bbdc35",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence?\nनिम्नलिखित अनुक्रम में लुस संख्या कौन-सी है?\nG, I, L, P, U, ?, H, P",
+    "options": [
+      "B",
+      "Y",
+      "C",
+      "A"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के बीच का अंतर 2, 3, 4, 5, 6 है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "3d391c7e9926",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will replace the question mark (?) in the series.\nनिम्न श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आने वाली संख्या का चयन कीजिए.\n654 : 2610 :: 466 : 1858 :: ? : 322",
+    "options": [
+      "86",
+      "83",
+      "77",
+      "82"
+    ],
+    "answer": 4,
+    "explanation": "संख्या को 4 से गुणा करके 6 घटाने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "be4fb38b7fab",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence?\nनिम्नलिखित अनुक्रम में लुस संख्या कौन-सी है?\n2, 6, 30, 210, ?",
+    "options": [
+      "2520",
+      "1890",
+      "1680",
+      "3360"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में 3, 5, 7, 9 से गुणा किया गया है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "257f0c0dd55b",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. दिए गए पैटर्न का ध्यानपूर्वक अध्ययन करें और उस संख्या का चयन करें जो इसमें प्रश्न चिह्न (?) को प्रतिस्थापित कर सके",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "पैटर्न के अनुसार 3*3*3*3 = 81 है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The image or pattern description is missing from the question."
+    }
+  },
+  {
+    "id": "648aa27eaf32",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि (3x + 2y) : (3x - 2y) = 5:3, हो, तो x : y का मान ज्ञात कीजिए।",
+    "options": [
+      "4/3",
+      "32/3",
+      "16/3",
+      "8/3"
+    ],
+    "answer": 4,
+    "explanation": "वज्र-गुणन करने पर 9x + 6y = 15x - 10y प्राप्त होता है, जिससे 6x = 16y आता है।",
+    "topic": "Ratio",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "590043be3988",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 100 : 250 :: 250 : x, तो x का मान ज्ञात कीजिए।",
+    "options": [
+      "250",
+      "6.25",
+      "625",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "समानुपात के नियम से x = (250*250)/100 = 625 प्राप्त होता है।",
+    "topic": "Ratio",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "f7412051e77e",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित में से कौन सा आरेख \"पत्रिकाएँ, मूवी, पुस्तकें\" के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "पत्रिकाएँ और पुस्तकें एक ही श्रेणी में आती हैं, जबकि मूवी अलग है।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Diagram options are missing."
+    }
+  },
+  {
+    "id": "554b8763d404",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "सादृश्यता को पूर्ण कीजिए। SING : 39 :: DONE : ?",
+    "options": [
+      "28",
+      "42",
+      "34",
+      "54"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थान मानों के योग में से 10 घटाने पर संख्या प्राप्त होती है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2bf54a5b23cb",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "सादृश्यता को पूर्ण कीजिए। 57 : 35 :: 26 : ?",
+    "options": [
+      "15",
+      "13",
+      "10",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "अंकों का आपस में गुणा करने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "48f90422eaa2",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1) सभी कलम, मेंढक हैं। 2) सभी कौवे, मेंढक हैं। निष्कर्ष: I. कोई कलम, कौवा नहीं है। II. कुछ कलम, कौवे हैं।",
+    "options": [
+      "Only conclusion II follows.",
+      "Both conclusions I follows.",
+      "Only conclusion I follows.",
+      "Either conclusion I or conclusion II follows."
+    ],
+    "answer": 4,
+    "explanation": "दोनों निष्कर्ष गलत हैं लेकिन वे एक-दूसरे के पूरक हैं, इसलिए 'या तो I या II' सही है।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Neither conclusion follows logically from the given premises."
+    }
+  },
+  {
+    "id": "83b3385e15ae",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (16, 36, 64)",
+    "options": [
+      "(6, 36, 80)",
+      "(10, 30, 58)",
+      "(9, 25, 62)",
+      "(12, 32, 50)"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए सेट में +20 और +28 का अंतर है, जो विकल्प 4 में भी है।",
+    "topic": "Number Set",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "No option follows the pattern of squares (4^2, 6^2, 8^2)."
+    }
+  },
+  {
+    "id": "d4f1e7118b2e",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 31 : 54 :: 43 : ?",
+    "options": [
+      "66",
+      "74",
+      "76",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": "दोनों संख्याओं के बीच 23 का अंतर है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "914dbaf432c0",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "In a code language, 'CREATE' is written as 'DTHEYK', 'CRITICAL' is written as 'DTLXNIHT', how will 'SKILL' be written in that language?",
+    "options": [
+      "TNOPQ",
+      "TMLPQ",
+      "SMLQQ",
+      "RMLPR"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +1, +2, +3 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The provided coding pattern is inconsistent for the word SKILL."
+    }
+  },
+  {
+    "id": "efd66f6a67b3",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following is true for A - C + D × E + K?",
+    "options": [
+      "E is uncle of A",
+      "A is son in law of D",
+      "K is mother in law of A",
+      "D is father of A"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए संबंधों के अनुसार K, A की सास है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing definitions for symbols like - + and x."
     }
   }
 ]

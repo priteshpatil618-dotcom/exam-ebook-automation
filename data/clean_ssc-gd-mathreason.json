@@ -4114,6 +4114,36 @@
     "topic": "Number Series"
   },
   {
+    "id": "346d9d0ff013",
+    "video": "TK5eU5bzC6Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd figure out: विषम का चयन करें।",
+    "options": [
+      "PRV",
+      "OQT",
+      "ACF",
+      "XZC"
+    ],
+    "answer": 1,
+    "explanation": "PRV में अक्षरों के बीच का अंतर अन्य विकल्पों से अलग है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "9edbb672187f",
+    "video": "TK5eU5bzC6Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: 1. All plumbers are men. 2. Some men are electricians. 3. No electrician is a cook. Conclusion: 1. Some plumbers are cooks. 2. Some plumbers are not cooks. 3. Some men are not cooks. कथन: 1. सभी प्लंबर पुरुष हैं। 2. कुछ पुरुष इलेक्ट्रिशियन हैं। 3. कोई इलेक्ट्रिशियन रसोइया नहीं है। निष्कर्ष: 1. कुछ प्लंबर रसोइया हैं। 2. कुछ प्लंबर रसोइया नहीं हैं। 3. कुछ पुरुष रसोइया नहीं हैं।",
+    "options": [
+      "None of the conclusions follows.",
+      "Only conclusions 2 and 3 follow",
+      "Only conclusion 3 follows.",
+      "Only conclusions 1 and 2 follow"
+    ],
+    "answer": 3,
+    "explanation": "कथन के अनुसार केवल तीसरा निष्कर्ष सही है।",
+    "topic": "Syllogism"
+  },
+  {
     "id": "86cceac1d1c8",
     "video": "TK5eU5bzC6Y",
     "book": "ssc-gd-mathreason",
@@ -5147,5 +5177,1310 @@
     "answer": 4,
     "explanation": "शंकु का कुल पृष्ठीय क्षेत्रफल πr(l+r) होता है। मान रखने पर क्षेत्रफल 418 सेमी² प्राप्त होता है।",
     "topic": "Mensuration"
+  },
+  {
+    "id": "2c5a92e302a7",
+    "video": "a04oeerli8s",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? 15 : 69 :: 29 : 133.4 :: 57 : ?",
+    "options": [
+      "269.4",
+      "222.6",
+      "262.2",
+      "226.2"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए पैटर्न में संख्या को 4.6 से गुणा किया गया है। 57 को 4.6 से गुणा करने पर 262.2 प्राप्त होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "5176a42d3dbb",
+    "video": "a04oeerli8s",
+    "book": "ssc-gd-mathreason",
+    "q": "If NETA = 3409, then LEARN will be coded as:",
+    "options": [
+      "14082",
+      "14072",
+      "14073",
+      "14083"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों की प्लेस वैल्यू में से 1 घटाकर और फिर उन्हें गुणा करने पर कोड प्राप्त होता है। LEARN के लिए यह 14073 होगा।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d1905f409b51",
+    "video": "a04oeerli8s",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? 1 : 36 :: 2 : 49 :: 4 : ?",
+    "options": [
+      "82",
+      "81",
+      "90",
+      "93"
+    ],
+    "answer": 2,
+    "explanation": "यह एक वर्ग आधारित पैटर्न है। 4 के लिए 81 सही उत्तर है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "faac08ceef02",
+    "video": "a04oeerli8s",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. GBXD : 19 :: LNRA : ?",
+    "options": [
+      "18",
+      "21",
+      "19",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों की प्लेस वैल्यू को जोड़कर कोड प्राप्त किया गया है। LNRA के लिए योग 18 है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "4ab67f61531d",
+    "video": "a04oeerli8s",
+    "book": "ssc-gd-mathreason",
+    "q": "If 21 March 2007 is a Wednesday, what would be the day of the week on 25 May 2015?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": 3,
+    "explanation": "वर्षों के अंतर और लीप वर्ष को जोड़कर विषम दिनों की गणना की गई है। 25 मई 2015 को सोमवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "de41b1736422",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?\nA, J, E, L, I, N, O, P, U, ?",
+    "options": [
+      "K",
+      "R",
+      "W",
+      "B"
+    ],
+    "answer": 2,
+    "explanation": "यह एक लंबी सीरीज है जो 90% अल्टरनेट होती है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "2b933f14a688",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Seven persons A, B, C, D, E, F and G are sitting in a straight line facing north. B is sitting between F and A. G is to the immediate left of D. Two persons are sitting between A and D. C is to the immediate right of A. Two persons are sitting between B and E. Who is sitting between D and B?",
+    "options": [
+      "G",
+      "F",
+      "A",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "दी गई जानकारी के अनुसार बैठने का क्रम F, B, A, C, G, D, E है।",
+    "topic": "Sitting Arrangement"
+  },
+  {
+    "id": "78d5f59e2264",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements:\nI. All W are C.\nII. Some P are W.\nConclusion\nI. Some C are P.\nII. No P is C.\nIII. Some C are W.",
+    "options": [
+      "Both conclusions II and III follows",
+      "Both conclusions I and II follows",
+      "Both conclusions I and III follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार निष्कर्ष I और III सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "52e0ba811932",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the angle between minute and hour hand at 9 : 53?",
+    "options": [
+      "121.5°",
+      "21.5°",
+      "130°",
+      "68.5°"
+    ],
+    "answer": 2,
+    "explanation": "कोण निकालने का सूत्र θ = 30H - 11M/2 है।",
+    "topic": "Clock"
+  },
+  {
+    "id": "4e83e015e21d",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Which two signs should be interchanged to make the given equation correct?\n10 - 3 + 2 * 12 ÷ 6 = 6",
+    "options": [
+      "- and =",
+      "* and +",
+      "* and -",
+      "+ and -"
+    ],
+    "answer": 2,
+    "explanation": "चिह्नों को बदलने पर समीकरण 10 - 3 * 2 + 12 ÷ 6 = 6 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "9e59f9c8ec56",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "In a row of 23 persons facing North Person A is 15th from the right side. After shifting him second to the right from the existing position, what is his position from the left side now?",
+    "options": [
+      "13",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "दाएं से 15वें स्थान से दो स्थान दाएं खिसकने पर A दाएं से 13वें स्थान पर आ जाता है, जिससे बाएं से उसका स्थान 11वां हो जाता है।",
+    "topic": "Ranking Test"
+  },
+  {
+    "id": "0ec005956203",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd one out from the following.",
+    "options": [
+      "11, 115",
+      "10, 90",
+      "9, 72",
+      "8, 56"
+    ],
+    "answer": 1,
+    "explanation": "अन्य सभी विकल्पों में संख्या को उससे एक छोटी संख्या से गुणा किया गया है, जबकि 11 के साथ 110 होना चाहिए था।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "da8b8bc5cddd",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, from the given alternative words, select the word which can not be formed using the letters of the given word.\nHARBINGER",
+    "options": [
+      "GARBAGE",
+      "RING",
+      "RANGER",
+      "GAINER"
+    ],
+    "answer": 1,
+    "explanation": "HARBINGER शब्द में दो 'A' नहीं हैं, इसलिए GARBAGE नहीं बनाया जा सकता।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "6061c31a0a70",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\n18 : 163 :: 24 : ?",
+    "options": [
+      "216",
+      "289",
+      "222",
+      "298"
+    ],
+    "answer": 2,
+    "explanation": "संख्या को 2 से भाग देकर 9 से गुणा किया गया है और फिर 1 जोड़ा गया है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "27f1963af4eb",
+    "video": "neWtArv04ak",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements:\n1) Some stores are rooms.\n2) Some rooms are posters.\nConclusion\nI. Some rooms are stores.\nII. Some posters are rooms.",
+    "options": [
+      "Only conclusion I follows.",
+      "Both conclusions I and II follow.",
+      "Only conclusion II follows.",
+      "Neither conclusion I nor conclusion II follows."
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "b89bcd5a5fb7",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "In a farm, there are cows and hens. The total number of heads is 50 and the total number of legs is 140. How many cows are there?\nएक फार्म में, गायें और मुर्गियां हैं। सिरों की कुल संख्या 50 है और पैरों की कुल संख्या 140 है। फार्म में कितनी गायें हैं?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "चार पैरों वाले जानवरों की संख्या निकालने के लिए पैरों की संख्या को आधा करके सिरों की संख्या घटा देते हैं। (140/2) - 50 = 20",
+    "topic": "Maths"
+  },
+  {
+    "id": "e0b575d24317",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the word which is different from the rest.\nउस शब्द का चयन कीजिए जो अन्य से अलग है।\n1. 12\n2. 67\n3. 9\n4. 56",
+    "options": [
+      "12",
+      "67",
+      "9",
+      "56"
+    ],
+    "answer": 2,
+    "explanation": "67 एक अभाज्य संख्या है, जबकि अन्य सभी संख्याएं भाज्य हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "1d9dee832b14",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'LUFF' is coded as 'MYDB' and 'PION' is coded as 'QMMJ'. How will 'LAMB' be coded in the same code language?\nएक निश्चित कूट भाषा में 'LUFF' को 'MYDB' के रूप में कूटबद्ध किया जाता है और 'PION' को 'QMMJ' के रूप में कूटबद्ध किया जाता है। उसी कूट भाषा में 'LAMB' को किस प्रकार कूटबद्ध किया जाएगा?",
+    "options": [
+      "MEKX",
+      "KCJW",
+      "KDIX",
+      "NELV"
+    ],
+    "answer": 1,
+    "explanation": "L में 1 जोड़ने पर M आता है, A में 4 जोड़ने पर E आता है, M में -2 जोड़ने पर K आता है और B में 22 जोड़ने पर X आता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "33d355a1b2e0",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\nसादृश्यता को पूर्ण कीजिए।\n10 : 729 :: 7 : ?",
+    "options": [
+      "216",
+      "343",
+      "125",
+      "512"
+    ],
+    "answer": 1,
+    "explanation": "10-1 = 9, 9 का क्यूब 729 होता है। इसी प्रकार 7-1 = 6, 6 का क्यूब 216 होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "79c27f6be93e",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence?\nनिम्नलिखित अनुक्रम में लुस संख्या कौन-सी है?\n2, 10, 30, ?, 130",
+    "options": [
+      "48",
+      "58",
+      "68",
+      "78"
+    ],
+    "answer": 3,
+    "explanation": "1 का क्यूब + 1 = 2, 2 का क्यूब + 2 = 10, 3 का क्यूब + 3 = 30, 4 का क्यूब + 4 = 68",
+    "topic": "Number Series"
+  },
+  {
+    "id": "8ae54854dce1",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct option that will complete the series.\nउस सही विकल्प का चयन कीजिए जो श्रेणी को पूरा करेगा।\n(3, 5), (5, 10), (7, 15), ?, (13, 25)",
+    "options": [
+      "(9, 20)",
+      "(11, 20)",
+      "(8, 16)",
+      "(11, 25)"
+    ],
+    "answer": 1,
+    "explanation": "पहली संख्या में 2 जोड़ने पर अगली संख्या आती है और दूसरी संख्या में 5 जोड़ने पर अगली संख्या आती है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "e20cd5c2153f",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the wrong number in the following series?\nनिम्नलिखित श्रेणी में गलत संख्या ज्ञात कीजिए।\n98, 79, 62, 47, 33, 23, 14",
+    "options": [
+      "62",
+      "47",
+      "33",
+      "23"
+    ],
+    "answer": 3,
+    "explanation": "98-19=79, 79-17=62, 62-15=47, 47-13=34, 34-11=23, 23-9=14. यहाँ 33 गलत है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "43f15ef626b3",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence?\nनिम्नलिखित अनुक्रम में लुस संख्या कौन-सी है?\n605, ?, 615, 620, 625, 630, 635, 640",
+    "options": [
+      "611",
+      "607",
+      "606",
+      "610"
+    ],
+    "answer": 4,
+    "explanation": "यह 5 के गुणज की श्रृंखला है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "4dd8b6915f7b",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the word which is different from the rest.\nउस शब्द का चयन कीजिए जो अन्य से अलग है।\n1. Plotter\n2. Joystick\n3. Stylus\n4. Trackball",
+    "options": [
+      "Plotter",
+      "Joystick",
+      "Stylus",
+      "Trackball"
+    ],
+    "answer": 1,
+    "explanation": "Plotter एक आउटपुट डिवाइस है, जबकि अन्य सभी इनपुट डिवाइस हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "f76c0d4e4c20",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence?\nनिम्नलिखित अनुक्रम में लुस संख्या कौन-सी है?\n10, 11.5, 13.5, 16, ?",
+    "options": [
+      "17.5",
+      "19.5",
+      "19",
+      "20.5"
+    ],
+    "answer": 2,
+    "explanation": "10+1.5=11.5, 11.5+2=13.5, 13.5+2.5=16, 16+3=19",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a13dafefd215",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the following series from the given options.\nदिए गए विकल्पों में से निम्नलिखित श्रृंखला को पूरा कीजिए।\nm_pq_rpqm_pqmrp_",
+    "options": [
+      "rmrq",
+      "rmrp",
+      "mmrq",
+      "mrpq"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला को 4-4 के समूहों में बाँटने पर 'mrpq' का पैटर्न बनता है।",
+    "topic": "Series"
+  },
+  {
+    "id": "b148a9d81e29",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'table chair lamp' is written as 'ek, mp, su', 'lamp clock pen' is written as 'su, yz, op' and 'table pen book' is written as 'ek, op, uv'. How is 'clock' written in that language?\nएक निश्चित कूट भाषा में, 'table chair lamp' को 'ek, mp, su' के रूप में लिखा जाता है, 'lamp clock pen' को 'su, yz, op' के रूप में लिखा जाता है और 'table pen book' को 'ek, op, uv' के रूप में लिखा जाता है। उस भाषा में 'clock' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "ek",
+      "yz",
+      "mp",
+      "uv"
+    ],
+    "answer": 2,
+    "explanation": "तुलना करने पर 'clock' का कोड 'yz' निकलता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "c5109612335f",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "When all the alphabets of 'IMPLEMENTATION' are arranged in the reverse alphabetical order from left to right, then which alphabet is 6th to the right of 13th alphabet from the right end of the new word formed?\nजब 'IMPLEMENTATION' के सभी अक्षरों को बायें से दायें उल्टे वर्णमाला क्रम में व्यवस्थित किया जाता है, तो बनने वाले नए शब्द के दायें छोर से तेरहवें अक्षर के दायें छठा अक्षर कौन-सा होगा?",
+    "options": [
+      "A",
+      "N",
+      "M",
+      "L"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों को उल्टे वर्णमाला क्रम में व्यवस्थित करने पर दायें छोर से 7वाँ अक्षर 'M' आता है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "9612d720126d",
+    "video": "Qae0AzsNV_U",
+    "book": "ssc-gd-mathreason",
+    "q": "If the month of October 2025 started on Thursday, then which date will be the last Thursday of April 2026?\nयदि अक्टूबर 2025 का महीना गुरुवार को शुरू हुआ, तो अप्रैल 2026 का आखिरी गुरुवार किस तारीख को होगा?",
+    "options": [
+      "29",
+      "28",
+      "30",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "दिनों की गणना करने पर अप्रैल 2026 का आखिरी गुरुवार 29 तारीख को पड़ता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "5f99ba673ce9",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "36 : 216 :: 81 : ?",
+    "options": [
+      "486",
+      "729",
+      "512",
+      "900"
+    ],
+    "answer": 2,
+    "explanation": "6 का वर्ग 36 है और 6 का घन 216 है। इसी प्रकार 9 का वर्ग 81 है और 9 का घन 729 है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "6bef7663abaf",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the word which is different from the rest. उस शब्द का चयन कीजिए जो अन्य से अलग है।",
+    "options": [
+      "सीमा : देश / Border : Country",
+      "तटरेखा : समुद्र / Coastline : Sea",
+      "पुल : इमारत / Bridge : Building",
+      "दीवार : कमरा / Wall : Room"
+    ],
+    "answer": 3,
+    "explanation": "अन्य सभी विकल्प एक सीमा या घेरे को दर्शाते हैं, जबकि पुल और इमारत का कोई सीधा संबंध नहीं है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "c8f388c387f0",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: Some beds are chairs. All chairs are desks. All desks are tables. Conclusion: I. Some tables are beds. II. Some desks are beds.",
+    "options": [
+      "Either conclusion I or II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 4,
+    "explanation": "वेन आरेख के अनुसार, कुछ मेज बिस्तर हैं और कुछ डेस्क भी बिस्तर हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "902849f2501a",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "M is the son of N. O is the father of N. N is the father of P. How is O related to P? M, N का बेटा है। O, N का पिता है। N, P का पिता है। O, P से कैसे संबंधित है?",
+    "options": [
+      "Wife / पत्नी",
+      "Husband / पति",
+      "Father / पिता",
+      "Grandfather / दादा"
+    ],
+    "answer": 4,
+    "explanation": "O, N का पिता है और N, P का पिता है, इसलिए O, P का दादा है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "1ab7ab71e408",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words as per order in the dictionary. निम्नलिखित शब्दों को शब्दकोश के क्रम के अनुसार व्यवस्थित कीजिये। 1 fondant 2 fountain 3 follow 4 forgive 5 forget",
+    "options": [
+      "3, 5, 1, 2, 4",
+      "3, 1, 5, 4, 2",
+      "3, 4, 1, 5, 2",
+      "3, 1, 4, 5, 2"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के क्रम के अनुसार शब्दों को व्यवस्थित करने पर 3, 1, 5, 4, 2 सही क्रम है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "ed9a9748998e",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "Virus : Disease :: Exercise : ?",
+    "options": [
+      "साइकिलिंग / Cycling",
+      "टहलना / Walking",
+      "स्वास्थ्य / Health",
+      "जॉगिंग / Jogging"
+    ],
+    "answer": 3,
+    "explanation": "विषाणु से रोग होता है, उसी प्रकार व्यायाम से स्वास्थ्य बनता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "83ef94322518",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "37 : 65 :: 51 : ?",
+    "options": [
+      "75",
+      "76",
+      "78",
+      "79"
+    ],
+    "answer": 4,
+    "explanation": "37 में 28 जोड़ने पर 65 आता है, इसी प्रकार 51 में 28 जोड़ने पर 79 आता है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "f26af678d4a7",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "7, 13, 25, 49, 97, ____?",
+    "options": [
+      "182",
+      "210",
+      "127",
+      "193"
+    ],
+    "answer": 4,
+    "explanation": "पैटर्न (संख्या * 2 - 1) का पालन करता है, इसलिए 97 * 2 - 1 = 193 है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "d89437f37f5e",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of '?' in the following equation, if '+' and '-' are interchanged and 'x' and '÷' are interchanged? 5 + 3 - 10 × 2 ÷ 2 = ?",
+    "options": [
+      "12",
+      "15",
+      "17",
+      "13"
+    ],
+    "answer": 1,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण 5 - 3 + 10 ÷ 2 * 2 = 12 हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "22d439506db3",
+    "video": "1FSyYph6QJY",
+    "book": "ssc-gd-mathreason",
+    "q": "Pitch : Cricket :: Court : Badminton :: Ring : ?",
+    "options": [
+      "Football / फुटबॉल",
+      "Boxing / मुक्केबाजी",
+      "Hockey / हॉकी",
+      "Rugby / रग्बी"
+    ],
+    "answer": 2,
+    "explanation": "क्रिकेट पिच पर खेला जाता है, बैडमिंटन कोर्ट पर और बॉक्सिंग रिंग में।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "34a99f5c0beb",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words as per order in the dictionary.\n1. Convert\n2. Convex\n3. Convect\n4. Convent\n5. Convict",
+    "options": [
+      "3, 4, 1, 2, 5",
+      "3, 4, 1, 5, 2",
+      "3, 1, 4, 2, 5",
+      "4, 3, 1, 2, 5"
+    ],
+    "answer": 1,
+    "explanation": "शब्दकोश के क्रम के अनुसार, शब्दों को उनके वर्णानुक्रम में व्यवस्थित किया गया है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "c34482815eed",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below?\nIron : Fe :: Silver : ?",
+    "options": [
+      "Na",
+      "Cl",
+      "Ag",
+      "K"
+    ],
+    "answer": 3,
+    "explanation": "लोहे का रासायनिक प्रतीक Fe है, और चांदी का रासायनिक प्रतीक Ag है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "e90d5c3bf71c",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "In the word \"GEOGRAPHY\", what is the alphabetical index (A = 1 to Z = 26) of the last letter?",
+    "options": [
+      "24",
+      "25",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "GEOGRAPHY शब्द का अंतिम अक्षर Y है, जिसका वर्णमाला क्रमांक 25 है।",
+    "topic": "Alphabetical Index"
+  },
+  {
+    "id": "5113233fb850",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below?\nEarth : Blue Planet :: Planet Mars : ______ ?",
+    "options": [
+      "Black",
+      "Red",
+      "Green",
+      "Brown"
+    ],
+    "answer": 2,
+    "explanation": "पृथ्वी को नीला ग्रह कहा जाता है, और मंगल ग्रह को लाल ग्रह कहा जाता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "be34c8489a8a",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below?\n120 : 168 :: 288 : ?",
+    "options": [
+      "359",
+      "362",
+      "358",
+      "360"
+    ],
+    "answer": 4,
+    "explanation": "यह (n^2 - 1) का पैटर्न है, जहाँ 120 = 11^2 - 1, 168 = 13^2 - 1, 288 = 17^2 - 1, और 360 = 19^2 - 1 है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "71f8e5e9f5ff",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the word which is different from the rest.",
+    "options": [
+      "ELMSL",
+      "ERHA",
+      "IKNTH",
+      "SAETE"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए शब्दों में से 'SAETE' (TEASE) को छोड़कर अन्य सभी शब्द इंद्रियों से संबंधित हैं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "47bbcaf8fa32",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the words given below in a meaningful sequence.\nI. Presentation\nII. Recommendation\nIII. Arrival\nIV. Discussion\nV. Introduction",
+    "options": [
+      "III, I, IV, II, V",
+      "III, V, I, IV, II",
+      "III, V, I, II, IV",
+      "II, IV, V, I, III"
+    ],
+    "answer": 2,
+    "explanation": "तार्किक क्रम है: आगमन, परिचय, प्रस्तुति, चर्चा, और सिफारिश।",
+    "topic": "Logical Sequence"
+  },
+  {
+    "id": "04fd4ef15983",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Three of the following four options are related in a particular way. Select the option that is different or does not belong to the group.",
+    "options": [
+      "Kohima",
+      "Gangtok",
+      "Odisha",
+      "Patna"
+    ],
+    "answer": 3,
+    "explanation": "कोहिमा, गंगटोक और पटना राजधानियाँ हैं, जबकि ओडिशा एक राज्य है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "2f80815c0d67",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is different or does not belong to the group.",
+    "options": [
+      "Heart",
+      "Eyes",
+      "Hands",
+      "Nose"
+    ],
+    "answer": 3,
+    "explanation": "दिल, आँखें और नाक शरीर के संवेदनशील अंग हैं, जबकि हाथ नहीं है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "b7bc3ac86f6c",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below?\nDF : FE :: PT : ?",
+    "options": [
+      "QS",
+      "QU",
+      "RU",
+      "RS"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के मानों का योग और उनमें +1 का अंतर है, जिससे RS सही उत्तर है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "4127624969e4",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "Choose the odd number out of the given options.",
+    "options": [
+      "IGMJ",
+      "SPVT",
+      "DBHE",
+      "NLRO"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए विकल्पों में से SPVT का पैटर्न अन्य से भिन्न है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "7d4a172a5930",
+    "video": "F6ycouFb4YM",
+    "book": "ssc-gd-mathreason",
+    "q": "LAPTOP is written as 'JYNRMN' and COLD is written as 'AMJB', how will 'SKETCHPEN' be written in that language?",
+    "options": [
+      "RJDSBHODM",
+      "QICRBHODM",
+      "QICRAFNCL",
+      "RJDSAFNCL"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में -2 का पैटर्न है, जिससे SKETCHPEN का कोड RJDSAFNCL होगा।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "8a7383310093",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "उमेश और कपिल ने क्रमशः ₹750 और ₹975 दान किया। उमेश व कपिल द्वारा दान की गई राशियों का अनुपात ज्ञात कीजिए।",
+    "options": [
+      "13:10",
+      "10:13",
+      "3:1",
+      "1:3"
+    ],
+    "answer": 2,
+    "explanation": "दोनों राशियों को 75 से विभाजित करने पर 10:13 का अनुपात प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "e239a82760be",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "₹742 को 5:9 के अनुपात में दो भागों में बांटने पर दोनों हिस्सों में कितनी-कितनी राशि आएगी?",
+    "options": [
+      "₹260, ₹482",
+      "₹265, ₹477",
+      "₹275, ₹467",
+      "₹290, ₹452"
+    ],
+    "answer": 2,
+    "explanation": "अनुपात का योग 14 है, जिससे 742 को भाग देने पर एक भाग का मान 53 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "22fbde7acf74",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि x का 10%, y के 15% के बराबर है, तो x : y का मान ज्ञात कीजिए।",
+    "options": [
+      "2:3",
+      "2:1",
+      "3:2",
+      "1:2"
+    ],
+    "answer": 3,
+    "explanation": "समीकरण को हल करने पर x/y = 15/10 = 3/2 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "b9a4609e15fb",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "3 दिन का 30 घंटे के साथ अनुपात ज्ञात कीजिए।",
+    "options": [
+      "7:6",
+      "12:5",
+      "6:7",
+      "5:12"
+    ],
+    "answer": 2,
+    "explanation": "3 दिन में 72 घंटे होते हैं, इसलिए 72:30 का अनुपात 12:5 होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "488b2011fef8",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 3A = 4B = 5C, तो A : B : C का मान क्या होगा?",
+    "options": [
+      "10:7:6",
+      "20:15:12",
+      "11:23:40",
+      "10:5:4"
+    ],
+    "answer": 2,
+    "explanation": "A, B और C के गुणांकों का लघुत्तम समापवर्त्य लेकर अनुपात निकालने पर 20:15:12 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "7ee7f24b0c78",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि A : B = 6 : 8 और B : C = 7 : 12, तो A : B : C is:",
+    "options": [
+      "14:31:20",
+      "21:32:40",
+      "11:23:40",
+      "21:28:48"
+    ],
+    "answer": 4,
+    "explanation": "अनुपात को संयोजित करने पर 42:56:96 प्राप्त होता है, जिसे सरल करने पर 21:28:48 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "4a1ebc194731",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि A : B = 6 : 8 और B : C = 5 : 11 तो A : B : C is:",
+    "options": [
+      "11:23:14",
+      "14:13:25",
+      "15:32:44",
+      "15:20:44"
+    ],
+    "answer": 4,
+    "explanation": "अनुपात को संयोजित करने पर 30:40:88 प्राप्त होता है, जिसे सरल करने पर 15:20:44 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "83d0a610ad84",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि a : b : c = 1/4 : 1/3 : 1/2 हैं, तो a/b : b/c : c/a = ?",
+    "options": [
+      "12:9:8",
+      "8:9:24",
+      "9:8:24",
+      "9:12:8"
+    ],
+    "answer": 3,
+    "explanation": "a:b:c का मान 3:4:6 है, जिसे दिए गए व्यंजक में रखने पर 9:8:24 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "edb3ef310c20",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि P : Q = 3 : 4 और Q : R = 4 : 7, तो (P + Q) : (Q + R) : (R + P) का मान ज्ञात कीजिए।",
+    "options": [
+      "10:3:11",
+      "11:4:7",
+      "3:4:7",
+      "7:11:10"
+    ],
+    "answer": 4,
+    "explanation": "P:Q:R का अनुपात 3:4:7 है, जिससे (P+Q), (Q+R) और (R+P) का मान 7:11:10 आता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "7655bfe5ba0e",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "10 और 50 का तृतीयानुपाती ज्ञात कीजिए।",
+    "options": [
+      "300",
+      "125",
+      "250",
+      "1250"
+    ],
+    "answer": 3,
+    "explanation": "तृतीयानुपाती का सूत्र b^2/a होता है, जिससे 50*50/10 = 250 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "b9693973783c",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "18 और 72 का तृतीयानुपाती ज्ञात कीजिए।",
+    "options": [
+      "388",
+      "588",
+      "288",
+      "488"
+    ],
+    "answer": 3,
+    "explanation": "तृतीयानुपाती का सूत्र b^2/a होता है, जिससे 72*72/18 = 288 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "589c435ad5a4",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "6, 18, 39 और x समानुपात में है, तो x का मान ज्ञात कीजिए।",
+    "options": [
+      "139",
+      "115",
+      "117",
+      "112"
+    ],
+    "answer": 3,
+    "explanation": "समानुपात के नियम से x = (18*39)/6 = 117 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "57352d912059",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि y : 196 :: 196 : 784 है, तो y का मान ज्ञात करें।",
+    "options": [
+      "16",
+      "49",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "समानुपात के नियम से y = (196*196)/784 = 49 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "9f6147d926a8",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "15, 10 और 12 का चतुर्थानुपाती ज्ञात कीजिए।",
+    "options": [
+      "6",
+      "12",
+      "10",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "चतुर्थानुपाती का सूत्र bc/a होता है, जिससे 10*12/15 = 8 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "8f56a312b086",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "20 और 50 का तृतीयानुपाती और 9 और 16 के मध्यमानुपाती के बीच अनुपात ज्ञात कीजिए।",
+    "options": [
+      "25:2",
+      "12:125",
+      "2:25",
+      "125:12"
+    ],
+    "answer": 4,
+    "explanation": "तृतीयानुपाती 125 है और मध्यमानुपाती 12 है, इसलिए अनुपात 125:12 है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "7a103ed5c4ed",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "16 और 40 का तृतीयानुपाती क्या होगा?",
+    "options": [
+      "10",
+      "100",
+      "640",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "तृतीयानुपाती का सूत्र b^2/a होता है, जिससे 40*40/16 = 100 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "aba7928d8574",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "4, 9, 12 का चतुर्थानुपाती ज्ञात कीजिए।",
+    "options": [
+      "48",
+      "36",
+      "27",
+      "72"
+    ],
+    "answer": 3,
+    "explanation": "चतुर्थानुपाती का सूत्र bc/a होता है, जिससे 9*12/4 = 27 प्राप्त होता है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "fd401ff390f6",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "एक थैली में ₹2, ₹5 और ₹10 के सिक्के 5:7:8 के अनुपात में हैं, जिनका कुल मूल्य ₹1250 है। थैली में ₹5 के सिक्कों की संख्या कितनी है?",
+    "options": [
+      "84",
+      "78",
+      "70",
+      "91"
+    ],
+    "answer": 3,
+    "explanation": "कुल मूल्य 125 यूनिट है, जो 1250 के बराबर है, जिससे 1 यूनिट का मान 10 आता है। ₹5 के सिक्कों की संख्या 7*10 = 70 है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "168a7905d4ff",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "किसी बक्से में एक रुपये, 50 पैसे और 25 पैसे के सिक्के हैं और उनका अनुपात 1:2:3 है। यदि 50 पैसे के सिक्कों की संख्या 80 है, तो बक्से में कितने रुपये हैं?",
+    "options": [
+      "100",
+      "105",
+      "108",
+      "110"
+    ],
+    "answer": 4,
+    "explanation": "50 पैसे के सिक्कों का अनुपात 2 है, जो 80 के बराबर है, जिससे 1 यूनिट का मान 40 आता है। कुल मूल्य 2.75 यूनिट है, जिससे 2.75*40 = 110 रुपये प्राप्त होते हैं।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "0a3a53d35d0b",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "एक बॉक्स में ₹110 रखे हैं, जिसमें 1:2:3 के अनुपात में एक रुपये, 50 पैसे और 25 पैसे के सिक्के शामिल हैं। 50 पैसे के सिक्कों की संख्या कितनी है?",
+    "options": [
+      "80",
+      "77",
+      "78",
+      "79"
+    ],
+    "answer": 1,
+    "explanation": "कुल मूल्य 2.75 यूनिट है, जो 110 के बराबर है, जिससे 1 यूनिट का मान 40 आता है। 50 पैसे के सिक्कों की संख्या 2*40 = 80 है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "81a035407b47",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "एक बैग में 25 पैसे, 10 पैसे और 5 पैसे के सिक्के 1:2:3 के अनुपात में हैं। यदि बैग में कुल मिलाकर ₹30 है, तो 5 पैसे के कितने सिक्के हैं?",
+    "options": [
+      "100",
+      "200",
+      "150",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "कुल मूल्य 60 पैसे है, जो 3000 पैसे के बराबर है, जिससे 1 यूनिट का मान 50 आता है। 5 पैसे के सिक्कों की संख्या 3*50 = 150 है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "34117eec5643",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "एक विज्ञान पुस्तक में 5:4 के अनुपात में भौतिक विज्ञान और जैविक विज्ञान के दो खंड शामिल हैं। 540 पृष्ठों की किताब बनाने के लिए जैविक विज्ञान के कितने पेज होंगे?",
+    "options": [
+      "210",
+      "240",
+      "270",
+      "300"
+    ],
+    "answer": 2,
+    "explanation": "अनुपात का योग 9 है, जो 540 के बराबर है, जिससे 1 यूनिट का मान 60 आता है। जैविक विज्ञान के पृष्ठ 4*60 = 240 हैं।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "226ea7ea8768",
+    "video": "bTPTTynOPdM",
+    "book": "ssc-gd-mathreason",
+    "q": "₹5100 को A और B में 8:9 के अनुपात में वितरित किया गया। B का भाग A के भाग से कितना अधिक है?",
+    "options": [
+      "₹300",
+      "₹200",
+      "₹250",
+      "₹350"
+    ],
+    "answer": 1,
+    "explanation": "अनुपात का योग 17 है, जो 5100 के बराबर है, जिससे 1 यूनिट का मान 300 आता है। B का भाग A से 1 यूनिट अधिक है, जो 300 है।",
+    "topic": "Ratio"
+  },
+  {
+    "id": "31025c05522f",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: कुछ तोते, पक्षी हैं। सभी पक्षी, जानवर हैं। निष्कर्ष: I. सभी जानवर, पक्षी हैं। II. कुछ जानवर, तोते हैं।",
+    "options": [
+      "Only conclusion I follows.",
+      "Only conclusion II follows.",
+      "Neither conclusion I nor II follow.",
+      "Both conclusions I and II follow."
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार, कुछ जानवर तोते हैं, इसलिए निष्कर्ष II सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "2c3196e02c2c",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित प्रश्न में, दी गई श्रेणी से लुप्त संख्या का चयन कीजिए। 58 : 319 :: 32 : 176 :: 76 : ?",
+    "options": [
+      "442",
+      "286",
+      "428",
+      "418"
+    ],
+    "answer": 4,
+    "explanation": "संख्या को 5 से गुणा करके और फिर उसी संख्या के आधे को जोड़कर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "4c28663c746e",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित प्रश्न में दिए गए विकल्पों में से विषम संख्या को चुनिए।",
+    "options": [
+      "hand (हाथ)",
+      "nose (नाक)",
+      "heart (दिल)",
+      "eye (आँख)"
+    ],
+    "answer": 3,
+    "explanation": "दिल एक आंतरिक अंग है, जबकि अन्य सभी बाहरी अंग हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "4a19d2675936",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "एक कक्षा में रेनु की रैंक नीचे से 15वीं है। यदि कक्षा में 30 विद्यार्थी हैं, तो ऊपरसे उसकी रैंक कौन-सी होगी?",
+    "options": [
+      "15वीं",
+      "17वीं",
+      "16वीं",
+      "14वीं"
+    ],
+    "answer": 3,
+    "explanation": "कुल विद्यार्थी = (ऊपर से रैंक + नीचे से रैंक) - 1, इसलिए ऊपर से रैंक = 30 - 15 + 1 = 16।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "548d8c2d433b",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "अक्षरों के उस संयोजन का चयन करें जिन्हें दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखने पर श्रृंखला पूरी हो जाएगी। a_dc_aad__cadd_ca",
+    "options": [
+      "dcdcac",
+      "dcdcab",
+      "adadac",
+      "cddcac"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला 'addcca' के पैटर्न का पालन करती है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "bdbe2fcde30d",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "सादृश्यता को पूर्ण कीजिए। SHIRT : DRESS :: NECKLACE : ?",
+    "options": [
+      "chains (जंजीर)",
+      "gold (सोना)",
+      "jewellery (आभूषण)",
+      "neck (गर्दन)"
+    ],
+    "answer": 3,
+    "explanation": "शर्ट एक प्रकार का परिधान है, वैसे ही हार एक प्रकार का आभूषण है।",
+    "topic": "Word Analogy"
+  },
+  {
+    "id": "a1a9ab541505",
+    "video": "-DAwb1NLcvQ",
+    "book": "ssc-gd-mathreason",
+    "q": "P, Q का पिता है और R, S का पुत्र है। T, P का भाई है। Q, R की बहन है। S, T से किस प्रकार संबंधित है?",
+    "options": [
+      "Brother-in-law",
+      "Daughter",
+      "Sister-in-law",
+      "Brother"
+    ],
+    "answer": 3,
+    "explanation": "S, T के भाई P की पत्नी है, इसलिए S, T की भाभी (Sister-in-law) है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "643bfeea4dba",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. Office : Clerk :: Site : ?",
+    "options": [
+      "Servant/नौकर",
+      "Shopkeeper/दुकानदार",
+      "Teacher/शिक्षक",
+      "Engineer/अभियंता"
+    ],
+    "answer": 4,
+    "explanation": "कार्यालय में लिपिक काम करता है, वैसे ही साइट पर अभियंता काम करता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "a4ddd04436c1",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Kamal remembers that his birthday is before 24th April. His mother remembers that his birthday is after 22nd April. On which date of April, is Kamal's birthday?",
+    "options": [
+      "25",
+      "24",
+      "22",
+      "23"
+    ],
+    "answer": 4,
+    "explanation": "24 से पहले और 22 के बाद केवल 23 तारीख आती है।",
+    "topic": "Age Problems"
+  },
+  {
+    "id": "063295ec6674",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? 17 : 69 :: ? : 109 :: 21 : 85",
+    "options": [
+      "40",
+      "27",
+      "37",
+      "31"
+    ],
+    "answer": 2,
+    "explanation": "संख्या में 4 से गुणा करके 1 जोड़ने पर अगली संख्या प्राप्त होती है, 27*4+1=109 होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "b866ded4842d",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series? 6, 16, 36, 76, ?, 316",
+    "options": [
+      "156",
+      "152",
+      "168",
+      "146"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 10, 20, 40, 80 के गुणज में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a90826cd51ad",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "An accurate clock shows 2 o' clock in the afternoon. Through how many degrees will the hour hand rotate when the clock shows 6 o' clock in the evening on the same day?",
+    "options": [
+      "120°",
+      "125°",
+      "130°",
+      "135°"
+    ],
+    "answer": 1,
+    "explanation": "2 बजे से 6 बजे तक 4 घंटे होते हैं, और 1 घंटे में 30 डिग्री घूमती है, तो 4*30=120 डिग्री।",
+    "topic": "Clock"
+  },
+  {
+    "id": "b33680355c06",
+    "video": "49yLcFdMP8Y",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'what where how' is written as 'aa dd ff'; 'where there that' is written as 'dd zz pp' and 'which what here' is written as 'ff kk ll'. How is 'how' written in that language?",
+    "options": [
+      "aa",
+      "kk",
+      "zz",
+      "ff"
+    ],
+    "answer": 1,
+    "explanation": "तुलना करने पर 'how' का कोड 'aa' निकलता है।",
+    "topic": "Coding-Decoding"
   }
 ]
