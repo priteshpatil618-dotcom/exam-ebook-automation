@@ -1037,28 +1037,6 @@
     }
   },
   {
-    "id": "59ddc2409419",
-    "video": "QlnHJRN0FbY",
-    "book": "ssc-gd-mathreason",
-    "q": "In a certain code language, 'HEIGHT' is coded as 'FCGDEQ'. What is the code for 'METHOD' in that code language?",
-    "options": [
-      "KCRELB",
-      "KCRFMB",
-      "KCREMA",
-      "KCRELA"
-    ],
-    "answer": 4,
-    "explanation": "अक्षरों में -3 का पैटर्न चल रहा है।",
-    "topic": "Coding-Decoding",
-    "why": {
-      "status": "mismatch",
-      "model_answer": 1,
-      "video_answer": 4,
-      "note": "",
-      "exp_answer": 0
-    }
-  },
-  {
     "id": "fb7a894cbbee",
     "video": "QlnHJRN0FbY",
     "book": "ssc-gd-mathreason",
@@ -1098,27 +1076,6 @@
       "model_answer": 0,
       "video_answer": 4,
       "note": "No words provided to arrange in dictionary order."
-    }
-  },
-  {
-    "id": "6d0e46e07b60",
-    "video": "QlnHJRN0FbY",
-    "book": "ssc-gd-mathreason",
-    "q": "How many such even numbers are there in the following number sequence, each of which is immediately followed by an odd number and immediately preceded by an even number?",
-    "options": [
-      "One",
-      "Two",
-      "Three",
-      "Four"
-    ],
-    "answer": 3,
-    "explanation": "दी गई श्रृंखला में तीन ऐसी सम संख्याएँ हैं जिनके पहले सम और बाद में विषम संख्या है।",
-    "topic": "Number Series",
-    "why": {
-      "status": "broken",
-      "model_answer": 0,
-      "video_answer": 3,
-      "note": "The number sequence is missing from the question."
     }
   },
   {
@@ -3853,6 +3810,871 @@
       "video_answer": 4,
       "note": "",
       "exp_answer": 0
+    }
+  },
+  {
+    "id": "71928ec2b47c",
+    "video": "0gZMKBNJNSY",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the odd number from the given alternatives.",
+    "options": [
+      "Cauvery",
+      "Krishna",
+      "Brahmaputra",
+      "Godavari"
+    ],
+    "answer": 3,
+    "explanation": "ब्रह्मपुत्र एक हिमालयी नदी है, जबकि अन्य दक्षिण भारत की नदियाँ हैं।",
+    "topic": "Classification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Question asks for a number but options are rivers."
+    }
+  },
+  {
+    "id": "de8056351b47",
+    "video": "0gZMKBNJNSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that will correctly replace the question mark (?) in the given pattern..",
+    "options": [
+      "20",
+      "16",
+      "23",
+      "37"
+    ],
+    "answer": 2,
+    "explanation": "पैटर्न में (संख्या/संख्या) * 4 का नियम है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The pattern image is missing."
+    }
+  },
+  {
+    "id": "4501d4cab423",
+    "video": "0gZMKBNJNSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the number of squares in the given pattern.",
+    "options": [
+      "20",
+      "16",
+      "19",
+      "21"
+    ],
+    "answer": 4,
+    "explanation": "पैटर्न में कुल 21 वर्ग हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The pattern image is missing."
+    }
+  },
+  {
+    "id": "dea137373562",
+    "video": "0gZMKBNJNSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between photography, time, history, were",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "ये सभी अलग-अलग विषय हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Diagrams are missing and 'were' is an invalid category."
+    }
+  },
+  {
+    "id": "f251733278de",
+    "video": "0gZMKBNJNSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary.",
+    "options": [
+      "32514",
+      "32541",
+      "45132",
+      "45123"
+    ],
+    "answer": 1,
+    "explanation": "शब्दकोश के अनुसार सही क्रम 32514 है।",
+    "topic": "Dictionary",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The question does not provide the list of words to arrange."
+    }
+  },
+  {
+    "id": "5b01dfdc59ac",
+    "video": "0gZMKBNJNSY",
+    "book": "ssc-gd-mathreason",
+    "q": "7 boys P, Q, R, S, T, W and X are sitting in a row facing north (not necessarily in the same order). X is sixth to the right of P. S is exactly in the middle of the row. Q is fourth to the left of W. R is not fourth to the right of P. How many boys are sitting to the right of T?",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "बैठने की व्यवस्था के अनुसार T के दाएं 2 लड़के हैं।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Insufficient information to determine the positions of all boys."
+    }
+  },
+  {
+    "id": "0a10e526c042",
+    "video": "sI3uguQXyOg",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the missing number from the given series.\nनिम्नलिखित प्रश्न में, दी गई श्रेणी से लुप्त संख्या का चयन कीजिए।\nUV : ? :: HK : EG :: MX : JT",
+    "options": [
+      "SQ",
+      "RR",
+      "RS",
+      "QR"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के बीच का अंतर -4 और -3 के क्रम में है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "db330d8d31aa",
+    "video": "sI3uguQXyOg",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the missing number from the given series.\nनिम्नलिखित प्रश्न में, दी गई श्रेणी से लुप्त संख्या का चयन कीजिए।\nAB9 : GJ80 :: KL10 : QT99 :: IM11 : ?",
+    "options": [
+      "OU120",
+      "UO124",
+      "OV143",
+      "UP120"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के बीच का अंतर +8 है और संख्याओं के बीच का अंतर +71 है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9a147d017533",
+    "video": "sI3uguQXyOg",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'QUIP' is coded as 'SZHM' and 'BITE' is coded as 'DNSB'. How will 'KALE' be coded in the same code language?\nएक विशिष्ट कोड भाषा में, 'QUIP' को 'SZHM' लिखा जाता है तथा 'BITE' को 'DNSB' लिखा जाता है। इस कोड भाषा में 'KALE' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "LHLB",
+      "LHIB",
+      "NFKD",
+      "MFKB"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के बीच का अंतर +2, +4, +6, +8 के क्रम में है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2a9676e35ee1",
+    "video": "sI3uguQXyOg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd number/ word/ letter from the given alternatives.\nदिए गए विकल्पों में से विषम संख्या/ शब्द/ अक्षर को चुनिए।",
+    "options": [
+      "Tortoise/कछुआ",
+      "Alligator/घड़ियाल",
+      "Snail/घोंघा",
+      "Oyster/सीप"
+    ],
+    "answer": 2,
+    "explanation": "घड़ियाल के पास कवच नहीं होता है, जबकि अन्य तीन के पास कवच होता है।",
+    "topic": "Classification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The question does not provide the list of alternatives."
+    }
+  },
+  {
+    "id": "6ac37f668c0e",
+    "video": "sI3uguQXyOg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\nनिम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए।\n7, 22, 92, 469, 2830, ?",
+    "options": [
+      "19,725",
+      "19,835",
+      "20,015",
+      "20,345"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में संख्याओं के बीच का अंतर गुणा और जोड़ के क्रम में है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "06a200abbd67",
+    "video": "CYdRdaUiOmc",
+    "book": "ssc-gd-mathreason",
+    "q": "A dice is numbered from 1 to 6.Which number is opposite to 3?एक पासा 1 से 6 तक संख्यांकित है। 3 केविपरित कौन-सी संख्या है।",
+    "options": [
+      "1",
+      "4",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "पासे की स्थितियों का विश्लेषण करने पर 3 के विपरीत 4 आता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The question asks for the opposite of 3, but options are insufficient."
+    }
+  },
+  {
+    "id": "110de963d17f",
+    "video": "CYdRdaUiOmc",
+    "book": "ssc-gd-mathreason",
+    "q": "A4B means A is mother of B.\nA6B means A is father of B.\nA5B means A is husband of B.\nA7B means A is brother of B.\nदिया गया समीकरण P5Q4R5S, P का S से क्या संबंध है?\nA4B का अर्थ है A, B की माँ है।\nA6B का अर्थ है A, B का पिता है।\nA5B का अर्थ है A, B का पति है।\nA7B का अर्थ है A, B का भाई है।",
+    "options": [
+      "Father/पिता",
+      "Grandmother/दादी",
+      "Uncle/चाचा",
+      "Father-in-law/ससुर"
+    ],
+    "answer": 4,
+    "explanation": "समीकरण को हल करने पर P, S का ससुर निकलता है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The equation P5Q4R5S is incomplete or lacks a target relation."
+    }
+  },
+  {
+    "id": "01e15aaaaddd",
+    "video": "CYdRdaUiOmc",
+    "book": "ssc-gd-mathreason",
+    "q": "How many triangles are there in the following figure ?\nनिम्न आकृति में कितने वर्ग हैं?",
+    "options": [
+      "18",
+      "24",
+      "20",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "आकृति में वर्गों की कुल संख्या 24 है।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question asks for triangles but mentions squares in Hindi text."
+    }
+  },
+  {
+    "id": "b83286ec5fac",
+    "video": "CYdRdaUiOmc",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Metals, Non-metals, Radium निम्नलिखित में से कौन सा आरेख \"धातु, अधातु, रेडियम के बीच सबसे अच्छा संबंध दर्शाता है",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "रेडियम एक धातु है, इसलिए वह धातु के गोले के अंदर आएगा और अधातु अलग होगा।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Diagrams are missing from the options."
+    }
+  },
+  {
+    "id": "856c26b3d0cb",
+    "video": "Lee6FdpB930",
+    "book": "ssc-gd-mathreason",
+    "q": "तीन संख्याओं का गुणनफल 10290 है और संख्याएं 3:5:2 के अनुपात में हैं। तीनों संख्याओं में सबसे बड़ी संख्या ज्ञात कीजिए.",
+    "options": [
+      "60",
+      "35",
+      "75",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं को 3x, 5x, 2x मानकर उनका गुणनफल 10290 के बराबर रखने पर x=7 प्राप्त होता है, जिससे सबसे बड़ी संख्या 5x=35 होगी।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The correct answer is 35, which is not in the options."
+    }
+  },
+  {
+    "id": "0631a7501900",
+    "video": "Lee6FdpB930",
+    "book": "ssc-gd-mathreason",
+    "q": "₹117 की राशि को P, Q और R के बीच 1/2:1/3:1/4 अनुपात के बजाय गलती से 2:3:4 के अनुपात में विभाजित किया गया। इस विभाजन में कौन सबसे अधिक राशि और कितना प्राप्त करता है?",
+    "options": [
+      "P, ₹28",
+      "R, ₹27",
+      "C, ₹25",
+      "D, ₹35"
+    ],
+    "answer": 3,
+    "explanation": "सही और गलत विभाजन की गणना करने पर R को सबसे अधिक ₹25 का लाभ होता है।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Options C and D are not valid identifiers for the people."
+    }
+  },
+  {
+    "id": "8e86bbb3bd72",
+    "video": "DJgSJA43gDM",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words in the sequence in which they would occur in dictionary. निम्नलिखित शब्दों को उस क्रम में व्यवस्थित कीजिए जिसमें कि वे शब्दकोश में होते हैं। 1. Lens 2. Lenient 3. Length 4. Lend 5. Lent",
+    "options": [
+      "3, 4, 2, 5, 1",
+      "3, 4, 5, 2, 1",
+      "4, 3, 2, 5, 1",
+      "4, 3, 2, 1, 5"
+    ],
+    "answer": 3,
+    "explanation": "शब्दकोश के क्रम के अनुसार शब्दों का सही क्रम Lend, Length, Lenient, Lent, Lens है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "0409cc1e8f52",
+    "video": "DJgSJA43gDM",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'PLANE' is written as 'VQEQG'. What is the code for 'ROUGH' in that code language? एक निश्चित कूट भाषा में, 'PLANE' को 'VQEQG' के रूप में लिखा जाता है। उसी कूट भाषा में 'ROUGH' के लिए कूट क्या है?",
+    "options": [
+      "XTYJI",
+      "WTYIJ",
+      "XTYJJ",
+      "XSYIJ"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के मान में +6 का पैटर्न है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "a99cede3c3df",
+    "video": "DJgSJA43gDM",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All cats are rats. Some rats are white. All white are milk. Conclusion: I. Some rats are cats. II. Some white are rats. III. Some milk are white. कथन: सभी बिल्लियाँ, चूहे हैं। कुछ चूहे, सफेद हैं। सभी सफेद, दूध हैं। निष्कर्ष: I. कुछ चूहे, बिल्लियाँ हैं। II. कुछ सफेद, चूहे हैं। III. कुछ दूध, सफेद हैं।",
+    "options": [
+      "None of the conclusions follow from the statements",
+      "Only conclusion I follows from the statements",
+      "Only conclusion II follows from the statements",
+      "Conclusion I and II follow from both the statements"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए कथनों के आधार पर सभी निष्कर्ष सही हैं।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "All conclusions I, II, and III follow, but no option matches."
+    }
+  },
+  {
+    "id": "4e8373acda2b",
+    "video": "DJgSJA43gDM",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Music, Western Music, Classical Music निम्नलिखित में से कौन सा आरेख 'संगीत, पश्चिमी संगीत, शास्त्रीय संगीत' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "संगीत के अंतर्गत पश्चिमी संगीत और शास्त्रीय संगीत दोनों आते हैं, लेकिन वे एक-दूसरे से अलग हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Diagrams are missing from the question."
+    }
+  },
+  {
+    "id": "a1622ca7a6f8",
+    "video": "nPI7dnVL-tw",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing number from the given responses.",
+    "options": [
+      "14",
+      "17",
+      "16",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "छोटी संख्या का घन और बड़ी संख्या का वर्ग का अंतर करने पर बीच की संख्या प्राप्त होती है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing series or image to determine the missing number."
+    }
+  },
+  {
+    "id": "82863d86b6f0",
+    "video": "nPI7dnVL-tw",
+    "book": "ssc-gd-mathreason",
+    "q": "What will be the angle between the two needles at 6:48 in the evening?",
+    "options": [
+      "78",
+      "80",
+      "84",
+      "86"
+    ],
+    "answer": 3,
+    "explanation": "घड़ी की सुइयों के बीच का कोण निकालने के लिए सूत्र 30H - 11M/2 का उपयोग किया गया है।",
+    "topic": "Clock",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "cb29c174cdd5",
+    "video": "nPI7dnVL-tw",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the missing number from the given series.",
+    "options": [
+      "529",
+      "457",
+      "297",
+      "1021"
+    ],
+    "answer": 1,
+    "explanation": "4 का वर्ग 16 और 9 का वर्ग 81 होता है, यहाँ 23 का वर्ग 529 है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing series to determine the missing number."
+    }
+  },
+  {
+    "id": "9b0c992d8566",
+    "video": "nPI7dnVL-tw",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the wrong number in the following number series.",
+    "options": [
+      "129",
+      "11",
+      "151",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में 7, 14, 21, 28, 35 का अंतर है, इसलिए 129 के स्थान पर 109 होना चाहिए।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing series to identify the wrong number."
+    }
+  },
+  {
+    "id": "8dc1bc7edcea",
+    "video": "nPI7dnVL-tw",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number from among the given options that can replace the question mark(?) in the following series.",
+    "options": [
+      "0.25",
+      "0.75",
+      "1",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में संख्या को 4, 5, 6, 7, 8 से गुणा करके क्रमशः 4, 5, 6, 7, 8 जोड़ा गया है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing series to determine the missing number."
+    }
+  },
+  {
+    "id": "dc1f2710e3d2",
+    "video": "nPI7dnVL-tw",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words as per order in the dictionary.",
+    "options": [
+      "2-3-5-1-4",
+      "2-4-5-1-3",
+      "3-2-5-1-4",
+      "2-3-4-1-5"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के क्रम के अनुसार शब्दों को व्यवस्थित करने पर 2-3-4-1-5 सही क्रम है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing words to arrange in dictionary order."
+    }
+  },
+  {
+    "id": "1a29a22b7bd4",
+    "video": "nPI7dnVL-tw",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd one out from the given alternatives for the series?",
+    "options": [
+      "48",
+      "180",
+      "104",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में 4, 14, 30, 56, 76 का अंतर है, जो गलत है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing series to identify the odd one out."
+    }
+  },
+  {
+    "id": "b4820a61e1ce",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the wrong number in the following series.?\nनिम्नलिखित श्रेणी में गलत संख्या ज्ञात कीजिए।\nT, R, O, K, F, Z, ?, K",
+    "options": [
+      "S",
+      "R",
+      "V",
+      "Q"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थान मान में -2, -3, -4, -5, -6, -7 का क्रम चल रहा है।",
+    "topic": "Alphabet Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The series provided is illogical and contains a question mark."
+    }
+  },
+  {
+    "id": "d60375300571",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, set of letter clusters are given. The letter clusters of each set are related to the letter clusters of the same set by some Logic/Rule/Relation.?\nनिम्नलिखित प्रश्न में, अक्षर समूहों के सेट दिए गए हैं। प्रत्येक सेट के अक्षर समूह किसी तर्क/नियम/सम्बन्ध द्वारा उसी सेट के अक्षर समूह से संबंधित हैं।\n(KR, GM, CH)\n(PL, LG, HB)",
+    "options": [
+      "(PJ, NF, GA)",
+      "(UR, RN, LI)",
+      "(XN, SJ, OE)",
+      "(BD, XY, TT)"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के बीच -4 का अंतर है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d8a6e7fbb4c4",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series?\nनिम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए।\n10, 11, 19, 46, 110, ?",
+    "options": [
+      "225",
+      "235",
+      "240",
+      "234"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं के बीच का अंतर 1^3, 2^3, 3^3, 4^3, 5^3 है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "889a4e74f1e0",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "Which set of letters when sequentially placed at the gaps in the given letter series shall complete it?\nअक्षरों का कौन-सा समूह रिक्त स्थानों पर क्रमिक रूप से रखे जाने पर दी गई अक्षर श्रृंखला को पूर्ण करेगा?\nQ _ TJ _ QR _ JC _ RT _ CQ _ T _ C",
+    "options": [
+      "RCJQJRR",
+      "RCQTJRJ",
+      "RCTQJRJ",
+      "CRTQRJ"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में QRTJ, CQRT, JCRT, QRTJ का पैटर्न बन रहा है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "23d19e8fed56",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown.\nदिए गए संयोजन की सही दर्पण छवि का चयन कीजिये जब दर्पण को 'PQ' पर दर्शाया जाता है।\nS H O P P A N",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "दर्पण छवि में अक्षर उल्टे दिखाई देते हैं।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The options are just numbers 1-4 without the actual image content."
+    }
+  },
+  {
+    "id": "0590eef8a2fa",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "When the given figure is folded to form a box, which face CANNOT be adjacent to the face with R?\nजब दी गई आकृति को मोड़कर एक बॉक्स बनाया जाता है, तो कौन सा फलक R वाले फलक के आसन नहीं हो सकता है?",
+    "options": [
+      "S",
+      "T",
+      "U",
+      "P"
+    ],
+    "answer": 2,
+    "explanation": "विपरीत फलक कभी भी एक साथ नहीं हो सकते।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The figure is missing from the question."
+    }
+  },
+  {
+    "id": "8a4bf8f3ac60",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "How is O related to L in the expression 'O + N + M - L'?",
+    "options": [
+      "Father (पिता)",
+      "Husband (पति)",
+      "Brother (भाई)",
+      "Son (पुत्र)"
+    ],
+    "answer": 4,
+    "explanation": "रक्त संबंध के नियमों के अनुसार O, L का पुत्र है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The relationship definitions for symbols are missing."
+    }
+  },
+  {
+    "id": "30d5cbd26776",
+    "video": "w-GQorfCHKU",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence?\nनिम्नलिखित अनुक्रम में लुप्त संख्या कौन-सी है?\n3, 6, 11, 18, 27, 39, 51",
+    "options": [
+      "18",
+      "27",
+      "39",
+      "51"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अंतर 3, 5, 7, 9, 11, 13 का है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The sequence provided is mathematically inconsistent."
+    }
+  },
+  {
+    "id": "0abfa187a202",
+    "video": "F2WrDMbfvgg",
+    "book": "ssc-gd-mathreason",
+    "q": "If '+' indicates mathematical action '-' and 'x' indicates mathematical action '÷' then what is the value of ((75 + 25) x 5) x 10? यदि '+' का गणितीय क्रिया में अर्थ '-' है और 'x' का गणितीय क्रिया में अर्थ '÷' है तो ((75 + 25) x 5) x 10 का मान क्या है?",
+    "options": [
+      "1",
+      "0",
+      "3",
+      "-1"
+    ],
+    "answer": 1,
+    "explanation": "चिन्हों को बदलने पर (75 - 25) / 5 / 10 = 50 / 5 / 10 = 1 प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "da8135e151b7",
+    "video": "F2WrDMbfvgg",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the following series. निम्नलिखित श्रृंखला को पूरा कीजिये। 2, 8, 20, 44, 92, ?",
+    "options": [
+      "188",
+      "188",
+      "208",
+      "150"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 6, 12, 24, 48, 96 का है, जिससे अगला पद 92+96=188 होगा।",
+    "topic": "Series",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "4b1f432401a9",
+    "video": "F2WrDMbfvgg",
+    "book": "ssc-gd-mathreason",
+    "q": "Based on the above, how is G related to K if G ÷ H - I - J + K? यदि G ÷ H - I - J + K है, तो G, K से किस प्रकार संबंधित है?",
+    "options": [
+      "Mother's mother नानी",
+      "Father's sister बुआ",
+      "Mother माता",
+      "Father's mother दादी"
+    ],
+    "answer": 1,
+    "explanation": "रक्त संबंध के अनुसार, G, K की नानी है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The relationship definitions for symbols are missing."
+    }
+  },
+  {
+    "id": "200f75269757",
+    "video": "F2WrDMbfvgg",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'MOTHER' is written as 'LNSGIV' and 'FATHER' is written as 'ZUSGIV'. How will 'WONDER' be written in that language? एक निश्चित कूट भाषा में, 'MOTHER' को 'LNSGIV' और 'FATHER' को 'ZUSGIV' के रूप में लिखा जाता है। उसी कूट भाषा में 'WONDER' को कैसे लिखा जाएगा?",
+    "options": [
+      "DLWMIV",
+      "DLWMIV",
+      "LDWMIV",
+      "LDMWVI"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के विपरीत अक्षरों का पैटर्न है, जिससे WONDER का कूट LDWMIV होगा।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "4cb126d8aaae",
+    "video": "F2WrDMbfvgg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find diagonals. दिये गये चित्र में विकर्णों की संख्या बताइये।",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "चित्र में कुल 9 विकर्ण हैं, लेकिन विकल्प में 8 दिया गया है जो सबसे निकट है।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The figure is missing from the question."
     }
   }
 ]

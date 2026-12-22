@@ -4529,5 +4529,728 @@
     "model_answer": 2,
     "video_answer": 2,
     "note": ""
+  },
+  "08007bf27ae7": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "8a6276a619d0": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "9d2a8ab6adaa": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "709f62ad7e71": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "6c6e0051f112": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "23c066b09d6a": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "3eb25a6150c0": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "7f9e2a06207a": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "10c7aa5a97fb": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "71928ec2b47c": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "Question asks for a number but options are rivers."
+  },
+  "99df3854e98a": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "de8056351b47": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The pattern image is missing."
+  },
+  "e298ca364e0a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "4501d4cab423": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The pattern image is missing."
+  },
+  "dea137373562": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Diagrams are missing and 'were' is an invalid category."
+  },
+  "52ba64407841": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "f251733278de": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "The question does not provide the list of words to arrange."
+  },
+  "5b01dfdc59ac": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Insufficient information to determine the positions of all boys."
+  },
+  "6213cd73ef37": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "b1082db9c38c": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "0a10e526c042": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "ae3865cb141a": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "ec49022e2bab": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "ff2eb7a74ac5": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "ec09fa219486": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "0750001ab2c8": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "db330d8d31aa": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "a3cfa59d104d": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "8b6cbab1cb33": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "9a147d017533": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "d8a5a0a187cd": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "4b3abaf8c798": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "2a9676e35ee1": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The question does not provide the list of alternatives."
+  },
+  "6ac37f668c0e": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "8158e84a9ca8": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "06a200abbd67": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The question asks for the opposite of 3, but options are insufficient."
+  },
+  "4246d84d015f": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "fcb9c7b83e41": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "724b18ecae29": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "110de963d17f": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The equation P5Q4R5S is incomplete or lacks a target relation."
+  },
+  "e006b66ac136": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "fccf2a4373e8": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "301c487e2e39": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "5602e4ad638c": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "2683894ba57d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "9eb8019e6dcd": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "e6ac8a731687": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "01e15aaaaddd": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Question asks for triangles but mentions squares in Hindi text."
+  },
+  "73d0bbf19e8f": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "571c4af48622": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "e60d9504d58b": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "39e27b974ed8": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b83286ec5fac": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Diagrams are missing from the options."
+  },
+  "5fb8559d59bc": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "f415cf6d2fca": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "856c26b3d0cb": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The correct answer is 35, which is not in the options."
+  },
+  "0631a7501900": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "Options C and D are not valid identifiers for the people."
+  },
+  "6e6a9f99e897": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "b19f9fa681a7": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "e7736ee04d39": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "0fc9531e42eb": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "3b5834cc41ac": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "3f10a26d0936": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "bb98ab8f5866": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "6099f73f8062": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "7baa76674085": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "bf8e9559c81c": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "ce2dfa739b72": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "0f0c5a153e48": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "8e86bbb3bd72": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "7ae8727f3ba5": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "259da014abda": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "0409cc1e8f52": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "a99cede3c3df": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "All conclusions I, II, and III follow, but no option matches."
+  },
+  "4e8373acda2b": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Diagrams are missing from the question."
+  },
+  "22c9cfa793e8": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "65c5eb7f1199": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "a1622ca7a6f8": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing series or image to determine the missing number."
+  },
+  "f42c7388a6d2": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "82863d86b6f0": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "e944fccde024": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "cb29c174cdd5": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing series to determine the missing number."
+  },
+  "b60b147500cf": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "bb211846d602": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "9b0c992d8566": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing series to identify the wrong number."
+  },
+  "8dc1bc7edcea": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Missing series to determine the missing number."
+  },
+  "dc1f2710e3d2": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Missing words to arrange in dictionary order."
+  },
+  "1a29a22b7bd4": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "Missing series to identify the odd one out."
+  },
+  "166aa16def82": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "a5105d6f9978": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "b4820a61e1ce": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "The series provided is illogical and contains a question mark."
+  },
+  "d60375300571": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "d8a6e7fbb4c4": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "889a4e74f1e0": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "80b3ad22f32e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "23d19e8fed56": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The options are just numbers 1-4 without the actual image content."
+  },
+  "0590eef8a2fa": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The figure is missing from the question."
+  },
+  "7b7fdfbbe8e4": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "78651b7b9a6b": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "a9eac55f795f": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "8a4bf8f3ac60": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "The relationship definitions for symbols are missing."
+  },
+  "5e4c8a994529": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "30d5cbd26776": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The sequence provided is mathematically inconsistent."
+  },
+  "5a52e9321303": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "669ff123e52b": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "feca1d32ce7b": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "7faf273b9e7e": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "d0e3244b3ee2": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "b8b31368c7e7": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "8bc3d2f57d21": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "4eaef89fd522": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "612a043c4c07": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 4
+  },
+  "d1b43af2c3e4": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "4b1f432401a9": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "The relationship definitions for symbols are missing."
+  },
+  "4cb126d8aaae": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "The figure is missing from the question."
+  },
+  "464619ef589d": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
   }
 }
