@@ -8,163 +8,227 @@
     "why": "sawal me English shabd"
   },
   "67034968451b": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "eda467100fae": {
-    "tries": 4,
+    "tries": 5,
     "why": "options me English shabd"
   },
   "0fc6e130876f": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "d3ead5fc3881": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "6f26eec9ab4d": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "b8508a63404a": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "1ae42b0d6975": {
-    "tries": 3,
+    "tries": 4,
     "why": "options repeat"
   },
   "607f0ed8838f": {
-    "tries": 3,
+    "tries": 4,
     "why": "numbers badle"
   },
   "c82d40efaea3": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "4dd8b6915f7b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "a13dafefd215": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "b148a9d81e29": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "c5109612335f": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "1ab7ab71e408": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "34a99f5c0beb": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
-  "c34482815eed": {
-    "tries": 2,
-    "why": "sawal me English shabd"
-  },
-  "5113233fb850": {
-    "tries": 2,
-    "why": "sawal me English shabd"
-  },
-  "4127624969e4": {
-    "tries": 2,
-    "why": "arth: Source asks for odd word/letter, Marathi asks for odd number."
-  },
   "548d8c2d433b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "bdbe2fcde30d": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "b33680355c06": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "b866ded4842d": {
-    "tries": 2,
-    "why": "arth: Source asks for missing term, Marathi asks for wrong term."
+    "tries": 3,
+    "why": "arth: मराठीत चुकीचे पद ऐवजी गहाळ पद असावे"
   },
   "7f0f6b9129f3": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "3eeb674652bc": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "c2bbdd8e95c1": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "07e3c8e5544c": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "fdd19ca3512b": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "7d625aa058f2": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "9eba831d863f": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
-  "1216d64c7fe0": {
-    "tries": 1,
-    "why": "arth: विधाने मधील पहिली ओळ चुकीची आहे, मांजर मांजर नाही असे लिहिले आहे."
-  },
   "25c2cbcf321f": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "d9fbe4728374": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "5651f2029ed2": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "1b1ef3e0edfb": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "beb6a9b9a86d": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
   },
   "ac3c167439c8": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "2c434f320659": {
-    "tries": 1,
-    "why": "arth: Marathi options use Hindi direction names instead of Marathi equivalents"
+    "tries": 2,
+    "why": "arth: Option 1 translation mismatch: source uses South-East, Marathi uses South-East."
   },
   "dadb35c9d488": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "a8eb345400bf": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "d4e1abd6b4d4": {
+    "tries": 2,
+    "why": "sawal Devanagari me nahi"
+  },
+  "affa0beac83b": {
     "tries": 1,
     "why": "sawal Devanagari me nahi"
+  },
+  "3f61ba645c45": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "2620d8ad4dec": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "e6aa18464707": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "b9a664cf3520": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "96cf934065a0": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "64a543157d6c": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "65b32520211c": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "419a9e028d45": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "9af436229a3e": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "535623bdb5f8": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "d3547c4a871f": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "e3728de3c84b": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "84aa6c304b91": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "e385b7f0dde8": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "6b0441cebf21": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "2eed8c225908": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "e88d85655c36": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "a01b66e356f6": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "9191ab32c69c": {
+    "tries": 1,
+    "why": "arth: Marathi options use Hindi words for body parts"
   }
 }

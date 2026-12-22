@@ -3022,5 +3022,837 @@
       "video_answer": 4,
       "note": ""
     }
+  },
+  {
+    "id": "0c327304c4ef",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation \"Tiger, buffalo, animals\"\nनिम्नलिखित में से कौन सा आरेख \"बाघ, भैंस, पशु\" बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "बाघ और भैंस दोनों पशु हैं, इसलिए वे पशु के बड़े घेरे के अंदर दो अलग-अलग घेरे होंगे।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The options are just numbers without the corresponding diagrams."
+    }
+  },
+  {
+    "id": "ce69de56c4d5",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "11 : 130 :: 7 : 58 :: 15 : ?",
+    "options": [
+      "234",
+      "216",
+      "224",
+      "234"
+    ],
+    "answer": 1,
+    "explanation": "संख्या का वर्ग करके उसमें 9 जोड़ा गया है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "d4aa920150b9",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "If 'HONEY' is coded as '72' and 'JAGGERY' is coded as '80', then how will 'SUGAR' be coded?\nयदि 'HONEY' को '72' के रूप में तथा 'JAGGERY' को '80' के रूप में कूटबद्ध किया जाता है, तो 'SUGAR' को किस प्रकार कूटबद्ध किया जाएगा?",
+    "options": [
+      "76",
+      "71",
+      "73",
+      "67"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के स्थान मान का योग करके उसे अक्षरों की संख्या से गुणा किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fe06e0e999a0",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "COMPETE : OCETPME :: EXTREME : ?",
+    "options": [
+      "EMXEERT",
+      "RTXEEME",
+      "XEEMRTE",
+      "XERTMEE"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के स्थान को आपस में बदलकर कोड बनाया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c4896f14db86",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "34, 56, 76, 94, 110, ?",
+    "options": [
+      "124",
+      "120",
+      "118",
+      "116"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के अंतर में -2 का पैटर्न है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c2c44bf54e2d",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "EN : YM :: DP : XK :: ? : DJ",
+    "options": [
+      "JS",
+      "JQ",
+      "HP",
+      "KQ"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के विपरीत वर्णमाला के स्थान और -6 का पैटर्न है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "deb702045319",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। SUGAR : 11 :: PILOT : 12 :: HOTEL : ?",
+    "options": [
+      "15",
+      "12",
+      "10",
+      "19"
+    ],
+    "answer": 3,
+    "explanation": "शब्द के अक्षरों के मानों का योग करके उसे 6 से भाग देने पर उत्तर प्राप्त होता है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "52c25b49bb0d",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the MIRROR image of the following question figure. निम्नलिखित प्रश्न आकृति का दर्पण प्रतिबिंब ज्ञात कीजिए। INSOMNIA",
+    "options": [
+      "IИƧOWИI∀",
+      "IИƧOWИI∀",
+      "∀IИWOƧИI",
+      "IИƧOWИI∀"
+    ],
+    "answer": 4,
+    "explanation": "दर्पण प्रतिबिंब में अक्षर उल्टे हो जाते हैं और क्रम भी बदल जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "8dd1310f9cd8",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "What would be the symbol on the opposite side of '≠' if the given sheet is folded to form a cube? यदि दी गई शीट को एक घन बनाने के लिए मोड़ा जाए तो '≠' के विपरीत फलक पर कौन-सा प्रतीक होगा",
+    "options": [
+      "μ",
+      "%",
+      "∞",
+      "¥"
+    ],
+    "answer": 2,
+    "explanation": "पासे को मोड़ने पर % और ≠ एक-दूसरे के विपरीत होंगे।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The image/sheet layout is missing to determine the cube faces."
+    }
+  },
+  {
+    "id": "b343069cadaa",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that can replace the question mark (?). उस संख्या का चयन करें, जो प्रश्न चिह्न (?) के स्थान पर आएगा। 199 = 18, 267 = 19, 456 = 26, तो 678 = ?",
+    "options": [
+      "55",
+      "52",
+      "50",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "पहली दो संख्याओं का गुणा करके तीसरी संख्या जोड़ने पर उत्तर प्राप्त होता है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e8b6f9c556fe",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "How many question figure are there in the given figure?",
+    "options": [
+      "51",
+      "52",
+      "53",
+      "NONE"
+    ],
+    "answer": 4,
+    "explanation": "दी गई आकृति में कुल 56 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing image reference for the question."
+    }
+  },
+  {
+    "id": "2dc10573a86f",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the alternative which resembles the mirror-image of the given word.\nENDURANCE",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "दर्पण प्रतिबिंब में अक्षर उल्टे दिखाई देते हैं और क्रम भी बदल जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing image reference for the mirror image."
+    }
+  },
+  {
+    "id": "d0b3fc271414",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "A + B means 'A is the father of B'\nA - B means 'A is the wife of B'\nA * B means 'A is the brother of B'\nA + B means 'A is the mother of B'\nउपरोक्त के आधार पर, यदि 'G + H * I - J + K' है, तो G, K से किस प्रकार सम्बंधित है?",
+    "options": [
+      "Mother's mother",
+      "Father's sister",
+      "Mother",
+      "Father's mother"
+    ],
+    "answer": 1,
+    "explanation": "दी गई जानकारी के अनुसार, G, K की नानी है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Contradictory definitions for '+' operator provided."
+    }
+  },
+  {
+    "id": "5227f198ab89",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets.\n(26, 15, 48)",
+    "options": [
+      "(46, 65, 110)",
+      "(46, 85, 110)",
+      "(48, 65, 110)",
+      "(76, 65, 110)"
+    ],
+    "answer": 1,
+    "explanation": "पहले दो संख्याओं के अंकों का योग करके उनका गुणा करने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Number Set",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "No logical pattern matches the provided options."
+    }
+  },
+  {
+    "id": "8350690be8d0",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\nCPG : PGC :: TJM : JMT",
+    "options": [
+      "UQC : QCU",
+      "UQK : QKV",
+      "UQK : QUK",
+      "UQK : KQU"
+    ],
+    "answer": 1,
+    "explanation": "इस प्रश्न में अक्षरों के स्थान को आपस में बदला गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "a5b59948ff3f",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '-' and '+' are interchanged and 'x' and '+' are interchanged?\n9 + 56 - 8 * 4 / 9 = ?",
+    "options": [
+      "58",
+      "57",
+      "59",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "चिह्नों को बदलने और BODMAS नियम का पालन करने पर उत्तर 58 आता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Equation syntax is unclear and operators are ambiguous."
+    }
+  },
+  {
+    "id": "415eeeae0391",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct alternative to indicate the sequential order of the following rivers of India. (North to South)",
+    "options": [
+      "1-3-2-5-4",
+      "1-3-4-1-5",
+      "2-3-4-1-5",
+      "4-2-3-5-1"
+    ],
+    "answer": 4,
+    "explanation": "भारत की नदियों का उत्तर से दक्षिण क्रम गंगा, नर्मदा, गोदावरी, कृष्णा और कावेरी है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing list of rivers to order."
+    }
+  },
+  {
+    "id": "2f7c7254fa0e",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। 15, 32, 99, 400, ?",
+    "options": [
+      "1595",
+      "1805",
+      "2005",
+      "2205"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में प्रत्येक पद को 2, 3, 4, 5 से गुणा करके क्रमशः 2, 3, 4, 5 जोड़ा गया है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "577f4a4b3dcb",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "साध्यता को पूर्ण कीजिए। 365 : 1100 :: ? : 1352 :: 336 : 1013",
+    "options": [
+      "449",
+      "447",
+      "458",
+      "441"
+    ],
+    "answer": 2,
+    "explanation": "संख्या को 3 से गुणा करके 5 जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b4699895194b",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "साध्यता को पूर्ण कीजिए। ? : 669 :: 1284 : 645 :: 436 : 221",
+    "options": [
+      "1330",
+      "1339",
+      "1340",
+      "1332"
+    ],
+    "answer": 4,
+    "explanation": "संख्या को 2 से भाग देकर 3 जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "8adb1667ff41",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित में से कौन सा आरेख 'फूल, गुलाब, कमल' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "गुलाब और कमल दोनों फूल हैं, इसलिए वे फूल के अंदर दो अलग-अलग वृत्त के रूप में होंगे।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The options are just numbers without the corresponding diagrams."
+    }
+  },
+  {
+    "id": "1deee4abfe76",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 'P+Q' का अर्थ है P, Q की पत्नी है,\n'P*Q' का अर्थ है P, Q का पुत्र है,\n'P-Q' का अर्थ है P, Q का पति है,\n'P÷Q' का अर्थ है P, Q की माता है,\nयदि 'B+D+C-A' है, तो B का 'A' से क्या संबंध है?",
+    "options": [
+      "Father पिता",
+      "Son पुत्र",
+      "Brother भाई",
+      "Uncle चाचा"
+    ],
+    "answer": 3,
+    "explanation": "दिए गए संबंधों के आधार पर B, D का पति है, D, C का पति है और C, A की माता है। अतः B, A का भाई है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The relationship chain B+D+C-A is logically inconsistent with the definitions."
+    }
+  },
+  {
+    "id": "72b644dbbf4f",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Mind, Bipolar, and Schizophrenia\nनिम्नलिखित में से कौन सा आरेख 'मन, द्विध्रुवी और सिज़ोफ्रेनिया' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "द्विध्रुवी और सिज़ोफ्रेनिया दोनों मानसिक विकार हैं जो मन से संबंधित हैं, लेकिन वे एक-दूसरे से अलग हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The options are just numbers without the corresponding diagrams."
+    }
+  },
+  {
+    "id": "9be5d0f91bc7",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series\nअक्षरों के उस संयोजन का चयन करें जिन्हें दी गई श्रृंखला के रिक्त स्थानों में क्रमिक रूप से रखने पर श्रृंखला पूरी हो जाएगी\n_ M _ R E _ H _ F M H _ _ M _ R H",
+    "options": [
+      "H M R R G H",
+      "H M M R R H",
+      "M M R R M H",
+      "H M H R G M"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला को 4-4 के समूहों में विभाजित करने पर 'HMRE' का पैटर्न बनता है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "32dc4d48f560",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 437 means 'They are playing' and 245 means 'We read books'. Which of the following is the code for 'Light is blue'?\nएक निश्चित कोड भाषा में, 437 का अर्थ है 'They are playing' और 245 का अर्थ है 'We read books'. 'Light is blue' के लिए निम्नलिखित में से कौन सा कूट है?",
+    "options": [
+      "435",
+      "524",
+      "534",
+      "546"
+    ],
+    "answer": 2,
+    "explanation": "दिए गए विकल्पों में से केवल 524 ही ऐसा कोड है जिसमें कोई भी अंक पहले दिए गए कोड 437 और 245 में मौजूद नहीं है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The provided options do not contain the correct code for the query."
+    }
+  },
+  {
+    "id": "8d962e6330e9",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "If RGAD is coded as 41718, then how would MIRK be coded?\nयदि RGAD को 41718 के रूप में कोडित किया जाता है, तो MIRK को कैसे कोडित किया जाएगा?",
+    "options": [
+      "1118913",
+      "1115913",
+      "1118921",
+      "1117924"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के वर्णमाला क्रम को उल्टा करके लिखा गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The logic for the code is not consistent with the provided options."
+    }
+  },
+  {
+    "id": "da6e92aebaf0",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the odd one out from the following:\nनिम्नलिखित में से विषम को पहचानिए:\n1. Mitochondria\n2. Ribosome\n3. Chloroplast\n4. Nucleus",
+    "options": [
+      "Mitochondria",
+      "Ribosome",
+      "Chloroplast",
+      "Nucleus"
+    ],
+    "answer": 2,
+    "explanation": "राइबोसोम सबसे अलग है क्योंकि यह एकमात्र झिल्ली रहित अंगक है, जबकि अन्य सभी दोहरी झिल्ली वाले अंगक हैं।",
+    "topic": "Classification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "All options are organelles; there is no clear odd one out."
+    }
+  },
+  {
+    "id": "335723da5b39",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following pairs of years have identical calendars?\nनिम्नलिखित में से किस वर्ष के युग्मों के कैलेंडर समान हैं?",
+    "options": [
+      "1912 and 1923",
+      "1917 and 1923",
+      "1921 and 1925",
+      "1918 and 1924"
+    ],
+    "answer": 2,
+    "explanation": "जिन वर्षों के बीच विषम दिनों की संख्या शून्य होती है, उनके कैलेंडर समान होते हैं। 1917 और 1923 के बीच विषम दिनों की संख्या शून्य है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "None of the provided pairs have identical calendars."
+    }
+  },
+  {
+    "id": "81fcdd6ec3ae",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the word which cannot be formed using the letters of the given word. निम्न प्रश्न में, उस शब्द का चयन कीजिए जिसे दिए गए शब्द के अक्षरों का प्रयोग करके नहीं बनाया जा सकता। TELEGRAPHICALLY",
+    "options": [
+      "Telegram",
+      "Leather",
+      "Telpher",
+      "Petrale"
+    ],
+    "answer": 4,
+    "explanation": "दिए गए शब्द में 'P' अक्षर नहीं है, इसलिए 'Petrale' शब्द नहीं बनाया जा सकता।",
+    "topic": "Word Formation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "All options can be formed from the letters of the word."
+    }
+  },
+  {
+    "id": "8476a435e99e",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the term that will come next in the following series. निम्नलिखित श्रृंखला में आने वाले अगले शब्द का चयन करें।",
+    "options": [
+      "54",
+      "45",
+      "49",
+      "53"
+    ],
+    "answer": 1,
+    "explanation": "दी गई तालिका में, संख्याओं का गुणनफल और फिर उसी संख्या को घटाने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The series is missing from the question text."
+    }
+  },
+  {
+    "id": "4e92afcb4f0b",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 7, 9, 12, 17, 24, 35, ?",
+    "options": [
+      "47",
+      "48",
+      "52",
+      "49"
+    ],
+    "answer": 2,
+    "explanation": "दी गई श्रृंखला में अभाज्य संख्याओं को जोड़ने का तर्क है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "91717c19bb85",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "In a row Sindhu is 15th from front end and Madhu is 10th from back end. If they interchange their positions there are 5 persons between Sindhu and Madhu. Total number of persons in the row? एक पंक्ति में सिन्धु आगे से 15वें स्थान पर और मधु पीछे से 10वें स्थान पर है। यदि वे अपने स्थानों को परस्पर बदल लेते हैं तब सिन्धु और मधु के बीच 5 व्यक्ति होते हैं। पंक्ति में कुल व्यक्तियों की संख्या कितनी है?",
+    "options": [
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "कुल व्यक्तियों की संख्या निकालने के लिए (सिन्धु का नया स्थान + मधु का पुराना स्थान - 1) का उपयोग किया जाता है।",
+    "topic": "Ranking",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ffd6feb99a45",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "सात व्यक्ति B, C, D, I, J, K और L एक वृत्ताकार मेज के चारों ओर मेज के केंद्र की ओर अभिमुख होकर बैठे हैं। J के दायें से चौथे स्थान पर बैठा है। B के बांये से गिनने पर B और C के बीच केवल दो व्यक्ति बैठे हैं। D, K के बांये से तीसरे स्थान पर बैठा है। L, K और C का निकटतम पड़ोसी है। L के बांये से गिनती करने पर L और I के बीच कितने व्यक्ति हैं?",
+    "options": [
+      "One",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "answer": 4,
+    "explanation": "दी गई जानकारी के अनुसार, L के बांये से गिनती करने पर L और I के बीच 4 व्यक्ति हैं।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The question is incomplete regarding the position of J."
+    }
+  },
+  {
+    "id": "558fe7c4e90d",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए विकल्पों में से लुप्त संख्या ज्ञात करें।",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक आकृति में, ऊपर की संख्या को नीचे की संख्या से विभाजित करने पर प्राप्त भागफल को बीच की संख्या से विभाजित करने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The figure/diagram is missing."
+    }
+  },
+  {
+    "id": "84e9fd8e3ee9",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित श्रृंखला में आने वाले अगले शब्द का चयन करें।",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": 4,
+    "explanation": "दी गई श्रृंखला में, नीचे की संख्याओं का गुणनफल ऊपर की संख्या के बराबर है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The question is missing the series to be completed."
+    }
+  },
+  {
+    "id": "a32ee89edcf4",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "सात व्यक्ति A, B, C, D, E, F और G एक सीधी पंक्ति में उत्तर दिशा के सम्मुख बैठे हैं। A बाएं से दूसरे स्थान पर बैठा है। A और C के बीच केवल तीन व्यक्ति बैठे हैं और D, A का निकटतम पड़ोसी है। B, D का निकटतम पड़ोसी है और E, C का निकटतम पड़ोसी नहीं है। सबसे दाएं ओर कौन बैठा है?",
+    "options": [
+      "D",
+      "E",
+      "G",
+      "F"
+    ],
+    "answer": 4,
+    "explanation": "दी गई जानकारी के अनुसार, पंक्ति का क्रम E, A, D, B, C, G, F है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fef69ad8bcde",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "सात व्यक्ति A, B, C, D, E, F और G एक सीधी पंक्ति में उत्तर दिशा के सम्मुख बैठे हैं। A बाएं से दूसरे स्थान पर बैठा है। A और C के बीच केवल दो व्यक्ति बैठे हैं। D और F के बीच केवल तीन व्यक्ति बैठे हैं और D, A का निकटतम पड़ोसी है। E, C का निकटतम पड़ोसी नहीं है। सबसे दाएं ओर कौन बैठा है?",
+    "options": [
+      "D",
+      "E",
+      "G",
+      "F"
+    ],
+    "answer": 4,
+    "explanation": "दी गई जानकारी के अनुसार, पंक्ति का क्रम E, A, D, B, C, G, F है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "5d0a305719a4",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1. बैंकों को इन इलाकों में मोबाइल एटीएम तैनात करने चाहिए। 2. बैंकों को उन एटीएम को बंद कर देना चाहिए जिनमें नियमित रूप से समस्याएं आती हैं।",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both follows",
+      "Neither follows"
+    ],
+    "answer": 1,
+    "explanation": "समस्या का समाधान मोबाइल एटीएम तैनात करना है, न कि एटीएम को बंद करना।",
+    "topic": "Course of Action",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "18c9daf4313f",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?, निम्नलिखित में से कौन सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 64, 125, 216, 343, 512, ......",
+    "options": [
+      "1000",
+      "1331",
+      "1728",
+      "829"
+    ],
+    "answer": 4,
+    "explanation": "यह 4, 5, 6, 7, 8 के घनों की श्रृंखला है, इसलिए अगला पद 9 का घन 729 होगा।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
   }
 ]

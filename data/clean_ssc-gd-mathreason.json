@@ -7217,5 +7217,1251 @@
     "answer": 3,
     "explanation": "कंगारू की आवाज को चोर्टल कहा जाता है।",
     "topic": "Analogy"
+  },
+  {
+    "id": "affa0beac83b",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "FAST : JDUU :: SLOW : WOQX :: JUMP : ?",
+    "options": [
+      "XNOQ",
+      "QXON",
+      "NXOQ",
+      "NOXQ"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर में +4, +3, +4, +3 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "bfb99baeb4c7",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "44, 42, 38, 36, 32, 30, 26, 24, ?",
+    "options": [
+      "23",
+      "22",
+      "18",
+      "20"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में -2, -4, -2, -4 का पैटर्न है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "c6efebbf807b",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "During his morning Surya Namaskar, Anuj was facing east. He turned 45° in a counter-clockwise direction and then 135° in a clockwise direction. In which direction is Anuj facing now?\nअनुज सुबह सूर्य नमस्कार के दौरान पूर्व के सम्मुख था। वह वामावर्त दिशा में 45° और फिर दक्षिणावर्त दिशा में 135° में मुड़ा। अब अनुज किस दिशा के सम्मुख है?",
+    "options": [
+      "पूर्व",
+      "पश्चिम",
+      "दक्षिण",
+      "उत्तर"
+    ],
+    "answer": 3,
+    "explanation": "अनुज पहले पूर्व की ओर था, फिर 45° वामावर्त और 135° दक्षिणावर्त मुड़ने पर वह दक्षिण दिशा में होगा।",
+    "topic": "Direction Sense"
+  },
+  {
+    "id": "3f61ba645c45",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "Sound : Ear :: Fragrance : ?\nध्वनि : कान :: खुशबू : ?",
+    "options": [
+      "Thought (सोच)",
+      "Nose (नाक)",
+      "Smell (गंध)",
+      "Feel (महसूस)"
+    ],
+    "answer": 2,
+    "explanation": "कान से ध्वनि सुनी जाती है, नाक से खुशबू ली जाती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "2620d8ad4dec",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "ON : NPMO :: IN : HJMO :: TO : ?",
+    "options": [
+      "AT : CDUV",
+      "GO : ARED",
+      "TO : SUNP",
+      "DO : ACMN"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर के लिए -1 और +1 का पैटर्न है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b79f729e9f4a",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "1296, 6, 216, 36, 36, ?, 6",
+    "options": [
+      "48",
+      "216",
+      "96",
+      "144"
+    ],
+    "answer": 2,
+    "explanation": "यह एक एकांतर श्रृंखला है जहाँ प्रत्येक पद को 6 से गुणा किया गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "604ad50cca36",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "13, 16, 22, 31, 43, ?",
+    "options": [
+      "58",
+      "48",
+      "57",
+      "55"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में +3, +6, +9, +12, +15 का अंतर है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a1a94b3978fa",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "Just as 'fast' relates to 'airplane', in the same way, [something] relates to 'slow'.\nजैसे 'तेज' 'हवाई जहाज' से संबंधित है उसी तरह 'मंद' से संबंधित है..............",
+    "options": [
+      "Walking (चलना)",
+      "Exercise (व्यायाम)",
+      "Running (दौड़ना)",
+      "Bullock cart (बैलगाड़ी)"
+    ],
+    "answer": 4,
+    "explanation": "हवाई जहाज तेज होता है, बैलगाड़ी मंद होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "6a9b152bdb19",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. Some mobiles are watches. II. No watch is laptop.\nConclusion: I. No laptop is mobile. II. Some laptops are not watches.\nकथन: I. कुछ मोबाइल, घड़ी हैं। II. कोई भी घड़ी, लैपटॉप नहीं है।\nनिष्कर्ष: I. कोई भी लैपटॉप, मोबाइल नहीं है। II. कुछ लैपटॉप, घड़ी नहीं हैं।",
+    "options": [
+      "None of the conclusions follow.",
+      "Only conclusion I follow.",
+      "Both conclusions I and II follow.",
+      "Only conclusion II follow."
+    ],
+    "answer": 4,
+    "explanation": "निष्कर्ष II सही है क्योंकि कोई भी घड़ी लैपटॉप नहीं है, इसलिए कुछ लैपटॉप घड़ी नहीं हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "6d771cfd9696",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'BLUE' is coded as '1542' and 'ABLE' is coded as '1745'. What is the code for 'A' in the given code language?\nएक निश्चित कूट भाषा में, 'BLUE' को '1542' लिखा जाता है और 'ABLE' को '1745' लिखा जाता है। दी गई कूट भाषा में 'A' के लिए कूट क्या है?",
+    "options": [
+      "7",
+      "1",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "दोनों शब्दों में समान अक्षरों के कूट की तुलना करने पर A का मान 7 निकलता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "69b1628bd5df",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "If 'q' stands for '+', 'y' stands for '-', 'z' stands for '÷' and 'p' stands for 'x', then the value of: 21 q 5 p 2 y 21 z 3\nयदि 'q' का अर्थ '+', 'y' का अर्थ '-', 'z' का अर्थ '÷' है और 'p' का अर्थ 'x' है, तो इसका मान है:",
+    "options": [
+      "24",
+      "31",
+      "35",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "चिह्नों को बदलने और BODMAS नियम का पालन करने पर मान 24 आता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "e1994a232866",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "A # B means 'A is the sister of B'.\nA @ B means 'A is the son of B'.\nA & B means 'A is the father of B'.\nA % B means 'A is the mother of B'.\nयदि W & Q # T & Y @ M % K, तो Q, K से किस प्रकार संबंधित है?",
+    "options": [
+      "Father's sister (पिता की बहन)",
+      "Sister (बहन)",
+      "Father's mother (पिता की माता)",
+      "Mother's sister (माता की बहन)"
+    ],
+    "answer": 1,
+    "explanation": "W, Q का पिता है, Q, T की बहन है, T, Y का पिता है, Y, M का बेटा है, M, K की माँ है। अतः Q, K की बुआ (पिता की बहन) है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "0b51a37c2e78",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "Three of the following are alike in some way and the fourth one is odd, then find the odd word?\nनिम्नलिखित में से तीन किसी न किसी प्रकार से समान हैं और चौथा एक विषम है, तो वह विषम शब्द ज्ञात करें?",
+    "options": [
+      "Polyester (पॉलिस्टर)",
+      "Cotton (सूती)",
+      "Terylene (टेरिलीन)",
+      "Nylon (नायलॉन)"
+    ],
+    "answer": 2,
+    "explanation": "सूती प्राकृतिक है, जबकि अन्य कृत्रिम हैं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "124ca01dfc67",
+    "video": "3XT4YcmRT48",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct option that indicates the arrangement of the following words in a logical and meaningful order.\nनिम्नलिखित शब्दों को तार्किक और सार्थक क्रम में व्यवस्थित करने वाले सही विकल्प का चयन करें।\n1. सीनियर सेकेंडरी स्कूल\n2. प्राइमरी स्कूल\n3. सेकेंडरी स्कूल\n4. किंडरगार्टन\n5. कॉलेज",
+    "options": [
+      "4, 2, 3, 1, 5",
+      "4, 3, 2, 5, 1",
+      "2, 3, 4, 3, 1, 5",
+      "4, 3, 2, 1, 5"
+    ],
+    "answer": 1,
+    "explanation": "सही क्रम किंडरगार्टन, प्राइमरी स्कूल, सेकेंडरी स्कूल, सीनियर सेकेंडरी स्कूल और फिर कॉलेज है।",
+    "topic": "Logical Order"
+  },
+  {
+    "id": "e4d2bcd96e20",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "एक निश्चित कोड भाषा में, 'NAME' को '2473' और 'MEND' को '7642' के रूप में कोडित किया गया है। दी गई कोड भाषा में 'D' के लिए कोड क्या है?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "NAME और MEND में अक्षरों के कोड की तुलना करने पर D का कोड 6 प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "0e90332df8ea",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित में से विषम को पहचानिए।",
+    "options": [
+      "Godavari (गोदावरी)",
+      "Krishna (कृष्णा)",
+      "Kaveri (कावेरी)",
+      "Yamuna (यमुना)"
+    ],
+    "answer": 4,
+    "explanation": "यमुना उत्तर भारत की नदी है, जबकि अन्य तीन दक्षिण भारत की नदियाँ हैं।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "e6aa18464707",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "सबसे तार्किक अनुक्रम का चयन कीजिए: Cell -> Tissue -> Organ -> Organ System (कोशिका -> ऊतक -> अंग -> अंग तंत्र)",
+    "options": [
+      "अंग -> कोशिका -> ऊतक -> अंग तंत्र",
+      "Cell -> Organ -> Tissue -> Organ System",
+      "Cell -> Tissue -> Organ -> Organ System",
+      "Tissue -> Cell -> Organ -> Organ System"
+    ],
+    "answer": 3,
+    "explanation": "कोशिकाएं मिलकर ऊतक बनाती हैं, ऊतक मिलकर अंग बनाते हैं और अंग मिलकर अंग तंत्र बनाते हैं।",
+    "topic": "Logical Sequence"
+  },
+  {
+    "id": "22b8ca601919",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि दिए गए कूट में A = 26, B = 25, ..., Z = 1 हो, तो DOG का कूट क्या होगा?",
+    "options": [
+      "23, 12, 20",
+      "23, 15, 20",
+      "22, 12, 20",
+      "23, 12, 19"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के विपरीत वर्णमाला के स्थान का मान लेने पर DOG का कोड 23, 12, 20 प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b9a664cf3520",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "121 x 242, 242 x 363, 363 x 484, ________",
+    "options": [
+      "484 x 505",
+      "484 x 605",
+      "484 x 585",
+      "484 x 5050"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पद में 121 जोड़ने पर अगला पद प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "96cf934065a0",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "H28, K38, N53, Q73, ?",
+    "options": [
+      "T98",
+      "T93",
+      "S98",
+      "S91"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में +3 और संख्याओं में +10, +15, +20, +25 का अंतर है।",
+    "topic": "Series"
+  },
+  {
+    "id": "64a543157d6c",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "FHVQ, IJSO, LLPM, ONMK, ?",
+    "options": [
+      "RPJI",
+      "RPKJ",
+      "ROJI",
+      "QPJI"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में -3 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "65b32520211c",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "एक निश्चित कोड भाषा में, 'open the door' को 'wu ko tn' के रूप में कोडित किया जाता है और 'door is solid' को 'ko gk mb' के रूप में कोडित किया जाता है। दी गई भाषा में 'door' को कैसे कोडित किया जाएगा?",
+    "options": [
+      "tn",
+      "ko",
+      "gk",
+      "wu"
+    ],
+    "answer": 2,
+    "explanation": "दोनों वाक्यों में 'door' और 'ko' कॉमन है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "edcc93fcb066",
+    "video": "23AsNyZcRV8",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 21 जुलाई 1999 को बुधवार था, तो 21 नवंबर 1999 को कौन सा दिन था?",
+    "options": [
+      "Sunday (रविवार)",
+      "Monday (सोमवार)",
+      "Friday (शुक्रवार)",
+      "Thursday (गुरुवार)"
+    ],
+    "answer": 1,
+    "explanation": "जुलाई से नवंबर तक के दिनों की गणना करने पर 4 विषम दिन प्राप्त होते हैं, बुधवार में 4 जोड़ने पर रविवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "388883fe741d",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। A9B, B125C, C49D, D729E, ?",
+    "options": [
+      "E121F",
+      "D122G",
+      "E36F",
+      "G221H"
+    ],
+    "answer": 1,
+    "explanation": "अक्षर अनुक्रम A, B, C, D, E है और संख्या अनुक्रम (1+2)^2=9, (2+3)^3=125, (3+4)^2=49, (4+5)^3=729, (5+6)^2=121 है।",
+    "topic": "Series"
+  },
+  {
+    "id": "c11e2a645a61",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 9 : 729 :: 11 : ?",
+    "options": [
+      "1024",
+      "112",
+      "1331",
+      "991"
+    ],
+    "answer": 3,
+    "explanation": "यहाँ 9 का घन 729 है, इसलिए 11 का घन 1331 होगा।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "54b2798f0fb7",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 4704 : 336 :: 2590 : ?",
+    "options": [
+      "188",
+      "185",
+      "158",
+      "180"
+    ],
+    "answer": 2,
+    "explanation": "4704 को 14 से भाग देने पर 336 प्राप्त होता है, इसी प्रकार 2590 को 14 से भाग देने पर 185 प्राप्त होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "a6af74815e2d",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "How many such even numbers are there each of which is immediately preceded by an odd number and also immediately followed by an odd number? ऐसी कितनी सम संख्याएँ हैं जिनमें से प्रत्येक के ठीक पहले एक विषम संख्या है और ठीक बाद भी एक विषम संख्या है? (बाएं) 9 6 7 8 2 5 7 3 2 5 8 6 2 7 5 4 9 2 4 7 3 8 5 (दाएं)",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "दी गई श्रृंखला में 4 ऐसी सम संख्याएँ हैं जिनके आगे और पीछे विषम संख्याएँ हैं।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "356b19e7aca8",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: 1) All women are girls. 2) Some girls are painters. Conclusion: I. All girls are women. II. Some women are painters. कथन: 1) सभी महिलाएँ, लड़कियाँ हैं। 2) कुछ लड़कियाँ, चित्रकार हैं। निष्कर्ष: I. सभी लड़कियाँ, महिलाएँ हैं। II. कुछ महिलाएँ, चित्रकार हैं।",
+    "options": [
+      "Only conclusion I follows",
+      "Both conclusion I and II follows",
+      "Neither conclusion I nor II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार दोनों निष्कर्ष गलत हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "419a9e028d45",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? कौन सा विकल्प, दिए गए शब्दों के सही क्रम को दर्शाता है जैसा कि अंग्रेजी शब्दकोश में दिखाई देंगे? 1. Season 2. Seating 3. Sense 4. Sealed 5. Seize",
+    "options": [
+      "1, 4, 2, 5, 3",
+      "4, 1, 2, 5, 3",
+      "4, 1, 2, 3, 5",
+      "4, 2, 1, 5, 3"
+    ],
+    "answer": 2,
+    "explanation": "अंग्रेजी शब्दकोश के अनुसार शब्दों का सही क्रम 4, 1, 2, 5, 3 है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "234fe14819ca",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "'Cold' has the same relationship to 'refrigerator' as 'hot' has to......... 'ठंडे' का 'रेफ्रिजरेटर' से वही संबंध है, जो 'गर्म' का......... से है।",
+    "options": [
+      "Air conditioner",
+      "Fire",
+      "Grinder",
+      "Oven"
+    ],
+    "answer": 4,
+    "explanation": "रेफ्रिजरेटर ठंडा करता है, उसी प्रकार ओवन गर्म करता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "ba2b82378df4",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. उस समूह का चयन करें जिसमें संख्याएँ उसी प्रकार संबंधित हैं जैसे कि निम्नलिखित समूह की संख्याएँ संबंधित हैं। (10, 5, 20) (14, 7, 28)",
+    "options": [
+      "(48, 24, 58)",
+      "(54, 18, 72)",
+      "(22, 11, 44)",
+      "(33, 11, 44)"
+    ],
+    "answer": 3,
+    "explanation": "पहली संख्या में से दूसरी संख्या घटाकर उसे 4 से गुणा करने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "3f0bd11ef21c",
+    "video": "CdIaHgxi8Iw",
+    "book": "ssc-gd-mathreason",
+    "q": "If a 'cooler' is called 'food', 'food' is called a 'rose', a 'rose' is called a 'restaurant', and a 'restaurant' is called 'naughty', then what will a man eat? यदि 'कूलर' को 'भोजन' कहा जाता है, 'भोजन' को 'गुलाब' कहा जाता है, 'गुलाब' को 'रेस्टोरेंट' कहा जाता है, और 'रेस्टोरेंट' को 'नटखट' कहा जाता है, तो आदमी क्या खाएगा",
+    "options": [
+      "Cooler",
+      "Rose",
+      "Mischievous",
+      "Restaurant"
+    ],
+    "answer": 2,
+    "explanation": "आदमी भोजन खाता है और भोजन को गुलाब कहा गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "031754fb978d",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\n5, 12, ?, 96, 285, 852",
+    "options": [
+      "33",
+      "56",
+      "27",
+      "48"
+    ],
+    "answer": 1,
+    "explanation": "इस श्रृंखला में प्रत्येक पद को 3 से गुणा करके 3 घटाया गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "9af436229a3e",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd one out of the given options.\n1. rushed\n2. fast pace\n3. hurried\n4. slow pace",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "दौड़ा-दौड़ी, तीव्र गति और हड़बड़ी का अर्थ तेजी से है, जबकि मंदगति का अर्थ धीमा है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "a7428f18ab1b",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Ram is taller than Geetha. Vimala is taller than Ram but shorter than Meenu. Bindu is taller than Geetha but shorter than Ram. Who among the given people is the shortest?",
+    "options": [
+      "Rama",
+      "Bindu",
+      "Vimala",
+      "Geetha"
+    ],
+    "answer": 4,
+    "explanation": "दी गई जानकारी के अनुसार, गीता सबसे छोटी है।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "fd9cef57f9f0",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd one out of the given options.\n1. 109\n2. 561\n3. 127\n4. 307",
+    "options": [
+      "109",
+      "561",
+      "127",
+      "307"
+    ],
+    "answer": 2,
+    "explanation": "अन्य विकल्पों के अंकों का योग 10 है, जबकि 561 के अंकों का योग 12 है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "64d792f6b0f9",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\n7 : 4096 :: 6 : ? :: 4 : 1",
+    "options": [
+      "242",
+      "246",
+      "243",
+      "245"
+    ],
+    "answer": 3,
+    "explanation": "इस प्रश्न में (संख्या-3)^(संख्या-1) का तर्क लगाया गया है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "535623bdb5f8",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\nSMELL : ROSE :: WISDOM : ?",
+    "options": [
+      "Reading",
+      "Information",
+      "Experience",
+      "Money"
+    ],
+    "answer": 3,
+    "explanation": "जैसे गुलाब से महक आती है, वैसे ही अनुभव से बुद्धि प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "2d7be0e88de2",
+    "video": "4b9chk43_0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series?\n5, 11, 24, 51, ?",
+    "options": [
+      "108",
+      "106",
+      "104",
+      "102"
+    ],
+    "answer": 2,
+    "explanation": "इस श्रृंखला में प्रत्येक पद को 2 से गुणा करके उसमें 1, 1, 1, 1 जोड़ा गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "f26090d383e2",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। AZ12, BY23, CX34, DW45, ?",
+    "options": [
+      "EV56",
+      "EU56",
+      "EV57",
+      "EW56"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में +1 की वृद्धि हो रही है और संख्याओं में +11 की वृद्धि हो रही है।",
+    "topic": "Series"
+  },
+  {
+    "id": "d3547c4a871f",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए शब्दों को शब्दकोश में आने वाले क्रम के अनुसार व्यवस्थित कीजिए। 1. Crisis 2. Crime 3. Critic 4. Cricket 5. Cringle",
+    "options": [
+      "42531",
+      "32514",
+      "42513",
+      "32541"
+    ],
+    "answer": 3,
+    "explanation": "शब्दों को वर्णमाला के क्रम में व्यवस्थित करने पर 42513 सही क्रम है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "e3728de3c84b",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि जनवरी का 12वां दिन बृहस्पतिवार से चार दिन पहले है, तो माह का 21वां दिन कौन-सा होगा?",
+    "options": [
+      "Tuesday/मंगलवार",
+      "Friday/शुक्रवार",
+      "Saturday/शनिवार",
+      "Monday/सोमवार"
+    ],
+    "answer": 1,
+    "explanation": "12 तारीख को बृहस्पतिवार से 4 दिन पहले यानी गुरुवार है, तो 16 तारीख को गुरुवार होगा और 21 तारीख को मंगलवार होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "84aa6c304b91",
+    "video": "8A4kUXjKANo",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: कुछ पेंट किताब हैं। सभी किताबें पेंसिल हैं। निष्कर्ष: I. कुछ पेंट पेंसिल हैं। II. कोई पेंसिल किताब नहीं है।",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": 3,
+    "explanation": "कथन के अनुसार कुछ पेंट पेंसिल हैं, इसलिए निष्कर्ष I सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "6e9da2e74e04",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\nनिम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए।\n44, 22, 32, 16, ?",
+    "options": [
+      "26",
+      "20",
+      "21",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में पहले 2 से भाग दिया गया है और फिर 10 जोड़ा गया है। इसी पैटर्न का पालन करते हुए 16 में 10 जोड़ने पर 26 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "06ea370b7528",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\nनिम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए।\n34, 62, 118, 230, ?",
+    "options": [
+      "500",
+      "300",
+      "454",
+      "800"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अंतर का दोगुना किया जा रहा है। 230 में 224 जोड़ने पर 454 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "83f1ca308af2",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\nनिम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए।\nBPK, DMO, FJS, HGW, ?",
+    "options": [
+      "DJA",
+      "BAD",
+      "JDA",
+      "HJD"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में पहले अक्षर में +2, दूसरे में -2 और तीसरे में +4 का पैटर्न चल रहा है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "e385b7f0dde8",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements:\nI. All deer are lions.\nII. Some swans are deer.\nIII. Some lions are elephants.\nConclusion:\nI. Some deer are lions.\nII. Some swans are elephants.\nकथन:\nI. सभी हिरण, शेर हैं।\nII. कुछ हंस, हिरण हैं।\nIII. कुछ शेर, हाथी हैं।\nनिष्कर्ष:\nI. कुछ हिरण, शेर हैं।\nII. कुछ हंस, हाथी हैं।",
+    "options": [
+      "Only (I) follows",
+      "Only (II) follows",
+      "Either (I) or (II) follows",
+      "Neither (I) or (II) follows"
+    ],
+    "answer": 1,
+    "explanation": "कथन के अनुसार सभी हिरण शेर हैं, इसलिए कुछ हिरण शेर होंगे। हंस और हाथी के बीच कोई सीधा संबंध नहीं है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "6b0441cebf21",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the related word from the given alternatives.\nदिए गए विकल्पों में से संबंधित शब्द का चयन कीजिए।\nNeedle : Sewing :: Screw : ?\nसुई : सिलाई :: बरमा : ?",
+    "options": [
+      "Digging खोदना",
+      "Sawing देखना",
+      "Feeding खिलाना",
+      "Drilling वेधन"
+    ],
+    "answer": 4,
+    "explanation": "सुई का उपयोग सिलाई के लिए किया जाता है, उसी प्रकार बरमा (स्क्रू) का उपयोग ड्रिलिंग (वेधन) के लिए किया जाता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7ded4c8db2e9",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy.\nसादृश्यता को पूर्ण कीजिए।\n23 : ? :: 77 : 145 :: 545 : 1081",
+    "options": [
+      "37",
+      "47",
+      "39",
+      "31"
+    ],
+    "answer": 1,
+    "explanation": "पैटर्न में संख्या का दोगुना करके 9 घटाया गया है। 23*2-9 = 37।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "94b2ca7a2dcf",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '+' and '-' are interchanged and 'x' and '÷' are interchanged?\nनिम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा, यदि '+' और '-' को परस्पर बदल दिया जाए तथा 'x' और '÷' को परस्पर बदल दिया जाए?\n12 + 432 x 16 - 28 ÷ 9 = ?",
+    "options": [
+      "225",
+      "237",
+      "224",
+      "238"
+    ],
+    "answer": 2,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण 12 - 432 ÷ 16 + 28 * 9 बनता है, जिसे हल करने पर 237 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "d4a70efbd0f4",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "The position(s) of how many letters will remain unchanged if all the letters in the word 'FEATURE' are arranged in English alphabetical order from right to left?\nयदि 'FEATURE' शब्द के सभी अक्षरों को अंग्रेजी वर्णमाला क्रम में दाएं से बाएं व्यवस्थित किया जाए तो कितने अक्षरों की स्थिति अपरिवर्तित रहेगी?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "answer": 4,
+    "explanation": "FEATURE को वर्णमाला क्रम में दाएं से बाएं व्यवस्थित करने पर कोई भी अक्षर अपनी मूल स्थिति में नहीं रहता है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "1a1298d4d265",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "If the 7th day of a month is three days earlier than Friday, what day will it be on the 20th day of the month?\nयदि किसी महीने की 7 तारीख, शुक्रवार से तीन दिन पहले पड़ती है, तो उसी महीने की 20 तारीख को कौन-सा दिन होगा?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Sunday",
+      "Wednesday"
+    ],
+    "answer": 1,
+    "explanation": "7 तारीख को मंगलवार है, इसलिए 20 तारीख (20-7=13, 13/7=6 शेष) को मंगलवार में 6 दिन जोड़ने पर सोमवार प्राप्त होता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "c1e9aaeeab5d",
+    "video": "o7pwvH-7OYk",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\nनिम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए।\n7 12 16 30 34 66 70 ?",
+    "options": [
+      "136",
+      "138",
+      "142",
+      "140"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में पहले संख्या का दोगुना करके 6 जोड़ा गया है, फिर अगली संख्या में 4 जोड़ा गया है। 66 का दोगुना 132 और उसमें 6 जोड़ने पर 138 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "681b0a51332f",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Pick the odd one out: विषम विकल्प चुनें: 1. 43 - 52 2. 67 - 76 3. 89 - 96 4. 35 - 44",
+    "options": [
+      "43 - 52",
+      "67 - 76",
+      "89 - 96",
+      "35 - 44"
+    ],
+    "answer": 3,
+    "explanation": "अन्य सभी विकल्पों में संख्याओं के बीच का अंतर 9 है, जबकि 89 और 96 के बीच का अंतर 7 है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "2eed8c225908",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary. दिए गए शब्दों को शब्दकोश में दर्शाए क्रमानुसार व्यवस्थित कीजिये- 1. Rumoured 2. Rudimen 3. Rumanian 4. Royalties 5. Rigorous",
+    "options": [
+      "5, 4, 2, 1, 3",
+      "5, 4, 2, 3, 1",
+      "4, 5, 2, 3, 1",
+      "4, 5, 2, 1, 3"
+    ],
+    "answer": 2,
+    "explanation": "शब्दकोश के अनुसार शब्दों को व्यवस्थित करने पर सही क्रम 5, 4, 2, 3, 1 होगा।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "fda044f60539",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. उस समुच्चय का चयन कीजिये जिसमें संख्याएं उसी तरह से संबंधित हैं जैसे कि निम्नलिखित समुच्चय की संख्याएं हैं। (10, 18, 38)",
+    "options": [
+      "(12, 22, 46)",
+      "(14, 12, 8)",
+      "(4, 12, 22)",
+      "(18, 6, 14)"
+    ],
+    "answer": 1,
+    "explanation": "दी गई संख्या में (a*2)+b=c का तर्क लागू होता है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "e88d85655c36",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Pick the odd one out: विषम विकल्प चुनें: 1. BDHN 2. ZAEJ 3. WYCI 4. HJNT",
+    "options": [
+      "BDHN",
+      "ZAEJ",
+      "WYCI",
+      "HJNT"
+    ],
+    "answer": 2,
+    "explanation": "अन्य सभी विकल्पों में अक्षरों के बीच का अंतर +6, +4, +6 है, जबकि ZAEJ में यह अंतर अलग है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "41fc8ae886c0",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that represents the letters that when placed from left to right in the blanks below will complete the given series. नीचे दिए गए रिक्त स्थानों में बाईं ओर से दाईं ओर रखे जाने वाले उन अक्षरों का चयन कीजिये जो दी गई अक्षर श्रृंखला को पूरा करेंगे। P _ _ H _ _ CE _ ZP _ EH _",
+    "options": [
+      "HZCZPEC",
+      "CEZPHCZ",
+      "ZCHPZCE",
+      "EPZCHEC"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला को पूरा करने के लिए CEZPHCZ अक्षरों का समूह सही है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "a01b66e356f6",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'planes get going' is coded as 'pn lm pg', and 'hard work get' is coded as 'kt rk lm'. 'hard is you' is coded as 'ab rk fg'. What can be the code for 'work' in that language? एक निश्चित कूट भाषा में, 'planes get going' को 'pn lm pg' के रूप में कूटबद्ध किया जाता है, और 'hard work get' को 'kt rk lm' के रूप में कूटबद्ध किया जाता है। 'hard is you' को 'ab rk fg' के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'work' के लिए कूट क्या हो सकता है?",
+    "options": [
+      "kn",
+      "lm",
+      "pg",
+      "kt"
+    ],
+    "answer": 4,
+    "explanation": "दी गई कूट भाषा में 'work' के लिए 'kt' कूट होगा।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "a37b6336921a",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "In a class of 40 students, Ritu's rank is 18th from the top. What is her rank from the bottom? 40 छात्रों की एक कक्षा में, रितु का स्थान ऊपर से 18वां है। नीचे से उसका स्थान क्या है?",
+    "options": [
+      "22nd",
+      "23rd",
+      "24th",
+      "25th"
+    ],
+    "answer": 2,
+    "explanation": "नीचे से स्थान निकालने के लिए सूत्र (कुल छात्र - ऊपर से स्थान + 1) का उपयोग किया जाता है।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "0ecb82f6051c",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "Pointing to a man, a woman said, 'His brother's father is the only son of my grandmother.' How is the woman related to the man? एक आदमी की ओर इशारा करते हुए एक महिला ने कहा, 'उसके भाई के पिता मेरी दादी के इकलौते पुत्र हैं।' वह महिला उस आदमी से किस प्रकार संबंधित है?",
+    "options": [
+      "Aunt",
+      "Sister",
+      "Daughter",
+      "Mother"
+    ],
+    "answer": 2,
+    "explanation": "महिला उस आदमी की बहन है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "84ba0f628818",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "If all the letters of the word 'MOVIETIME' are arranged in alphabetical order from left to right, then position of how many letters remain unchanged after the re-arrangement? यदि शब्द 'MOVIETIME' के सभी अक्षरों को बाएं से दाएं वर्णमाला क्रम में व्यवस्थित किया जाए, तो पुनर्व्यवस्था के बाद कितने अक्षरों का स्थान अपरिवर्तित रहेगा?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answer": 1,
+    "explanation": "वर्णमाला क्रम में व्यवस्थित करने पर केवल एक अक्षर का स्थान अपरिवर्तित रहता है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "5a5bed374235",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'BEAUTY' is written as 'ZUVBFC'. How will 'MARTYR' be written as in that language? एक निश्चित कूट भाषा में, 'BEAUTY' को 'ZUVBFC' लिखा जाता है। उस भाषा में 'MARTYR' को किस प्रकार लिखा जाएगा?",
+    "options": [
+      "SZUSBN",
+      "SYUSDM",
+      "TXURBN",
+      "SZUQDN"
+    ],
+    "answer": 1,
+    "explanation": "दी गई कूट भाषा में अक्षरों को +1 के क्रम में व्यवस्थित किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b54546b62370",
+    "video": "05KbOT1Lwt4",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation if '+' and '-' are interchanged and 'x' and '÷' are interchanged? यदि '+' और '-' को आपस में बदल दिया जाए तथा 'x' और '÷' को आपस में बदल दिया जाए, तो निम्नलिखित समीकरण में प्रश्न चिह्न (?) के स्थान पर क्या आएगा? 333 ÷ 3 + 11 - 5 x 5 = ?",
+    "options": [
+      "175",
+      "192",
+      "152",
+      "125"
+    ],
+    "answer": 4,
+    "explanation": "समीकरण में चिन्हों को बदलने और BODMAS नियम का पालन करने पर उत्तर 125 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "c74016e860a2",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "P × Q का अर्थ है 'P, Q का पिता है', P + Q का अर्थ है 'P, Q का भाई है', P ÷ Q का अर्थ है 'P, Q का पुत्र है', P - Q का अर्थ है 'P, Q का पति है'। O + N + M - L व्यंजक में O, L से किस प्रकार संबंधित है?",
+    "options": [
+      "Father",
+      "Son",
+      "Father's brother",
+      "Brother"
+    ],
+    "answer": 2,
+    "explanation": "O, N का भाई है, N, M का पुत्र है और M, L का पति है। अतः O, L का पुत्र है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "28aa7a8e8b1a",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1. सभी W, L हैं। 2. सभी L, M हैं। निष्कर्ष: I. कोई L, W नहीं है। II. कोई M, L नहीं है। III. कोई M, W नहीं है।",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "All conclusion follows",
+      "Neither conclusion follows"
+    ],
+    "answer": 4,
+    "explanation": "कथन सकारात्मक है, इसलिए नकारात्मक निष्कर्ष गलत होंगे।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "f81ce1b11a8e",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "M × N का अर्थ है 'M, N का पिता है', M + N का अर्थ है 'M, N की पत्नी है', M ÷ N का अर्थ है 'M, N की पुत्री है', M - N का अर्थ है 'M, N का पुत्र है'। उपरोक्त अनुसार, यदि P - Q × R + S × T है, तो P, T से किस प्रकार संबंधित है?",
+    "options": [
+      "Mother's brother",
+      "Sister's son",
+      "Brother",
+      "Mother's father"
+    ],
+    "answer": 1,
+    "explanation": "P, Q का पुत्र है, Q, R का पिता है, R, S की पत्नी है और S, T का पिता है। अतः P, T की माता का भाई है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "e8a7494668e6",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1. कुछ कुर्सियां मेज हैं। 2. कुछ मेज पेन हैं। 3. सभी पेन स्याही हैं। निष्कर्ष: I. कुछ कुर्सियां पेन हैं। II. कुछ मेज स्याही हैं।",
+    "options": [
+      "Both conclusions I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार, कुछ मेज स्याही हैं, लेकिन कुर्सियां और पेन के बीच कोई सीधा संबंध नहीं है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "f276d784d750",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "A # B का अर्थ है 'A, B का भाई है', A @ B का अर्थ है 'A, B का पुत्र है', A & B का अर्थ है 'A, B का पिता है', A % B का अर्थ है 'A, B की मां है'। यदि W # Q @ T & Y @ M % K % L है, तो K, T से किस प्रकार संबंधित है?",
+    "options": [
+      "Daughter",
+      "Sister",
+      "Daughter-in-law",
+      "Mother"
+    ],
+    "answer": 1,
+    "explanation": "दी गई जानकारी के अनुसार, K, T की पुत्री है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "81792fe8c2f4",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1. सभी ब्लूज व्हाइट हैं। 2. कुछ व्हाइट ग्रे हैं। निष्कर्ष: I. सभी ग्रे व्हाइट हैं। II. सभी ग्रे ब्लू हैं।",
+    "options": [
+      "Neither conclusion I nor conclusion II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both the conclusions follow"
+    ],
+    "answer": 1,
+    "explanation": "कथन के अनुसार, ग्रे और व्हाइट के बीच आंशिक संबंध है, इसलिए दोनों निष्कर्ष गलत हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "11ff2341e167",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "जब रोहित बाईं ओर दो स्थान आगे बढ़ता है, तो वह अब 10 लड़कों की पंक्ति में बाईं ओर से 7वें स्थान पर आ जाता है। पंक्ति के दाएं छोर से शुरू करते हुए वह पहले कहां बैठा था?",
+    "options": [
+      "4th",
+      "2nd",
+      "3rd",
+      "1st"
+    ],
+    "answer": 2,
+    "explanation": "रोहित बाईं ओर से 7वें स्थान पर है, तो वह पहले बाईं ओर से 9वें स्थान पर था, जो दाएं छोर से 2nd स्थान है।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "e00d80e82588",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1. कुछ ट्रायंगल लाइन्स हैं। 2. कोई सर्कल लाइन नहीं है। 3. सभी लाइन्स क्वाड्रिलैटरल हैं। निष्कर्ष: I. सभी ट्रायंगल सर्कल हैं। II. कुछ क्वाड्रिलैटरल सर्कल हैं। III. कोई क्वाड्रिलैटरल सर्कल नहीं है।",
+    "options": [
+      "both conclusion II and III follows",
+      "only conclusion I follows",
+      "none of conclusions follows",
+      "either II or III follows"
+    ],
+    "answer": 4,
+    "explanation": "निष्कर्ष II और III में से एक सही होना चाहिए क्योंकि वे एक-दूसरे के पूरक हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "98388dc221ec",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1. कुछ ट्रीज ग्रास हैं। 2. सभी ग्रास पोल्स हैं। निष्कर्ष: I. सभी ट्रीज ग्रास हैं। II. कुछ पोल्स ट्रीज हैं। III. कोई पोल ट्री नहीं है।",
+    "options": [
+      "Only either I or II follows",
+      "Only either I or III follows",
+      "Only either II or III follows",
+      "Only II follows"
+    ],
+    "answer": 4,
+    "explanation": "वेन आरेख के अनुसार, कुछ पोल्स ट्रीज हैं, इसलिए निष्कर्ष II सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "be45bfd88597",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "L, M और N सगे भाई बहन हैं। M की मां K की पुत्री है। K, T की पत्नी है, जिसका दामाद P का भाई है। T, L से किस प्रकार संबंधित है?",
+    "options": [
+      "Grandfather",
+      "Grandmother",
+      "Grandson",
+      "Granddaughter"
+    ],
+    "answer": 1,
+    "explanation": "T, K का पति है और K, L, M, N की नानी की पुत्री है। अतः T, L का दादा/नाना है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "047359958a8e",
+    "video": "fpcA5to5xb0",
+    "book": "ssc-gd-mathreason",
+    "q": "कथन: 1. आयातित लक्जरी कारें और महंगी हो जाएंगी। 2. स्थानीय कार निर्माता बजट कारें बनाना बंद कर देंगे।",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 4,
+    "explanation": "आयात शुल्क बढ़ने से आयातित कारें महंगी हो जाएंगी, लेकिन बजट कारों का उत्पादन बंद करने का कोई कारण नहीं है।",
+    "topic": "Conclusion",
+    "fixed": true
+  },
+  {
+    "id": "ae573fd21eff",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '+' and 'x' are interchanged and '-' and '÷' are interchanged?, निम्नलिखित समीकरण में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा, यदि '+' और 'x' को परस्पर बदल दिया जाए तथा '-' और '÷' को परस्पर बदल दिया जाए? 35 x 16 + 3 ÷ 156 - 12 = ?",
+    "options": [
+      "70",
+      "63",
+      "64",
+      "72"
+    ],
+    "answer": 1,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण 35 + 16 x 3 - 156 ÷ 12 = 70 हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "9191ab32c69c",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "Pick the odd one out: विषम विकल्प चुनें:",
+    "options": [
+      "Elbow कोहनी",
+      "Ankle टखना",
+      "Knee घुटना",
+      "Heart हृदय"
+    ],
+    "answer": 4,
+    "explanation": "हृदय एक आंतरिक अंग है जबकि अन्य सभी शरीर के जोड़ हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "7909761f7172",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?, निम्नलिखित में से कौन सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 29, 115, 58, 106, 87, 97, ?",
+    "options": [
+      "164",
+      "108",
+      "116",
+      "128"
+    ],
+    "answer": 3,
+    "explanation": "यह एकांतर श्रृंखला है जिसमें प्रत्येक पद में 29 जोड़ा गया है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "59f6146e2d53",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 7:42 :: 9:?",
+    "options": [
+      "72",
+      "90",
+      "64",
+      "66"
+    ],
+    "answer": 1,
+    "explanation": "7 x (7-1) = 42, इसलिए 9 x (9-1) = 72 होगा।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "1ff800e50d8e",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option which is different from the rest. उस विकल्प का चयन कीजिए, जो अन्य से भिन्न है। A=64, D=25, H=90, L=36, P=4",
+    "options": [
+      "A=64",
+      "H=90",
+      "P=4",
+      "D=25"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के विपरीत मानों के अंकों का योग करके उसका वर्ग करने पर H=90 गलत है, सही मान 100 होना चाहिए।",
+    "topic": "Classification"
+  },
+  {
+    "id": "25c71ae08602",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "In a row, Nitin is 51st from the right end. Rohan is 21st from the left end. If there are 5 persons between them, then find the maximum number of persons in the row. एक पंक्ति में, नितिन दायें छोर से 51वाँ है। रोहन बायें छोर से 21वाँ है। यदि उनके बीच में 5 व्यक्ति हैं, तब पंक्ति में अधिकतम व्यक्तियों की संख्या बताइए.",
+    "options": [
+      "75",
+      "76",
+      "78",
+      "77"
+    ],
+    "answer": 4,
+    "explanation": "अधिकतम व्यक्तियों की संख्या निकालने के लिए 51 + 21 + 5 = 77 होगा।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "1b14f3e4e873",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'HEAD' is coded as '88', 'REAR' is coded as '64'. How will 'FRONT' be coded in that code language? एक निश्चित कूट भाषा में, 'HEAD' को '88' के रूप में कूटबद्ध किया जाता है, 'REAR' को '64' के रूप में कूटबद्ध किया जाता है। उस कूट भाषा में 'FRONT' को कैसे कूटबद्ध किया जाएगा?",
+    "options": [
+      "58",
+      "64",
+      "62",
+      "60"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के विपरीत मानों के योग में से 2 घटाने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "f25d06337078",
+    "video": "NkNQ1-dRm7I",
+    "book": "ssc-gd-mathreason",
+    "q": "A word has been given in the question. This word CAN be formed by using the letters of the word given in one of the alternatives only. Select that alternative. प्रश्न में एक शब्द दिया गया है। यह शब्द केवल विकल्पों में से किसी एक में दिए गए शब्द के अक्षरों का उपयोग करके बनाया जा सकता है। उस विकल्प का चयन करें। STONE",
+    "options": [
+      "PANTHOR",
+      "NESTOR",
+      "TONICS",
+      "BANTERS"
+    ],
+    "answer": 2,
+    "explanation": "STONE शब्द के अक्षरों का उपयोग करके NESTOR शब्द बनाया जा सकता है।",
+    "topic": "Word Formation"
   }
 ]
