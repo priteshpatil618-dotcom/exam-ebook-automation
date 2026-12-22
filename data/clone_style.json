@@ -1,0 +1,43 @@
+[
+  {
+    "heading": "वेळ आणि काम ट्रिक",
+    "items": [
+      "card",
+      "card",
+      "card"
+    ]
+  },
+  {
+    "heading": "उदाहरण 1",
+    "items": [
+      "frac",
+      "answer"
+    ]
+  },
+  {
+    "heading": "उदाहरण 2",
+    "items": [
+      "card",
+      "card",
+      "frac",
+      "answer"
+    ]
+  },
+  {
+    "heading": "हे कसं काम करतं?",
+    "items": [
+      "line",
+      "grid",
+      "bars"
+    ]
+  },
+  {
+    "heading": "तुमची पाळी",
+    "items": [
+      "card",
+      "card",
+      "card",
+      "comment"
+    ]
+  }
+]
