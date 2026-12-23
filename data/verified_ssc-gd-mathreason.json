@@ -5252,5 +5252,537 @@
     "model_answer": 4,
     "video_answer": 4,
     "note": ""
+  },
+  "d8ed5e7b7497": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "7d0f7d05c237": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "a754a1e97006": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "21302c9b7d8b": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "29ed23c3d91f": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "fa63b652192b": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "36a485da6f7a": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "9024c29cc2bb": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "0d5761b7ba7d": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "e936bbd45922": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "609492061d5e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "9b88f9f51938": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "fd5b5cc34f7a": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "bf3722acec90": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "7097bcc3d61c": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "9a5008327738": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "aca32aa438f2": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "e952e3bc135c": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "7d5fe265727c": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "1b160430efb0": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "7e87eef076cc": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "f89620e29611": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b36afab95ece": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "ac57075806f5": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "c7553e70b23a": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "3c8410c4c7b9": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "f2ee8d1cd4db": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "3910484a5531": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "10ff978d1428": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": "Human blood is red, which is coded as 'रोजी' (rosy)."
+  },
+  "10f8944015b4": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "712ded44bd67": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "38638932d98f": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "bbca5d0ae712": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "a9c62da79362": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "fd1715094117": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "35b770fb5717": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Missing image or grid for the pattern."
+  },
+  "74b299286937": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "da752fafe4e6": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Figure is missing."
+  },
+  "f72a5438e5b4": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Figure is missing."
+  },
+  "98b7334ca644": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Figure is missing."
+  },
+  "402e4d61def7": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "9c95c97e0625": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "9d162666561c": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Figure is missing."
+  },
+  "8924442a66af": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "699bde84aee9": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "138b75800218": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 3,
+    "note": "Figure is missing."
+  },
+  "81156842da59": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "Missing definitions for symbols like - or +."
+  },
+  "0f7df9dd3d24": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "42b84d889a4c": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 4,
+    "note": "Figure is missing."
+  },
+  "d7e53ad5220b": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 1,
+    "note": "Diagram is missing."
+  },
+  "005153cdd45f": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "b101128dea7c": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 0
+  },
+  "95358b9ce28b": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 0
+  },
+  "d4e2236a93fd": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 4,
+    "note": "",
+    "exp_answer": 0
+  },
+  "38047d3d9231": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "d0eec50c84d7": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "d60929625852": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "0314d2a22f1f": {
+    "status": "mismatch",
+    "model_answer": 2,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 0
+  },
+  "3320f8109069": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "169ee04fbfec": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "5edca922a362": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "d4df2a9792a8": {
+    "status": "mismatch",
+    "model_answer": 4,
+    "video_answer": 2,
+    "note": "",
+    "exp_answer": 2
+  },
+  "6d5efbd0df1e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "c0263cee8a31": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "a71621a40c3c": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "3c1d6c66f4c8": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "341b78fad058": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "f70eceed8d6d": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "17afc536d51b": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "59d0f3274c95": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "c471b1e7f80d": {
+    "status": "broken",
+    "model_answer": 0,
+    "video_answer": 2,
+    "note": "The series logic is inconsistent; no option is clearly incorrect."
+  },
+  "487cf814bded": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "f71cb3362d2e": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "57f7bec9a667": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "c4125465f9ea": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "0e321bab2a6d": {
+    "status": "mismatch",
+    "model_answer": 1,
+    "video_answer": 3,
+    "note": "",
+    "exp_answer": 3
+  },
+  "f8f7f540297b": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "371017ec288a": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "5b43c5d7bf14": {
+    "status": "ok",
+    "model_answer": 4,
+    "video_answer": 4,
+    "note": ""
+  },
+  "d33ebf4208c7": {
+    "status": "mismatch",
+    "model_answer": 3,
+    "video_answer": 1,
+    "note": "",
+    "exp_answer": 1
+  },
+  "9023568371e6": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "e5366b2c6116": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "371e5fa38b45": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
+  },
+  "02849b33fb4d": {
+    "status": "ok",
+    "model_answer": 1,
+    "video_answer": 1,
+    "note": ""
+  },
+  "92122f58f626": {
+    "status": "ok",
+    "model_answer": 2,
+    "video_answer": 2,
+    "note": ""
+  },
+  "5b05a2a0823c": {
+    "status": "ok",
+    "model_answer": 3,
+    "video_answer": 3,
+    "note": ""
   }
 }

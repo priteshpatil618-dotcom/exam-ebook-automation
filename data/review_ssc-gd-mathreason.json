@@ -4676,5 +4676,432 @@
       "video_answer": 3,
       "note": "The figure is missing from the question."
     }
+  },
+  {
+    "id": "aca32aa438f2",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "If the month of November 2026 started on Friday, then which date will be the first Saturday of May 2027?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 4,
+    "explanation": "दिनों की गणना करने पर 3 मई 2027 को शनिवार आता है।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "7d5fe265727c",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "6, 23, 111, 657, 4583, ?",
+    "options": [
+      "36,639",
+      "37,200",
+      "35,895",
+      "36,903"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं में गुणा 4, 5, 6, 7, 8 और वर्ग 1, 2, 3, 4 का घटाव हो रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b36afab95ece",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "PJQ408, RMU639, ?, VSC1101, XVG1332",
+    "options": [
+      "YTP807",
+      "TPY870",
+      "PYT780",
+      "TYP708"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +2 और +3 का पैटर्न है।",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "3910484a5531",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "13 : 34 :: 587 : 1756 :: 575 : ?",
+    "options": [
+      "1720",
+      "1718",
+      "1715",
+      "1711"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं में गुणा 3 और -5 का पैटर्न है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "bbca5d0ae712",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "8, 15, 28, 53, ?",
+    "options": [
+      "98",
+      "106",
+      "100",
+      "102"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में पैटर्न (x*2-1, x*2-2, x*2-3, x*2-4) का पालन हो रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "35b770fb5717",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the missing number from the given responses.",
+    "options": [
+      "64",
+      "68",
+      "78",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "पैटर्न (x^2 + y^3) का पालन हो रहा है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing image or grid for the pattern."
+    }
+  },
+  {
+    "id": "da752fafe4e6",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "How many Rectangle are there in the given figure?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "दी गई आकृति में कुल 11 आयत हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "f72a5438e5b4",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "If the following figure is folded to form a cube, how many dots would appear on the face opposite the face bearing four dots?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "पासे को मोड़ने पर 5 बिंदु वाला फलक 4 बिंदु वाले फलक के विपरीत होगा।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "98b7334ca644",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "How many triangle are there in the give figure?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "दी गई आकृति में कुल 5 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "9d162666561c",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Two position of a cube are shown below. What will come opposite to face containing '&'?",
+    "options": [
+      "^",
+      "%",
+      "$",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "पासे के फलकों की तुलना करने पर '&' के विपरीत '^' आता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "138b75800218",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the no. of triangles in the given figure -",
+    "options": [
+      "28",
+      "30",
+      "31",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "दी गई आकृति में कुल 31 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "81156842da59",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "If P-Q+C-D-L*J, then how is L related to P?",
+    "options": [
+      "Father",
+      "Grandfather",
+      "Mother-in-law",
+      "Father-in-law"
+    ],
+    "answer": 2,
+    "explanation": "रक्त संबंध के नियमों के अनुसार L, P का ग्रैंडफादर है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing definitions for symbols like - or +."
+    }
+  },
+  {
+    "id": "42b84d889a4c",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed to the right of the figure.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "दर्पण प्रतिबिंब में अक्षर और अंक उल्टे हो जाते हैं।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "d7e53ad5220b",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Study the diagram carefully and identify the youth who are in job but not educated.",
+    "options": [
+      "7 only",
+      "3 or 4",
+      "6 or 4",
+      "2, 5 or 7"
+    ],
+    "answer": 1,
+    "explanation": "वेन आरेख के अनुसार केवल 7 ही ऐसे युवा हैं जो नौकरी में हैं लेकिन शिक्षित नहीं हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Diagram is missing."
+    }
+  },
+  {
+    "id": "b101128dea7c",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Bore : 10 :: Hotel : ?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के मान का योग करके उसे अक्षरों की संख्या से भाग देने पर उत्तर प्राप्त होता है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "95358b9ce28b",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Four pairs of numbers have been given, out of which three are alike in some manner, while one is different. Choose out the odd one.",
+    "options": [
+      "25 : 650",
+      "13 : 182",
+      "18 : 306",
+      "23 : 552"
+    ],
+    "answer": 2,
+    "explanation": "अन्य सभी में (x^2 + x) का पैटर्न है, जबकि 13:182 में (13^2 + 13 = 182) है, लेकिन 23:552 में (23^2 + 23 = 552) है।",
+    "topic": "Classification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d4e2236a93fd",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. WARDROBE : AWDROREB :: AQUARIUM : ?",
+    "options": [
+      "QAAUIRMU",
+      "MUIRRAUQA",
+      "QAAIURMU",
+      "UQAAIRMU"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के स्थान को आपस में बदलकर नया शब्द बनाया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "d254e7a8e5da",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following questions three figures resemble each-other you have to identify the odd one.",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 3,
+    "explanation": "आकृति (c) में रंग भरने का स्थान अन्य आकृतियों से भिन्न है।",
+    "topic": "Classification",
+    "why": {
+      "status": "rule",
+      "note": "option khali"
+    }
+  },
+  {
+    "id": "0314d2a22f1f",
+    "video": "MjhSDS1a0dk",
+    "book": "ssc-gd-mathreason",
+    "q": "RUSH : SQTRIV :: GATE : ?",
+    "options": [
+      "HFZSFD",
+      "FBHZSE",
+      "HZEFBD",
+      "FAEBHT"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर के लिए -1 और +1 का पैटर्न है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c471b1e7f80d",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the number from the given options that does NOT belong to the following series. दिए गए विकल्पों में से उस संख्या की पहचान करें जो निम्नलिखित श्रृंखला से संबंधित नहीं है। 3, 7, 17, 31, 59",
+    "options": [
+      "7",
+      "59",
+      "31",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में +4, +10, +14, +20 का अंतर है, जो 59 पर गलत बैठता है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The series logic is inconsistent; no option is clearly incorrect."
+    }
   }
 ]

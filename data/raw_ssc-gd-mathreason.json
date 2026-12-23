@@ -13123,5 +13123,1310 @@
     "answer": 4,
     "explanation": "33 एक भाज्य संख्या है, जबकि अन्य सभी अभाज्य संख्याएँ हैं।",
     "topic": "Classification"
+  },
+  {
+    "id": "fa63b652192b",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd one out: 325, 340, 355, 370, ?",
+    "options": [
+      "383",
+      "385",
+      "387",
+      "389"
+    ],
+    "answer": 2,
+    "explanation": "दी गई श्रृंखला में सभी संख्याएं 5 की गुणज हैं, इसलिए 385 सही उत्तर है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "36a485da6f7a",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "The calendar for the year 2011 will be the same as which of the following years?",
+    "options": [
+      "2017",
+      "2023",
+      "2035",
+      "2022"
+    ],
+    "answer": 4,
+    "explanation": "2011 एक लीप वर्ष + 3 है, इसलिए इसका कैलेंडर 11 साल बाद यानी 2022 में दोहराया जाएगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "9024c29cc2bb",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? 28 : 30 :: 49 : ?",
+    "options": [
+      "38",
+      "39",
+      "41",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "संख्या के अंकों का योग करके उसे 3 से गुणा करने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "0d5761b7ba7d",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd term from the given alternatives.",
+    "options": [
+      "SILVER/चांदी",
+      "PLATINUM/प्लेटिनम",
+      "GOLD/सोना",
+      "MERCURY/पारा"
+    ],
+    "answer": 4,
+    "explanation": "पारा तरल अवस्था में होता है जबकि अन्य सभी धातुएं ठोस अवस्था में होती हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "e936bbd45922",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. DANCE : MOVES :: MUSIC : ?",
+    "options": [
+      "NOTES/नोट्स",
+      "INSTRUMENTS/वाद्ययंत्र",
+      "SONGS/गीत",
+      "RECORDING/रिकॉर्डिंग"
+    ],
+    "answer": 1,
+    "explanation": "जिस प्रकार नृत्य चालों से बनता है, उसी प्रकार संगीत नोट्स से बनता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "609492061d5e",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "MELON is written as TCSKU and CHAMP is written as JFHIW. How will FAMISH be written as in that language?",
+    "options": [
+      "MYTEZB",
+      "NXTEBY",
+      "NZSFYH",
+      "MYTEBZ"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थान में +7, -2, +7, -4 के पैटर्न का पालन किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "9b88f9f51938",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "How many leap years are there from 1949 to 2050?",
+    "options": [
+      "23",
+      "24",
+      "25",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "1949 से 2050 के बीच कुल 101 वर्ष हैं, जिन्हें 4 से भाग देने पर 25 लीप वर्ष प्राप्त होते हैं।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "fd5b5cc34f7a",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the letter will replace the question mark (?) in the following series. 14, 22, 32, 44, 58, 74, ?",
+    "options": [
+      "90",
+      "92",
+      "84",
+      "87"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में अंतर +8, +10, +12, +14, +16, +18 के क्रम में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "bf3722acec90",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. CAMEL : CALF :: RABBIT : ?",
+    "options": [
+      "JOEY/जॉय",
+      "KIT/किट",
+      "FRY/फ्राई",
+      "SHOAT/शोट"
+    ],
+    "answer": 2,
+    "explanation": "ऊंट के बच्चे को बछड़ा कहते हैं, उसी प्रकार खरगोश के बच्चे को किट कहते हैं।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7097bcc3d61c",
+    "video": "wy967JvfJyQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd figure out: 19 : 324, 5 : 35, 7 : 63, 13 : 195",
+    "options": [
+      "19 : 324",
+      "5 : 35",
+      "7 : 63",
+      "13 : 195"
+    ],
+    "answer": 1,
+    "explanation": "अन्य सभी विकल्पों में संख्या का वर्ग करके उसमें से संख्या का दोगुना घटाने पर दूसरी संख्या प्राप्त होती है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "9a5008327738",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'DOTTY' is coded as 'EPVWC' and 'CHIRP' is coded as 'DIKUT'. How will 'FEELS' be coded in the same code language?",
+    "options": [
+      "HGHOW",
+      "GFGOW",
+      "IDFNX",
+      "IFHPX"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक अक्षर में +1 करने पर अगला अक्षर प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "3b2b532c98bc",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "If the hour hand of a wristwatch points towards North-West at 6:00 am, then which direction will the hour hand point towards at 9:00 pm?",
+    "options": [
+      "north-west",
+      "south-west",
+      "north-east",
+      "south"
+    ],
+    "answer": 3,
+    "explanation": "6:00 am पर घंटे की सुई उत्तर-पश्चिम में है, 9:00 pm पर यह उत्तर-पूर्व दिशा में होगी।",
+    "topic": "Clock"
+  },
+  {
+    "id": "6bd75930d1b6",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "SMOKE : POLLUTION :: FIRE : ?",
+    "options": [
+      "Death",
+      "Sound",
+      "Ash",
+      "Cold"
+    ],
+    "answer": 3,
+    "explanation": "जिस प्रकार धुएं से प्रदूषण होता है, उसी प्रकार आग से राख होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "a4f1da1aa7c7",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All W are L. II. All L are M. Conclusion: I. No L is W. II. No M is L. III. No M is W.",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "All conclusion follows",
+      "Neither conclusion follows"
+    ],
+    "answer": 4,
+    "explanation": "सकारात्मक कथनों से नकारात्मक निष्कर्ष नहीं निकलते हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "551ace767962",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? UXY80 : UTQ120 :: TSK60 : ? :: LRP40 : LNH60",
+    "options": [
+      "QGP80",
+      "GOQ90",
+      "POG80",
+      "GOP90"
+    ],
+    "answer": 2,
+    "explanation": "संख्या में 1.5 से गुणा करने पर अगली संख्या प्राप्त होती है और अक्षरों में -4 का अंतर है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "f38f80ad5f3b",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? 398 : 120 :: 719 : ? :: 84 : -194",
+    "options": [
+      "441",
+      "432",
+      "451",
+      "457"
+    ],
+    "answer": 1,
+    "explanation": "संख्या में 4 से गुणा करके 6 जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "aca32aa438f2",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "If the month of November 2026 started on Friday, then which date will be the first Saturday of May 2027?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 4,
+    "explanation": "दिनों की गणना करने पर 3 मई 2027 को शनिवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "e952e3bc135c",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "? : PA :: FA : DW :: PK : NG",
+    "options": [
+      "RE",
+      "RF",
+      "PE",
+      "PC"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर में -2 और -4 का पैटर्न चल रहा है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7d5fe265727c",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "6, 23, 111, 657, 4583, ?",
+    "options": [
+      "36,639",
+      "37,200",
+      "35,895",
+      "36,903"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं में गुणा 4, 5, 6, 7, 8 और वर्ग 1, 2, 3, 4 का घटाव हो रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "1b160430efb0",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "JT310 : WM218 :: AT520 : WD428 :: LD620 : ?",
+    "options": [
+      "GH518",
+      "OH528",
+      "GO528",
+      "OG508"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों में +3 का पैटर्न और संख्याओं में -92 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7e87eef076cc",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "(AR, CW, EB) (GU, IZ, KE)",
+    "options": [
+      "(QR, RW, XY)",
+      "(GR, IW, KB)",
+      "(GN, FN, NU)",
+      "(YN, YN, FU)"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के सेट में +2 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "f89620e29611",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'LOIN' is coded as 'MTHI' and 'NUTS' is coded as 'OZSN'. How will 'DEAF' be coded in the same code language?",
+    "options": [
+      "EJZA",
+      "CHYA",
+      "FHXA",
+      "GHAY"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अक्षर में +1 का पैटर्न है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "b36afab95ece",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "PJQ408, RMU639, ?, VSC1101, XVG1332",
+    "options": [
+      "YTP807",
+      "TPY870",
+      "PYT780",
+      "TYP708"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +2 और +3 का पैटर्न है।",
+    "topic": "Series"
+  },
+  {
+    "id": "ac57075806f5",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "The calendar for the year 2017 will be the same as which of the following years?",
+    "options": [
+      "2029",
+      "2023",
+      "2039",
+      "2041"
+    ],
+    "answer": 2,
+    "explanation": "लीप वर्ष + 1 का कैलेंडर 6 साल बाद दोहराया जाता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "c7553e70b23a",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the appropriate option which cannot be formed using the letters of the word EXTINCTION.",
+    "options": [
+      "NICE",
+      "TENT",
+      "TEXTS",
+      "EXIT"
+    ],
+    "answer": 3,
+    "explanation": "EXTINCTION शब्द में S अक्षर नहीं है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "3c8410c4c7b9",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "218, 236, 272, 326, ?",
+    "options": [
+      "392",
+      "398",
+      "404",
+      "408"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं के बीच का अंतर 18, 36, 54, 72 के गुणज में है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "f2ee8d1cd4db",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "SP120 : PY180 :: EB200 : BK300 :: ? : KP135",
+    "options": [
+      "NG90",
+      "GN80",
+      "NY90",
+      "GZ70"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में -3 और +9 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "3910484a5531",
+    "video": "ItXsuprCr3w",
+    "book": "ssc-gd-mathreason",
+    "q": "13 : 34 :: 587 : 1756 :: 575 : ?",
+    "options": [
+      "1720",
+      "1718",
+      "1715",
+      "1711"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं में गुणा 3 और -5 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "10ff978d1428",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 'हरे' को 'पीला' कहा जाता है, 'पीला' को 'सफेद' कहा जाता है, 'सफेद' को 'लाल' कहा जाता है, 'लाल' को 'रोजी' कहा जाता है, 'रोजी' को 'काला' कहा जाता है, तो मानव रक्त का रंग क्या होगा?",
+    "options": [
+      "लाल",
+      "काला",
+      "सफेद",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 4,
+    "explanation": "मानव रक्त का रंग लाल होता है और प्रश्न के अनुसार लाल को 'रोजी' कहा गया है, जो विकल्पों में नहीं है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "10f8944015b4",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "A son of B. C is daughter of A. D is daughter of F and F is brother of B. How is D related to C?",
+    "options": [
+      "Husband / पति",
+      "Aunt / आंट",
+      "Brother / भाई",
+      "Son / पुत्र"
+    ],
+    "answer": 2,
+    "explanation": "D, F की पुत्री है और F, B का भाई है, इसलिए D, B की भतीजी होगी। C, A की पुत्री है, इसलिए D, C की आंट (बुआ) होगी।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "712ded44bd67",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "A का स्थान दायें छोर से 7 हो जाता है जब वह अपने बायें तरफ 3 स्थान खिसकता है तो बताइये कि उसका वास्तविक स्थान क्या था?",
+    "options": [
+      "07",
+      "10",
+      "04",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "A का स्थान दायें से 7 है और वह 3 स्थान बायें खिसकता है, तो उसका वास्तविक स्थान 7-3=4 होगा।",
+    "topic": "Order and Ranking"
+  },
+  {
+    "id": "38638932d98f",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "राजस्थान, मध्य प्रदेश, महाराष्ट्र, ?",
+    "options": [
+      "Uttar Pradesh / उत्तर प्रदेश",
+      "Jammu Kashmir / जम्मू कश्मीर",
+      "Tamil Nadu / तमिलनाडु",
+      "Assam / असम"
+    ],
+    "answer": 1,
+    "explanation": "यह क्षेत्रफल के आधार पर राज्यों का क्रम है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "bbca5d0ae712",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "8, 15, 28, 53, ?",
+    "options": [
+      "98",
+      "106",
+      "100",
+      "102"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में पैटर्न (x*2-1, x*2-2, x*2-3, x*2-4) का पालन हो रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a9c62da79362",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd word/letters/number from the given alternatives:",
+    "options": [
+      "Throat / गला",
+      "Eye / आंख",
+      "Ear / कान",
+      "Skin / त्वचा"
+    ],
+    "answer": 1,
+    "explanation": "आंख, कान और त्वचा बाहरी अंग हैं, जबकि गला आंतरिक अंग है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "fd1715094117",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All rice are curd. All white are curd. Conclusion: I. Some rice are curd. II. Some curd are not rice. III. Some curd are white.",
+    "options": [
+      "Only I follows",
+      "Only I and II follow",
+      "Only III follows",
+      "All I, II, III & IV follow"
+    ],
+    "answer": 3,
+    "explanation": "कथन के अनुसार निष्कर्ष I और III सही हैं, लेकिन विकल्प में केवल III दिया गया है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "35b770fb5717",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the missing number from the given responses.",
+    "options": [
+      "64",
+      "68",
+      "78",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "पैटर्न (x^2 + y^3) का पालन हो रहा है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "74b299286937",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "In the question, Select the word which cannot be formed using the letters of the given word. NOURISHMENT",
+    "options": [
+      "TRIM",
+      "NOURISH",
+      "TRAUMA",
+      "SOUR"
+    ],
+    "answer": 3,
+    "explanation": "NOURISHMENT शब्द में 'A' अक्षर नहीं है, इसलिए TRAUMA शब्द नहीं बनाया जा सकता।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "da752fafe4e6",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "How many Rectangle are there in the given figure?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "दी गई आकृति में कुल 11 आयत हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "f72a5438e5b4",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "If the following figure is folded to form a cube, how many dots would appear on the face opposite the face bearing four dots?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "पासे को मोड़ने पर 5 बिंदु वाला फलक 4 बिंदु वाले फलक के विपरीत होगा।",
+    "topic": "Dice"
+  },
+  {
+    "id": "98b7334ca644",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "How many triangle are there in the give figure?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "दी गई आकृति में कुल 5 त्रिभुज हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "402e4d61def7",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'mee muk pic' means 'roses are yellow', 'nil dic' means 'white flowers', 'pic muk dic' means 'flowers are yellow'. what will be the code for 'white' in the same language?",
+    "options": [
+      "dic",
+      "nil",
+      "muk",
+      "pic"
+    ],
+    "answer": 2,
+    "explanation": "तुलना करने पर 'white' का कोड 'nil' निकलता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "9c95c97e0625",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All minutes are seconds. II. All seconds are days. III. No day is night. Conclusions: I. Some seconds are minutes. II. Some days are seconds. III. No night is day. IV. All minutes are days.",
+    "options": [
+      "Only I follows",
+      "Only I and II follow",
+      "Only III follows",
+      "All I, II, III & IV follow"
+    ],
+    "answer": 4,
+    "explanation": "सभी निष्कर्ष कथन के अनुसार सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "9d162666561c",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Two position of a cube are shown below. What will come opposite to face containing '&'?",
+    "options": [
+      "^",
+      "%",
+      "$",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 1,
+    "explanation": "पासे के फलकों की तुलना करने पर '&' के विपरीत '^' आता है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "8924442a66af",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'APPLE' is written as '31156' and 'JOINT' is written as '42079'. How will 'NAPTOL' be written as in that language?",
+    "options": [
+      "731025",
+      "731925",
+      "125067",
+      "137925"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों के कोड का उपयोग करके NAPTOL का कोड 731925 बनता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "699bde84aee9",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Which one of the given responses would be a meaningful REVERSE order of the following words? (1) Honey (2) Flower (3) Bee (4) Wax",
+    "options": [
+      "1, 3, 4, 2",
+      "2, 1, 4, 3",
+      "2, 3, 1, 4",
+      "4, 1, 3, 2"
+    ],
+    "answer": 4,
+    "explanation": "उचित क्रम (फूल -> मधुमक्खी -> शहद -> मोम) का उल्टा क्रम 4, 1, 3, 2 है।",
+    "topic": "Logical Sequence of Words"
+  },
+  {
+    "id": "138b75800218",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the no. of triangles in the given figure -",
+    "options": [
+      "28",
+      "30",
+      "31",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "दी गई आकृति में कुल 31 त्रिभुज हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "81156842da59",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "If P-Q+C-D-L*J, then how is L related to P?",
+    "options": [
+      "Father",
+      "Grandfather",
+      "Mother-in-law",
+      "Father-in-law"
+    ],
+    "answer": 2,
+    "explanation": "रक्त संबंध के नियमों के अनुसार L, P का ग्रैंडफादर है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "0f7df9dd3d24",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "A series is given with one term missing choose the correct alternative from the given ones that will complete the series. OPC, QOF, SNI, UML, ?",
+    "options": [
+      "WLO",
+      "ULP",
+      "WOL",
+      "UPL"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के बीच +2 और +3 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "42b84d889a4c",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed to the right of the figure.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "दर्पण प्रतिबिंब में अक्षर और अंक उल्टे हो जाते हैं।",
+    "topic": "Mirror Image"
+  },
+  {
+    "id": "d7e53ad5220b",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Study the diagram carefully and identify the youth who are in job but not educated.",
+    "options": [
+      "7 only",
+      "3 or 4",
+      "6 or 4",
+      "2, 5 or 7"
+    ],
+    "answer": 1,
+    "explanation": "वेन आरेख के अनुसार केवल 7 ही ऐसे युवा हैं जो नौकरी में हैं लेकिन शिक्षित नहीं हैं।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "005153cdd45f",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "342 : 453 :: 831 : ?",
+    "options": [
+      "942",
+      "720",
+      "922",
+      "740"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक अंक में 1 जोड़ने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "b101128dea7c",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Bore : 10 :: Hotel : ?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के मान का योग करके उसे अक्षरों की संख्या से भाग देने पर उत्तर प्राप्त होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "95358b9ce28b",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Four pairs of numbers have been given, out of which three are alike in some manner, while one is different. Choose out the odd one.",
+    "options": [
+      "25 : 650",
+      "13 : 182",
+      "18 : 306",
+      "23 : 552"
+    ],
+    "answer": 2,
+    "explanation": "अन्य सभी में (x^2 + x) का पैटर्न है, जबकि 13:182 में (13^2 + 13 = 182) है, लेकिन 23:552 में (23^2 + 23 = 552) है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "d4e2236a93fd",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. WARDROBE : AWDROREB :: AQUARIUM : ?",
+    "options": [
+      "QAAUIRMU",
+      "MUIRRAUQA",
+      "QAAIURMU",
+      "UQAAIRMU"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के स्थान को आपस में बदलकर नया शब्द बनाया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d254e7a8e5da",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following questions three figures resemble each-other you have to identify the odd one.",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "answer": 3,
+    "explanation": "आकृति (c) में रंग भरने का स्थान अन्य आकृतियों से भिन्न है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "38047d3d9231",
+    "video": "6jZUuZC07bI",
+    "book": "ssc-gd-mathreason",
+    "q": "In below questions find out the odd numbers/letters/number pairs from the given alternatives.",
+    "options": [
+      "Widow / विधवा",
+      "Spinster / स्पिनस्टर",
+      "Wife / पत्नी",
+      "Bachelor / बैचलर"
+    ],
+    "answer": 4,
+    "explanation": "बैचलर पुरुष के लिए उपयोग किया जाता है, जबकि अन्य सभी शब्द महिलाओं के लिए हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "d0eec50c84d7",
+    "video": "NbjokgKyxNU",
+    "book": "ssc-gd-mathreason",
+    "q": "If in a certain code language, \"TERRACE\" is written as 70, then in the same code language how will you write the word \"BALCONY\"?",
+    "options": [
+      "74",
+      "73",
+      "72",
+      "71"
+    ],
+    "answer": 3,
+    "explanation": "TERRACE के अक्षरों के मानों का योग 70 है, उसी प्रकार BALCONY के अक्षरों के मानों का योग 72 है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "d60929625852",
+    "video": "NbjokgKyxNU",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, \"BLUE\" is coded as '1542' and 'ABLE' is coded as '1745'. What is the code for 'A' in the given code language?",
+    "options": [
+      "7",
+      "1",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "दोनों शब्दों में समान अक्षरों के लिए समान अंक दिए गए हैं, जिससे A का कोड 7 निकलता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "0314d2a22f1f",
+    "video": "MjhSDS1a0dk",
+    "book": "ssc-gd-mathreason",
+    "q": "RUSH : SQTRIV :: GATE : ?",
+    "options": [
+      "HFZSFD",
+      "FBHZSE",
+      "HZEFBD",
+      "FAEBHT"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक अक्षर के लिए -1 और +1 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "3320f8109069",
+    "video": "MjhSDS1a0dk",
+    "book": "ssc-gd-mathreason",
+    "q": "A @ B means A is the sister of B,\nA # B means A is the mother of B,\nA * B means A is the father of B,\nthen what does P * Q @ R # S mean?",
+    "options": [
+      "P is the mother of S.",
+      "P is the son of S.",
+      "P is the sister of S.",
+      "P is the grandfather of S."
+    ],
+    "answer": 4,
+    "explanation": "P, Q का पिता है, Q, R की बहन है और R, S की माँ है, इसलिए P, S का दादा है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "169ee04fbfec",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 4, 24, 30, 180, 186, ?",
+    "options": [
+      "192",
+      "1118",
+      "1110",
+      "1116"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में गुणा 6, फिर गुणा 6 का पैटर्न चल रहा है। 186 को 6 से गुणा करने पर 1116 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "5edca922a362",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 7, 14, 28, 56, ?, 224, 448",
+    "options": [
+      "116",
+      "124",
+      "112",
+      "108"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में प्रत्येक संख्या को 2 से गुणा किया जा रहा है। 56 को 2 से गुणा करने पर 112 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "d4df2a9792a8",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 2, 4, 6, 10, 14, ?, 26, 34, 42",
+    "options": [
+      "24",
+      "20",
+      "25",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में +2, +2, +4, +4, +6, +6, +8, +8 का पैटर्न है। 14 में 6 जोड़ने पर 20 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "6d5efbd0df1e",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 11, 33, 66, 110, 165, ?, ?",
+    "options": [
+      "231, 308",
+      "222, 236",
+      "226, 254",
+      "212, 234"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में +22, +33, +44, +55, +66 का अंतर है। 165 में 66 जोड़ने पर 231 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "c0263cee8a31",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 56000, 14000, 2800, ?, 140, 35, 7",
+    "options": [
+      "400",
+      "560",
+      "700",
+      "350"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में भाग 4, भाग 5 का पैटर्न है। 2800 को 4 से भाग देने पर 700 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "a71621a40c3c",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? UH, BD, IA, PY, ?",
+    "options": [
+      "VX",
+      "WW",
+      "WY",
+      "WX"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के मान में -4, -3, -2, -1 का पैटर्न है। सही उत्तर WX है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "3c1d6c66f4c8",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। WBL, DIS, KPZ, RWG, ?",
+    "options": [
+      "YEM",
+      "ZDN",
+      "XDN",
+      "YDN"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों के मान में +7 का पैटर्न है। सही उत्तर YDN है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "341b78fad058",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। DKBN, EMYP, ?, GQST, HSPV",
+    "options": [
+      "FOVR",
+      "GHVR",
+      "HVRO",
+      "ROVF"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के मान में +1 का पैटर्न है। सही उत्तर FOVR है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "f70eceed8d6d",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। BWGV, CUJR, DSMN, EQPJ, ?",
+    "options": [
+      "FOSE",
+      "FSSF",
+      "FOSF",
+      "FSSN"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के मान में -2 और -4 का पैटर्न है। सही उत्तर FOSF है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "17afc536d51b",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। FZ, GA, JZ, OA, ?",
+    "options": [
+      "VZ",
+      "VY",
+      "UA",
+      "UZ"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के मान में +1, +3, +5, +7 का पैटर्न है। सही उत्तर VZ है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "59d0f3274c95",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the number that is different from therest. उस संख्या को पहचानें जो बाकी से भिन्न है। 23, 29, 31, 37, 42, 43, 47",
+    "options": [
+      "31",
+      "37",
+      "42",
+      "43"
+    ],
+    "answer": 3,
+    "explanation": "42 को छोड़कर बाकी सभी अभाज्य संख्याएं हैं।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "c471b1e7f80d",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the number from the given options that does NOT belong to the following series. दिए गए विकल्पों में से उस संख्या की पहचान करें जो निम्नलिखित श्रृंखला से संबंधित नहीं है। 3, 7, 17, 31, 59",
+    "options": [
+      "7",
+      "59",
+      "31",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में +4, +10, +14, +20 का अंतर है, जो 59 पर गलत बैठता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "487cf814bded",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the wrong number in the followingseries. निम्नलिखित श्रृंखला में गलत संख्या पहचानें- 1, 8, 27, 125, 342, 1331",
+    "options": [
+      "1331",
+      "27",
+      "342",
+      "125"
+    ],
+    "answer": 3,
+    "explanation": "342 किसी संख्या का घन नहीं है, जबकि अन्य सभी संख्याएं घन हैं।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "f71cb3362d2e",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Identify the wrong number in the followingseries. निम्नलिखित श्रृंखला में गलत संख्या पहचानें- 24, 25, 29, 42, 54, 79",
+    "options": [
+      "42",
+      "79",
+      "54",
+      "29"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में +1, +4, +9, +16, +25 का पैटर्न है, जिससे 42 गलत है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "57f7bec9a667",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? E12JZ, M16RH, U20ZP, C24HX?",
+    "options": [
+      "P28KF",
+      "K29FP",
+      "P31FK",
+      "K28PF"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों और संख्याओं में +8 और +4 का पैटर्न है। सही उत्तर K28PF है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "c4125465f9ea",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? O5U, L7S, I10Q, F140, ?",
+    "options": [
+      "D19N",
+      "D20N",
+      "C19M",
+      "C20N"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में -3 और +2, +3, +4, +5 का पैटर्न है। सही उत्तर D19N है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "0e321bab2a6d",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 15M, 17P, 20S, 25V, ?",
+    "options": [
+      "31Z",
+      "23Z",
+      "32Y",
+      "37Y"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं में +2, +3, +5, +7 का पैटर्न है। सही उत्तर 32Y है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "f8f7f540297b",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। GPQU, FQRT, ?, DSTR, CTUQ",
+    "options": [
+      "ERSS",
+      "ERRS",
+      "FQSS",
+      "EQRS"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में -1, +1, +1, +1 का पैटर्न है। सही उत्तर ERRS है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "371017ec288a",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 21, 55, 19, 50, 17, 45, ?",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "15"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में -2 और -5 का एकांतर पैटर्न है। 17 में से 2 घटाने पर 15 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "5b43c5d7bf14",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। BHERZ, DGHTX, FFKVV, ?",
+    "options": [
+      "HENWT",
+      "GGNXU",
+      "HGM WU",
+      "HENXT"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों में +2, -2, +2, -2 का पैटर्न है। सही उत्तर HENXT है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "d33ebf4208c7",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 15, 19, 21, 25, 27, ?",
+    "options": [
+      "31",
+      "32",
+      "29",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में +4, +2, +4, +2 का पैटर्न है। 27 में 4 जोड़ने पर 31 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "9023568371e6",
+    "video": "yVtVTgmaVdQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will come next in the following series. वह संख्या चुनें जो निम्नलिखित श्रृंखला में आगे आएगी। 8, 17, ?, 197, 773, 3077",
+    "options": [
+      "57",
+      "53",
+      "45",
+      "69"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में गुणा 4 - 15, गुणा 4 - 11, गुणा 4 - 7 का पैटर्न है। 17 को 4 से गुणा करके 11 घटाने पर 57 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "e5366b2c6116",
+    "video": "SU5XHqFdofo",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। 30, 35, 29, ?, 28, 37",
+    "options": [
+      "34",
+      "33",
+      "36",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "यह एक एकांतर (alternate) श्रृंखला है, जिसमें 30, 29, 28 एक क्रम है और 35, 36, 37 दूसरा क्रम है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "371e5fa38b45",
+    "video": "SU5XHqFdofo",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? कौन सी अक्षर समूह नीचे दिए गए संबंध को सर्वोत्तम ढंग से पूर्ण करेगी? G : 44 :: K : ?",
+    "options": [
+      "113",
+      "111",
+      "114",
+      "109"
+    ],
+    "answer": 3,
+    "explanation": "G का मान 7 है, 7 का वर्ग 49 है, 49 में से 5 घटाने पर 44 आता है। इसी तरह K का मान 11 है, 11 का वर्ग 121 है, 121 में से 7 घटाने पर 114 आता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "02849b33fb4d",
+    "video": "SU5XHqFdofo",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All pens are books. II. All books are novels. III. All novels are good. Conclusion: I. Some novels are pens. II. All books are good. कथन: I. सभी कलम पुस्तकें हैं। II. सभी पुस्तकें उपन्यास हैं। III. सभी उपन्यास अच्छे हैं। निष्कर्ष: I. कुछ उपन्यास कलम हैं। II. सभी पुस्तकें अच्छी हैं।",
+    "options": [
+      "Both conclusions I and II follow.",
+      "Neither conclusion I nor II follows.",
+      "Only conclusion I follows.",
+      "Only conclusion II follows."
+    ],
+    "answer": 1,
+    "explanation": "वेन आरेख के अनुसार, सभी कलम उपन्यास के अंदर हैं और सभी पुस्तकें अच्छे के अंदर हैं, इसलिए दोनों निष्कर्ष सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "92122f58f626",
+    "video": "SU5XHqFdofo",
+    "book": "ssc-gd-mathreason",
+    "q": "K Sivan is related to Rocket man similarly who is related to Metro man? के. सिवन रॉकेट मैन से संबंधित है इसी तरह मेट्रो मैन से कौन संबंधित है?",
+    "options": [
+      "Shafi Parambil",
+      "E Sreedharan",
+      "Pinarayi Vijayan",
+      "Shashi Tharoor"
+    ],
+    "answer": 2,
+    "explanation": "ई. श्रीधरन को भारत में मेट्रो मैन के रूप में जाना जाता है।",
+    "topic": "Static GK"
+  },
+  {
+    "id": "5b05a2a0823c",
+    "video": "SU5XHqFdofo",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी तरह संबंधित है जैसे दूसरा शब्द पहले शब्द से संबंधित है। Night Blindness : Vitamin A :: Beri Beri : ?",
+    "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin B",
+      "Vitamin A"
+    ],
+    "answer": 3,
+    "explanation": "रतौंधी विटामिन A की कमी से होती है, और बेरी बेरी विटामिन B की कमी से होती है।",
+    "topic": "Analogy"
   }
 ]
