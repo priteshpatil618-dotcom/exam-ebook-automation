@@ -1,41 +1,40 @@
 [
   {
-    "heading": "वेळ आणि काम ट्रिक",
+    "heading": "घनमुळ काढा सेकंदात",
     "items": [
       "card",
       "card",
-      "card"
+      "badge"
     ]
   },
   {
-    "heading": "उदाहरण 1",
+    "heading": "नियम लक्षात ठेवा",
     "items": [
-      "frac",
-      "answer"
+      "table",
+      "line"
     ]
   },
   {
-    "heading": "उदाहरण 2",
+    "heading": "उदाहरण १",
     "items": [
       "card",
-      "card",
-      "frac",
-      "answer"
-    ]
-  },
-  {
-    "heading": "हे कसं काम करतं?",
-    "items": [
       "line",
-      "grid",
-      "bars"
+      "card",
+      "answer"
     ]
   },
   {
-    "heading": "तुमची पाळी",
+    "heading": "उदाहरण २",
     "items": [
       "card",
+      "line",
       "card",
+      "answer"
+    ]
+  },
+  {
+    "heading": "आता तुमची पाळी",
+    "items": [
       "card",
       "comment"
     ]
