@@ -38,7 +38,7 @@ jobs:
         if: always()
         with:
           name: daily-video
-          path: out/*.mp4
+          path: out/*
           retention-days: 3
           if-no-files-found: ignore
       - name: Save
@@ -50,4 +50,3 @@ jobs:
           git diff --cached --quiet || git commit -m "daily video"
           git pull --rebase
           git push
-
