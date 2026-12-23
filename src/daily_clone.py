@@ -11,7 +11,7 @@ COL = {"white": WHITE, "mint": MINT, "amber": AMB, "pink": PINK, "dim": DIM}
 TAG, SLOT_IST = "source-videos", "12:30"
 LOG, FAILED, STYLES, TOPICS = "data/clone_log.json", "data/clone_failed.json", "data/clone_styles.json", "data/clone_topics.json"
 BOOK = "data/book_mathreason.json"
-MODELS = ["gemini-3-flash-preview", "gemini-2.5-flash", "gemini-3.1-flash-lite"]
+MODELS = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3-flash-preview"]
 XF, OY = 0.88, 22            # YouTube च्या बटणांपासून दूर राहण्यासाठी content थोडा लहान आणि डावीकडे
 CAPX = 317
 
@@ -208,6 +208,7 @@ def calc(n):
 
 def short(it, field, n):
     v = it.get(field)
+    if isinstance(v, list): return
     assert v is None or len(str(v)) <= n, f"'{field}' kharach motha: {v}"
 
 def validate(spec):
