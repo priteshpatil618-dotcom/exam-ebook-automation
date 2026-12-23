@@ -4678,6 +4678,28 @@
     }
   },
   {
+    "id": "551ace767962",
+    "video": "4i-hKTrND0I",
+    "book": "ssc-gd-mathreason",
+    "q": "Which number will best complete the relationship given below? UXY80 : UTQ120 :: TSK60 : ? :: LRP40 : LNH60",
+    "options": [
+      "QGP80",
+      "GOQ90",
+      "POG80",
+      "GOP90"
+    ],
+    "answer": 2,
+    "explanation": "संख्या में 1.5 से गुणा करने पर अगली संख्या प्राप्त होती है और अक्षरों में -4 का अंतर है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
     "id": "aca32aa438f2",
     "video": "4i-hKTrND0I",
     "book": "ssc-gd-mathreason",
@@ -5102,6 +5124,260 @@
       "model_answer": 0,
       "video_answer": 2,
       "note": "The series logic is inconsistent; no option is clearly incorrect."
+    }
+  },
+  {
+    "id": "a42a05837ee0",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए वाक्य के किस अंश में अशुद्धि है चयन कीजिए - राजा दशरथ को चार लड़के हुए।",
+    "options": [
+      "लड़के",
+      "राजा दशरथ",
+      "हुए",
+      "को चार"
+    ],
+    "answer": 4,
+    "explanation": "राजा दशरथ को चार लड़के हुए के स्थान पर राजा दशरथ के चार लड़के हुए होना चाहिए।",
+    "topic": "Hindi Grammar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 2
+    }
+  },
+  {
+    "id": "d52bfc0ee1d0",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Animals, Mammals, Deer. निम्नलिखित में से कौन सा आरेख 'पशु, स्तनधारी, हिरन' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "सभी हिरन स्तनधारी होते हैं और सभी स्तनधारी पशु होते हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Diagrams are missing from the options."
+    }
+  },
+  {
+    "id": "9c02138d15cd",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "If 4th January, 2008 falls on Friday, what day of week will fall on 4th January, 2009? अगर 4 जनवरी 2008 शुक्रवार को पड़ती है, तो 4 जनवरी 2009 को सप्ताह का कौन सा दिन होगा?",
+    "options": [
+      "Monday",
+      "Friday",
+      "Wednesday",
+      "Sunday"
+    ],
+    "answer": 4,
+    "explanation": "2008 एक लीप वर्ष है, इसलिए 4 जनवरी 2008 से 4 जनवरी 2009 के बीच दो दिन का अंतर होगा।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "4f5fed0fc6a6",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "If B = 3 and H = 9, then SCHOOL = _____ यदि B = 3 और H = 9, तो SCHOOL = _____",
+    "options": [
+      "78",
+      "76",
+      "69",
+      "96"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थान मान में 1 जोड़कर उनका योग किया गया है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "788a595c62d2",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Ram walks 2 km to the East, then returns to South and walk 6 km. Heagain turns to East and walks 2km.Then he turns to North and walks12km. How far is he from the startingpoint? राम पूर्व की ओर 2 किमी चलता है फिरवह दक्षिण की ओर मुड़ता है और 6किमी चलता है। वह फिर पूर्व की ओरमुड़ता है और 2 किमी चलता है। फिरवह उत्तर की ओर मुड़ता है और 12किमी चलता है। वह आरंभिक बिंदु सेकितनी दूर है?",
+    "options": [
+      "7.1km",
+      "7.3km",
+      "7km",
+      "7.2km"
+    ],
+    "answer": 4,
+    "explanation": "पाइथागोरस प्रमेय का उपयोग करके दूरी की गणना की गई है।",
+    "topic": "Direction Sense",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "bd7261bdb9ed",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter will be on the face opposite to the face with the letter 'M' ? अक्षर 'M' वाले फलक के विपरीत फलक पर कौन सा अक्षर होगा?",
+    "options": [
+      "O",
+      "K",
+      "L",
+      "J"
+    ],
+    "answer": 3,
+    "explanation": "पासे के फलकों को घुमाकर विपरीत फलक ज्ञात किया गया है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The cube diagram is missing."
+    }
+  },
+  {
+    "id": "f45237778f1e",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। 18, 37, 76, 155, 314, ?",
+    "options": [
+      "633",
+      "537",
+      "537",
+      "528"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 19, 39, 79, 159 के क्रम में बढ़ रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "014bf319b107",
+    "video": "GRMEsdvgHhg",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। HALF : SFOT :: DAMP : WFNJ :: AREA : ?",
+    "options": [
+      "ZIVZ",
+      "YMJZ",
+      "ZWVY",
+      "FWJY"
+    ],
+    "answer": 3,
+    "explanation": "इस सादृश्यता में अक्षरों को विपरीत क्रम में लिखकर उनमें कुछ निश्चित मान जोड़ा गया है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9a792ee4d876",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the incorrect term in the following series.? / निम्नलिखित श्रृंखला में गलत पद ज्ञात कीजिए। 34, 56, 76, 94, 110, ?",
+    "options": [
+      "124",
+      "120",
+      "118",
+      "126"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 22, 20, 18, 16 है। अगला अंतर 14 होगा, इसलिए 110 + 14 = 124।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The series pattern is inconsistent and the target is missing."
+    }
+  },
+  {
+    "id": "4d19e7506fff",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will replace the question mark (?) in the series. / निम्न श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आने वाली संख्या का चयन कीजिए। EN : YM :: DP : XK :: ? : DJ",
+    "options": [
+      "JS",
+      "JQ",
+      "HP",
+      "KQ"
+    ],
+    "answer": 2,
+    "explanation": "पहले अक्षर में -6 हो रहा है और दूसरा अक्षर पिछले पद के दूसरे अक्षर का विपरीत है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "a3c8a9930a07",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence? / निम्नलिखित अनुक्रम में लुप्त संख्या कौन-सी है? CF1, GD4, KB9, OZ16, TW25, WV36",
+    "options": [
+      "CF1",
+      "KB9",
+      "TW25",
+      "WV36"
+    ],
+    "answer": 3,
+    "explanation": "पहले अक्षरों में +4 का अंतर होना चाहिए। O + 4 = S होना चाहिए, लेकिन यहाँ T है, इसलिए TW25 गलत है।",
+    "topic": "Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The question asks for a missing number but provides a list."
+    }
+  },
+  {
+    "id": "1be82ec0022b",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'CRAVE' is coded as '{2!^+*' and 'BRAVE' is coded as '2{+!19'. What is the code for 'C'? / एक निश्चित कोड भाषा में, 'CRAVE' को '{2!^+*' और 'BRAVE' को '2{+!19' के रूप में कोडित किया जाता है। 'C' के लिए कोड क्या है?",
+    "options": [
+      "^",
+      "!",
+      "9",
+      "+"
+    ],
+    "answer": 1,
+    "explanation": "'CRAVE' और 'BRAVE' में 'RAVE' के कोड समान हैं। 'C' के लिए बचा हुआ कोड '^' है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "rule",
+      "note": "option khali"
     }
   }
 ]

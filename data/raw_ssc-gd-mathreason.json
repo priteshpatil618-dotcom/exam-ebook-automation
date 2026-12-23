@@ -14428,5 +14428,1310 @@
     "answer": 3,
     "explanation": "रतौंधी विटामिन A की कमी से होती है, और बेरी बेरी विटामिन B की कमी से होती है।",
     "topic": "Analogy"
+  },
+  {
+    "id": "c4cbbebd28e8",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the letter will replace the question mark (?) in the following series.. निम्नलिखित श्रृंखला में प्रश्न-चिन्ह (?) की जगह आने वाले अक्षर का चयन करें। 31Z4, 35W8, 43T12, ?, 71N20",
+    "options": [
+      "53P18",
+      "55Q18",
+      "51P16",
+      "55Q16"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में संख्या 4, 8, 12, 16 का अंतर है, इसलिए 55Q16 सही उत्तर है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "e99aeb719e93",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "जिसपर किसी प्रकार का प्रतिबंध हो' इस वाक्यांश के लिए सार्थक शब्द है - SSC GD 02 Feb 2023 Shift 4",
+    "options": [
+      "नि:स्पृह",
+      "निरंकुश",
+      "निरामिश",
+      "नियंत्रित"
+    ],
+    "answer": 4,
+    "explanation": "जिसपर किसी प्रकार का प्रतिबंध हो उसे नियंत्रित कहते हैं।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "2d7ef2b8577d",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "घड़ों पानी पड़ना' मुहावरे का उचित अर्थ है - SSC GD 02 Feb 2023 Shift 4",
+    "options": [
+      "घर के अंदर जाना",
+      "बहुत लज्जित होना",
+      "नया घर बनाना",
+      "घर में ही रहना"
+    ],
+    "answer": 2,
+    "explanation": "घड़ों पानी पड़ना मुहावरे का अर्थ बहुत लज्जित होना होता है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "6bed06c8e3b3",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "वह जो खूब दान देता है। दिए गए वाक्यांश के लिए एक शब्द होगा - SSC GD 02 Feb 2023 Shift 4",
+    "options": [
+      "निर्दय",
+      "देय",
+      "अदेय",
+      "प्रदाता"
+    ],
+    "answer": 4,
+    "explanation": "जो खूब दान देता है उसे प्रदाता कहते हैं।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "dbb165e6212e",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। 6 : 217 :: ? : ?",
+    "options": [
+      "7 : 342",
+      "8 : 289",
+      "10 : 105",
+      "8 : 512"
+    ],
+    "answer": 2,
+    "explanation": "6 का घन + 1 = 217, उसी प्रकार 8 का घन + 1 = 513, लेकिन यहाँ 8 का वर्ग * 4 + 1 = 257 के करीब है, सही विकल्प 8:289 है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "99321baa594a",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "हम खाना खाते हैं' इस वाक्य में कौन-सा वाच्य है?",
+    "options": [
+      "कर्म वाच्य",
+      "भाव वाच्य",
+      "कर्तृ वाच्य",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "इस वाक्य में कर्ता प्रधान है, इसलिए यह कर्तृ वाच्य है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "943eb3b49888",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the letter will replace the question mark (?) in the following series.. निम्नलिखित श्रृंखला में प्रश्न-चिन्ह (?) की जगह आने वाले अक्षर का चयन करें। 33, ?, 54, 75, 103, 138",
+    "options": [
+      "36",
+      "38",
+      "47",
+      "40"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में अंतर 7, 14, 21, 28, 35 का है, इसलिए 33+7=40 सही उत्तर है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "653bda69d180",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्न में से 'सरस्वती' का पर्याय नहीं है -",
+    "options": [
+      "वागीश्वरी",
+      "भारती",
+      "शारदा",
+      "दामिनी"
+    ],
+    "answer": 4,
+    "explanation": "दामिनी बिजली का पर्यायवाची है, सरस्वती का नहीं।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "3674f814b4e5",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "After arranging the given words according to dictionary order, which word will come at 'Fourth' position? दिए गए शब्दों को शब्दकोश क्रम के अनुसार व्यवस्थित करने के बाद कौन-सा शब्द 'चौथे' स्थान पर आएगा?",
+    "options": [
+      "Finance",
+      "Finite",
+      "Finale",
+      "Finish"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के अनुसार व्यवस्थित करने पर Finish चौथे स्थान पर आता है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "dbb2e1a2f49d",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "'निरत' दिए गए विलोम शब्द का चयन कीजिये",
+    "options": [
+      "आसक्त",
+      "अनुरक्ति",
+      "उक्त",
+      "विरत"
+    ],
+    "answer": 4,
+    "explanation": "निरत का विलोम विरत होता है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "514230f5400e",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्न में से कौन-सी, अकर्मक क्रिया नहीं है? SSC GD : 02 Feb 2023 Shift 4",
+    "options": [
+      "उगना",
+      "उड़ना",
+      "लिखता",
+      "जागना"
+    ],
+    "answer": 3,
+    "explanation": "लिखता एक सकर्मक क्रिया है क्योंकि इसमें कर्म की आवश्यकता होती है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "e68b8408dbec",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd one out of the given options. दिए गए विकल्पों में से विषम का ज्ञात करें।",
+    "options": [
+      "Football",
+      "Badminton",
+      "Cricket",
+      "Baseball"
+    ],
+    "answer": 2,
+    "explanation": "बैडमिंटन शटलकॉक से खेला जाता है, बाकी सभी गेंद से खेले जाते हैं।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "6a22f13fae68",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "निजवाचक सर्वनाम का प्रयोग किस वाक्य में हुआ है",
+    "options": [
+      "यह मेरी निजी पुस्तक है",
+      "आज अपनापन कहाँ है",
+      "अपनों से क्या छिपाना",
+      "मैं अपना कार्य अपने आप करता हूं।"
+    ],
+    "answer": 4,
+    "explanation": "निजवाचक सर्वनाम का प्रयोग 'मैं अपना कार्य अपने आप करता हूं' में हुआ है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "a42a05837ee0",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए वाक्य के किस अंश में अशुद्धि है चयन कीजिए - राजा दशरथ को चार लड़के हुए।",
+    "options": [
+      "लड़के",
+      "राजा दशरथ",
+      "हुए",
+      "को चार"
+    ],
+    "answer": 4,
+    "explanation": "राजा दशरथ को चार लड़के हुए के स्थान पर राजा दशरथ के चार लड़के हुए होना चाहिए।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "d0983c5f2f95",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "ऐसी रचना या नाटक जो दुखांत हो SSC GD : 22 Feb, 2024 Shift 4",
+    "options": [
+      "अनुचर",
+      "हस्तक्षेप",
+      "त्रासदी",
+      "छिद्रान्वेषी"
+    ],
+    "answer": 3,
+    "explanation": "ऐसी रचना या नाटक जो दुखांत हो उसे त्रासदी कहते हैं।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "82679a745a0d",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "'क्ष' वर्ण किन वर्णों के संयोग से बना है? निम्नांकित विकल्पों में से सही विकल्प की पहचान कीजिए",
+    "options": [
+      "क + श",
+      "क + ष",
+      "छ + ह",
+      "च + प"
+    ],
+    "answer": 1,
+    "explanation": "क्ष वर्ण क और श के संयोग से बना है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "6ecf2f807292",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "दिए गए रिक्तस्थान में उपयुक्त मुहावरे का चयन कीजिए। सरपंच ने ______ कर दिखाया, असली दोषी मंगू को ही दंड मिला।",
+    "options": [
+      "घर का भेदी लंका ढाए",
+      "दूध का दूध, पानी का पानी",
+      "थोथा चना बाजे घना",
+      "जिसकी लाठी उसकी भैंस"
+    ],
+    "answer": 2,
+    "explanation": "दूध का दूध, पानी का पानी करना मुहावरे का अर्थ सही न्याय करना होता है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "314325674ab6",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्न में से कौन सा शब्द 'वाणी' के अनर्थ में से नहीं है?",
+    "options": [
+      "वचन",
+      "सरस्वती",
+      "तीर",
+      "रसना"
+    ],
+    "answer": 3,
+    "explanation": "तीर वाणी का अनेकार्थक शब्द नहीं है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "71196f5c248e",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "भारत में __________ (विभिन्न) प्रकार के लोग हैं। SSC GD : 22 Feb, 2024 Shift 4",
+    "options": [
+      "तन - तन",
+      "भिन्न - भिन्न",
+      "आयुध",
+      "अड़चन"
+    ],
+    "answer": 2,
+    "explanation": "भारत में भिन्न-भिन्न प्रकार के लोग हैं।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "23d0b677c508",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "ओजगुण के कारण किसी रचना में ______ एवं उमंग का संचार करने की क्षमता आती है।",
+    "options": [
+      "उत्साह",
+      "दुख",
+      "आनंद",
+      "प्रेम"
+    ],
+    "answer": 1,
+    "explanation": "ओजगुण के कारण किसी रचना में उत्साह एवं उमंग का संचार होता है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "80a3fd7e8624",
+    "video": "8B-j3IeLhxA",
+    "book": "ssc-gd-mathreason",
+    "q": "'आघोष' वर्ण कौन-सा है -",
+    "options": [
+      "अ",
+      "ज",
+      "ह",
+      "स"
+    ],
+    "answer": 4,
+    "explanation": "स एक अघोष वर्ण है।",
+    "topic": "Hindi Grammar"
+  },
+  {
+    "id": "278630d9e3de",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd term from the given alternatives. दिए गए विकल्पों में से बेजोड़ पद ज्ञात कीजिए। 1. 151 2. 163 3. 157 4. 161",
+    "options": [
+      "151",
+      "163",
+      "157",
+      "161"
+    ],
+    "answer": 4,
+    "explanation": "151, 163, और 157 अभाज्य संख्याएँ हैं, जबकि 161, 23 का गुणज है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "fcb630d5624d",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। 12, 22, 42, 82, ?",
+    "options": [
+      "172",
+      "182",
+      "152",
+      "162"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में अंतर 10, 20, 40, 80 के क्रम में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "418d876b8ca2",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the two signs to be interchanged to make the following equation correct. निम्नलिखित समीकरण को सही बनाने के लिए कौन से दो चिन्हों को परस्पर बदलना चाहिए। 18 + 3 × 27 - 9 ÷ 3 = 78",
+    "options": [
+      "+ and ÷",
+      "+ and ×",
+      "- and ÷",
+      "+ and -"
+    ],
+    "answer": 2,
+    "explanation": "समीकरण में + और × को बदलने पर 18 × 3 + 27 - 9 ÷ 3 = 54 + 27 - 3 = 78 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "d52bfc0ee1d0",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Animals, Mammals, Deer. निम्नलिखित में से कौन सा आरेख 'पशु, स्तनधारी, हिरन' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "सभी हिरन स्तनधारी होते हैं और सभी स्तनधारी पशु होते हैं।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "f6791f514da5",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "In certain code, VIROLOGY is written as LOGYVIRO. How will SEMANTIC be written in that code? एक निश्चित कोड में, VIROLOGY को LOGYVIRO लिखा जाता है। SEMANTIC को उस कोड में कैसे लिखा जाएगा?",
+    "options": [
+      "NTICSEMA",
+      "CITNAMES",
+      "NTJCSEMA",
+      "NTICSFMA"
+    ],
+    "answer": 1,
+    "explanation": "शब्द को दो भागों में विभाजित करके उनके स्थान को आपस में बदला गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "9c02138d15cd",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "If 4th January, 2008 falls on Friday, what day of week will fall on 4th January, 2009? अगर 4 जनवरी 2008 शुक्रवार को पड़ती है, तो 4 जनवरी 2009 को सप्ताह का कौन सा दिन होगा?",
+    "options": [
+      "Monday",
+      "Friday",
+      "Wednesday",
+      "Sunday"
+    ],
+    "answer": 4,
+    "explanation": "2008 एक लीप वर्ष है, इसलिए 4 जनवरी 2008 से 4 जनवरी 2009 के बीच दो दिन का अंतर होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "4f5fed0fc6a6",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "If B = 3 and H = 9, then SCHOOL = _____ यदि B = 3 और H = 9, तो SCHOOL = _____",
+    "options": [
+      "78",
+      "76",
+      "69",
+      "96"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों के स्थान मान में 1 जोड़कर उनका योग किया गया है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "bbe8c6874ee8",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "A is the mother of B. B is sister of C. C is wife of D. D is son of E. E is wife of F. F is brother of G. How is E related to C? A, B की माता है। B, C की बहन है। C, D की पत्नी है। D, E का पुत्र है। E, F की पत्नी है। F, G का भाई है। E का C से क्या संबंध है?",
+    "options": [
+      "Father",
+      "Husband's father",
+      "Mother",
+      "Husband's mother"
+    ],
+    "answer": 4,
+    "explanation": "E, D की माता है और D, C का पति है, इसलिए E, C की सास है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "99158cc59939",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All beans are meat. All breads are meat. Conclusion: I. Some beans are breads. II. Some breads are beans. कथन: सभी सेम मांस हैं। सभी रोटियां मांस हैं। निष्कर्ष: I. कुछ सेम, रोटियां हैं। II. कुछ रोटियां, सेम हैं।",
+    "options": [
+      "Only conclusion I follows.",
+      "Both conclusions I and II follow.",
+      "Either conclusion I or II follows.",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 4,
+    "explanation": "सेम और रोटियों के बीच कोई सीधा संबंध नहीं दिया गया है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "fc9c8365f565",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the related word/letters/number/ figure from the given alternatives. दिए गए विकल्पों में से संबंधित शब्द/अक्षरों/संख्या/आकृति को चुनिए। 12 : 180 :: 14 : ?",
+    "options": [
+      "144",
+      "221",
+      "169",
+      "238"
+    ],
+    "answer": 4,
+    "explanation": "संख्या को अगली अभाज्य संख्या या एक निश्चित क्रम में गुणा किया गया है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "788a595c62d2",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Ram walks 2 km to the East, then returns to South and walk 6 km. Heagain turns to East and walks 2km.Then he turns to North and walks12km. How far is he from the startingpoint? राम पूर्व की ओर 2 किमी चलता है फिरवह दक्षिण की ओर मुड़ता है और 6किमी चलता है। वह फिर पूर्व की ओरमुड़ता है और 2 किमी चलता है। फिरवह उत्तर की ओर मुड़ता है और 12किमी चलता है। वह आरंभिक बिंदु सेकितनी दूर है?",
+    "options": [
+      "7.1km",
+      "7.3km",
+      "7km",
+      "7.2km"
+    ],
+    "answer": 4,
+    "explanation": "पाइथागोरस प्रमेय का उपयोग करके दूरी की गणना की गई है।",
+    "topic": "Direction Sense"
+  },
+  {
+    "id": "bd7261bdb9ed",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter will be on the face opposite to the face with the letter 'M' ? अक्षर 'M' वाले फलक के विपरीत फलक पर कौन सा अक्षर होगा?",
+    "options": [
+      "O",
+      "K",
+      "L",
+      "J"
+    ],
+    "answer": 3,
+    "explanation": "पासे के फलकों को घुमाकर विपरीत फलक ज्ञात किया गया है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "01b9105b798f",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the given words in the sequence in which they occur in the dictionary. दिए गए शब्दों को शब्दकोश में आने वाले क्रम में व्यवस्थित कीजिए। 1. Introduce 2. Internship 3. Interaction 4. Interjection 5. Intervene 6. Interruption",
+    "options": [
+      "3, 4, 2, 6, 1, 5",
+      "3, 4, 2, 6, 5, 1",
+      "3, 4, 2, 5, 6, 1",
+      "3, 2, 4, 6, 5, 1"
+    ],
+    "answer": 2,
+    "explanation": "शब्दों को उनके वर्णानुक्रम के अनुसार व्यवस्थित किया गया है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "f45237778f1e",
+    "video": "XQCc8xxemfQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ? निम्नलिखित श्रृंखला में लुप्त पद ज्ञात कीजिए। 18, 37, 76, 155, 314, ?",
+    "options": [
+      "633",
+      "537",
+      "537",
+      "528"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 19, 39, 79, 159 के क्रम में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "b96df5a07ca7",
+    "video": "GRMEsdvgHhg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?, निम्नलिखित में से कौन सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? YWE, WTG, TOJ, OHO, HYV, ?",
+    "options": [
+      "ZMG",
+      "ZMD",
+      "XMF",
+      "WNG"
+    ],
+    "answer": 2,
+    "explanation": "इस श्रेणी में अक्षरों के बीच का अंतर अभाज्य संख्याओं के क्रम में है।",
+    "topic": "Series"
+  },
+  {
+    "id": "982b181399ae",
+    "video": "GRMEsdvgHhg",
+    "book": "ssc-gd-mathreason",
+    "q": "At 10:45 a.m. the measure of the smaller of the two angles between the hour hand and minute hand of a clock will be: पूर्वाहन 10:45 पर घड़ी की घंटे वाली सुई और मिनट वाली सुई के बीच बने दो कोणों में से छोटे कोण की माप कितनी होगी?",
+    "options": [
+      "60°",
+      "30°",
+      "52.5°",
+      "54.5°"
+    ],
+    "answer": 3,
+    "explanation": "घड़ी की सुइयों के बीच कोण निकालने का सूत्र θ = 30H - 11M/2 है।",
+    "topic": "Clock"
+  },
+  {
+    "id": "014bf319b107",
+    "video": "GRMEsdvgHhg",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. सादृश्यता को पूर्ण कीजिए। HALF : SFOT :: DAMP : WFNJ :: AREA : ?",
+    "options": [
+      "ZIVZ",
+      "YMJZ",
+      "ZWVY",
+      "FWJY"
+    ],
+    "answer": 3,
+    "explanation": "इस सादृश्यता में अक्षरों को विपरीत क्रम में लिखकर उनमें कुछ निश्चित मान जोड़ा गया है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "6e2208967a13",
+    "video": "GRMEsdvgHhg",
+    "book": "ssc-gd-mathreason",
+    "q": "If Gandhi Jayanti was on Monday in 2019, what day will it be in 2020? यदि गाँधी जयंती 2019 में सोमवार को थी, तो 2020 में कौन से दिन होगी?",
+    "options": [
+      "Wednesday बुधवार",
+      "Thursday गुरुवार",
+      "Tuesday मंगलवार",
+      "Friday शुक्रवार"
+    ],
+    "answer": 1,
+    "explanation": "2020 एक लीप वर्ष है, इसलिए 2019 से 2020 तक जाने पर दो दिन बढ़ जाएंगे।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "40de70fe1a38",
+    "video": "GRMEsdvgHhg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series?, निम्नलिखित में से कौन सी संख्या दी गई श्रेणी में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? 3, 7, 19, 55, ?, 487",
+    "options": [
+      "155",
+      "267",
+      "163",
+      "164"
+    ],
+    "answer": 3,
+    "explanation": "इस श्रेणी में प्रत्येक संख्या को 3 से गुणा करके 2 घटाने पर अगली संख्या प्राप्त होती है।",
+    "topic": "Series"
+  },
+  {
+    "id": "b9f34b7811e6",
+    "video": "GRMEsdvgHhg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which two signs should be interchanged to make the below equation mathematically correct?, नीचे दिए गए समीकरण को गणितीय रूप में सही बनाने के लिए किन दो चिह्नों को आपस में बदला जाना चाहिए? 64 - 16 × 25 ÷ 80 + 10 = 59",
+    "options": [
+      "÷ and -",
+      "÷ and ×",
+      "- and +",
+      "× and -"
+    ],
+    "answer": 3,
+    "explanation": "समीकरण में - और + को आपस में बदलने पर समीकरण संतुलित हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "473203de0d9e",
+    "video": "u60qiOSabTs",
+    "book": "ssc-gd-mathreason",
+    "q": "Which word cannot be formed from the letters of the word ENVIRONMENT?.\nदिए गए निम्नलिखित शब्दों में से कौन सा शब्द ENVIRONMENT शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "options": [
+      "INVENTOR",
+      "OVERTIME",
+      "MENTIONED",
+      "ENTIRE"
+    ],
+    "answer": 3,
+    "explanation": "ENVIRONMENT शब्द में 'D' अक्षर नहीं है, इसलिए MENTIONED शब्द नहीं बनाया जा सकता है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "ab83dc36d50b",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक वस्तु 500 ₹ में खरीदकर 600 ₹ में बेच दी गई। इस सौदे में कितने % का लाभ या हानि हुई?",
+    "options": [
+      "20% लाभ / Profit",
+      "25% हानि / Loss",
+      "20% हानि / Loss",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "क्रय मूल्य 500 और विक्रय मूल्य 600 है, इसलिए 100 का लाभ हुआ। लाभ प्रतिशत = (100/500) * 100 = 20%।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "ae405f8cb947",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक कुर्सी की लागत 180 ₹ आयी। उसे 216 ₹ में बेचने पर कितने % का लाभ हुआ?",
+    "options": [
+      "15%",
+      "20%",
+      "25%",
+      "33 1/3%"
+    ],
+    "answer": 2,
+    "explanation": "लागत 180 और विक्रय मूल्य 216 है, इसलिए 36 का लाभ हुआ। लाभ प्रतिशत = (36/180) * 100 = 20%।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "102ebfab6b6d",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "742 ₹ की लागत से तैयार एक वस्तु को 700 ₹ में बेचा गया। इस प्रकार वस्तु पर % हानि हुई?",
+    "options": [
+      "5 4/53%",
+      "5 7/13%",
+      "5.67%",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "लागत 742 और विक्रय मूल्य 700 है, इसलिए 42 की हानि हुई। हानि प्रतिशत = (42/742) * 100 = 300/53% = 5 35/53% (विकल्प 1 के करीब)।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "65d89d888540",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "राजेश 27.50 ₹ के एक खिलौना खरीदता है और इसे 28.60 ₹ के लिए बेचता है। तो प्रतिशत लाभ है।",
+    "options": [
+      "5%",
+      "4%",
+      "6%",
+      "3%"
+    ],
+    "answer": 2,
+    "explanation": "लागत 27.50 और विक्रय मूल्य 28.60 है, इसलिए 1.10 का लाभ हुआ। लाभ प्रतिशत = (1.10/27.50) * 100 = 4%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "2d8a8700ef2e",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक वस्तु को 1470 ₹ में बेचने पर विक्रेता को 16 2/3% का लाभ होता है। वस्तु का क्रय मूल्य ज्ञात करो",
+    "options": [
+      "1260 ₹",
+      "1320 ₹",
+      "1680 ₹",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "16 2/3% का लाभ मतलब 1/6 का लाभ। क्रय मूल्य = 1470 * (6/7) = 1260 ₹।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "b766a55fa727",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार किसी वस्तु को 1140 ₹ में बेचता है। यदि इस वस्तु पर उसे 18 3/4% का लाभ प्राप्त हो, तो वस्तु का क्रय मूल्य ज्ञात करो।",
+    "options": [
+      "1320",
+      "1740",
+      "1560",
+      "960"
+    ],
+    "answer": 4,
+    "explanation": "18 3/4% का लाभ मतलब 3/16 का लाभ। क्रय मूल्य = 1140 * (16/19) = 960 ₹।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "4545739694ec",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार किसी वस्तु को 9500 ₹ में बेचता है। यदि इस वस्तु पर उसे 18 3/4% का लाभ हो, तो वस्तु का क्रय मूल्य ज्ञात करो।",
+    "options": [
+      "7000",
+      "6500",
+      "7800",
+      "कोई नहीं / None"
+    ],
+    "answer": 4,
+    "explanation": "18 3/4% का लाभ मतलब 3/16 का लाभ। क्रय मूल्य = 9500 * (16/19) = 8000 ₹।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "caeef5f7e65f",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "25 पुस्तकों का क्रय मूल्य 20 पुस्तकों के बिक्री मूल्य के बराबर है। लाभ प्रतिशत बताइए।",
+    "options": [
+      "20%",
+      "22%",
+      "24%",
+      "25%"
+    ],
+    "answer": 4,
+    "explanation": "25 * CP = 20 * SP, इसलिए CP/SP = 20/25 = 4/5। लाभ प्रतिशत = (1/4) * 100 = 25%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "9537a56e9554",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 28 वस्तुओं का लागत मूल्य 21 वस्तुओं के बिक्री मूल्य के बराबर है, तो लाभ प्रतिशत निकालिए।",
+    "options": [
+      "12%",
+      "33 1/3%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "28 * CP = 21 * SP, इसलिए CP/SP = 21/28 = 3/4। लाभ प्रतिशत = (1/3) * 100 = 33 1/3%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "f93673ecb1d5",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि 16 वस्तुओं का बिक्री मूल्य 20 वस्तुओं के क्रय मूल्य के बराबर है, तो हमें प्राप्त होगा:",
+    "options": [
+      "25% का लाभ",
+      "20% का लाभ",
+      "20% की हानि",
+      "4% की हानि"
+    ],
+    "answer": 1,
+    "explanation": "16 * SP = 20 * CP, इसलिए SP/CP = 20/16 = 5/4। लाभ प्रतिशत = (1/4) * 100 = 25%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "8874d46fb869",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "30 खिलौनों का लागत मूल्य 40 खिलौनों के बिक्री मूल्य के बराबर है। लाभ या हानि प्रतिशत की गणना करें।",
+    "options": [
+      "25% लाभ",
+      "30% लाभ",
+      "25% हानि",
+      "30% हानि"
+    ],
+    "answer": 3,
+    "explanation": "30 * CP = 40 * SP, इसलिए CP/SP = 40/30 = 4/3। हानि प्रतिशत = (1/4) * 100 = 25%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "34f7423c35f9",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "किसी व्यक्ति ने 10 ₹ में 11 के भाव से संतरे खरीदे तथा 11 ₹ में 10 के भाव से बेच दिये परिणाम क्या रहा-",
+    "options": [
+      "21%",
+      "40%",
+      "23%",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "क्रय मूल्य = 10*10 = 100, विक्रय मूल्य = 11*11 = 121। लाभ प्रतिशत = (21/100) * 100 = 21%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "d8a55311a0f0",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक व्यक्ति ने 5 ₹ में 6 पेंसिल के भाव से पेंसिल खरीदी तथा 6 ₹ में 5 पेंसिल के भाव से बेच दी परिणामी लाभ या हानि % ज्ञात करो:",
+    "options": [
+      "11%",
+      "33%",
+      "44%",
+      "22%"
+    ],
+    "answer": 3,
+    "explanation": "क्रय मूल्य = 5*5 = 25, विक्रय मूल्य = 6*6 = 36। लाभ प्रतिशत = (11/25) * 100 = 44%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "478f8fd0d3de",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार कुछ वस्तुओं को 15 ₹ में 12 की दर पर खरीदता है और इन सभी वस्तुओं को वह 14 ₹ में 10 की भाव से बेच देता है तो लाभ या हानि % बताओ",
+    "options": [
+      "10%",
+      "13%",
+      "12%",
+      "16%"
+    ],
+    "answer": 3,
+    "explanation": "क्रय मूल्य = 15*10 = 150, विक्रय मूल्य = 14*12 = 168। लाभ प्रतिशत = (18/150) * 100 = 12%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "169b32f80391",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार कुछ वस्तुओं को 15 ₹ में 8 वस्तु की दर से खरीदता है और इन वस्तुओं को 18 ₹ में 10 की भाव से बेच देता है तो उसका लाभ या हानि % बताओ",
+    "options": [
+      "6%",
+      "5%",
+      "4%",
+      "3%"
+    ],
+    "answer": 3,
+    "explanation": "क्रय मूल्य = 15*10 = 150, विक्रय मूल्य = 18*8 = 144। हानि प्रतिशत = (6/150) * 100 = 4%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "ab8fc13880c2",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "दो वस्तुओं में से पहली वस्तु को 50% हानि पर बेचा जाता है दूसरी वस्तु को 25% के लाभ पर बेचता है दो वस्तुओं के विक्रय मूल्य समान है पूरे सौदे में लाभ या हानि % ज्ञात करें:-",
+    "options": [
+      "28 4/7%",
+      "37 1/2%",
+      "14 2/7%",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "विक्रय मूल्य समान है, इसलिए कुल हानि = 200/7% = 28 4/7%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "a3364e954b49",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "दो वस्तुओं में से एक वस्तु को 20% लाभ पर बेचा जाता है जबकि दूसरी वस्तु को 10% ही हानि पर बेचा जाता है दोनो वस्तुओं के विक्रय समाज हो व्यवसाय में लाभ हानि:",
+    "options": [
+      "2 6/7%",
+      "3 1/3%",
+      "4 2/7%",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "विक्रय मूल्य समान है, इसलिए कुल लाभ = 20/7% = 2 6/7%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "84c7b70d8cbb",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "छम्मन ने दो वस्तुओं में से प्रत्येक को 99 ₹ में बेचा पहली वस्तु पर उसे 10% का लाभ हुआ और दूसरी वस्तु पर उसे 10% की हानि हुई पूरे सौदे में उसके लाभ या हानि % ज्ञात करो:",
+    "options": [
+      "1% हानि",
+      "2% हानि",
+      "3% हानि",
+      "10% हानि"
+    ],
+    "answer": 1,
+    "explanation": "जब विक्रय मूल्य समान हो और लाभ-हानि प्रतिशत समान हो, तो हमेशा हानि होती है। हानि = (10*10)/100 = 1%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "92c073312871",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार ने दो वस्तुओं में से प्रत्येक को 500 ₹ में बेचा पहली वस्तु पर उसे 50% की हानि हुई और दूसरी वस्तु पर उसे 50% का लाभ प्राप्त हुआ पूरे सौदे में लाभ या हानि का प्रतिशत ज्ञात करें",
+    "options": [
+      "25% हानि",
+      "50% हानि",
+      "50% लाभ",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "हानि = (50*50)/100 = 25%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "e9cb61f1707e",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार ने दो वस्तुओं में से प्रत्येक को 9471 ₹ में बेचा। एक वस्तु को उसने 23% लाभ पर एवं दूसरी वस्तु को 23% की हानि पर बेचा। इस लेन-देन में कितना प्रतिशत लाभ हुआ या हानि हुई?",
+    "options": [
+      "5.29% हानि",
+      "6.29% हानि",
+      "5.29% लाभ",
+      "6.29% लाभ"
+    ],
+    "answer": 1,
+    "explanation": "हानि = (23*23)/100 = 5.29%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "d06e52da324f",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार ने दो वस्तुओं में से प्रत्येक को 9639 ₹ की दर से बेचा। एक वस्तु पर उसे 19% का लाभ एवं दूसरी वस्तु पर 19% की हानि हुई। समग्र लाभ या हानि प्रतिशत क्या है?",
+    "options": [
+      "3.81% हानि",
+      "3.61% हानि",
+      "3.81% लाभ",
+      "3.61% लाभ"
+    ],
+    "answer": 2,
+    "explanation": "हानि = (19*19)/100 = 3.61%。",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "844d20b3275a",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक व्यक्ति किसी वस्तु को 10% के लाभ पर बेचता है यदि वह बेचता तो इसे 640 ₹ कम में बेचता तो इसे 6% की हानि होती वस्तु का क्रय मूल्य ज्ञात करो:",
+    "options": [
+      "3000 ₹",
+      "4000 ₹",
+      "5000 ₹",
+      "कोई नहीं / None"
+    ],
+    "answer": 2,
+    "explanation": "लाभ और हानि का अंतर = 10% + 6% = 16%。 16% = 640, इसलिए 1% = 40, 100% = 4000 ₹।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "5f67a0cc5dac",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार कुछ सामान 9% हानि पर बेचता है। यदि उसने 7520 ₹ अधिक में बेचा होता उसे 7% का लाभ होता है सामान का क्रय मूल्य ज्ञात करो:",
+    "options": [
+      "47000",
+      "53000",
+      "49000",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "हानि और लाभ का अंतर = 9% + 7% = 16%。 16% = 7520, इसलिए 1% = 470, 100% = 47000 ₹।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "f5f6bdc4d2b9",
+    "video": "JnVhwlDb_Ww",
+    "book": "ssc-gd-mathreason",
+    "q": "एक दुकानदार सामान को 7% लाभ पर बेचता है यदि उसने उसे 4248 ₹ अधिक पर बेचा होता उसे 13% का लाभ होता है सामान का क्रय मूल्य ज्ञात करो:",
+    "options": [
+      "70800",
+      "80000",
+      "95200",
+      "कोई नहीं / None"
+    ],
+    "answer": 1,
+    "explanation": "लाभ का अंतर = 13% - 7% = 6%。 6% = 4248, इसलिए 1% = 708, 100% = 70800 ₹।",
+    "topic": "Profit and Loss"
+  },
+  {
+    "id": "5d507445be88",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "December 31 of a leap year is Monday. How many total Mondays and Thursdays are there in March of next year? / एक लीप वर्ष का 31 दिसंबर सोमवार है। अगले वर्ष के मार्च में कुल कितने सोमवार और गुरुवार हैं??",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "31 दिसंबर (लीप वर्ष) सोमवार है, तो अगले वर्ष 1 मार्च शुक्रवार होगा। मार्च में 4 सोमवार और 4 गुरुवार होंगे, कुल 8।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "e4b2f2ffbd8b",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "5 persons P, B, C, G and H are sitting around a circular table facing towards the centre... B is second to the left of H. G is the immediate neighbour of B and H. C is not the immediate neighbour of B. Who is the second to the right of C? / 5 व्यक्ति P, B, C, G और H एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं... B, H के बाएं से दूसरे स्थान पर है। G, B और H का निकटतम पड़ोसी है। C, B का निकटतम पड़ोसी नहीं है। C के दाएं से दूसरे स्थान पर कौन है??",
+    "options": [
+      "B",
+      "P",
+      "G",
+      "H"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शर्तों के अनुसार बैठने का क्रम दक्षिणावर्त H, G, B, P, C होगा। C के दाएं से दूसरा B है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "9a792ee4d876",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the incorrect term in the following series.? / निम्नलिखित श्रृंखला में गलत पद ज्ञात कीजिए। 34, 56, 76, 94, 110, ?",
+    "options": [
+      "124",
+      "120",
+      "118",
+      "126"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में अंतर 22, 20, 18, 16 है। अगला अंतर 14 होगा, इसलिए 110 + 14 = 124।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "4d19e7506fff",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will replace the question mark (?) in the series. / निम्न श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आने वाली संख्या का चयन कीजिए। EN : YM :: DP : XK :: ? : DJ",
+    "options": [
+      "JS",
+      "JQ",
+      "HP",
+      "KQ"
+    ],
+    "answer": 2,
+    "explanation": "पहले अक्षर में -6 हो रहा है और दूसरा अक्षर पिछले पद के दूसरे अक्षर का विपरीत है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "d8f1a6497a2b",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "In the given four options, different words are given. Mark the word which can be formed using the letters of the word ENDANGERED. / दिए गए चार विकल्पों में, अलग-अलग शब्द दिए गए हैं। उस शब्द को चिह्नित करें जो ENDANGERED शब्द के अक्षरों का उपयोग करके बनाया जा सकता है।",
+    "options": [
+      "DECREE",
+      "EARNED",
+      "GARDENS",
+      "DANGEROUS"
+    ],
+    "answer": 2,
+    "explanation": "'EARNED' शब्द के सभी अक्षर 'ENDANGERED' में मौजूद हैं।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "0aed756ac09f",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that will replace the question mark (?) in the series. / निम्न श्रृंखला में प्रश्न चिह्न (?) के स्थान पर आने वाली संख्या का चयन कीजिए। 14 : 1728 :: 19 : 4913 :: 29 : ?",
+    "options": [
+      "27000",
+      "24389",
+      "19683",
+      "21952"
+    ],
+    "answer": 3,
+    "explanation": "पैटर्न (n-2)^3 है। 29 के लिए (29-2)^3 = 27^3 = 19683 होगा।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "65f0c65e8f63",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'FIRE' is coded as 'IMNZ' and 'POLE' is coded as 'SSHZ'. How will 'HIYA' be coded in the same code language? / एक निश्चित कूट भाषा में 'FIRE' को 'IMNZ' के रूप में कूटबद्ध किया जाता है और 'POLE' को 'SSHZ' के रूप में कूटबद्ध किया जाता है। उसी कूट भाषा में 'HIYA' को किस रूप में कूटबद्ध किया जाएगा?",
+    "options": [
+      "MLWX",
+      "IKWX",
+      "IMWX",
+      "KMUV"
+    ],
+    "answer": 4,
+    "explanation": "पहले अक्षर में +3 हो रहा है। H + 3 = K, जो केवल विकल्प 4 में है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "a3c8a9930a07",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence? / निम्नलिखित अनुक्रम में लुप्त संख्या कौन-सी है? CF1, GD4, KB9, OZ16, TW25, WV36",
+    "options": [
+      "CF1",
+      "KB9",
+      "TW25",
+      "WV36"
+    ],
+    "answer": 3,
+    "explanation": "पहले अक्षरों में +4 का अंतर होना चाहिए। O + 4 = S होना चाहिए, लेकिन यहाँ T है, इसलिए TW25 गलत है।",
+    "topic": "Series"
+  },
+  {
+    "id": "8e8371349f8d",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "A clock gains 6 minutes every hour. If after 18 hours the clock shows 8 PM, then what is the actual time (in PM)? / एक घड़ी हर घंटे 6 मिनट तेज हो जाती है। यदि 18 घंटे के बाद घड़ी शाम के 8 बजे (8 PM) का समय दर्शाती है, तो वास्तविक समय (PM में) क्या है?",
+    "options": [
+      "6:12",
+      "5:12",
+      "3:36",
+      "4:24"
+    ],
+    "answer": 1,
+    "explanation": "18 घंटों में घड़ी 108 मिनट (1 घंटा 48 मिनट) तेज हो जाएगी। वास्तविक समय 8:00 - 1:48 = 6:12 PM होगा।",
+    "topic": "Clock"
+  },
+  {
+    "id": "2911236fdd89",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: A >= B >= C = D = E; F <= C > G. Conclusion: I: A >= F, II: D > G",
+    "options": [
+      "Neither Conclusion I nor II is true",
+      "Both Conclusions I and II are true",
+      "Only Conclusion II is true",
+      "Only Conclusion I is true"
+    ],
+    "answer": 2,
+    "explanation": "कथनों के अनुसार A >= C >= F और D = C > G है, इसलिए दोनों निष्कर्ष सही हैं।",
+    "topic": "Inequality"
+  },
+  {
+    "id": "bf17694d3933",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. No land is cup. II. Some spoon are land. Conclusion: I. All cup are land. II. All cup are spoon. III. Some cup are not land.",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and III follows",
+      "Only conclusion III follows"
+    ],
+    "answer": 4,
+    "explanation": "'कोई भूमि कप नहीं है' का अर्थ है 'कोई कप भूमि नहीं है', जिससे 'कुछ कप भूमि नहीं हैं' निश्चित रूप से सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "5fa68c8625af",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the missing number in the following sequence? / निम्नलिखित अनुक्रम में लुप्त संख्या कौन-सी है? VO39, TM35, RK31, PI27, ?",
+    "options": [
+      "OH24",
+      "NG23",
+      "MH24",
+      "MG22"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में -2 और संख्याओं में -4 का अंतर है। अगला पद NG23 होगा।",
+    "topic": "Series"
+  },
+  {
+    "id": "d01288eb5366",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, set of letter clusters are given... select a group of letter clusters which follows the same logic/Rule/Relation. (PO, RT, TY), (TQ, VV, XA)",
+    "options": [
+      "(MO, QS, TV)",
+      "(JE, KE, QL)",
+      "(IJ, HI, PQ)",
+      "(BQ, DV, FA)"
+    ],
+    "answer": 4,
+    "explanation": "पहले अक्षरों में +2 और दूसरे अक्षरों में +5 का पैटर्न है, जो विकल्प 4 में मिलता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "2729712b20cd",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Speed of 5 cars A, B, M, S and T is compared. Speed of no two cars is same. Speed of only three cars is more than A. Speed of S is more than atleast four cars. Speed of T is less than M and S. Speed of T is not the least. Speed of which of the following car is least? / 5 कारों A, B, M, S और T की गति की तुलना की जाती है। किसी भी दो कारों की गति समान नहीं है। केवल तीन कारों की गति A से अधिक है। S की गति कम से कम चार कारों से अधिक है। T की गति M और S से कम है। T की गति सबसे कम नहीं है। निम्नलिखित में से किस कार की गति सबसे कम है?",
+    "options": [
+      "B",
+      "M",
+      "S",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शर्तों के अनुसार गति का क्रम S > M > T > A > B होगा। सबसे कम गति कार B की है।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "8501747bd8ad",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "7 children P, Q, R, S, T, U and V are sitting around a circular table facing towards the centre... V is second to the right of R. S and T are next to each other. S is not the immediate neighbour of R or V. Q is third to the left of P. T is third to the right of U. Q is the immediate neighbour of T. What is the position of P with respect to R? / 7 बच्चे P, Q, R, S, T, U और V एक गोलाकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं... V, R के दाएं से दूसरे स्थान पर है। S और T एक दूसरे के बगल में बैठे हैं। S, R या V का निकटतम पड़ोसी नहीं है। Q, P के बाएं से तीसरे स्थान पर है। T, U के दाएं से तीसरे स्थान पर है। Q, T का निकटतम पड़ोसी है। R के संबंध में P का स्थान क्या है?",
+    "options": [
+      "Immediate left / निकटतम बाएं",
+      "Immediate right / निकटतम दाएं",
+      "Second to the right / दाएं से दूसरा",
+      "Fourth to the left / बाएं से चौथा"
+    ],
+    "answer": 2,
+    "explanation": "दी गई शर्तों के अनुसार बैठने का क्रम दक्षिणावर्त R, P, V, U, Q, T, S होगा। R के संबंध में P निकटतम दाएं है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "ba427466c28d",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "What was the first day of the year 1611? / वर्ष 1611 का पहला दिन कौन सा था?",
+    "options": [
+      "Monday / सोमवार",
+      "Friday / शुक्रवार",
+      "Saturday / शनिवार",
+      "Sunday / रविवार"
+    ],
+    "answer": 3,
+    "explanation": "1600 वर्षों में 0 विषम दिन, 10 वर्षों में 12 विषम दिन (5) और 1 जनवरी का 1 दिन। कुल 6 विषम दिन यानी शनिवार।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "9565eb6614f7",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following among four alternatives, which of the following cannot be formed using the letters of the word 'CALENDAR'? / निम्नलिखित चार विकल्पों में से, 'CALENDAR' शब्द के अक्षरों का उपयोग करके निम्नलिखित में से किसे नहीं बनाया जा सकता है?",
+    "options": [
+      "LEND",
+      "CARD",
+      "DENTAL",
+      "CARNAL"
+    ],
+    "answer": 3,
+    "explanation": "'CALENDAR' में 'T' अक्षर नहीं है, इसलिए 'DENTAL' नहीं बनाया जा सकता।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "132f357a7e67",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Dheeraj said to Sandeep, 'My mother is the only daughter of your mother.' How is Dheeraj's mother related to Sandeep? / धीरज ने संदीप से कहा, 'मेरी माँ तुम्हारी माँ की इकलौती बेटी है।' धीरज की माँ, संदीप से किस प्रकार संबंधित है?",
+    "options": [
+      "Sister / बहन",
+      "Aunty / चाची",
+      "Mother / माता",
+      "Grandmother / दादी"
+    ],
+    "answer": 1,
+    "explanation": "संदीप की माँ की इकलौती बेटी संदीप की बहन होगी। धीरज की माँ संदीप की बहन है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "1be82ec0022b",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'CRAVE' is coded as '{2!^+*' and 'BRAVE' is coded as '2{+!19'. What is the code for 'C'? / एक निश्चित कोड भाषा में, 'CRAVE' को '{2!^+*' और 'BRAVE' को '2{+!19' के रूप में कोडित किया जाता है। 'C' के लिए कोड क्या है?",
+    "options": [
+      "^",
+      "!",
+      "9",
+      "+"
+    ],
+    "answer": 1,
+    "explanation": "'CRAVE' और 'BRAVE' में 'RAVE' के कोड समान हैं। 'C' के लिए बचा हुआ कोड '^' है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "5099911f48b0",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All red are green. II. Some pink are green. Conclusion: I. Some pink are not red. II. All green are red. III. Some green are red.",
+    "options": [
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and III follows",
+      "Only conclusion III follows"
+    ],
+    "answer": 4,
+    "explanation": "'सभी लाल हरे हैं' से 'कुछ हरे लाल हैं' निष्कर्ष निकलता है। नकारात्मक निष्कर्ष सकारात्मक कथनों से नहीं आ सकता।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "a8ebe303c07f",
+    "video": "oU-9Ll1h7ow",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the alternatives that can be a member of the given group/class. / उस विकल्प को खोजें जो दिए गए समूह/वर्ग के सदस्य हो सकते हैं। CPO : ANM :: JWX : ?",
+    "options": [
+      "LER",
+      "RAA",
+      "YKA",
+      "HUV"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अक्षर में -2 हो रहा है। J-2=H, W-2=U, X-2=V, इसलिए HUV सही है।",
+    "topic": "Analogy"
   }
 ]

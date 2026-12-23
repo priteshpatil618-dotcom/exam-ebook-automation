@@ -76,139 +76,211 @@
     "why": "sawal me English shabd"
   },
   "7f0f6b9129f3": {
-    "tries": 4,
-    "why": "sawal me English shabd"
-  },
-  "ac3c167439c8": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "dadb35c9d488": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "a8eb345400bf": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "d4e1abd6b4d4": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "affa0beac83b": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
-  "3f61ba645c45": {
-    "tries": 3,
-    "why": "options me English shabd"
-  },
   "2620d8ad4dec": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "e6aa18464707": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "b9a664cf3520": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "96cf934065a0": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "64a543157d6c": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "65b32520211c": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "419a9e028d45": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "9af436229a3e": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "535623bdb5f8": {
-    "tries": 3,
-    "why": "sawal Devanagari me nahi"
+    "tries": 4,
+    "why": "options me English shabd"
   },
   "d3547c4a871f": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "2eed8c225908": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "e88d85655c36": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "a01b66e356f6": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "8a6276a619d0": {
-    "tries": 2,
+    "tries": 3,
     "why": "numbers badle"
   },
   "9d2a8ab6adaa": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "a3cfa59d104d": {
-    "tries": 2,
-    "why": "sawal me English shabd"
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "a9eac55f795f": {
-    "tries": 2,
-    "why": "sawal me English shabd"
+    "tries": 3,
+    "why": "sawal Devanagari me nahi"
   },
   "669ff123e52b": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "4eaef89fd522": {
-    "tries": 2,
-    "why": "sawal Devanagari me nahi"
-  },
-  "e936bbd45922": {
-    "tries": 1,
+    "tries": 3,
     "why": "sawal Devanagari me nahi"
   },
   "e952e3bc135c": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "1b160430efb0": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "7e87eef076cc": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "f2ee8d1cd4db": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "fd5b5cc34f7a": {
-    "tries": 1,
+    "tries": 2,
     "why": "arth: Question asks for letter but series contains numbers."
   },
   "402e4d61def7": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal Devanagari me nahi"
   },
   "c4125465f9ea": {
+    "tries": 2,
+    "why": "arth: Source series has F140, Marathi series has F140, likely typo in source"
+  },
+  "3b2b532c98bc": {
     "tries": 1,
-    "why": "arth: Source has F140, Marathi has F140 but should be F19O"
+    "why": "options me English shabd"
+  },
+  "6bd75930d1b6": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "e99aeb719e93": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "2d7ef2b8577d": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "6bed06c8e3b3": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "3674f814b4e5": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "514230f5400e": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "d0983c5f2f95": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "71196f5c248e": {
+    "tries": 1,
+    "why": "sawal me English shabd"
+  },
+  "23d0b677c508": {
+    "tries": 1,
+    "why": "arth: Source word 'उत्साह' is repeated in the Marathi question."
+  },
+  "01b9105b798f": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
+  },
+  "2d8a8700ef2e": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "4545739694ec": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "34f7423c35f9": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "ab8fc13880c2": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "a3364e954b49": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "92c073312871": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "844d20b3275a": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "5f67a0cc5dac": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "f5f6bdc4d2b9": {
+    "tries": 1,
+    "why": "options me English shabd"
+  },
+  "2911236fdd89": {
+    "tries": 1,
+    "why": "sawal Devanagari me nahi"
   }
 }
