@@ -196,7 +196,8 @@ it should appear. ITEM kinds (use the SPECIALISED kind whenever the original sho
    an earlier scene are repeated WITHOUT cue.
  {"kind":"chips","labels":["केंद्र","त्रिज्या"],"done":1,"add":[{"index":1,"cue":".."}]}  progress checklist (max 10)
  {"kind":"steps","title":"3 पायऱ्या","steps":[{"text":"..","cue":".."}]}   numbered rule box (max 4)
- {"kind":"scatter","count":60}   scattered little squares, a "confusing big number" hook
+ {"kind":"scatter","texts":["6-8 REAL short formulas / facts of this topic"],"fade_cue":".."}   HOOK visual: the formulas
+   pop in one by one ("so many to memorise?") and go faint at fade_cue. "texts" is REQUIRED.
  {"kind":"card","label":"max 3 words","value":"number + unit","icon":"none|person|both","highlight":false,
    "final":"answer text","final_cue":".."}   person icons ONLY for people/workers
  {"kind":"digits","number":"5832","split":3,"left_label":"..","right_label":"..","mark_cue":"highlight last digit",
@@ -210,9 +211,13 @@ it should appear. ITEM kinds (use the SPECIALISED kind whenever the original sho
  {"kind":"bars","bars":[{"label":"..","value":12,"text":"..","extra":{"value":6,"text":"6 फरक"}}]}
  {"kind":"table","rows":[["1³","1"]]}  (max 9)   {"kind":"grid","columns":10,"rows":[{"count":2,"color":"mint"}]}
  {"kind":"answer","text":".."}   {"kind":"comment","text":".."}   {"kind":"badge","text":".."}
- {"kind":"hexagon","reciprocal_cue":"..","arrows_cue":"..","highlights":[{"type":"reciprocal|quotient|product|square",
-   "vertex":"tan","cue":".."}]}   trigonometry super hexagon, drawn automatically. vertex = sin|cos|tan|cot|sec|cosec.
-   The formula for each highlight is written automatically. "square": vertex sin, tan or cot picks its identity.
+ {"kind":"hexagon","left_cue":"..","right_cue":"..","center_cue":"..","shade_cue":"..","reciprocal_cue":"..",
+   "arrows_cue":"..","highlights":[{"type":"reciprocal|quotient|product|square","vertex":"tan","cue":".."}]}
+   trigonometry super hexagon, drawn automatically. vertex = sin|cos|tan|cot|sec|cosec. "square": vertex sin, tan or cot
+   picks its identity. The formula of every highlight is written automatically and stays listed (max 3 per scene).
+   The three Pythagorean triangles are lightly shaded (from shade_cue if given); use three "square" highlights, one cue
+   each, to light them one by one. While only BUILDING the diagram use left_cue (sin, tan, sec), right_cue (cos, cot,
+   cosec), center_cue (the 1) and shade_cue, and NO highlights.
  {"kind":"clock","hour":3,"minute":30,"angle_cue":"..","image":"mirror|water","image_cue":".."}  analog clock.
    angle_cue shows the angle between the hands (computed). image + image_cue show the mirror / water image.
  {"kind":"dice","view":"cube","faces":["1","2","3"],"marks":[{"face":0,"cue":".."}]}  faces = top, front, right.
@@ -259,6 +264,17 @@ first few words. No outro/subscribe scene. ALL digits 0-9. All visible text Mara
 answers must be within 0.005. For a pure "concept" lesson (e.g. parts of a circle, coding, series of letters, venn or
 dice logic) checks may be [].
 Scene order: hook, rule, worked examples, recap, viewer's turn (new question + comment item) — following the original.
+NO REPETITION: hexagon, alligation, clock, tree, tiles, track, frac, compass, series, code_map, venn, pie, table and steps
+write their own text and formulas. NEVER add an "eq" or "line" item that repeats or rewrites a formula, ratio, total or
+result that such a visual already shows (e.g. no "sin = {1|cosec}" under a hexagon reciprocal highlight).
+SYNC: a highlight, mark or cue appears ONLY while the narration is saying exactly that fact. A scene that only introduces
+or builds a diagram has no highlights and no formulas.
+VIEWER'S TURN (last scene): show only the clear question (an "eq" ending in "= ?", or a question figure with its unknown
+as "?") and a "comment" item. No highlights, no formula, rule, hint or answer on screen, in the caption or in narration.
+PACE: something new must appear or light up every 2 to 4 seconds (about every 6-10 narration words). Give the cues for
+that, spread evenly through each narration; split a long explanation into more cues or scenes.
+HOOK: the first scene shows the real problem (real formulas with "scatter" texts, a real big expression, or the real
+figure), never decorative shapes.
 Style example scenes (copy the style only, never the content or numbers):
 """ + json.dumps(EXAMPLE_SCENES, ensure_ascii=False)
 
@@ -268,6 +284,8 @@ visuals and teaching rhythm. Write every sentence yourself (do not translate lin
 numbers and a fresh hook sentence, and never use the creator's name, brand, website, slogans or follow lines. Where the
 facts are fixed (trig values, names of circle parts) keep the facts correct and use your own explanation and examples.
 Set "maths": false only if it is not a maths or reasoning lesson. Also add "energy".
+For every scene of the original, note what is on screen at each spoken sentence and keep that pairing: build-up sentences
+show the figure being built, rule sentences light exactly the parts named. Do not copy its colours, brand or wording.
 """ + SCHEMA
 
 def book_prompt(it, style):
@@ -337,6 +355,194 @@ def calc(n):
         if isinstance(n.op, ast.Pow) and abs(b) > 10: raise ValueError("power motha")
         return OPS[type(n.op)](a, b)
     raise ValueError("expression chalnar nahi")
+
+# ---------- cue शोधणे + आपोआप दुरुस्ती ----------
+def find_cue(narr, cue):
+    """tts_prep केलेल्या narration मध्ये cue कुठे आहे (timeline आणि तपासणी दोघांसाठी एकच नियम). नसेल तर -1."""
+    c = shorts.tts_prep(str(cue or "")).strip(" .,?!।:")
+    words = c.split()
+    for probe in (c, " ".join(words[:2]), words[0] if words else ""):
+        p = narr.find(probe) if probe else -1
+        if p >= 0: return p
+    return -1
+
+QUIZ_HEAD = re.compile("ओळखा|तुमची पाळी|आता तुम्ही|सोडवून पाहा")
+RELATION = re.compile("गुणिले|गुणाकार|भागिले|भागाकार|बरोबर|म्हणजे|अधिक|वर्ग|बेरीज|छेद|व्यस्त|समोर|शेजार|[×÷=+/²]")
+ALIAS = {"sin": "साइन|साईन", "cos": "कॉस", "tan": "टॅन", "cot": "कॉट", "sec": "सेक", "cosec": "कोसेक"}
+TRIG = re.compile("sin|cos|tan|cot|sec")
+# हे builders स्वतःचा मजकूर / सूत्र लिहितात: त्याखाली तेच पुन्हा नको
+SELF_TEXT = {"hexagon", "alligation", "clock", "tree", "tiles", "track", "frac", "compass", "code_map", "series",
+             "venn", "pie", "decimal", "digits", "card", "bars", "table", "ptable", "steps"}
+TEXT_LOG = None      # list असेल तर text() काढलेला प्रत्येक मजकूर यात नोंदवतो
+
+def is_quiz(i, n, scene):
+    """शेवटच्या दोन scene पैकी 'तुमची पाळी' वाली."""
+    return i >= n - 2 and (any(it.get("kind") == "comment" for it in scene["items"])
+                           or bool(QUIZ_HEAD.search(str(scene.get("heading", "")))))
+
+def canon(s):
+    """तुलनेसाठी: '*sinθ* = {1|cosecθ}' आणि 'sin = 1/cosec' सारखेच."""
+    s = str(s).translate(DEVDIG).lower().replace("(θ)", "").replace("^2", "²").replace("−", "-")
+    s = re.sub(r"\{([^{}|]*)\|([^{}|]*)\}", r"\1/\2", s)
+    s = re.sub(r"(?<=\d),(?=\d)", "", s)
+    return re.sub(r"[*{}θ\s]", "", s)
+
+def hex_parts(h):
+    """highlight -> (शिरोबिंदू क्रमांक (None = मधला 1), लिहायचे सूत्र)."""
+    i = HEX.index(h["vertex"]); typ = h["type"]
+    v = lambda j: HEX[(i+j) % 6]
+    if typ == "quotient": return [i, (i+1) % 6, (i+2) % 6], f"{v(0)}θ = {{{v(1)}θ|{v(2)}θ}}"
+    if typ == "product": return [(i-1) % 6, i, (i+1) % 6], f"{v(0)}θ = {v(-1)}θ × {v(1)}θ"
+    if typ == "reciprocal": return [i, None, (i+3) % 6], f"{v(0)}θ = {{1|{v(3)}θ}}"
+    return list(HEX_SQUARE[h["vertex"]][0]), HEX_SQUARE[h["vertex"]][1]
+
+def hex_forms(h):
+    """एकाच सूत्राची सर्व रूपे."""
+    ids, label = hex_parts(h)
+    out = {canon(label)}
+    i = HEX.index(h["vertex"]); v = lambda j: HEX[(i+j) % 6]
+    if h["type"] == "reciprocal":
+        a, b = v(0), v(3)
+        out |= {f"{a}=1/{b}", f"{b}=1/{a}", f"{a}×{b}=1", f"{b}×{a}=1", f"1={a}×{b}", f"1={b}×{a}"}
+    elif h["type"] == "product":
+        out.add(f"{v(0)}={v(1)}×{v(-1)}")
+    elif h["type"] == "square":
+        left, right = canon(label).split("=")
+        a, b = left.split("+")
+        out |= {f"{b}+{a}={right}", f"{right}={a}+{b}"}
+    return out
+
+def hex_question(h):
+    """quiz साठी उत्तर न दाखवणारा प्रश्न."""
+    i = HEX.index(h["vertex"]); v = lambda j: HEX[(i+j) % 6] + "θ"
+    if h["type"] == "reciprocal": return f"{v(0)} × {v(3)} = ?"
+    if h["type"] == "quotient": return f"{{{v(1)}|{v(2)}}} = ?"
+    if h["type"] == "product": return f"{v(-1)} × {v(1)} = ?"
+    return HEX_SQUARE[h["vertex"]][1].split("=")[0].strip() + " = ?"
+
+def fix_highlights(scene):
+    """narration मध्ये ते नाते सांगितलेलेच नसेल तर hexagon highlight काढून टाका (उदा. आकृती बनवणारी scene)."""
+    narr = shorts.tts_prep(scene["narration"])
+    for it in scene["items"]:
+        if it.get("kind") != "hexagon": continue
+        keep = []
+        for h in it.get("highlights") or []:
+            if h.get("vertex") not in HEX or h.get("type") not in ("reciprocal", "quotient", "product", "square"):
+                keep.append(h); continue                              # _check_new चूक दाखवेल
+            p = find_cue(narr, h.get("cue"))
+            near = " ".join(re.split(r"(?<=[.?!।])\s+", narr[:p])[-2:]) + re.split(r"[.?!।]", narr[p:])[0] if p >= 0 else narr
+            names = [h["vertex"]] + ([HEX[(HEX.index(h["vertex"])+3) % 6]] if h["type"] == "reciprocal" else [])
+            said = any(re.search(rf"(?<![a-z]){n}(?![a-z])|{ALIAS[n]}", narr, re.I) for n in names)
+            if RELATION.search(near) and said: keep.append(h)
+            else: print(f"  highlight kadhla (narration julat nahi): {h['type']} {h['vertex']}")
+        it["highlights"] = keep
+
+def fix_quiz(scene):
+    """प्रेक्षकांचा प्रश्न: highlight, सूत्र, उत्तर काहीही दिसणार नाही."""
+    asked = [canon(it.get("text", "")).split("=")[0] for it in scene["items"]
+             if it.get("kind") in ("eq", "line") and "?" in str(it.get("text", ""))]
+    items = []
+    for it in scene["items"]:
+        k = it.get("kind")
+        if k == "answer": continue
+        if k == "hexagon":                         # फक्त स्वच्छ प्रश्न; नसेल तर highlight वरून बनवा
+            hs = [h for h in it.get("highlights") or [] if h.get("vertex") in HEX and
+                  (h.get("type") in ("reciprocal", "quotient", "product") or h.get("vertex") in HEX_SQUARE)]
+            if not asked and hs:
+                items.append({"kind": "eq", "text": hex_question(hs[-1]), "cue": hs[-1].get("cue")}); asked.append("")
+            continue
+        if k in ("eq", "line") and "?" not in str(it.get("text", "")):
+            c = canon(it.get("text", ""))
+            general = "=" in c and not re.search(r"[03-9]", c)          # आकडे नसलेले सूत्र = hint
+            if general or ("=" in c and c.split("=")[0] in asked): continue
+        for f in {"clock": ("angle_cue", "image_cue"), "compass": ("distance_cue",), "tree": ("total_cue", "result"),
+                  "track": ("relative_cue",), "decimal": ("result", "hop_cues"), "tiles": ("strip_cue",),
+                  "card": ("final",), "frac": ("result_top", "result_bottom"), "series": ("answer", "jumps"),
+                  "venn": ("highlights",), "dice": ("marks",), "mapping": ("links",)}.get(k, ()):
+            it.pop(f, None)
+        if k == "tree": it.pop("highlights", None)
+        if k in ("alligation", "code_map", "tree"): it["quiz"] = True
+        items.append(it)
+    scene["items"] = items
+
+def fill_scatter(spec):
+    """hook मध्ये रिकाम्या चौकोनांऐवजी खरी सूत्रे."""
+    all_items = [it for s in spec["scenes"] for it in s["items"]]
+    for it in all_items:
+        if it.get("kind") != "scatter" or it.get("texts"): continue
+        if any(x.get("kind") == "hexagon" for x in all_items):
+            found = [hex_parts({"type": t, "vertex": v})[1] for t, v in (("square", "sin"), ("quotient", "tan"),
+                     ("reciprocal", "sin"), ("product", "cos"), ("square", "tan"), ("reciprocal", "cos"),
+                     ("quotient", "cot"), ("product", "sec"), ("square", "cot"))]
+        else:
+            found = [x["text"] for x in all_items if x.get("kind") == "eq" and "?" not in str(x.get("text", ""))]
+            found += [re.sub(r"\*\*2", "²", str(e)).replace("*", " × ").replace("/", " ÷ ").replace("sqrt", "√")
+                      .replace("cbrt", "∛") for e, _ in spec.get("checks") or []]
+        found = list(dict.fromkeys(str(t).replace("*", "") for t in found if len(canon(t)) <= 22))
+        if len(found) >= 3: it["texts"] = found[:6]
+
+def shown_texts(it):
+    """हा visual स्वतः काय लिहितो."""
+    global TEXT_LOG
+    TEXT_LOG = []
+    try:
+        im = Image.new("RGBA", (W, 1600)); d = ImageDraw.Draw(im)
+        for p in BUILDERS[it["kind"]](it)[1]: p["draw"](d, 100)
+        out = [canon(s) for s in TEXT_LOG]
+    finally:
+        TEXT_LOG = None
+    k = it["kind"]
+    if k == "frac":
+        out += [canon(f"{it.get(a)}/{it.get(b)}") for a, b in (("top", "bottom"), ("result_top", "result_bottom"))]
+    if k == "table": out += [canon(f"{r[0]}={r[-1]}") for r in it["rows"]]
+    return out
+
+def inside(part, whole):
+    """पूर्ण तुकडा म्हणून आहे का (11+2 मधला 1+2 नाही)."""
+    for m in re.finditer(re.escape(part), whole):
+        before, after = whole[m.start()-1:m.start()], whole[m.end():m.end()+1]
+        if not before.isalnum() and not after.isalnum(): return True
+    return False
+
+def dedupe(scene):
+    """specialised visual ने लिहिलेले सूत्र खाली eq/line मध्ये पुन्हा आले असेल तर काढा."""
+    drawn, forms, seen, items = [], set(), set(), []
+    for it in scene["items"]:
+        if it["kind"] in SELF_TEXT: drawn += shown_texts(it)
+        if it["kind"] == "hexagon":
+            for h in it.get("highlights") or []: forms |= hex_forms(h)
+    for it in scene["items"]:
+        if it["kind"] in ("eq", "line") and "?" not in str(it["text"]):
+            parts = [canon(p) for p in re.split(r"[;]|,(?!\d)", str(it["text"])) if canon(p)]
+            def dup(c):
+                if c in forms or c in seen: return True
+                return len(c) >= 3 and bool(re.search(r"[=×÷+\-:]", c)) and any(inside(c, t) for t in drawn)
+            if parts and all(dup(c) for c in parts):
+                print("  punarukti kadhli:", it["text"]); continue
+            seen.update(parts)
+        items.append(it)
+    scene["items"] = items
+
+def static_notes(spec):
+    """जिथे बराच वेळ पडदा बदलत नाही (सुमारे 4+ सेकंद) त्या scene."""
+    notes = []
+    for i, s in enumerate(spec["scenes"], 1):
+        narr = shorts.tts_prep(s["narration"])
+        cues = []
+        def walk(o):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if k == "cue" or k.endswith("_cue"): cues.append(v)
+                    elif k.endswith("_cues") and isinstance(v, list): cues.extend(v)
+                    else: walk(v)
+            elif isinstance(o, list):
+                for x in o: walk(x)
+        walk(s["items"])
+        marks = sorted({0, len(narr)} | {p for p in (find_cue(narr, c) for c in cues) if p >= 0})
+        if any(len(narr[a:b].split()) > 13 for a, b in zip(marks, marks[1:])):
+            notes.append({"scene": i, "fix": "screen stays static too long: add cues/highlights every 6-10 words, "
+                                             "without repeating any formula"})
+    return notes
 
 def validate(spec):
     """चूक असल्यास AssertionError (संदेश Gemini ला दुरुस्तीसाठी परत दिला जातो)."""
@@ -413,9 +619,17 @@ def _validate(spec):
     for expr, val in checks:
         got = calc(ast.parse(str(expr).replace("^", "**"), mode="eval").body)
         assert abs(got - float(val)) <= 0.006, f"chukicha hisab: {expr} != {val}"
-    for s in sc:
+    fill_scatter(spec)
+    for i, s in enumerate(sc):
         assert s["narration"].strip() and s.get("caption") and s.get("heading") is not None, "scene apurna"
+        fix_highlights(s)
+        if is_quiz(i, len(sc), s):
+            fix_quiz(s)
+            assert any("?" in str(it.get("text", "")) if it["kind"] in ("eq", "line") else
+                       it["kind"] not in ("comment", "tag", "badge") for it in s["items"]), \
+                "viewer's turn scene madhe '= ?' wala eq prashna ani comment hava"
         assert 1 <= len(s["items"]) <= 8, "pratyek scene madhe 1-6 items"
+        narr = shorts.tts_prep(s["narration"])
         for it in s["items"]:
             k = it.get("kind")
             assert k in REQUIRED, f"ajnat item kind {k}"
@@ -440,6 +654,10 @@ def _validate(spec):
                 bad = sorted({str(sh.get("t")) for sh in it["shapes"]} - SHAPES)
                 assert not bad, f"ajnat shape {bad}; fakt {sorted(SHAPES)} vapra"
             _check_new(k, it)
+            for h in (it.get("highlights") or []) + (it.get("marks") or []) if k != "hand" else []:
+                if isinstance(h, dict) and h.get("cue"):
+                    assert find_cue(narr, h["cue"]) >= 0, f"{k}: cue '{h['cue']}' narration madhe nahi"
+        dedupe(s)
         layers(s)                                   # प्रत्यक्ष काढून बघा: render वेळी crash नको
     assert not re.search("[०-९]", json.dumps(spec, ensure_ascii=False)), "Marathi aakde"
 
@@ -474,6 +692,7 @@ def tok_width(k, v, size):
 
 def text(d, x, y, s, size, color, maxw=600, anchor="mm"):
     """मध्यावर (x, y) मजकूर; जागा कमी असल्यास font लहान. √{..} आणि {a|b} खऱ्या चिन्हांत."""
+    if TEXT_LOG is not None: TEXT_LOG.append(str(s))
     toks = tokens(str(s))
     w = sum(tok_width(k, v, size) for k, v, _ in toks)
     if w > maxw:
@@ -894,6 +1113,25 @@ def i_steps(it):
     return h + 10, out
 
 def i_scatter(it):
+    texts = [str(t) for t in it.get("texts") or [] if str(t).strip()][:8]
+    if texts:                                      # hook: खरी सूत्रे एकेक करून, fade_cue वर फिकी
+        cols = 2
+        rowh = 108 if any("|" in t for t in texts) else 80
+        rnd, out, uid, spots = random.Random(len(texts)), [], id(it), []
+        for i, t in enumerate(texts):
+            r, c = divmod(i, cols)
+            x = 60 + (c + .5)*600/cols + rnd.uniform(-7, 7); dy = r*rowh + rowh/2 + rnd.uniform(-9, 9)
+            spots.append((x, dy))
+            def f(d, y, t=t, x=x, dy=dy, color=(WHITE, MINT, AMB)[(r + c) % 3]):
+                text(d, x, y+dy, t, 46, color, 600/cols - 18)
+            out.append(Part(f, it.get("cue"), delay=i*.16, slot=("sc", uid, i)))
+        if it.get("fade_cue"):
+            for i, t in enumerate(texts):
+                r, c = divmod(i, cols)
+                def faint(d, y, t=t.replace("*", ""), x=spots[i][0], dy=spots[i][1]):
+                    text(d, x, y+dy, t, 46, (66, 80, 96), 600/cols - 18)
+                out.append(Part(faint, it["fade_cue"], slot=("sc", uid, i), glow=False))
+        return math.ceil(len(texts)/cols)*rowh + 10, out
     rnd = random.Random(int(it.get("count", 60)))
     pts = [(rnd.gauss(360, 110), rnd.gauss(190, 80), rnd.uniform(16, 30), rnd.uniform(0, 1.57))
            for _ in range(min(120, int(it.get("count", 60))))]
@@ -1027,13 +1265,28 @@ def i_hexagon(it):
         a = math.radians(180 + 60*i)
         return 360 + R*math.cos(a), y + 250 + R*math.sin(a)
     center = lambda y: (360, y+250)
-    def base(d, y):
+    sides = {"left_cue": (0, 1, 5), "right_cue": (2, 3, 4)}       # tan, sin, sec | cos, cot, cosec
+    def nodes(d, y, ids):
+        for i in ids: bubble(d, *P(y, i), HEX[i], 46, MINT, size=32)
+    def hub(d, y):
         for i in range(6):
-            d.line([P(y, i), P(y, (i+1) % 6)], fill=MINT+(255,), width=5)
-            d.line([center(y), P(y, i)], fill=DIM+(200,), width=3)
-        for i, name in enumerate(HEX): bubble(d, *P(y, i), name, 46, MINT, size=32)
+            (x0, y0), (x1, y1) = center(y), P(y, i)
+            d.line([(x0 + (x1-x0)*34/R, y0 + (y1-y0)*34/R), (x1 - (x1-x0)*46/R, y1 - (y1-y0)*46/R)],
+                   fill=DIM+(200,), width=3)
         bubble(d, *center(y), "1", 34, WHITE, size=38)
+    def base(d, y):
+        for i in range(6): d.line([P(y, i), P(y, (i+1) % 6)], fill=MINT+(255,), width=5)
+        if not it.get("center_cue"): hub(d, y)
+        for key, ids in sides.items():
+            if not it.get(key): nodes(d, y, ids)
     out = [Part(base, it.get("cue"))]
+    def shade(d, y):                                          # तीन पायथागोरस त्रिकोण, फिके
+        for ids, _ in HEX_SQUARE.values():
+            d.polygon([center(y) if j is None else P(y, j) for j in ids], fill=MINT+(48,))
+    out.append(Part(shade, it.get("shade_cue") or it.get("cue"), with_prev=not it.get("shade_cue"), z=-1, glow=False))
+    for key, ids in sides.items():
+        if it.get(key): out.append(Part(lambda d, y, ids=ids: nodes(d, y, ids), it[key], z=1))
+    if it.get("center_cue"): out.append(Part(hub, it["center_cue"]))
     if it.get("reciprocal_cue"):
         def rec(d, y):
             for i, c in zip(range(3), (AMB, PINK, VIOLET)):
@@ -1051,28 +1304,35 @@ def i_hexagon(it):
                 at = lambda f: (x1+(x2-x1)*f+ox, y1+(y2-y1)*f+oy)
                 arrow(d, at(.28), at(.72), AMB, 5, 16)
         out.append(Part(arrows, it["arrows_cue"]))
-    uid = ("hex", id(it))
-    for h in it.get("highlights", []):
-        i = HEX.index(h["vertex"]); typ = h["type"]
-        v = lambda j, i=i: HEX[(i+j) % 6]
-        if typ == "quotient":
-            ids, label = [i, (i+1) % 6, (i+2) % 6], f"{v(0)}θ = {{{v(1)}θ|{v(2)}θ}}"
-        elif typ == "product":
-            ids, label = [(i-1) % 6, i, (i+1) % 6], f"{v(0)}θ = {v(-1)}θ × {v(1)}θ"
-        elif typ == "reciprocal":
-            ids, label = [i, None, (i+3) % 6], f"{v(0)}θ = {{1|{v(3)}θ}}"
-        else:
-            ids, label = list(HEX_SQUARE[h["vertex"]][0]), HEX_SQUARE[h["vertex"]][1]
-        def hl(d, y, ids=ids, label=label):
+    # highlights: त्रिकोण बदलत जातो, सूत्रे खाली साठत जातात (3 पर्यंत)
+    hs = it.get("highlights") or []
+    parsed = [hex_parts(h) for h in hs]
+    n, uid = len(parsed), ("hex", id(it))
+    keep = 1 < n <= 3
+    frac = any("|" in label for _, label in parsed)
+    def spot(k):
+        if keep and frac: return 360 + (k - (n-1)/2)*204, 564, 40, 194
+        if keep: return 360, 538 + k*60, 42, 560
+        return 360, 552 if frac else 530, 44, 560
+    def formula(k, color):
+        x, dy, size, maxw = spot(k)
+        return lambda d, y: text(d, x, y+dy, parsed[k][1], size, color, maxw)
+    for k, ((ids, label), h) in enumerate(zip(parsed, hs)):
+        def hl(d, y, ids=ids):
             pts = [center(y) if j is None else P(y, j) for j in ids]
-            d.polygon(pts, fill=AMB+(65,))
+            d.polygon(pts, fill=AMB+(70,))
             d.line(pts + pts[:2], fill=AMB+(255,), width=7, joint="curve")
             for j in ids:
                 if j is None: bubble(d, *center(y), "1", 34, AMB, size=38)
                 else: bubble(d, *P(y, j), HEX[j], 46, AMB, filled=True, size=32)
-            text(d, 360, y+505, label, 44, AMB, 560)
         out.append(Part(hl, h.get("cue"), slot=uid, z=1))
-    return 550, out
+        out.append(Part(formula(k, AMB), h.get("cue"), slot=("hexf", uid, k), z=1))
+        if keep and k < n-1:          # पुढचे highlight आले की हे सूत्र पांढरे होऊन राहते
+            out.append(Part(formula(k, WHITE), hs[k+1].get("cue"), slot=("hexf", uid, k), z=1))
+    if not parsed: height = 500
+    elif frac: height = 608
+    else: height = 508 + (n if keep else 1)*60
+    return height, out
 
 def draw_clock(d, cx, cy, r, ha, ma, numbers=True):
     d.ellipse([cx-r, cy-r, cx+r, cy+r], fill=PANEL+(255,), outline=MINT+(255,), width=7)
@@ -1302,7 +1562,7 @@ def i_tree(it):
                 w = min(130, 480/len(rows[row]) - 10)
                 d.rounded_rectangle([X(row, j)-w/2, yy-32, X(row, j)+w/2, yy+32], 14, fill=INK+(255,))
                 box(d, X(row, j)-w/2, yy-32, X(row, j)+w/2, yy+32, c, 14)
-                text(d, X(row, j), yy, fmt(v), 36, WHITE, w-10)
+                text(d, X(row, j), yy, "?" if it.get("quiz") else fmt(v), 36, WHITE, w-10)
         out.append(Part(level, cues[row] if row < len(cues) else None, z=row))
     if it.get("total_cue"):
         ci = sum(v for row in rows for v, _ in row)
@@ -1362,12 +1622,15 @@ def i_alligation(it):
     cue = it.get("cross_cue") or it.get("mean_cue")
     out.append(Part(cross, cue, anim="wipe"))
     def diffs(d, y):
+        if it.get("quiz"):
+            node(d, 160, y+366, "?", PINK); node(d, 560, y+366, "?", PINK); return
         node(d, 160, y+366, fmt(a), PINK); node(d, 560, y+366, fmt(b), PINK)
         text(d, 160, y+440, f"{fmt(dr)} − {fmt(m)}", 28, DIM, 200)
         text(d, 560, y+440, f"{fmt(m)} − {fmt(c)}", 28, DIM, 200)
     out.append(Part(diffs, cue, delay=.5, z=1))
     def res(d, y):
-        text(d, 360, y+510, f"गुणोत्तर = *{ratio.numerator} : {ratio.denominator}*", 50, WHITE, 560)
+        value = "?" if it.get("quiz") else f"{ratio.numerator} : {ratio.denominator}"
+        text(d, 360, y+510, f"गुणोत्तर = *{value}*", 50, WHITE, 560)
     out.append(Part(res, it.get("ratio_cue") or cue, delay=0 if it.get("ratio_cue") else 1.0))
     return 545, out
 
@@ -1411,11 +1674,12 @@ def i_code_map(it):
         d.rounded_rectangle([x-bw/2, yy, x+bw/2, yy+92], 14, fill=INK+(255,))
         box(d, x-bw/2, yy, x+bw/2, yy+92, color, 14)
         if s != "": text(d, x, yy+46, s, 50, WHITE, bw-8)
-    shifts = {int(s["index"]): s for s in it.get("shifts", [])}
+    quiz = bool(it.get("quiz"))
+    shifts = {} if quiz else {int(s["index"]): s for s in it.get("shifts", [])}
     def base(d, y):
         for i in range(n):
             cell(d, X(i), y, top[i], MINT)
-            cell(d, X(i), y+240, "" if i in shifts else bot[i], AMB if i not in shifts else DIM)
+            cell(d, X(i), y+240, "?" if quiz else "" if i in shifts else bot[i], AMB if i not in shifts else DIM)
     out = [Part(base, it.get("cue"))]
     for i, s in sorted(shifts.items()):
         def shift(d, y, i=i, s=s):
@@ -1580,7 +1844,7 @@ def speech_map(pcm, rate, narration):
     hop = rate // 50
     env = [sum(abs(x) for x in pcm[i:i+hop:4]) / max(1, len(pcm[i:i+hop:4])) for i in range(0, len(pcm), hop)]
     total = len(pcm) / rate
-    thr = .08 * sorted(env)[int(len(env)*.95)] if env else 0
+    thr = .08 * sorted(env)[int(len(env)*.95)
     voiced = [i for i, v in enumerate(env) if v > thr]
     start, end = (voiced[0]*.02, (voiced[-1]+1)*.02) if voiced else (0.0, total)
     gaps, run = [], 0
@@ -1611,17 +1875,12 @@ def estimate_map(narration, dur):
 
 def timeline(scene, entries, dur, at_pos=None):
     """प्रत्येक layer कधी दिसावा / जावा: narration मधील cue शब्दांवरून."""
-    prep = shorts.tts_prep
-    narr = prep(scene["narration"])
+    narr = shorts.tts_prep(scene["narration"])
     at_pos = at_pos or estimate_map(narr, dur)
     def at(cue):
         if not cue: return None
-        c = prep(str(cue)).strip(" .,?!।:")
-        words = c.split()
-        for probe in (c, " ".join(words[:2]), words[0] if words else ""):
-            p = narr.find(probe) if probe else -1
-            if p >= 0: return at_pos(p)
-        return None
+        p = find_cue(narr, cue)
+        return at_pos(p) if p >= 0 else None
     last = .1
     for e in entries:
         e["end"] = None
@@ -1671,6 +1930,28 @@ def paint(im, e, t):
 
 def visible(e, t):
     return t >= e["start"] and (e["end"] is None or t < e["end"])
+
+QUIET, FLASH = 3.0, .7          # एवढा वेळ काहीच बदलले नाही तर शेवटचा घटक क्षणभर चमकवा
+
+def nudges(es, dur):
+    """[(वेळ, entry)] — स्थिर पडदा टाळण्यासाठी; नवीन मजकूर किंवा सूत्र काहीही जोडत नाही."""
+    marks = sorted({0.0, dur} | {max(0.0, e["start"]) for e in es})
+    out = []
+    for a, b in zip(marks, marks[1:]):
+        t = a + 2.4
+        while b - a > QUIET and t + FLASH < b:
+            live = [e for e in es if e["role"] == "body" and visible(e, t) and e.get("glow", True)
+                    and not e.get("shift") and e.get("anim") != "pulse"]
+            if live: out.append((t, max(live, key=lambda e: (e["start"], e.get("z", 0)))))
+            t += 2.6
+    return out
+
+def flash(im, e, strength):
+    """घटक जागेवरच उजळतो (आकार / जागा बदलत नाही)."""
+    spr, x, y = e["spr"]
+    light = Image.blend(spr.convert("RGB"), Image.new("RGB", spr.size, WHITE), .55).convert("RGBA")
+    light.putalpha(spr.getchannel("A").point(lambda a: int(a*strength)))
+    im.alpha_composite(light, (max(0, x), max(0, y)), (max(0, -x), max(0, -y)))
 
 # ---------- captions ----------
 MATHCH = re.compile(r"[0-9³²∛√×÷=<≤>≥→↔%°]")
@@ -1750,10 +2031,16 @@ You see the final frame of each scene of the REMAKE and its narration. Check:
 2. Readable on a phone: no overlapping or cut-off content, no tiny text, drawings look like what they claim to be.
 3. All digits are 0-9. A person icon appears ONLY on cards about people.
 4. A beginner could learn the method from it. Marathi is natural (no Hindi).
+5. SYNC (strict): read each scene's items and cues. Every highlight / mark / formula must be exactly what the narration
+   says at that cue phrase. A highlight or formula in a scene that only introduces or draws the diagram is a "blocker".
+6. The same formula / ratio / result written twice in a scene (by the visual and again as eq/line) is a "blocker".
+7. Viewer's turn scene: only the question and the comment box. Any highlight, formula, hint or answer that gives it away
+   (screen, caption or narration) is a "blocker".
+8. The hook shows real content, not decorative shapes.
 Mark a problem "blocker" only if a viewer would learn something wrong or cannot read/understand the scene;
 everything else is "minor".
 """
-FID_PROMPT = """5. The first video above is the ORIGINAL (reference for teaching quality only). Important teaching visuals
+FID_PROMPT = """9. The first video above is the ORIGINAL (reference for teaching quality only). Important teaching visuals
    must be present and properly drawn (not squeezed into plain text), with a comparable hook and ending. New numbers
    and new wording are REQUIRED, never a problem. A missing key visual is a "blocker"; name the item kind to use.
 """
@@ -1767,7 +2054,8 @@ def kinds(spec):
 def qa(spec, bg, uri=None):
     parts = [{"file_data": {"mime_type": "video/mp4", "file_uri": uri}}, {"text": "ORIGINAL VIDEO (above)."}] if uri else []
     for i, sc in enumerate(spec["scenes"], 1):
-        parts += [{"text": f"Remake scene {i} narration: {sc['narration']}"}, jpeg(final_frame(sc, bg))]
+        parts += [{"text": f"Remake scene {i} narration: {sc['narration']}\nItems with cues: "
+                           + json.dumps(sc["items"], ensure_ascii=False)}, jpeg(final_frame(sc, bg))]
     parts.append({"text": QA_PROMPT + (FID_PROMPT if uri else "") + "\nReturn JSON: "
                   '{"problems": [{"scene": 1, "severity": "blocker|minor", "fix": "concrete fix"}]}'})
     return ask(parts, want=("problems",))
@@ -1802,9 +2090,11 @@ def quality_gate(spec, bg, uri=None, ref=None):
             blockers += [{"fix": f"use the item kind '{k}' like the reference lesson"}
                          for k in sorted((kinds(ref) & RICH) - kinds(spec))]
         if not blockers: return {**spec, **keep}
+        # स्थिर पडदा: फक्त दुरुस्ती होतच असेल तेव्हा सोबत पाठवा (जास्तीचा Gemini call नाही, video अडत नाही)
+        fixes = blockers + static_notes(spec)
         print("  QA samasya:", blockers[:5])
         if attempt == 2: break
-        try: spec = {**valid_spec(fix_spec(spec, blockers)), **keep}
+        try: spec = {**valid_spec(fix_spec(spec, fixes)), **keep}
         except AssertionError as e: print("  durusti chalali nahi:", e)
     raise AssertionError("QA pass zala nahi: " + json.dumps(blockers[:3], ensure_ascii=False))
 
@@ -1863,16 +2153,21 @@ def build(spec, cfg, out):
         at_pos = speech_map(v, rate, narr)
         es, caps = timeline(scene, layers(scene), dur, at_pos), caption_track(scene, at_pos)
         cache, cache_key = None, None
+        glints = nudges(es, dur)
         for i in range(frames):
             t = i / FPS
             show = [e for e in es if visible(e, t)]
             cap = [c for st, c in caps if st <= t][-1]
             moving = any(t < e["start"] + (e.get("secs", 2.0) if e.get("shift") else ANIM) or e.get("anim") == "pulse"
                          for e in show)
+            lit = {id(e): math.sin(math.pi*(t - t0)/FLASH) for t0, e in glints if t0 <= t < t0 + FLASH}
+            moving = moving or bool(lit)
             k = (tuple(id(e) for e in show), id(cap))
             if moving or k != cache_key:
                 im = bg.copy()
-                for e in show: paint(im, e, t)                     
+                for e in show:
+                    paint(im, e, t)
+                    if id(e) in lit: flash(im, e, .8*lit[id(e)])
                 im.alpha_composite(cap)
                 cache, cache_key = im.convert("RGB").tobytes(), None if moving else k
             p.stdin.write(cache)
