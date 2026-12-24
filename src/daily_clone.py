@@ -1,6 +1,7 @@
 """रोज एक video: Release मधील video चे नवीन version; संपल्यावर पुस्तकातील प्रश्न (त्याच topic च्या style मध्ये)."""
 import ast, base64, collections, functools, glob, hashlib, io, json, math, operator, os, random, re, subprocess, sys, time, wave
 from array import array
+from fractions import Fraction
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import shorts
@@ -8,13 +9,17 @@ import shorts
 W, H, FPS = 720, 1280, 30
 INK, DIM, MINT, AMB, WHITE, PINK = (10,14,24), (120,132,150), (74,222,200), (255,196,77), (248,250,252), (251,113,133)
 PANEL = (20,38,48)
+VIOLET, BLUE = (170,120,255), (96,165,250)
 COL = {"white": WHITE, "mint": MINT, "amber": AMB, "pink": PINK, "dim": DIM}
 TAG, SLOT_IST = "source-videos", "12:30"
 LOG, FAILED, STYLES, TOPICS = "data/clone_log.json", "data/clone_failed.json", "data/clone_styles.json", "data/clone_topics.json"
 BOOK = "data/book_mathreason.json"
 # नाव बदलल्यास workflow मध्ये GEMINI_MODELS="a,b,c" द्या
 MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODELS") or
-          "gemini-3.8-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.5-flash-lite").split(",") if m.strip()]
+          "gemini-3.8-flash,gemini-3.6-flash,gemini-3-flash-preview").split(",") if m.strip()]
+# lite model फक्त सोप्या कामासाठी (topic वर्गीकरण); spec / drawing / QA साठी कधीही नाही
+LITE_MODEL = "gemini-3.5-flash-lite"
+ASK_TIMEOUT = 150
 
 # YouTube Shorts safe zone (720x1280): वर search/back, उजवीकडे Like/Comment, खाली title/channel
 CX = 320                                   # डावीकडे सरकलेला मध्य
@@ -90,35 +95,56 @@ def norm(o):
     if isinstance(o, dict): return {k: norm(v) for k, v in o.items()}
     return o
 
-def parse_json(r):
+def json_values(t):
+    """मजकुरातील सर्व JSON object / array (आधीचा-नंतरचा जास्तीचा मजकूर सोडून)."""
+    dec, i = json.JSONDecoder(), 0
+    while i < len(t):
+        if t[i] in "{[":
+            try:
+                o, end = dec.raw_decode(t, i)
+                yield o; i = end; continue
+            except ValueError: pass
+        i += 1
+
+def parse_json(r, want=("scenes", "maths")):
+    """want मधील किमान एक key असलेला object. अर्धवट JSON मधला आतला तुकडा स्वीकारत नाही."""
     ps = r.json()["candidates"][0]["content"]["parts"]
     t = "".join(p.get("text", "") for p in ps if not p.get("thought")).strip()
-    t = re.sub(r"^```(?:json)?|```$", "", t).strip()
-    o = json.loads(t)
-    if not isinstance(o, dict): raise ValueError("object nahi")
-    return norm(o)
+    for o in json_values(t):
+        if isinstance(o, list):
+            # QA ने {"problems": [...]} ऐवजी थेट array दिला तर
+            if "problems" in want and all(isinstance(x, dict) and "fix" in x for x in o):
+                return norm({"problems": o})
+            o = next((x for x in o if isinstance(x, dict) and any(k in x for k in want)), None)
+        if isinstance(o, dict) and any(k in o for k in want):
+            return norm(o)
+    raise ValueError("object nahi")
 
-def ask(parts):
-    errs, bad, dead = [], 0, set()
+def ask(parts, want=("scenes", "maths"), lite_ok=False):
+    errs, bad, dead, overloaded = [], 0, set(), False
+    models = [m for m in MODELS if "lite" not in m]
+    if lite_ok: models.append(LITE_MODEL)
     for wait in (0, 30, 90):                         # 429/503 साठी थांबून पुन्हा
         if wait: print(f"  Gemini busy, {wait}s thambto"); time.sleep(wait)
         busy = False
-        for model in MODELS:
+        for model in models:
             if model in dead: continue
             try:
-                r = requests.post(f"{shorts.GEMINI_API}/models/{model}:generateContent", headers=key(), timeout=600,
+                r = requests.post(f"{shorts.GEMINI_API}/models/{model}:generateContent", headers=key(),
+                    timeout=ASK_TIMEOUT,
                     json={"contents": [{"parts": parts}], "generationConfig": {"responseMimeType": "application/json"}})
             except requests.RequestException as e:
-                busy = True; errs.append(f"{model}: {e}"); print(" ", errs[-1][:200]); continue
+                busy = overloaded = True; errs.append(f"{model}: {e}"); print(" ", errs[-1][:200]); continue
             if r.status_code == 200:
-                try: return parse_json(r)
-                except (KeyError, IndexError, ValueError) as e:
+                try: return parse_json(r, want)
+                except (KeyError, IndexError, TypeError, ValueError) as e:
                     bad += 1; errs.append(f"{model}: bad json {e}"); print(" ", errs[-1][:200]); continue
             errs.append(f"{model}: {r.status_code} {r.text[:200]}"); print(" ", errs[-1])
-            if r.status_code in (429, 500, 502, 503, 504): busy = True
+            if r.status_code in (429, 500, 502, 503, 504): busy = overloaded = True
             else: dead.add(model)                    # 404 / 400 / 403: पुन्हा प्रयत्न नको
         if not busy: break
-    if bad: raise ValueError("Gemini ne chukicha JSON dila")
+    # एखादा model busy / timeout असेल तर तो video चा दोष नाही
+    if bad and not overloaded: raise ValueError("Gemini ne chukicha JSON dila")
     raise Unavailable(errs[-1] if errs else "model nahi")
 
 # ---------- prompts ----------
@@ -184,11 +210,42 @@ it should appear. ITEM kinds (use the SPECIALISED kind whenever the original sho
  {"kind":"bars","bars":[{"label":"..","value":12,"text":"..","extra":{"value":6,"text":"6 फरक"}}]}
  {"kind":"table","rows":[["1³","1"]]}  (max 9)   {"kind":"grid","columns":10,"rows":[{"count":2,"color":"mint"}]}
  {"kind":"answer","text":".."}   {"kind":"comment","text":".."}   {"kind":"badge","text":".."}
+ {"kind":"hexagon","reciprocal_cue":"..","arrows_cue":"..","highlights":[{"type":"reciprocal|quotient|product|square",
+   "vertex":"tan","cue":".."}]}   trigonometry super hexagon, drawn automatically. vertex = sin|cos|tan|cot|sec|cosec.
+   The formula for each highlight is written automatically. "square": vertex sin, tan or cot picks its identity.
+ {"kind":"clock","hour":3,"minute":30,"angle_cue":"..","image":"mirror|water","image_cue":".."}  analog clock.
+   angle_cue shows the angle between the hands (computed). image + image_cue show the mirror / water image.
+ {"kind":"dice","view":"cube","faces":["1","2","3"],"marks":[{"face":0,"cue":".."}]}  faces = top, front, right.
+ {"kind":"dice","view":"net","faces":["1","2","3","4","5","6"],"marks":[{"face":0,"cue":".."}]}  cross shaped net:
+   face 0 on top of face 2; faces 1,2,3,4 in one row left to right; face 5 under face 2. A mark lights the face AND its
+   opposite (pairs 0-5, 1-3, 2-4).
+ {"kind":"venn","sets":["चहा","कॉफी"],"regions":{"A":"12","B":"8","AB":"5","outside":"3"},
+   "highlights":[{"region":"AB","cue":".."}]}  2 or 3 sets. Region keys: A, B, C = only that set; AB, AC, BC = only those
+   two; ABC = all three; outside.
+ {"kind":"compass","unit":"किमी","steps":[{"dir":"N|NE|E|SE|S|SW|W|NW","dist":4,"cue":".."}],"distance_cue":".."}
+   path from A to B (1-6 steps). distance_cue shows the dotted A-B line, its length is computed.
+ {"kind":"pie","unit":"percent|degree","slices":[{"label":"भाडे","value":25,"cue":".."}]}  2-6 slices,
+   total at most 100 (percent) or 360 (degree)
+ {"kind":"tree","mode":"ci","principal":10000,"rate":10,"years":2,"year_cues":["..",".."],"total_cue":".."}  compound
+   interest, years 2 or 3, all amounts computed (rate = % per year)
+ {"kind":"tree","mode":"probability","branches":["H","T"],"years":2,"highlights":[{"path":[0,1],"cue":".."}]}  years =
+   number of tosses / draws (2 or 3); path = branch index at each level
+ {"kind":"alligation","cheaper":20,"dearer":30,"mean":24,"unit":"₹","mean_cue":"..","cross_cue":"..","ratio_cue":".."}
+   mixture X diagram; differences and ratio are computed (cheaper < mean < dearer)
+ {"kind":"series","terms":["2","6","10","?"],"jumps":[{"from":0,"label":"+4","cue":".."}],"answer":"14",
+   "answer_cue":".."}  number or letter series (3-8 terms), jump from term "from" to the next one
+ {"kind":"code_map","top":["C","A","T"],"bottom":["E","C","V"],"shifts":[{"index":0,"label":"+2","cue":".."}]}
+   coding-decoding (max 9 letters or short words per row)
+ {"kind":"track","mode":"opposite|same|boat","a":{"label":"ट्रेन A","speed":60},"b":{"label":"ट्रेन B","speed":40},
+   "unit":"किमी/ता","move_cue":"..","relative_cue":".."}  moving objects; relative speed is computed. For "boat":
+   a = boat in still water, b = stream (a.speed > b.speed)
  {"kind":"drawing","height":420,"shapes":[SHAPE,...]}  free diagram (geometry, circle parts, chips, lamps, machines).
    Canvas 600 wide x height (max 520), origin top-left, angles in degrees clockwise from 3 o'clock. SHAPE has "cue",
    optional "until" (phrase when it disappears) and "dim":true (faint, already explained). A shape with NO cue is
    visible from the start of the scene: use this to carry the diagram over from the previous scene, so that one figure
    keeps growing across scenes like the original.
+   SHAPE "t" MUST be exactly one of: circle, line, poly, arc, sector, segment, dot, node, pill, text. Any other value
+   (rect, path, arrow, ellipse, image ...) is rejected: draw a rectangle as "poly", an arrow as "line" shapes.
    {"t":"circle","cx":,"cy":,"r":,"color":,"fill":false}  {"t":"line","x1":,"y1":,"x2":,"y2":,"color":}
    {"t":"poly","points":[[x,y],...],"color":,"fill":true}  {"t":"arc","cx":,"cy":,"r":,"a0":,"a1":,"color":}
    {"t":"sector","cx":,"cy":,"r":,"a0":,"a1":,"color":}  {"t":"segment",same fields as sector: region cut off by a chord}
@@ -199,7 +256,8 @@ Rules: 4 to 14 scenes, at most 6 items per scene (split crowded ideas into more 
 total. One big central visual per scene, little text. The screen must never be empty: the first item's cue is in the
 first few words. No outro/subscribe scene. ALL digits 0-9. All visible text Marathi (A/B/x/sin allowed).
 "checks": arithmetic (numbers, + - * / **, sqrt(), cbrt()) with values, covering every numeric answer shown; rounded
-answers must be within 0.005. For a pure "concept" lesson (e.g. parts of a circle) checks may be [].
+answers must be within 0.005. For a pure "concept" lesson (e.g. parts of a circle, coding, series of letters, venn or
+dice logic) checks may be [].
 Scene order: hook, rule, worked examples, recap, viewer's turn (new question + comment item) — following the original.
 Style example scenes (copy the style only, never the content or numbers):
 """ + json.dumps(EXAMPLE_SCENES, ensure_ascii=False)
@@ -219,7 +277,7 @@ Options: {it['options']}
 Book answer: option {it['answer']}
 Book explanation: {it.get('explanation', '')}
 Solve it yourself first and put your option number in "answer_option". Set "maths": false if it cannot be
-verified with arithmetic or needs a figure. Teach it exactly in the style of this earlier lesson on the same
+verified or needs a figure that no ITEM kind can draw. Teach it exactly in the style of this earlier lesson on the same
 topic (same scene order, same kinds of visuals, same teaching rhythm) but with this question's own numbers:
 {json.dumps(style['spec'], ensure_ascii=False)}
 """ + SCHEMA
@@ -233,8 +291,41 @@ REQUIRED = {"eq": ["text"], "line": ["text"], "tiles": ["side"], "cancel": ["par
     "scatter": [], "card": ["label", "value"], "digits": ["number"], "mapping": ["top", "bottom"],
     "numberline": ["points"], "stopwatch": ["text"], "crossed": ["text"], "tag": ["text"], "frac": ["top", "bottom"],
     "bars": ["bars"], "table": ["rows"], "grid": [], "answer": ["text"], "comment": ["text"], "badge": ["text"],
-    "drawing": ["shapes"], "linkbtn": [], "savebtn": [], "brandpill": [], "subscribe": []}
+    "drawing": ["shapes"], "linkbtn": [], "savebtn": [], "brandpill": [], "subscribe": [],
+    "hexagon": [], "clock": ["hour", "minute"], "dice": ["faces"], "venn": ["sets"], "compass": ["steps"],
+    "pie": ["slices"], "tree": ["years"], "alligation": ["cheaper", "dearer", "mean"], "series": ["terms"],
+    "code_map": ["top", "bottom"], "track": ["a", "b"]}
 SHAPES = {"circle","line","poly","arc","sector","segment","dot","node","pill","text"}
+
+HEX = ["tan", "sin", "cos", "cot", "cosec", "sec"]      # डावीकडून घड्याळाच्या दिशेने
+HEX_SQUARE = {"sin": ((1, 2, None), "sin²θ + cos²θ = 1"), "tan": ((0, None, 5), "1 + tan²θ = sec²θ"),
+              "cot": ((None, 3, 4), "1 + cot²θ = cosec²θ")}
+DIRS = {"N": (0, -1), "NE": (1, -1), "E": (1, 0), "SE": (1, 1), "S": (0, 1), "SW": (-1, 1), "W": (-1, 0),
+        "NW": (-1, -1)}
+VENN_KEYS = {2: {"A", "B", "AB", "outside"}, 3: {"A", "B", "C", "AB", "AC", "BC", "ABC", "outside"}}
+STEP_OP = re.compile(r"^\s*([+\-−×÷])\s*(\d+(?:\.\d+)?)\s*$")
+
+def num(v):
+    """'1,000' / 60 -> float"""
+    return float(str(v).replace(",", ""))
+
+def fmt(v):
+    return str(int(round(v))) if abs(v - round(v)) < 1e-9 else f"{v:.2f}".rstrip("0").rstrip(".")
+
+def step_ok(a, label, b):
+    """'+4' सारखी उडी a पासून b देते का? तपासता न येणाऱ्या (उदा. ?, ×2+1) साठी True."""
+    m = STEP_OP.match(str(label))
+    if not m: return True
+    op, n = m.group(1), float(m.group(2))
+    a, b = str(a).strip(), str(b).strip()
+    if re.fullmatch("[A-Z]", a) and re.fullmatch("[A-Z]", b):
+        if op not in "+-−": return True
+        return (ord(a) + int(n if op == "+" else -n) - ord(b)) % 26 == 0
+    try: x, y = num(a), num(b)
+    except ValueError: return True
+    if op == "÷" and n == 0: return False
+    got = x + n if op == "+" else x - n if op in "-−" else x * n if op == "×" else x / n
+    return abs(got - y) <= .006
 
 def calc(n):
     if isinstance(n, ast.Constant) and type(n.value) in (int, float): return n.value
@@ -252,6 +343,64 @@ def validate(spec):
     try: _validate(spec)
     except AssertionError: raise
     except Exception as e: raise AssertionError(f"spec chi rachana chukichi: {type(e).__name__}: {e}")
+
+def _check_new(k, it):
+    """नवीन item kinds च्या मर्यादा."""
+    if k == "hexagon":
+        for h in it.get("highlights", []):
+            assert h.get("type") in ("reciprocal", "quotient", "product", "square"), "hexagon: type chukicha"
+            assert h.get("vertex") in HEX, f"hexagon: vertex {HEX} paiki hava"
+            assert h["type"] != "square" or h["vertex"] in HEX_SQUARE, "hexagon square: vertex sin, tan, cot"
+    if k == "clock":
+        assert 0 <= int(it["hour"]) <= 23 and 0 <= int(it["minute"]) <= 59, "clock: vel chukichi"
+        assert it.get("image") in (None, "", "mirror", "water"), "clock image: mirror kiva water"
+    if k == "dice":
+        need = 6 if it.get("view") == "net" else 3
+        assert len(it["faces"]) == need, f"dice: {need} faces have"
+        assert all(0 <= int(m["face"]) < need for m in it.get("marks", [])), "dice: face index chukicha"
+    if k == "venn":
+        n = len(it["sets"])
+        assert n in (2, 3), "venn: 2 kiva 3 sets"
+        used = set(it.get("regions") or {}) | {h["region"] for h in it.get("highlights", [])}
+        assert used <= VENN_KEYS[n], f"venn: region keys {sorted(VENN_KEYS[n])} paiki have"
+    if k == "compass":
+        assert 1 <= len(it["steps"]) <= 6, "compass: 1-6 steps"
+        assert all(s.get("dir") in DIRS and num(s["dist"]) > 0 for s in it["steps"]), "compass: dir/dist chuk"
+    if k == "pie":
+        total = 360 if it.get("unit") == "degree" else 100
+        vals = [num(s["value"]) for s in it["slices"]]
+        assert 2 <= len(vals) <= 6 and min(vals) > 0 and sum(vals) <= total + .5, f"pie: 2-6 slices, total <= {total}"
+    if k == "tree":
+        assert int(it["years"]) in (2, 3), "tree: years 2 kiva 3"
+        if it.get("mode") == "probability":
+            br = it.get("branches") or ["H", "T"]
+            assert len(br) == 2, "tree probability: 2 branches"
+            assert all(len(h["path"]) == int(it["years"]) and set(map(int, h["path"])) <= {0, 1}
+                       for h in it.get("highlights", [])), "tree: path chukicha"
+        else:
+            assert num(it.get("principal", 0)) > 0 and num(it.get("rate", 0)) > 0, "tree ci: principal, rate"
+    if k == "alligation":
+        assert num(it["cheaper"]) < num(it["mean"]) < num(it["dearer"]), "alligation: cheaper < mean < dearer"
+    if k == "series":
+        terms = [str(t) for t in it["terms"]]
+        assert 3 <= len(terms) <= 8, "series: 3-8 terms"
+        full = [str(it.get("answer") or "?") if t == "?" else t for t in terms]
+        for j in it.get("jumps", []):
+            i = int(j["from"])
+            assert 0 <= i < len(terms) - 1, "series: jump from chukicha"
+            assert step_ok(full[i], j["label"], full[i+1]), f"series: {full[i]} {j['label']} != {full[i+1]}"
+    if k == "code_map":
+        top, bot = list(it["top"]), list(it["bottom"])
+        assert 1 <= len(top) == len(bot) <= 9, "code_map: top/bottom sarakhe, max 9"
+        for s in it.get("shifts", []):
+            i = int(s["index"])
+            assert 0 <= i < len(top), "code_map: index chukicha"
+            assert step_ok(top[i], s["label"], bot[i]), f"code_map: {top[i]} {s['label']} != {bot[i]}"
+    if k == "track":
+        mode = it.get("mode") or "opposite"
+        assert mode in ("opposite", "same", "boat"), "track: mode chukicha"
+        a, b = num(it["a"]["speed"]), num(it["b"]["speed"])
+        assert a > 0 and b > 0 and (mode != "boat" or a > b), "track: speed chukicha"
 
 def _validate(spec):
     assert spec.get("maths") is True, "maths lesson nahi"
@@ -288,7 +437,9 @@ def _validate(spec):
             if k == "hand": assert 1 <= len(it["hands"]) <= 2, "hand: 1 kiva 2"
             if k == "drawing":
                 assert 0 < int(it.get("height", 0)) <= 540 and len(it["shapes"]) <= 60, "drawing motha"
-                assert all(sh.get("t") in SHAPES for sh in it["shapes"]), "ajnat shape"
+                bad = sorted({str(sh.get("t")) for sh in it["shapes"]} - SHAPES)
+                assert not bad, f"ajnat shape {bad}; fakt {sorted(SHAPES)} vapra"
+            _check_new(k, it)
         layers(s)                                   # प्रत्यक्ष काढून बघा: render वेळी crash नको
     assert not re.search("[०-९]", json.dumps(spec, ensure_ascii=False)), "Marathi aakde"
 
@@ -364,6 +515,20 @@ def capsule(d, p0, p1, w, color, fill=PANEL):
 def bubble(d, x, y, s, r, color, filled=False, size=None):
     d.ellipse([x-r, y-r, x+r, y+r], fill=(color if filled else INK) + (255,), outline=color + (255,), width=3)
     text(d, x, y, s, size or r*1.05, INK if filled else color, 2*r - 4)
+
+def arrow(d, p0, p1, color, width=6, head=18):
+    (x0, y0), (x1, y1) = p0, p1
+    L = math.hypot(x1-x0, y1-y0) or 1; ux, uy = (x1-x0)/L, (y1-y0)/L
+    bx, by = x1-ux*head, y1-uy*head
+    d.line([p0, (bx, by)], fill=color + (255,), width=width)
+    d.polygon([(x1, y1), (bx-uy*head*.6, by+ux*head*.6), (bx+uy*head*.6, by-ux*head*.6)], fill=color + (255,))
+
+def dotted(d, p0, p1, color, width=6):
+    L = math.hypot(p1[0]-p0[0], p1[1]-p0[1]) or 1
+    for s in range(0, int(L), 22):
+        a, b = s/L, min(L, s+12)/L
+        d.line([(p0[0]+(p1[0]-p0[0])*a, p0[1]+(p1[1]-p0[1])*a), (p0[0]+(p1[0]-p0[0])*b, p0[1]+(p1[1]-p0[1])*b)],
+               fill=color + (255,), width=width)
 
 # ---------- items ----------
 # प्रत्येक builder (उंची, [Part]) देतो. Part.draw(d, y) नैसर्गिक मापात काढतो (रुंदी 60..660, मध्य 360);
@@ -855,6 +1020,461 @@ def i_drawing(it):
                         anim="wipe" if sh["t"] == "line" else "fade"))
     return float(it["height"]) + 20, out
 
+# ---------- विषयानुसार नवीन builders ----------
+def i_hexagon(it):
+    R = 215
+    def P(y, i):
+        a = math.radians(180 + 60*i)
+        return 360 + R*math.cos(a), y + 250 + R*math.sin(a)
+    center = lambda y: (360, y+250)
+    def base(d, y):
+        for i in range(6):
+            d.line([P(y, i), P(y, (i+1) % 6)], fill=MINT+(255,), width=5)
+            d.line([center(y), P(y, i)], fill=DIM+(200,), width=3)
+        for i, name in enumerate(HEX): bubble(d, *P(y, i), name, 46, MINT, size=32)
+        bubble(d, *center(y), "1", 34, WHITE, size=38)
+    out = [Part(base, it.get("cue"))]
+    if it.get("reciprocal_cue"):
+        def rec(d, y):
+            for i, c in zip(range(3), (AMB, PINK, VIOLET)):
+                (x1, y1), (x2, y2) = P(y, i), P(y, i+3)
+                for a, b in (((x1, y1), (x2, y2)), ((x2, y2), (x1, y1))):
+                    dx, dy = (b[0]-a[0])/(2*R), (b[1]-a[1])/(2*R)
+                    d.line([(a[0]+dx*48, a[1]+dy*48), (b[0]-dx*(R+36), b[1]-dy*(R+36))], fill=c+(255,), width=8)
+        out.append(Part(rec, it["reciprocal_cue"], anim="wipe"))
+    if it.get("arrows_cue"):
+        def arrows(d, y):
+            for i in range(6):
+                (x1, y1), (x2, y2) = P(y, i), P(y, (i+1) % 6)
+                mx, my = (x1+x2)/2 - 360, (y1+y2)/2 - (y+250); L = math.hypot(mx, my) or 1
+                ox, oy = mx/L*24, my/L*24
+                at = lambda f: (x1+(x2-x1)*f+ox, y1+(y2-y1)*f+oy)
+                arrow(d, at(.28), at(.72), AMB, 5, 16)
+        out.append(Part(arrows, it["arrows_cue"]))
+    uid = ("hex", id(it))
+    for h in it.get("highlights", []):
+        i = HEX.index(h["vertex"]); typ = h["type"]
+        v = lambda j, i=i: HEX[(i+j) % 6]
+        if typ == "quotient":
+            ids, label = [i, (i+1) % 6, (i+2) % 6], f"{v(0)}θ = {{{v(1)}θ|{v(2)}θ}}"
+        elif typ == "product":
+            ids, label = [(i-1) % 6, i, (i+1) % 6], f"{v(0)}θ = {v(-1)}θ × {v(1)}θ"
+        elif typ == "reciprocal":
+            ids, label = [i, None, (i+3) % 6], f"{v(0)}θ = {{1|{v(3)}θ}}"
+        else:
+            ids, label = list(HEX_SQUARE[h["vertex"]][0]), HEX_SQUARE[h["vertex"]][1]
+        def hl(d, y, ids=ids, label=label):
+            pts = [center(y) if j is None else P(y, j) for j in ids]
+            d.polygon(pts, fill=AMB+(65,))
+            d.line(pts + pts[:2], fill=AMB+(255,), width=7, joint="curve")
+            for j in ids:
+                if j is None: bubble(d, *center(y), "1", 34, AMB, size=38)
+                else: bubble(d, *P(y, j), HEX[j], 46, AMB, filled=True, size=32)
+            text(d, 360, y+505, label, 44, AMB, 560)
+        out.append(Part(hl, h.get("cue"), slot=uid, z=1))
+    return 550, out
+
+def draw_clock(d, cx, cy, r, ha, ma, numbers=True):
+    d.ellipse([cx-r, cy-r, cx+r, cy+r], fill=PANEL+(255,), outline=MINT+(255,), width=7)
+    at = lambda a, l: (cx + l*math.sin(math.radians(a)), cy - l*math.cos(math.radians(a)))
+    for n in range(1, 13):
+        if numbers: text(d, *at(n*30, r*.8), str(n), r*.14, WHITE, r*.26)
+        else: d.line([at(n*30, r*.82), at(n*30, r*.92)], fill=WHITE+(255,), width=5)
+    d.line([(cx, cy), at(ha, r*.45)], fill=AMB+(255,), width=max(8, int(r*.07)))
+    d.line([(cx, cy), at(ma, r*.66)], fill=WHITE+(255,), width=max(5, int(r*.04)))
+    d.ellipse([cx-10, cy-10, cx+10, cy+10], fill=PINK+(255,))
+
+def clock_text(total):
+    h, m = divmod(total % 720, 60)
+    return f"{h or 12}:{m:02d}"
+
+def i_clock(it):
+    h, m = int(it["hour"]) % 12, int(it["minute"])
+    ha, ma = h*30 + m*.5, m*6
+    img = it.get("image") if it.get("image") in ("mirror", "water") else None
+    if img == "mirror": cx, cy, r, total = 200, 160, 135, 340
+    elif img == "water": cx, cy, r, total = 360, 135, 125, 590
+    else: cx, cy, r, total = 360, 235, 225, 540
+    def base(d, y):
+        draw_clock(d, cx, y+cy, r, ha, ma)
+        if img != "water": text(d, cx, y+cy+r+34, clock_text(h*60+m), 36, DIM, 200)
+        else: text(d, cx+r+70, y+cy, clock_text(h*60+m), 36, DIM, 120)
+    out = [Part(base, it.get("cue"))]
+    if it.get("angle_cue"):
+        diff = (ma - ha) % 360
+        a0, sweep = (ha, diff) if diff <= 180 else (ma, 360 - diff)
+        def ang(d, y):
+            rr = r*.34
+            d.pieslice([cx-rr, y+cy-rr, cx+rr, y+cy+rr], a0-90, a0-90+sweep, fill=PINK+(110,), outline=PINK+(255,), width=4)
+            mid = math.radians(a0 + sweep/2)
+            bubble(d, cx + r*.53*math.sin(mid), y+cy - r*.53*math.cos(mid), fmt(sweep) + "°", r*.17, PINK, size=r*.13)
+        out.append(Part(ang, it["angle_cue"], z=1))
+    if img:
+        cue = it.get("image_cue")
+        def refl(d, y):
+            t = h*60 + m
+            if img == "mirror":
+                dotted(d, (360, y), (360, y+340), PINK)
+                draw_clock(d, 520, y+cy, r, (360-ha) % 360, (360-ma) % 360, numbers=False)
+                text(d, 520, y+cy+r+34, "आरशात " + clock_text(720-t), 36, AMB, 260)
+            else:
+                dotted(d, (150, y+285), (570, y+285), PINK)
+                draw_clock(d, 360, y+435, r, (180-ha) % 360, (180-ma) % 360, numbers=False)
+                text(d, 360, y+575, "पाण्यात " + clock_text(1110-t), 36, AMB, 300)      # 18:30 - वेळ (पुस्तकी नियम)
+        out.append(Part(refl, cue))
+    return total, out
+
+def i_dice(it):
+    faces = [str(f) for f in it["faces"]]
+    net = it.get("view") == "net"
+    if net:
+        s = 140
+        cells = [(1, 0), (0, 1), (1, 1), (2, 1), (3, 1), (1, 2)]
+        def quad(y, i):
+            x, yy = 80 + cells[i][0]*s, y + cells[i][1]*s
+            return [(x, yy), (x+s, yy), (x+s, yy+s), (x, yy+s)]
+        opposite = {0: 5, 5: 0, 1: 3, 3: 1, 2: 4, 4: 2}
+        height = 3*s + 10
+    else:
+        def quad(y, i):
+            top = [(360, y+10), (560, y+110), (360, y+210), (160, y+110)]
+            front = [(160, y+110), (360, y+210), (360, y+440), (160, y+340)]
+            side = [(360, y+210), (560, y+110), (560, y+340), (360, y+440)]
+            return [top, front, side][i]
+        height = 460
+    def face(d, y, i, color, a):
+        q = quad(y, i)
+        d.polygon(q, fill=PANEL+(255,))
+        d.polygon(q, fill=color+(a,) if a < 255 else color+(255,))
+        d.line(q + q[:2], fill=color+(255,), width=5, joint="curve")
+        cx, cy = sum(p[0] for p in q)/4, sum(p[1] for p in q)/4
+        text(d, cx, cy, faces[i], 62, INK if a == 255 else WHITE, 100)
+    def base(d, y):
+        for i in range(len(faces)):
+            q = quad(y, i); d.polygon(q, fill=PANEL+(255,)); d.line(q + q[:2], fill=MINT+(255,), width=5, joint="curve")
+            text(d, sum(p[0] for p in q)/4, sum(p[1] for p in q)/4, faces[i], 62, WHITE, 100)
+    out = [Part(base, it.get("cue"))]
+    for n, mk in enumerate(it.get("marks", [])):
+        i = int(mk["face"]); color = (AMB, PINK, VIOLET)[n % 3]
+        def lit(d, y, i=i, color=color):
+            face(d, y, i, color, 255)
+            if net: face(d, y, opposite[i], color, 255)
+        out.append(Part(lit, mk.get("cue"), z=1))
+    return height, out
+
+def i_venn(it):
+    names = [str(s) for s in it["sets"]][:3]; n = len(names)
+    if n == 2:
+        circles, r, height = [(270, 230), (450, 230)], 180, 460
+    else:
+        circles, r, height = [(280, 205), (440, 205), (360, 345)], 150, 560
+    cols = (MINT, AMB, PINK)
+    letters = "ABC"[:n]
+    def runs(key):
+        """त्या region मधील आडव्या पट्ट्या (x0, x1, y)."""
+        want = set() if key == "outside" else set(key)
+        out = []
+        for yy in range(40, 500, 3):
+            start = None
+            for x in range(80, 644, 3):
+                inside = {letters[i] for i, (cx, cy) in enumerate(circles) if (x-cx)**2 + (yy-cy)**2 < r*r}
+                if inside == want and x < 640:
+                    if start is None: start = x
+                elif start is not None:
+                    out.append((start, x, yy)); start = None
+        return out
+    def spot(key):
+        if key == "outside": return 615, height - 40
+        rs = runs(key)
+        total = sum(b-a for a, b, _ in rs) or 1
+        return (sum((a+b)/2*(b-a) for a, b, _ in rs)/total, sum(yy*(b-a) for a, b, yy in rs)/total)
+    regions = it.get("regions") or {}
+    spots = {k: spot(k) for k in set(regions) | {h["region"] for h in it.get("highlights", [])}}
+    def label(d, y, k, color):
+        if str(regions.get(k, "")) != "":
+            x, yy = spots[k]; text(d, x, y+yy, regions[k], 40, color, 80)
+    def base(d, y):
+        for (cx, cy), c in zip(circles, cols):
+            d.ellipse([cx-r, y+cy-r, cx+r, y+cy+r], outline=c+(255,), width=6)
+        if "outside" in regions: box(d, 70, y+5, 650, y+height-5, DIM, 18, fill=False)
+        for i, name in enumerate(names):
+            x, yy = circles[i]
+            ty = y + (yy - r - 24 if i < 2 else yy + r + 26)
+            text(d, x + (-40 if i == 0 else 40 if i == 1 else 0), ty, name, 34, cols[i], 190)
+    out = [Part(base, it.get("cue"))]
+    for k in regions:
+        out.append(Part(lambda d, y, k=k: label(d, y, k, WHITE), it.get("cue"), with_prev=True, z=1))
+    uid = ("venn", id(it))
+    for h in it.get("highlights", []):
+        k = h["region"]; rs = runs(k)
+        def hl(d, y, k=k, rs=rs):
+            for a, b, yy in rs:
+                if k != "outside" or (b > 74 and a < 646 and yy < height - 8):
+                    d.rectangle([a, y+yy, b-1, y+yy+2], fill=AMB+(120,))
+            label(d, y, k, WHITE)
+        out.append(Part(hl, h.get("cue"), slot=uid, z=2))
+    return height + 20, out
+
+def i_compass(it):
+    steps = it["steps"][:6]; unit = it.get("unit") or ""
+    pts = [(0.0, 0.0)]
+    for s in steps:
+        dx, dy = DIRS[s["dir"]]; L = math.hypot(dx, dy); dist = num(s["dist"])
+        pts.append((pts[-1][0] + dx/L*dist, pts[-1][1] + dy/L*dist))
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    k = min(360/max(max(xs)-min(xs), 1e-9), 330/max(max(ys)-min(ys), 1e-9))
+    mx, my = (max(xs)+min(xs))/2, (max(ys)+min(ys))/2
+    Q = lambda y, p: (310 + (p[0]-mx)*k, y + 270 + (p[1]-my)*k)
+    def base(d, y):
+        cx, cy = 600, y+66
+        arrow(d, (cx, cy), (cx, cy-36), PINK, 5, 14)
+        for dx, dy in ((0, 1), (1, 0), (-1, 0)): d.line([(cx, cy), (cx+dx*34, cy+dy*34)], fill=DIM+(255,), width=4)
+        for s, dx, dy in (("N", 0, -52), ("S", 0, 50), ("E", 48, 0), ("W", -50, 0)):
+            text(d, cx+dx, cy+dy, s, 26, WHITE, 30)
+        bubble(d, *Q(y, pts[0]), "A", 22, MINT, filled=True)
+    out = [Part(base, it.get("cue"))]
+    for i, s in enumerate(steps):
+        def leg(d, y, i=i, s=s):
+            p0, p1 = Q(y, pts[i]), Q(y, pts[i+1])
+            L = math.hypot(p1[0]-p0[0], p1[1]-p0[1]) or 1; ux, uy = (p1[0]-p0[0])/L, (p1[1]-p0[1])/L
+            arrow(d, (p0[0]+ux*22, p0[1]+uy*22), (p1[0]-ux*6, p1[1]-uy*6), MINT, 7, 20)
+            tx, ty = (p0[0]+p1[0])/2 + uy*46, (p0[1]+p1[1])/2 - ux*34
+            text(d, tx, ty, s.get("label") or f"{fmt(num(s['dist']))} {unit}".strip(), 30, WHITE, 140)
+        out.append(Part(leg, s.get("cue"), anim="fade", z=1))
+    def end(d, y): bubble(d, *Q(y, pts[-1]), "B", 22, AMB, filled=True)
+    out.append(Part(end, steps[-1].get("cue"), with_prev=True, z=2))
+    gap = math.hypot(*pts[-1])
+    if it.get("distance_cue") and gap > 1e-6:
+        def dist(d, y):
+            p0, p1 = Q(y, pts[0]), Q(y, pts[-1])
+            dotted(d, p0, p1, AMB)
+            x, yy = (p0[0]+p1[0])/2, (p0[1]+p1[1])/2
+            s = it.get("distance_label") or f"{fmt(gap)} {unit}".strip()
+            box(d, x-78, yy-28, x+78, yy+28, AMB, 24, a=255); text(d, x, yy, s, 32, INK, 144)
+        out.append(Part(dist, it["distance_cue"], z=3))
+    return 500, out
+
+def i_pie(it):
+    total = 360 if it.get("unit") == "degree" else 100
+    sign = "°" if total == 360 else "%"
+    slices = it["slices"][:6]
+    colors = (MINT, AMB, PINK, VIOLET, BLUE, DIM)
+    cx, r = 360, 165
+    def ring(d, y): d.ellipse([cx-r, y+55, cx+r, y+55+2*r], fill=PANEL+(255,), outline=WHITE+(120,), width=3)
+    out = [Part(ring, it.get("cue"), z=-1)]
+    a = -90.0
+    for i, s in enumerate(slices):
+        sweep = 360*num(s["value"])/total
+        def part(d, y, i=i, s=s, a0=a, sweep=sweep):
+            cy = y + 55 + r
+            d.pieslice([cx-r, cy-r, cx+r, cy+r], a0, a0+sweep, fill=colors[i]+(255,), outline=INK+(255,), width=4)
+            mid = math.radians(a0 + sweep/2)
+            text(d, cx + (r+54)*math.cos(mid), cy + (r+36)*math.sin(mid), fmt(num(s["value"])) + sign, 32, colors[i], 100)
+            x, yy = 80 + (i % 2)*300, y + 450 + (i//2)*48
+            d.rounded_rectangle([x, yy-16, x+32, yy+16], 6, fill=colors[i]+(255,))
+            text(d, x+46, yy, s.get("label", ""), 30, WHITE, 230, anchor="lm")
+        out.append(Part(part, s.get("cue") or it.get("cue"), delay=0 if s.get("cue") else i*.3))
+        a += sweep
+    return 450 + math.ceil(len(slices)/2)*48, out
+
+def i_tree(it):
+    years = int(it["years"])
+    if it.get("mode") == "probability": return tree_prob(it, years)
+    P, rate = num(it["principal"]), num(it["rate"])/100
+    # प्रत्येक वर्षाचे व्याज: [(रक्कम, पालक)] ; पालक None = मुद्दल, अन्यथा मागील वर्षातील क्रमांक
+    rows = [[(P*rate, None)]]
+    for _ in range(1, years):
+        rows.append([(P*rate, None)] + [(v*rate, j) for j, (v, _) in enumerate(rows[-1])])
+    X = lambda row, j: 170 + 480*(j+.5)/len(rows[row])
+    RY = lambda y, row: y + 170 + row*125
+    def root(d, y):
+        box(d, 220, y, 520, y+76, WHITE, 20); text(d, 370, y+38, "मुद्दल " + fmt(P), 38, WHITE, 280)
+    out = [Part(root, it.get("cue"))]
+    cues = it.get("year_cues") or []
+    for row in range(years):
+        def level(d, y, row=row):
+            yy = RY(y, row)
+            text(d, 110, yy, f"वर्ष {row+1}", 28, DIM, 100)
+            for j, (v, parent) in enumerate(rows[row]):
+                c = MINT if parent is None else AMB
+                top = (370, y+76) if parent is None else (X(row-1, parent), RY(y, row-1)+32)
+                d.line([top, (X(row, j), yy-32)], fill=c+(120,), width=3)
+                w = min(130, 480/len(rows[row]) - 10)
+                d.rounded_rectangle([X(row, j)-w/2, yy-32, X(row, j)+w/2, yy+32], 14, fill=INK+(255,))
+                box(d, X(row, j)-w/2, yy-32, X(row, j)+w/2, yy+32, c, 14)
+                text(d, X(row, j), yy, fmt(v), 36, WHITE, w-10)
+        out.append(Part(level, cues[row] if row < len(cues) else None, z=row))
+    if it.get("total_cue"):
+        ci = sum(v for row in rows for v, _ in row)
+        def tot(d, y):
+            text(d, 360, RY(y, years-1)+92, f"चक्रवाढ व्याज = *{fmt(ci)}*", 44, WHITE, 560)
+        out.append(Part(tot, it["total_cue"]))
+    return 170 + years*125 + 50, out
+
+def tree_prob(it, depth):
+    br = [str(b) for b in (it.get("branches") or ["H", "T"])][:2]
+    X = lambda level, j: 60 + 600*(j+.5)/2**level
+    LY = lambda y, level: y + 30 + level*(360/depth)
+    def node(d, y, level, j, color, filled=False):
+        bubble(d, X(level, j), LY(y, level), br[j % 2], 30, color, filled, size=28)
+    def base(d, y):
+        d.ellipse([348, y+18, 372, y+42], fill=WHITE+(255,))
+        for level in range(1, depth+1):
+            for j in range(2**level):
+                d.line([(X(level-1, j//2), LY(y, level-1)), (X(level, j), LY(y, level))], fill=MINT+(150,), width=4)
+        for level in range(1, depth+1):
+            for j in range(2**level): node(d, y, level, j, MINT)
+    out = [Part(base, it.get("cue"))]
+    for h in it.get("highlights", []):
+        def path(d, y, h=h):
+            j, prev = 0, (360, y+30)
+            for level, step in enumerate(h["path"][:depth], 1):
+                j = j*2 + int(step)
+                d.line([prev, (X(level, j), LY(y, level))], fill=AMB+(255,), width=8)
+                prev = (X(level, j), LY(y, level))
+            j = 0
+            for level, step in enumerate(h["path"][:depth], 1):
+                j = j*2 + int(step); node(d, y, level, j, AMB, True)
+        out.append(Part(path, h.get("cue"), z=1))
+    if it.get("result"):
+        out.append(Part(lambda d, y: text(d, 360, y+460, it["result"], 48, AMB, 560), it.get("result_cue")))
+    return 500 if it.get("result") else 430, out
+
+def i_alligation(it):
+    c, dr, m = num(it["cheaper"]), num(it["dearer"]), num(it["mean"])
+    unit = it.get("unit") or ""
+    a, b = dr - m, m - c
+    ratio = Fraction(round(a*1000), round(b*1000))
+    money = lambda v: unit + fmt(v) if unit in ("₹", "$") else f"{fmt(v)} {unit}".strip()
+    def node(d, x, yy, s, color, w=170):
+        d.rounded_rectangle([x-w/2, yy-44, x+w/2, yy+44], 20, fill=INK+(255,))
+        box(d, x-w/2, yy-44, x+w/2, yy+44, color, 20)
+        text(d, x, yy, s, 46, WHITE, w-16)
+    def base(d, y):
+        text(d, 160, y+18, it.get("cheaper_label") or "स्वस्त", 30, DIM, 200)
+        text(d, 560, y+18, it.get("dearer_label") or "महाग", 30, DIM, 200)
+        node(d, 160, y+84, money(c), MINT); node(d, 560, y+84, money(dr), MINT)
+    out = [Part(base, it.get("cue"))]
+    out.append(Part(lambda d, y: node(d, 360, y+225, money(m), AMB), it.get("mean_cue"), z=1))
+    def cross(d, y):
+        for x0, x1 in ((160, 560), (560, 160)):
+            d.line([(x0, y+128), (x1, y+322)], fill=WHITE+(130,), width=5)
+    cue = it.get("cross_cue") or it.get("mean_cue")
+    out.append(Part(cross, cue, anim="wipe"))
+    def diffs(d, y):
+        node(d, 160, y+366, fmt(a), PINK); node(d, 560, y+366, fmt(b), PINK)
+        text(d, 160, y+440, f"{fmt(dr)} − {fmt(m)}", 28, DIM, 200)
+        text(d, 560, y+440, f"{fmt(m)} − {fmt(c)}", 28, DIM, 200)
+    out.append(Part(diffs, cue, delay=.5, z=1))
+    def res(d, y):
+        text(d, 360, y+510, f"गुणोत्तर = *{ratio.numerator} : {ratio.denominator}*", 50, WHITE, 560)
+    out.append(Part(res, it.get("ratio_cue") or cue, delay=0 if it.get("ratio_cue") else 1.0))
+    return 545, out
+
+def i_series(it):
+    terms = [str(t) for t in it["terms"]][:8]; n = len(terms)
+    bw = min(100, (600 - (n-1)*14)/n); step = bw + 14
+    x0 = 360 - (n*step - 14)/2
+    X = lambda i: x0 + i*step + bw/2
+    def cell(d, y, i, s, color, a=40):
+        d.rounded_rectangle([X(i)-bw/2, y+130, X(i)+bw/2, y+230], 14, fill=INK+(255,))
+        box(d, X(i)-bw/2, y+130, X(i)+bw/2, y+230, color, 14, a=a)
+        text(d, X(i), y+180, s, 46, WHITE, bw-8)
+    uid = ("series", id(it))
+    def base(d, y):
+        for i, t in enumerate(terms):
+            if t != "?": cell(d, y, i, t, MINT)
+    out = [Part(base, it.get("cue"))]
+    holes = [i for i, t in enumerate(terms) if t == "?"]
+    def q(d, y):
+        for i in holes: cell(d, y, i, "?", AMB)
+    if holes:
+        out.append(Part(q, it.get("cue"), with_prev=True, slot=uid))
+    for j in it.get("jumps", []):
+        i = int(j["from"])
+        def jump(d, y, i=i, j=j):
+            d.arc([X(i), y+78, X(i+1), y+170], 180, 360, fill=AMB+(255,), width=6)
+            d.polygon([(X(i+1), y+128), (X(i+1)-13, y+108), (X(i+1)+9, y+106)], fill=AMB+(255,))
+            text(d, (X(i)+X(i+1))/2, y+46, j["label"], 36, AMB, step+6)
+        out.append(Part(jump, j.get("cue"), anim="wipe", z=1))
+    if holes and it.get("answer") not in (None, ""):
+        def ans(d, y): cell(d, y, holes[0], str(it["answer"]), AMB, a=110)
+        out.append(Part(ans, it.get("answer_cue"), slot=uid, z=2))
+    return 250, out
+
+def i_code_map(it):
+    top, bot = [str(t) for t in it["top"]][:9], [str(t) for t in it["bottom"]][:9]; n = len(top)
+    bw = min(110, (600 - (n-1)*12)/n); step = bw + 12
+    x0 = 360 - (n*step - 12)/2
+    X = lambda i: x0 + i*step + bw/2
+    def cell(d, x, yy, s, color):
+        d.rounded_rectangle([x-bw/2, yy, x+bw/2, yy+92], 14, fill=INK+(255,))
+        box(d, x-bw/2, yy, x+bw/2, yy+92, color, 14)
+        if s != "": text(d, x, yy+46, s, 50, WHITE, bw-8)
+    shifts = {int(s["index"]): s for s in it.get("shifts", [])}
+    def base(d, y):
+        for i in range(n):
+            cell(d, X(i), y, top[i], MINT)
+            cell(d, X(i), y+240, "" if i in shifts else bot[i], AMB if i not in shifts else DIM)
+    out = [Part(base, it.get("cue"))]
+    for i, s in sorted(shifts.items()):
+        def shift(d, y, i=i, s=s):
+            arrow(d, (X(i), y+98), (X(i), y+142), AMB, 6, 16)
+            text(d, X(i), y+166, s["label"], 34, AMB, step)
+            arrow(d, (X(i), y+190), (X(i), y+234), AMB, 6, 16)
+            cell(d, X(i), y+240, bot[i], AMB)
+        out.append(Part(shift, s.get("cue"), z=1))
+    return 345, out
+
+def i_track(it):
+    mode = it.get("mode") or "opposite"
+    A, B = it["a"], it["b"]
+    a, b = num(A["speed"]), num(B["speed"])
+    unit = it.get("unit") or ""
+    spd = lambda v: f"{fmt(v)} {unit}".strip()
+    move = it.get("move_cue") or it.get("cue")
+    def vehicle(x, yy, right, label, color):
+        def draw(d, y):
+            w, top = 150, y + yy
+            tip = x + w if right else x
+            back = x if right else x + w
+            s = 1 if right else -1
+            d.polygon([(back, top), (tip-s*32, top), (tip, top+32), (tip-s*32, top+64), (back, top+64)], fill=color+(255,))
+            text(d, x+w/2-s*10, top+32, label, 30, INK, w-44)
+        return draw
+    if mode == "boat":
+        v1, v2 = a + b, a - b
+        objs = [(70, 56, True, "प्रवाहासोबत", MINT, 340), (500, 196, False, "उलट दिशेने", AMB, -340*v2/v1)]
+        info = f"होडी {spd(a)}  •  प्रवाह {spd(b)}"
+        result = f"खाली *{spd(v1)}*   वर *{spd(v2)}*"
+    else:
+        top = max(a, b)
+        if mode == "same":
+            objs = [(70, 56, True, A.get("label", "A"), MINT, 330*a/top), (180, 196, True, B.get("label", "B"), AMB, 330*b/top)]
+            rel, sign = abs(a-b), "−"
+        else:
+            objs = [(70, 56, True, A.get("label", "A"), MINT, 210*a/top), (500, 196, False, B.get("label", "B"), AMB, -210*b/top)]
+            rel, sign = a + b, "+"
+        info = ""
+        hi, lo = (max(a, b), min(a, b)) if mode == "same" else (a, b)
+        result = f"सापेक्ष वेग = {fmt(hi)} {sign} {fmt(lo)} = *{spd(rel)}*"
+    def base(d, y):
+        for yy in (130, 270):
+            d.line([(60, y+yy), (660, y+yy)], fill=WHITE+(255,), width=5)
+            for x in range(70, 660, 40): d.line([(x, y+yy+4), (x-12, y+yy+18)], fill=DIM+(255,), width=4)
+        if mode == "boat":
+            arrow(d, (280, y+172), (440, y+172), BLUE, 8, 24)
+            text(d, 360, y+20, info, 30, DIM, 580)
+        else:
+            text(d, 190, y+20, f"{A.get('label', 'A')}: {spd(a)}", 30, MINT, 270)
+            text(d, 530, y+20, f"{B.get('label', 'B')}: {spd(b)}", 30, AMB, 270)
+    out = [Part(base, it.get("cue"))]
+    for x, yy, right, label, color, dx in objs:
+        out.append(Part(vehicle(x, yy, right, label, color), move, shift=dx, secs=2.5, z=1))
+    if it.get("relative_cue"):
+        out.append(Part(lambda d, y: text(d, 360, y+345, result, 42, WHITE, 580), it["relative_cue"]))
+    return 380, out
+
 def i_linkbtn(it):
     def draw(d, y):
         box(d, 180, y, 540, y+74, MINT, 37)
@@ -947,7 +1567,9 @@ def layers(scene):
             crop = im.crop(bb).convert("RGBa")
             crop = crop.resize((max(1, round(crop.width*k)), max(1, round(crop.height*k))), Image.LANCZOS).convert("RGBA")
             spr = sprite(crop, ox + bb[0]*k, oy + bb[1]*k, p.get("glow", True))
-            entries.append({**{a: b for a, b in p.items() if a != "draw"}, "role": "body", "spr": spr})
+            entry = {**{a: b for a, b in p.items() if a != "draw"}, "role": "body", "spr": spr}
+            if entry.get("shift"): entry["shift"] *= k
+            entries.append(entry)
     return [e for e in entries if e["spr"]]
 
 # ---------- वेळ ----------
@@ -1032,6 +1654,9 @@ def paint(im, e, t):
     spr, x, y = e["spr"]
     p = min(1.0, max(0.0, (t - e["start"]) / ANIM))
     anim = e.get("anim", "fade")
+    if e.get("shift"):                                        # आडवी हालचाल (train / boat)
+        q = min(1.0, max(0.0, (t - e["start"]) / e.get("secs", 2.0)))
+        x += int(e["shift"]*q)
     if anim == "pulse":
         s = 1 + .045*math.sin(t*6.5)
         big = spr.resize((round(spr.width*s), round(spr.height*s)), Image.BILINEAR)
@@ -1133,7 +1758,8 @@ FID_PROMPT = """5. The first video above is the ORIGINAL (reference for teaching
    and new wording are REQUIRED, never a problem. A missing key visual is a "blocker"; name the item kind to use.
 """
 RICH = {"digits", "mapping", "numberline", "stopwatch", "crossed", "drawing", "bars", "grid", "table", "frac",
-        "tiles", "cancel", "decimal", "hand", "triangle", "ptable", "chips"}
+        "tiles", "cancel", "decimal", "hand", "triangle", "ptable", "chips",
+        "hexagon", "clock", "dice", "venn", "compass", "pie", "tree", "alligation", "series", "code_map", "track"}
 
 def kinds(spec):
     return {it["kind"] for sc in spec["scenes"] for it in sc["items"]}
@@ -1144,7 +1770,7 @@ def qa(spec, bg, uri=None):
         parts += [{"text": f"Remake scene {i} narration: {sc['narration']}"}, jpeg(final_frame(sc, bg))]
     parts.append({"text": QA_PROMPT + (FID_PROMPT if uri else "") + "\nReturn JSON: "
                   '{"problems": [{"scene": 1, "severity": "blocker|minor", "fix": "concrete fix"}]}'})
-    return ask(parts)
+    return ask(parts, want=("problems",))
 
 def clean(spec):
     return {**spec, "scenes": [{k: v for k, v in s.items() if not k.startswith("_")} for s in spec["scenes"]]}
@@ -1241,11 +1867,12 @@ def build(spec, cfg, out):
             t = i / FPS
             show = [e for e in es if visible(e, t)]
             cap = [c for st, c in caps if st <= t][-1]
-            moving = any(t < e["start"] + ANIM or e.get("anim") == "pulse" for e in show)
+            moving = any(t < e["start"] + (e.get("secs", 2.0) if e.get("shift") else ANIM) or e.get("anim") == "pulse"
+                         for e in show)
             k = (tuple(id(e) for e in show), id(cap))
             if moving or k != cache_key:
                 im = bg.copy()
-                for e in show: paint(im, e, t)                        # नेहमी z क्रमाने
+                for e in show: paint(im, e, t)                     
                 im.alpha_composite(cap)
                 cache, cache_key = im.convert("RGB").tobytes(), None if moving else k
             p.stdin.write(cache)
@@ -1283,7 +1910,8 @@ def classify(items, topics, cache):
     lines = "\n".join(f"{it['id']} | {str(it['q'])[:160]} | {' / '.join(map(str, it['options']))[:110]}" for it in todo)
     res = ask([{"text": "Known maths lesson topics: " + json.dumps(topics) + "\nFor each question give the single best "
                 "matching topic from that list, or \"none\" if it fits none or needs a figure.\n"
-                'Return JSON {"labels": {"<id>": "<topic or none>"}}.\n' + lines}]).get("labels", {})
+                'Return JSON {"labels": {"<id>": "<topic or none>"}}.\n' + lines}],
+              want=("labels",), lite_ok=True).get("labels", {})
     for it in todo:
         t = res.get(str(it["id"]), "none")
         cache[str(it["id"])] = t if t in topics else "none"
