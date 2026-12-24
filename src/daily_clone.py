@@ -1,34 +1,57 @@
 """रोज एक video: Release मधील video चे नवीन version; संपल्यावर पुस्तकातील प्रश्न (त्याच topic च्या style मध्ये)."""
-import ast, base64, collections, functools, glob, hashlib, io, json, math, operator, os, re, subprocess, sys, time, wave
+import ast, base64, collections, functools, glob, hashlib, io, json, math, operator, os, random, re, subprocess, sys, time, wave
 from array import array
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import shorts
 
 W, H, FPS = 720, 1280, 30
-INK, DIM, MINT, AMB, WHITE, PINK = (10,14,24), (120,132,150), (74,222,200), (255,166,61), (248,250,252), (251,113,133)
+INK, DIM, MINT, AMB, WHITE, PINK = (10,14,24), (120,132,150), (74,222,200), (255,196,77), (248,250,252), (251,113,133)
+PANEL = (20,38,48)
 COL = {"white": WHITE, "mint": MINT, "amber": AMB, "pink": PINK, "dim": DIM}
 TAG, SLOT_IST = "source-videos", "12:30"
 LOG, FAILED, STYLES, TOPICS = "data/clone_log.json", "data/clone_failed.json", "data/clone_styles.json", "data/clone_topics.json"
 BOOK = "data/book_mathreason.json"
-MODELS = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3-flash-preview"]
-XF, OY = 0.88, 22            # YouTube च्या बटणांपासून दूर राहण्यासाठी content थोडा लहान आणि डावीकडे
-CAPX = 317
+# नाव बदलल्यास workflow मध्ये GEMINI_MODELS="a,b,c" द्या
+MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODELS") or
+          "gemini-3.8-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.5-flash-lite").split(",") if m.strip()]
+
+# YouTube Shorts safe zone (720x1280): वर search/back, उजवीकडे Like/Comment, खाली title/channel
+CX = 320                                   # डावीकडे सरकलेला मध्य
+BRAND_Y, TAG_Y, HEAD_Y = 108, 154, 220
+BODY = (40, 268, 600, 884)                 # x0, y0, x1, y1
+CAP_Y, CAP_W = 938, 540
+
+class Unavailable(Exception):
+    """quota / network / model बंद — हा video चा दोष नाही, failed मध्ये मोजू नका."""
 
 # ---------- Release ----------
 def gh(url, **kw):
     tok = os.environ.get("SOURCE_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
     h = {"Authorization": "Bearer " + tok, "Accept": kw.pop("accept", "application/vnd.github+json")}
-    r = requests.get(url, headers=h, timeout=600, **kw)
-    r.raise_for_status()
-    return r
+    for attempt in range(3):
+        try:
+            r = requests.get(url, headers=h, timeout=600, **kw)
+            if r.status_code < 500 and r.status_code != 429:
+                r.raise_for_status(); return r
+            err = f"GitHub {r.status_code}"
+        except (requests.ConnectionError, requests.Timeout) as e:
+            err = str(e)
+        time.sleep(10 * (attempt + 1))
+    raise Unavailable(err)
 
 def release_videos():
     repo = os.environ.get("SOURCE_REPO") or os.environ["GITHUB_REPOSITORY"]
     rel = gh(f"https://api.github.com/repos/{repo}/releases/tags/{TAG}").json()
-    assets = gh(rel["assets_url"], params={"per_page": 100}).json()
+    assets, page = [], 1
+    while True:
+        part = gh(rel["assets_url"], params={"per_page": 100, "page": page}).json()
+        assets += part
+        if len(part) < 100: break
+        page += 1
+    natural = lambda s: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", s)]
     return sorted((a for a in assets if a["name"].lower().endswith((".mp4", ".mov", ".webm"))),
-                  key=lambda a: (a["created_at"], a["name"]))
+                  key=lambda a: (a["created_at"], natural(a["name"])))
 
 # ---------- Gemini ----------
 def key():
@@ -36,22 +59,27 @@ def key():
 
 def gemini_file(path):
     size = os.path.getsize(path)
-    r = requests.post("https://generativelanguage.googleapis.com/upload/v1beta/files",
-        headers={**key(), "X-Goog-Upload-Protocol": "resumable", "X-Goog-Upload-Command": "start",
-                 "X-Goog-Upload-Header-Content-Length": str(size),
-                 "X-Goog-Upload-Header-Content-Type": "video/mp4"},
-        json={"file": {"display_name": "source"}}, timeout=60)
-    r.raise_for_status()
-    with open(path, "rb") as f:
-        r = requests.post(r.headers["X-Goog-Upload-URL"], data=f, timeout=900,
-            headers={"X-Goog-Upload-Offset": "0", "X-Goog-Upload-Command": "upload, finalize"})
-    r.raise_for_status()
-    info = r.json()["file"]
-    for _ in range(60):
-        if info.get("state") == "ACTIVE": return info["uri"]
-        time.sleep(5)
-        info = requests.get(f"{shorts.GEMINI_API}/{info['name']}", headers=key(), timeout=60).json()
-    raise RuntimeError("Gemini ne video process nahi kiya")
+    mime = {"mov": "video/quicktime", "webm": "video/webm"}.get(path.rsplit(".", 1)[-1].lower(), "video/mp4")
+    try:
+        r = requests.post("https://generativelanguage.googleapis.com/upload/v1beta/files",
+            headers={**key(), "X-Goog-Upload-Protocol": "resumable", "X-Goog-Upload-Command": "start",
+                     "X-Goog-Upload-Header-Content-Length": str(size),
+                     "X-Goog-Upload-Header-Content-Type": mime},
+            json={"file": {"display_name": "source"}}, timeout=60)
+        r.raise_for_status()
+        with open(path, "rb") as f:
+            r = requests.post(r.headers["X-Goog-Upload-URL"], data=f, timeout=900,
+                headers={"X-Goog-Upload-Offset": "0", "X-Goog-Upload-Command": "upload, finalize"})
+        r.raise_for_status()
+        info = r.json()["file"]
+        for _ in range(90):
+            if info.get("state") == "ACTIVE": return info["uri"]
+            if info.get("state") == "FAILED": raise ValueError("Gemini ne video process nahi kiya")
+            time.sleep(5)
+            info = requests.get(f"{shorts.GEMINI_API}/{info['name']}", headers=key(), timeout=60).json()
+    except requests.RequestException as e:
+        raise Unavailable(f"file upload: {e}")
+    raise Unavailable("video processing timeout")
 
 DEVDIG = str.maketrans("०१२३४५६७८९", "0123456789")
 
@@ -62,122 +90,126 @@ def norm(o):
     if isinstance(o, dict): return {k: norm(v) for k, v in o.items()}
     return o
 
+def parse_json(r):
+    ps = r.json()["candidates"][0]["content"]["parts"]
+    t = "".join(p.get("text", "") for p in ps if not p.get("thought")).strip()
+    t = re.sub(r"^```(?:json)?|```$", "", t).strip()
+    o = json.loads(t)
+    if not isinstance(o, dict): raise ValueError("object nahi")
+    return norm(o)
+
 def ask(parts):
-    err, bad = "", 0
-    for model in MODELS:
-        try:
-            r = requests.post(f"{shorts.GEMINI_API}/models/{model}:generateContent", headers=key(), timeout=600,
-                json={"contents": [{"parts": parts}],
-                      "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}})
-        except requests.RequestException as e:
-            err = f"{model}: {e}"; print(" ", err[:200]); continue
-        if r.status_code == 200:
+    errs, bad, dead = [], 0, set()
+    for wait in (0, 30, 90):                         # 429/503 साठी थांबून पुन्हा
+        if wait: print(f"  Gemini busy, {wait}s thambto"); time.sleep(wait)
+        busy = False
+        for model in MODELS:
+            if model in dead: continue
             try:
-                return norm(json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"]))
-            except (KeyError, IndexError, ValueError) as e:
-                bad += 1; err = f"{model}: bad json {e}"; print(" ", err[:200]); continue
-        err = f"{model}: {r.status_code} {r.text[:200]}"
-        print(" ", err)
-    if bad == len(MODELS): raise ValueError("Gemini ne chukicha JSON dila")
-    raise ConnectionError(err)
+                r = requests.post(f"{shorts.GEMINI_API}/models/{model}:generateContent", headers=key(), timeout=600,
+                    json={"contents": [{"parts": parts}], "generationConfig": {"responseMimeType": "application/json"}})
+            except requests.RequestException as e:
+                busy = True; errs.append(f"{model}: {e}"); print(" ", errs[-1][:200]); continue
+            if r.status_code == 200:
+                try: return parse_json(r)
+                except (KeyError, IndexError, ValueError) as e:
+                    bad += 1; errs.append(f"{model}: bad json {e}"); print(" ", errs[-1][:200]); continue
+            errs.append(f"{model}: {r.status_code} {r.text[:200]}"); print(" ", errs[-1])
+            if r.status_code in (429, 500, 502, 503, 504): busy = True
+            else: dead.add(model)                    # 404 / 400 / 403: पुन्हा प्रयत्न नको
+        if not busy: break
+    if bad: raise ValueError("Gemini ne chukicha JSON dila")
+    raise Unavailable(errs[-1] if errs else "model nahi")
 
 # ---------- prompts ----------
 EXAMPLE_SCENES = [
- {"heading": "घनमूळ ट्रिक", "style": "big",
-  "narration": "4,913 चे घनमूळ किती? कॅल्क्युलेटर विसरा. फक्त 3 सेकंदात उत्तर.",
-  "caption": "*3 सेकंदात* उत्तर",
-  "items": [
-   {"kind": "line", "text": "∛4,913 = ?", "size": 84, "color": "white", "cue": "4,913 चे घनमूळ"},
+ {"heading": "∛4,913 = ?", "style": "big", "narration": "4,913 चे घनमूळ किती? कॅल्क्युलेटर विसरा. फक्त 3 सेकंदात उत्तर.",
+  "caption": "*3 सेकंदात* उत्तर", "items": [
    {"kind": "crossed", "text": "Calculator", "strike_cue": "विसरा", "cue": "कॅल्क्युलेटर"},
    {"kind": "stopwatch", "text": "3 सेकंद", "cue": "फक्त 3 सेकंदात"}]},
- {"heading": "शेवटच्या अंकाचे रहस्य", "style": "pill",
-  "narration": "घनाचा शेवटचा अंक बघा. 1, 4, 5, 6, 9 तोच राहतो. फक्त 2 आणि 8, तसेच 3 आणि 7 उलटतात.",
-  "caption": "फक्त *2↔8* आणि *3↔7* उलटतात",
-  "items": [
-   {"kind": "mapping", "top_label": "संख्येचा शेवटचा अंक", "bottom_label": "घनाचा शेवटचा अंक",
-    "top": ["0","1","2","3","4","5","6","7","8","9"], "bottom": ["0","1","2","3","4","5","6","7","8","9"],
-    "links": [{"a": 1, "b": 1, "color": "mint", "cue": "तोच राहतो"}, {"a": 4, "b": 4, "color": "mint"},
-              {"a": 2, "b": 8, "color": "amber", "cue": "फक्त 2 आणि 8"}, {"a": 8, "b": 2, "color": "amber"},
-              {"a": 3, "b": 7, "color": "amber", "cue": "तसेच 3 आणि 7"}, {"a": 7, "b": 3, "color": "amber"}],
-    "cue": "घनाचा शेवटचा अंक"}]},
- {"heading": "उदाहरण 1", "style": "pill",
-  "narration": "4,913. पहिली पायरी: शेवटचा अंक 3, उलटा होऊन 7. दुसरी पायरी: शेवटचे 3 अंक लपवा, उरले 4. 1³ = 1 आणि 2³ = 8, 4 यांच्या मध्ये. म्हणून दशक 1. उत्तर 17.",
-  "caption": "उत्तर *17*",
-  "items": [
-   {"kind": "tag", "text": "STEP 1 • शेवटचा अंक", "color": "mint", "cue": "पहिली पायरी"},
-   {"kind": "tag", "text": "STEP 2 • 3 अंक लपवा", "color": "amber", "cue": "दुसरी पायरी"},
-   {"kind": "digits", "number": "4913", "split": 3, "left_label": "बाकी", "right_label": "शेवटचे 3",
-    "mark_cue": "शेवटचा अंक 3", "cover_cue": "लपवा", "cue": "4,913"},
-   {"kind": "numberline", "points": [{"v": 1, "label": "1³"}, {"v": 8, "label": "2³"}], "marker": {"v": 4, "label": "4"},
-    "marker_cue": "उरले 4", "cue": "1³ = 1"},
-   {"kind": "card", "label": "दशक | एकक", "value": "? | 7", "final": "1 | 7", "highlight": True, "cue": "शेवटचा अंक 3", "final_cue": "म्हणून दशक"},
-   {"kind": "answer", "text": "∛4,913 = 17", "cue": "उत्तर 17"}]},
- {"heading": "उदाहरण 2", "style": "pill",
-  "narration": "आधी हे बघा. A आणि B मिळून काम 10 दिवसांत करतात. B एकटा 15 दिवसांत. तर A एकटा किती दिवसांत? वर गुणाकार, खाली फरक. उत्तर तीस दिवस!",
-  "caption": "वर *गुणाकार,* खाली *फरक*",
-  "items": [
-   {"kind": "card", "label": "A + B", "value": "10 दिवस", "icon": "both", "cue": "A आणि B मिळून"},
-   {"kind": "card", "label": "B एकटा", "value": "15 दिवस", "icon": "person", "cue": "B एकटा"},
-   {"kind": "card", "label": "A एकटा", "value": "? दिवस", "icon": "person", "final": "30 दिवस", "highlight": True, "cue": "तर A एकटा", "final_cue": "उत्तर"},
-   {"kind": "bars", "bars": [{"label": "दोघे", "value": 10, "text": "10 दिवस", "extra": {"value": 5, "text": "5 फरक"}}, {"label": "B", "value": 15, "text": "15 दिवस"}], "cue": "वर गुणाकार"},
-   {"kind": "frac", "top": "10 × 15", "bottom": "15 − 10", "result_top": "150", "result_bottom": "5", "cue": "खाली फरक"}]},
- {"heading": "वर्तुळाचे भाग", "style": "pill",
-  "narration": "हे वर्तुळ. मधला बिंदू केंद्र. केंद्रापासून काठापर्यंत रेषा म्हणजे त्रिज्या.",
-  "caption": "केंद्र आणि *त्रिज्या*",
-  "items": [{"kind": "drawing", "height": 420, "shapes": [
-   {"t": "circle", "cx": 300, "cy": 210, "r": 170, "color": "mint", "cue": "हे वर्तुळ"},
-   {"t": "dot", "cx": 300, "cy": 210, "color": "amber", "cue": "मधला बिंदू"},
-   {"t": "text", "x": 300, "y": 245, "text": "केंद्र", "size": 28, "color": "white", "cue": "केंद्र."},
-   {"t": "line", "x1": 300, "y1": 210, "x2": 470, "y2": 210, "color": "amber", "cue": "रेषा म्हणजे"},
-   {"t": "text", "x": 390, "y": 185, "text": "त्रिज्या", "size": 28, "color": "amber", "cue": "त्रिज्या"}]}]}]
+ {"heading": "शेवटचा अंक", "style": "pill", "narration": "4,913 मध्ये शेवटचा अंक 3, उलटा होऊन 7. आता शेवटचे 3 अंक लपवा.",
+  "caption": "*3 → 7*", "items": [
+   {"kind": "digits", "number": "4913", "split": 3, "cue": "4,913 मध्ये", "mark_cue": "शेवटचा अंक 3", "cover_cue": "3 अंक लपवा"},
+   {"kind": "mapping", "top": ["2", "3", "7", "8"], "bottom": ["2", "3", "7", "8"], "cue": "उलटा होऊन",
+    "links": [{"a": 1, "b": 2, "color": "amber", "cue": "उलटा होऊन 7"}]}]},
+ {"heading": "√87 = ?", "style": "big", "narration": "9 गुणिले 9 म्हणजे 81 चौकोन. 6 उरले. हे काठावर वाटा.",
+  "caption": "81 चौकोन, *6 उरले*", "items": [
+   {"kind": "tiles", "side": 9, "extra": 6, "center": "81", "extra_label": "6 उरले", "strip_label": "{1|3}",
+    "cue": "9 गुणिले 9", "extra_cue": "6 उरले", "strip_cue": "काठावर वाटा"},
+   {"kind": "eq", "text": "9 + *{6|18}*", "cue": "काठावर"}]},
+ {"heading": "300 चे 5%", "style": "big", "narration": "दोन शून्य कापा. मग 3 गुणिले 5. उत्तर 15.", "caption": "दोन *शून्य* कापा",
+  "items": [{"kind": "cancel", "parts": ["3", "00", " × ", "5", "%"], "strikes": [{"part": 1, "cue": "दोन शून्य कापा"}],
+             "cue": "दोन शून्य"}, {"kind": "eq", "text": "3 × 5 = *15*", "size": 72, "cue": "3 गुणिले 5"}]}]
 
 SCHEMA = """Return ONLY JSON:
-{"maths": true, "topic": "english-slug like cube-root", "title": "Marathi topic title, max 40 chars",
- "energy": "calm|friendly|energetic",
+{"maths": true, "lesson_type": "numeric|concept", "source_visuals": ["short note of each visual device, in order"],
+ "topic": "english-slug like cube-root", "title": "Marathi topic title, max 40 chars", "energy": "calm|friendly|energetic",
+ "recap": "one-line formula or rule for the end card, max 30 chars",
  "scenes": [{"heading": "max 22 chars", "style": "pill|big", "narration": "simple spoken Marathi",
              "caption": "max 40 chars, key words in *stars*", "items": [ITEM, ...]}],
  "checks": [["12*18/(18-12)", 36]], "answer_option": 0}
-Every ITEM has "cue" = an exact 2-5 word phrase copied from that scene's narration, spoken at the moment the
-item should appear. ITEM kinds (use the SPECIALISED kinds whenever the original uses such a visual; use plain
-"line" items only for short statements, never to replace a visual):
- {"kind":"line","text":"max 34 chars","size":44,"color":"white|mint|amber|pink"}   (size up to 96 for the big question)
+
+TEXT MARKUP (any visible text): √{87} draws a real root sign, {6|18} draws a stacked fraction, *5* highlights in amber.
+Every ITEM and sub-step has "cue" = an exact 2-5 word phrase copied from that scene's narration, spoken at the moment
+it should appear. ITEM kinds (use the SPECIALISED kind whenever the original shows such a visual):
+ {"kind":"eq","text":"√{87} = 9 + *{1|3}*","size":64,"color":"white"}     maths lines and formulas (size up to 96)
+ {"kind":"line","text":"short statement","size":40,"color":"white|mint|amber|pink|dim"}
+ {"kind":"tiles","side":9,"extra":6,"center":"81","extra_label":"6 उरले","strip_label":"{1|3}","extra_cue":"..",
+   "strip_cue":".."}   square of side x side unit tiles (side 2-15), leftover tiles beside it, edges light up
+ {"kind":"cancel","parts":["3","00"," × ","5","%"],"strikes":[{"part":1,"cue":".."}]}  big expression, parts get struck
+ {"kind":"decimal","digits":"486","hop_cues":["..",".."],"result":"4.86","result_cue":".."}  point hops left per cue
+ {"kind":"hand","hands":[{"up":[1,1,1,1,1],"thumb":"left|right","labels":["90°","60°","45°","30°","0°"],
+   "boxes":["16","8","4","2","1"],"highlight":[4],"counts":["","","","",""]}],"states":[{"cue":"..","hands":[...]}]}
+   1 or 2 cartoon hands. All 5-element lists are LEFT TO RIGHT as drawn. up 0 = finger folded. labels = bubbles above
+   fingers, boxes = small squares under them, counts = numbers on the fingers. Each state replaces the whole picture.
+ {"kind":"triangle","cevians":2,"horizontals":0,"base_cue":"number the base parts","side_cue":"number the horizontal
+   levels","shade":[0,1],"shade_cue":".."}  triangle counting. For a hook showing many: {"kind":"triangle",
+   "figures":[{"cevians":1},{"horizontals":2}]}
+ {"kind":"ptable","cols":["0°","30°","45°","60°","90°"],"rows":["sin","cos","tan"],
+   "cells":[{"r":0,"c":0,"v":"0"},{"r":0,"c":1,"v":"{1|2}","cue":".."}]}  table that fills up. Cells already filled in
+   an earlier scene are repeated WITHOUT cue.
+ {"kind":"chips","labels":["केंद्र","त्रिज्या"],"done":1,"add":[{"index":1,"cue":".."}]}  progress checklist (max 10)
+ {"kind":"steps","title":"3 पायऱ्या","steps":[{"text":"..","cue":".."}]}   numbered rule box (max 4)
+ {"kind":"scatter","count":60}   scattered little squares, a "confusing big number" hook
  {"kind":"card","label":"max 3 words","value":"number + unit","icon":"none|person|both","highlight":false,
-   "final":"answer text","final_cue":"phrase"}   icon "none" for numbers/maths, person icons ONLY for people/workers
- {"kind":"digits","number":"5832","split":3,"left_label":"..","right_label":"..","mark_cue":"phrase for highlighting
-   the last digit","cover_cue":"phrase when the last `split` digits are hidden","cover_text":"लपवा"}
+   "final":"answer text","final_cue":".."}   person icons ONLY for people/workers
+ {"kind":"digits","number":"5832","split":3,"left_label":"..","right_label":"..","mark_cue":"highlight last digit",
+   "cover_cue":"hide the last split digits","cover_text":"लपवा"}
  {"kind":"mapping","top":["0","1"],"bottom":["0","1"],"top_label":"..","bottom_label":"..",
-   "links":[{"a":2,"b":8,"color":"amber","cue":"phrase"}]}   two rows of circles joined by lines (a, b are indexes)
+   "links":[{"a":1,"b":0,"color":"amber","cue":".."}]}   (a, b are indexes)
  {"kind":"numberline","points":[{"v":1,"label":"1³"},{"v":8,"label":"2³"}],"marker":{"v":4,"label":"4"},"marker_cue":".."}
- {"kind":"stopwatch","text":"3 सेकंद"}   {"kind":"crossed","text":"Calculator","strike_cue":"phrase"}
- {"kind":"tag","text":"STEP 1 • शेवटचा अंक","color":"mint|amber|pink"}  top label that replaces the heading and the
-   previous tag (no space used); use one per step
+ {"kind":"stopwatch","text":"3 सेकंद"}   {"kind":"crossed","text":"Calculator","strike_cue":".."}
+ {"kind":"tag","text":"उदाहरण 1","color":"mint|amber|pink"}   small label above the heading
  {"kind":"frac","top":"12 × 18","bottom":"18 − 12","result_top":"216","result_bottom":"6"}
  {"kind":"bars","bars":[{"label":"..","value":12,"text":"..","extra":{"value":6,"text":"6 फरक"}}]}
- {"kind":"table","rows":[["1³","1"]]}   (max 9 rows)
- {"kind":"grid","columns":10,"rows":[{"count":2,"color":"mint"},{"count":1,"color":"amber"}]}
+ {"kind":"table","rows":[["1³","1"]]}  (max 9)   {"kind":"grid","columns":10,"rows":[{"count":2,"color":"mint"}]}
  {"kind":"answer","text":".."}   {"kind":"comment","text":".."}   {"kind":"badge","text":".."}
- {"kind":"drawing","height":420,"shapes":[SHAPE,...]}  free diagram for topics no other kind covers (geometry,
-   hexagon...). Canvas 600 wide x height (max 520), origin top-left, angles in degrees clockwise from 3 o'clock.
-   SHAPE has its own "cue" and optional "until":
+ {"kind":"drawing","height":420,"shapes":[SHAPE,...]}  free diagram (geometry, circle parts, chips, lamps, machines).
+   Canvas 600 wide x height (max 520), origin top-left, angles in degrees clockwise from 3 o'clock. SHAPE has "cue",
+   optional "until" (phrase when it disappears) and "dim":true (faint, already explained). A shape with NO cue is
+   visible from the start of the scene: use this to carry the diagram over from the previous scene, so that one figure
+   keeps growing across scenes like the original.
    {"t":"circle","cx":,"cy":,"r":,"color":,"fill":false}  {"t":"line","x1":,"y1":,"x2":,"y2":,"color":}
    {"t":"poly","points":[[x,y],...],"color":,"fill":true}  {"t":"arc","cx":,"cy":,"r":,"a0":,"a1":,"color":}
-   {"t":"sector","cx":,"cy":,"r":,"a0":,"a1":,"color":}   {"t":"dot","cx":,"cy":,"color":}
-   {"t":"node","cx":,"cy":,"label":"sin","color":}        {"t":"text","x":,"y":,"text":"..","size":28,"color":}
-Rules: 4 to 9 scenes, at most 8 items per scene, 100-200 narration words in total. Keep text SHORT. No
-outro/subscribe scene. ALL digits must be 0-9. "checks": arithmetic expressions (numbers and + - * / ** ( ) only)
-with their values covering every numeric answer shown. All visible text Marathi (A/B/x/sin allowed).
-Scene order: hook (big question + any stopwatch/crossed-out devices the original has), the rule/table scenes the
-original has, worked examples with step tags, the answer revealed inside a "?" card via "final", a "why"
-scene if the original has one, and the viewer's turn (a new question with an empty "?" and a comment item).
+   {"t":"sector","cx":,"cy":,"r":,"a0":,"a1":,"color":}  {"t":"segment",same fields as sector: region cut off by a chord}
+   {"t":"dot","cx":,"cy":,"color":}  {"t":"node","cx":,"cy":,"label":"sin","color":}
+   {"t":"pill","x":,"y":,"text":"त्रिज्या","color":}  {"t":"text","x":,"y":,"text":"..","size":28,"color":}
+
+Rules: 4 to 14 scenes, at most 6 items per scene (split crowded ideas into more scenes), 90-300 narration words in
+total. One big central visual per scene, little text. The screen must never be empty: the first item's cue is in the
+first few words. No outro/subscribe scene. ALL digits 0-9. All visible text Marathi (A/B/x/sin allowed).
+"checks": arithmetic (numbers, + - * / **, sqrt(), cbrt()) with values, covering every numeric answer shown; rounded
+answers must be within 0.005. For a pure "concept" lesson (e.g. parts of a circle) checks may be [].
+Scene order: hook, rule, worked examples, recap, viewer's turn (new question + comment item) — following the original.
 Style example scenes (copy the style only, never the content or numbers):
 """ + json.dumps(EXAMPLE_SCENES, ensure_ascii=False)
 
-VIDEO_PROMPT = """Watch this maths short carefully, scene by scene. Remake it: teach the SAME method in the SAME
-order, rebuilding EVERY visual device it uses (digit boxes, hidden digits, mapping lines, number lines, stopwatch,
-crossed-out calculator, step tags, tables, bars, diagrams...) with the item kinds below. Write every sentence
-yourself in Marathi, choose completely NEW numbers, and do not reuse the creator's names, brand, slogans or
-wording. Set "maths": false if it is not a maths lesson that can be checked. Also add "spoken_transcript": the
-FULL words the creator speaks, every sentence (any language; used only to measure speaking speed) and "energy".
+VIDEO_PROMPT = """Watch this maths short carefully, scene by scene, both picture and sound. First list its visual
+devices in "source_visuals". Then make an ORIGINAL Marathi lesson that teaches the same method with the same kind of
+visuals and teaching rhythm. Write every sentence yourself (do not translate line by line), use completely NEW example
+numbers and a fresh hook sentence, and never use the creator's name, brand, website, slogans or follow lines. Where the
+facts are fixed (trig values, names of circle parts) keep the facts correct and use your own explanation and examples.
+Set "maths": false only if it is not a maths or reasoning lesson. Also add "energy".
 """ + SCHEMA
 
 def book_prompt(it, style):
@@ -195,59 +227,72 @@ topic (same scene order, same kinds of visuals, same teaching rhythm) but with t
 # ---------- तपासणी ----------
 OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
        ast.Div: operator.truediv, ast.Pow: operator.pow}
-KINDS = {"card","line","frac","bars","table","grid","answer","comment","badge","drawing","digits","mapping","numberline","stopwatch","crossed","tag"}
-SHAPES = {"circle","line","poly","arc","sector","dot","node","text"}
+FUNCS = {"sqrt": math.sqrt, "cbrt": lambda v: math.copysign(abs(v) ** (1 / 3), v)}
+REQUIRED = {"eq": ["text"], "line": ["text"], "tiles": ["side"], "cancel": ["parts"], "decimal": ["digits"],
+    "hand": ["hands"], "triangle": [], "ptable": ["cols", "rows"], "chips": ["labels"], "steps": ["steps"],
+    "scatter": [], "card": ["label", "value"], "digits": ["number"], "mapping": ["top", "bottom"],
+    "numberline": ["points"], "stopwatch": ["text"], "crossed": ["text"], "tag": ["text"], "frac": ["top", "bottom"],
+    "bars": ["bars"], "table": ["rows"], "grid": [], "answer": ["text"], "comment": ["text"], "badge": ["text"],
+    "drawing": ["shapes"], "linkbtn": [], "savebtn": [], "brandpill": [], "subscribe": []}
+SHAPES = {"circle","line","poly","arc","sector","segment","dot","node","pill","text"}
 
 def calc(n):
     if isinstance(n, ast.Constant) and type(n.value) in (int, float): return n.value
+    if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub): return -calc(n.operand)
+    if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in FUNCS and len(n.args) == 1:
+        return FUNCS[n.func.id](calc(n.args[0]))
     if isinstance(n, ast.BinOp) and type(n.op) in OPS:
         a, b = calc(n.left), calc(n.right)
         if isinstance(n.op, ast.Pow) and abs(b) > 10: raise ValueError("power motha")
         return OPS[type(n.op)](a, b)
     raise ValueError("expression chalnar nahi")
 
-def short(it, field, n):
-    v = it.get(field)
-    if isinstance(v, list): return
-    assert v is None or len(str(v)) <= n, f"'{field}' kharach motha: {v}"
-
 def validate(spec):
+    """चूक असल्यास AssertionError (संदेश Gemini ला दुरुस्तीसाठी परत दिला जातो)."""
+    try: _validate(spec)
+    except AssertionError: raise
+    except Exception as e: raise AssertionError(f"spec chi rachana chukichi: {type(e).__name__}: {e}")
+
+def _validate(spec):
     assert spec.get("maths") is True, "maths lesson nahi"
     assert spec.get("topic") and spec.get("title"), "topic/title nahi"
     sc = spec["scenes"]
-    assert 3 <= len(sc) <= 9, "scenes chukiche"
-    assert 40 <= sum(len(s["narration"].split()) for s in sc) <= 320, "narration lamb/lahan"
-    assert spec.get("checks"), "hisab tapasta yet nahi"
-    for expr, val in spec["checks"]:
-        got = calc(ast.parse(str(expr), mode="eval").body)
-        assert abs(got - float(val)) < 1e-6, f"chukicha hisab: {expr} != {val}"
+    assert 3 <= len(sc) <= 14, "scenes 4-14 have"
+    assert 70 <= sum(len(s["narration"].split()) for s in sc) <= 340, "narration 90-300 shabd hava"
+    checks = spec.get("checks") or []
+    assert checks or spec.get("lesson_type") == "concept", "checks nahit"
+    for expr, val in checks:
+        got = calc(ast.parse(str(expr).replace("^", "**"), mode="eval").body)
+        assert abs(got - float(val)) <= 0.006, f"chukicha hisab: {expr} != {val}"
     for s in sc:
-        assert s["narration"].strip() and s["caption"] and 1 <= len(s["items"]) <= 8, "scene apurna"
-        short(s, "heading", 26); short(s, "caption", 56)
+        assert s["narration"].strip() and s.get("caption") and s.get("heading") is not None, "scene apurna"
+        assert 1 <= len(s["items"]) <= 8, "pratyek scene madhe 1-6 items"
         for it in s["items"]:
             k = it.get("kind")
-            assert k in KINDS, "ajnat item " + str(k)
-            for f, n in (("label", 32), ("value", 24), ("final", 24), ("text", 60), ("top", 24), ("bottom", 24),
-                         ("result_top", 18), ("result_bottom", 18), ("strike_cue", 40)):
-                short(it, f, n)
+            assert k in REQUIRED, f"ajnat item kind {k}"
+            for f in REQUIRED[k]:
+                assert it.get(f) not in (None, "", []), f"{k} madhe '{f}' nahi"
             if k == "digits":
-                assert str(it.get("number", "")).isdigit() and 2 <= len(str(it["number"])) <= 9, "digits number chukicha"
-                assert 0 <= int(it.get("split", 0)) < len(str(it["number"])), "digits split chukicha"
+                n = str(it["number"])
+                assert n.isdigit() and 2 <= len(n) <= 9 and 0 <= int(it.get("split", 0)) < len(n), "digits chukiche"
             if k == "mapping":
-                assert 2 <= len(it["top"]) <= 12 and 2 <= len(it["bottom"]) <= 12 and len(it.get("links", [])) <= 24, "mapping motha"
-                assert all(0 <= int(l["a"]) < len(it["top"]) and 0 <= int(l["b"]) < len(it["bottom"]) for l in it.get("links", [])), "mapping link chukicha"
-            if k == "numberline":
-                assert len(it["points"]) >= 2 and all(float(p["v"]) == float(p["v"]) for p in it["points"]), "numberline chukicha"
-                if it.get("marker"):
-                    assert "v" in it["marker"] and float(it["marker"]["v"]) == float(it["marker"]["v"]), "numberline marker chukicha"
-            if k == "line": assert 20 <= int(it.get("size", 44)) <= 100, "line size"
+                assert len(it["top"]) <= 12 and len(it["bottom"]) <= 12, "mapping motha"
+                assert all(0 <= int(l["a"]) < len(it["top"]) and 0 <= int(l["b"]) < len(it["bottom"])
+                           for l in it.get("links", [])), "mapping link chukicha"
+            if k == "tiles":
+                assert 2 <= int(it["side"]) <= 15 and 0 <= int(it.get("extra", 0)) <= 30, "tiles: side 2-15, extra 0-30"
+            if k == "ptable":
+                assert len(it["cols"]) <= 7 and len(it["rows"]) <= 6, "ptable motha"
+                assert all(0 <= int(c["r"]) < len(it["rows"]) and 0 <= int(c["c"]) < len(it["cols"])
+                           for c in it.get("cells", [])), "ptable cell baher"
+            if k == "hand": assert 1 <= len(it["hands"]) <= 2, "hand: 1 kiva 2"
             if k == "drawing":
-                assert 0 < int(it.get("height", 0)) <= 540 and 1 <= len(it["shapes"]) <= 45, "drawing motha"
-                for sh in it["shapes"]:
-                    assert sh.get("t") in SHAPES, "ajnat shape"
+                assert 0 < int(it.get("height", 0)) <= 540 and len(it["shapes"]) <= 60, "drawing motha"
+                assert all(sh.get("t") in SHAPES for sh in it["shapes"]), "ajnat shape"
+        layers(s)                                   # प्रत्यक्ष काढून बघा: render वेळी crash नको
     assert not re.search("[०-९]", json.dumps(spec, ensure_ascii=False)), "Marathi aakde"
 
-# ---------- चित्र ----------
+# ---------- मजकूर + गणित ----------
 def find(name):
     g = glob.glob("/usr/share/fonts/**/" + name, recursive=True)
     if not g: sys.exit("font nahi mila: " + name)
@@ -255,369 +300,781 @@ def find(name):
 
 @functools.lru_cache(None)
 def font(size):
-    return ImageFont.truetype(find("FreeSansBold.ttf"), int(size), layout_engine=ImageFont.Layout.RAQM)
+    return ImageFont.truetype(find("FreeSansBold.ttf"), max(8, int(size)), layout_engine=ImageFont.Layout.RAQM)
 
-def text(d, x, y, s, size, color, maxw=640):
-    s = str(s)
-    w = font(size).getlength(s)
-    if w > maxw: size = max(10, size * maxw / w)
-    d.text((x, y), s, font=font(size), fill=tuple(color) + (255,), anchor="mm")
+MARK = re.compile(r"√\{[^{}]*\}|∛\{[^{}]*\}|\{[^{}|]*\|[^{}|]*\}|√\d[\d,.]*|∛\d[\d,.]*|\*")
 
-def box(d, x0, y0, x1, y1, color, r=20, dash=False):
+def tokens(s):
+    """[(प्रकार, मजकूर, highlight)]"""
+    out, pos, hi = [], 0, False
+    for m in MARK.finditer(s):
+        if m.start() > pos: out.append(("t", s[pos:m.start()], hi))
+        g = m.group(); pos = m.end()
+        if g == "*": hi = not hi
+        elif g[0] in "√∛": out.append(("r" if g[0] == "√" else "c", g[1:].strip("{}"), hi))
+        else: out.append(("f", g[1:-1], hi))
+    if pos < len(s): out.append(("t", s[pos:], hi))
+    return out
+
+def tok_width(k, v, size):
+    if k == "t": return font(size).getlength(v)
+    if k == "f": return max(font(size*.78).getlength(x) for x in v.split("|")) + size*.3
+    return font(size).getlength(v) + size*(.72 if k == "r" else .82)
+
+def text(d, x, y, s, size, color, maxw=600, anchor="mm"):
+    """मध्यावर (x, y) मजकूर; जागा कमी असल्यास font लहान. √{..} आणि {a|b} खऱ्या चिन्हांत."""
+    toks = tokens(str(s))
+    w = sum(tok_width(k, v, size) for k, v, _ in toks)
+    if w > maxw:
+        size = size * maxw / w
+        w = sum(tok_width(k, v, size) for k, v, _ in toks)
+    px = x - w/2 if anchor == "mm" else x
+    for k, v, hi in toks:
+        c = tuple(AMB if hi else color) + (255,)
+        tw = tok_width(k, v, size); lw = max(2, int(size*.075))
+        if k == "t": d.text((px, y), v, font=font(size), fill=c, anchor="lm")
+        elif k == "f":
+            a, b = v.split("|")
+            d.text((px+tw/2, y-size*.5), a, font=font(size*.78), fill=c, anchor="mm")
+            d.line([(px+size*.05, y), (px+tw-size*.05, y)], fill=c, width=lw)
+            d.text((px+tw/2, y+size*.52), b, font=font(size*.78), fill=c, anchor="mm")
+        else:
+            x0 = px + (size*.1 if k == "c" else 0)
+            d.line([(x0, y+size*.05), (x0+size*.13, y-size*.02), (x0+size*.3, y+size*.38), (x0+size*.52, y-size*.56),
+                    (px+tw, y-size*.56)], fill=c, width=lw, joint="curve")
+            if k == "c": d.text((px, y-size*.3), "3", font=font(size*.34), fill=c, anchor="lm")
+            d.text((px+size*(.56 if k == "r" else .66), y), v, font=font(size), fill=c, anchor="lm")
+        px += tw
+
+def box(d, x0, y0, x1, y1, color, r=20, dash=False, fill=True, a=40):
     if dash:
-        d.rounded_rectangle([x0, y0, x1, y1], r, fill=color + (40,))
+        if fill: d.rounded_rectangle([x0, y0, x1, y1], r, fill=color + (a,))
         for x in range(int(x0), int(x1), 18):
             for y in (y0, y1): d.line([(x, y), (min(x+10, x1), y)], fill=color + (255,), width=3)
         for y in range(int(y0), int(y1), 18):
             for x in (x0, x1): d.line([(x, y), (x, min(y+10, y1))], fill=color + (255,), width=3)
     else:
-        d.rounded_rectangle([x0, y0, x1, y1], r, fill=color + (40,), outline=color + (230,), width=3)
+        d.rounded_rectangle([x0, y0, x1, y1], r, fill=color + (a,) if fill else None, outline=color + (235,), width=3)
 
-def worker(d, x, y, c, s):
+def capsule(d, p0, p1, w, color, fill=PANEL):
+    for width, c in ((w, color), (w - 8, fill)):
+        d.line([p0, p1], fill=c + (255,), width=int(width))
+        for x, y in (p0, p1): d.ellipse([x-width/2, y-width/2, x+width/2, y+width/2], fill=c + (255,))
+
+def bubble(d, x, y, s, r, color, filled=False, size=None):
+    d.ellipse([x-r, y-r, x+r, y+r], fill=(color if filled else INK) + (255,), outline=color + (255,), width=3)
+    text(d, x, y, s, size or r*1.05, INK if filled else color, 2*r - 4)
+
+# ---------- items ----------
+# प्रत्येक builder (उंची, [Part]) देतो. Part.draw(d, y) नैसर्गिक मापात काढतो (रुंदी 60..660, मध्य 360);
+# नंतर संपूर्ण scene एकत्र safe zone मध्ये बसवले जाते, त्यामुळे काहीही कापले किंवा एकमेकांवर येत नाही.
+def Part(draw, cue=None, **kw):
+    return {"draw": draw, "cue": cue, **kw}
+
+def i_line(it, default=44):
+    sz = max(24, min(100, float(it.get("size") or default)))
+    c = COL.get(it.get("color"), WHITE)
+    tall = "|" in str(it["text"])
+    h = sz * (2.2 if tall else 1.5)
+    return h, [Part(lambda d, y: text(d, 360, y+h/2, it["text"], sz, c), it.get("cue"))]
+
+def i_eq(it): return i_line(it, 66)
+
+def worker(d, x, y, c):
     c += (255,)
-    d.ellipse([x-12*s, y-18*s, x+12*s, y+6*s], outline=c, width=3)
-    d.pieslice([x-16*s, y-30*s, x+16*s, y+2*s], 180, 360, fill=c)
-    d.rectangle([x-19*s, y-15*s, x+19*s, y-11*s], fill=c)
-    d.arc([x-23*s, y+9*s, x+23*s, y+55*s], 180, 360, fill=c, width=4)
+    d.ellipse([x-12, y-18, x+12, y+6], outline=c, width=3)
+    d.pieslice([x-16, y-30, x+16, y+2], 180, 360, fill=c)
+    d.rectangle([x-19, y-15, x+19, y-11], fill=c)
+    d.arc([x-23, y+9, x+23, y+55], 180, 360, fill=c, width=4)
 
-def card_part(it, color, y, s, d, part):
-    h = 128*s
-    icon = it.get("icon") or ("both" if it.get("both") else "none")
-    if part == "base":
-        box(d, 50, y, 650, y+h, color)
-        if icon == "both":
-            worker(d, 100, y+h*0.48, AMB, s); worker(d, 148, y+h*0.48, MINT, s)
-        elif icon == "person": worker(d, 112, y+h*0.48, color, s)
-        text(d, 350 if icon != "none" else 250, y+h/2, it["label"], 38*s, WHITE, 240 if icon != "none" else 320)
-    else:
-        v = it["value"] if part == "value" else it["final"]
-        text(d, 545, y+h/2, v, 46*s, color if part == "final" or str(v).startswith("?") else WHITE, 180)
-        if part == "final":
-            d.line([(465, y+h-22*s), (625, y+h-27*s)], fill=color + (255,), width=6)
+def i_card(it):
+    c = AMB if it.get("highlight") else MINT
+    icon = it.get("icon") or "none"
+    def base(d, y):
+        box(d, 60, y, 660, y+128, c)
+        if icon == "both": worker(d, 108, y+62, AMB); worker(d, 156, y+62, MINT)
+        elif icon == "person": worker(d, 120, y+62, c)
+        text(d, 320 if icon != "none" else 250, y+64, it["label"], 40, WHITE, 230 if icon != "none" else 330)
+    uid = ("card", id(it))
+    out = [Part(base, it.get("cue")),
+           Part(lambda d, y: text(d, 545, y+64, it["value"], 48, c if str(it["value"]).startswith("?") else WHITE, 205),
+                it.get("cue"), with_prev=True, slot=uid)]
+    if it.get("final"):
+        def fin(d, y):
+            text(d, 545, y+64, it["final"], 48, c, 205)
+            d.line([(455, y+108), (640, y+103)], fill=c+(255,), width=6)
+        out.append(Part(fin, it.get("final_cue"), slot=uid))
+    return 144, out
 
-def draw_shape(d, sh, y0, s):
-    c = COL.get(sh.get("color"), MINT)
-    X = lambda x: 360 - 300*s + float(x)*s
-    Y = lambda y: y0 + float(y)*s
-    t, wd = sh["t"], max(2, int(5*s))
-    if t in ("circle", "arc", "sector"):
-        r = float(sh["r"]); bb = [X(sh["cx"]-r), Y(sh["cy"]-r), X(sh["cx"]+r), Y(sh["cy"]+r)]
-        if t == "circle": d.ellipse(bb, outline=c+(255,), width=wd, fill=c+(55,) if sh.get("fill") else None)
-        elif t == "arc": d.arc(bb, float(sh["a0"]), float(sh["a1"]), fill=c+(255,), width=wd)
-        else: d.pieslice(bb, float(sh["a0"]), float(sh["a1"]), fill=c+(90,), outline=c+(255,), width=3)
-    elif t == "line":
-        d.line([(X(sh["x1"]), Y(sh["y1"])), (X(sh["x2"]), Y(sh["y2"]))], fill=c+(255,), width=wd)
-    elif t == "poly":
-        pts = [(X(p[0]), Y(p[1])) for p in sh["points"]]
-        if sh.get("fill"): d.polygon(pts, fill=c+(80,))
-        d.line(pts + [pts[0]], fill=c+(255,), width=wd)
-    elif t == "dot":
-        r = 9*s; d.ellipse([X(sh["cx"])-r, Y(sh["cy"])-r, X(sh["cx"])+r, Y(sh["cy"])+r], fill=c+(255,))
-    elif t == "node":
-        r = 28*s; x, y = X(sh["cx"]), Y(sh["cy"])
-        d.ellipse([x-r, y-r, x+r, y+r], fill=INK+(255,), outline=c+(255,), width=3)
-        text(d, x, y, sh.get("label", ""), 24*s, c, 2*r-8)
-    elif t == "text":
-        text(d, X(sh["x"]), Y(sh["y"]), sh["text"], float(sh.get("size", 28))*s, c, 600*s)
-
-def digits_part(d, it, y, s, part):
-    num = str(it["number"]); n, k = len(num), int(it.get("split", 0))
-    nl = n - k
-    bw, bh, gp, gg = 66*s, 88*s, 9*s, 38*s
+def i_digits(it):
+    num = str(it["number"]); n, k = len(num), int(it.get("split", 0)); nl = n - k
+    gp, gg = 10, 40
+    bw = min(92, (600 - (n-1)*gp - (gg if k else 0)) / n); bh = max(108, bw*1.3)
     total = n*bw + (n-1)*gp + ((gg-gp) if k else 0)
     xs, x = [], 360 - total/2
     for i in range(n):
         if k and i == nl: x += gg - gp
         xs.append(x); x += bw + gp
-    if part == "base":
-        for i, ch in enumerate(num):
-            c = MINT if (k and i >= nl) else AMB
-            box(d, xs[i], y, xs[i]+bw, y+bh, c, 12)
-            text(d, xs[i]+bw/2, y+bh/2, ch, 54*s, WHITE)
-        if it.get("left_label") and k: text(d, (xs[0]+xs[nl-1]+bw)/2, y+bh+24*s, it["left_label"], 24*s, DIM, 200)
-        if it.get("right_label") and k: text(d, (xs[nl]+xs[-1]+bw)/2, y+bh+24*s, it["right_label"], 24*s, DIM, 260)
-    elif part == "mark":
-        d.rounded_rectangle([xs[-1], y, xs[-1]+bw, y+bh], 12, fill=(40,14,28,255), outline=PINK+(255,), width=5)
-        text(d, xs[-1]+bw/2, y+bh/2, num[-1], 54*s, PINK)
-    elif part == "cover" and k:
-        x0, x1 = xs[nl]-6, xs[-1]+bw+6
-        d.rounded_rectangle([x0, y-6, x1, y+bh+6], 14, fill=(22,36,56,255))
-        box(d, x0, y-6, x1, y+bh+6, (170,100,255), 14, dash=True)
-        text(d, (x0+x1)/2, y+bh/2, it.get("cover_text", "लपवा"), 34*s, WHITE, x1-x0-10)
-    return bh + 56*s
+    def cells(idx, y, d):
+        for i in idx:
+            box(d, xs[i], y, xs[i]+bw, y+bh, MINT if (k and i >= nl) else AMB, 14)
+            text(d, xs[i]+bw/2, y+bh/2, num[i], bw*.82, WHITE)
+    cover_id = ("cover", id(it))
+    def base(d, y):
+        cells(range(nl if k else n), y, d)
+        if k and it.get("left_label"): text(d, (xs[0]+xs[nl-1]+bw)/2, y+bh+30, it["left_label"], 28, DIM, 220)
+        if k and it.get("right_label"): text(d, (xs[nl]+xs[-1]+bw)/2, y+bh+30, it["right_label"], 28, DIM, 280)
+    out = [Part(base, it.get("cue"))]
+    covered = bool(k and it.get("cover_cue"))
+    if k:   # झाकले जाणारे अंक वेगळ्या layer वर: cover पूर्ण झाला की काढूनच टाकतो, त्यामुळे कधीही दिसत नाहीत
+        out.append(Part(lambda d, y: cells(range(nl, n), y, d), it.get("cue"), with_prev=True,
+                        kill=cover_id if covered else None))
+    if it.get("mark_cue"):
+        def mark(d, y):
+            d.rounded_rectangle([xs[-1], y, xs[-1]+bw, y+bh], 14, fill=(48,18,32,255), outline=PINK+(255,), width=6)
+            text(d, xs[-1]+bw/2, y+bh/2, num[-1], bw*.82, PINK)
+        out.append(Part(mark, it["mark_cue"], z=1, kill=cover_id if covered else None))
+    if covered:
+        def cover(d, y):
+            x0, x1 = xs[nl]-9, xs[-1]+bw+9
+            d.rounded_rectangle([x0, y-9, x1, y+bh+9], 16, fill=(30,30,62,255))
+            box(d, x0, y-9, x1, y+bh+9, (170,120,255), 16, dash=True, fill=False)
+            text(d, (x0+x1)/2, y+bh/2, it.get("cover_text") or "लपवा", 40, WHITE, x1-x0-12)
+        out.append(Part(cover, it["cover_cue"], z=2, anim="wipe", id=cover_id, glow=False))
+    return bh + 62, out
 
-def map_xy(it, s, y, row, i):
-    lst = it["top"] if row == 0 else it["bottom"]
-    return 360 - 290*s + (i + 0.5) * (580*s / len(lst)), y + (62*s if row == 0 else 262*s)
-
-def mapping_part(d, it, y, s, part, link=None):
-    rad = min(24*s, 580*s/len(it["top"])*0.42)
-    if part == "base":
+def i_mapping(it):
+    def xy(y, row, i):
+        lst = it["top"] if row == 0 else it["bottom"]
+        return 60 + (i + .5) * 600/len(lst), y + (70 if row == 0 else 310)
+    rad = min(34, 600/max(len(it["top"]), len(it["bottom"]))*.43)
+    def base(d, y):
         for row, lst in ((0, it["top"]), (1, it["bottom"])):
             for i, ch in enumerate(lst):
-                x, yy = map_xy(it, s, y, row, i)
+                x, yy = xy(y, row, i)
                 d.ellipse([x-rad, yy-rad, x+rad, yy+rad], fill=INK+(255,), outline=MINT+(255,), width=3)
-                text(d, x, yy, ch, 26*s, WHITE, 2*rad-6)
-        if it.get("top_label"): text(d, 360, y+6*s, it["top_label"], 24*s, DIM, 580*s)
-        if it.get("bottom_label"): text(d, 360, y+318*s, it["bottom_label"], 24*s, DIM, 580*s)
-    elif link:
-        x1, y1 = map_xy(it, s, y, 0, int(link["a"])); x2, y2 = map_xy(it, s, y, 1, int(link["b"]))
-        L = math.hypot(x2-x1, y2-y1) or 1
-        ux, uy = (x2-x1)/L, (y2-y1)/L
-        d.line([(x1+ux*rad, y1+uy*rad), (x2-ux*rad, y2-uy*rad)], fill=COL.get(link.get("color"), AMB)+(255,), width=max(3, int(5*s)))
-    return 340*s
+                text(d, x, yy, ch, rad*1.1, WHITE, 2*rad-6)
+        if it.get("top_label"): text(d, 360, y+14, it["top_label"], 28, DIM)
+        if it.get("bottom_label"): text(d, 360, y+366, it["bottom_label"], 28, DIM)
+    out = [Part(base, it.get("cue"))]
+    for l in it.get("links", []):
+        def link(d, y, l=l):
+            (x1, y1), (x2, y2) = xy(y, 0, int(l["a"])), xy(y, 1, int(l["b"]))
+            L = math.hypot(x2-x1, y2-y1) or 1; ux, uy = (x2-x1)/L, (y2-y1)/L
+            d.line([(x1+ux*rad, y1+uy*rad), (x2-ux*rad, y2-uy*rad)], fill=COL.get(l.get("color"), AMB)+(255,), width=7)
+        out.append(Part(link, l.get("cue"), anim="wipe"))
+    return 386, out
 
-def numberline_part(d, it, y, s, part):
-    vals = [float(p["v"]) for p in it["points"]] + ([float(it["marker"]["v"])] if it.get("marker") else [])
+def i_numberline(it):
+    m = it.get("marker")
+    vals = [float(p["v"]) for p in it["points"]] + ([float(m["v"])] if m else [])
     lo, hi = min(vals), max(vals); span = (hi - lo) or 1
-    X = lambda v: 360 - 290*s + 580*s*(float(v) - lo)/span
-    ly = y + 96*s
-    if part == "base":
-        d.line([(X(lo)-20*s, ly), (X(hi)+20*s, ly)], fill=WHITE+(255,), width=4)
+    X = lambda v: 90 + 540*(float(v) - lo)/span
+    def base(d, y):
+        d.line([(66, y+120), (654, y+120)], fill=WHITE+(255,), width=5)
         for p in it["points"]:
-            d.line([(X(p["v"]), ly-14*s), (X(p["v"]), ly+14*s)], fill=AMB+(255,), width=5)
-            text(d, X(p["v"]), ly+44*s, p.get("label", ""), 34*s, AMB, 160)
-    elif part == "marker" and it.get("marker"):
-        m = it["marker"]; x = X(m["v"]); r = 12*s
-        d.ellipse([x-r, ly-r, x+r, ly+r], fill=PINK+(255,))
-        box(d, x-44*s, ly-86*s, x+44*s, ly-34*s, PINK, 14)
-        text(d, x, ly-60*s, m.get("label", ""), 36*s, WHITE, 84*s)
-    return 186*s
+            d.line([(X(p["v"]), y+104), (X(p["v"]), y+136)], fill=AMB+(255,), width=6)
+            text(d, X(p["v"]), y+172, p.get("label", p["v"]), 40, AMB, 130)
+    out = [Part(base, it.get("cue"))]
+    if m:
+        def mk(d, y):
+            x = X(m["v"]); d.ellipse([x-14, y+106, x+14, y+134], fill=PINK+(255,))
+            box(d, x-56, y+18, x+56, y+82, PINK, 16); text(d, x, y+50, m.get("label", m["v"]), 44, WHITE, 100)
+        out.append(Part(mk, it.get("marker_cue")))
+    return 204, out
 
-def stopwatch_part(d, it, y, s):
-    cx, cy, r = 270, y + 64*s, 52*s
-    d.ellipse([cx-r, cy-r, cx+r, cy+r], outline=AMB+(255,), width=7)
-    d.rectangle([cx-9*s, cy-r-16*s, cx+9*s, cy-r-3*s], fill=AMB+(255,))
-    d.line([(cx, cy), (cx+30*s, cy-28*s)], fill=WHITE+(255,), width=6)
-    text(d, 470, cy, it["text"], 54*s, AMB, 260)
-    return 140*s
+def i_stopwatch(it):
+    def draw(d, y):
+        cx, cy, r = 232, y+98, 66
+        d.ellipse([cx-r, cy-r, cx+r, cy+r], outline=AMB+(255,), width=9)
+        d.rectangle([cx-12, cy-r-22, cx+12, cy-r-4], fill=AMB+(255,))
+        d.line([(cx, cy), (cx+36, cy-34)], fill=WHITE+(255,), width=8)
+        text(d, 470, cy, it["text"], 66, AMB, 300)
+    return 176, [Part(draw, it.get("cue"))]
 
-def crossed_part(d, it, y, s, part):
-    w = font(40*s).getlength(it["text"]) + 90*s
-    if part == "base":
-        box(d, 360-w/2, y, 360+w/2, y+78*s, DIM, 30)
-        text(d, 360, y+39*s, it["text"], 38*s, WHITE)
-    else:
-        d.line([(360-w/2+10, y+66*s), (360+w/2-10, y+12*s)], fill=PINK+(255,), width=8)
-    return 100*s
+def i_crossed(it):
+    w = min(560, font(48).getlength(str(it["text"])) + 100)
+    def base(d, y):
+        box(d, 360-w/2, y, 360+w/2, y+100, DIM, 36); text(d, 360, y+50, it["text"], 48, WHITE, w-40)
+    def strike(d, y):
+        d.line([(360-w/2+14, y+84), (360+w/2-14, y+16)], fill=PINK+(255,), width=10)
+    return 120, [Part(base, it.get("cue")), Part(strike, it.get("strike_cue"), anim="wipe")]
 
-def item(d, it, y, s, part="all"):
-    """item काढतो आणि उंची परत करतो."""
-    k = it["kind"]
-    if k == "card":
-        c = AMB if it.get("highlight") else MINT
-        if part in ("all", "base"): card_part(it, c, y, s, d, "base")
-        if part in ("all", "value"): card_part(it, c, y, s, d, "value")
-        if part == "final": card_part(it, c, y, s, d, "final")
-        return 146*s
-    if k == "digits": return digits_part(d, it, y, s, "base" if part == "all" else part)
-    if k == "mapping": return mapping_part(d, it, y, s, "base" if part == "all" else part)
-    if k == "numberline": return numberline_part(d, it, y, s, "base" if part == "all" else part)
-    if k == "stopwatch": return stopwatch_part(d, it, y, s)
-    if k == "crossed": return crossed_part(d, it, y, s, "base" if part == "all" else part)
-    if k == "badge":
-        w = font(34*s).getlength(it["text"]) + 60*s
-        box(d, 360-w/2, y, 360+w/2, y+62*s, MINT, 30*s)
-        text(d, 360, y+31*s, it["text"], 32*s, MINT)
-        return 80*s
-    if k == "line":
-        sz = float(it.get("size", 44))
-        text(d, 360, y+sz*0.8*s, it["text"], sz*s, COL.get(it.get("color"), WHITE))
-        return (sz*1.7)*s
-    if k == "frac":
-        for x, a, b, w in ((210, it["top"], it["bottom"], 130), (520, it.get("result_top"), it.get("result_bottom"), 85)):
-            if a is None or b is None: continue
-            text(d, x, y+40*s, a, 62*s, WHITE, 2*w*s*1.7)
-            d.line([(x-w*s*1.1, y+88*s), (x+w*s*1.1, y+88*s)], fill=WHITE + (255,), width=5)
-            text(d, x, y+138*s, b, 62*s, AMB, 2*w*s*1.7)
-        if it.get("result_top") is not None: text(d, 375, y+88*s, "=", 58*s, DIM)
-        return 196*s
-    if k == "bars":
-        bars = it["bars"][:3]
-        top = max(float(b["value"]) + float((b.get("extra") or {}).get("value", 0)) for b in bars) or 1
-        for i, b in enumerate(bars):
-            yy = y + i*92*s
-            text(d, 98, yy+35*s, b["label"], 26*max(s, .8), DIM, 90)
-            x1 = 180 + 460*float(b["value"])/top
-            box(d, 180, yy, x1, yy+70*s, MINT, 12)
-            text(d, (180+x1)/2, yy+35*s, b["text"], 30*max(s, .8), WHITE, max(40, x1-190))
-            ex = b.get("extra")
-            if ex:
-                x2 = x1 + 460*float(ex["value"])/top
-                box(d, x1+6, yy, x2, yy+70*s, AMB, 12, dash=True)
-                text(d, (x1+x2)/2+3, yy+35*s, ex["text"], 24*max(s, .8), AMB, max(40, x2-x1-10))
-        return len(bars)*92*s + 14*s
-    if k == "table":
-        rows = it["rows"][:9]
-        for i, (a, b) in enumerate(rows):
-            text(d, 240, y+30*s+i*60*s, a, 42*s, MINT, 200)
-            text(d, 350, y+30*s+i*60*s, "=", 38*s, DIM)
-            text(d, 470, y+30*s+i*60*s, b, 42*s, WHITE, 200)
-        return len(rows)*60*s + 16*s
-    if k == "grid":
-        cols = max(1, min(14, int(it.get("columns") or 10)))
-        rows = it.get("rows") or [{"count": 1, "color": "mint"}]
-        n = sum(int(r["count"]) for r in rows)
-        step = min(52*s, 560/cols)
-        x0 = 350 - step*cols/2
+def i_tiles(it):
+    n, extra = int(it["side"]), int(it.get("extra", 0))
+    cell = 370 / n; x0 = 110
+    cols = max(2, math.ceil(extra / max(1, n)) + 1) if extra else 0
+    def square(d, y):
+        for r in range(n):
+            for c in range(n):
+                d.rounded_rectangle([x0+c*cell+2, y+r*cell+2, x0+(c+1)*cell-2, y+(r+1)*cell-2], max(2, cell*.12),
+                                    fill=MINT+(95,), outline=MINT+(255,), width=2)
+        by, lx = y+370+22, x0-22
+        d.line([(x0, by), (x0+370, by)], fill=WHITE+(255,), width=3)
+        d.line([(lx, y), (lx, y+370)], fill=WHITE+(255,), width=3)
+        for px in (x0, x0+370): d.line([(px, by-10), (px, by+10)], fill=WHITE+(255,), width=3)
+        for py in (y, y+370): d.line([(lx-10, py), (lx+10, py)], fill=WHITE+(255,), width=3)
+        text(d, x0+185, by+32, n, 36, WHITE); text(d, lx-30, y+185, n, 36, WHITE, 40)
+    out = [Part(square, it.get("cue"))]
+    if it.get("center"):
+        def center(d, y):
+            d.rounded_rectangle([x0+185-70, y+185-45, x0+185+70, y+185+45], 16, fill=INK+(235,))
+            text(d, x0+185, y+185, it["center"], 58, WHITE, 126)
+        out.append(Part(center, it.get("center_cue") or it.get("cue"), with_prev=not it.get("center_cue"), z=1))
+    if extra:
+        step = min(cell, 130/cols)
+        def left(d, y):
+            for i in range(extra):
+                px, py = 520 + (i % cols)*step, y + 60 + (i // cols)*step
+                d.rounded_rectangle([px+2, py+2, px+step-2, py+step-2], 4, fill=AMB+(255,))
+            text(d, 520+cols*step/2, y+28, it.get("extra_label") or f"{extra} उरले", 30, AMB, 150)
+        out.append(Part(left, it.get("extra_cue")))
+    if it.get("strip_cue"):
+        def strip(d, y):
+            d.line([(x0, y-8), (x0+378, y-8), (x0+378, y+370)], fill=AMB+(255,), width=14, joint="curve")
+            if it.get("strip_label"): text(d, 565, y+310, it["strip_label"], 44, AMB, 130)
+        out.append(Part(strip, it["strip_cue"], anim="wipe"))
+    return 450, out
+
+def i_cancel(it):
+    parts = [str(p) for p in it["parts"]]
+    size = 104
+    total = sum(font(size).getlength(p) for p in parts)
+    if total > 590: size *= 590/total; total = 590
+    xs, x = [], 360 - total/2
+    for p in parts:
+        w = font(size).getlength(p); xs.append((x, w)); x += w
+    struck = {int(s["part"]): s for s in it.get("strikes", []) if 0 <= int(s["part"]) < len(parts)}
+    out, uid = [], id(it)
+    for i, p in enumerate(parts):
+        x, w = xs[i]
+        out.append(Part(lambda d, y, p=p, x=x: d.text((x, y+80), p, font=font(size), fill=WHITE+(255,), anchor="lm"),
+                        it.get("cue"), with_prev=i > 0, slot=("cz", uid, i) if i in struck else None))
+    for i, s in struck.items():
+        x, w = xs[i]; p = parts[i]
+        def st(d, y, x=x, w=w, p=p):
+            d.text((x, y+80), p, font=font(size), fill=DIM+(255,), anchor="lm")
+            px = x
+            for ch in p:
+                cw = font(size).getlength(ch)
+                if ch.strip(): d.line([(px+2, y+122), (px+cw-2, y+38)], fill=AMB+(255,), width=9)
+                px += cw
+        out.append(Part(st, s.get("cue"), slot=("cz", uid, i)))
+    return 165, out
+
+def i_decimal(it):
+    dg = str(it["digits"]).replace(".", ""); n = len(dg)
+    step = min(120, 560/max(1, n)); x0 = 360 - step*n/2
+    X = lambda i: x0 + step*(i + .5)
+    def digits(d, y):
+        for i, ch in enumerate(dg): text(d, X(i), y+90, ch, 120, WHITE, step-6)
+    uid = ("dec", id(it))
+    def point(k, arrow):
+        def draw(d, y):
+            px = x0 + step*(n-k)
+            d.ellipse([px-10, y+130, px+10, y+150], fill=AMB+(255,))
+            if arrow:
+                d.arc([px, y+115, px+step, y+205], 0, 180, fill=AMB+(255,), width=5)
+                d.polygon([(px, y+150), (px-10, y+170), (px+13, y+167)], fill=AMB+(255,))
+        return draw
+    out = [Part(digits, it.get("cue")), Part(point(0, False), it.get("cue"), with_prev=True, slot=uid)]
+    for k, cue in enumerate((it.get("hop_cues") or [])[:n], 1):
+        out.append(Part(point(k, True), cue, slot=uid))
+    if it.get("result"):
+        out.append(Part(lambda d, y: text(d, 360, y+275, "= *" + str(it["result"]) + "*", 82, WHITE), it.get("result_cue")))
+    return 325 if it.get("result") else 225, out
+
+def draw_hand(d, hd, cx, y, s):
+    """एक cartoon हात. बोटे डावीकडून उजवीकडे; thumb "right" असल्यास आरशासारखा."""
+    right = hd.get("thumb") == "right"
+    five = lambda v, fill: (list(v or []) + [fill]*5)[:5]
+    up = five(hd.get("up"), 1); hl = set(hd.get("highlight") or [])
+    lab, boxes, counts = five(hd.get("labels"), ""), five(hd.get("boxes"), ""), five(hd.get("counts"), "")
+    X = lambda dx: cx + (-dx if right else dx)*s
+    Y = lambda dy: y + dy*s
+    # रेखाचित्रातील क्रम (डावा हात): अंगठा, 4 बोटे. उजव्या हातात तो आरशात, म्हणून index उलटा
+    fx, tops = [-60, -9, 42, 93], [104, 78, 100, 140]
+    slots = [("thumb", None)] + [(j, fx[j]) for j in range(4)]
+    if right: slots = slots[::-1]
+    col = lambda i: AMB if i in hl else MINT
+    d.rounded_rectangle([cx-96*s, Y(240), cx+100*s, Y(400)], 44*s, fill=PANEL+(255,), outline=MINT+(255,), width=5)
+    d.line([(cx-45*s, Y(400)), (cx-45*s, Y(440))], fill=MINT+(200,), width=5)
+    d.line([(cx+45*s, Y(400)), (cx+45*s, Y(440))], fill=MINT+(200,), width=5)
+    lx = []
+    for i, (f, dx) in enumerate(slots):
+        if f == "thumb":
+            base = (X(-84), Y(350))
+            tip = (X(-146), Y(268)) if up[i] else (X(-44), Y(322))
+            capsule(d, base, tip, 46*s, col(i))
+            px, ty = X(-152) if up[i] else X(-112), Y(222) if up[i] else Y(290)
+        else:
+            top = tops[f] if up[i] else 232
+            capsule(d, (X(dx-11), Y(262)), (X(dx-11), Y(top)), 42*s, col(i))
+            px, ty = X(dx-11), Y(top - 46)
+        lx.append((px, ty))
+    for i, (px, ty) in enumerate(lx):
+        if str(lab[i]) != "": bubble(d, px, ty, lab[i], 24*s, col(i), filled=i in hl, size=22*s)
+        if str(counts[i]) != "": bubble(d, px, ty + 80*s, counts[i], 17*s, AMB, size=22*s)
+    if any(str(b) != "" for b in boxes):
+        for i, b in enumerate(boxes):
+            px = cx + (i-2)*60*s; c = AMB if i in hl else MINT
+            box(d, px-26*s, Y(455), px+26*s, Y(507), c, 10, a=70 if i in hl else 25)
+            text(d, px, Y(481), b, 30*s, c, 46*s)
+
+def i_hand(it):
+    def pic(hands):
+        def draw(d, y):
+            if len(hands) == 1: draw_hand(d, hands[0], 360, y, 1.0)
+            else:
+                for hd, cx in zip(hands, (200, 520)): draw_hand(d, hd, cx, y+60, .72)
+        return draw
+    uid = ("hand", id(it))
+    out = [Part(pic(it["hands"]), it.get("cue"), slot=uid)]
+    out += [Part(pic(st["hands"]), st.get("cue"), slot=uid) for st in it.get("states", []) if st.get("hands")]
+    return 515, out
+
+def tri_geom(y, cx, w, h):
+    return (cx, y), (cx - w/2, y+h), (cx + w/2, y+h)
+
+def draw_triangle(d, y, cx, w, h, cev, hor):
+    A, B, C = tri_geom(y, cx, w, h); lw = 5 if w > 300 else 3
+    d.line([A, B, C, A], fill=MINT+(255,), width=lw, joint="curve")
+    for i in range(1, cev+1):
+        d.line([A, (B[0] + w*i/(cev+1), y+h)], fill=MINT+(255,), width=lw)
+    for j in range(1, hor+1):
+        f = j/(hor+1)
+        d.line([(cx - w/2*f, y+h*f), (cx + w/2*f, y+h*f)], fill=MINT+(255,), width=lw)
+
+def i_triangle(it):
+    figs = it.get("figures")
+    if figs:
+        figs = figs[:6]
+        def many(d, y):
+            for i, f in enumerate(figs):
+                row, col = divmod(i, 3); inrow = min(3, len(figs) - row*3)
+                draw_triangle(d, y + row*210, 360 + (col - (inrow-1)/2)*205, 175, 170,
+                              int(f.get("cevians", 0)), int(f.get("horizontals", 0)))
+        return 210*math.ceil(len(figs)/3), [Part(many, it.get("cue"))]
+    cev, hor = min(8, int(it.get("cevians", 0))), min(5, int(it.get("horizontals", 0)))
+    w, h = 470, 390
+    out = [Part(lambda d, y: draw_triangle(d, y+10, 360, w, h, cev, hor), it.get("cue"))]
+    bx = lambda i: 360 - w/2 + w*i/(cev+1)
+    if it.get("shade"):
+        a, b = sorted((int(it["shade"][0]), int(it["shade"][-1])))
+        a, b = max(0, a), min(cev, b)
+        out.append(Part(lambda d, y: d.polygon([(360, y+10), (bx(a), y+10+h), (bx(b+1), y+10+h)], fill=AMB+(95,)),
+                        it.get("shade_cue"), z=-1))
+    if it.get("base_cue"):
+        for i in range(cev+1):
+            def seg(d, y, i=i):
+                d.line([(bx(i)+5, y+10+h), (bx(i+1)-5, y+10+h)], fill=AMB+(255,), width=10)
+                bubble(d, (bx(i)+bx(i+1))/2, y+h+46, str(i+1), min(26, w/(cev+1)*.42), AMB)
+            out.append(Part(seg, it["base_cue"], delay=i*.3))
+    if it.get("side_cue"):
+        for j in range(hor+1):
+            def side(d, y, j=j):
+                f = (j+1)/(hor+1); px = 360 - w/2*f - 36
+                d.line([(360 - w/2*f, y+10+h*f), (360 + w/2*f, y+10+h*f)], fill=AMB+(255,), width=6)
+                bubble(d, px, y+10+h*f, str(j+1), 24, MINT)
+            out.append(Part(side, it["side_cue"], delay=j*.3))
+    return h + 90, out
+
+def i_ptable(it):
+    cols, rows = it["cols"], it["rows"]
+    lw, rh = 110, 88
+    cw = (600 - lw) / len(cols); h = 62 + rh*len(rows)
+    def base(d, y):
+        box(d, 60, y, 660, y+h, MINT, 18, a=18)
+        d.line([(60+lw, y), (60+lw, y+h)], fill=MINT+(140,), width=2)
+        for r in range(len(rows)):
+            d.line([(60, y+62+r*rh), (660, y+62+r*rh)], fill=MINT+(140,), width=2)
+            text(d, 60+lw/2, y+62+r*rh+rh/2, rows[r], 36, MINT, lw-14)
+        for c, v in enumerate(cols): text(d, 60+lw+cw*(c+.5), y+32, v, 28, DIM, cw-8)
+    out = [Part(base, it.get("cue"), carry=not it.get("cue"))]
+    for cell in it.get("cells", []):
+        def val(d, y, cell=cell):
+            px, py = 60+lw+cw*(int(cell["c"])+.5), y+62+rh*int(cell["r"])+rh/2
+            if cell.get("cue"): box(d, px-cw/2+5, py-rh/2+4, px+cw/2-5, py+rh/2-4, AMB, 12, a=35)
+            text(d, px, py, cell["v"], 36, WHITE, cw-14)
+        out.append(Part(val, cell.get("cue"), carry=not cell.get("cue")))
+    return h + 10, out
+
+def i_chips(it):
+    labels = it["labels"][:10]; done = int(it.get("done", 0))
+    per = 3 if len(labels) <= 6 else 5
+    cw = (610 - (per-1)*8)/per
+    def chip(i, color, a):
+        def draw(d, y):
+            r, c = divmod(i, per); x = 55 + c*(cw+8); yy = y + r*68
+            d.rounded_rectangle([x, yy, x+cw, yy+58], 29, fill=INK+(255,))
+            box(d, x, yy, x+cw, yy+58, color, 29, a=a)
+            text(d, x+cw/2, yy+29, labels[i], 27, WHITE if color != DIM else DIM, cw-14)
+        return draw
+    out = [Part(chip(i, MINT if i < done else DIM, 55 if i < done else 10), carry=True) for i in range(len(labels))]
+    out += [Part(chip(int(a["index"]), AMB, 75), a.get("cue"), z=1)
+            for a in it.get("add", []) if 0 <= int(a["index"]) < len(labels)]
+    return math.ceil(len(labels)/per)*68 + 8, out
+
+def i_steps(it):
+    steps = it["steps"][:4]; h = 84 + 78*len(steps)
+    def base(d, y):
+        box(d, 60, y, 660, y+h, MINT, 24, a=18); text(d, 360, y+42, it.get("title") or "पायऱ्या", 34, DIM)
+    out = [Part(base, it.get("cue"))]
+    for i, st in enumerate(steps):
+        def row(d, y, i=i, st=st):
+            yy = y + 118 + i*78
+            bubble(d, 108, yy, str(i+1), 24, AMB)
+            text(d, 148, yy, st["text"], 36, WHITE, 490, anchor="lm")
+        out.append(Part(row, st.get("cue")))
+    return h + 10, out
+
+def i_scatter(it):
+    rnd = random.Random(int(it.get("count", 60)))
+    pts = [(rnd.gauss(360, 110), rnd.gauss(190, 80), rnd.uniform(16, 30), rnd.uniform(0, 1.57))
+           for _ in range(min(120, int(it.get("count", 60))))]
+    def draw(d, y):
+        for x, yy, r, a in pts:
+            x, yy = min(640, max(80, x)), y + min(360, max(20, yy))
+            q = [(x + r*.7*math.cos(a + k*math.pi/2), yy + r*.7*math.sin(a + k*math.pi/2)) for k in range(4)]
+            d.polygon(q, fill=MINT+(70,), outline=MINT+(220,))
+    return 390, [Part(draw, it.get("cue"))]
+
+def i_frac(it):
+    res = it.get("result_top") is not None and it.get("result_bottom") is not None
+    def side(x, a, b, w, ac):
+        def draw(d, y):
+            text(d, x, y+48, a, 66, WHITE, 2*w)
+            d.line([(x-w, y+104), (x+w, y+104)], fill=WHITE+(255,), width=6)
+            text(d, x, y+162, b, 66, ac, 2*w)
+        return draw
+    out = [Part(side(225 if res else 360, it["top"], it["bottom"], 160, AMB), it.get("cue"))]
+    if res:
+        def r(d, y):
+            text(d, 440, y+104, "=", 62, DIM)
+            side(575, it["result_top"], it["result_bottom"], 80, AMB)(d, y)
+        out.append(Part(r, it.get("result_cue") or it.get("cue"), delay=.6))
+    return 214, out
+
+def i_bars(it):
+    bars = it["bars"][:3]
+    top = max(float(b["value"]) + float((b.get("extra") or {}).get("value", 0)) for b in bars) or 1
+    out = []
+    for i, b in enumerate(bars):
+        def bar(d, y, i=i, b=b):
+            yy = y + i*104; x1 = 180 + 470*float(b["value"])/top
+            text(d, 112, yy+42, b.get("label", ""), 32, DIM, 120)
+            box(d, 180, yy, x1, yy+84, MINT, 14); text(d, (180+x1)/2, yy+42, b.get("text", ""), 36, WHITE, max(40, x1-194))
+        out.append(Part(bar, it.get("cue"), delay=i*.35))
+        ex = b.get("extra")
+        if ex:
+            def extra(d, y, i=i, b=b, ex=ex):
+                yy = y + i*104; x1 = 180 + 470*float(b["value"])/top; x2 = x1 + 470*float(ex["value"])/top
+                box(d, x1+6, yy, x2, yy+84, AMB, 14, dash=True)
+                text(d, (x1+x2)/2+3, yy+42, ex.get("text", ""), 28, AMB, max(40, x2-x1-10))
+            out.append(Part(extra, it.get("cue"), delay=i*.35+.3, anim="wipe"))
+    return len(bars)*104 + 8, out
+
+def i_table(it):
+    out = []
+    for i, row in enumerate(it["rows"][:9]):
+        def r(d, y, i=i, a=row[0], b=row[-1]):
+            yy = y + 36 + i*68
+            text(d, 225, yy, a, 46, MINT, 230); text(d, 360, yy, "=", 42, DIM); text(d, 495, yy, b, 46, WHITE, 230)
+        out.append(Part(r, it.get("cue"), delay=i*.18))
+    return len(out)*68 + 10, out
+
+def i_grid(it):
+    cols = max(1, min(14, int(it.get("columns") or 10)))
+    rows = it.get("rows") or [{"count": 1, "color": "mint"}]
+    n = sum(int(r["count"]) for r in rows); step = min(60, 580/cols, 480/max(1, n))
+    def draw(d, y):
+        x0 = 360 - step*cols/2
         for c in range(cols):
             yy = y
             for r in rows:
                 for _ in range(int(r["count"])):
-                    d.rounded_rectangle([x0+c*step, yy, x0+c*step+step-7, yy+step-7], 7, fill=COL.get(r.get("color"), MINT) + (255,))
+                    d.rounded_rectangle([x0+c*step, yy, x0+c*step+step*.85, yy+step*.85], step*.14,
+                                        fill=COL.get(r.get("color"), MINT)+(255,))
                     yy += step
-        return n*step + 18*s
-    if k == "answer":
-        box(d, 110, y, 590, y+110*s, AMB)
-        text(d, 350, y+55*s, it["text"], 54*s, AMB, 450)
-        return 130*s
-    if k == "comment":
-        d.rounded_rectangle([140, y, 560, y+90*s], 24, fill=AMB + (255,))
-        d.polygon([(220, y+89*s), (265, y+89*s), (215, y+122*s)], fill=AMB + (255,))
-        text(d, 350, y+45*s, it["text"], 40*s, INK, 380)
-        return 140*s
-    if k == "drawing":
-        return (float(it["height"]) + 24) * s
-    return 0
+    return n*step + 16, [Part(draw, it.get("cue"))]
 
+def i_answer(it):
+    def draw(d, y):
+        box(d, 90, y, 630, y+140, AMB, 30); text(d, 360, y+70, it["text"], 70, AMB, 500)
+    return 156, [Part(draw, it.get("cue"))]
+
+def i_comment(it):
+    def draw(d, y):
+        d.rounded_rectangle([110, y, 610, y+104], 30, fill=AMB+(255,))
+        d.polygon([(200, y+103), (252, y+103), (192, y+140)], fill=AMB+(255,))
+        text(d, 360, y+52, it["text"], 44, INK, 470)
+    return 156, [Part(draw, it.get("cue"), glow=False)]
+
+def i_badge(it):
+    w = min(600, font(38).getlength(str(it["text"])) + 70)
+    def draw(d, y):
+        box(d, 360-w/2, y, 360+w/2, y+74, MINT, 37); text(d, 360, y+37, it["text"], 38, MINT, w-36)
+    return 90, [Part(draw, it.get("cue"))]
+
+def draw_shape(d, sh, y0):
+    c = COL.get(sh.get("color"), MINT)
+    a = 70 if sh.get("dim") else 255
+    X = lambda x: 60 + float(x)
+    Y = lambda y: y0 + float(y)
+    t = sh["t"]
+    if t in ("circle", "arc", "sector", "segment"):
+        r = float(sh["r"]); cx, cy = float(sh["cx"]), float(sh["cy"])
+        bb = [X(cx-r), Y(cy-r), X(cx+r), Y(cy+r)]
+        if t == "circle": d.ellipse(bb, outline=c+(a,), width=6, fill=c+(30,) if sh.get("fill") else None)
+        elif t == "arc": d.arc(bb, float(sh["a0"]), float(sh["a1"]), fill=c+(a,), width=9)
+        elif t == "sector": d.pieslice(bb, float(sh["a0"]), float(sh["a1"]), fill=c+(a*90//255,), outline=c+(a,), width=4)
+        else: d.chord(bb, float(sh["a0"]), float(sh["a1"]), fill=c+(a*100//255,), outline=c+(a,), width=4)
+    elif t == "line":
+        d.line([(X(sh["x1"]), Y(sh["y1"])), (X(sh["x2"]), Y(sh["y2"]))], fill=c+(a,), width=6)
+    elif t == "poly":
+        pts = [(X(p[0]), Y(p[1])) for p in sh["points"]]
+        if sh.get("fill"): d.polygon(pts, fill=c+(a*80//255,))
+        d.line(pts + pts[:2], fill=c+(a,), width=5, joint="curve")
+    elif t == "dot":
+        d.ellipse([X(sh["cx"])-11, Y(sh["cy"])-11, X(sh["cx"])+11, Y(sh["cy"])+11], fill=c+(a,))
+    elif t == "node":
+        bubble(d, X(sh["cx"]), Y(sh["cy"]), sh.get("label", ""), 36, c)
+    elif t == "pill":
+        w = min(300, font(32).getlength(str(sh["text"])) + 40); x, y = X(sh["x"]), Y(sh["y"])
+        d.rounded_rectangle([x-w/2, y-27, x+w/2, y+27], 27, fill=INK+(245,), outline=c+(a,), width=3)
+        text(d, x, y, sh["text"], 32, c, w-24)
+    elif t == "text":
+        text(d, X(sh["x"]), Y(sh["y"]), sh["text"], float(sh.get("size", 32)), c, 560)
+
+def i_drawing(it):
+    out = []
+    for sh in it["shapes"]:
+        cue = sh.get("cue")
+        out.append(Part(lambda d, y, sh=sh: draw_shape(d, sh, y), cue, carry=not cue, until=sh.get("until"),
+                        z=1 if sh["t"] in ("pill", "text", "node", "dot") else 0,
+                        anim="wipe" if sh["t"] == "line" else "fade"))
+    return float(it["height"]) + 20, out
+
+def i_linkbtn(it):
+    def draw(d, y):
+        box(d, 180, y, 540, y+74, MINT, 37)
+        text(d, 360, y+37, it.get("text") or "Link in Bio", 36, MINT, 320)
+    return 90, [Part(draw, it.get("cue"))]
+
+def i_savebtn(it):
+    def draw(d, y):
+        d.polygon([(112, y+8), (148, y+8), (148, y+70), (130, y+50), (112, y+70)], fill=AMB+(255,))
+        text(d, 180, y+40, it.get("text") or "सेव्ह करा • मित्राला पाठवा", 40, WHITE, 450, anchor="lm")
+    return 96, [Part(draw, it.get("cue"))]
+
+def i_brandpill(it):
+    def draw(d, y):
+        box(d, 100, y, 620, y+106, MINT, 53); text(d, 360, y+53, it.get("text") or "Marathi Exam PYQ", 52, MINT, 470)
+    return 126, [Part(draw, it.get("cue"))]
+
+def i_subscribe(it):
+    def draw(d, y):
+        d.rounded_rectangle([170, y+8, 550, y+108], 50, fill=AMB+(255,))
+        text(d, 360, y+58, it.get("text") or "Subscribe", 52, INK, 340)
+    return 124, [Part(draw, it.get("cue"), anim="pulse")]
+
+BUILDERS = {k: globals()["i_" + k] for k in REQUIRED if k != "tag"}
+
+# ---------- layout ----------
 def background():
     m = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(m).ellipse([60, 180, 660, 820], fill=110)
-    return Image.composite(Image.new("RGB", (W, H), (16, 44, 52)), Image.new("RGB", (W, H), INK),
+    ImageDraw.Draw(m).ellipse([20, 220, 620, 860], fill=105)
+    return Image.composite(Image.new("RGB", (W, H), (16, 40, 46)), Image.new("RGB", (W, H), (9, 12, 17)),
                            m.filter(ImageFilter.GaussianBlur(150))).convert("RGBA")
 
-TOP, BOTTOM = 175, 960
-SCRATCH = ImageDraw.Draw(Image.new("RGBA", (W, 4)))
+def sprite(im, x, y, glow=True):
+    """रिकामी जागा कापून (image, x, y); neon glow सह."""
+    bb = im.getbbox()
+    if not bb: return None
+    pad = 18
+    out = Image.new("RGBA", (bb[2]-bb[0]+2*pad, bb[3]-bb[1]+2*pad))
+    out.paste(im.crop(bb), (pad, pad))
+    if glow:
+        g = out.filter(ImageFilter.GaussianBlur(7))
+        g.putalpha(g.getchannel("A").point(lambda a: int(a*.55)))
+        g.alpha_composite(out); out = g
+    return out, int(round(x + bb[0] - pad)), int(round(y + bb[1] - pad))
 
-def measure(items, s):
-    return sum(item(SCRATCH, it, 0, s) for it in items)
+def screen_layer(fn):
+    im = Image.new("RGBA", (W, H)); fn(ImageDraw.Draw(im)); return sprite(im, 0, 0)
 
-def place(im):
-    """layer थोडा लहान करून YouTube च्या बटणांपासून दूर ठेवतो."""
-    small = im.convert("RGBa").resize((int(W*XF), int(H*XF)), Image.LANCZOS).convert("RGBA")
-    out = Image.new("RGBA", (W, H)); out.paste(small, (0, OY)); return out
-
-def pill(d, text_, color, y, size=34):
-    w = font(size).getlength(text_) + 70
-    box(d, 360-w/2, y, 360+w/2, y+64, color, 32)
-    text(d, 360, y+32, text_, size, color)
+def pill(d, label, color, y, size=30, h=52):
+    w = min(520, font(size).getlength(str(label)) + 56)
+    box(d, CX-w/2, y-h/2, CX+w/2, y+h/2, color, h/2)
+    text(d, CX, y, label, size, color, w-30)
 
 def layers(scene):
-    style = scene.get("style") or ("big" if "?" in scene.get("heading", "") else "pill")
-    items = [it for it in scene["items"] if it["kind"] != "tag"]
-    head_h = 120
-    avail = BOTTOM - TOP - head_h
-    s = 0.5
-    for cand in (1.2, 1.1, 1.0, 0.9, 0.8, 0.7, 0.6, 0.5):
-        if measure(items, cand) <= avail: s = cand; break
-    free = avail - measure(items, s)
-    gap = max(0, min(30, free / max(1, len(items))))
-    y = TOP + head_h + max(0, free - gap*len(items)) * 0.3
-    hd = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(hd)
-    if style == "pill": pill(d, scene["heading"], MINT, TOP-10)
-    else: text(d, 360, TOP+30, scene["heading"], 66, AMB)
-    out = [{"kind": "head", "im": place(hd), "item": -1}]
-    for i, it in enumerate(scene["items"]):
+    """scene -> [entry]; entry: sprite (image, x, y) + वेळेची माहिती. k = body चे scale (QA साठी scene वर ठेवतो)."""
+    head = str(scene.get("heading", ""))
+    big = scene.get("style") == "big" or "?" in head or "√" in head
+    hsize = 62 if big else 46
+    entries = []
+    if head:
+        entries.append({"role": "head", "cue": None,
+                        "spr": screen_layer(lambda d: text(d, CX, HEAD_Y, head, hsize, WHITE, 540))})
+    built, y = [], 100.0
+    for it in scene["items"]:
         if it["kind"] == "tag":
-            im = Image.new("RGBA", (W, H)); pill(ImageDraw.Draw(im), it["text"], COL.get(it.get("color"), MINT), TOP-10)
-            out.append({"kind": "tag", "im": place(im), "item": i, "cue": it.get("cue")}); continue
-        def new():
-            im = Image.new("RGBA", (W, H)); return im, ImageDraw.Draw(im)
-        k = it["kind"]
-        def add(kind, part, cue, **kw):
-            im, d = new(); item(d, it, y, s, part) if not kw.get("link") else mapping_part(d, it, y, s, "link", kw["link"])
-            out.append({"kind": kind, "im": place(im), "item": i, "cue": cue, **{a: b for a, b in kw.items() if a != "link"}})
-        if k == "card":
-            add("base", "base", it.get("cue")); add("value", "value", it.get("cue"), with_prev=True)
-            if it.get("final"): add("final", "final", it.get("final_cue"))
-        elif k == "digits":
-            add("all", "base", it.get("cue"))
-            if it.get("mark_cue"): add("mark", "mark", it["mark_cue"])
-            if it.get("cover_cue"): add("cover", "cover", it["cover_cue"])
-        elif k == "mapping":
-            add("all", "base", it.get("cue"))
-            for l in it.get("links", []): add("link", "link", l.get("cue"), link=l)
-        elif k == "numberline":
-            add("all", "base", it.get("cue"))
-            if it.get("marker"): add("marker", "marker", it.get("marker_cue"))
-        elif k == "crossed":
-            add("all", "base", it.get("cue")); add("strike", "strike", it.get("strike_cue"))
-        elif k == "drawing":
-            for j, sh in enumerate(it["shapes"]):
-                im, d = new(); draw_shape(d, sh, y, min(s, 1.15))
-                out.append({"kind": "shape", "im": place(im), "item": i,
-                            "cue": sh.get("cue") or (it.get("cue") if j == 0 else None), "until": sh.get("until")})
-        else:
-            add("all", "all", it.get("cue"))
-        y += item(SCRATCH, it, 0, s) + gap
-    return out
+            c = COL.get(it.get("color"), MINT)
+            entries.append({"role": "tag", "cue": it.get("cue"), "slot": "tag",
+                            "spr": screen_layer(lambda d: pill(d, it["text"], c, TAG_Y, 24, 42))})
+            continue
+        h, parts = BUILDERS[it["kind"]](it)
+        built.append((y, parts)); y += h + 26
+    canvas_h = int(y + 300)
+    drawn = []
+    for top, parts in built:
+        for p in parts:
+            im = Image.new("RGBA", (W, canvas_h)); p["draw"](ImageDraw.Draw(im), top); drawn.append((p, im))
+    boxes = [im.getbbox() for _, im in drawn if im.getbbox()]
+    if boxes:
+        x0, y0 = min(b[0] for b in boxes), min(b[1] for b in boxes)
+        x1, y1 = max(b[2] for b in boxes), max(b[3] for b in boxes)
+        half = max(360 - x0, x1 - 360, 1)
+        bw, bh = BODY[2] - BODY[0], BODY[3] - BODY[1]
+        k = min(bw/2/half, bh/max(1, y1 - y0), 1.3)
+        scene["_k"] = k
+        ox = CX - 360*k
+        oy = BODY[1] + (bh - (y1 - y0)*k)*.3 - y0*k
+        for p, im in drawn:
+            bb = im.getbbox()
+            if not bb: continue
+            crop = im.crop(bb).convert("RGBa")
+            crop = crop.resize((max(1, round(crop.width*k)), max(1, round(crop.height*k))), Image.LANCZOS).convert("RGBA")
+            spr = sprite(crop, ox + bb[0]*k, oy + bb[1]*k, p.get("glow", True))
+            entries.append({**{a: b for a, b in p.items() if a != "draw"}, "role": "body", "spr": spr})
+    return [e for e in entries if e["spr"]]
 
-def timeline(scene, entries, dur):
-    """प्रत्येक layer कधी दिसावा / जावा: narration मधील cue शब्दांवरून (sequential match)."""
+# ---------- वेळ ----------
+ANIM = .3
+
+def speech_map(pcm, rate, narration):
+    """narration मधील अक्षर-स्थान -> वेळ. आवाजातील pause (विरामचिन्हे) वरून जुळवतो."""
+    hop = rate // 50
+    env = [sum(abs(x) for x in pcm[i:i+hop:4]) / max(1, len(pcm[i:i+hop:4])) for i in range(0, len(pcm), hop)]
+    total = len(pcm) / rate
+    thr = .08 * sorted(env)[int(len(env)*.95)] if env else 0
+    voiced = [i for i, v in enumerate(env) if v > thr]
+    start, end = (voiced[0]*.02, (voiced[-1]+1)*.02) if voiced else (0.0, total)
+    gaps, run = [], 0
+    for i, v in enumerate(env):
+        if v <= thr: run += 1
+        else:
+            if run >= 7 and start < i*.02 < end: gaps.append(i*.02)          # pause संपल्याची वेळ
+            run = 0
+    n = max(1, len(narration))
+    anchors, used = [(0, start)], start
+    for m in re.finditer(r"[.?!।,:]\s+", narration):
+        pos = m.end()
+        p0, t0 = anchors[-1]
+        guess = t0 + (end - t0) * (pos - p0) / max(1, n - p0)
+        near = [g for g in gaps if g > used + .15 and abs(g - guess) < 1.1]
+        if near:
+            used = min(near, key=lambda g: abs(g - guess)); anchors.append((pos, used))
+    anchors.append((n, end))
+    def at(pos):
+        for (p0, t0), (p1, t1) in zip(anchors, anchors[1:]):
+            if pos <= p1: return t0 + (t1 - t0) * (pos - p0) / max(1, p1 - p0)
+        return end
+    return at
+
+def estimate_map(narration, dur):
+    n = max(1, len(narration))
+    return lambda pos: .1 + (dur - .9) * pos / n
+
+def timeline(scene, entries, dur, at_pos=None):
+    """प्रत्येक layer कधी दिसावा / जावा: narration मधील cue शब्दांवरून."""
     prep = shorts.tts_prep
     narr = prep(scene["narration"])
-    last_pos = 0
-    def at(cue, advance=True):
-        nonlocal last_pos
+    at_pos = at_pos or estimate_map(narr, dur)
+    def at(cue):
         if not cue: return None
-        q = prep(cue)
-        p = narr.find(q, last_pos if advance else 0)
-        if p < 0: p = narr.find(q)
-        if p < 0: return None
-        if advance: last_pos = p
-        return 0.2 + (dur-0.9) * (p / max(1, len(narr))) * 0.92
-    last, prev, finals = 0.2, 0.2, {}
+        c = prep(str(cue)).strip(" .,?!।:")
+        words = c.split()
+        for probe in (c, " ".join(words[:2]), words[0] if words else ""):
+            p = narr.find(probe) if probe else -1
+            if p >= 0: return at_pos(p)
+        return None
+    last = .1
     for e in entries:
         e["end"] = None
-        if e["kind"] == "head": e["start"] = 0.0; continue
-        if e["kind"] == "tag":
-            c = at(e.get("cue"), advance=False)
-            e["start"] = min(c if c is not None else last, dur - 0.7); continue
-        if e.get("with_prev"): t = prev + 0.15
-        else:
-            c = at(e.get("cue"), advance=True)
-            t = c if c is not None else last + 0.45
-            t = max(t, last + (0.25 if e["kind"] in ("shape", "link") else 0.4))
-            last = prev = t
-        e["start"] = min(t, dur - 0.7)
-        if e["kind"] == "final": finals[e["item"]] = e["start"]
+        if e["role"] == "head" or e.get("carry"): e["start"] = -1.0; continue
+        c = at(e.get("cue"))
+        if e.get("with_prev"): t = last
+        elif c is not None: t = max(0.0, c - .12)                      # शब्दाच्या किंचित आधी
+        else: t = last + .4
+        last = t
+        e["start"] = min(t + e.get("delay", 0), dur - .6)
+    body = [e for e in entries if e["role"] == "body"]
+    if body and min(e["start"] for e in body) > .7:                    # पडदा रिकामा ठेवू नका
+        first = min(e["start"] for e in body)
+        for e in body:
+            if e["start"] - first < .05: e["start"] = .25
+    slots = collections.defaultdict(list)
     for e in entries:
-        if e["kind"] == "value" and e["item"] in finals: e["end"] = finals[e["item"]]
-        u = at(e.get("until"), advance=False)
+        if e.get("slot"): slots[e["slot"]].append(e)
+    for group in slots.values():
+        group.sort(key=lambda e: e["start"])
+        for a, b in zip(group, group[1:]): a["end"] = b["start"]
+    done = {e["id"]: e["start"] + ANIM for e in entries if e.get("id")}
+    for e in entries:
+        if e.get("kill") in done: e["end"] = done[e["kill"]]
+        u = at(e.get("until"))
         if u is not None and u > e["start"]: e["end"] = u
-    tags = sorted((e for e in entries if e["kind"] == "tag"), key=lambda e: e["start"])
-    for a, b in zip(tags, tags[1:]): a["end"] = b["start"]
-    if tags: entries[0]["end"] = tags[0]["start"]
-    return entries
+    return sorted(entries, key=lambda e: e.get("z", 0))                # z क्रम कायम (stable)
 
-def fade(base, layer, p):
-    if p >= 1: base.alpha_composite(layer)
-    elif p > 0:
-        part = layer.copy()
-        part.putalpha(part.getchannel("A").point(lambda a: int(a*p)))
-        base.alpha_composite(part, (0, int(18*(1-p))))
+def paint(im, e, t):
+    spr, x, y = e["spr"]
+    p = min(1.0, max(0.0, (t - e["start"]) / ANIM))
+    anim = e.get("anim", "fade")
+    if anim == "pulse":
+        s = 1 + .045*math.sin(t*6.5)
+        big = spr.resize((round(spr.width*s), round(spr.height*s)), Image.BILINEAR)
+        x, y, spr = x - (big.width-spr.width)//2, y - (big.height-spr.height)//2, big
+    if p < 1:
+        if anim == "wipe":                                    # अपारदर्शकच राहतो: खालचे काही दिसत नाही
+            spr = spr.crop((0, 0, max(1, int(spr.width*p)), spr.height))
+        else:
+            spr = spr.copy(); spr.putalpha(spr.getchannel("A").point(lambda a: int(a*p)))
+            y += int(16*(1-p))
+    im.alpha_composite(spr, (max(0, x), max(0, y)), (max(0, -x), max(0, -y)))
 
-MATHCH = re.compile(r"[0-9³²∛√×÷=<≤>≥→↔]")
+def visible(e, t):
+    return t >= e["start"] and (e["end"] is None or t < e["end"])
+
+# ---------- captions ----------
+MATHCH = re.compile(r"[0-9³²∛√×÷=<≤>≥→↔%°]")
 
 def caption_layer(s, stars=()):
-    """caption चा layer: अंक/चिन्हे आणि मुख्य शब्द पिवळे."""
+    """दोन ओळींचा caption: अंक/चिन्हे आणि मुख्य शब्द पिवळे. जास्त मोठा असल्यास font लहान (शब्द गळत नाहीत)."""
+    words = re.sub(r"[*{}]", "", str(s).replace("|", "/")).split()
+    for size in (44, 40, 36, 32, 28):
+        f = font(size); rows, cur, width = [], [], 0
+        for w in words:
+            n = f.getlength(w + " ")
+            if cur and width + n > CAP_W: rows.append((cur, width)); cur, width = [], 0
+            cur.append((w, n)); width += n
+        rows.append((cur, width))
+        if len(rows) <= 2: break
+    bare = lambda w: w.strip(".,?!:;|।")
+    hi = {w for w in words if MATHCH.search(w) or bare(w) in stars}
+    if not hi and words: hi = {max(words, key=len)}
     im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im)
-    f = font(40)
-    rows, cur, width = [], [], 0
-    for w in str(s).replace("*", "").split():
-        n = f.getlength(w + " ")
-        if cur and width + n > 520: rows.append((cur, width)); cur, width = [], 0
-        cur.append((w, bool(MATHCH.search(w)) or w.strip(".,?!:;|") in stars, n)); width += n
-    rows.append((cur, width))
-    for j, (row, width) in enumerate(rows[:2]):
-        x = CAPX - width/2
-        for word, hi, n in row:
-            d.text((x, 915 + j*54), word, font=f, fill=(AMB if hi else WHITE) + (255,), anchor="lm")
+    for j, (row, width) in enumerate(rows):
+        x = CX - width/2
+        for w, n in row:
+            d.text((x, CAP_Y + j*(size+14)), w, font=f, fill=(AMB if w in hi else WHITE) + (255,), anchor="lm",
+                   stroke_width=3, stroke_fill=(0, 0, 0, 255))
             x += n
     return im
 
 def brand_layer():
-    im = Image.new("RGBA", (W, H)); text(ImageDraw.Draw(im), CAPX, 110, "Marathi Exam PYQ", 22, MINT); return im
+    im = Image.new("RGBA", (W, H)); text(ImageDraw.Draw(im), CX, BRAND_Y, "Marathi Exam *PYQ*", 24, MINT); return im
 
 def phrases(t):
     out = []
@@ -631,51 +1088,52 @@ def phrases(t):
         else: merged.append(p)
     return merged
 
-def caption_track(scene, dur):
-    """[(सुरुवातीची वेळ, caption layer)] — narration च्या प्रत्येक वाक्यखंडानुसार बदलणारा caption."""
-    stars = {w.strip("*.,?!:;|") for w in re.findall(r"\*([^*]+)\*", scene.get("caption", "")) for w in w.split()}
-    ph = phrases(scene["narration"]) or [scene["caption"]]
-    wts = [max(1, len(shorts.tts_prep(p))) for p in ph]
-    out, cum = [], 0
-    for p, w in zip(ph, wts):
-        out.append((max(0.0, (dur - 0.7) * cum / sum(wts)), caption_layer(p, stars))); cum += w
+def caption_track(scene, at_pos):
+    """[(सुरुवातीची वेळ, caption layer)] — timeline सारख्याच घड्याळावर."""
+    stars = {w.strip(".,?!:;|।") for part in re.findall(r"\*([^*]+)\*", scene.get("caption", "")) for w in part.split()}
+    out, pos = [], 0
+    for p in phrases(scene["narration"]) or [scene["caption"]]:
+        out.append((0.0 if not out else max(0.0, at_pos(pos)), caption_layer(p, stars)))
+        pos += len(shorts.tts_prep(p)) + 1
     return out
 
-OUTRO = {"heading": "आणखी ट्रिक्स हव्यात?", "style": "big", "caption": "चॅनेल *सबस्क्राईब* करा",
-         "narration": "अशाच ट्रिक्ससाठी चॅनेल सबस्क्राईब करा आणि व्हिडिओ सेव्ह करा.",
-         "items": [{"kind": "answer", "text": "Link in Bio", "cue": "अशाच"},
-                   {"kind": "line", "text": "सेव्ह करा • मित्राला पाठवा", "color": "amber", "cue": "सेव्ह"},
-                   {"kind": "comment", "text": "Subscribe", "cue": "चॅनेल सबस्क्राईब"}]}
+def outro(spec):
+    items = [{"kind": "eq", "text": spec["recap"], "size": 58, "color": "mint", "cue": "आणखी ट्रिक्स"}] if spec.get("recap") else []
+    items += [{"kind": "savebtn", "cue": "व्हिडिओ सेव्ह करा"}, {"kind": "brandpill", "cue": "मित्राला पाठवा"},
+              {"kind": "subscribe", "cue": "Subscribe करा"}, {"kind": "linkbtn", "cue": "लिंक पण बघा"}]
+    return {"heading": "आणखी ट्रिक्स हव्यात?", "style": "big", "caption": "*Subscribe* करा",
+            "narration": "आणखी ट्रिक्स हव्यात? व्हिडिओ सेव्ह करा आणि मित्राला पाठवा. रोज नवीन ट्रिकसाठी Subscribe करा. "
+                         "प्रोफाईलमधील लिंक पण बघा.", "items": items}
 
 def final_frame(scene, bg):
     """scene ची शेवटची स्थिती (सर्व काही दिसत असताना) — QA साठी."""
     es = timeline(scene, layers(scene), 30.0)
     im = bg.copy()
     for e in es:
-        if e.get("end") is None: im.alpha_composite(e["im"])
+        if e["end"] is None: paint(im, {**e, "anim": "fade"}, 999)
     im.alpha_composite(brand_layer()); im.alpha_composite(caption_layer(scene["caption"]))
     return im.convert("RGB")
 
 # ---------- QA ----------
 def jpeg(im):
-    b = io.BytesIO(); im.resize((360, 640)).save(b, "JPEG", quality=82)
+    b = io.BytesIO(); im.resize((405, 720), Image.LANCZOS).save(b, "JPEG", quality=85)
     return {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}}
 
 QA_PROMPT = """You are a strict maths teacher reviewing a Marathi maths YouTube Short before it is published.
 You see the final frame of each scene of the REMAKE and its narration. Check:
-1. Every number, step and answer is mathematically correct and the narration matches the screen.
-2. The screen is readable on a phone: no overlapping or cut-off text, no tiny text, no cards whose label and
-   value are mixed up, no meaningless boxes, drawings look like what they claim to be.
-3. All digits are 0-9 (no Marathi digits). A person icon appears ONLY on cards about people.
-4. A beginner could learn the method from it.
+1. Every number, step, diagram and answer is mathematically correct and narration matches the screen.
+2. Readable on a phone: no overlapping or cut-off content, no tiny text, drawings look like what they claim to be.
+3. All digits are 0-9. A person icon appears ONLY on cards about people.
+4. A beginner could learn the method from it. Marathi is natural (no Hindi).
+Mark a problem "blocker" only if a viewer would learn something wrong or cannot read/understand the scene;
+everything else is "minor".
 """
-FID_PROMPT = """5. FIDELITY: the first video above is the ORIGINAL. Its teaching visuals (digit boxes, hidden digits,
-   mapping lines, number lines, stopwatch, crossed-out calculator, step tags, tables, bars, diagrams...) must all
-   be present in the remake, drawn properly (not squeezed into plain text lines), in the same order and with a
-   comparable hook, examples and viewer's-turn ending. List each missing or badly drawn visual as a concrete fix
-   naming the item kind to use.
+FID_PROMPT = """5. The first video above is the ORIGINAL (reference for teaching quality only). Important teaching visuals
+   must be present and properly drawn (not squeezed into plain text), with a comparable hook and ending. New numbers
+   and new wording are REQUIRED, never a problem. A missing key visual is a "blocker"; name the item kind to use.
 """
-RICH = {"digits", "mapping", "numberline", "stopwatch", "crossed", "tag", "drawing", "bars", "grid", "table", "frac"}
+RICH = {"digits", "mapping", "numberline", "stopwatch", "crossed", "drawing", "bars", "grid", "table", "frac",
+        "tiles", "cancel", "decimal", "hand", "triangle", "ptable", "chips"}
 
 def kinds(spec):
     return {it["kind"] for sc in spec["scenes"] for it in sc["items"]}
@@ -684,39 +1142,68 @@ def qa(spec, bg, uri=None):
     parts = [{"file_data": {"mime_type": "video/mp4", "file_uri": uri}}, {"text": "ORIGINAL VIDEO (above)."}] if uri else []
     for i, sc in enumerate(spec["scenes"], 1):
         parts += [{"text": f"Remake scene {i} narration: {sc['narration']}"}, jpeg(final_frame(sc, bg))]
-    parts.append({"text": QA_PROMPT + (FID_PROMPT if uri else "") + "\nIgnore small aesthetic details. Return JSON: "
-                  '{"ok": true|false, "problems": ["scene N: concrete problem or fix"]}'})
+    parts.append({"text": QA_PROMPT + (FID_PROMPT if uri else "") + "\nReturn JSON: "
+                  '{"problems": [{"scene": 1, "severity": "blocker|minor", "fix": "concrete fix"}]}'})
     return ask(parts)
 
+def clean(spec):
+    return {**spec, "scenes": [{k: v for k, v in s.items() if not k.startswith("_")} for s in spec["scenes"]]}
+
+def fix_spec(spec, problems, extra=()):
+    return ask(list(extra) + [{"text": "Fix ALL these problems in this lesson spec and return the full corrected spec "
+                "JSON in the same schema.\nPROBLEMS: " + json.dumps(problems, ensure_ascii=False) + "\nSPEC: "
+                + json.dumps(clean(spec), ensure_ascii=False) + "\n" + SCHEMA}])
+
+def valid_spec(spec, extra=(), tries=2):
+    """validate; चूक असल्यास तीच चूक सांगून Gemini कडून दुरुस्ती."""
+    for attempt in range(tries + 1):
+        try: validate(spec); return spec
+        except AssertionError as e:
+            print("  spec chuk:", e)
+            if attempt == tries or spec.get("maths") is not True: raise
+            spec = fix_spec(spec, [str(e)], extra)
+
 def quality_gate(spec, bg, uri=None, ref=None):
-    problems = []
+    keep = {k: spec[k] for k in ("voice", "topic") if k in spec}      # दुरुस्तीनंतरही आवाज/topic तोच
+    blockers = []
     for attempt in range(3):
         v = qa(spec, bg, uri)
-        problems = [] if v.get("ok") else list(v.get("problems") or ["unspecified"])
-        if ref:                                   # पुस्तकातील प्रश्न: जुन्या lesson सारखेच visuals हवेत
-            problems += [f"use the item kind '{k}' like the reference lesson" for k in sorted((kinds(ref) & RICH) - kinds(spec))]
-        if not problems: return spec
-        print("  QA samasya:", problems[:5])
+        found = [p if isinstance(p, dict) else {"severity": "blocker", "fix": str(p)} for p in v.get("problems") or []]
+        blockers = [p for p in found if p.get("severity") != "minor"]
+        blockers += [{"scene": i, "fix": "too crowded, text becomes tiny: split into two scenes"}
+                     for i, s in enumerate(spec["scenes"], 1) if s.get("_k", 1) < .62]
+        if ref:
+            blockers += [{"fix": f"use the item kind '{k}' like the reference lesson"}
+                         for k in sorted((kinds(ref) & RICH) - kinds(spec))]
+        if not blockers: return {**spec, **keep}
+        print("  QA samasya:", blockers[:5])
         if attempt == 2: break
-        spec = ask([{"text": "Fix ALL these problems in this lesson spec and return the full corrected spec JSON in the "
-                     "same schema (keep topic, language, numbers and style; use the specialised item kinds).\nPROBLEMS: "
-                     + json.dumps(problems, ensure_ascii=False) + "\nSPEC: " + json.dumps(spec, ensure_ascii=False)
-                     + "\n" + SCHEMA}])
-        validate(spec)
-    return spec
+        try: spec = {**valid_spec(fix_spec(spec, blockers)), **keep}
+        except AssertionError as e: print("  durusti chalali nahi:", e)
+    raise AssertionError("QA pass zala nahi: " + json.dumps(blockers[:3], ensure_ascii=False))
 
 # ---------- awaaz ----------
-def speech_seconds(path):
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-af", "silencedetect=noise=-35dB:d=0.25",
-                        "-f", "null", "-"], capture_output=True, text=True).stderr
-    st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r)]
-    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]
-    return max(8.0, shorts.duration(path) - sum(e - s_ for s_, e in zip(st, en)))
+def speech_stats(path):
+    """मूळ video मधील बोलण्याचा वेग (syllable/sec) आणि बोलण्याचे प्रमाण — आवाजावरून मोजतो."""
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vn", "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    a = array("h"); a.frombytes(raw[:len(raw)//2*2])
+    env = [sum(abs(x) for x in a[i:i+80]) / 80 for i in range(0, len(a)-80, 80)]
+    sm = [sum(env[max(0, i-2):i+3]) / 5 for i in range(len(env))]
+    if len(sm) < 500: return None
+    top = sorted(sm)[int(len(sm)*0.95)]
+    voiced = sum(1 for v in sm if v > 0.12*top) / 100
+    peaks, last = 0, -99
+    for i in range(3, len(sm)-3):
+        if sm[i] > 0.28*top and sm[i] == max(sm[i-3:i+4]) and i-last >= 12 and min(sm[max(0, i-12):i]) < 0.8*sm[i]:
+            peaks += 1; last = i
+    if voiced < 5: return None
+    return {"rate": round(peaks/voiced, 2), "voiced": round(voiced / (len(sm)/100), 2)}
 
 def tempo_for(voice):
-    w = (voice or {}).get("wps")
-    if w: return round(min(1.3, max(1.0, float(w) / 2.5)), 2)
-    return {"calm": 1.02, "friendly": 1.12, "energetic": 1.24}.get((voice or {}).get("energy"), 1.12)
+    r = (voice or {}).get("rate")
+    if r: return round(min(1.25, max(0.95, float(r) / 5.33)), 2)       # 5.33 = Gemini awaaz, tempo 1.0 (maapleli)
+    return {"calm": 1.0, "friendly": 1.08, "energetic": 1.18}.get((voice or {}).get("energy"), 1.08)
 
 def style_text(voice):
     mood = {"calm": "calm and clear", "friendly": "friendly and encouraging",
@@ -729,44 +1216,46 @@ def style_text(voice):
 
 # ---------- video ----------
 def build(spec, cfg, out):
-    scenes = spec["scenes"] + [OUTRO]
+    scenes = spec["scenes"] + [outro(spec)]
     voice = spec.get("voice") or {}
     shorts.GEMINI_TEMPO, shorts.STYLE = tempo_for(voice), style_text(voice)
-    print(f"  awaaz: tempo {shorts.GEMINI_TEMPO}, energy {voice.get('energy')}, wps {voice.get('wps')}")
+    tail = round(min(1.0, 0.45 + max(0.0, 0.64 - float(voice.get('voiced') or 0.64)) * 4), 2)
+    print(f"  awaaz: tempo {shorts.GEMINI_TEMPO}, energy {voice.get('energy')}, rate {voice.get('rate')}, pause {tail}s")
     segs = [{"text": shorts.end_dot(shorts.tts_prep(s["narration"]))} for s in scenes]
     slices, how = shorts.make_voice(segs, cfg, "tmp")
     bg, pcm, rate = background(), array("h"), shorts.RATE
     bg.alpha_composite(brand_layer())
     p = subprocess.Popen(["ffmpeg","-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}",
-        "-r",str(FPS),"-i","-","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p",
-        "tmp/silent.mp4"], stdin=subprocess.PIPE)
-    for scene, vo in zip(scenes, slices):
+        "-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","19","-tune","animation",
+        "-pix_fmt","yuv420p","tmp/silent.mp4"], stdin=subprocess.PIPE)
+    for n, (scene, vo) in enumerate(zip(scenes, slices)):
         v = array("h"); v.frombytes(vo)
-        frames = math.ceil((len(v)/rate + 0.7) * FPS)
+        extra = 1.2 if n == len(scenes) - 1 else 0                    # शेवटी Subscribe थोडा वेळ दिसू दे
+        frames = math.ceil((len(v)/rate + tail + extra) * FPS)
         dur = frames / FPS
-        es, caps = timeline(scene, layers(scene), dur), caption_track(scene, dur)
-        acc, acc_key = None, None
+        narr = shorts.tts_prep(scene["narration"])
+        at_pos = speech_map(v, rate, narr)
+        es, caps = timeline(scene, layers(scene), dur, at_pos), caption_track(scene, at_pos)
+        cache, cache_key = None, None
         for i in range(frames):
             t = i / FPS
-            done = [e for e in es if t >= e["start"] + 0.3 and (e["end"] is None or t < e["end"])]
-            k = tuple(id(e) for e in done)
-            if k != acc_key:
-                acc = bg.copy()
-                for e in done: acc.alpha_composite(e["im"])
-                acc_key = k
-            im = acc.copy()
-            for e in es:
-                if e["start"] <= t < e["start"] + 0.3 and (e["end"] is None or t < e["end"]):
-                    fade(im, e["im"], (t - e["start"]) / 0.3)
-            im.alpha_composite([c for st, c in caps if st <= t][-1])
-            p.stdin.write(im.convert("RGB").tobytes())
+            show = [e for e in es if visible(e, t)]
+            cap = [c for st, c in caps if st <= t][-1]
+            moving = any(t < e["start"] + ANIM or e.get("anim") == "pulse" for e in show)
+            k = (tuple(id(e) for e in show), id(cap))
+            if moving or k != cache_key:
+                im = bg.copy()
+                for e in show: paint(im, e, t)                        # नेहमी z क्रमाने
+                im.alpha_composite(cap)
+                cache, cache_key = im.convert("RGB").tobytes(), None if moving else k
+            p.stdin.write(cache)
         pcm += v + array("h", [0]) * max(0, int(dur*rate) - len(v))
     p.stdin.close()
     assert p.wait() == 0
     with wave.open("tmp/voice.wav", "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm.tobytes())
     shorts.sh(["ffmpeg","-y","-i","tmp/silent.mp4","-i","tmp/voice.wav","-c:v","copy","-af",shorts.AUDIO_FX,
-               "-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",out])
+               "-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",out])
     assert shorts.duration(out) <= 178, "video 3 minutes peksha motha"
     print(f"video: {out} ({shorts.duration(out):.1f}s), awaaz: {how}")
 
@@ -778,12 +1267,11 @@ def fail(failed, k, e):
 
 def from_video(path, bg):
     uri = gemini_file(path)
-    spec = ask([{"file_data": {"mime_type": "video/mp4", "file_uri": uri}}, {"text": VIDEO_PROMPT}])
-    words = len(str(spec.pop("spoken_transcript", "")).split())
-    validate(spec)
-    sp = speech_seconds(path)
-    spec["voice"] = {"energy": spec.get("energy", "friendly"), "wps": round(words / sp, 2) if words > 20 else None}
-    print(f"  original: {words} shabd, {sp:.0f}s bolne, wps {spec['voice']['wps']}")
+    ref = [{"file_data": {"mime_type": "video/mp4", "file_uri": uri}}]
+    spec = ask(ref + [{"text": VIDEO_PROMPT}])
+    spec = valid_spec(spec, extra=ref)
+    spec["voice"] = {"energy": spec.get("energy", "friendly"), **(speech_stats(path) or {})}
+    print("  mool awaaz:", spec["voice"])
     return quality_gate(spec, bg, uri=uri)
 
 def book_items():
@@ -824,7 +1312,7 @@ def next_lesson(log, failed):
     for a in release_videos():
         k = a["name"]
         if k in done or failed.get(k, 0) >= 3: continue
-        path = "tmp/source.mp4"
+        path = "tmp/source." + k.rsplit(".", 1)[-1].lower()
         with open(path, "wb") as f: f.write(gh(a["url"], accept="application/octet-stream").content)
         sha = hashlib.sha256(open(path, "rb").read()).hexdigest()
         if sha in done:
@@ -833,7 +1321,7 @@ def next_lesson(log, failed):
         try:
             spec = from_video(path, bg)
             return spec, {"source": "release", "key": k, "sha": sha, "topic": spec["topic"]}
-        except ConnectionError: raise
+        except Unavailable: raise
         except Exception as e: fail(failed, k, e)
     print("Release madhe navin video nahi, pustakatun prashna gheto")
     styles = shorts.load(STYLES, [])
@@ -843,12 +1331,12 @@ def next_lesson(log, failed):
         k = "book:" + str(it["id"])
         try:
             spec = ask([{"text": book_prompt(it, style)}])
-            validate(spec)
+            spec = valid_spec(spec)
             assert spec.get("answer_option") == it["answer"], "uttar pustakashi julat nahi"
             spec["voice"] = style["spec"].get("voice") or {}
             spec["topic"] = topic
             return quality_gate(spec, bg, ref=style["spec"]), {"source": "book", "key": k, "topic": topic}
-        except ConnectionError: raise
+        except Unavailable: raise
         except Exception as e: fail(failed, k, e)
     sys.exit("Aaj sathi yogya video/prashna milala nahi")
 
@@ -860,10 +1348,10 @@ def main():
     os.makedirs("tmp", exist_ok=True); os.makedirs("out", exist_ok=True)
     try:
         spec, info = next_lesson(log, failed)
-    except ConnectionError as e:
+    except Unavailable as e:
         sys.exit("Gemini uplabdh nahi (quota/network), udya punha: " + str(e)[:200])
     out = f"out/{date}.mp4"
-    json.dump(spec, open(f"out/{date}-spec.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(clean(spec), open(f"out/{date}-spec.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     build(spec, shorts.load("site/shorts.json", {}), out)
     if dry:
         print("DRY_RUN: upload kela nahi"); return
@@ -875,7 +1363,7 @@ def main():
     shorts.save(LOG, log)
     if info["source"] == "release":                       # ही style कायम लक्षात राहते
         styles = shorts.load(STYLES, [])
-        styles.append({"source": info["key"], "topic": spec["topic"], "spec": spec})
+        styles.append({"source": info["key"], "topic": spec["topic"], "spec": clean(spec)})
         shorts.save(STYLES, styles)
     print("upload ho gaya:", vid)
 
