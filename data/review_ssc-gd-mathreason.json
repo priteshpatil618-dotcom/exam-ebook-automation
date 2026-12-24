@@ -5508,6 +5508,90 @@
     }
   },
   {
+    "id": "4abad571c42f",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the number on the face opposite the face having '6'. '6' वाले फलक के विपरीत फलक पर संख्या ज्ञात कीजिए।",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "दो पासे में 1 और 3 उभयनिष्ठ हैं, इसलिए 5 और 6 एक-दूसरे के विपरीत हैं।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Image missing."
+    }
+  },
+  {
+    "id": "8d1512e0acdc",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the related word/letters/numbers to complete the Analogy. 'सादृश्यता को पूरा करने के लिए संबंधित शब्द/अक्षरों/संख्याओं को खोजें।'",
+    "options": [
+      "1852",
+      "2197",
+      "872",
+      "1026"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं में n^2 और n^3 का पैटर्न है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Analogy sequence missing."
+    }
+  },
+  {
+    "id": "4085c5d1348e",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that can replace the question mark in the following matrix: 'उस विकल्प का चयन कीजिए जो निम्नलिखित आव्यूह में प्रश्न चिह्न को प्रतिस्थापित कर सकता है।'",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "(a+b)/2 = c का पैटर्न चल रहा है।",
+    "topic": "Matrix",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Matrix missing."
+    }
+  },
+  {
+    "id": "d45cd5ca8f65",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "How many triangles are there in the following figure? 'दी गई आकृति में कितने त्रिभुज हैं?'",
+    "options": [
+      "15",
+      "17",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "आकृति में त्रिभुजों की कुल संख्या 16 है।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Figure missing."
+    }
+  },
+  {
     "id": "42d5d663e50b",
     "video": "bOSoVTPbOOs",
     "book": "ssc-gd-mathreason",
@@ -5993,6 +6077,267 @@
       "model_answer": 0,
       "video_answer": 4,
       "note": "Context/coding language is missing."
+    }
+  },
+  {
+    "id": "7ba21cb39f0b",
+    "video": "_vlf7UkvU-o",
+    "book": "ssc-gd-mathreason",
+    "q": "Q30. एक वस्तु का अंकित मूल्य ₹2,800 है। इसे 15%, 8% और 5% की तीन क्रमिक छूटों पर बेचा जाता है। वस्तु का विक्रय मूल्य (₹ में) ज्ञात कीजिए.",
+    "options": [
+      "1,923.56",
+      "1,890.20",
+      "2,080.12",
+      "1,997.26"
+    ],
+    "answer": 1,
+    "explanation": "अंकित मूल्य पर तीन क्रमिक छूटों को लागू करके विक्रय मूल्य निकाला गया है।",
+    "topic": "Discount",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ae19704260ce",
+    "video": "_vlf7UkvU-o",
+    "book": "ssc-gd-mathreason",
+    "q": "Q44. एक वित्तीय संस्थान यह दावा करता है कि वह वार्षिक साधारण ब्याज की एक निश्चित दर पर 25 वर्षों में मूलधन की तीन गुना राशि देता है। साधारण ब्याज की दर कितनी है?",
+    "options": [
+      "8%",
+      "6%",
+      "4%",
+      "5%"
+    ],
+    "answer": 1,
+    "explanation": "साधारण ब्याज के सूत्र का उपयोग करके दर की गणना की गई है।",
+    "topic": "Simple Interest",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "16ea59a65cb1",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "The calendar for the year 2005 will be the same for the year?",
+    "options": [
+      "2016",
+      "2012",
+      "2011",
+      "2010"
+    ],
+    "answer": 3,
+    "explanation": "लीप वर्ष के कैलेंडर 28 साल बाद और लीप वर्ष + 1 के कैलेंडर 6 साल बाद समान होते हैं।",
+    "topic": "Calendar",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "bcff229689a0",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number-pair in which the two numbers are related in the same way as the two numbers of the following number-pair. 729 : 23 :: ? : ?",
+    "options": [
+      "343 : 9",
+      "125 : 6",
+      "512 : 11",
+      "216 : 8"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं के अंकों का गुणा करके 9 जोड़ने पर दूसरी संख्या प्राप्त होती है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6342e7f9019b",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question select the word which can be placed at the sign of question mark (?)",
+    "options": [
+      "J",
+      "H",
+      "I",
+      "K"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक पंक्ति के अक्षरों के मान का योग 10 है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Question is missing the sequence or pattern to solve."
+    }
+  },
+  {
+    "id": "147c18a6f08e",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, select the number which can be placed at the sign of question mark (?)",
+    "options": [
+      "12",
+      "16",
+      "17",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "पहली पंक्ति के संख्याओं का गुणनफल दूसरी पंक्ति के संख्याओं के योग के बराबर है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question is missing the figure or series to solve."
+    }
+  },
+  {
+    "id": "88b29df7ae27",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "If 4 * 7 * 6 = 698 and 3 * 5 * 0 = 572 then 6 * 2 * 1 = ?",
+    "options": [
+      "438",
+      "938",
+      "583",
+      "843"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक अंक में 2 जोड़ने पर नई संख्या प्राप्त होती है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "5e3316a550c5",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following least number can be subtracted from 5834 to make it a perfect cube?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "5832, 18 का घन है, इसलिए 5834 में से 2 घटाने पर पूर्ण घन प्राप्त होगा।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "b155b56fda9f",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "Fill in the missing number:",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक पंक्ति के पहले दो संख्याओं का योग तीसरी संख्या के बराबर है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Question is missing the figure or series to solve."
+    }
+  },
+  {
+    "id": "9d35ee42f396",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the correct answer for the unsolved equation on the basis of the given equation. 3 * 6 = 45, 2 * 2 = 20, Then 9 * 8 = ?",
+    "options": [
+      "75",
+      "65",
+      "85",
+      "55"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं के योग का 5 गुना करने पर उत्तर प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "c3d70e851194",
+    "video": "oz-upKfevJ0",
+    "book": "ssc-gd-mathreason",
+    "q": "If 31 + 55 = 14 and 44 + 10 = 9 then 12 + 45 = ?",
+    "options": [
+      "11",
+      "25",
+      "12",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं के सभी अंकों का योग करने पर उत्तर प्राप्त होता है।",
+    "topic": "Mathematical Operations",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "6f3e7bcf5726",
+    "video": "pGxkgcTephI",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. 2418.4 × 795.8 × 0.3735 का मान किसके बराबर है?",
+    "options": [
+      "A. 2.4184 × 7.958 × 373.5",
+      "B. 24.184 × 7958 × 3.735",
+      "C. 24.184 × 79.58 × 373.5",
+      "D. 241.84 × 795.8 × 373.5"
+    ],
+    "answer": 2,
+    "explanation": "दशमलव के बाद कुल 6 अंक हैं, इसलिए विकल्पों में भी दशमलव के बाद कुल 6 अंक होने चाहिए।",
+    "topic": "Simplification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
     }
   }
 ]
