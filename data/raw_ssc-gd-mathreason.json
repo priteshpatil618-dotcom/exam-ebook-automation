@@ -15733,5 +15733,1580 @@
     "answer": 4,
     "explanation": "प्रत्येक अक्षर में -2 हो रहा है। J-2=H, W-2=U, X-2=V, इसलिए HUV सही है।",
     "topic": "Analogy"
+  },
+  {
+    "id": "28abf6c9c86e",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All wires are cables. All wires are ropes. Some ropes are steels. Conclusion: (i) Some steels are wires. (ii) Some ropes are cables.",
+    "options": [
+      "Both conclusions (I) and (II) follow",
+      "Only conclusion (II) follows",
+      "Only conclusion (I) follows",
+      "Neither conclusion (I) nor (II) follows"
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष (II) सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "4268712c40ce",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '+' and '-' are interchanged and 'x' and '÷' are interchanged? 18 ÷ 5 + 26 - 45 x 5 = ?",
+    "options": [
+      "80",
+      "75",
+      "68",
+      "73"
+    ],
+    "answer": 4,
+    "explanation": "चिह्नों को बदलने के बाद समीकरण 18 x 5 - 26 + 45 ÷ 5 = 73 हो जाता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "2c84e49b6c17",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Income tax, Transport, Bus, Airplane",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "बस और हवाई जहाज दोनों परिवहन के साधन हैं, इसलिए वे परिवहन के अंदर आएंगे।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "aeb1ceb95cc6",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "The position(s) of how many letters will remain unchanged if each letter in the word JOSTLED is arranged in the English alphabetical order?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "JOSTLED को वर्णमाला क्रम में व्यवस्थित करने पर DEJLOST प्राप्त होता है, जिसमें कोई भी अक्षर अपनी मूल स्थिति में नहीं है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "8e372254ba03",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Harry introduced Mary as the daughter-in-law of his father's only son, How is Mary related to Harry's only son?",
+    "options": [
+      "Sister",
+      "Mother",
+      "Wife",
+      "Husband"
+    ],
+    "answer": 3,
+    "explanation": "हैरी के पिता का एकमात्र पुत्र हैरी स्वयं है, और मैरी उसकी बहू है, इसलिए मैरी हैरी के पुत्र की पत्नी है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "d0acbd118a02",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "In this question, which one of the given responses would be a meaningful order of the following words: 1. Flower 2. Seed 3. Plant 4. Fruits 5. Tree",
+    "options": [
+      "2, 3, 5, 1, 4",
+      "2, 1, 3, 5, 4",
+      "2, 3, 1, 3, 4, 5",
+      "2, 1, 4, 5, 3"
+    ],
+    "answer": 1,
+    "explanation": "सही क्रम बीज, पौधा, वृक्ष, फूल, फल है।",
+    "topic": "Logical Sequence of Words"
+  },
+  {
+    "id": "95651c97d023",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. _ K _ U T O _ L _ T O _ _ U T O K L",
+    "options": [
+      "LOKUKTUL",
+      "OLKUKUTL",
+      "OLKUKULT",
+      "OLKUKLUT"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला को पूरा करने के लिए OLKUKUTL का उपयोग किया जाता है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "95d7c51f67c3",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 14 23 42 71 110 ?",
+    "options": [
+      "164",
+      "172",
+      "180",
+      "159"
+    ],
+    "answer": 4,
+    "explanation": "श्रृंखला में अंतर +9, +19, +29, +39, +49 का है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "89cad041a5b1",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. Novak Djokovic : Tennis :: Saina Nehwal : ?",
+    "options": [
+      "Badminton",
+      "Football",
+      "Chess",
+      "Tennis"
+    ],
+    "answer": 1,
+    "explanation": "नोवाक जोकोविच टेनिस से संबंधित हैं, उसी प्रकार साइना नेहवाल बैडमिंटन से संबंधित हैं।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "77c327b3568f",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 5 : 125 :: 8 : ?",
+    "options": [
+      "512",
+      "343",
+      "216",
+      "729"
+    ],
+    "answer": 1,
+    "explanation": "5 का घन 125 है, इसलिए 8 का घन 512 होगा।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7ceef318c055",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Pick the odd one out: 1. Vindhya 2. Satpura 3. Aravali 4. Dal Lake",
+    "options": [
+      "Vindhya",
+      "Satpura",
+      "Aravali",
+      "Dal Lake"
+    ],
+    "answer": 4,
+    "explanation": "विंध्य, सतपुड़ा और अरावली पर्वतमालाएं हैं, जबकि डल झील एक झील है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "fe263e178679",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All a are B. II. All B are C. Conclusion: I. All A are C. II. Some C are not B. III. All C are A.",
+    "options": [
+      "All conclusion follows",
+      "Both conclusion I and II follows",
+      "Only conclusion I follows",
+      "Both conclusion I and III follows"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष (I) सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "bfb750a36ca5",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "If 'A + B' means 'A is the sister of B', 'A - B' means 'A is the father of B', 'A x B' means 'A is the brother of B', 'A ÷ B' means 'A is the mother of B', then in A + B + C x D - E, how is A related to D?",
+    "options": [
+      "Mother",
+      "Wife",
+      "Daughter",
+      "Sister"
+    ],
+    "answer": 1,
+    "explanation": "समीकरण को हल करने पर A, D की माँ है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "83241175b787",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 'निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी?'",
+    "options": [
+      "L",
+      "O",
+      "M",
+      "J"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में -5, -7, -5, -7 का पैटर्न चल रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "e34e8590df9b",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, set of letter clusters are given. The letter clusters of each set are related to the letter clusters of the same set by some Logic/Rule/Relation. From the given alternatives, select a group of letter clusters which follows the same Logic/Rule/Relation? 'निम्नलिखित प्रश्न में, अक्षर समूहों के सेट दिए गए हैं। प्रत्येक सेट के अक्षर समूह किसी तर्क/नियम/सम्बन्ध द्वारा उसी सेट के अक्षर समूहों से संबंधित हैं। दिए गए विकल्पों में से, अक्षर समूहों के उस समूह का चयन करें जो समान तर्क/नियम/सम्बन्ध का अनुसरण करता है?'",
+    "options": [
+      "(EI, GK, LP)",
+      "(KO, MT, NY)",
+      "(FC, HH, HM)",
+      "(DV, FA, JF)"
+    ],
+    "answer": 2,
+    "explanation": "अक्षर समूहों में +2, +2, +5, +5 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "584fb6dfdcea",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 'सादृश्यता को पूर्ण कीजिए।'",
+    "options": [
+      "5701",
+      "5702",
+      "5699",
+      "5695"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के बीच -35 का अंतर है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "4abad571c42f",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the number on the face opposite the face having '6'. '6' वाले फलक के विपरीत फलक पर संख्या ज्ञात कीजिए।",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "दो पासे में 1 और 3 उभयनिष्ठ हैं, इसलिए 5 और 6 एक-दूसरे के विपरीत हैं।",
+    "topic": "Dice"
+  },
+  {
+    "id": "8d1512e0acdc",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the related word/letters/numbers to complete the Analogy. 'सादृश्यता को पूरा करने के लिए संबंधित शब्द/अक्षरों/संख्याओं को खोजें।'",
+    "options": [
+      "1852",
+      "2197",
+      "872",
+      "1026"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं में n^2 और n^3 का पैटर्न है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "4085c5d1348e",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that can replace the question mark in the following matrix: 'उस विकल्प का चयन कीजिए जो निम्नलिखित आव्यूह में प्रश्न चिह्न को प्रतिस्थापित कर सकता है।'",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "(a+b)/2 = c का पैटर्न चल रहा है।",
+    "topic": "Matrix"
+  },
+  {
+    "id": "d45cd5ca8f65",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "How many triangles are there in the following figure? 'दी गई आकृति में कितने त्रिभुज हैं?'",
+    "options": [
+      "15",
+      "17",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "आकृति में त्रिभुजों की कुल संख्या 16 है।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "3167a414c2ea",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Five houses K, L, M, N and O are situated in a row, all facing the north. M is to the immediate left of L. K is between O and M. N is third to the right of K. Which house is exactly in the middle? 'पाँच घर K, L, M, N और O एक पंक्ति में स्थित हैं, सभी का मुख उत्तर की ओर है। M, L के निकटस्थ बाएँ है। K, O और M के बीच में है। N, K के दाएँ तीसरे स्थान पर है। कौन-सा घर ठीक बीच में है?'",
+    "options": [
+      "M",
+      "N",
+      "L",
+      "K"
+    ],
+    "answer": 1,
+    "explanation": "पंक्ति का क्रम O, K, M, L, N है, इसलिए M बीच में है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "42d5d663e50b",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown below. 'दिए गए संयोजन की सही दर्पण छवि का चयन करें जब दर्पण को नीचे दिखाए अनुसार 'PQ' पर स्थापित किया जाता है।'",
+    "options": [
+      "ZVBCWP",
+      "ZVBDWP",
+      "ZVBCMP",
+      "ZVBCWP"
+    ],
+    "answer": 1,
+    "explanation": "दर्पण छवि में अक्षरों का क्रम उलट जाता है।",
+    "topic": "Mirror Image"
+  },
+  {
+    "id": "115633d44b6f",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'PART' is coded as 'QDPO' and 'GUNS' is coded as 'HXLN'. How will 'BONK' be coded in the same code language? 'एक निश्चित कूट भाषा में 'PART' को 'QDPO' के रूप में कूटबद्ध किया जाता है और 'GUNS' को 'HXLN' के रूप में कूटबद्ध किया जाता है। उसी कूट भाषा में 'BONK' को किस प्रकार कूटबद्ध किया जाएगा?'",
+    "options": [
+      "EQKE",
+      "CRLF",
+      "DRKH",
+      "BTKG"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +1 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "25fef62ac18b",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'BEAMS' is coded as 'CHFLQ' and 'ARISE' is coded as 'BUNRC'. How will 'CONGO' be coded in the same code language? 'एक निश्चित कूट भाषा में 'BEAMS' को 'CHFLQ' के रूप में और 'ARISE' को 'BUNRC' के रूप में कूटित किया जाता है। उसी कूट भाषा में 'CONGO' को किस प्रकार कूटित किया जाएगा?'",
+    "options": [
+      "BRQGN",
+      "ESSEO",
+      "DRSFM",
+      "BPTHN"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों में -1 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "34782eeddcb8",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "If 19 June 2024 is a Saturday, then what day will 25 December 2024 be? 'यदि 19 जून 2024 को शनिवार है, तो 25 दिसंबर 2024 को कौन सा दिन होगा?'",
+    "options": [
+      "Saturday (शनिवार)",
+      "Sunday (रविवार)",
+      "Monday (सोमवार)",
+      "Friday (शुक्रवार)"
+    ],
+    "answer": 1,
+    "explanation": "दिनों की गणना करने पर 25 दिसंबर 2024 को भी शनिवार ही होगा।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "1d2d348e7215",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "If the month of January 2019 ended on Wednesday, then which date was the last Wednesday of June 2019? 'यदि जनवरी 2019 का महीना बुधवार को समाप्त हुआ था, तो जून 2019 का अंतिम बुधवार किस तारीख को था?'",
+    "options": [
+      "24",
+      "27",
+      "28",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "दिनों की गणना करने पर जून 2019 का अंतिम बुधवार 27 तारीख को था।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "95791b8025cd",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "7 workers P, Q, R, S, T, U and V are sitting around a circular table facing towards the centre (not necessarily in same order). R is the immediate neighbour of T and U. S is the immediate neighbour of P and V. V is second to the left of U. T is second to the right of U. Who is sitting third to the left of Q? '7 कार्यकर्ता P, Q, R, S, T, U और V एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं (जरूरी नहीं कि इसी क्रम में)। R, T और U का निकटतम पड़ोसी है। S, P और V का निकटतम पड़ोसी है। V, U के बाएँ और दूसरे स्थान पर है। T, U के दाएँ और दूसरे स्थान पर है। Q के बाएँ और तीसरे स्थान पर कौन बैठा है?'",
+    "options": [
+      "T",
+      "R",
+      "S",
+      "P"
+    ],
+    "answer": 4,
+    "explanation": "बैठने की व्यवस्था के अनुसार Q के बाएँ तीसरे स्थान पर P बैठा है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "1fcbe6fd6006",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "From the following options, choose the one word that cannot be formed using the letters of the word EXPLANATION 'निम्नलिखित विकल्पों में से उस शब्द का चयन कीजिए जो 'EXPLANATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है'",
+    "options": [
+      "PLAN",
+      "CAT",
+      "AXLE",
+      "LATE"
+    ],
+    "answer": 2,
+    "explanation": "'EXPLANATION' शब्द में 'C' अक्षर नहीं है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "f66b84318258",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following among four alternatives, which of the following cannot be formed using the letters of the word 'CONSIDERATION' 'निम्नलिखित चार विकल्पों में से, वह कौन-सा शब्द है जिसे 'CONSIDERATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?'",
+    "options": [
+      "DENOMINATION",
+      "DONATION",
+      "RATION",
+      "CONSIDER"
+    ],
+    "answer": 1,
+    "explanation": "'CONSIDERATION' शब्द में 'M' अक्षर नहीं है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "cd932d47ac3a",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In a farm, there are cows and hens. The total number of heads is 50 and the total number of legs is 140. How many hens are there? 'एक फार्म में, गायें और मुर्गियाँ हैं। सिरों की कुल संख्या 50 है और पैरों की कुल संख्या 140 है। वहाँ कितनी मुर्गियाँ हैं?'",
+    "options": [
+      "20",
+      "35",
+      "30",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "मुर्गियों की संख्या 30 है।",
+    "topic": "Maths"
+  },
+  {
+    "id": "379ce6a5a2f3",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Sonal's brother's paternal grandmother, named Seeta, is coming to Sonal's party with her only son. How is Seeta's son related to Sonal? 'सोनल के भाई की दादी, जिसका नाम सीता है, अपने इकलौते पुत्र के साथ सोनल की पार्टी में आ रही है। सीता का पुत्र, सोनल से किस प्रकार संबंधित है?'",
+    "options": [
+      "पिता",
+      "दादा",
+      "पुत्र",
+      "भाई"
+    ],
+    "answer": 1,
+    "explanation": "सीता का पुत्र सोनल का पिता है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "1c5b2c9d1a5c",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All mats are Choirs. All Choirs are Jute. Conclusion: 1. All jute are choir. 2. All mats are jute. 'कथन: सभी मेट कोइर हैं। सभी कोइर जूट हैं। निष्कर्ष: 1. सभी जूट कोइर हैं। 2. सभी मेट जूट हैं।'",
+    "options": [
+      "Only conclusion 1 follows.",
+      "Only conclusion 2 follows.",
+      "Both the conclusions follow.",
+      "Neither of the conclusions follows."
+    ],
+    "answer": 2,
+    "explanation": "केवल दूसरा निष्कर्ष सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "2aaee0a46de9",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Count the number of triangles in the given figure. 'दी गई आकृति में त्रिभुज की संख्या गिनें।'",
+    "options": [
+      "30",
+      "29",
+      "31",
+      "27"
+    ],
+    "answer": 2,
+    "explanation": "आकृति में त्रिभुजों की कुल संख्या 29 है।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "176f3e8a1057",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? W, Y, ?, E, I, K, O, Q, U",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 4,
+    "explanation": "The series follows a pattern of +2, +4, +2, +4. Adding 4 to Y gives C.",
+    "topic": "Series"
+  },
+  {
+    "id": "0610cd055e7f",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "GT : IY :: FR : HW :: IN : ?",
+    "options": [
+      "JS",
+      "KS",
+      "IR",
+      "KU"
+    ],
+    "answer": 2,
+    "explanation": "The pattern is +2 for both letters in each pair. Adding 2 to I and N gives K and S.",
+    "topic": "Analogy"
+  },
+  {
+    "id": "7d3af6ae10ac",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "The calendar for the year 2013 will be the same as which of the following years",
+    "options": [
+      "2025",
+      "2019",
+      "2035",
+      "2037"
+    ],
+    "answer": 2,
+    "explanation": "2013 is a leap year + 1, so its calendar repeats after 6 years, which is 2019.",
+    "topic": "Calendar"
+  },
+  {
+    "id": "25105371ff53",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "If 50 minutes ago, it was 45minutes past four O' clock, howmany minutes is it until six O'clock?",
+    "options": [
+      "45",
+      "15",
+      "25",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "45 minutes past four is 4:45. Adding 50 minutes makes it 5:35. It is 25 minutes until 6:00.",
+    "topic": "Clock"
+  },
+  {
+    "id": "0e42505a45e0",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'BASIL' is coded as 'CCWGI' and 'TUMOR' is coded as 'UWQMO'. How will 'DELTA' be coded in the same code language?",
+    "options": [
+      "GIORW",
+      "GGQSX",
+      "DHQTV",
+      "EGPRX"
+    ],
+    "answer": 4,
+    "explanation": "The code follows a pattern of +1, +2, +1, +2, +1. Applying this to DELTA gives EGPRX.",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "4d28a66cdde6",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "If the 5th day of a month is Wednesday, which ofthe following would be the 2nd day after the 20thday of that month?",
+    "options": [
+      "Wednesday/बुधवार",
+      "Sunday/रविवार",
+      "Saturday/शनिवार",
+      "Thursday/गुरुवार"
+    ],
+    "answer": 3,
+    "explanation": "The 22nd day is 17 days after the 5th. 17 mod 7 is 3, so adding 3 days to Wednesday gives Saturday.",
+    "topic": "Calendar"
+  },
+  {
+    "id": "cffbd53bb56b",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. 37 : 216 :: 65 : ? :: 26 : 125",
+    "options": [
+      "512",
+      "625",
+      "484",
+      "343"
+    ],
+    "answer": 1,
+    "explanation": "The pattern is (n+1)^3. For 65, (65+1)^3 is 8^3 = 512.",
+    "topic": "Analogy"
+  },
+  {
+    "id": "a5cce12c742b",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 'निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी?\n10 11 13 17 25 ?",
+    "options": [
+      "40",
+      "43",
+      "41",
+      "42"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में अंतर 1, 2, 4, 8, 16 के गुणज में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "048a1f4d93ad",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group? 'अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान है और इस प्रकार एक समूह बनाते हैं। कौन-सा अक्षर-समूह उस समूह से संबंधित नहीं है?\n1. QZK\n2. NYJ\n3. CNY\n4. TEP",
+    "options": [
+      "QZK",
+      "NYJ",
+      "CNY",
+      "TEP"
+    ],
+    "answer": 1,
+    "explanation": "अन्य सभी विकल्पों में अक्षरों के बीच का अंतर 11 है, जबकि QZK में अंतर 9 है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "e5d349339935",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which face is opposite to face B? 'कौन सा फलक फलक B के विपरीत है?",
+    "options": [
+      "A",
+      "N",
+      "S",
+      "T"
+    ],
+    "answer": 1,
+    "explanation": "पासे में अनुपस्थित फलक सदैव उभयनिष्ठ फलक के विपरीत होता है।",
+    "topic": "Dice"
+  },
+  {
+    "id": "f5a84ece77d2",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the next number. 'अगली संख्या ज्ञात कीजिए।\nTKF UJG VIH WHI ?",
+    "options": [
+      "XGJ",
+      "XLJ",
+      "ZJM",
+      "JGX"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों में +1 का पैटर्न चल रहा है।",
+    "topic": "Alphabet Series"
+  },
+  {
+    "id": "ff8602da1187",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Shirt, Cotton, Denim 'निम्नलिखित में से कौन सा आरेख 'शर्ट, कॉटन, डेनिम' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "शर्ट कॉटन या डेनिम की हो सकती है, लेकिन कॉटन और डेनिम अलग-अलग फैब्रिक हैं।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "052b1ddad054",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Seven people, G, H, I, J, K, L and M, are sitting in a row, facing north(but not necessarily in the same order). No one sits to the right of M. Only three people sit between M and K. Only two people sit between K and H. G sits third to the left of L. J sits to the immediate right of L.How many people sit between I and H? 'सात व्यक्ति, G, H, I, J, K, L और M, एक पंक्ति में उत्तर के सम्मुख बैठे हैं (लेकिन जरूरी नहीं कि इसी क्रम में हों)। M के दायें कोई नहीं बैठा है। M और K के बीच केवल तीन व्यक्ति बैठे हैं। K और H के बीच केवल दो व्यक्ति बैठे हैं। G, L के बायें तीसरे स्थान पर बैठा है। J, L के ठीक दायें बैठा है। और H के बीच कितने व्यक्ति बैठे हैं?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "One"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शर्तों के अनुसार बैठने का क्रम G, I, K, L, J, H, M है।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "25d975acb5f7",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that represents the letters, when sequentially placed from left to right in the blanks below, that will complete the letter series. अक्षरों का कौन-सा समूह रिक्त स्थानों पर क्रमिक रूप से रखने पर दी गई अक्षर श्रृंखला को पूर्ण करेगा?\nP __ u o p q t __ __ __ q _ u o p q _ u _",
+    "options": [
+      "qtuoptto",
+      "tquoptto",
+      "tquoptot",
+      "qtuoptto"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में 5 अक्षरों के समूह का पैटर्न दोहराया जा रहा है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "7f6e915e19d8",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word VARIABLE is arranged in the reverse English alphabetical order? 'यदि शब्द VARIABLE के प्रत्येक अक्षर को विपरीत अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति अपरिवर्तित रहेगी?",
+    "options": [
+      "Four",
+      "One",
+      "Three",
+      "Two"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों को व्यवस्थित करने पर 3 अक्षरों की स्थिति समान रहती है।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "22779ffb1120",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'TDZM' is coded as '8-24-2-15' and 'KRIY' is coded as '17-10 19-3'. What is the code for 'HAWP' in the given code language? 'एक विशेष कूट भाषा में, 'TDZM' को '8-24-2-15' के रूप में कूटबद्ध किया जाता है और 'KRIY' को '17-10 19-3' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'HAWP' का कूट क्या है?",
+    "options": [
+      "22-9-7-13",
+      "19-8-5-14",
+      "20-27-5-12",
+      "23-25-6-11"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के विपरीत अक्षरों के मान में +1 जोड़ने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "81d4875a44d2",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: All anklets are socks. All socks are flats. Some flats are trousers. Conclusion: (I) All anklets are flats. (II) Some trousers are anklets. 'कथन: सभी पायल, मोजे हैं। सभी मोजे, चपटे हैं। कुछ चपटे, पतलून हैं। निष्कर्ष: (I) सभी पायल, चपटे हैं। (II) कुछ पतलून, पायल हैं।",
+    "options": [
+      "Both conclusions (I) and (II) follows.",
+      "Neither conclusion (I) nor (II) follows.",
+      "Only conclusion (I) follows.",
+      "Only conclusion (II) follows"
+    ],
+    "answer": 3,
+    "explanation": "वेन आरेख के अनुसार केवल निष्कर्ष (I) सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "e7fa57e443cb",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'BIGS' is coded as '4593' and 'SING' is coded as '9432'. What is the code for 'N' in the given code language? 'एक विशेष कूट भाषा में, 'BIGS' को '4593' के रूप में कूटबद्ध किया जाता है और 'SING' को '9432' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'N' का कूट क्या है?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "तुलना करने पर N का मान 2 प्राप्त होता है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "2f557e42cee7",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the next number. 'अगली संख्या ज्ञात कीजिए।\n65 86 114 149 191 ?",
+    "options": [
+      "232",
+      "240",
+      "226",
+      "216"
+    ],
+    "answer": 2,
+    "explanation": "अंतर में 7 का अंतर बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "6343bc505786",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 'साहस्यता को पूर्ण कीजिए।\n25, 39, 67, 123, 235, ?",
+    "options": [
+      "434",
+      "459",
+      "378",
+      "291"
+    ],
+    "answer": 2,
+    "explanation": "अंतर 14, 28, 56, 112, 224 के गुणज में बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "e673772ec122",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "In each of the following questions, Select the related letters/word/numbers/figure from the given alternatives. 'दिए गए विकल्पों में से सम्बन्धित शब्द/अक्षरों/संख्या/आकृति को चुनिए।\n196 : 169 :: 2744 : ?",
+    "options": [
+      "4277",
+      "2197",
+      "2977",
+      "4192"
+    ],
+    "answer": 2,
+    "explanation": "यह 14^2 : 13^2 :: 14^3 : 13^3 का संबंध है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "0ea141173867",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the number of triangles in the given figure. 'दी गई आकृति में त्रिभुजों की संख्या ज्ञात कीजिए।",
+    "options": [
+      "17",
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "आकृति में 5 त्रिभुज हैं, जिनमें से प्रत्येक में 3 छोटे त्रिभुज हैं, कुल 15 त्रिभुज हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "47f28931fba6",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: I. All X are B. II. No C is X. Conclusion: I. Some B are not C. II. All C are B. III. Some X are C. 'कथन: I. सभी X, B हैं। II. कोई C, X नहीं है। निष्कर्ष: I. कुछ B, C नहीं हैं। II. सभी C, B हैं। III. कुछ X, C हैं।",
+    "options": [
+      "Only conclusion I follows",
+      "None of the conclusion follow",
+      "Only conclusions I and II follow",
+      "Only conclusions II and III follow"
+    ],
+    "answer": 1,
+    "explanation": "वेन आरेख के अनुसार केवल निष्कर्ष I सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "4337ed6f40ab",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "H is in the middle of a row where he is 23rd from the left. What is the total number of people in the row? 'H एक पंक्ति के मध्य में है जहाँ वह बायें से 23वें स्थान पर है। पंक्ति में व्यक्तियों की कुल संख्या क्या है?",
+    "options": [
+      "44",
+      "43",
+      "45",
+      "42"
+    ],
+    "answer": 3,
+    "explanation": "पंक्ति में कुल व्यक्ति = (23-1) + 1 + (23-1) = 45",
+    "topic": "Ranking"
+  },
+  {
+    "id": "8bda2ad63325",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "There are six members of a family- A, B, C, D, E and F. D has 3 sons A, B and C. D is not the father of the children. B has one son E. C has one daughter F. How is B related to F? 'एक परिवार में छह सदस्य A, B, C, D, E और F हैं। D के 3 पुत्र A, B और C हैं। D बच्चों का पिता नहीं है। B के एक पुत्र E है। C की एक पुत्री F है। B का F से क्या संबंध है?",
+    "options": [
+      "Father's brother",
+      "Son",
+      "Father's father",
+      "Father"
+    ],
+    "answer": 1,
+    "explanation": "B, F के पिता का भाई है, इसलिए वह चाचा है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "313cc5ff4122",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? 'कौन सा विकल्प दिए गए शब्दों के सही क्रम को निरूपित करता है जैसा कि वे अंग्रेजी शब्दकोश में आते हैं?\n1. Exacts\n2. Exotic\n3. Exactly\n4. Exacerbate\n5. Exhaust",
+    "options": [
+      "43251",
+      "54312",
+      "53421",
+      "43152"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के क्रम के अनुसार शब्दों को व्यवस्थित करने पर 43152 सही क्रम है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "669e691cd87b",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "On 7 June 1999, it was Wednesday, then tell which was on 15 October 1999? '7 जून 1999 को बुधवार था, तो 15 अक्टूबर 1999 को कौन-सा वार था?",
+    "options": [
+      "Sunday",
+      "Wednesday",
+      "Monday",
+      "Saturday"
+    ],
+    "answer": 1,
+    "explanation": "जून से अक्टूबर तक के विषम दिनों की गणना करने पर रविवार प्राप्त होता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "28e8000af5af",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. अक्षरों के उस संयोजन का चयन कीजिए जो दी गई श्रृंखला के रिक्त स्थानों पर क्रमिक रूप से रखने पर श्रृंखला को पूरा करेगा?\n__ L M _ G _ L _ D _ P L _ _",
+    "options": [
+      "MGGDPPM",
+      "DPNPDMG",
+      "GPDPMGM",
+      "PMGDPM"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में G P L M D का पैटर्न दोहराया जा रहा है।",
+    "topic": "Letter Series"
+  },
+  {
+    "id": "267692462972",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word IDENTITY is arranged in reverse English alphabetical order? 'यदि IDENTITY शब्द के प्रत्येक अक्षर को विपरीत अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए तो कितने अक्षरों के स्थान अपरिवर्तित रहेंगे?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "One"
+    ],
+    "answer": 1,
+    "explanation": "अक्षरों को व्यवस्थित करने पर केवल 2 अक्षरों के स्थान अपरिवर्तित रहते हैं।",
+    "topic": "Alphabetical Order"
+  },
+  {
+    "id": "4ae252565171",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "What will come in the place of the question mark (?) in the following equation, if '+' and 'x' are interchanged and '+' and '-' are interchanged? 'यदि निम्नलिखित समीकरण में '+' और 'x' को आपस में बदल दिया जाए तथा '+' और '-' को आपस में बदल दिया जाए, तो प्रश्न चिह्न (?) के स्थान पर क्या आएगा?\n69 - 2 ÷ 7 + 35 x 7 = ?",
+    "options": [
+      "80",
+      "79",
+      "77",
+      "78"
+    ],
+    "answer": 4,
+    "explanation": "चिह्नों को बदलने और BODMAS नियम का पालन करने पर 78 प्राप्त होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "641ff782ed9b",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing character from the given alternatives. 'दिए गए विकल्पों में से लुप्त पद कीजिए।\n110 20 156\n121 25 169\n? 30 182",
+    "options": [
+      "137",
+      "136",
+      "135",
+      "132"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक पंक्ति में (पहली संख्या - 10) + (दूसरी संख्या * 4) = तीसरी संख्या का पैटर्न है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "796bdad3e1d5",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 'निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी?'\n?, 97, 199, 403, 811, 1627, 3259, 6523",
+    "options": [
+      "46",
+      "44",
+      "42",
+      "49"
+    ],
+    "answer": 1,
+    "explanation": "श्रृंखला में प्रत्येक संख्या को 2 से गुणा करके 5 जोड़ने पर अगली संख्या प्राप्त होती है। 46 को 2 से गुणा करके 5 जोड़ने पर 97 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "17230087cc05",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the letter will replace the question mark (?) in the following series. 'निम्नलिखित श्रृंखला में प्रश्न-चिह्न (?) की जगह आने वाले अक्षर का चयन करें।'\n150, 180, 224, ? 374",
+    "options": [
+      "287",
+      "278",
+      "281",
+      "254"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के बीच का अंतर क्रमशः 30, 44, 63, 87 है। इन अंतरों के बीच का अंतर 14, 19, 24 है, जो 5 के अंतर से बढ़ रहा है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "303e07b7295d",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 'सादृश्यता को पूर्ण कीजिए।'\nDum-Dum : Kolkata :: Palam : ?\nदम-दम : कोलकाता :: पालम : ?",
+    "options": [
+      "Kerala/केरल",
+      "Delhi/दिल्ली",
+      "Chennai/चेन्नई",
+      "Mumbai/मुंबई"
+    ],
+    "answer": 2,
+    "explanation": "दम-दम कोलकाता का हवाई अड्डा है, उसी प्रकार पालम दिल्ली का हवाई अड्डा है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "f61e17b1aab9",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "It was Monday on February 2, 2009. What was the day after 4 years?\n2 फरवरी 2009 को सोमवार था। 4 साल बाद कौन सा दिन था?",
+    "options": [
+      "Wednesday",
+      "Friday",
+      "Sunday",
+      "Saturday"
+    ],
+    "answer": 4,
+    "explanation": "4 वर्षों में 4 सामान्य दिन और 1 लीप वर्ष होता है, इसलिए कुल 5 विषम दिन होते हैं। सोमवार में 5 दिन जोड़ने पर शनिवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "dd4a46b70055",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 'सादृश्यता को पूर्ण कीजिए।'\n80 : 730 :: ? : 344",
+    "options": [
+      "55",
+      "94",
+      "60",
+      "48"
+    ],
+    "answer": 4,
+    "explanation": "80, 9 का वर्ग - 1 है और 730, 9 का घन + 1 है। इसी प्रकार 344, 7 का घन + 1 है, तो 7 का वर्ग - 1, 48 होगा।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "c7c20f1c1ef7",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter-cluster does not belong to that group?\nकौन-सा अक्षर-समूह उस समूह से संबंधित नहीं है?",
+    "options": [
+      "Fawn/हिरणी का बच्चा",
+      "Mermaid/जलपरी",
+      "Minerva/सरस्वती",
+      "Sphinx/नरसिंह मूर्ति"
+    ],
+    "answer": 3,
+    "explanation": "अन्य सभी विकल्प भौतिक रूप से अस्तित्व में माने जाते हैं, जबकि सरस्वती एक देवी हैं।",
+    "topic": "Classification"
+  },
+  {
+    "id": "9366fe4caf9c",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that DOES NOT belong to the following group. 'उस संख्या का चयन कीजिए जो निम्नलिखित समूह से संबंधित नहीं है।'\n450 460 471 483 496 ?",
+    "options": [
+      "504",
+      "510",
+      "508",
+      "500"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं के बीच का अंतर क्रमशः 10, 11, 12, 13, 14 है। 496 में 14 जोड़ने पर 510 प्राप्त होता है, जो विकल्प में गलत है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "fc6c11d8c9e9",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. 'उस विकल्प का चयन करें जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले अक्षर-समूह से संबंधित है।'\nRF : TI :: XA : ZD :: QC : ?",
+    "options": [
+      "VG",
+      "SD",
+      "SF",
+      "QF"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के बीच का अंतर +2 और +3 है। Q में 2 जोड़ने पर S और C में 3 जोड़ने पर F प्राप्त होता है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "ebe188b25912",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Uttar Pradesh उत्तर प्रदेश : 80 :: TamilNadu तमिलनाडु : ?",
+    "options": [
+      "50",
+      "39",
+      "42",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "उत्तर प्रदेश में लोकसभा सीटों की संख्या 80 है, उसी प्रकार तमिलनाडु में लोकसभा सीटों की संख्या 39 है।",
+    "topic": "General Knowledge"
+  },
+  {
+    "id": "f7c391f4b5bc",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the odd letter number set. 'विषम अक्षर संख्या समूह का चयन कीजिए।'",
+    "options": [
+      "32 - 1054",
+      "21 - 462",
+      "45 - 2070",
+      "16 - 272"
+    ],
+    "answer": 1,
+    "explanation": "प्रत्येक संख्या का वर्ग करके उसी संख्या को जोड़ने पर दूसरी संख्या प्राप्त होती है। 32 का वर्ग 1024 होता है, जिसमें 32 जोड़ने पर 1056 आता है, न कि 1054।",
+    "topic": "Classification"
+  },
+  {
+    "id": "6ee18e039023",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: 'कथन:'\nNo Seed is a Plant. 'कोई बीज पौधा नहीं है।'\nSome Plants are Trees. 'कुछ पौधे पेड़ हैं।'\nAll Trees are Green. 'सभी पेड़ हरे हैं।'\nConclusion: 'निष्कर्ष:'\nI. No Green is a Seed. 'कोई हरा बीज नहीं है।'\nII. Some Plants are Green. 'कुछ पौधे हरे हैं।'",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 2,
+    "explanation": "निष्कर्ष I गलत है क्योंकि हरे और बीज के बीच कोई सीधा संबंध नहीं है। निष्कर्ष II सही है क्योंकि कुछ पौधे पेड़ हैं और सभी पेड़ हरे हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "241c6d99170a",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements: 'कथन:'\nSome wood are chairs. 'कुछ लकड़ी, कुर्सियाँ हैं।'\nAll chairs are tables. 'सभी कुर्सियाँ, मेज हैं।'\nNo table is a bed. 'कोई भी मेज, बिस्तर नहीं है।'\nConclusion: 'निष्कर्ष:'\n(I) Some wood are table. '(I) कुछ लकड़ी, मेज हैं।'\n(II) All chairs are beds. '(II) सभी कुर्सियाँ, बिस्तर हैं।'",
+    "options": [
+      "Both conclusions (I) and (II) follows.",
+      "Only conclusion (II) follows.",
+      "Only conclusion (I) follows.",
+      "Neither conclusion (I) nor (II) follows."
+    ],
+    "answer": 3,
+    "explanation": "निष्कर्ष (I) सही है क्योंकि लकड़ी का कुछ हिस्सा मेज के अंदर है। निष्कर्ष (II) गलत है क्योंकि कुर्सियाँ बिस्तर नहीं हो सकतीं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "bbfa6bdbe72e",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "एक व्यक्ति गंतव्य तक पहुँचने के लिए चार अलग-अलग तरीकों से साइकिल चलाता है। इस पूरी यात्रा के दौरान औसत गति ज्ञात कीजिए।",
+    "options": [
+      "5.5 किमी/घंटा",
+      "3.45 किमी/घंटा",
+      "2.45 किमी/घंटा",
+      "4.5 किमी/घंटा"
+    ],
+    "answer": 2,
+    "explanation": "कुल दूरी को कुल समय से विभाजित करने पर औसत गति 3.45 किमी/घंटा प्राप्त होती है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "4b4cefa06fd0",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "एक कार 5 घंटे में 240 किमी की दूरी तय करती है। यदि वह अपनी सामान्य गति से आधी गति से चलती है, तो उसी दूरी को तय करने में कितना अधिक समय लगेगा?",
+    "options": [
+      "4 घंटा",
+      "10 घंटा",
+      "5 घंटा",
+      "3 घंटा"
+    ],
+    "answer": 3,
+    "explanation": "सामान्य गति 48 किमी/घंटा है, आधी गति 24 किमी/घंटा होगी, जिससे 10 घंटे लगेंगे, अतः 5 घंटे अधिक लगेंगे।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "cde74a654f89",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "एक आदमी स्कूटर द्वारा 64 किमी/घंटा की चाल से एक निश्चित दूरी तय करता है और वह साइकिल चलाकर 16 किमी/घंटा की गति से प्रारंभिक स्थान पर लौटता है। पूरी यात्रा की औसत चाल ज्ञात कीजिए।",
+    "options": [
+      "25.6 किमी/घंटा",
+      "51.2 किमी/घंटा",
+      "40 किमी/घंटा",
+      "26.5 किमी/घंटा"
+    ],
+    "answer": 1,
+    "explanation": "औसत चाल का सूत्र 2xy/(x+y) का उपयोग करने पर 25.6 किमी/घंटा प्राप्त होता है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "24410b46c5ec",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "120 मी. लंबी एक रेलगाड़ी 60 किमी/घंटा की चाल से चलते हुए एक पुल को 18 सेकंड में पार करती है। पुल की लंबाई ज्ञात कीजिए।",
+    "options": [
+      "150 मी.",
+      "160 मी.",
+      "170 मी.",
+      "180 मी."
+    ],
+    "answer": 4,
+    "explanation": "रेलगाड़ी द्वारा तय की गई कुल दूरी 300 मीटर है, जिसमें से 120 मीटर रेलगाड़ी की लंबाई घटाने पर पुल की लंबाई 180 मीटर आती है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "3e466e1e4d44",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "एक बस स्टेशन P से स्टेशन Q तक 70 किमी/घंटा की चाल से और स्टेशन Q से स्टेशन P तक 90 किमी/घंटा की चाल से जाती है। पूरी यात्रा के दौरान बस की औसत चाल क्या है?",
+    "options": [
+      "75.78 किमी/घंटा",
+      "78.75 किमी/घंटा",
+      "82.35 किमी/घंटा",
+      "80.25 किमी/घंटा"
+    ],
+    "answer": 2,
+    "explanation": "औसत चाल का सूत्र 2xy/(x+y) का उपयोग करने पर 78.75 किमी/घंटा प्राप्त होता है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "b4190544135d",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "एक चोर ने अपनी यात्रा 60 किमी/घंटा की चाल से शुरू की। 30 मिनट के बाद, पुलिस ने उसी स्थान से 80 किमी/घंटा की चाल से पीछा करना शुरू किया। पुलिस को चोर को पकड़ने में कितना समय (घंटे में) लगेगा?",
+    "options": [
+      "2 घंटे",
+      "5/2 घंटे",
+      "1/3 घंटे",
+      "3/2 घंटे"
+    ],
+    "answer": 4,
+    "explanation": "चोर द्वारा 30 मिनट में तय की गई 30 किमी की दूरी को सापेक्ष गति 20 किमी/घंटा से तय करने में 1.5 घंटे लगेंगे।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "1fdefd689cc9",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "एक कार 108 किमी/घंटा की चाल से एक निश्चित दूरी 3 घंटे में तय करती है। यदि चाल 27 किमी/घंटा कम कर दी जाती है, तो कार द्वारा समान दूरी को तय करने में लगने वाला समय क्या होगा?",
+    "options": [
+      "2 घंटे",
+      "3 1/2 घंटे",
+      "4 घंटे",
+      "2 1/2 घंटे"
+    ],
+    "answer": 3,
+    "explanation": "कुल दूरी 324 किमी है, नई चाल 81 किमी/घंटा है, जिससे 4 घंटे का समय लगेगा।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "10e747a06b05",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "1000 मी की एक रैखिक दौड़ में, सलोनी ने श्वेता को 100 मी से हराया, जबकि श्वेता ने सोनम को 150 मी से हराया। उसी दौड़ में सलोनी ने सोनम को कितने मीटर से हराया?",
+    "options": [
+      "225 मी",
+      "220 मी",
+      "250 मी",
+      "235 मी"
+    ],
+    "answer": 4,
+    "explanation": "अनुपात विधि का उपयोग करने पर सलोनी और सोनम की दौड़ का अनुपात 1000:765 आता है, जिससे 235 मीटर का अंतर मिलता है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "3348026d7bc3",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "140 मी और 160 मी लंबी दो ट्रेनें समानांतर लाइनों पर एक 40 किमी/घंटा की चाल से और दूसरी 50 किमी/घंटा की चाल से एक-दूसरे की ओर दौड़ रही हैं। जिस क्षण वे दोनों ट्रेनें आपस में मिलेंगी, उसके बाद कितने समय में वे एक-दूसरे को पार कर लेंगी?",
+    "options": [
+      "15 sec",
+      "12 sec",
+      "10 sec",
+      "13 sec"
+    ],
+    "answer": 2,
+    "explanation": "कुल दूरी 300 मीटर है और सापेक्ष गति 90 किमी/घंटा (25 मी/से) है, जिससे 12 सेकंड का समय लगता है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "63a6802bd895",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि रानी 15 किमी/घंटा की चाल से दौड़ती है, तो वह 200 मी की दूरी तय करने में कितना समय लेगी?",
+    "options": [
+      "24 sec",
+      "48 sec",
+      "12 sec",
+      "36 sec"
+    ],
+    "answer": 2,
+    "explanation": "रानी की गति 25/6 मी/से है, जिससे 200 मीटर की दूरी तय करने में 48 सेकंड लगेंगे।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "2183f71f00b7",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "अमन 15 किमी की दूरी 3 घंटे में और 20 किमी की दूरी 2 घंटे में तय करता है। अमन की औसत चाल क्या है?",
+    "options": [
+      "5 किमी/घंटा",
+      "6 किमी/घंटा",
+      "7 किमी/घंटा",
+      "8 किमी/घंटा"
+    ],
+    "answer": 3,
+    "explanation": "कुल दूरी 35 किमी है और कुल समय 5 घंटे है, जिससे औसत चाल 7 किमी/घंटा आती है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "f1d421625eac",
+    "video": "_z3uLGFOAWE",
+    "book": "ssc-gd-mathreason",
+    "q": "एक चोर 3:30 p.m. पर एक कार चुराता है, और उसे 80 किमी/घंटा की चाल से चलाता है। यदि चोरी का पता 4:00 p.m. पर चलता है, और मालिक दूसरी कार से 90 किमी/घंटा की चाल से पीछा करता है। वह चोर को कब पकड़ लेगा?",
+    "options": [
+      "7:00 p.m.",
+      "8:30 p.m.",
+      "7:30 p.m.",
+      "8:00 p.m."
+    ],
+    "answer": 4,
+    "explanation": "चोर 30 मिनट में 40 किमी आगे निकल जाता है, जिसे 10 किमी/घंटा की सापेक्ष गति से पकड़ने में 4 घंटे लगेंगे, जो 8:00 p.m. होगा।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "ce1d106d118e",
+    "video": "yXUlRYczdFY",
+    "book": "ssc-gd-mathreason",
+    "q": "चेतन शहर A से शहर B तक यात्रा करता है। यदि चेतन अपनी कार को अपनी सामान्य चाल की 3/4 की चाल से चलाता है, तो वह शहर B तक 33 मिनट देरी से पहुँचता है। यदि चेतन अपनी कार सामान्य चाल से चलाता है, तो शहर A से शहर B तक यात्रा करने में उसे कितना समय (मिनटों में) लगेगा?",
+    "options": [
+      "100",
+      "93",
+      "99",
+      "97"
+    ],
+    "answer": 3,
+    "explanation": "चाल का अनुपात 4:3 है, तो समय का अनुपात 3:4 होगा, 1 अनुपात का अंतर 33 मिनट है, तो 3 अनुपात 99 मिनट होगा।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "a6bea6b0621a",
+    "video": "yXUlRYczdFY",
+    "book": "ssc-gd-mathreason",
+    "q": "दो ट्रेनें 60 किमी/घंटा और 110 किमी/घंटा की चाल से विपरीत दिशाओं में गति कर रही हैं। एक ट्रेन की लंबाई 360 मी है। उन्हें एक-दूसरे को पार करने में 21 सेकंड का समय लगता है। दूसरी ट्रेन की लंबाई (मी में) दशमलव के 2 स्थानों तक ज्ञात कीजिए।",
+    "options": [
+      "630.92",
+      "632.93",
+      "630.08",
+      "631.66"
+    ],
+    "answer": 4,
+    "explanation": "सापेक्ष चाल 170 किमी/घंटा है, जिसे मीटर/सेकंड में बदलकर समय से गुणा करने पर कुल दूरी 991.66 मीटर आती है, जिसमें से 360 घटाने पर 631.66 मीटर मिलता है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "a2cd74b19a1f",
+    "video": "yXUlRYczdFY",
+    "book": "ssc-gd-mathreason",
+    "q": "यदि A : B = 5 : 8 और B : C = 4 : 7 है, तो A : B : C का मान ज्ञात कीजिए।",
+    "options": [
+      "5:8:14",
+      "5:8:10",
+      "7:8:12",
+      "4:9:15"
+    ],
+    "answer": 1,
+    "explanation": "B को समान करने के लिए अनुपात को 5:8 और 8:14 में बदलने पर 5:8:14 प्राप्त होता है।",
+    "topic": "Ratio and Proportion"
+  },
+  {
+    "id": "e833a43cfe55",
+    "video": "yXUlRYczdFY",
+    "book": "ssc-gd-mathreason",
+    "q": "दो ट्रेनें 50 किमी/घंटा और 110 किमी/घंटा की चाल से विपरीत दिशाओं से आ रही हैं। एक ट्रेन की लंबाई 500 मी है। उन्हें एक दूसरे को पार करने में 12 सेकंड का समय लगता है। दूसरी ट्रेन की लंबाई (m में) दशमलव के 2 स्थानों तक ज्ञात कीजिए।",
+    "options": [
+      "33.33",
+      "31.44",
+      "32.68",
+      "34.58"
+    ],
+    "answer": 1,
+    "explanation": "सापेक्ष चाल 160 किमी/घंटा है, जिसे मीटर/सेकंड में बदलकर समय से गुणा करने पर कुल दूरी 533.33 मीटर आती है, जिसमें से 500 घटाने पर 33.33 मीटर मिलता है।",
+    "topic": "Time, Speed and Distance"
+  },
+  {
+    "id": "644c6d5adb44",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagrams indicate the best relation between Table, Chair and Furniture?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "मेज और कुर्सी दोनों फर्नीचर के अंतर्गत आते हैं, लेकिन वे एक-दूसरे से अलग हैं।",
+    "topic": "Venn Diagram"
+  },
+  {
+    "id": "630928e2e9b9",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "P is father of Q and R is the son of S. T is the brother of P. Q is sister of R. How is S Related to T?",
+    "options": [
+      "Brother - in - law",
+      "Daughter",
+      "Sister - in - law",
+      "Brother"
+    ],
+    "answer": 3,
+    "explanation": "S, P की पत्नी है और T, P का भाई है। इसलिए S, T की भाभी (Sister-in-law) है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "1b33107b58e9",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Four friends M, N, O and P were playing cards. M is to the right of N and P is to the left of O. Then which of the following is a pair?",
+    "options": [
+      "P और O",
+      "M और P",
+      "M और N",
+      "N और P"
+    ],
+    "answer": 4,
+    "explanation": "ताश खेलते समय बैठने का क्रम N, M, O, P है। N और P एक जोड़ा बनाते हैं।",
+    "topic": "Seating Arrangement"
+  },
+  {
+    "id": "cdad99e4bdbe",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "In a class of 40 students, Ramesh is ranked 12th from the top. When three new students joined the class and all ranked above him, what will be his new rank from the top?",
+    "options": [
+      "12th",
+      "13th",
+      "14th",
+      "15th"
+    ],
+    "answer": 4,
+    "explanation": "रमेश की पुरानी रैंक 12 थी। तीन नए छात्र उससे ऊपर आने पर उसकी रैंक 12+3 = 15 हो जाएगी।",
+    "topic": "Ranking"
+  },
+  {
+    "id": "32f8f8997d78",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code, INSTITUTION is written as NOITUTITINS. How is PERFECTIONS written in that code?",
+    "options": [
+      "SNOITCFEPER",
+      "SNOITCEFERP",
+      "SNOITCEFREP",
+      "SNOITCEFPER"
+    ],
+    "answer": 4,
+    "explanation": "शब्द को दो भागों में विभाजित करके उल्टा किया गया है। PERFECTIONS का कोड SNOITCEFPER होगा।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "4f2e2fb20a53",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the related word/letters/number/ figure from the given alternatives.\n343 : 6 :: ? : ?",
+    "options": [
+      "256:4",
+      "196:17",
+      "225:15",
+      "512:7"
+    ],
+    "answer": 4,
+    "explanation": "7 का घन 343 है, और 7+1=8 का घन 512 है।",
+    "topic": "Analogy"
+  },
+  {
+    "id": "0abe3438e3ea",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing term in the following series ?\n14, 15, 19, 46, 62, ?",
+    "options": [
+      "185",
+      "187",
+      "183",
+      "181"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में अंतर 1^3, 2^2, 3^3, 4^2 है। अगला अंतर 5^3 = 125 होगा, जिसे 62 में जोड़ने पर 187 प्राप्त होता है।",
+    "topic": "Number Series"
+  },
+  {
+    "id": "ea7dea911079",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "If F & G = H ^ J, then which of the following is true?",
+    "options": [
+      "H and F are siblings.",
+      "F is the daughter of J.",
+      "G is the mother of J.",
+      "J is the wife of G's brother."
+    ],
+    "answer": 4,
+    "explanation": "समीकरण को हल करने पर J, G के भाई की पत्नी है।",
+    "topic": "Blood Relation"
+  },
+  {
+    "id": "00f38b913c25",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing number in the figure.",
+    "options": [
+      "25",
+      "37",
+      "12",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पंक्ति में, बीच वाली संख्या का वर्ग पहली संख्या में जोड़ने पर तीसरी संख्या प्राप्त होती है। 5 का वर्ग 25 है, जिसे 12 में जोड़ने पर 37 आता है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "cf616c7e4ef1",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "How many triangles are there in the given figure?",
+    "options": [
+      "18",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 3,
+    "explanation": "दी गई आकृति में कुल 26 त्रिभुज हैं।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "981dad7a0b76",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that will come next in the given series.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "आकृतियों में गोले और रेखाओं का क्रम एकांतर रूप से बदल रहा है।",
+    "topic": "Series"
+  },
+  {
+    "id": "39ae54a82c3c",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "How will 'safe vaccine' be written in that language?",
+    "options": [
+      "26",
+      "23",
+      "85",
+      "25"
+    ],
+    "answer": 4,
+    "explanation": "कोडिंग के अनुसार 'safe' का कोड 5 और 'vaccine' का कोड 2 है।",
+    "topic": "Coding-Decoding"
+  },
+  {
+    "id": "48b21684d305",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements:\nAll doors are walls.\nAll walls are rooms.\nAll rooms are flats.\nConclusion:\nI. Some flats are doors.\nII. All walls are flats.",
+    "options": [
+      "Only conclusion I follows.",
+      "Neither conclusion I nor II follows.",
+      "Both conclusions I and II follow.",
+      "Only conclusion II follows."
+    ],
+    "answer": 3,
+    "explanation": "दोनों निष्कर्ष दिए गए कथनों के आधार पर सही हैं।",
+    "topic": "Syllogism"
   }
 ]

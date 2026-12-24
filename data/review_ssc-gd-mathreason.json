@@ -5379,5 +5379,620 @@
       "status": "rule",
       "note": "option khali"
     }
+  },
+  {
+    "id": "2c84e49b6c17",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Income tax, Transport, Bus, Airplane",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "बस और हवाई जहाज दोनों परिवहन के साधन हैं, इसलिए वे परिवहन के अंदर आएंगे।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Diagrams are missing."
+    }
+  },
+  {
+    "id": "aeb1ceb95cc6",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "The position(s) of how many letters will remain unchanged if each letter in the word JOSTLED is arranged in the English alphabetical order?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "JOSTLED को वर्णमाला क्रम में व्यवस्थित करने पर DEJLOST प्राप्त होता है, जिसमें कोई भी अक्षर अपनी मूल स्थिति में नहीं है।",
+    "topic": "Alphabetical Order",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "95651c97d023",
+    "video": "2bbhGnxof1Q",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. _ K _ U T O _ L _ T O _ _ U T O K L",
+    "options": [
+      "LOKUKTUL",
+      "OLKUKUTL",
+      "OLKUKULT",
+      "OLKUKLUT"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला को पूरा करने के लिए OLKUKUTL का उपयोग किया जाता है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Number of blanks in the series does not match the options."
+    }
+  },
+  {
+    "id": "83241175b787",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 'निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी?'",
+    "options": [
+      "L",
+      "O",
+      "M",
+      "J"
+    ],
+    "answer": 3,
+    "explanation": "श्रृंखला में -5, -7, -5, -7 का पैटर्न चल रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Series is missing and options are letters, not numbers."
+    }
+  },
+  {
+    "id": "e34e8590df9b",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In the following question, set of letter clusters are given. The letter clusters of each set are related to the letter clusters of the same set by some Logic/Rule/Relation. From the given alternatives, select a group of letter clusters which follows the same Logic/Rule/Relation? 'निम्नलिखित प्रश्न में, अक्षर समूहों के सेट दिए गए हैं। प्रत्येक सेट के अक्षर समूह किसी तर्क/नियम/सम्बन्ध द्वारा उसी सेट के अक्षर समूहों से संबंधित हैं। दिए गए विकल्पों में से, अक्षर समूहों के उस समूह का चयन करें जो समान तर्क/नियम/सम्बन्ध का अनुसरण करता है?'",
+    "options": [
+      "(EI, GK, LP)",
+      "(KO, MT, NY)",
+      "(FC, HH, HM)",
+      "(DV, FA, JF)"
+    ],
+    "answer": 2,
+    "explanation": "अक्षर समूहों में +2, +2, +5, +5 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Reference set is missing."
+    }
+  },
+  {
+    "id": "584fb6dfdcea",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Complete the analogy. 'सादृश्यता को पूर्ण कीजिए।'",
+    "options": [
+      "5701",
+      "5702",
+      "5699",
+      "5695"
+    ],
+    "answer": 1,
+    "explanation": "संख्याओं के बीच -35 का अंतर है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Analogy is missing."
+    }
+  },
+  {
+    "id": "42d5d663e50b",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the correct mirror image of the given combination when the mirror is placed at 'PQ' as shown below. 'दिए गए संयोजन की सही दर्पण छवि का चयन करें जब दर्पण को नीचे दिखाए अनुसार 'PQ' पर स्थापित किया जाता है।'",
+    "options": [
+      "ZVBCWP",
+      "ZVBDWP",
+      "ZVBCMP",
+      "ZVBCWP"
+    ],
+    "answer": 1,
+    "explanation": "दर्पण छवि में अक्षरों का क्रम उलट जाता है।",
+    "topic": "Mirror Image",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "115633d44b6f",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'PART' is coded as 'QDPO' and 'GUNS' is coded as 'HXLN'. How will 'BONK' be coded in the same code language? 'एक निश्चित कूट भाषा में 'PART' को 'QDPO' के रूप में कूटबद्ध किया जाता है और 'GUNS' को 'HXLN' के रूप में कूटबद्ध किया जाता है। उसी कूट भाषा में 'BONK' को किस प्रकार कूटबद्ध किया जाएगा?'",
+    "options": [
+      "EQKE",
+      "CRLF",
+      "DRKH",
+      "BTKG"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों में +1 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "25fef62ac18b",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain coded language 'BEAMS' is coded as 'CHFLQ' and 'ARISE' is coded as 'BUNRC'. How will 'CONGO' be coded in the same code language? 'एक निश्चित कूट भाषा में 'BEAMS' को 'CHFLQ' के रूप में और 'ARISE' को 'BUNRC' के रूप में कूटित किया जाता है। उसी कूट भाषा में 'CONGO' को किस प्रकार कूटित किया जाएगा?'",
+    "options": [
+      "BRQGN",
+      "ESSEO",
+      "DRSFM",
+      "BPTHN"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों में -1 का पैटर्न चल रहा है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2aaee0a46de9",
+    "video": "bOSoVTPbOOs",
+    "book": "ssc-gd-mathreason",
+    "q": "Count the number of triangles in the given figure. 'दी गई आकृति में त्रिभुज की संख्या गिनें।'",
+    "options": [
+      "30",
+      "29",
+      "31",
+      "27"
+    ],
+    "answer": 2,
+    "explanation": "आकृति में त्रिभुजों की कुल संख्या 29 है।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Figure is missing, cannot count triangles."
+    }
+  },
+  {
+    "id": "176f3e8a1057",
+    "video": "klfIGW7CE1A",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? W, Y, ?, E, I, K, O, Q, U",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 4,
+    "explanation": "The series follows a pattern of +2, +4, +2, +4. Adding 4 to Y gives C.",
+    "topic": "Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 3
+    }
+  },
+  {
+    "id": "e5d349339935",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which face is opposite to face B? 'कौन सा फलक फलक B के विपरीत है?",
+    "options": [
+      "A",
+      "N",
+      "S",
+      "T"
+    ],
+    "answer": 1,
+    "explanation": "पासे में अनुपस्थित फलक सदैव उभयनिष्ठ फलक के विपरीत होता है।",
+    "topic": "Dice",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The question refers to a diagram that is not provided."
+    }
+  },
+  {
+    "id": "ff8602da1187",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagram indicates the best relation between Shirt, Cotton, Denim 'निम्नलिखित में से कौन सा आरेख 'शर्ट, कॉटन, डेनिम' के बीच सबसे अच्छा संबंध दर्शाता है?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "शर्ट कॉटन या डेनिम की हो सकती है, लेकिन कॉटन और डेनिम अलग-अलग फैब्रिक हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The question refers to diagrams that are not provided."
+    }
+  },
+  {
+    "id": "052b1ddad054",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Seven people, G, H, I, J, K, L and M, are sitting in a row, facing north(but not necessarily in the same order). No one sits to the right of M. Only three people sit between M and K. Only two people sit between K and H. G sits third to the left of L. J sits to the immediate right of L.How many people sit between I and H? 'सात व्यक्ति, G, H, I, J, K, L और M, एक पंक्ति में उत्तर के सम्मुख बैठे हैं (लेकिन जरूरी नहीं कि इसी क्रम में हों)। M के दायें कोई नहीं बैठा है। M और K के बीच केवल तीन व्यक्ति बैठे हैं। K और H के बीच केवल दो व्यक्ति बैठे हैं। G, L के बायें तीसरे स्थान पर बैठा है। J, L के ठीक दायें बैठा है। और H के बीच कितने व्यक्ति बैठे हैं?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "One"
+    ],
+    "answer": 1,
+    "explanation": "दी गई शर्तों के अनुसार बैठने का क्रम G, I, K, L, J, H, M है।",
+    "topic": "Seating Arrangement",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "25d975acb5f7",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that represents the letters, when sequentially placed from left to right in the blanks below, that will complete the letter series. अक्षरों का कौन-सा समूह रिक्त स्थानों पर क्रमिक रूप से रखने पर दी गई अक्षर श्रृंखला को पूर्ण करेगा?\nP __ u o p q t __ __ __ q _ u o p q _ u _",
+    "options": [
+      "qtuoptto",
+      "tquoptto",
+      "tquoptot",
+      "qtuoptto"
+    ],
+    "answer": 2,
+    "explanation": "श्रृंखला में 5 अक्षरों के समूह का पैटर्न दोहराया जा रहा है।",
+    "topic": "Letter Series",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "22779ffb1120",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "In a certain code language, 'TDZM' is coded as '8-24-2-15' and 'KRIY' is coded as '17-10 19-3'. What is the code for 'HAWP' in the given code language? 'एक विशेष कूट भाषा में, 'TDZM' को '8-24-2-15' के रूप में कूटबद्ध किया जाता है और 'KRIY' को '17-10 19-3' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'HAWP' का कूट क्या है?",
+    "options": [
+      "22-9-7-13",
+      "19-8-5-14",
+      "20-27-5-12",
+      "23-25-6-11"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के विपरीत अक्षरों के मान में +1 जोड़ने पर कूट प्राप्त होता है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "2f557e42cee7",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the next number. 'अगली संख्या ज्ञात कीजिए।\n65 86 114 149 191 ?",
+    "options": [
+      "232",
+      "240",
+      "226",
+      "216"
+    ],
+    "answer": 2,
+    "explanation": "अंतर में 7 का अंतर बढ़ रहा है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "0ea141173867",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the number of triangles in the given figure. 'दी गई आकृति में त्रिभुजों की संख्या ज्ञात कीजिए।",
+    "options": [
+      "17",
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "आकृति में 5 त्रिभुज हैं, जिनमें से प्रत्येक में 3 छोटे त्रिभुज हैं, कुल 15 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The question refers to a figure that is not provided."
+    }
+  },
+  {
+    "id": "641ff782ed9b",
+    "video": "z-bn1CdOFsg",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing character from the given alternatives. 'दिए गए विकल्पों में से लुप्त पद कीजिए।\n110 20 156\n121 25 169\n? 30 182",
+    "options": [
+      "137",
+      "136",
+      "135",
+      "132"
+    ],
+    "answer": 4,
+    "explanation": "प्रत्येक पंक्ति में (पहली संख्या - 10) + (दूसरी संख्या * 4) = तीसरी संख्या का पैटर्न है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "9366fe4caf9c",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the number that DOES NOT belong to the following group. 'उस संख्या का चयन कीजिए जो निम्नलिखित समूह से संबंधित नहीं है।'\n450 460 471 483 496 ?",
+    "options": [
+      "504",
+      "510",
+      "508",
+      "500"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं के बीच का अंतर क्रमशः 10, 11, 12, 13, 14 है। 496 में 14 जोड़ने पर 510 प्राप्त होता है, जो विकल्प में गलत है।",
+    "topic": "Number Series",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fc6c11d8c9e9",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. 'उस विकल्प का चयन करें जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले अक्षर-समूह से संबंधित है।'\nRF : TI :: XA : ZD :: QC : ?",
+    "options": [
+      "VG",
+      "SD",
+      "SF",
+      "QF"
+    ],
+    "answer": 3,
+    "explanation": "अक्षरों के बीच का अंतर +2 और +3 है। Q में 2 जोड़ने पर S और C में 3 जोड़ने पर F प्राप्त होता है।",
+    "topic": "Analogy",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "ebe188b25912",
+    "video": "wi9Uo9XdmnQ",
+    "book": "ssc-gd-mathreason",
+    "q": "Uttar Pradesh उत्तर प्रदेश : 80 :: TamilNadu तमिलनाडु : ?",
+    "options": [
+      "50",
+      "39",
+      "42",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "उत्तर प्रदेश में लोकसभा सीटों की संख्या 80 है, उसी प्रकार तमिलनाडु में लोकसभा सीटों की संख्या 39 है।",
+    "topic": "General Knowledge",
+    "why": {
+      "status": "time",
+      "model_answer": 2,
+      "video_answer": 2,
+      "note": "Lok Sabha seats are fixed but can change after delimitation."
+    }
+  },
+  {
+    "id": "e833a43cfe55",
+    "video": "yXUlRYczdFY",
+    "book": "ssc-gd-mathreason",
+    "q": "दो ट्रेनें 50 किमी/घंटा और 110 किमी/घंटा की चाल से विपरीत दिशाओं से आ रही हैं। एक ट्रेन की लंबाई 500 मी है। उन्हें एक दूसरे को पार करने में 12 सेकंड का समय लगता है। दूसरी ट्रेन की लंबाई (m में) दशमलव के 2 स्थानों तक ज्ञात कीजिए।",
+    "options": [
+      "33.33",
+      "31.44",
+      "32.68",
+      "34.58"
+    ],
+    "answer": 1,
+    "explanation": "सापेक्ष चाल 160 किमी/घंटा है, जिसे मीटर/सेकंड में बदलकर समय से गुणा करने पर कुल दूरी 533.33 मीटर आती है, जिसमें से 500 घटाने पर 33.33 मीटर मिलता है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Calculation results in 33.33, but options are likely incorrect."
+    }
+  },
+  {
+    "id": "644c6d5adb44",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Which of the following diagrams indicate the best relation between Table, Chair and Furniture?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "मेज और कुर्सी दोनों फर्नीचर के अंतर्गत आते हैं, लेकिन वे एक-दूसरे से अलग हैं।",
+    "topic": "Venn Diagram",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Diagrams are missing from the question."
+    }
+  },
+  {
+    "id": "ea7dea911079",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "If F & G = H ^ J, then which of the following is true?",
+    "options": [
+      "H and F are siblings.",
+      "F is the daughter of J.",
+      "G is the mother of J.",
+      "J is the wife of G's brother."
+    ],
+    "answer": 4,
+    "explanation": "समीकरण को हल करने पर J, G के भाई की पत्नी है।",
+    "topic": "Blood Relation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Missing definitions for symbols & and ^."
+    }
+  },
+  {
+    "id": "00f38b913c25",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the missing number in the figure.",
+    "options": [
+      "25",
+      "37",
+      "12",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पंक्ति में, बीच वाली संख्या का वर्ग पहली संख्या में जोड़ने पर तीसरी संख्या प्राप्त होती है। 5 का वर्ग 25 है, जिसे 12 में जोड़ने पर 37 आता है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "cf616c7e4ef1",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "How many triangles are there in the given figure?",
+    "options": [
+      "18",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 3,
+    "explanation": "दी गई आकृति में कुल 26 त्रिभुज हैं।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Figure is missing."
+    }
+  },
+  {
+    "id": "981dad7a0b76",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the option that will come next in the given series.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "आकृतियों में गोले और रेखाओं का क्रम एकांतर रूप से बदल रहा है।",
+    "topic": "Series",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Series is missing."
+    }
+  },
+  {
+    "id": "39ae54a82c3c",
+    "video": "dxN5Oooneeo",
+    "book": "ssc-gd-mathreason",
+    "q": "How will 'safe vaccine' be written in that language?",
+    "options": [
+      "26",
+      "23",
+      "85",
+      "25"
+    ],
+    "answer": 4,
+    "explanation": "कोडिंग के अनुसार 'safe' का कोड 5 और 'vaccine' का कोड 2 है।",
+    "topic": "Coding-Decoding",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "Context/coding language is missing."
+    }
   }
 ]

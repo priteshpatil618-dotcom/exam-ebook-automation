@@ -278,7 +278,7 @@
   {
     "id": "affa0beac83b",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "FAST : JDUU :: SLOW : WOQX :: JUMP : ?",
     "options": [
       "XNOQ",
@@ -290,7 +290,7 @@
   {
     "id": "2620d8ad4dec",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "ON : NPMO :: IN : HJMO :: TO : ?",
     "options": [
       "AT : CDUV",
@@ -302,7 +302,7 @@
   {
     "id": "e6aa18464707",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "सबसे तार्किक अनुक्रम का चयन कीजिए: Cell -> Tissue -> Organ -> Organ System (कोशिका -> ऊतक -> अंग -> अंग तंत्र)",
     "options": [
       "अंग -> कोशिका -> ऊतक -> अंग तंत्र",
@@ -314,7 +314,7 @@
   {
     "id": "b9a664cf3520",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "121 x 242, 242 x 363, 363 x 484, ________",
     "options": [
       "484 x 505",
@@ -326,7 +326,7 @@
   {
     "id": "96cf934065a0",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "H28, K38, N53, Q73, ?",
     "options": [
       "T98",
@@ -338,7 +338,7 @@
   {
     "id": "64a543157d6c",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "FHVQ, IJSO, LLPM, ONMK, ?",
     "options": [
       "RPJI",
@@ -350,7 +350,7 @@
   {
     "id": "65b32520211c",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "एक निश्चित कोड भाषा में, 'open the door' को 'wu ko tn' के रूप में कोडित किया जाता है और 'door is solid' को 'ko gk mb' के रूप में कोडित किया जाता है। दी गई भाषा में 'door' को कैसे कोडित किया जाएगा?",
     "options": [
       "tn",
@@ -362,7 +362,7 @@
   {
     "id": "419a9e028d45",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? कौन सा विकल्प, दिए गए शब्दों के सही क्रम को दर्शाता है जैसा कि अंग्रेजी शब्दकोश में दिखाई देंगे? 1. Season 2. Seating 3. Sense 4. Sealed 5. Seize",
     "options": [
       "1, 4, 2, 5, 3",
@@ -374,7 +374,7 @@
   {
     "id": "9af436229a3e",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Find the odd one out of the given options.\n1. rushed\n2. fast pace\n3. hurried\n4. slow pace",
     "options": [
       "1",
@@ -385,8 +385,8 @@
   },
   {
     "id": "535623bdb5f8",
-    "why": "options me English shabd",
-    "tries": 4,
+    "why": "sawal Devanagari me nahi",
+    "tries": 5,
     "q": "Complete the analogy.\nSMELL : ROSE :: WISDOM : ?",
     "options": [
       "Reading",
@@ -398,7 +398,7 @@
   {
     "id": "d3547c4a871f",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "दिए गए शब्दों को शब्दकोश में आने वाले क्रम के अनुसार व्यवस्थित कीजिए। 1. Crisis 2. Crime 3. Critic 4. Cricket 5. Cringle",
     "options": [
       "42531",
@@ -409,8 +409,8 @@
   },
   {
     "id": "2eed8c225908",
-    "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "why": "sawal me English shabd",
+    "tries": 5,
     "q": "Arrange the given words in the sequence in which they occur in the dictionary. दिए गए शब्दों को शब्दकोश में दर्शाए क्रमानुसार व्यवस्थित कीजिये- 1. Rumoured 2. Rudimen 3. Rumanian 4. Royalties 5. Rigorous",
     "options": [
       "5, 4, 2, 1, 3",
@@ -422,7 +422,7 @@
   {
     "id": "e88d85655c36",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Pick the odd one out: विषम विकल्प चुनें: 1. BDHN 2. ZAEJ 3. WYCI 4. HJNT",
     "options": [
       "BDHN",
@@ -434,7 +434,7 @@
   {
     "id": "a01b66e356f6",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "In a certain code language, 'planes get going' is coded as 'pn lm pg', and 'hard work get' is coded as 'kt rk lm'. 'hard is you' is coded as 'ab rk fg'. What can be the code for 'work' in that language? एक निश्चित कूट भाषा में, 'planes get going' को 'pn lm pg' के रूप में कूटबद्ध किया जाता है, और 'hard work get' को 'kt rk lm' के रूप में कूटबद्ध किया जाता है। 'hard is you' को 'ab rk fg' के रूप में कूटबद्ध किया जाता है। उसी भाषा में 'work' के लिए कूट क्या हो सकता है?",
     "options": [
       "kn",
@@ -446,7 +446,7 @@
   {
     "id": "8a6276a619d0",
     "why": "numbers badle",
-    "tries": 3,
+    "tries": 4,
     "q": "Six people - P, Q, R, S, T and U are sitting in a same row at equal distances. All are facing north. Only one person is sitting between Q and R. S is sitting third to the left of R. Two persons are sitting between T and U. T is sitting 2nd to the right of R. How many people are sitting between P and S? छह व्यक्ति - P, Q, R, S, T और U समान दूरी पर एक ही पंक्ति में बैठे हैं। सभी उत्तर की ओर उन्मुख हैं। Q और R के बीच केवल एक व्यक्ति बैठा है। S, R के बाये से तीसरे स्थान पर बैठा है। T और U के बीच दो व्यक्ति बैठे हैं। T, R के दांये से दूसरे स्थान पर बैठा है। P और S के बीच में कितने व्यक्ति बैठे हैं?",
     "options": [
       "One",
@@ -458,7 +458,7 @@
   {
     "id": "9d2a8ab6adaa",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Select the option which is different from the rest.",
     "options": [
       "MeET",
@@ -469,8 +469,8 @@
   },
   {
     "id": "a3cfa59d104d",
-    "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "why": "sawal me English shabd",
+    "tries": 4,
     "q": "Arrange the given words in the sequence in which they occur in the dictionary.\nनिम्नलिखित शब्दों को शब्दकोश में आने वाले क्रम के अनुसार लिखें।\n1. General\n2. Generate\n3. Generic\n4. Gender\n5. Generosity",
     "options": [
       "42135",
@@ -481,8 +481,8 @@
   },
   {
     "id": "a9eac55f795f",
-    "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "why": "sawal me English shabd",
+    "tries": 4,
     "q": "Arrange the given words in the sequence in which they occur in the dictionary.\nदिए गए शब्दों को उस क्रम में व्यवस्थित करें जिसमें वे शब्दकोश में आते हैं।\n1. Maternal\n2. Maternity\n3. Material\n4. Mathematics\n5. Mate",
     "options": [
       "35124",
@@ -494,7 +494,7 @@
   {
     "id": "669ff123e52b",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "'Robust' is related to 'Weak' in the same way as 'Gradual' is related to '________'. जिस प्रकार 'मजबूत', 'कमज़ोर' से संबंधित है उसी प्रकार 'उत्तरोत्तर' '________' से संबंधित है।",
     "options": [
       "Abrupt आकस्मिक",
@@ -506,7 +506,7 @@
   {
     "id": "4eaef89fd522",
     "why": "sawal Devanagari me nahi",
-    "tries": 3,
+    "tries": 4,
     "q": "Choose the address that is the same as the one given below: नीचे दिए गए पते के समान पता चुनें: No. 55, Hillcrest Villas, Shimla, Himachal Pradesh - 171001",
     "options": [
       "No. 55, Hillcrest Villas, Shimla, Uttarakhand - 171001",
@@ -518,7 +518,7 @@
   {
     "id": "e952e3bc135c",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "? : PA :: FA : DW :: PK : NG",
     "options": [
       "RE",
@@ -530,7 +530,7 @@
   {
     "id": "1b160430efb0",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "JT310 : WM218 :: AT520 : WD428 :: LD620 : ?",
     "options": [
       "GH518",
@@ -542,7 +542,7 @@
   {
     "id": "7e87eef076cc",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "(AR, CW, EB) (GU, IZ, KE)",
     "options": [
       "(QR, RW, XY)",
@@ -554,7 +554,7 @@
   {
     "id": "f2ee8d1cd4db",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "SP120 : PY180 :: EB200 : BK300 :: ? : KP135",
     "options": [
       "NG90",
@@ -565,8 +565,8 @@
   },
   {
     "id": "fd5b5cc34f7a",
-    "why": "arth: Question asks for letter but series contains numbers.",
-    "tries": 2,
+    "why": "arth: The question asks for a letter but the series contains numbers.",
+    "tries": 3,
     "q": "Select the letter will replace the question mark (?) in the following series. 14, 22, 32, 44, 58, 74, ?",
     "options": [
       "90",
@@ -578,7 +578,7 @@
   {
     "id": "402e4d61def7",
     "why": "sawal Devanagari me nahi",
-    "tries": 2,
+    "tries": 3,
     "q": "In a certain code language, 'mee muk pic' means 'roses are yellow', 'nil dic' means 'white flowers', 'pic muk dic' means 'flowers are yellow'. what will be the code for 'white' in the same language?",
     "options": [
       "dic",
@@ -589,8 +589,8 @@
   },
   {
     "id": "c4125465f9ea",
-    "why": "arth: Source series has F140, Marathi series has F140, likely typo in source",
-    "tries": 2,
+    "why": "arth: The series contains a typo F140 instead of F14O.",
+    "tries": 3,
     "q": "Which of the following numbers will replace the question mark (?) in the given series? निम्नलिखित में से कौन सी संख्या दी गई श्रृंखला में प्रश्न चिह्न (?) को प्रतिस्थापित करेगी? O5U, L7S, I10Q, F140, ?",
     "options": [
       "D19N",
@@ -602,7 +602,7 @@
   {
     "id": "3b2b532c98bc",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "If the hour hand of a wristwatch points towards North-West at 6:00 am, then which direction will the hour hand point towards at 9:00 pm?",
     "options": [
       "north-west",
@@ -614,7 +614,7 @@
   {
     "id": "6bd75930d1b6",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "SMOKE : POLLUTION :: FIRE : ?",
     "options": [
       "Death",
@@ -626,7 +626,7 @@
   {
     "id": "e99aeb719e93",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "जिसपर किसी प्रकार का प्रतिबंध हो' इस वाक्यांश के लिए सार्थक शब्द है - SSC GD 02 Feb 2023 Shift 4",
     "options": [
       "नि:स्पृह",
@@ -638,7 +638,7 @@
   {
     "id": "2d7ef2b8577d",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "घड़ों पानी पड़ना' मुहावरे का उचित अर्थ है - SSC GD 02 Feb 2023 Shift 4",
     "options": [
       "घर के अंदर जाना",
@@ -650,7 +650,7 @@
   {
     "id": "6bed06c8e3b3",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "वह जो खूब दान देता है। दिए गए वाक्यांश के लिए एक शब्द होगा - SSC GD 02 Feb 2023 Shift 4",
     "options": [
       "निर्दय",
@@ -662,7 +662,7 @@
   {
     "id": "3674f814b4e5",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "After arranging the given words according to dictionary order, which word will come at 'Fourth' position? दिए गए शब्दों को शब्दकोश क्रम के अनुसार व्यवस्थित करने के बाद कौन-सा शब्द 'चौथे' स्थान पर आएगा?",
     "options": [
       "Finance",
@@ -674,7 +674,7 @@
   {
     "id": "514230f5400e",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "निम्न में से कौन-सी, अकर्मक क्रिया नहीं है? SSC GD : 02 Feb 2023 Shift 4",
     "options": [
       "उगना",
@@ -686,7 +686,7 @@
   {
     "id": "d0983c5f2f95",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "ऐसी रचना या नाटक जो दुखांत हो SSC GD : 22 Feb, 2024 Shift 4",
     "options": [
       "अनुचर",
@@ -698,7 +698,7 @@
   {
     "id": "71196f5c248e",
     "why": "sawal me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "भारत में __________ (विभिन्न) प्रकार के लोग हैं। SSC GD : 22 Feb, 2024 Shift 4",
     "options": [
       "तन - तन",
@@ -708,21 +708,9 @@
     ]
   },
   {
-    "id": "23d0b677c508",
-    "why": "arth: Source word 'उत्साह' is repeated in the Marathi question.",
-    "tries": 1,
-    "q": "ओजगुण के कारण किसी रचना में ______ एवं उमंग का संचार करने की क्षमता आती है।",
-    "options": [
-      "उत्साह",
-      "दुख",
-      "आनंद",
-      "प्रेम"
-    ]
-  },
-  {
     "id": "01b9105b798f",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Arrange the given words in the sequence in which they occur in the dictionary. दिए गए शब्दों को शब्दकोश में आने वाले क्रम में व्यवस्थित कीजिए। 1. Introduce 2. Internship 3. Interaction 4. Interjection 5. Intervene 6. Interruption",
     "options": [
       "3, 4, 2, 6, 1, 5",
@@ -733,8 +721,8 @@
   },
   {
     "id": "2d8a8700ef2e",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "एक वस्तु को 1470 ₹ में बेचने पर विक्रेता को 16 2/3% का लाभ होता है। वस्तु का क्रय मूल्य ज्ञात करो",
     "options": [
       "1260 ₹",
@@ -745,8 +733,8 @@
   },
   {
     "id": "4545739694ec",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "एक दुकानदार किसी वस्तु को 9500 ₹ में बेचता है। यदि इस वस्तु पर उसे 18 3/4% का लाभ हो, तो वस्तु का क्रय मूल्य ज्ञात करो।",
     "options": [
       "7000",
@@ -757,8 +745,8 @@
   },
   {
     "id": "34f7423c35f9",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "किसी व्यक्ति ने 10 ₹ में 11 के भाव से संतरे खरीदे तथा 11 ₹ में 10 के भाव से बेच दिये परिणाम क्या रहा-",
     "options": [
       "21%",
@@ -769,8 +757,8 @@
   },
   {
     "id": "ab8fc13880c2",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "दो वस्तुओं में से पहली वस्तु को 50% हानि पर बेचा जाता है दूसरी वस्तु को 25% के लाभ पर बेचता है दो वस्तुओं के विक्रय मूल्य समान है पूरे सौदे में लाभ या हानि % ज्ञात करें:-",
     "options": [
       "28 4/7%",
@@ -781,8 +769,8 @@
   },
   {
     "id": "a3364e954b49",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "दो वस्तुओं में से एक वस्तु को 20% लाभ पर बेचा जाता है जबकि दूसरी वस्तु को 10% ही हानि पर बेचा जाता है दोनो वस्तुओं के विक्रय समाज हो व्यवसाय में लाभ हानि:",
     "options": [
       "2 6/7%",
@@ -793,8 +781,8 @@
   },
   {
     "id": "92c073312871",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "एक दुकानदार ने दो वस्तुओं में से प्रत्येक को 500 ₹ में बेचा पहली वस्तु पर उसे 50% की हानि हुई और दूसरी वस्तु पर उसे 50% का लाभ प्राप्त हुआ पूरे सौदे में लाभ या हानि का प्रतिशत ज्ञात करें",
     "options": [
       "25% हानि",
@@ -805,8 +793,8 @@
   },
   {
     "id": "844d20b3275a",
-    "why": "options me English shabd",
-    "tries": 1,
+    "why": "options Hindi me hain",
+    "tries": 2,
     "q": "एक व्यक्ति किसी वस्तु को 10% के लाभ पर बेचता है यदि वह बेचता तो इसे 640 ₹ कम में बेचता तो इसे 6% की हानि होती वस्तु का क्रय मूल्य ज्ञात करो:",
     "options": [
       "3000 ₹",
@@ -818,7 +806,7 @@
   {
     "id": "5f67a0cc5dac",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "एक दुकानदार कुछ सामान 9% हानि पर बेचता है। यदि उसने 7520 ₹ अधिक में बेचा होता उसे 7% का लाभ होता है सामान का क्रय मूल्य ज्ञात करो:",
     "options": [
       "47000",
@@ -830,7 +818,7 @@
   {
     "id": "f5f6bdc4d2b9",
     "why": "options me English shabd",
-    "tries": 1,
+    "tries": 2,
     "q": "एक दुकानदार सामान को 7% लाभ पर बेचता है यदि उसने उसे 4248 ₹ अधिक पर बेचा होता उसे 13% का लाभ होता है सामान का क्रय मूल्य ज्ञात करो:",
     "options": [
       "70800",
@@ -842,13 +830,73 @@
   {
     "id": "2911236fdd89",
     "why": "sawal Devanagari me nahi",
-    "tries": 1,
+    "tries": 2,
     "q": "Statements: A >= B >= C = D = E; F <= C > G. Conclusion: I: A >= F, II: D > G",
     "options": [
       "Neither Conclusion I nor II is true",
       "Both Conclusions I and II are true",
       "Only Conclusion II is true",
       "Only Conclusion I is true"
+    ]
+  },
+  {
+    "id": "d0acbd118a02",
+    "why": "arth: Option 3 contains an extra number and is incorrect.",
+    "tries": 1,
+    "q": "In this question, which one of the given responses would be a meaningful order of the following words: 1. Flower 2. Seed 3. Plant 4. Fruits 5. Tree",
+    "options": [
+      "2, 3, 5, 1, 4",
+      "2, 1, 3, 5, 4",
+      "2, 3, 1, 3, 4, 5",
+      "2, 1, 4, 5, 3"
+    ]
+  },
+  {
+    "id": "0610cd055e7f",
+    "why": "sawal Devanagari me nahi",
+    "tries": 1,
+    "q": "GT : IY :: FR : HW :: IN : ?",
+    "options": [
+      "JS",
+      "KS",
+      "IR",
+      "KU"
+    ]
+  },
+  {
+    "id": "7f6e915e19d8",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word VARIABLE is arranged in the reverse English alphabetical order? 'यदि शब्द VARIABLE के प्रत्येक अक्षर को विपरीत अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति अपरिवर्तित रहेगी?",
+    "options": [
+      "Four",
+      "One",
+      "Three",
+      "Two"
+    ]
+  },
+  {
+    "id": "313cc5ff4122",
+    "why": "sawal me English shabd",
+    "tries": 1,
+    "q": "Which option represents the correct order of the given words as they would appear in the English dictionary? 'कौन सा विकल्प दिए गए शब्दों के सही क्रम को निरूपित करता है जैसा कि वे अंग्रेजी शब्दकोश में आते हैं?\n1. Exacts\n2. Exotic\n3. Exactly\n4. Exacerbate\n5. Exhaust",
+    "options": [
+      "43251",
+      "54312",
+      "53421",
+      "43152"
+    ]
+  },
+  {
+    "id": "c7c20f1c1ef7",
+    "why": "options me English shabd",
+    "tries": 1,
+    "q": "Which letter-cluster does not belong to that group?\nकौन-सा अक्षर-समूह उस समूह से संबंधित नहीं है?",
+    "options": [
+      "Fawn/हिरणी का बच्चा",
+      "Mermaid/जलपरी",
+      "Minerva/सरस्वती",
+      "Sphinx/नरसिंह मूर्ति"
     ]
   }
 ]
