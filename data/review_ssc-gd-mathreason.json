@@ -6339,5 +6339,732 @@
       "note": "",
       "exp_answer": 0
     }
+  },
+  {
+    "id": "4725c3d8c7d3",
+    "video": "pXVIgh9Vw-A",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. 7 खिलाड़ियों का औसत स्कोर शुरुआत में 55 दर्ज किया गया था। हालाँकि, बाद में पता चला कि 35 का स्कोर गलती से 53 पढ़ लिया गया था। सही औसत स्कोर ज्ञात कीजिए। (दो दशमलव स्थानों तक पूर्णांकित)",
+    "options": [
+      "42.08",
+      "52.43",
+      "54.31",
+      "52.43"
+    ],
+    "answer": 2,
+    "explanation": "गलती सुधारने पर औसत में कमी आती है, जिससे सही औसत 52.43 प्राप्त होता है।",
+    "topic": "Average",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "a83ceb4ed7ff",
+    "video": "-VpTtUEHgkg",
+    "book": "ssc-gd-mathreason",
+    "q": "32 ÷ 8 × 3 - 3 × 3 का मूल्यांकन कीजिए:",
+    "options": [
+      "6",
+      "3",
+      "3",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "BODMAS नियम का पालन करते हुए, पहले भाग, फिर गुणा और अंत में घटाव करने पर 12 - 9 = 3 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "86ce47241370",
+    "video": "IolMnp_yCaw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q4. यदि एक 9 अंकों की संख्या 389x6378y, 72 से विभाज्य है, तो 6x + 7y का मान ज्ञात कीजिए।",
+    "options": [
+      "64",
+      "32",
+      "36",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "संख्या 8 और 9 से विभाज्य होनी चाहिए, जिससे x=6 और y=4 प्राप्त होता है।",
+    "topic": "Number System",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 1,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "674669bb3b9a",
+    "video": "IolMnp_yCaw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q4. यदि a : b = 3 : 7 और b : c = 4 : 9, तो a : b : c का मान ज्ञात कीजिए।",
+    "options": [
+      "12 : 28 : 63",
+      "12 : 28 : 63",
+      "3 : 28 : 9",
+      "3 : 28 : 9"
+    ],
+    "answer": 1,
+    "explanation": "b को समान करने के लिए अनुपात को गुणा करने पर 12:28:63 प्राप्त होता है।",
+    "topic": "Ratio",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "005af2e7d994",
+    "video": "IolMnp_yCaw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q6. यदि a : b = 3 : 4, b : c = 2 : 3, और c : d = 5 : 6, तो a : b : c : d क्या होगा?",
+    "options": [
+      "10 : 20 : 30 : 36",
+      "15 : 20 : 30 : 36",
+      "15 : 20 : 30 : 36",
+      "15 : 20 : 35 : 36"
+    ],
+    "answer": 2,
+    "explanation": "अनुपात को संतुलित करने पर 15:20:30:36 प्राप्त होता है।",
+    "topic": "Ratio",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "7f2bc3b7335f",
+    "video": "cV3h9tDpG3g",
+    "book": "ssc-gd-mathreason",
+    "q": "7 खिलाड़ियों का औसत स्कोर शुरुआत में 55 दर्ज किया गया था। हालाँकि, बाद में पता चला कि 35 का स्कोर गलती से 53 पढ़ लिया गया था। सही औसत स्कोर ज्ञात कीजिए। (दो दशमलव स्थानों तक पूर्णांकित)",
+    "options": [
+      "42.08",
+      "52.43",
+      "54.31",
+      "32.43"
+    ],
+    "answer": 2,
+    "explanation": "गलत स्कोर के कारण औसत में हुई वृद्धि को घटाकर सही औसत निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "fc59edd0aee0",
+    "video": "cV3h9tDpG3g",
+    "book": "ssc-gd-mathreason",
+    "q": "सचिन ने 152 कुर्सियां बेचीं और उसे 52 कुर्सियों के विक्रय मूल्य के बराबर लाभ हुआ। उसका लाभ प्रतिशत कितना है?",
+    "options": [
+      "47%",
+      "62%",
+      "57%",
+      "52%"
+    ],
+    "answer": 4,
+    "explanation": "लाभ को विक्रय मूल्य के संदर्भ में रखकर लाभ प्रतिशत की गणना की गई है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "f929d8025460",
+    "video": "cV3h9tDpG3g",
+    "book": "ssc-gd-mathreason",
+    "q": "वह छोटी से छोटी प्राकृतिक संख्या ज्ञात कीजिए, जो 26, 8, 11, और 13 से विभाज्य हो।",
+    "options": [
+      "1126",
+      "1144",
+      "1201",
+      "1082"
+    ],
+    "answer": 2,
+    "explanation": "दी गई संख्याओं का लघुत्तम समापवर्त्य 1144 है।",
+    "topic": "LCM and HCF",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "The LCM of 26, 8, 11, 13 is 2288, not in options."
+    }
+  },
+  {
+    "id": "e3e336a52535",
+    "video": "cV3h9tDpG3g",
+    "book": "ssc-gd-mathreason",
+    "q": "निम्नलिखित छूट योजनाओं के तहत ₹1,500 अंकित मूल्य वाली एक पुस्तक के विक्रय मूल्य (₹ में) के बीच कितना अंतर होगा? (i) प्रत्येक 20% की दो क्रमिक छूट (ii) 30% और 10% की दो क्रमिक छूट",
+    "options": [
+      "12",
+      "20",
+      "18",
+      "15"
+    ],
+    "answer": 4,
+    "explanation": "दोनों छूट योजनाओं के प्रभावी प्रतिशत की गणना करके अंतर निकाला गया है।",
+    "topic": "Discount",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "87a5e687b55b",
+    "video": "pWATuYdCmPs",
+    "book": "ssc-gd-mathreason",
+    "q": "16 × { 3 ÷ 3 × ( (19-13) / 3 ) }",
+    "options": [
+      "738",
+      "745",
+      "736",
+      "724"
+    ],
+    "answer": 3,
+    "explanation": "बोर्ड मास नियम का उपयोग करके समीकरण को हल किया गया है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The expression evaluates to 32, not in options."
+    }
+  },
+  {
+    "id": "4f8203107eaf",
+    "video": "pWATuYdCmPs",
+    "book": "ssc-gd-mathreason",
+    "q": "Q1. 170 m और 480 m लंबाई वाली दो रेलगाड़ियाँ एक ही दिशा में क्रमशः 70 km/h और 80 km/h की चाल से गतिमान है। पीछे से आ रही तेज चाल वाली रेलगाड़ी द्वारा दूसरी रेलगाड़ी को पूरी तरह से पार करने में कितना समय (मिनटों में) लगेगा?",
+    "options": [
+      "4",
+      "4.2",
+      "5",
+      "3.9"
+    ],
+    "answer": 4,
+    "explanation": "सापेक्ष गति और कुल दूरी का उपयोग करके समय की गणना की गई है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The result is 3.96 minutes, not exactly in options."
+    }
+  },
+  {
+    "id": "d1b8ee0a0458",
+    "video": "pWATuYdCmPs",
+    "book": "ssc-gd-mathreason",
+    "q": "Q4. (91 ÷ 7) × { 64/4 + 17/6 × (8 - 2) }",
+    "options": [
+      "447",
+      "434",
+      "429",
+      "432"
+    ],
+    "answer": 3,
+    "explanation": "बोर्ड मास नियम का उपयोग करके समीकरण को हल किया गया है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "97a34484d796",
+    "video": "pWATuYdCmPs",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. एक बेईमान दुकानदार अपने सामान को क्रय मूल्य पर बेचने का दावा करता है। हालाँकि, वह एक ऐसे वाट का उपयोग करता है जिसका वजन वास्तव में उस पर लिखे वजन से 21% कम है। उसका लाभ प्रतिशत ज्ञात कीजिए।",
+    "options": [
+      "27 47/79%",
+      "27 27/79%",
+      "28 28/79%",
+      "26 46/79%"
+    ],
+    "answer": 4,
+    "explanation": "बेईमान दुकानदार के लाभ प्रतिशत का सूत्र उपयोग किया गया है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "4aa2d73651ac",
+    "video": "pWATuYdCmPs",
+    "book": "ssc-gd-mathreason",
+    "q": "Q11. अनवर, अमित और गोपाल का औसत वजन 45 kg है। यदि अनवर और अमित का औसत वजन 43 kg है और अमित और गोपाल का औसत वजन 42 kg है, तो अमित का वजन (kg में) ज्ञात कीजिए।",
+    "options": [
+      "55",
+      "45",
+      "50",
+      "35"
+    ],
+    "answer": 4,
+    "explanation": "औसत के योग का उपयोग करके अमित का वजन निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "93bf481f013f",
+    "video": "pWATuYdCmPs",
+    "book": "ssc-gd-mathreason",
+    "q": "Q13. यदि 3x^2 और 4xy का तृतीयानुपाती 48 है, तो y का धनात्मक मान कितना है?",
+    "options": [
+      "8",
+      "9",
+      "6",
+      "3"
+    ],
+    "answer": 4,
+    "explanation": "तृतीयानुपाती के सूत्र (b^2/a) का उपयोग करके y का मान निकाला गया है।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "89ea9c4fee55",
+    "video": "zpSQ6fG4aEw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. किसी व्यक्ति ने ₹10 में 11 के भाव से संतरे खरीदे तथा ₹11 में 10 के भाव से बेच दिये, परिणाम क्या रहा- A person bought mangoes at the rate of 11 for 10 rupees and sold them at the rate of 10 for 11 rupees. What was the result?",
+    "options": [
+      "21%",
+      "40%",
+      "23%",
+      "Not."
+    ],
+    "answer": 1,
+    "explanation": "क्रय मूल्य 100 और विक्रय मूल्य 121 है, तो 21% का लाभ हुआ।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The correct answer is 21% profit, which is not in options."
+    }
+  },
+  {
+    "id": "c90834cf4ed8",
+    "video": "zpSQ6fG4aEw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q16. एक थैली में ₹2, ₹5 और ₹10 के सिक्के 5:7:8 के अनुपात में हैं, जिनका कुल मूल्य ₹1250 है। थैली में ₹5 के सिक्कों की संख्या कितनी है? A bag contains ₹2, ₹5, and ₹10 coins in the ratio 5:7:8, having a total value of ₹1250. What is the number of ₹5 coins in the bag?",
+    "options": [
+      "84",
+      "78",
+      "70",
+      "70"
+    ],
+    "answer": 3,
+    "explanation": "सिक्कों के कुल मूल्य को अनुपात के अनुसार हल करने पर 1 अनुपात = 10, तो ₹5 के सिक्कों की संख्या 7 * 10 = 70 है।",
+    "topic": "Ratio and Proportion",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "b0529914f82d",
+    "video": "zpSQ6fG4aEw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q18. तीन घंटियां एक साथ बजना शुरू होती हैं और क्रमशः 8 sec, 10 sec और 12 sec के अंतराल पर बजती हैं। 30 मिनट में वे कितनी बार एक साथ बजती हैं? Three bells start ringing simultaneously and ring at intervals of 8 sec, 10 sec and 12 sec respectively. How many times do they ring together in 30 min?",
+    "options": [
+      "17",
+      "14",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "8, 10, 12 का लघुत्तम समापवर्त्य 120 सेकंड (2 मिनट) है, 30/2 + 1 = 16 बार।",
+    "topic": "HCF and LCM",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "fc2b4656e469",
+    "video": "hotpTFjyElw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q6. एक खाद्य पदार्थ पर 30% और 20% की दो क्रमिक छूट प्रदान की गई। एक व्यक्ति ने खाद्य पदार्थ के लिए ₹840 का भुगतान किया। खाद्य पदार्थ की बिल राशि (in ₹) ज्ञात कीजिए।",
+    "options": [
+      "1,800",
+      "1,500",
+      "1,200",
+      "2,000"
+    ],
+    "answer": 2,
+    "explanation": "क्रमिक छूट के बाद 56% मूल्य बचता है, जो 840 के बराबर है।",
+    "topic": "Percentage",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 3,
+      "video_answer": 2,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "e2963d4b26a8",
+    "video": "hotpTFjyElw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q7. दो ट्रेनें 50 km/h और 110 km/h की चाल से विपरीत दिशाओं से आ रही हैं। एक ट्रेन की लंबाई 500 m है। उन्हें एक दूसरे को पार करने में 12 सेकंड का समय लगता है। दूसरी ट्रेन की लंबाई (m में) दशमलव के 2 स्थानों तक ज्ञात कीजिए।",
+    "options": [
+      "33.33",
+      "31.44",
+      "32.68",
+      "34.58"
+    ],
+    "answer": 1,
+    "explanation": "सापेक्ष चाल 160 km/h है, जिसे मीटर प्रति सेकंड में बदलकर दूरी निकाली गई है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Calculation results in 33.33 meters, but options are likely incorrect."
+    }
+  },
+  {
+    "id": "8ca4f9228ba7",
+    "video": "hotpTFjyElw",
+    "book": "ssc-gd-mathreason",
+    "q": "Q15. 97 किमी/घंटा की गति से यात्रा करने वाली 210 मीटर लंबी ट्रेन कितने सेकंड में पीछे से आएगी और पहली ट्रेन के समान दिशा में 79 किमी/घंटा की गति से यात्रा करने वाली 240 मीटर लंबी ट्रेन को पूरी तरह से पार कर जाएगी?",
+    "options": [
+      "84",
+      "96",
+      "90",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "सापेक्ष चाल 18 किमी/घंटा है, जिसे मीटर प्रति सेकंड में बदलकर समय निकाला गया है।",
+    "topic": "Time, Speed and Distance",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "17a2ad1ac24d",
+    "video": "QnGDmBZeCkM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q1. एक दुकानदार अपनी वस्तुओं पर इस तरह मूल्य अंकित करता है कि 20% छूट देने के उपरांत भी उसे 8% का लाभ होता है। उन वस्तुओं का अंकित मूल्य ज्ञात कीजिए, जिसकी लागत उसे ₹500 पड़ती है।",
+    "options": [
+      "₹765",
+      "₹875",
+      "₹575",
+      "₹675"
+    ],
+    "answer": 4,
+    "explanation": "20% छूट और 8% लाभ के अनुपात से अंकित मूल्य और लागत मूल्य का संबंध निकाल कर हल किया गया है।",
+    "topic": "Profit and Loss",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "5ab75ba64449",
+    "video": "QnGDmBZeCkM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q3. यदि 'a' और 'b' अभाज्य संख्याएं हैं, तो निम्नलिखित में से कौन-सा 'a' और 'b' का योग नहीं हो सकता है? (जहाँ a और b विशिष्ट अभाज्य संख्याएं हैं)",
+    "options": [
+      "28",
+      "10",
+      "14",
+      "6"
+    ],
+    "answer": 4,
+    "explanation": "6 को दो अभाज्य संख्याओं के योग के रूप में नहीं लिखा जा सकता है।",
+    "topic": "Number System",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "All options are possible sums of two distinct prime numbers."
+    }
+  },
+  {
+    "id": "7c613d635592",
+    "video": "QnGDmBZeCkM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q9. 30 आदमी 10 घंटे में 50 पेड़ काटते हैं। यदि 10 आदमी यह काम छोड़ कर चले जाते हैं, तो 15 घंटे में कितने पेड़ काटे जाएंगे?",
+    "options": [
+      "60",
+      "45",
+      "55",
+      "50"
+    ],
+    "answer": 4,
+    "explanation": "कार्य-समय के सूत्र M1*D1/W1 = M2*D2/W2 का उपयोग करके हल किया गया है।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "321c61b832b3",
+    "video": "QnGDmBZeCkM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q10. एक नाव शांत जल में 30 किमी/घंटा की गति से चल सकती है। यदि धारा का प्रवाह 2 किमी/घंटा है। नाव धारा के प्रतिकूल 56 किमी की दूरी तय करने में कितना समय लगेगा?",
+    "options": [
+      "2 घंटे",
+      "28 घंटे",
+      "28/15 घंटे",
+      "28/15 घंटे"
+    ],
+    "answer": 1,
+    "explanation": "प्रतिकूल गति 30-2 = 28 किमी/घंटा है, इसलिए 56 किमी के लिए 2 घंटे लगेंगे।",
+    "topic": "Boat and Stream",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "39f65cc92699",
+    "video": "QnGDmBZeCkM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q12. 10 वस्तुओं का औसत मूल्य Rs.89 है। यदि एक वस्तु का मूल्य Rs.35 है, तो शेष 9 वस्तुओं का औसत मूल्य (Rs में) ज्ञात कीजिए।",
+    "options": [
+      "80",
+      "90",
+      "85",
+      "95"
+    ],
+    "answer": 4,
+    "explanation": "कुल योग में से एक वस्तु का मूल्य घटाकर शेष का औसत निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "78126a6b2fd3",
+    "video": "QnGDmBZeCkM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q13. एक किसान के पास 10 तोते और 40 घोड़े हैं। प्रति जानवर पैरों की औसत संख्या ज्ञात करें।",
+    "options": [
+      "3.6",
+      "3.2",
+      "3.4",
+      "3.6"
+    ],
+    "answer": 1,
+    "explanation": "कुल पैरों की संख्या को कुल जानवरों की संख्या से विभाजित करके औसत निकाला गया है।",
+    "topic": "Average",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "b54218cfa836",
+    "video": "QnGDmBZeCkM",
+    "book": "ssc-gd-mathreason",
+    "q": "Q14. X एक कार्य को 15 दिनों में पूरा कर सकता है, और Y उसी कार्य को 20 दिनों में पूरा कर सकता है। यदि X और Y एकांतर दिनों में कार्य करते हैं और X पहले दिन कार्य आरंभ करता है, तो कार्य कितने दिनों में पूरा होगा?",
+    "options": [
+      "22",
+      "19",
+      "17",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "एकांतर दिनों के कार्य के चक्र को जोड़कर कुल दिनों की गणना की गई है।",
+    "topic": "Time and Work",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 2,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "16605f6b14eb",
+    "video": "pgnBRgXkRSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the value of - 7 ÷ {5 + 1 ÷ 2 - {4 + (4 of 2 ÷ 4) + (4 ÷ 4 of 2)}}.\n- 7 ÷ {5 + 1 ÷ 2 - {4 + (4 of 2 ÷ 4) + (4 ÷ 4 of 2)}} का मान ज्ञात करें।",
+    "options": [
+      "-7/2",
+      "-7",
+      "7/2",
+      "7"
+    ],
+    "answer": 4,
+    "explanation": "सबसे अंदर वाले ब्रैकेट से शुरू करके, बोर्ड मास नियम का पालन करते हुए हल करने पर 7 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "6279cd52891f",
+    "video": "pgnBRgXkRSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the simplified value of the following expression.\nनिम्नलिखित व्यंजक का सरलीकृत मान ज्ञात कीजिए।\n133 ÷ 19 × 3 - 48 ÷ 2 × 24 + 841 ÷ {(45 - 16)}",
+    "options": [
+      "46",
+      "21",
+      "12",
+      "42"
+    ],
+    "answer": 1,
+    "explanation": "ब्रैकेट को हल करने के बाद, ब्लॉक मेथड का उपयोग करके बोर्ड मास नियम से हल करने पर 46 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "The expression is ambiguous and the result is not in options."
+    }
+  },
+  {
+    "id": "65a3fe5579d3",
+    "video": "pgnBRgXkRSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Simplify the following expression:\nनिम्नलिखित व्यंजक को सरल कीजिए:\n[1/8 + {1/6 × (36/45 ÷ 24/25)} - {(12/21 × 14/15 ÷ 24/45)} + 27/36]",
+    "options": [
+      "1/27",
+      "1/108",
+      "1/72",
+      "1/36"
+    ],
+    "answer": 3,
+    "explanation": "ब्रैकेट को अलग-अलग हल करके, बोर्ड मास नियम का पालन करने पर 1/72 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Calculation results in 1.0833, not matching any options."
+    }
+  },
+  {
+    "id": "09fbc21e70f8",
+    "video": "pgnBRgXkRSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the value and simplify the following expression.\n109 - {121 ÷ (11 of 11) - (-4) - (3 - 8 - 1)}\n125 - (-3) (4 - 6 - 2) + 3(5 + (-3) of (-6)) का सरलीकृत मान ज्ञात करें।",
+    "options": [
+      "125",
+      "4/5",
+      "100",
+      "5/4"
+    ],
+    "answer": 2,
+    "explanation": "अंश और हर को अलग-अलग हल करने पर 100/125 प्राप्त होता है, जिसे सरल करने पर 4/5 मिलता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Question contains two unrelated expressions."
+    }
+  },
+  {
+    "id": "e541eceb6459",
+    "video": "pgnBRgXkRSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Simplify the following.\nनिम्नलिखित का सरलीकरण कीजिए।\n0.01 × 0.01 × 0.01 + 0.003 × 0.003 × 0.003 / 0.05 × 0.05 - 0.015 × 0.05 + 0.015 × 0.015",
+    "options": [
+      "13/15 × 10^3",
+      "13/25 × 10^-3",
+      "13/15 × 10^-3",
+      "13/15 × 10^-3"
+    ],
+    "answer": 2,
+    "explanation": "यह (a^3+b^3)/(a^2-ab+b^2) = a+b के रूप में है, जिसे हल करने पर 13/25 × 10^-3 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "fb7825a11e9f",
+    "video": "pgnBRgXkRSY",
+    "book": "ssc-gd-mathreason",
+    "q": "Solve the following expression.\nनिम्नलिखित व्यंजक को हल कीजिए।\n(777 × 777 × 777) + (423 × 423 × 423) / (777 × 777) - (777 × 423) + (423 × 423) × 1 / (77 - 47)",
+    "options": [
+      "400",
+      "40",
+      "1200",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "यह (a^3+b^3)/(a^2-ab+b^2) = a+b के रूप में है, जिसे हल करने पर 40 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Expression syntax is ambiguous and mathematically inconsistent with provided options."
+    }
+  },
+  {
+    "id": "64710f316c29",
+    "video": "pgnBRgXkRSY",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the value of the following:\nनिम्नलिखित का मान है:\n1 - 7 / 1 - 1 / 1 + 1 / 1 - 7",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "-1"
+    ],
+    "answer": 2,
+    "explanation": "नीचे से ऊपर की ओर हल करने पर अंत में 1-1 = 0 प्राप्त होता है।",
+    "topic": "Simplification",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
   }
 ]
