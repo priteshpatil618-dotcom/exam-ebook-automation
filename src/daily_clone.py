@@ -7,9 +7,21 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import shorts
 
 W, H, FPS = 720, 1280, 30
-INK, DIM, MINT, AMB, WHITE, PINK = (10,14,24), (120,132,150), (74,222,200), (255,196,77), (248,250,252), (251,113,133)
-PANEL = (20,38,48)
-VIOLET, BLUE = (170,120,255), (96,165,250)
+# रंगसंगती: workflow मध्ये CLONE_THEME=royal | maroon | forest   (MINT = मुख्य रेषा रंग, AMB = highlight)
+THEMES = {
+    "royal":  {"bg": (52,26,104), "edge": (17,9,40), "ink": (26,15,56), "panel": (52,32,98), "main": (255,138,112),
+               "hi": (255,216,20), "text": (255,250,242), "dim": (176,164,208), "alt": (255,96,178),
+               "alt2": (150,140,255), "alt3": (86,196,255)},
+    "maroon": {"bg": (108,24,48), "edge": (38,8,20), "ink": (52,12,26), "panel": (94,26,46), "main": (255,196,150),
+               "hi": (255,222,60), "text": (255,249,240), "dim": (214,168,176), "alt": (110,220,255),
+               "alt2": (196,160,255), "alt3": (130,232,160)},
+    "forest": {"bg": (18,82,54), "edge": (6,30,22), "ink": (8,42,30), "panel": (18,72,50), "main": (186,240,120),
+               "hi": (255,190,40), "text": (250,255,244), "dim": (158,190,170), "alt": (255,122,140),
+               "alt2": (190,160,255), "alt3": (110,205,255)},
+}
+THEME = THEMES.get(os.environ.get("CLONE_THEME", ""), THEMES["royal"])
+INK, DIM, MINT, AMB, WHITE, PINK, PANEL, VIOLET, BLUE = (THEME[k] for k in
+    ("ink", "dim", "main", "hi", "text", "alt", "panel", "alt2", "alt3"))
 COL = {"white": WHITE, "mint": MINT, "amber": AMB, "pink": PINK, "dim": DIM}
 TAG, SLOT_IST = "source-videos", "12:30"
 LOG, FAILED, STYLES, TOPICS = "data/clone_log.json", "data/clone_failed.json", "data/clone_styles.json", "data/clone_topics.json"
@@ -20,6 +32,8 @@ MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODELS") or
 # lite model फक्त सोप्या कामासाठी (topic वर्गीकरण); spec / drawing / QA साठी कधीही नाही
 LITE_MODEL = "gemini-3.5-flash-lite"
 ASK_TIMEOUT = 150
+ASK_BUDGET = 900                             # एका प्रश्नासाठी busy असताना जास्तीत जास्त एकूण वेळ (sec)
+SLOW = collections.Counter()                 # model -> सलग busy / timeout
 
 # YouTube Shorts safe zone (720x1280): वर search/back, उजवीकडे Like/Comment, खाली title/channel
 CX = 320                                   # डावीकडे सरकलेला मध्य
@@ -124,24 +138,29 @@ def ask(parts, want=("scenes", "maths"), lite_ok=False):
     errs, bad, dead, overloaded = [], 0, set(), False
     models = [m for m in MODELS if "lite" not in m]
     if lite_ok: models.append(LITE_MODEL)
-    for wait in (0, 30, 90):                         # 429/503 साठी थांबून पुन्हा
-        if wait: print(f"  Gemini busy, {wait}s thambto"); time.sleep(wait)
+    deadline = time.time() + ASK_BUDGET
+    for wait in (0, 20, 45, 90, 150, 150):           # 429/503 साठी थांबून पुन्हा
+        if wait:
+            if time.time() + wait > deadline: break
+            print(f"  Gemini busy, {wait}s thambto"); time.sleep(wait)
         busy = False
-        for model in models:
+        for model in sorted(models, key=lambda m: SLOW[m]):     # वारंवार अडकणारा model मागे
             if model in dead: continue
             try:
                 r = requests.post(f"{shorts.GEMINI_API}/models/{model}:generateContent", headers=key(),
                     timeout=ASK_TIMEOUT,
                     json={"contents": [{"parts": parts}], "generationConfig": {"responseMimeType": "application/json"}})
             except requests.RequestException as e:
-                busy = overloaded = True; errs.append(f"{model}: {e}"); print(" ", errs[-1][:200]); continue
+                busy = overloaded = True; SLOW[model] += 1
+                errs.append(f"{model}: {e}"); print(" ", errs[-1][:160]); continue
             if r.status_code == 200:
-                try: return parse_json(r, want)
+                try:
+                    out = parse_json(r, want); SLOW[model] = 0; return out
                 except (KeyError, IndexError, TypeError, ValueError) as e:
-                    bad += 1; errs.append(f"{model}: bad json {e}"); print(" ", errs[-1][:200]); continue
-            errs.append(f"{model}: {r.status_code} {r.text[:200]}"); print(" ", errs[-1])
-            if r.status_code in (429, 500, 502, 503, 504): busy = overloaded = True
-            else: dead.add(model)                    # 404 / 400 / 403: पुन्हा प्रयत्न नको
+                    bad += 1; errs.append(f"{model}: bad json {e}"); print(" ", errs[-1][:160]); continue
+            errs.append(f"{model}: {r.status_code} {r.text[:200]}"); print(f"  {model}: {r.status_code}")
+            if r.status_code in (429, 500, 502, 503, 504): busy = overloaded = True; SLOW[model] += 1
+            else: dead.add(model); print(" ", errs[-1])          # 404 / 400 / 403: पुन्हा प्रयत्न नको
         if not busy: break
     # एखादा model busy / timeout असेल तर तो video चा दोष नाही
     if bad and not overloaded: raise ValueError("Gemini ne chukicha JSON dila")
@@ -171,7 +190,8 @@ SCHEMA = """Return ONLY JSON:
 {"maths": true, "lesson_type": "numeric|concept", "source_visuals": ["short note of each visual device, in order"],
  "topic": "english-slug like cube-root", "title": "Marathi topic title, max 40 chars", "energy": "calm|friendly|energetic",
  "recap": "one-line formula or rule for the end card, max 30 chars",
- "scenes": [{"heading": "max 22 chars", "style": "pill|big", "narration": "simple spoken Marathi",
+ "source_beats": ["every teaching point of the original, one entry per example / formula / step, in order"],
+ "scenes": [{"heading": "max 22 chars", "style": "pill|big", "narration": "simple spoken Marathi", "beats": [0],
              "caption": "max 40 chars, key words in *stars*", "items": [ITEM, ...]}],
  "checks": [["12*18/(18-12)", 36]], "answer_option": 0}
 
@@ -257,7 +277,7 @@ it should appear. ITEM kinds (use the SPECIALISED kind whenever the original sho
    {"t":"dot","cx":,"cy":,"color":}  {"t":"node","cx":,"cy":,"label":"sin","color":}
    {"t":"pill","x":,"y":,"text":"त्रिज्या","color":}  {"t":"text","x":,"y":,"text":"..","size":28,"color":}
 
-Rules: 4 to 14 scenes, at most 6 items per scene (split crowded ideas into more scenes), 90-300 narration words in
+Rules: 4 to 18 scenes, at most 6 items per scene (split crowded ideas into more scenes), 90-380 narration words in
 total. One big central visual per scene, little text. The screen must never be empty: the first item's cue is in the
 first few words. No outro/subscribe scene. ALL digits 0-9. All visible text Marathi (A/B/x/sin allowed).
 "checks": arithmetic (numbers, + - * / **, sqrt(), cbrt()) with values, covering every numeric answer shown; rounded
@@ -284,6 +304,11 @@ visuals and teaching rhythm. Write every sentence yourself (do not translate lin
 numbers and a fresh hook sentence, and never use the creator's name, brand, website, slogans or follow lines. Where the
 facts are fixed (trig values, names of circle parts) keep the facts correct and use your own explanation and examples.
 Set "maths": false only if it is not a maths or reasoning lesson. Also add "energy".
+FIRST write "source_beats": watch to the end and list EVERY teaching point, one entry for each example, formula, step,
+shortcut and recap point (if a rule is shown with 3 examples, that is 3 entries). THEN make scenes that cover all of them
+in the same order; each scene lists the indexes it teaches in "beats". Never summarise ("so we get 6 formulas"): say and
+show each one, exactly as many as the original does. Narration must be about as long as the original's and explain WHY /
+HOW each step works as clearly as the original, in an excited news-anchor style with short punchy sentences.
 For every scene of the original, note what is on screen at each spoken sentence and keep that pairing: build-up sentences
 show the figure being built, rule sentences light exactly the parts named. Do not copy its colours, brand or wording.
 """ + SCHEMA
@@ -393,7 +418,9 @@ def hex_parts(h):
     v = lambda j: HEX[(i+j) % 6]
     if typ == "quotient": return [i, (i+1) % 6, (i+2) % 6], f"{v(0)}θ = {{{v(1)}θ|{v(2)}θ}}"
     if typ == "product": return [(i-1) % 6, i, (i+1) % 6], f"{v(0)}θ = {v(-1)}θ × {v(1)}θ"
-    if typ == "reciprocal": return [i, None, (i+3) % 6], f"{v(0)}θ = {{1|{v(3)}θ}}"
+    if typ == "reciprocal":
+        label = f"{v(0)}θ × {v(3)}θ = 1" if h.get("form") == "product" else f"{v(0)}θ = {{1|{v(3)}θ}}"
+        return [i, None, (i+3) % 6], label
     return list(HEX_SQUARE[h["vertex"]][0]), HEX_SQUARE[h["vertex"]][1]
 
 def hex_forms(h):
@@ -433,6 +460,14 @@ def fix_highlights(scene):
             near = " ".join(re.split(r"(?<=[.?!।])\s+", narr[:p])[-2:]) + re.split(r"[.?!।]", narr[p:])[0] if p >= 0 else narr
             names = [h["vertex"]] + ([HEX[(HEX.index(h["vertex"])+3) % 6]] if h["type"] == "reciprocal" else [])
             said = any(re.search(rf"(?<![a-z]){n}(?![a-z])|{ALIAS[n]}", narr, re.I) for n in names)
+            if h["type"] == "reciprocal" and p >= 0:          # पडद्यावर तेच रूप जे बोलले जाते
+                parts = re.split(r"(?<=[.?!।])\s+", narr)
+                ends, here = 0, narr
+                for s in parts:
+                    ends += len(s) + 1
+                    if p < ends: here = s; break
+                spoken = here if re.search("गुणिले|गुणाकार|छेद|भागिले|[×/]", here) else near
+                h["form"] = "product" if re.search("गुणिले|गुणाकार|×", spoken) and not re.search("छेद|भागिले", here) else "fraction"
             if RELATION.search(near) and said: keep.append(h)
             else: print(f"  highlight kadhla (narration julat nahi): {h['type']} {h['vertex']}")
         it["highlights"] = keep
@@ -512,6 +547,10 @@ def dedupe(scene):
         if it["kind"] == "hexagon":
             for h in it.get("highlights") or []: forms |= hex_forms(h)
     for it in scene["items"]:
+        if it["kind"] in ("eq", "line") and "?" in str(it["text"]):
+            if "?" + canon(it["text"]) in seen:
+                print("  punarukti kadhli:", it["text"]); continue
+            seen.add("?" + canon(it["text"]))
         if it["kind"] in ("eq", "line") and "?" not in str(it["text"]):
             parts = [canon(p) for p in re.split(r"[;]|,(?!\d)", str(it["text"])) if canon(p)]
             def dup(c):
@@ -612,8 +651,17 @@ def _validate(spec):
     assert spec.get("maths") is True, "maths lesson nahi"
     assert spec.get("topic") and spec.get("title"), "topic/title nahi"
     sc = spec["scenes"]
-    assert 3 <= len(sc) <= 14, "scenes 4-14 have"
-    assert 70 <= sum(len(s["narration"].split()) for s in sc) <= 340, "narration 90-300 shabd hava"
+    assert 3 <= len(sc) <= 18, "scenes 4-18 have"
+    words = sum(len(s["narration"].split()) for s in sc)
+    assert 70 <= words <= 420, "narration 90-380 shabd hava"
+    need = int(spec.get("min_words") or 0)
+    assert words >= need, (f"explanation too short: {words} narration words, need at least {need}. Teach every point "
+                           "of the original with all its examples, each with its own narration and highlight")
+    beats = spec.get("source_beats") or []
+    if beats:
+        covered = {int(b) for s in sc for b in s.get("beats") or []}
+        missing = [beats[i] for i in range(len(beats)) if i not in covered]
+        assert not missing, f"these points of the original are not taught: {missing[:6]} (add them, set scene 'beats')"
     checks = spec.get("checks") or []
     assert checks or spec.get("lesson_type") == "concept", "checks nahit"
     for expr, val in checks:
@@ -630,6 +678,10 @@ def _validate(spec):
                 "viewer's turn scene madhe '= ?' wala eq prashna ani comment hava"
         assert 1 <= len(s["items"]) <= 8, "pratyek scene madhe 1-6 items"
         narr = shorts.tts_prep(s["narration"])
+        for it in s["items"]:
+            if it.get("kind") == "hexagon":
+                it["carry"] = bool(i and any(x.get("kind") == "hexagon" for x in sc[i-1]["items"])
+                                   and not any(it.get(c) for c in ("left_cue", "right_cue", "center_cue", "shade_cue")))
         for it in s["items"]:
             k = it.get("kind")
             assert k in REQUIRED, f"ajnat item kind {k}"
@@ -815,14 +867,14 @@ def i_digits(it):
                         kill=cover_id if covered else None))
     if it.get("mark_cue"):
         def mark(d, y):
-            d.rounded_rectangle([xs[-1], y, xs[-1]+bw, y+bh], 14, fill=(48,18,32,255), outline=PINK+(255,), width=6)
+            d.rounded_rectangle([xs[-1], y, xs[-1]+bw, y+bh], 14, fill=INK+(255,), outline=PINK+(255,), width=6)
             text(d, xs[-1]+bw/2, y+bh/2, num[-1], bw*.82, PINK)
         out.append(Part(mark, it["mark_cue"], z=1, kill=cover_id if covered else None))
     if covered:
         def cover(d, y):
             x0, x1 = xs[nl]-9, xs[-1]+bw+9
-            d.rounded_rectangle([x0, y-9, x1, y+bh+9], 16, fill=(30,30,62,255))
-            box(d, x0, y-9, x1, y+bh+9, (170,120,255), 16, dash=True, fill=False)
+            d.rounded_rectangle([x0, y-9, x1, y+bh+9], 16, fill=PANEL+(255,))
+            box(d, x0, y-9, x1, y+bh+9, VIOLET, 16, dash=True, fill=False)
             text(d, (x0+x1)/2, y+bh/2, it.get("cover_text") or "लपवा", 40, WHITE, x1-x0-12)
         out.append(Part(cover, it["cover_cue"], z=2, anim="wipe", id=cover_id, glow=False))
     return bh + 62, out
@@ -1279,11 +1331,13 @@ def i_hexagon(it):
         if not it.get("center_cue"): hub(d, y)
         for key, ids in sides.items():
             if not it.get(key): nodes(d, y, ids)
-    out = [Part(base, it.get("cue"))]
+    carry = bool(it.get("carry"))                  # मागच्या scene ची आकृती: सुरुवातीपासून दिसते
+    out = [Part(base, it.get("cue"), carry=carry)]
     def shade(d, y):                                          # तीन पायथागोरस त्रिकोण, फिके
         for ids, _ in HEX_SQUARE.values():
             d.polygon([center(y) if j is None else P(y, j) for j in ids], fill=MINT+(48,))
-    out.append(Part(shade, it.get("shade_cue") or it.get("cue"), with_prev=not it.get("shade_cue"), z=-1, glow=False))
+    out.append(Part(shade, it.get("shade_cue") or it.get("cue"), with_prev=not it.get("shade_cue"), z=-1, glow=False,
+                    carry=carry))
     for key, ids in sides.items():
         if it.get(key): out.append(Part(lambda d, y, ids=ids: nodes(d, y, ids), it[key], z=1))
     if it.get("center_cue"): out.append(Part(hub, it["center_cue"]))
@@ -1767,8 +1821,8 @@ BUILDERS = {k: globals()["i_" + k] for k in REQUIRED if k != "tag"}
 # ---------- layout ----------
 def background():
     m = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(m).ellipse([20, 220, 620, 860], fill=105)
-    return Image.composite(Image.new("RGB", (W, H), (16, 40, 46)), Image.new("RGB", (W, H), (9, 12, 17)),
+    ImageDraw.Draw(m).ellipse([-60, 140, 700, 960], fill=215)
+    return Image.composite(Image.new("RGB", (W, H), THEME["bg"]), Image.new("RGB", (W, H), THEME["edge"]),
                            m.filter(ImageFilter.GaussianBlur(150))).convert("RGBA")
 
 def sprite(im, x, y, glow=True):
@@ -1947,11 +2001,11 @@ def nudges(es, dur):
     return out
 
 def flash(im, e, strength):
-    """घटक जागेवरच उजळतो (आकार / जागा बदलत नाही)."""
+    """घटकाच्या त्याच रंगाची प्रभा क्षणभर वाढते (रंग फिका होत नाही, जागा बदलत नाही)."""
     spr, x, y = e["spr"]
-    light = Image.blend(spr.convert("RGB"), Image.new("RGB", spr.size, WHITE), .55).convert("RGBA")
-    light.putalpha(spr.getchannel("A").point(lambda a: int(a*strength)))
-    im.alpha_composite(light, (max(0, x), max(0, y)), (max(0, -x), max(0, -y)))
+    halo = spr.filter(ImageFilter.GaussianBlur(9))
+    halo.putalpha(halo.getchannel("A").point(lambda a: int(min(255, a*1.8)*strength)))
+    im.alpha_composite(halo, (max(0, x), max(0, y)), (max(0, -x), max(0, -y)))
 
 # ---------- captions ----------
 MATHCH = re.compile(r"[0-9³²∛√×÷=<≤>≥→↔%°]")
@@ -2043,6 +2097,8 @@ everything else is "minor".
 FID_PROMPT = """9. The first video above is the ORIGINAL (reference for teaching quality only). Important teaching visuals
    must be present and properly drawn (not squeezed into plain text), with a comparable hook and ending. New numbers
    and new wording are REQUIRED, never a problem. A missing key visual is a "blocker"; name the item kind to use.
+   Count the points and examples the original teaches for each rule: fewer in the remake, or a weaker explanation of
+   how a step works, is a "blocker" (name exactly what is missing). Colours and branding differ on purpose.
 """
 RICH = {"digits", "mapping", "numberline", "stopwatch", "crossed", "drawing", "bars", "grid", "table", "frac",
         "tiles", "cancel", "decimal", "hand", "triangle", "ptable", "chips",
@@ -2068,6 +2124,8 @@ def fix_spec(spec, problems, extra=()):
                 "JSON in the same schema.\nPROBLEMS: " + json.dumps(problems, ensure_ascii=False) + "\nSPEC: "
                 + json.dumps(clean(spec), ensure_ascii=False) + "\n" + SCHEMA}])
 
+KEEP = ("voice", "topic", "min_words", "source_beats")       # दुरुस्तीनंतरही हे तसेच
+
 def valid_spec(spec, extra=(), tries=2):
     """validate; चूक असल्यास तीच चूक सांगून Gemini कडून दुरुस्ती."""
     for attempt in range(tries + 1):
@@ -2075,10 +2133,22 @@ def valid_spec(spec, extra=(), tries=2):
         except AssertionError as e:
             print("  spec chuk:", e)
             if attempt == tries or spec.get("maths") is not True: raise
-            spec = fix_spec(spec, [str(e)], extra)
+            kept = {k: spec[k] for k in KEEP if k in spec}
+            spec = {**fix_spec(spec, [str(e)], extra), **kept}
+
+def restore_question(old, new):
+    """दुरुस्ती करताना शेवटचा '= ?' प्रश्न हरवला तर आधीचा परत ठेवा."""
+    asks = lambda s: [it for it in s["items"] if it.get("kind") in ("eq", "line") and "?" in str(it.get("text", ""))]
+    try:
+        a, b = old["scenes"][-1], new["scenes"][-1]
+        if asks(a) and not asks(b) and any(it.get("kind") == "comment" for it in b["items"]):
+            q = dict(asks(a)[0]); q.pop("cue", None)
+            b["items"].insert(0, q)
+    except (KeyError, IndexError, TypeError): pass
+    return new
 
 def quality_gate(spec, bg, uri=None, ref=None):
-    keep = {k: spec[k] for k in ("voice", "topic") if k in spec}      # दुरुस्तीनंतरही आवाज/topic तोच
+    keep = {k: spec[k] for k in KEEP if k in spec}      # दुरुस्तीनंतरही आवाज/topic तोच
     blockers = []
     for attempt in range(3):
         v = qa(spec, bg, uri)
@@ -2094,7 +2164,7 @@ def quality_gate(spec, bg, uri=None, ref=None):
         fixes = blockers + static_notes(spec)
         print("  QA samasya:", blockers[:5])
         if attempt == 2: break
-        try: spec = {**valid_spec(fix_spec(spec, fixes)), **keep}
+        try: spec = valid_spec({**restore_question(spec, fix_spec(spec, fixes)), **keep})
         except AssertionError as e: print("  durusti chalali nahi:", e)
     raise AssertionError("QA pass zala nahi: " + json.dumps(blockers[:3], ensure_ascii=False))
 
@@ -2117,18 +2187,17 @@ def speech_stats(path):
     return {"rate": round(peaks/voiced, 2), "voiced": round(voiced / (len(sm)/100), 2)}
 
 def tempo_for(voice):
-    r = (voice or {}).get("rate")
-    if r: return round(min(1.25, max(0.95, float(r) / 5.33)), 2)       # 5.33 = Gemini awaaz, tempo 1.0 (maapleli)
-    return {"calm": 1.0, "friendly": 1.08, "energetic": 1.18}.get((voice or {}).get("energy"), 1.08)
+    """energetic news anchor गती: कधीही संथ नाही. मूळ video जास्त वेगवान असेल तर थोडा आणखी वेग."""
+    if os.environ.get("VOICE_TEMPO"): return float(os.environ["VOICE_TEMPO"])
+    r = float((voice or {}).get("rate") or 0)
+    return round(min(1.25, max(1.15, r / 5.33)), 2)
 
 def style_text(voice):
-    mood = {"calm": "calm and clear", "friendly": "friendly and encouraging",
-            "energetic": "upbeat and energetic"}.get((voice or {}).get("energy"), "friendly and encouraging")
-    return ("You are a Marathi school maths teacher explaining an exam trick in a quick YouTube Short. "
-            "Everything below is written in simple, everyday Marathi, so read EVERY word with Marathi "
-            "pronunciation and Marathi intonation. Never switch to Hindi and never use Hindi words or Hindi "
-            f"pronunciation. Use a {mood} tone, say numbers clearly, and keep natural short pauses at commas and "
-            "full stops. Do not add or change anything:\n\n")
+    return ("You are an energetic Marathi TV news anchor presenting a maths exam trick in a YouTube Short. Sound "
+            "excited, bright and confident from the very first word: punchy delivery, strong stress on numbers and key "
+            "words, lively rising and falling pitch, brisk pace, only very short pauses. Never sound sleepy, flat or "
+            "like a slow classroom reading. Everything below is in simple everyday Marathi: read EVERY word with "
+            "Marathi pronunciation and Marathi intonation, never Hindi. Do not add or change anything:\n\n")
 
 # ---------- video ----------
 def build(spec, cfg, out):
@@ -2190,7 +2259,11 @@ def fail(failed, k, e):
 def from_video(path, bg):
     uri = gemini_file(path)
     ref = [{"file_data": {"mime_type": "video/mp4", "file_uri": uri}}]
-    spec = ask(ref + [{"text": VIDEO_PROMPT}])
+    seconds = shorts.duration(path)
+    need = int(min(260, max(70, (seconds - 10) * 1.7)))          # मूळ video च्या लांबीप्रमाणे (outro वगळून)
+    spec = ask(ref + [{"text": VIDEO_PROMPT + f"\nThe original is {seconds:.0f} seconds long: write at least {need} "
+                       f"(ideally {int(need*1.2)}) narration words."}])
+    spec["min_words"] = need
     spec = valid_spec(spec, extra=ref)
     spec["voice"] = {"energy": spec.get("energy", "friendly"), **(speech_stats(path) or {})}
     print("  mool awaaz:", spec["voice"])
