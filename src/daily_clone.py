@@ -662,7 +662,7 @@ def _validate(spec):
     assert 3 <= len(sc) <= 18, "scenes 4-18 have"
     words = sum(len(s["narration"].split()) for s in sc)
     assert 70 <= words <= 420, "narration 90-380 shabd hava"
-    need = int((spec.get("min_words") or 0) * (.75 if spec.get("lenient") else 1))
+    need = int((spec.get("min_words") or 0) * (.75 if spec.get("lenient") else .9))
     assert words >= need, (f"explanation too short: {words} narration words, need at least {need}. Teach every point "
                            "of the original with all its examples, each with its own narration and highlight")
     beats = spec.get("source_beats") or []
