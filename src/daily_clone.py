@@ -1844,7 +1844,7 @@ def speech_map(pcm, rate, narration):
     hop = rate // 50
     env = [sum(abs(x) for x in pcm[i:i+hop:4]) / max(1, len(pcm[i:i+hop:4])) for i in range(0, len(pcm), hop)]
     total = len(pcm) / rate
-    thr = .08 * sorted(env)[int(len(env)*.95)
+    thr = .08 * sorted(env)[int(len(env)*.95)] if env else 0
     voiced = [i for i, v in enumerate(env) if v > thr]
     start, end = (voiced[0]*.02, (voiced[-1]+1)*.02) if voiced else (0.0, total)
     gaps, run = [], 0
