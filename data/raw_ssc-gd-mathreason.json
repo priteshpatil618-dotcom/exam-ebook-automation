@@ -21343,5 +21343,1340 @@
     "answer": 2,
     "explanation": "नीचे से ऊपर की ओर हल करने पर अंत में 1-1 = 0 प्राप्त होता है।",
     "topic": "Simplification"
+  },
+  {
+    "id": "2244c277cbb5",
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन:\nSome teachers are authors. कुछ शिक्षक लेखक हैं.\nAll authors are philosophers. सभी लेखक दार्शनिक हैं.\nConclusions / निष्कर्ष:\n1. Some teachers are philosophers. कुछ शिक्षक दार्शनिक हैं.\n2. All philosophers are authors. सभी दार्शनिक लेखक हैं.",
+    "options": [
+      "(a) केवल 1 लागू होता है",
+      "(b) केवल 2 लागू होता है",
+      "(c) दोनों 1 और 2 लागू होते हैं",
+      "(d) ना तो 1 लागू होता है और ना 2"
+    ],
+    "answer": 1,
+    "explanation": "वेन आरेख के अनुसार, शिक्षक और दार्शनिक के बीच संबंध है, लेकिन सभी दार्शनिक लेखक नहीं हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "0318f076dfcd",
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन:\nAll pens are books. सभी पेन किताबें हैं.\nAll books are papers. सभी किताबें कागज हैं.\nConclusions / निष्कर्ष:\n1. All pens are papers. सभी पेन कागज हैं.\n2. All papers are pens. सभी कागज कलम हैं.",
+    "options": [
+      "(a) केवल 1 अनुसरण करता है",
+      "(b) केवल 2 अनुसरण करता है",
+      "(c) 1 और 2 दोनों अनुसरण करते हैं",
+      "(d) न तो 1 और न ही 2 अनुसरण करता है"
+    ],
+    "answer": 1,
+    "explanation": "वेन आरेख के अनुसार, सभी पेन कागज के अंदर आते हैं, लेकिन सभी कागज पेन नहीं हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "1a96a4e5a708",
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन:\nSome frogs are larvae. कुछ मेंढक लार्वा हैं.\nSome larvae are tadpoles. कुछ लार्वा टेडपोल हैं.\nAll toads are tadpoles. सभी टेड टेडपोल हैं.\nConclusions / निष्कर्ष:\nI. Some tadpoles are frogs. कुछ टेडपोल मेंढक हैं.\nII. No toad is a frog. कोई भी टेड मेंढक नहीं है.\nIII. Some tadpoles are toads. कुछ टेडपोल टेड हैं.",
+    "options": [
+      "(a) केवल निष्कर्ष I अनुसरण करता है",
+      "(b) केवल निष्कर्ष III अनुसरण करता है",
+      "(c) केवल निष्कर्ष I और III अनुसरण करते हैं",
+      "(d) केवल निष्कर्ष II और III अनुसरण करते हैं"
+    ],
+    "answer": 2,
+    "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष III सही है क्योंकि टेडपोल का कुछ हिस्सा टेड है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "fecafa4f1e95",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : All questions are inquiries. सभी प्रश्न पूछताछ होती है। Some inquiries are illusions. कुछ पूछताछ भ्रम होती है। No illusion is a solution. कोई भी भ्रम समाधान नहीं होता। Conclusions / निष्कर्ष : 1. Some questions can be illusions. कुछ प्रश्न भ्रम हो सकते हैं। 2. No question is a solution. कोई भी प्रश्न समाधान नहीं होता।",
+    "options": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों लागू होते है",
+      "न तो I और न ही II लागू होता है"
+    ],
+    "answer": 1,
+    "explanation": "प्रश्न का कुछ हिस्सा भ्रम हो सकता है, लेकिन प्रश्न और समाधान के बीच कोई सीधा संबंध नहीं है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "a738d935d25e",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : 1. All viruses are pathogens. सभी विषाणु, रोगजनक हैं। 2. No pathogen is beneficial. कोई भी रोगजनक लाभकारी नहीं है। 3. Some microorganisms are pathogens. कुछ सूक्ष्मजीव रोगजनक हैं। Conclusions / निष्कर्ष : I. No virus is beneficial. कोई भी विषाणु लाभकारी नहीं है। II. Some microorganisms are not beneficial. कुछ सूक्ष्मजीव लाभकारी नहीं है। III. All pathogens are viruses. सभी रोगजनक, विषाणु हैं। IV. Some beneficial organisms are not microorganisms. कुछ लाभकारी जीव सूक्ष्मजीव नहीं है।",
+    "options": [
+      "केवल I और II अनुसरण करते है",
+      "केवल I, II और IV अनुसरण करते है",
+      "केवल I अनुसरण करता है",
+      "सभी चारों अनुसरण करते है"
+    ],
+    "answer": 1,
+    "explanation": "विषाणु रोगजनक के अंदर है और रोगजनक लाभकारी नहीं है, इसलिए विषाणु भी लाभकारी नहीं है। सूक्ष्मजीव का कुछ हिस्सा रोगजनक है जो लाभकारी नहीं है, इसलिए सूक्ष्मजीव का वह हिस्सा भी लाभकारी नहीं है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "20c8d6cb1002",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : No lamp is a bulb. कोई भी लैंप बल्ब नहीं है। All bulbs are glass. सभी बल्ब कांच हैं। All glass is brittle. सभी कांच भंगुर होते हैं। Conclusions / निष्कर्ष : 1. Some lamps are brittle. कुछ लैंप भंगुर होते हैं। 2. No lamp is glass. कोई भी लैंप कांच नहीं है।",
+    "options": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "answer": 4,
+    "explanation": "लैंप और भंगुर के बीच कोई सीधा संबंध नहीं है, और लैंप कांच हो सकता है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "225e2075ae7a",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some houses are trees. कुछ घर, पेड़ है। All flowers are houses. सभी फूल घर हैं। No vegetables are flowers. कोई सब्जी, फूल नहीं है। Conclusions / निष्कर्ष : (I) Some vegetables being houses is a possibility. कुछ सब्जियों के घर होने की संभावना है। (II) Some flowers being trees is a possibility. कुछ फूलों के पेड़ होने की संभावना है। (III) No vegetables are house. कोई सब्जी, घर नहीं है।",
+    "options": [
+      "दोनों निष्कर्ष I और III कथनों के अनुसार है",
+      "केवल निष्कर्ष II कथनों के अनुसार है",
+      "दोनों निष्कर्ष I और II कथनों के अनुसार है",
+      "केवल निष्कर्ष III कथनों के अनुसार है"
+    ],
+    "answer": 3,
+    "explanation": "सब्जी और घर के बीच कोई सीधा संबंध नहीं है, इसलिए संभावना सही है। फूल और पेड़ के बीच कोई सीधा संबंध नहीं है, इसलिए संभावना सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "5ff9ec971281",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some chairs are tables. कुछ कुर्सियां, मेज हैं। No table is window. कोई भी मेज, खिड़की नहीं है। Conclusions / निष्कर्ष : I. Some tables are chairs. कुछ मेज, कुर्सियां हैं। II. Some chairs are windows. कुछ कुर्सियां, खिड़की है। III. No chair is window. कोई भी कुर्सी, खिड़की नहीं है।",
+    "options": [
+      "केवल निष्कर्ष I तथा या तो I या III सही है",
+      "केवल निष्कर्ष I तथा या तो II या III सही है",
+      "केवल निष्कर्ष I और II सही है",
+      "केवल निष्कर्ष I और III सही है"
+    ],
+    "answer": 2,
+    "explanation": "मेज और कुर्सी के बीच संबंध है, और कुर्सी और खिड़की के बीच या तो संबंध है या नहीं है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "9cfa90bad0c2",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some pens are books. कुछ पेन, किताबें हैं। Some books are bags. कुछ किताबें, बैग हैं। Some bags are boxes. कुछ बैग, बक्से हैं। Conclusions / निष्कर्ष : I. All pens are boxes. सभी पेन, बक्से हैं। II. Some pens are not boxes. कुछ पेन, बक्से नहीं हैं।",
+    "options": [
+      "केवल निष्कर्ष I अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है",
+      "या तो निष्कर्ष I या II अनुसरण करता है",
+      "निष्कर्ष I और II दोनों अनुसरण करते है"
+    ],
+    "answer": 3,
+    "explanation": "पेन और बक्से के बीच कोई सीधा संबंध नहीं है, इसलिए या तो I या II सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "353a064576f7",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some keys are locks. कुछ चाबियां, ताले हैं। Some locks are doors. कुछ ताले, दरवाजे हैं। Conclusions / निष्कर्ष : I. No key is door. कोई भी चाबी, दरवाजा नहीं है। II. All keys are doors. सभी चाबियां, दरवाजे हैं। III. Some doors are not keys. कुछ दरवाजे, चाबी नहीं हैं।",
+    "options": [
+      "केवल निष्कर्ष III पालन करता है",
+      "केवल I और 3 अनुसरण करते है",
+      "केवल निष्कर्ष I पालन करता है",
+      "या तो निष्कर्ष I या II पालन करता है"
+    ],
+    "answer": 1,
+    "explanation": "दरवाजे और चाबी के बीच कोई सीधा संबंध नहीं है, इसलिए केवल निष्कर्ष III सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "214c8d7e5275",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some buses are trucks. कुछ बसें, ट्रक हैं। Some trucks are vans. कुछ ट्रक, वैन हैं। Conclusions / निष्कर्ष : I. Some buses are not vans. कुछ बसें, वैन नहीं हैं। II. All buses are vans. सभी बसें, वैन हैं।",
+    "options": [
+      "यदि केवल निष्कर्ष I अनुसरण करता है",
+      "यदि न तो I और न ही II अनुसरण करता है",
+      "यदि या तो I या II अनुसरण करता है",
+      "यदि I और II दोनों अनुसरण करते है"
+    ],
+    "answer": 3,
+    "explanation": "बस और वैन के बीच कोई सीधा संबंध नहीं है, इसलिए या तो I या II सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "bcb127b473b6",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some doctors are nurses. कुछ डॉक्टर, नर्स हैं। All nurses are painters. सभी नर्स, चित्रकार हैं। No painter is a singer. कोई भी चित्रकार, गायक नहीं है। Conclusions / निष्कर्ष : I. Some doctors are painters. कुछ डॉक्टर, चित्रकार हैं। II. No doctor is a singer. कोई भी डॉक्टर, गायक नहीं है। III. Some painters are not singers. कुछ चित्रकार, गायक नहीं हैं। IV. Some doctors are not singers. कुछ डॉक्टर, गायक नहीं हैं।",
+    "options": [
+      "केवल III और IV",
+      "केवल I, III और IV",
+      "केवल I और III",
+      "सभी चारों"
+    ],
+    "answer": 2,
+    "explanation": "डॉक्टर और चित्रकार के बीच संबंध है, चित्रकार और गायक के बीच कोई संबंध नहीं है, इसलिए निष्कर्ष I, III और IV सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "762dd0ba46cc",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some cats are dogs. कुछ बिल्लियां, कुत्ते हैं। All dogs are cows. सभी कुत्ते, गायें हैं। No cow is a horse. कोई भी गाय, घोड़ा नहीं है। Some horses are goats. कुछ घोड़े, बकरियां हैं। Conclusions / निष्कर्ष : I. Some cats are not horses. कुछ बिल्लियां, घोड़े नहीं हैं। II. Some goats are not cows. कुछ बकरियां, गायें नहीं हैं। III. Some goats are not dogs. कुछ बकरियां, कुत्ते नहीं हैं। IV. Some cats are goats. कुछ बिल्लियां, बकरियां हैं।",
+    "options": [
+      "सभी चारों",
+      "केवल I, II और III",
+      "केवल I और II",
+      "केवल I और III"
+    ],
+    "answer": 2,
+    "explanation": "बिल्ली और घोड़ा के बीच संबंध है, बकरी और गाय के बीच संबंध है, और बकरी और कुत्ता के बीच संबंध है, इसलिए निष्कर्ष I, II और III सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "6a01e72af281",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : All dogs are horses. सभी कुत्ते, घोड़े हैं। All cats are horses. सभी बिल्लियां, घोड़े हैं। Some goats are dogs. कुछ बकरियां, कुत्ते हैं। No cow is a horse. कोई भी गाय, घोड़ा नहीं है। Conclusions / निष्कर्ष : I. No cow is a cat. कोई भी गाय, बिल्ली नहीं है। II. Some goats are not cows. कुछ बकरियां, गायें नहीं हैं। III. Some dogs are cats. कुछ कुत्ते, बिल्लियां हैं। IV. Some dogs being cats is a possibility. कुछ कुत्तों के बिल्ली होने की संभावना है।",
+    "options": [
+      "केवल I, II और IV",
+      "केवल I और II",
+      "केवल I, II और III",
+      "सभी चारों"
+    ],
+    "answer": 1,
+    "explanation": "गाय और बिल्ली के बीच कोई संबंध नहीं है, बकरी और गाय के बीच संबंध है, और कुत्ता और बिल्ली के बीच संभावना है, इसलिए निष्कर्ष I, II और IV सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "b4d81ca63eb6",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : 1. Some ropes are chains. कुछ रस्सी, जंजीर हैं। 2. Some chains are hooks. कुछ जंजीर, हुक हैं। 3. No hook is a nail. कोई हुक, कील नहीं है। Conclusions / निष्कर्ष : 1. No nail is a chain. कोई कील, जंजीर नहीं है। 2. No hook is a rope. कोई हुक, रस्सी नहीं है। 3. Some chains are ropes. कुछ जंजीर, रस्सी हैं।",
+    "options": [
+      "केवल निष्कर्ष 3 अनुसरण करता है",
+      "केवल 1 और 3 अनुसरण करते है",
+      "केवल निष्कर्ष 1 और 2 अनुसरण करते है",
+      "केवल निष्कर्ष 1 और 2 अनुसरण करते है"
+    ],
+    "answer": 1,
+    "explanation": "जंजीर और रस्सी के बीच संबंध है, इसलिए निष्कर्ष 3 सही है।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "2b68b840faf9",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "1. Find the value of the following expression: \n\n√8 + √57 + √38 + √108 + √169 = ?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "इस प्रश्न को सबसे अंदर वाले वर्गमूल से हल करना शुरू करते हैं। अंत में √16 = 4 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "2f5b64db889c",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "2. Solve the following: \n\n√(√(1024) - (61 - √(138 + √36)))",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "सबसे अंदर वाले वर्गमूल से हल करना शुरू करते हैं। अंत में √25 = 5 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "9863d683f84a",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "3. Find the value of √(1.24 * 2.79) / √(2.64 * 5.94)",
+    "options": [
+      "31/44",
+      "33/64",
+      "44/31",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 4,
+    "explanation": "दशमलव हटाकर संख्याओं को सरल करने पर 31/66 प्राप्त होता है, जो विकल्पों में नहीं है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "eff6072b0e2b",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "4. Solve: \n(√21.16 ÷ √5.29 * √47.61 ÷ √5.29) + (√21.16 ÷ √5.29 * √47.61 ÷ √5.29) = ?",
+    "options": [
+      "19",
+      "17",
+      "15",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "कोष्ठक के अंदर की गणना करने पर 6 प्राप्त होता है, और कोष्ठक दो बार होने के कारण 6 * 2 = 12 उत्तर आता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "984e63784b02",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "5. What value should come in place of the question mark (?) in the following question? \n\n√13.69 * √21.16 ÷ √5.29 * √54.76 = ?",
+    "options": [
+      "56.58",
+      "12.96",
+      "54.76",
+      "24.01"
+    ],
+    "answer": 3,
+    "explanation": "सभी संख्याओं का वर्गमूल निकालने और सरल करने पर 54.76 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "25bbde1892a7",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "6. If √5 = 2.236, then the value of √5/2 - 10/√5 + √125 is",
+    "options": [
+      "5.59",
+      "7.826",
+      "8.944",
+      "10.062"
+    ],
+    "answer": 2,
+    "explanation": "व्यंजक को सरल करने पर √5 * 3.5 प्राप्त होता है, जिसका मान 7.826 है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "6ae3381bfefe",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "7. The simplification of the following yields the result is: \n(0.63̅ + 0.37̅ + 0.80̅)",
+    "options": [
+      "1.80",
+      "1.81̅",
+      "1.79",
+      "1.80"
+    ],
+    "answer": 2,
+    "explanation": "बार वाली संख्याओं को भिन्न में बदलकर जोड़ने पर 1.81̅ प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "18850699768a",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "8. If A = 0.312̅, B = 0.415̅ and C = 0.309̅, then what is the value of A + B + C?",
+    "options": [
+      "1211/1100",
+      "1043/1100",
+      "1097/1100",
+      "1141/1100"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं को भिन्न में बदलकर जोड़ने पर 1141/1100 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "3def62ef53b7",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "9. Arrange the fractions 5/9, 4/7, 3/5 and 2/3 in ascending order.",
+    "options": [
+      "3/5, 4/7, 2/3, 5/9",
+      "5/9, 4/7, 3/5, 2/3",
+      "2/3, 5/9, 4/7, 3/5",
+      "4/7, 5/9, 3/5, 2/3"
+    ],
+    "answer": 2,
+    "explanation": "अंश में दो शून्य लगाकर भाग देने पर प्राप्त मानों के आधार पर आरोही क्रम 5/9, 4/7, 3/5, 2/3 है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "2b2dc3795d01",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "10. The simplification of 3.36̅ - 2.05̅ + 1.33̅ equals:",
+    "options": [
+      "2.60",
+      "2.61̅",
+      "2.64",
+      "2.64̅"
+    ],
+    "answer": 4,
+    "explanation": "बार वाली संख्याओं को सरल करने पर 2.64̅ प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "98ae7ea324f7",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "11. Which of the following is in ascending order?",
+    "options": [
+      "1/2, 0.55, 3/5, 0.625",
+      "1/2, 3/5, 0.55, 0.625",
+      "0.55, 1/2, 0.625, 3/5",
+      "1/2, 0.55, 0.625, 3/5"
+    ],
+    "answer": 1,
+    "explanation": "सभी संख्याओं को दशमलव में बदलने पर 0.5, 0.55, 0.6, 0.625 प्राप्त होता है, जो आरोही क्रम में है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "f3a8f5524305",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "13. Simplify: \n4/(3*7) + 6/(7*13) + 8/(13*21) + 10/(21*31) + 12/(31*43)",
+    "options": [
+      "39/128",
+      "40/129",
+      "41/130",
+      "42/135"
+    ],
+    "answer": 2,
+    "explanation": "1/प्रथम पद - 1/अंतिम पद के सूत्र का उपयोग करने पर 40/129 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "f7265b8b9dd1",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "14. Find the value of 3/70 + 1/42 + 1/66 + 3/286 + 1/130 + 1/170",
+    "options": [
+      "7/85",
+      "3/85",
+      "11/85",
+      "9/85"
+    ],
+    "answer": 4,
+    "explanation": "पदों को गुणनखंडों में तोड़कर सरल करने पर 9/85 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "208c5dac9e1e",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "15. (1/(3*5) + 1/(5*7) + 1/(7*9) + 1/(9*11) + 1/(11*13) + 1/(13*15)) is equal to",
+    "options": [
+      "2/45",
+      "2/25",
+      "7/45",
+      "2/15"
+    ],
+    "answer": 4,
+    "explanation": "1/अंतर * (1/प्रथम पद - 1/अंतिम पद) के सूत्र का उपयोग करने पर 2/15 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "d28c72682574",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "16. If 27^3 ÷ 3^5 = 3^n, then find n.",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": 4,
+    "explanation": "आधार समान करने पर 3^4 = 3^n प्राप्त होता है, इसलिए n = 4 है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "e2134b550642",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "17. Simplify: 9^18 ÷ 3^14 of 27^3 * √6561",
+    "options": [
+      "3^17",
+      "3^16",
+      "3^15",
+      "3^18"
+    ],
+    "answer": 1,
+    "explanation": "सभी संख्याओं को आधार 3 में बदलने और सरल करने पर 3^17 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "989cfa215d51",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "18. If 5*∛x + 12*∛x = 13*∛x, then the value of x will be",
+    "options": [
+      "4",
+      "8",
+      "1",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "यह एक त्रिक (triplet) है, जहाँ ∛x = 2 होने पर x = 8 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "0fd35cd1d5ed",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "19. If (512/125)^3 * (512/125)^k = (8/5)^15, then find the value of k.",
+    "options": [
+      "-1",
+      "3",
+      "-2",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "आधार समान करने पर 9 + 3k = 15 प्राप्त होता है, जिससे k = 2 आता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "3bc3181cb8c6",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "20. Evaluate the expression (1024)^(n/5) * 4^(2n+1) / (16^n * 4^(n-1))",
+    "options": [
+      "128",
+      "64",
+      "16",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "आधार 2 में बदलने और सरल करने पर 2^4 = 16 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "e4614a888008",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter will be the 7th letter to the left of the 11th letter to the right of the 20th letter from the right end of the English alphabet? अंग्रेजी वर्णमाला में दाएँ छोर से 20वें अक्षर के दाएँ 11वें अक्षर के बाएँ 7वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "J",
+      "L",
+      "K",
+      "M"
+    ],
+    "answer": 3,
+    "explanation": "दाएँ से 20वें के दाएँ 11वें के बाएँ 7वाँ अक्षर निकालने के लिए 20-11+7 = 16वाँ अक्षर दाएँ से होगा, जो कि K है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "b04cd7fcd761",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter will be the 12th letter to the right of the letter which is 4th to the left of the 18th letter from the right end of the English alphabet? अंग्रेजी वर्णमाला में दाएँ से 18वें अक्षर के बाएँ चौथे अक्षर के दाएँ 12वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "Q",
+      "P",
+      "R",
+      "O"
+    ],
+    "answer": 1,
+    "explanation": "दाएँ से 18वें के बाएँ चौथे के दाएँ 12वाँ अक्षर निकालने के लिए 18+4-12 = 10वाँ अक्षर दाएँ से होगा, जो कि Q है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "0df6901a5b8c",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter will be the 8th letter to the left of the letter which lies exactly midway between D and X in the English alphabet? अंग्रेजी वर्णमाला में D और X के ठीक मध्य में स्थित अक्षर के बाएँ 8वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "E",
+      "G",
+      "H",
+      "F"
+    ],
+    "answer": 4,
+    "explanation": "D(4) और X(24) के मध्य का अक्षर (4+24)/2 = 14वाँ अक्षर N है, और N के बाएँ 8वाँ अक्षर 14-8 = 6वाँ अक्षर F है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "4dd1821f7ae3",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter will be the 9th letter to the right of the 5th letter to the left of the 15th letter from the left end of the English alphabet? अंग्रेजी वर्णमाला में बाएँ से 15वें अक्षर के बाएँ 5वें अक्षर के दाएँ 9वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "R",
+      "S",
+      "T",
+      "U"
+    ],
+    "answer": 2,
+    "explanation": "बाएँ से 15वें के बाएँ 5वें के दाएँ 9वाँ अक्षर निकालने के लिए 15-5+9 = 19वाँ अक्षर बाएँ से होगा, जो कि S है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "d76df29f76b4",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If all the vowels are removed from the English alphabet, which letter will be the 5th letter to the left of the 8th letter from the right end? यदि अंग्रेजी वर्णमाला से सभी स्वर हटा दिए जाएँ, तो दाएँ छोर से 8वें अक्षर के बाएँ 5वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "K",
+      "L",
+      "M",
+      "N"
+    ],
+    "answer": 2,
+    "explanation": "दाएँ से 8वें के बाएँ 5वें अक्षर के लिए 8+5 = 13वाँ अक्षर दाएँ से होगा, जो कि L है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "bbea973aabe0",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If every third letter of the English alphabet, starting with C (i.e. C, F, I, ...), is removed, which letter will be the 7th letter from the right end? यदि अंग्रेजी वर्णमाला में C से आरंभ करते हुए हर तीसरा अक्षर (C, F, I, ...) हटा दिया जाए, तो दाएँ छोर से 7वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "N",
+      "P",
+      "S",
+      "Q"
+    ],
+    "answer": 4,
+    "explanation": "तीसरे अक्षरों को हटाने के बाद दाएँ से 7वाँ अक्षर Q है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "e3fbbf292897",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter lies exactly in the middle of H and the letter which is 5th to the right of the 14th letter from the right end of the English alphabet? अंग्रेजी वर्णमाला में H तथा दाएँ से 14वें अक्षर के दाएँ 5वें अक्षर के ठीक मध्य में कौन-सा अक्षर है?",
+    "options": [
+      "M",
+      "K",
+      "L",
+      "N"
+    ],
+    "answer": 1,
+    "explanation": "दाएँ से 14वें के दाएँ 5वें अक्षर के लिए 14-5 = 9वाँ अक्षर दाएँ से R है, और H(8) तथा R(18) के मध्य का अक्षर (8+18)/2 = 13वाँ अक्षर M है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "7ff4ff4e4556",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the first half of the English alphabet is reversed, which letter will be the 18th letter to the left of the 7th letter from the right end? यदि अंग्रेजी वर्णमाला के पहले आधे भाग को उल्टा कर दिया जाए, तो दाएँ छोर से 7वें अक्षर के बाएँ 18वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "B",
+      "K",
+      "L",
+      "M"
+    ],
+    "answer": 3,
+    "explanation": "दाएँ से 7वें के बाएँ 18वें अक्षर के लिए 7+18 = 25वाँ अक्षर दाएँ से होगा, जो कि L है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "d1073085e4b5",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the positions of the first and second letters, third and fourth letters, fifth and sixth letters and so on of the English alphabet are interchanged, which letter will be the 9th letter to the left of the 21st letter from the left in the new series? यदि अंग्रेजी वर्णमाला के पहले-दूसरे, तीसरे-चौथे, पाँचवें-छठे और इसी प्रकार आगे के अक्षरों के स्थान आपस में बदल दिए जाएं, तो नई श्रृंखला में बाएँ से 21वें अक्षर के बाएँ 9वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "J",
+      "L",
+      "M",
+      "K"
+    ],
+    "answer": 4,
+    "explanation": "बाएँ से 21वें के बाएँ 9वें अक्षर के लिए 21-9 = 12वाँ अक्षर बाएँ से होगा, और स्थान बदलने के बाद 12वाँ अक्षर K है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "2a565981c8f0",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the English alphabet is written in reverse order, which letter will be the 5th letter to the right of the letter which is 9th to the left of the 17th letter from the left? यदि अंग्रेजी वर्णमाला को उल्टे क्रम में लिखा जाए, तो बाएँ से 17वें अक्षर के बाएँ 9वें अक्षर के दाएँ 5वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "L",
+      "N",
+      "M",
+      "O"
+    ],
+    "answer": 2,
+    "explanation": "बाएँ से 17वें के बाएँ 9वें के दाएँ 5वाँ अक्षर निकालने के लिए 17-9+5 = 13वाँ अक्षर बाएँ से होगा, जो कि N है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "307e793ad6e5",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the English alphabet is written in reverse order, which letter will be the 7th letter to the right of the 18th letter from the right? यदि अंग्रेजी वर्णमाला को उल्टे क्रम में लिखा जाए, तो दाएँ से 18वें अक्षर के दाएँ 7वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "J",
+      "L",
+      "K",
+      "Q"
+    ],
+    "answer": 3,
+    "explanation": "दाएँ से 18वें के दाएँ 7वें अक्षर के लिए 18-7 = 11वाँ अक्षर दाएँ से होगा, जो कि K है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "63d008175870",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the second half of the English alphabet is reversed, how many letters will be there between E and the letter which is 3rd to the left of S in the new series? यदि अंग्रेजी वर्णमाला के दूसरे आधे भाग को उल्टा कर दिया जाए, तो नई श्रृंखला में E तथा S के बाएँ तीसरे अक्षर के बीच कितने अक्षर होंगे?",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "E(5) और S के बाएँ तीसरे अक्षर V(22) के बीच 12 अक्षर होंगे।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "9630d59ce3be",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the first nine letters of the English alphabet are written in reverse order, which letter will be the 21st letter to the left of the 3rd letter from the right end? यदि अंग्रेजी वर्णमाला के पहले नौ अक्षरों को उल्टे क्रम में लिखा जाए, तो दाएँ छोर से तीसरे अक्षर के बाएँ 21वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "G",
+      "C",
+      "F",
+      "H"
+    ],
+    "answer": 1,
+    "explanation": "दाएँ से तीसरे के बाएँ 21वें अक्षर के लिए 3+21 = 24वाँ अक्षर दाएँ से होगा, जो कि G है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "7830f20541a4",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the first and second halves of the English alphabet are both written in reverse order, which letter will be the 5th letter to the right of the 15th letter from the right? यदि अंग्रेजी वर्णमाला के प्रथम तथा द्वितीय अर्द्धांश दोनों को विपरीत क्रम में लिखा जाए, तो दाएँ से 15वें अक्षर के दाएँ 5वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "U",
+      "V",
+      "W",
+      "X"
+    ],
+    "answer": 3,
+    "explanation": "दाएँ से 15वें के दाएँ 5वें अक्षर के लिए 15-5 = 10वाँ अक्षर दाएँ से होगा, जो कि W है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "ffa148e67dc8",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the first and second halves of the English alphabet are both written in reverse order, which letter will be the 11th letter to the left of the 19th letter from the left? यदि अंग्रेजी वर्णमाला के प्रथम तथा द्वितीय अर्द्धांश दोनों को विपरीत क्रम में लिखा जाए, तो बाएँ से 19वें अक्षर के बाएँ 11वाँ अक्षर कौन-सा होगा?",
+    "options": [
+      "E",
+      "F",
+      "G",
+      "S"
+    ],
+    "answer": 2,
+    "explanation": "बाएँ से 19वें के बाएँ 11वें अक्षर के लिए 19-11 = 8वाँ अक्षर बाएँ से होगा, जो कि F है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "e77f67385126",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter is the 7th letter to the right of the 15th letter from the right? दाएँ से 15वें अक्षर के दाएँ 7वाँ अक्षर कौन-सा है?",
+    "options": [
+      "G",
+      "I",
+      "S",
+      "H"
+    ],
+    "answer": 4,
+    "explanation": "दाएँ से 15वें के दाएँ 7वें अक्षर के लिए 15-7 = 8वाँ अक्षर दाएँ से होगा, जो कि H है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "254d38c1ab1f",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter is the 5th letter to the right of the second vowel from the left? बाएँ से दूसरे स्वर के दाएँ 5वाँ अक्षर कौन-सा है?",
+    "options": [
+      "I",
+      "K",
+      "J",
+      "T"
+    ],
+    "answer": 3,
+    "explanation": "बाएँ से दूसरा स्वर O है, और O के दाएँ 5वाँ अक्षर J है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "fb15870b4c6b",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "Which letter is the 4th letter to the left of the third vowel from the right? दाएँ से तीसरे स्वर के बाएँ चौथा अक्षर कौन-सा है?",
+    "options": [
+      "M",
+      "H",
+      "L",
+      "N"
+    ],
+    "answer": 1,
+    "explanation": "दाएँ से तीसरा स्वर I है, और I के बाएँ चौथा अक्षर M है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "2051c78f98ce",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If each letter of the word 'BRIGHTEN' is arranged in alphabetical order from left to right, how many letters will change their position? यदि शब्द 'BRIGHTEN' के प्रत्येक अक्षर को बाएँ से दाएँ अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति बदल जाएगी?",
+    "options": [
+      "पाँच",
+      "छः",
+      "आठ",
+      "सात"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों को वर्णमाला क्रम में व्यवस्थित करने पर 7 अक्षरों की स्थिति बदल जाती है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "57e257d282cd",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If each letter of the word 'COMPLEXITY' is rearranged from left to right in alphabetical order, how many letters will remain in their original positions? यदि शब्द 'COMPLEXITY' के प्रत्येक अक्षर को बाएँ से दाएँ अंग्रेजी वर्णमाला क्रम में पुनर्व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति अपरिवर्तित रहेगी?",
+    "options": [
+      "एक",
+      "दो",
+      "तीन",
+      "कोई नहीं"
+    ],
+    "answer": 2,
+    "explanation": "वर्णमाला क्रम में व्यवस्थित करने पर 2 अक्षरों की स्थिति अपरिवर्तित रहती है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "70700b9505b4",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If in the word 'COMPREHENSIVE' the first letter is interchanged with the last letter, the second letter with the second-last letter, and so on, which letter will be the 4th letter to the right of 'N' in the newly formed word? यदि शब्द 'COMPREHENSIVE' में पहले अक्षर को अंतिम अक्षर से, दूसरे अक्षर को अंत से दूसरे अक्षर से बदल दिया जाए और इसी प्रकार आगे भी, तो नए शब्द में 'N' के दाएँ चौथा अक्षर कौन-सा होगा?",
+    "options": [
+      "E",
+      "R",
+      "H",
+      "P"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों को पलटने के बाद N के दाएँ चौथा अक्षर R है।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "e9a869ccb340",
+    "video": "iMB9U-hBj9E",
+    "book": "ssc-gd-mathreason",
+    "q": "If the first, fourth and seventh letters of the word 'MECHANIC' are replaced by the letters immediately preceding them in the English alphabet, and the second and sixth letters are replaced by the letters immediately following them, how many letters (according to the English alphabet series) are there between the second and sixth letters of the newly formed word? यदि शब्द 'MECHANIC' के पहले, चौथे और सातवें अक्षरों को अंग्रेजी वर्णमाला में उनके ठीक पहले वाले अक्षरों से तथा दूसरे और छठे अक्षरों को उनके ठीक बाद वाले अक्षरों से बदल दिया जाए, तो नए शब्द के दूसरे और छठे अक्षर के बीच (अंग्रेजी वर्णमाला श्रृंखला के अनुसार) कितने अक्षर हैं?",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "8"
+    ],
+    "answer": 4,
+    "explanation": "अक्षरों को बदलने के बाद दूसरा अक्षर F है और छठा अक्षर O है, इनके बीच 8 अक्षर आते हैं।",
+    "topic": "Alphabet Test"
+  },
+  {
+    "id": "b13291ec151c",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the missing number from given responses. \nदिये गये विकल्पों में लुप्त संख्या ज्ञात कीजिए\nDU 51 GS\nLP ? QM\nJO 57 RN",
+    "options": [
+      "60",
+      "56",
+      "58",
+      "54"
+    ],
+    "answer": 3,
+    "explanation": "प्रत्येक पंक्ति में अक्षरों के मानों का योग करके उन्हें आपस में जोड़ने पर बीच की संख्या प्राप्त होती है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "bfbe5b565e6f",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "Which answer figure will complete the pattern in the question figure? \nकौन सी उत्तर आकृति दिये गये प्रश्न आकृति को पूरा करेगी?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "तीर की दिशा और संख्या के पैटर्न का पालन करते हुए सही विकल्प C है।",
+    "topic": "Non-Verbal Reasoning"
+  },
+  {
+    "id": "32bd6de73bd1",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "how many triangles are there in the given figure? \nदी गई प्रश्न आकृति में कितने त्रिभुज हैं?",
+    "options": [
+      "35",
+      "30",
+      "28",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "दी गई आकृति में त्रिभुजों की कुल संख्या 35 है।",
+    "topic": "Counting Figures"
+  },
+  {
+    "id": "1353f100d871",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "From the set of numbers given in the four alternatives, which is the most similarly to the given set. \nदिये गये विकल्पों में चार संख्या समुच्चय दिये गये हैं। उनमें से उस संख्या समुच्चय को पहचानने जो प्रश्नों में दिये समुच्चय से मूल रखता है।\nGiven set : (28, 35, 40)",
+    "options": [
+      "(16, 24, 34)",
+      "(23, 29, 37)",
+      "(16, 23, 28)",
+      "(22, 30, 34)"
+    ],
+    "answer": 3,
+    "explanation": "दिये गये समुच्चय में संख्याओं के बीच का अंतर 7 और 5 है, जो विकल्प C में भी है।",
+    "topic": "Number Analogy"
+  },
+  {
+    "id": "813fe96e8103",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "If (-) stands for division,(+) for multiplication ,(÷) for subtraction and (x) for addition which one of the following answer is correct of the given question? \nयदि (-) विभाजन का चिन्ह हो और (+) गुणन का तथा (÷) घटाने का चिन्ह हो और (x) जोड़ने का तो निम्न प्रश्न का उत्तर क्या होगा?\n100 + 5 - 10 x 250 ÷ 200 = ?",
+    "options": [
+      "150",
+      "200",
+      "50",
+      "100"
+    ],
+    "answer": 4,
+    "explanation": "चिन्हों को बदलने के बाद समीकरण 100 * 5 / 10 + 250 - 200 = 100 होता है।",
+    "topic": "Mathematical Operations"
+  },
+  {
+    "id": "855301d161bd",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd word/ letters/ number/ number pair from the given alternatives. \nदिये गये विकल्पों में से विषम शब्द/अक्षरों/संख्या युग्म को चुनिए।",
+    "options": [
+      "BD",
+      "HJ",
+      "LP",
+      "RT"
+    ],
+    "answer": 3,
+    "explanation": "अन्य सभी विकल्पों में अक्षरों के बीच का अंतर 2 है, जबकि LP में अंतर 4 है।",
+    "topic": "Odd One Out"
+  },
+  {
+    "id": "b0332e65d7a8",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "On 8th January 2013, Saturday falls. What day of the week was it on 8th January 2011? \n8 जनवरी, 2013 को शनिवार होता है तो 8 जनवरी 2011 को सप्ताह का कौन सा दिन था?",
+    "options": [
+      "Monday / सोमवार",
+      "Tuesday / मंगलवार",
+      "Wednesday / बुधवार",
+      "Thursday / बृहस्पतिवार"
+    ],
+    "answer": 3,
+    "explanation": "2013 से 2011 के बीच 2 साल का अंतर है, जिसमें एक लीप वर्ष है, इसलिए 3 दिन घटाने पर बुधवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "475510fff6e4",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the missing term. (लुप्त पद ज्ञात कीजिए)",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पंक्ति में, पहली दो संख्याओं का योग करके 2 से भाग देने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "5222fea3741b",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "What is the angle between minute hand and hour hand at 2:10? (2 बजकर 10 मिनट पर घड़ी की सुइयों के बीच में कितना कोण बनेगा?)",
+    "options": [
+      "10°",
+      "20°",
+      "5°",
+      "15°"
+    ],
+    "answer": 3,
+    "explanation": "घड़ी की सुइयों के बीच का कोण निकालने के लिए 10 मिनट को 2 से भाग देने पर 5° प्राप्त होता है।",
+    "topic": "Clock"
+  },
+  {
+    "id": "e764eb80cc29",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the missing term. (नीचे दिए गए प्रश्न में लुप्त पद ज्ञात कीजिए)",
+    "options": [
+      "36",
+      "41",
+      "50",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "पहली दो संख्याओं का गुणा करके तीसरी संख्या जोड़ने पर चौथी संख्या प्राप्त होती है।",
+    "topic": "Missing Number"
+  },
+  {
+    "id": "953ac132588b",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "If today is Sunday then which day would be the 65th day after today? (यदि आज रविवार है तो आज के बाद 65वां दिन कौन सा होगा?)",
+    "options": [
+      "Monday / सोमवार",
+      "Sunday / रविवार",
+      "Tuesday / मंगलवार",
+      "Wednesday / बुधवार"
+    ],
+    "answer": 3,
+    "explanation": "65 को 7 से भाग देने पर 2 शेषफल बचता है, रविवार में 2 दिन जोड़ने पर मंगलवार आता है।",
+    "topic": "Calendar"
+  },
+  {
+    "id": "4f4cddc0a0e5",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words in alphabetical order as per dictionary. (निम्नलिखित शब्दों को शब्दकोश के अनुसार वर्णक्रम में रखें)",
+    "options": [
+      "3, 2, 1, 4",
+      "1, 2, 3, 4",
+      "4, 3, 2, 1",
+      "2, 4, 3, 1"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के अनुसार शब्दों को व्यवस्थित करने पर 2, 4, 3, 1 का क्रम प्राप्त होता है।",
+    "topic": "Dictionary Order"
+  },
+  {
+    "id": "8f895589fb65",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the odd number/ word/ letters/ number pair from the given alternatives. (दिए गए विकल्पों में से विषम संख्या/शब्द/अक्षरों/संख्या युग्म को चुनिए)",
+    "options": [
+      "19 - 10",
+      "25 - 11",
+      "27 - 16",
+      "38 - 25"
+    ],
+    "answer": 3,
+    "explanation": "अन्य विकल्पों में, पहली संख्या का वर्गमूल और दूसरी संख्या का वर्गमूल का अंतर 3 है, जबकि 27-16 में यह अंतर अलग है।",
+    "topic": "Classification"
+  },
+  {
+    "id": "0e8cdb66dc97",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "1. In the following question, a word is followed by four other words, one of which cannot be formed by using the letters of the given word. Find this word.\nनिम्नलिखित प्रश्न में, एक शब्द के बाद चार अन्य शब्द दिए गए हैं, जिनमें से एक को दिए गए शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है। उस शब्द को खोजिए।\nCONSTITUTIONAL",
+    "options": [
+      "(a) SALUTATION",
+      "(b) NOTIONAL",
+      "(c) CAUTION",
+      "(d) CONTINUAL"
+    ],
+    "answer": 1,
+    "explanation": "CONSTITUTIONAL शब्द में केवल एक 'A' है, जबकि SALUTATION में दो 'A' हैं, इसलिए यह नहीं बनाया जा सकता।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "071ab04a744b",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "2. In the following question, a word is followed by four other words, one of which cannot be formed by using the letters of the given word. Find this word.\nनिम्नलिखित प्रश्न में, एक शब्द के बाद चार अन्य शब्द दिए गए हैं, जिनमें से एक को दिए गए शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है। उस शब्द को खोजिए।\nENTREPRENEURSHIP",
+    "options": [
+      "(a) PRESENTER",
+      "(b) REPRESENT",
+      "(c) PRETENSE",
+      "(d) INTERPRETER"
+    ],
+    "answer": 4,
+    "explanation": "ENTREPRENEURSHIP शब्द में केवल एक 'T' है, जबकि INTERPRETER में दो 'T' हैं, इसलिए यह नहीं बनाया जा सकता।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "b15c8c0ad038",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "3. From among the given options, select the word which can be formed using the letters of the given word.\nदिए गए विकल्पों में से वह शब्द चुनिए, जो दिए गए शब्द के अक्षरों का प्रयोग करके बनाया जा सकता है।\nADMINISTRATION",
+    "options": [
+      "(a) TRANSMISSION",
+      "(b) DOMINATION",
+      "(c) RADIATION",
+      "(d) MERIDIAN"
+    ],
+    "answer": 2,
+    "explanation": "ADMINISTRATION शब्द के अक्षरों का प्रयोग करके DOMINATION शब्द बनाया जा सकता है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "95ec836e19a2",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "4. From among the given options, select the word which can be formed using the letters of the given word.\nदिए गए विकल्पों में से वह शब्द चुनिए, जो दिए गए शब्द के अक्षरों का प्रयोग करके बनाया जा सकता है।\nINTERNATIONAL",
+    "options": [
+      "(a) ORIENTATION",
+      "(b) RETENTION",
+      "(c) ALTERNATION",
+      "(d) TRANSLATION"
+    ],
+    "answer": 3,
+    "explanation": "INTERNATIONAL शब्द के अक्षरों का प्रयोग करके ALTERNATION शब्द बनाया जा सकता है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "b64fd3b55c04",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "5. Select the combination of numbers so that the letters arranged accordingly will form a meaningful word.\nऐसे संख्या संयोजन का चयन कीजिए जिसके अनुसार अक्षरों को व्यवस्थित किए जाने से एक सार्थक शब्द बनाया जा सके।\nG E R B I D\n1 2 3 4 5 6",
+    "options": [
+      "(a) 4, 5, 3, 6, 1, 2",
+      "(b) 3, 5, 6, 1, 4, 2",
+      "(c) 4, 3, 5, 1, 6, 2",
+      "(d) 4, 3, 5, 6, 1, 2"
+    ],
+    "answer": 4,
+    "explanation": "संख्याओं को व्यवस्थित करने पर BRIDGE शब्द बनता है, जो एक सार्थक शब्द है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "1f7b960c891e",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "6. Select the combination of numbers so that the letters arranged accordingly will form a meaningful word.\nऐसे संख्या संयोजन का चयन कीजिए जिसके अनुसार अक्षरों को व्यवस्थित किए जाने से एक सार्थक शब्द बनाया जा सके।\nR W O T H\n1 2 3 4 5",
+    "options": [
+      "(a) 2, 3, 4, 1, 5",
+      "(b) 5, 3, 1, 4, 2",
+      "(c) 4, 5, 1, 3, 2",
+      "(d) 4, 3, 1, 5, 2"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं को व्यवस्थित करने पर THROW शब्द बनता है, जो एक सार्थक शब्द है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "9cc0adaddff6",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "7. Select the combination of numbers so that the letters arranged accordingly will form a meaningful word.\nऐसे संख्या संयोजन का चयन कीजिए जिसके अनुसार अक्षरों को व्यवस्थित किए जाने से एक सार्थक शब्द बनाया जा सके।\nN O E J Y U R\n1 2 3 4 5 6 7",
+    "options": [
+      "(a) 4, 6, 2, 7, 1, 3, 5",
+      "(b) 4, 2, 6, 7, 1, 3, 5",
+      "(c) 4, 2, 7, 6, 1, 3, 5",
+      "(d) 4, 2, 6, 1, 7, 3, 5"
+    ],
+    "answer": 2,
+    "explanation": "संख्याओं को व्यवस्थित करने पर JOURNEY शब्द बनता है, जो एक सार्थक शब्द है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "7864073b4bc5",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "8. If it is possible to form a meaningful word using the second, fourth, sixth and eighth letters of the word 'TRIANGLE', what would be the second letter of that word? If more than one such word can be formed, give 'X' as the answer, and if no word can be formed, give 'Y' as the answer.\n'TRIANGLE' शब्द के दूसरे, चौथे, छठे और आठवें अक्षरों से यदि कोई सार्थक शब्द बनाना संभव हो तो उस शब्द का दूसरा अक्षर क्या होगा? यदि एक से अधिक ऐसे शब्द बन सकते हैं तो उत्तर 'X' दीजिए, और यदि कोई शब्द नहीं बनाया जा सकता तो उत्तर 'Y' दीजिए।",
+    "options": [
+      "(a) A",
+      "(b) E",
+      "(c) G",
+      "(d) X"
+    ],
+    "answer": 4,
+    "explanation": "TRIANGLE के दूसरे, चौथे, छठे और आठवें अक्षर R, A, G, E हैं, जिनसे RAGE और GEAR दो सार्थक शब्द बन सकते हैं, इसलिए उत्तर 'X' होगा।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "0656d7e95533",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "9. If it is possible to form a meaningful word using the second, fifth, seventh and ninth letters of the word NAVIGATION, what will be the first letter of that word? If no such word can be formed, choose X. If more than one such word can be formed, choose M.\nयदि NAVIGATION शब्द के दूसरे, पांचवें, सातवें और नौवें अक्षरों से एक सार्थक शब्द बनाना संभव हो, तो उस शब्द का पहला अक्षर कौन-सा होगा? यदि ऐसा कोई शब्द नहीं बनाया जा सकता है, तो X चुनें, यदि एक से अधिक ऐसे शब्द बन सकते हैं, तो M चुनें।",
+    "options": [
+      "(a) G",
+      "(b) T",
+      "(c) M",
+      "(d) X"
+    ],
+    "answer": 3,
+    "explanation": "NAVIGATION के दूसरे, पांचवें, सातवें और नौवें अक्षर A, G, T, O हैं, जिनसे GOAT और TOGA दो सार्थक शब्द बन सकते हैं, इसलिए उत्तर 'M' होगा।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "441d4ffff056",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "10. If it is possible to make a meaningful word from the fourth, seventh, eleventh and thirteenth letters of the word DEMONSTRATION, then which will be the third letter from the right in that word?\nयदि शब्द DEMONSTRATION के चौथे, सातवें, ग्यारहवें और तेरहवें अक्षरों से कोई सार्थक शब्द बनाना संभव हो, तो उस शब्द में दाईं ओर से तीसरा अक्षर कौन-सा होगा?",
+    "options": [
+      "(a) T",
+      "(b) N",
+      "(c) O",
+      "(d) I"
+    ],
+    "answer": 2,
+    "explanation": "DEMONSTRATION के चौथे, सातवें, ग्यारहवें और तेरहवें अक्षर O, T, I, N हैं, जिनसे INTO शब्द बनता है, जिसमें दाईं ओर से तीसरा अक्षर N है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "6c803fd2865d",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "11. How many meaningful English words can be made from the given set of letters while using each letter only once in each word?\nदिए गए अक्षर समूह से अंग्रेजी के कितने सार्थक शब्द बनाए जा सकते हैं जबकि प्रत्येक शब्द में प्रत्येक अक्षर का केवल एक बार प्रयोग किया जाए?\nE I L V",
+    "options": [
+      "(a) तीन",
+      "(b) दो",
+      "(c) चार",
+      "(d) कोई नहीं"
+    ],
+    "answer": 3,
+    "explanation": "EILV अक्षरों से LIVE, EVIL, VILE और VIEL चार सार्थक शब्द बनाए जा सकते हैं।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "0a133d864c37",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "12. Rearrange the jumbled letters to form a meaningful word and choose the one which is different from the rest.\nसार्थक शब्द बनाने के लिए अव्यवस्थित अक्षरों को पुनर्व्यवस्थित करें और उस एक को चुनें जो बाकीयों से अलग हो।",
+    "options": [
+      "(a) GNOAM",
+      "(b) RREYHC",
+      "(c) AAPPYA",
+      "(d) TORRAC"
+    ],
+    "answer": 4,
+    "explanation": "GNOAM से MANGO, RREYHC से CHERRY, AAPPYA से PAPAYA और TORRAC से CARROT बनता है। CARROT एक सब्जी है, जबकि बाकी सब फल हैं।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "f5945a3ec000",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "13. The letters in the name of a vegetable are L, O, W, C, E, R, F, A, I, U and L. If the letters are rearranged correctly, what is the third letter of the resulting word?\nएक सब्जी के नाम के अक्षर L, O, W, C, E, R, F, A, I, U और L हैं। यदि अक्षरों को सही ढंग से पुनर्व्यवस्थित किया जाता है, तो बने हुए शब्द का तीसरा अक्षर क्या है?",
+    "options": [
+      "(a) L",
+      "(b) U",
+      "(c) A",
+      "(d) I"
+    ],
+    "answer": 2,
+    "explanation": "अक्षरों को व्यवस्थित करने पर CAULIFLOWER शब्द बनता है, जिसका तीसरा अक्षर U है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "94f2c8516752",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "14. The following become meaningful words, if two letters interchange their places:\nनिम्नलिखित शब्द एक सार्थक शब्द बन जाते हैं, यदि दो अक्षर अपना स्थान परस्पर बदल लें:\n(i) MERKAT\n(ii) GERDAN\n(iii) SELVIR\n(iv) FSREOT",
+    "options": [
+      "(a) First and Last / पहला और अंतिम",
+      "(b) 3rd and 4th / तीसरा और चौथा",
+      "(c) 2nd and 5th / दूसरा और पांचवां",
+      "(d) 4th and 6th / चौथा और छठा"
+    ],
+    "answer": 3,
+    "explanation": "MERKAT में E और K को बदलने पर MARKET, GERDAN में E और A को बदलने पर GARDEN, SELVIR में I और E को बदलने पर SILVER, और FSREOT में S और O को बदलने पर FOREST बनता है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "e6291a64ff97",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "15. In the sentence given below, there is a word in which the letters are jumbled. Make the correct word by rearranging the letters of that word written in capital letters.\nThe athlete showed remarkable NCEARUDNE during the marathon.",
+    "options": [
+      "(a) ENDURNACE",
+      "(b) ENDURANCE",
+      "(c) ENDUARANCE",
+      "(d) EDNURANCE"
+    ],
+    "answer": 2,
+    "explanation": "NCEARUDNE अक्षरों को पुनर्व्यवस्थित करने पर ENDURANCE शब्द बनता है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "309d34e51eac",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "16. How many such pairs of letters are there in the word INFORMATION (in both forward and backward directions) which have as many letters between them in the given word as they have between them in the English alphabetical order?\nशब्द INFORMATION में (आगे और पीछे दोनों दिशाओं में) अक्षरों के ऐसे कितने युग्म हैं, जिनके बीच दिए गए शब्द में उतने ही अक्षर हैं, जितने कि अंग्रेजी वर्णमाला क्रम में उनके बीच होते हैं?",
+    "options": [
+      "(a) 4",
+      "(b) 3",
+      "(c) 2",
+      "(d) 5"
+    ],
+    "answer": 1,
+    "explanation": "INFORMATION शब्द में NT, FN, NO और MO चार ऐसे युग्म हैं।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "ed1dc24945ca",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "17. How many such pairs of letters are there in the word DIFFICULT (in both forward and backward directions) which have as many letters between them in the given word as they have between them in the English alphabetical order?\nशब्द DIFFICULT में (आगे और पीछे दोनों दिशाओं में) अक्षरों के ऐसे कितने युग्म हैं, जिनके बीच दिए गए शब्द में उतने ही अक्षर हैं, जितने कि अंग्रेजी वर्णमाला क्रम में उनके बीच होते हैं?",
+    "options": [
+      "(a) 1",
+      "(b) 2",
+      "(c) None / कोई नहीं",
+      "(d) 3"
+    ],
+    "answer": 4,
+    "explanation": "DIFFICULT शब्द में DF, IL और CF तीन ऐसे युग्म हैं।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "e153e03cf3dd",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "20. Rearrange the letters given in the question and find the option whose meaning is the opposite of the rearranged word.\nप्रश्न में दिए गए अक्षरों को पुनर्व्यवस्थित कीजिए और वह विकल्प ज्ञात कीजिए जिसका अर्थ पुनर्व्यवस्थित शब्द के विपरीत है।\nC T N I E A N",
+    "options": [
+      "(a) ANTIQUE",
+      "(b) MODERN",
+      "(c) ARCHAIC",
+      "(d) OLDEN"
+    ],
+    "answer": 2,
+    "explanation": "CTNIEAN अक्षरों को पुनर्व्यवस्थित करने पर ANCIENT शब्द बनता है, जिसका विपरीत MODERN है।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "f57b3f44267f",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "21. Rearrange the jumbled letters to form meaningful words and then choose the different one among them.\nअव्यवस्थित अक्षरों को पुनर्व्यवस्थित करें और सार्थक शब्द बनाएं और फिर उनमें से भिन्न को चुनें।",
+    "options": [
+      "(a) RTIGE",
+      "(b) FEAFIRG",
+      "(c) LOFCAN",
+      "(d) RAELPOD"
+    ],
+    "answer": 3,
+    "explanation": "RTIGE से TIGER, FEAFIRG से GIRAFFE, LOFCAN से FALCON और RAELPOD से LEOPARD बनता है। FALCON एक पक्षी है, जबकि बाकी सब जानवर हैं।",
+    "topic": "Word Formation"
+  },
+  {
+    "id": "5f504bd54a2d",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "22. How many four-letter meaningful English words can be formed using O, P, S and T (each letter used only once in each word)?\nप्रत्येक शब्द में प्रत्येक अक्षर का केवल एक बार प्रयोग करके O, P, S और T से कितने चार अक्षरों वाले सार्थक अंग्रेजी शब्द बनाए जा सकते हैं?",
+    "options": [
+      "(a) चार",
+      "(b) पांच",
+      "(c) तीन",
+      "(d) छह"
+    ],
+    "answer": 4,
+    "explanation": "O, P, S और T अक्षरों से POST, STOP, POTS, TOPS, SPOT और OPTS छह सार्थक शब्द बनाए जा सकते हैं।",
+    "topic": "Word Formation"
   }
 ]

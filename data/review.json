@@ -926,5 +926,128 @@
       "explanation": "50 मीटर की अतिरिक्त दूरी तय करने में 4 सेकंड अधिक लगे, अतः गति = 50/4 = 12.5 मी/सेकंड और ट्रेन की लंबाई = 12.5 × 10 = 125 मीटर।",
       "topic": "Time, Speed and Distance"
     }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nI. All laptops are devices. सभी लैपटॉप डिवाइस हैं.\nII. Some mobiles are laptops. कुछ मोबाइल लैपटॉप हैं.\nIII. All tablets are mobiles. सभी टैबलेट मोबाइल हैं.\nConclusions / निष्कर्ष:\nI. All tablets are devices. सभी टैबलेट डिवाइस हैं.\nII. Some devices are mobiles. कुछ डिवाइस मोबाइल हैं.\nIII. Some laptops are tablets. कुछ लैपटॉप टैबलेट हैं.\nIV. All mobiles are devices. सभी मोबाइल डिवाइस हैं.",
+      "options": [
+        "(a) केवल निष्कर्ष I निकलता है.\n(b) केवल निष्कर्ष II निकलता है.\n(c) केवल निष्कर्ष III निकलता है.\n(d) केवल निष्कर्ष IV निकलता है.",
+        "(a) केवल निष्कर्ष I निकलता है.\n(b) केवल निष्कर्ष II निकलता है.\n(c) केवल निष्कर्ष III निकलता है.\n(d) केवल निष्कर्ष IV निकलता है."
+      ],
+      "answer": 2,
+      "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष II सही है क्योंकि डिवाइस का कुछ हिस्सा मोबाइल है।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nI. All triangles are polygons. सभी त्रिभुज बहुभुज हैं.\nII. Some circles are triangles. कुछ वृत्त त्रिभुज हैं.\nIII. All squares are circles. सभी वर्ग वृत्त हैं.\nConclusions / निष्कर्ष:\nI. All squares are polygons. सभी वर्ग बहुभुज हैं.\nII. Some polygons are circles. कुछ बहुभुज वृत्त हैं.\nIII. Some triangles are squares. कुछ त्रिभुज वर्ग हैं.\nIV. All circles are polygons. सभी वृत्त बहुभुज हैं.",
+      "options": [
+        "(a) केवल निष्कर्ष I निकलता है\n(b) केवल निष्कर्ष II निकलता है\n(c) केवल निष्कर्ष III निकलता है\n(d) केवल निष्कर्ष IV निकलता है"
+      ],
+      "answer": 2,
+      "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष II सही है क्योंकि बहुभुज का कुछ हिस्सा वृत्त है।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nAll engineers are logical. सभी अभियंता तर्कशील हैं.\nSome logical people are mathematicians. कुछ तर्कशील लोग गणितज्ञ हैं.\nConclusions / निष्कर्ष:\n1. Some engineers can be mathematicians. कुछ अभियंता गणितज्ञ हो सकते हैं.\n2. All mathematicians are logical. सभी गणितज्ञ तर्कशील हैं.",
+      "options": [
+        "(a) केवल 1 लागू होता है\n(b) केवल 2 लागू होता है\n(c) दोनों 1 और 2 लागू होते हैं\n(d) ना तो 1 लागू होता है और ना 2"
+      ],
+      "answer": 1,
+      "explanation": "वेन आरेख के अनुसार, अभियंता और गणितज्ञ के बीच संभावना है, लेकिन सभी गणितज्ञ तर्कशील नहीं हैं।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nAll lands are fields. सभी भूमि खेत हैं\nAll fields are gardens. सभी खेत बाग हैं\nNo field is a forest. कोई खेत जंगल नहीं है\nConclusions / निष्कर्ष:\nI. Some gardens are not forests. कुछ बाग जंगल नहीं हैं\nII. All lands are gardens. सभी भूमि बाग हैं\nIII. No land is a forest. कोई भूमि जंगल नहीं है",
+      "options": [
+        "(a) केवल निष्कर्ष III अनुसरण करता है\n(b) केवल निष्कर्ष II और III अनुसरण करते हैं\n(c) केवल निष्कर्ष I और II अनुसरण करते हैं\n(d) सभी निष्कर्ष अनुसरण करते हैं"
+      ],
+      "answer": 4,
+      "explanation": "वेन आरेख के अनुसार, सभी निष्कर्ष सही हैं क्योंकि भूमि और खेत जंगल के अंदर नहीं आ सकते।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nAll beds are wood. सभी बिस्तर लकड़ी है.\nSome chairs are beds. कुछ कुर्सियाँ बिस्तर हैं.\nConclusions / निष्कर्ष:\nI. Some woods are chairs. कुछ लकड़ियाँ कुर्सियाँ हैं.\nII. Some woods are beds. कुछ लकड़ियाँ बिस्तर हैं.",
+      "options": [
+        "(a) केवल निष्कर्ष I अनुसरण करता है\n(b) निष्कर्ष I और II दोनों अनुसरण करते हैं\n(c) केवल निष्कर्ष II निकलता है.\n(d) या तो निष्कर्ष I या II निकलता है.",
+        "(a) केवल निष्कर्ष I अनुसरण करता है\n(b) निष्कर्ष I और II दोनों अनुसरण करते हैं\n(c) केवल निष्कर्ष II निकलता है.\n(d) या तो निष्कर्ष I या II निकलता है."
+      ],
+      "answer": 2,
+      "explanation": "वेन आरेख के अनुसार, लकड़ी का कुछ हिस्सा कुर्सियाँ और बिस्तर दोनों हैं।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nSome cotton clothes are silk clothes. कुछ सूती कपड़े रेशमी कपड़े हैं.\nAll silk clothes are woolen clothes. सभी रेशमी कपड़े ऊनी कपड़े हैं.\nNo woolen cloth is a nylon cloth. कोई भी ऊनी कपड़ा नायलॉन का कपड़ा नहीं है.\nSome nylon clothes are polyester. कुछ नायलॉन के कपड़े पॉलिस्टर हैं.\nConclusions / निष्कर्ष:\nI. Some cotton clothes are nylon clothes. कुछ सूती कपड़े नायलॉन के कपड़े हैं.\nII. No silk cloth is a nylon cloth. कोई भी रेशमी कपड़ा नायलॉन का कपड़ा नहीं है.\nIII. Some cotton clothes are woolen clothes. कुछ सूती कपड़े ऊनी कपड़े हैं.",
+      "options": [
+        "(a) केवल निष्कर्ष I और III अनुसरण करते हैं\n(b) सभी तीन निष्कर्ष I, II और III अनुसरण करते हैं\n(c) केवल निष्कर्ष I और II अनुसरण करते हैं\n(d) केवल निष्कर्ष II और III अनुसरण करते हैं"
+      ],
+      "answer": 4,
+      "explanation": "वेन आरेख के अनुसार, रेशमी कपड़े ऊनी कपड़े के अंदर हैं, इसलिए वे नायलॉन नहीं हो सकते, और सूती कपड़े का कुछ हिस्सा ऊनी है।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nAll groups are teams. सभी समूह टीम हैं\nSome teams are clubs. कुछ टीम क्लब हैं\nNo club is a syndicate. कोई क्लब सिंडिकेट नहीं है\nConclusions / निष्कर्ष:\nI. Some clubs are not groups. कुछ क्लब समूह नहीं हैं\nII. Some syndicates are teams. कुछ सिंडिकेट टीम हैं\nIII. No group is a syndicate. III. कोई समूह सिंडिकेट नहीं है",
+      "options": [
+        "(a) इनमें से कोई भी निष्कर्ष अनुसरण नहीं करता\n(b) केवल निष्कर्ष III अनुसरण करता है\n(c) केवल निष्कर्ष I अनुसरण करता है\n(d) केवल निष्कर्ष I और III अनुसरण करते हैं"
+      ],
+      "answer": 1,
+      "explanation": "वेन आरेख के अनुसार, कोई भी निष्कर्ष निश्चित रूप से सही नहीं है।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "zqCupBUEpFE",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Statements / कथन:\nI. All politicians make promises. सभी राजनेता वादे करते हैं.\nII. Some promises are broken. कुछ वादे तोड़े जाते हैं.\nIII. No broken promise builds trust. कोई भी टूटा हुआ वादा भरोसा नहीं बनाता.\nIV. Some voters trust politicians. कुछ मतदाता राजनेताओं पर भरोसा करते हैं.\nConclusions / निष्कर्ष:\nI. Some politicians' promises are broken. कुछ राजनेताओं के वादे टूट जाते हैं.\nII. Some things that build trust are not promises. कुछ चीजें जो भरोसा बनाती हैं, वे वादे नहीं हैं.\nIII. Some voters may trust politicians whose promises are broken. कुछ मतदाता उन राजनेताओं पर भरोसा कर सकते हैं जिनके वादे टूट जाते हैं.\nIV. No promise builds trust. कोई भी वादा भरोसा नहीं बनाता.",
+      "options": [
+        "(a) केवल II निश्चित रूप से अनुसरण करता है\n(b) केवल I और III अनुसरण करते हैं\n(c) केवल III एक संभावना के रूप में अनुसरण करता है\n(d) केवल I और III निश्चित निष्कर्ष के रूप में अनुसरण करते हैं"
+      ],
+      "answer": 3,
+      "explanation": "वेन आरेख के अनुसार, केवल निष्कर्ष III संभावना के रूप में सही है।",
+      "topic": "Syllogism"
+    }
+  },
+  {
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "item": {
+      "question": "Find the odd word/ letters/ number from the given alternatives. (दिए गए विकल्पों में से विषम शब्द/अक्षरों/संख्या को चुनिए)",
+      "options": [
+        "37",
+        "43",
+        "53",
+        "113",
+        "27"
+      ],
+      "answer": 5,
+      "explanation": "27 को छोड़कर बाकी सभी अभाज्य संख्याएँ (prime numbers) हैं।",
+      "topic": "Classification"
+    }
   }
 ]

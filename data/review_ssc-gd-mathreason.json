@@ -7066,5 +7066,316 @@
       "status": "rule",
       "note": "options repeat"
     }
+  },
+  {
+    "id": "353a064576f7",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some keys are locks. कुछ चाबियां, ताले हैं। Some locks are doors. कुछ ताले, दरवाजे हैं। Conclusions / निष्कर्ष : I. No key is door. कोई भी चाबी, दरवाजा नहीं है। II. All keys are doors. सभी चाबियां, दरवाजे हैं। III. Some doors are not keys. कुछ दरवाजे, चाबी नहीं हैं।",
+    "options": [
+      "केवल निष्कर्ष III पालन करता है",
+      "केवल I और 3 अनुसरण करते है",
+      "केवल निष्कर्ष I पालन करता है",
+      "या तो निष्कर्ष I या II पालन करता है"
+    ],
+    "answer": 1,
+    "explanation": "दरवाजे और चाबी के बीच कोई सीधा संबंध नहीं है, इसलिए केवल निष्कर्ष III सही है।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "No conclusion follows and no complementary pairs exist in the options."
+    }
+  },
+  {
+    "id": "b4d81ca63eb6",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : 1. Some ropes are chains. कुछ रस्सी, जंजीर हैं। 2. Some chains are hooks. कुछ जंजीर, हुक हैं। 3. No hook is a nail. कोई हुक, कील नहीं है। Conclusions / निष्कर्ष : 1. No nail is a chain. कोई कील, जंजीर नहीं है। 2. No hook is a rope. कोई हुक, रस्सी नहीं है। 3. Some chains are ropes. कुछ जंजीर, रस्सी हैं।",
+    "options": [
+      "केवल निष्कर्ष 3 अनुसरण करता है",
+      "केवल 1 और 3 अनुसरण करते है",
+      "केवल निष्कर्ष 1 और 2 अनुसरण करते है",
+      "केवल निष्कर्ष 1 और 2 अनुसरण करते है"
+    ],
+    "answer": 1,
+    "explanation": "जंजीर और रस्सी के बीच संबंध है, इसलिए निष्कर्ष 3 सही है।",
+    "topic": "Syllogism",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "9863d683f84a",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the value of √(1.24 * 2.79) / √(2.64 * 5.94)",
+    "options": [
+      "31/44",
+      "33/64",
+      "44/31",
+      "इनमें से कोई नहीं"
+    ],
+    "answer": 4,
+    "explanation": "दशमलव हटाकर संख्याओं को सरल करने पर 31/66 प्राप्त होता है, जो विकल्पों में नहीं है।",
+    "topic": "Surds and Indices",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 1,
+      "video_answer": 4,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "eff6072b0e2b",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "Solve:\n(√21.16 ÷ √5.29 * √47.61 ÷ √5.29) + (√21.16 ÷ √5.29 * √47.61 ÷ √5.29) = ?",
+    "options": [
+      "19",
+      "17",
+      "15",
+      "12"
+    ],
+    "answer": 4,
+    "explanation": "कोष्ठक के अंदर की गणना करने पर 6 प्राप्त होता है, और कोष्ठक दो बार होने के कारण 6 * 2 = 12 उत्तर आता है।",
+    "topic": "Surds and Indices",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The calculation results in 36, which is not among the options."
+    }
+  },
+  {
+    "id": "984e63784b02",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "What value should come in place of the question mark (?) in the following question?\n√13.69 * √21.16 ÷ √5.29 * √54.76 = ?",
+    "options": [
+      "56.58",
+      "12.96",
+      "54.76",
+      "24.01"
+    ],
+    "answer": 3,
+    "explanation": "सभी संख्याओं का वर्गमूल निकालने और सरल करने पर 54.76 प्राप्त होता है।",
+    "topic": "Surds and Indices",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The calculation results in 198.95, which is not among the options."
+    }
+  },
+  {
+    "id": "6ae3381bfefe",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "The simplification of the following yields the result is:\n(0.63̅ + 0.37̅ + 0.80̅)",
+    "options": [
+      "1.80",
+      "1.81̅",
+      "1.79",
+      "1.80"
+    ],
+    "answer": 2,
+    "explanation": "बार वाली संख्याओं को भिन्न में बदलकर जोड़ने पर 1.81̅ प्राप्त होता है।",
+    "topic": "Surds and Indices",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "0fd35cd1d5ed",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "If (512/125)^3 * (512/125)^k = (8/5)^15, then find the value of k.",
+    "options": [
+      "-1",
+      "3",
+      "-2",
+      "2"
+    ],
+    "answer": 4,
+    "explanation": "आधार समान करने पर 9 + 3k = 15 प्राप्त होता है, जिससे k = 2 आता है।",
+    "topic": "Surds and Indices",
+    "why": {
+      "status": "rule",
+      "note": "options repeat"
+    }
+  },
+  {
+    "id": "bfbe5b565e6f",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "Which answer figure will complete the pattern in the question figure?\nकौन सी उत्तर आकृति दिये गये प्रश्न आकृति को पूरा करेगी?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "तीर की दिशा और संख्या के पैटर्न का पालन करते हुए सही विकल्प C है।",
+    "topic": "Non-Verbal Reasoning",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing visual figure to determine the pattern."
+    }
+  },
+  {
+    "id": "32bd6de73bd1",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "how many triangles are there in the given figure?\nदी गई प्रश्न आकृति में कितने त्रिभुज हैं?",
+    "options": [
+      "35",
+      "30",
+      "28",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "दी गई आकृति में त्रिभुजों की कुल संख्या 35 है।",
+    "topic": "Counting Figures",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 1,
+      "note": "Missing visual figure to count triangles."
+    }
+  },
+  {
+    "id": "1353f100d871",
+    "video": "qLTd93mcEpA",
+    "book": "ssc-gd-mathreason",
+    "q": "From the set of numbers given in the four alternatives, which is the most similarly to the given set.\nदिये गये विकल्पों में चार संख्या समुच्चय दिये गये हैं। उनमें से उस संख्या समुच्चय को पहचानने जो प्रश्नों में दिये समुच्चय से मूल रखता है।\nGiven set : (28, 35, 40)",
+    "options": [
+      "(16, 24, 34)",
+      "(23, 29, 37)",
+      "(16, 23, 28)",
+      "(22, 30, 34)"
+    ],
+    "answer": 3,
+    "explanation": "दिये गये समुच्चय में संख्याओं के बीच का अंतर 7 और 5 है, जो विकल्प C में भी है।",
+    "topic": "Number Analogy",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "No clear logical pattern matches the given set (28, 35, 40)."
+    }
+  },
+  {
+    "id": "475510fff6e4",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the missing term. (लुप्त पद ज्ञात कीजिए)",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "प्रत्येक पंक्ति में, पहली दो संख्याओं का योग करके 2 से भाग देने पर तीसरी संख्या प्राप्त होती है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 2,
+      "note": "Missing sequence or context to determine the term."
+    }
+  },
+  {
+    "id": "e764eb80cc29",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "Find out the missing term. (नीचे दिए गए प्रश्न में लुप्त पद ज्ञात कीजिए)",
+    "options": [
+      "36",
+      "41",
+      "50",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "पहली दो संख्याओं का गुणा करके तीसरी संख्या जोड़ने पर चौथी संख्या प्राप्त होती है।",
+    "topic": "Missing Number",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "Missing sequence or context to determine the term."
+    }
+  },
+  {
+    "id": "4f4cddc0a0e5",
+    "video": "UsAg_TaFx7s",
+    "book": "ssc-gd-mathreason",
+    "q": "Arrange the following words in alphabetical order as per dictionary. (निम्नलिखित शब्दों को शब्दकोश के अनुसार वर्णक्रम में रखें)",
+    "options": [
+      "3, 2, 1, 4",
+      "1, 2, 3, 4",
+      "4, 3, 2, 1",
+      "2, 4, 3, 1"
+    ],
+    "answer": 4,
+    "explanation": "शब्दकोश के अनुसार शब्दों को व्यवस्थित करने पर 2, 4, 3, 1 का क्रम प्राप्त होता है।",
+    "topic": "Dictionary Order",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 4,
+      "note": "The words to be arranged are missing."
+    }
+  },
+  {
+    "id": "1f7b960c891e",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "Select the combination of numbers so that the letters arranged accordingly will form a meaningful word.\nऐसे संख्या संयोजन का चयन कीजिए जिसके अनुसार अक्षरों को व्यवस्थित किए जाने से एक सार्थक शब्द बनाया जा सके।\nR W O T H\n1 2 3 4 5",
+    "options": [
+      "2, 3, 4, 1, 5",
+      "5, 3, 1, 4, 2",
+      "4, 5, 1, 3, 2",
+      "4, 3, 1, 5, 2"
+    ],
+    "answer": 3,
+    "explanation": "संख्याओं को व्यवस्थित करने पर THROW शब्द बनता है, जो एक सार्थक शब्द है।",
+    "topic": "Word Formation",
+    "why": {
+      "status": "mismatch",
+      "model_answer": 4,
+      "video_answer": 3,
+      "note": "",
+      "exp_answer": 0
+    }
+  },
+  {
+    "id": "94f2c8516752",
+    "video": "aHvfQmKAt0Y",
+    "book": "ssc-gd-mathreason",
+    "q": "The following become meaningful words, if two letters interchange their places:\nनिम्नलिखित शब्द एक सार्थक शब्द बन जाते हैं, यदि दो अक्षर अपना स्थान परस्पर बदल लें:\n(i) MERKAT\n(ii) GERDAN\n(iii) SELVIR\n(iv) FSREOT",
+    "options": [
+      "First and Last / पहला और अंतिम",
+      "3rd and 4th / तीसरा और चौथा",
+      "2nd and 5th / दूसरा और पांचवां",
+      "4th and 6th / चौथा और छठा"
+    ],
+    "answer": 3,
+    "explanation": "MERKAT में E और K को बदलने पर MARKET, GERDAN में E और A को बदलने पर GARDEN, SELVIR में I और E को बदलने पर SILVER, और FSREOT में S और O को बदलने पर FOREST बनता है।",
+    "topic": "Word Formation",
+    "why": {
+      "status": "broken",
+      "model_answer": 0,
+      "video_answer": 3,
+      "note": "The question asks for a single option but lists four distinct words."
+    }
   }
 ]
