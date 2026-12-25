@@ -24,6 +24,7 @@ INK, DIM, MINT, AMB, WHITE, PINK, PANEL, VIOLET, BLUE = (THEME[k] for k in
     ("ink", "dim", "main", "hi", "text", "alt", "panel", "alt2", "alt3"))
 COL = {"white": WHITE, "mint": MINT, "amber": AMB, "pink": PINK, "dim": DIM}
 TAG, SLOT_IST = "source-videos", "12:30"
+PENDING = "data/clone_pending.json"          # तयार spec: पुढच्या run मध्ये Gemini quota पुन्हा खर्च नको
 LOG, FAILED, STYLES, TOPICS = "data/clone_log.json", "data/clone_failed.json", "data/clone_styles.json", "data/clone_topics.json"
 BOOK = "data/book_mathreason.json"
 # नाव बदलल्यास workflow मध्ये GEMINI_MODELS="a,b,c" द्या
@@ -32,7 +33,9 @@ MODELS = [m.strip() for m in (os.environ.get("GEMINI_MODELS") or
 # lite model फक्त सोप्या कामासाठी (topic वर्गीकरण); spec / drawing / QA साठी कधीही नाही
 LITE_MODEL = "gemini-3.5-flash-lite"
 ASK_TIMEOUT = 150
+CAPTIONS = os.environ.get("SHOW_CAPTIONS") == "true"     # खालचे subtitle: default बंद
 ASK_BUDGET = 900                             # एका प्रश्नासाठी busy असताना जास्तीत जास्त एकूण वेळ (sec)
+SPENT = set()                                # आजचा quota संपलेले models
 SLOW = collections.Counter()                 # model -> सलग busy / timeout
 
 # YouTube Shorts safe zone (720x1280): वर search/back, उजवीकडे Like/Comment, खाली title/channel
@@ -145,7 +148,7 @@ def ask(parts, want=("scenes", "maths"), lite_ok=False):
             print(f"  Gemini busy, {wait}s thambto"); time.sleep(wait)
         busy = False
         for model in sorted(models, key=lambda m: SLOW[m]):     # वारंवार अडकणारा model मागे
-            if model in dead: continue
+            if model in dead or model in SPENT: continue
             try:
                 r = requests.post(f"{shorts.GEMINI_API}/models/{model}:generateContent", headers=key(),
                     timeout=ASK_TIMEOUT,
@@ -159,6 +162,8 @@ def ask(parts, want=("scenes", "maths"), lite_ok=False):
                 except (KeyError, IndexError, TypeError, ValueError) as e:
                     bad += 1; errs.append(f"{model}: bad json {e}"); print(" ", errs[-1][:160]); continue
             errs.append(f"{model}: {r.status_code} {r.text[:200]}"); print(f"  {model}: {r.status_code}")
+            if r.status_code == 429 and "PerDay" in r.text:      # थांबून उपयोग नाही
+                SPENT.add(model); overloaded = True; print(f"  {model}: aajcha quota sampla"); continue
             if r.status_code in (429, 500, 502, 503, 504): busy = overloaded = True; SLOW[model] += 1
             else: dead.add(model); print(" ", errs[-1])          # 404 / 400 / 403: पुन्हा प्रयत्न नको
         if not busy: break
@@ -284,6 +289,9 @@ first few words. No outro/subscribe scene. ALL digits 0-9. All visible text Mara
 answers must be within 0.005. For a pure "concept" lesson (e.g. parts of a circle, coding, series of letters, venn or
 dice logic) checks may be [].
 Scene order: hook, rule, worked examples, recap, viewer's turn (new question + comment item) — following the original.
+NO SUBTITLES are shown: everything the viewer must read is in the items. Never name any colour in narration or text (the
+video uses its own colours); say "रंगवलेला भाग" instead. If the original explains with hands, a table, a pizza-like
+picture or another drawing, use that item ("hand" with one state per example, "drawing", ...) from the FIRST attempt.
 NO REPETITION: hexagon, alligation, clock, tree, tiles, track, frac, compass, series, code_map, venn, pie, table and steps
 write their own text and formulas. NEVER add an "eq" or "line" item that repeats or rewrites a formula, ratio, total or
 result that such a visual already shows (e.g. no "sin = {1|cosec}" under a hexagon reciprocal highlight).
@@ -654,14 +662,15 @@ def _validate(spec):
     assert 3 <= len(sc) <= 18, "scenes 4-18 have"
     words = sum(len(s["narration"].split()) for s in sc)
     assert 70 <= words <= 420, "narration 90-380 shabd hava"
-    need = int(spec.get("min_words") or 0)
+    need = int((spec.get("min_words") or 0) * (.75 if spec.get("lenient") else 1))
     assert words >= need, (f"explanation too short: {words} narration words, need at least {need}. Teach every point "
                            "of the original with all its examples, each with its own narration and highlight")
     beats = spec.get("source_beats") or []
     if beats:
         covered = {int(b) for s in sc for b in s.get("beats") or []}
         missing = [beats[i] for i in range(len(beats)) if i not in covered]
-        assert not missing, f"these points of the original are not taught: {missing[:6]} (add them, set scene 'beats')"
+        allowed = len(beats) // 4 if spec.get("lenient") else 0
+        assert len(missing) <= allowed, f"these points of the original are not taught: {missing[:6]} (add them, set scene 'beats')"
     checks = spec.get("checks") or []
     assert checks or spec.get("lesson_type") == "concept", "checks nahit"
     for expr, val in checks:
@@ -669,7 +678,7 @@ def _validate(spec):
         assert abs(got - float(val)) <= 0.006, f"chukicha hisab: {expr} != {val}"
     fill_scatter(spec)
     for i, s in enumerate(sc):
-        assert s["narration"].strip() and s.get("caption") and s.get("heading") is not None, "scene apurna"
+        assert s["narration"].strip() and s.get("heading") is not None, "scene apurna"
         fix_highlights(s)
         if is_quiz(i, len(sc), s):
             fix_quiz(s)
@@ -2052,7 +2061,7 @@ def caption_track(scene, at_pos):
     """[(सुरुवातीची वेळ, caption layer)] — timeline सारख्याच घड्याळावर."""
     stars = {w.strip(".,?!:;|।") for part in re.findall(r"\*([^*]+)\*", scene.get("caption", "")) for w in part.split()}
     out, pos = [], 0
-    for p in phrases(scene["narration"]) or [scene["caption"]]:
+    for p in phrases(scene["narration"]) or [scene.get("caption", "")]:
         out.append((0.0 if not out else max(0.0, at_pos(pos)), caption_layer(p, stars)))
         pos += len(shorts.tts_prep(p)) + 1
     return out
@@ -2071,7 +2080,8 @@ def final_frame(scene, bg):
     im = bg.copy()
     for e in es:
         if e["end"] is None: paint(im, {**e, "anim": "fade"}, 999)
-    im.alpha_composite(brand_layer()); im.alpha_composite(caption_layer(scene["caption"]))
+    im.alpha_composite(brand_layer())
+    if CAPTIONS: im.alpha_composite(caption_layer(scene.get("caption", "")))
     return im.convert("RGB")
 
 # ---------- QA ----------
@@ -2089,8 +2099,11 @@ You see the final frame of each scene of the REMAKE and its narration. Check:
    says at that cue phrase. A highlight or formula in a scene that only introduces or draws the diagram is a "blocker".
 6. The same formula / ratio / result written twice in a scene (by the visual and again as eq/line) is a "blocker".
 7. Viewer's turn scene: only the question and the comment box. Any highlight, formula, hint or answer that gives it away
-   (screen, caption or narration) is a "blocker".
+   (screen or narration) is a "blocker".
 8. The hook shows real content, not decorative shapes.
+There are deliberately NO subtitles; an empty lower area is correct, never a problem.
+Give every problem a "type": "wrong" (false maths or fact on screen or in narration), "unreadable" (overlapping, cut off,
+too small), "leak" (viewer's turn answer visible), "sync", "repeat", "missing" (a visual or example is absent) or "style".
 Mark a problem "blocker" only if a viewer would learn something wrong or cannot read/understand the scene;
 everything else is "minor".
 """
@@ -2113,7 +2126,8 @@ def qa(spec, bg, uri=None):
         parts += [{"text": f"Remake scene {i} narration: {sc['narration']}\nItems with cues: "
                            + json.dumps(sc["items"], ensure_ascii=False)}, jpeg(final_frame(sc, bg))]
     parts.append({"text": QA_PROMPT + (FID_PROMPT if uri else "") + "\nReturn JSON: "
-                  '{"problems": [{"scene": 1, "severity": "blocker|minor", "fix": "concrete fix"}]}'})
+                  '{"problems": [{"scene": 1, "severity": "blocker|minor", "type": "wrong|unreadable|leak|sync|repeat|missing|style", '
+                  '"fix": "concrete fix"}]}'})
     return ask(parts, want=("problems",))
 
 def clean(spec):
@@ -2124,7 +2138,7 @@ def fix_spec(spec, problems, extra=()):
                 "JSON in the same schema.\nPROBLEMS: " + json.dumps(problems, ensure_ascii=False) + "\nSPEC: "
                 + json.dumps(clean(spec), ensure_ascii=False) + "\n" + SCHEMA}])
 
-KEEP = ("voice", "topic", "min_words", "source_beats")       # दुरुस्तीनंतरही हे तसेच
+KEEP = ("voice", "topic", "min_words", "source_beats", "lenient")       # दुरुस्तीनंतरही हे तसेच
 
 def valid_spec(spec, extra=(), tries=2):
     """validate; चूक असल्यास तीच चूक सांगून Gemini कडून दुरुस्ती."""
@@ -2132,6 +2146,10 @@ def valid_spec(spec, extra=(), tries=2):
         try: validate(spec); return spec
         except AssertionError as e:
             print("  spec chuk:", e)
+            if attempt == tries and not spec.get("lenient") and spec.get("maths") is True:
+                try:                      # फक्त लांबी / मुद्दे थोडे कमी असतील तर video अडवू नका
+                    spec["lenient"] = True; validate(spec); return spec
+                except AssertionError: pass
             if attempt == tries or spec.get("maths") is not True: raise
             kept = {k: spec[k] for k in KEEP if k in spec}
             spec = {**fix_spec(spec, [str(e)], extra), **kept}
@@ -2147,26 +2165,42 @@ def restore_question(old, new):
     except (KeyError, IndexError, TypeError): pass
     return new
 
+HARD = {"wrong", "unreadable", "leak"}       # फक्त यामुळे video थांबतो; बाकी सुधारायचा प्रयत्न, पण अडत नाही
+
 def quality_gate(spec, bg, uri=None, ref=None):
     keep = {k: spec[k] for k in KEEP if k in spec}      # दुरुस्तीनंतरही आवाज/topic तोच
-    blockers = []
+    best, hard = None, []                               # best = तपासलेला, गंभीर चूक नसलेला spec
     for attempt in range(3):
-        v = qa(spec, bg, uri)
+        try:
+            v = qa(spec, bg, uri)
+        except (Unavailable, ValueError):
+            if best: return best
+            raise
         found = [p if isinstance(p, dict) else {"severity": "blocker", "fix": str(p)} for p in v.get("problems") or []]
         blockers = [p for p in found if p.get("severity") != "minor"]
-        blockers += [{"scene": i, "fix": "too crowded, text becomes tiny: split into two scenes"}
+        blockers += [{"scene": i, "type": "unreadable" if s.get("_k", 1) < .45 else "style",
+                      "fix": "too crowded, text becomes tiny: split into two scenes"}
                      for i, s in enumerate(spec["scenes"], 1) if s.get("_k", 1) < .62]
         if ref:
-            blockers += [{"fix": f"use the item kind '{k}' like the reference lesson"}
+            blockers += [{"type": "missing", "fix": f"use the item kind '{k}' like the reference lesson"}
                          for k in sorted((kinds(ref) & RICH) - kinds(spec))]
+        hard = [p for p in blockers if str(p.get("type") or "wrong") in HARD]
         if not blockers: return {**spec, **keep}
-        # स्थिर पडदा: फक्त दुरुस्ती होतच असेल तेव्हा सोबत पाठवा (जास्तीचा Gemini call नाही, video अडत नाही)
-        fixes = blockers + static_notes(spec)
         print("  QA samasya:", blockers[:5])
+        if not hard:
+            best = {**spec, **keep}
+            if attempt: return best                     # एक सुधारणा झाली; quota वाचवा
         if attempt == 2: break
-        try: spec = valid_spec({**restore_question(spec, fix_spec(spec, fixes)), **keep})
-        except AssertionError as e: print("  durusti chalali nahi:", e)
-    raise AssertionError("QA pass zala nahi: " + json.dumps(blockers[:3], ensure_ascii=False))
+        # स्थिर पडदा: फक्त दुरुस्ती होतच असेल तेव्हा सोबत पाठवा
+        fixes = blockers + static_notes(spec)
+        try:
+            spec = valid_spec({**restore_question(spec, fix_spec(spec, fixes)), **keep})
+        except (AssertionError, Unavailable, ValueError) as e:
+            print("  durusti chalali nahi:", str(e)[:160])
+            if best: return best
+            if isinstance(e, Unavailable): raise
+    if best: return best
+    raise AssertionError("QA pass zala nahi: " + json.dumps(hard[:3], ensure_ascii=False))
 
 # ---------- awaaz ----------
 def speech_stats(path):
@@ -2220,7 +2254,8 @@ def build(spec, cfg, out):
         dur = frames / FPS
         narr = shorts.tts_prep(scene["narration"])
         at_pos = speech_map(v, rate, narr)
-        es, caps = timeline(scene, layers(scene), dur, at_pos), caption_track(scene, at_pos)
+        es = timeline(scene, layers(scene), dur, at_pos)
+        caps = caption_track(scene, at_pos) if CAPTIONS else [(0.0, None)]
         cache, cache_key = None, None
         glints = nudges(es, dur)
         for i in range(frames):
@@ -2237,7 +2272,7 @@ def build(spec, cfg, out):
                 for e in show:
                     paint(im, e, t)
                     if id(e) in lit: flash(im, e, .8*lit[id(e)])
-                im.alpha_composite(cap)
+                if cap: im.alpha_composite(cap)
                 cache, cache_key = im.convert("RGB").tobytes(), None if moving else k
             p.stdin.write(cache)
         pcm += v + array("h", [0]) * max(0, int(dur*rate) - len(v))
@@ -2256,18 +2291,35 @@ def fail(failed, k, e):
     shorts.save(FAILED, failed)
     print(f"  {k}: nahi jamle ({failed[k]}): {e}")
 
-def from_video(path, bg):
+def keep_pending(sha, spec):
+    data = shorts.load(PENDING, {})
+    if spec is None: data.pop(sha, None)
+    else: data[sha] = clean(spec)
+    os.makedirs("data", exist_ok=True)
+    shorts.save(PENDING, data)
+
+def from_video(path, bg, sha):
+    spec = shorts.load(PENDING, {}).get(sha)
+    if spec:
+        try: validate(spec)
+        except AssertionError: spec = None
+    if spec and spec.get("reviewed"):
+        print("  adhi tayar kelela spec vaparto"); return spec
     uri = gemini_file(path)
-    ref = [{"file_data": {"mime_type": "video/mp4", "file_uri": uri}}]
-    seconds = shorts.duration(path)
-    need = int(min(260, max(70, (seconds - 10) * 1.7)))          # मूळ video च्या लांबीप्रमाणे (outro वगळून)
-    spec = ask(ref + [{"text": VIDEO_PROMPT + f"\nThe original is {seconds:.0f} seconds long: write at least {need} "
-                       f"(ideally {int(need*1.2)}) narration words."}])
-    spec["min_words"] = need
-    spec = valid_spec(spec, extra=ref)
-    spec["voice"] = {"energy": spec.get("energy", "friendly"), **(speech_stats(path) or {})}
+    if not spec:
+        ref = [{"file_data": {"mime_type": "video/mp4", "file_uri": uri}}]
+        seconds = shorts.duration(path)
+        need = int(min(260, max(70, (seconds - 10) * 1.7)))      # मूळ video च्या लांबीप्रमाणे (outro वगळून)
+        spec = ask(ref + [{"text": VIDEO_PROMPT + f"\nThe original is {seconds:.0f} seconds long: write at least {need} "
+                           f"(ideally {int(need*1.2)}) narration words."}])
+        spec["min_words"] = need
+        spec = valid_spec(spec, extra=ref)
+        spec["voice"] = {"energy": spec.get("energy", "friendly"), **(speech_stats(path) or {})}
+        keep_pending(sha, spec)
     print("  mool awaaz:", spec["voice"])
-    return quality_gate(spec, bg, uri=uri)
+    spec = {**quality_gate(spec, bg, uri=uri), "reviewed": True}
+    keep_pending(sha, spec)
+    return spec
 
 def book_items():
     return [it for ch in shorts.load(BOOK, {"chapters": []})["chapters"] for it in ch["items"]]
@@ -2305,7 +2357,9 @@ def pick_book(log, failed, styles):
 def next_lesson(log, failed):
     bg = background()
     done = {e["key"] for e in log} | {e.get("sha") for e in log}
+    tried = 0
     for a in release_videos():
+        if tried >= 2: raise Unavailable("2 videos fail; quota vachavnyasathi pudhchya run la")
         k = a["name"]
         if k in done or failed.get(k, 0) >= 3: continue
         path = "tmp/source." + k.rsplit(".", 1)[-1].lower()
@@ -2315,10 +2369,11 @@ def next_lesson(log, failed):
             print(k, ": hi video aadhich zali aahe, skip"); continue
         print("Release video:", k)
         try:
-            spec = from_video(path, bg)
+            spec = from_video(path, bg, sha)
             return spec, {"source": "release", "key": k, "sha": sha, "topic": spec["topic"]}
         except Unavailable: raise
-        except Exception as e: fail(failed, k, e)
+        except Exception as e:
+            tried += 1; keep_pending(sha, None); fail(failed, k, e)
     print("Release madhe navin video nahi, pustakatun prashna gheto")
     styles = shorts.load(STYLES, [])
     if not styles: sys.exit("Style library rikami aahe: adhi Release madhil videos tayar karayche aahet")
@@ -2357,6 +2412,7 @@ def main():
                         shorts.publish_at(date, SLOT_IST))
     log.append({"date": date, "video": vid, **info})
     shorts.save(LOG, log)
+    if info.get("sha"): keep_pending(info["sha"], None)
     if info["source"] == "release":                       # ही style कायम लक्षात राहते
         styles = shorts.load(STYLES, [])
         styles.append({"source": info["key"], "topic": spec["topic"], "spec": clean(spec)})
