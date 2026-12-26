@@ -270,6 +270,13 @@ it should appear. ITEM kinds (use the SPECIALISED kind whenever the original sho
  {"kind":"area","a":97,"b":96,"square_cue":"..","cut_a_cue":"..","cut_b_cue":"..","corner_cue":"..","sum_cue":"..",
    "total_cue":".."}   WHY that trick works: 100x100 tile square, two strips are cut off, the corner cut twice is added
    back, equations build up. a, b 80-99. ONE scene, no other visual beside it.
+ {"kind":"cubes","cue":".."}   the cubes of 1 to 9 as cards popping in one by one (nothing to fill in)
+ {"kind":"cuberoot","n":12167,"split_cue":"..","last_cue":"..","pair_cue":"..","unit_cue":"..","drop_cue":"..",
+   "line_cue":"..","high_cue":"..","low_cue":"..","tens_cue":"..","answer_cue":".."}   cube root of a perfect cube
+   (2-digit root). ONE animated board: split off the last 3 digits, circle the last digit, last digit of the root,
+   cross out, number line between two cubes, first digit, answer. ONE scene per example, never split it, add no
+   eq/line beside it. Cues are phrases of this narration in this order. In the viewer's turn give only "n" and
+   "split_cue". For the 0-9 last digit table use "mapping" with links (color "amber" only for the swapped pairs).
  {"kind":"drawing","height":420,"shapes":[SHAPE,...]}  free diagram (geometry, circle parts, chips, lamps, machines).
    Canvas 600 wide x height (max 520), origin top-left, angles in degrees clockwise from 3 o'clock. SHAPE has "cue",
    optional "until" (phrase when it disappears) and "dim":true (faint, already explained). A shape with NO cue is
@@ -347,7 +354,8 @@ REQUIRED = {"eq": ["text"], "line": ["text"], "tiles": ["side"], "cancel": ["par
     "hexagon": [], "clock": ["hour", "minute"], "dice": ["faces"], "venn": ["sets"], "compass": ["steps"],
     "pie": ["slices"], "tree": ["years"], "alligation": ["cheaper", "dearer", "mean"], "series": ["terms"],
     "code_map": ["top", "bottom"], "track": ["a", "b"],
-    "neargap": ["a", "b"], "area": ["a", "b"]}
+    "neargap": ["a", "b"], "area": ["a", "b"],
+    "cuberoot": ["n"], "cubes": []}
 SHAPES = {"circle","line","poly","arc","sector","segment","dot","node","pill","text"}
 
 HEX = ["tan", "sin", "cos", "cot", "cosec", "sec"]      # डावीकडून घड्याळाच्या दिशेने
@@ -407,7 +415,7 @@ ALIAS = {"sin": "साइन|साईन", "cos": "कॉस", "tan": "टॅ�
 TRIG = re.compile("sin|cos|tan|cot|sec")
 # हे builders स्वतःचा मजकूर / सूत्र लिहितात: त्याखाली तेच पुन्हा नको
 SELF_TEXT = {"hexagon", "alligation", "clock", "tree", "tiles", "track", "frac", "compass", "code_map", "series",
-             "venn", "pie", "decimal", "digits", "card", "bars", "table", "ptable", "steps", "neargap", "area"}
+             "venn", "pie", "decimal", "digits", "card", "bars", "table", "ptable", "steps", "neargap", "area", "cuberoot", "cubes"}
 TEXT_LOG = None      # list असेल तर text() काढलेला प्रत्येक मजकूर यात नोंदवतो
 
 def is_quiz(i, n, scene):
@@ -490,6 +498,10 @@ def fix_quiz(scene):
     for it in scene["items"]:
         k = it.get("kind")
         if k == "answer": continue
+        if k == "cuberoot":                         # फक्त प्रश्न आणि विभागणी; पायऱ्या / उत्तर नाही
+            it["quiz"] = True
+            for c in CUBE_CUES[1:]: it.pop(c, None)
+        if k == "cubes": continue
         if k in ("neargap", "area"):                # पूर्ण सोडवणूक दाखवते: quiz मध्ये फक्त प्रश्न
             if not asked:
                 items.append({"kind": "eq", "text": f"{it.get('a')} × {it.get('b')} = ?", "cue": it.get("a_cue")})
@@ -643,6 +655,9 @@ def _check_new(k, it):
         assert num(it["cheaper"]) < num(it["mean"]) < num(it["dearer"]), "alligation: cheaper < mean < dearer"
     if k in ("neargap", "area"):
         assert all(80 <= num(it[x]) <= 99 and num(it[x]) == int(num(it[x])) for x in "ab"), f"{k}: a, b 80-99 purnank"
+    if k == "cuberoot":
+        n = num(it["n"])
+        assert n == int(n) and 1000 <= n <= 970299 and cube_root(int(n)), "cuberoot: n 2-ankee sankhyecha purna cube"
     if k == "series":
         terms = [str(t) for t in it["terms"]]
         assert 3 <= len(terms) <= 8, "series: 3-8 terms"
@@ -724,8 +739,10 @@ def _validate(spec):
                 bad = sorted({str(sh.get("t")) for sh in it["shapes"]} - SHAPES)
                 assert not bad, f"ajnat shape {bad}; fakt {sorted(SHAPES)} vapra"
             _check_new(k, it)
-            if k in ("neargap", "area"):
-                cues, must = (NEAR_CUES, NEAR_MUST) if k == "neargap" else (AREA_CUES, AREA_MUST)
+            if k in ("neargap", "area", "cuberoot"):
+                cues, must = {"neargap": (NEAR_CUES, NEAR_MUST), "area": (AREA_CUES, AREA_MUST),
+                              "cuberoot": (CUBE_CUES, CUBE_MUST)}[k]
+                if it.get("quiz"): must = ("split_cue",)
                 assert all(it.get(c) for c in must), f"{k}: {', '.join(must)} have"
                 at = []
                 for c in cues:
@@ -937,7 +954,11 @@ def i_mapping(it):
         def link(d, y, l=l):
             (x1, y1), (x2, y2) = xy(y, 0, int(l["a"])), xy(y, 1, int(l["b"]))
             L = math.hypot(x2-x1, y2-y1) or 1; ux, uy = (x2-x1)/L, (y2-y1)/L
-            d.line([(x1+ux*rad, y1+uy*rad), (x2-ux*rad, y2-uy*rad)], fill=COL.get(l.get("color"), AMB)+(255,), width=7)
+            c = COL.get(l.get("color"), AMB)
+            d.line([(x1+ux*rad, y1+uy*rad), (x2-ux*rad, y2-uy*rad)], fill=c+(255,), width=7)
+            if c == AMB:                                      # जोडीचे दोन्ही अंक रंगीत
+                for (x, yy), ch in (((x1, y1), it["top"][int(l["a"])]), ((x2, y2), it["bottom"][int(l["b"])])):
+                    bubble(d, x, yy, ch, rad, AMB, True, rad*1.1)
         out.append(Part(link, l.get("cue"), anim="wipe"))
     return 386, out
 
@@ -2028,6 +2049,106 @@ def i_area(it):
     out.append(swoosh(360, 540, 590, cue["total_cue"], delay=.3))
     return 596, out
 
+# ---------- cube root: एकाच पडद्यावर पायरी पायरीने ----------
+CUBE_CUES = ("split_cue", "last_cue", "pair_cue", "unit_cue", "drop_cue", "line_cue", "high_cue", "low_cue",
+             "tens_cue", "answer_cue")
+CUBE_MUST = ("split_cue", "last_cue", "pair_cue", "unit_cue", "drop_cue", "line_cue", "tens_cue", "answer_cue")
+
+def cube_root(n):
+    r = round(n ** (1 / 3))
+    return r if r ** 3 == n else None
+
+def i_cubes(it):
+    """1 ते 9 चे cube: cards एकेक करून उमटतात, शेवटचा अंक रंगीत."""
+    out = []
+    for i in range(9):
+        v = str((i+1) ** 3)
+        label = f"{i+1}³ = {v[:-1]}*{v[-1]}*"
+        def draw(d, y, i=i, label=label):
+            x, yy = 160 + (i % 3)*200, y + 55 + (i // 3)*128
+            d.rounded_rectangle([x-92, yy-52, x+92, yy+52], 18, fill=PANEL+(255,), outline=CARD_EDGE+(255,), width=3)
+            text(d, x, yy, label, 42, WHITE, 165)
+        out.append(Part(draw, it.get("cue"), anim="pop", delay=i*.22, glow=False))
+    return 366, out
+
+def i_cuberoot(it):
+    n = int(num(it["n"])); r = cube_root(n)
+    rest, tail = n // 1000, f"{n % 1000:03d}"
+    d_last, tens, unit = n % 10, r // 10, r % 10
+    quiz = bool(it.get("quiz"))
+    uid, out = id(it), []
+    cue = {c: it.get(c) for c in CUBE_CUES}
+
+    def word(x, dy, s, size, color, c, **kw):
+        out.append(Part(lambda d, y: text(d, x, y+dy, s, size, color, 560), c, **kw))
+
+    def numbox(x, dy, w, s, size, color, c, slot=None, **kw):
+        def draw(d, y):
+            d.rounded_rectangle([x-w/2, y+dy-40, x+w/2, y+dy+40], 16, fill=PANEL+(255,))
+            box(d, x-w/2, y+dy-40, x+w/2, y+dy+40, color, 16, a=45 if color == AMB else 25)
+            if s: text(d, x, y+dy, s, size, AMB if color == AMB else WHITE, w-14)
+        out.append(Part(draw, c, glow=color == AMB, **({"slot": f"{slot}{uid}"} if slot else {}), **kw))
+
+    def ball(x, dy, v, c, **kw):
+        out.append(Part(lambda d, y: bubble(d, x, y+dy, str(v), 34, AMB, False, 40), c, **kw))
+
+    word(360, 42, f"∛{n} = ?" if quiz else f"∛{n}", 72, WHITE, None, carry=True)
+    word(250, 116, "बाकी", 24, DIM, cue["split_cue"], glow=False)
+    word(440, 116, "शेवटचे 3 digits", 24, DIM, cue["split_cue"], glow=False)
+    numbox(250, 172, 100, str(rest), 54, MINT, cue["split_cue"], "l", anim="fly", fly=(310, 42))
+    numbox(440, 172, 190, tail, 54, MINT, cue["split_cue"], "r", anim="fly", fly=(410, 42))
+    out.append(Part(lambda d, y: dotted(d, (322, y+128), (322, y+216), AMB, 4), cue["split_cue"], glow=False))
+    if quiz:
+        numbox(360, 318, 150, "?", 80, AMB, cue["split_cue"], delay=.6, anim="pop")
+        return 370, out
+
+    font3 = font(54)
+    lx = 440 + font3.getlength(tail)/2 - font3.getlength(tail[-1])/2
+    out.append(Part(lambda d, y: d.ellipse([lx-27, y+145, lx+27, y+199], outline=AMB+(255,), width=5),
+                    cue["last_cue"], anim="pop", z=3))
+    word(95, 282, "Step 1", 24, DIM, cue["last_cue"], glow=False)
+    ball(230, 282, d_last, cue["last_cue"], anim="fly", fly=(lx, 172), dur=.6, delay=.2)
+
+    def curve(d, y):
+        d.arc([266, y+258, 344, y+318], 205, 335, fill=AMB+(255,), width=5)
+    out.append(Part(curve, cue["pair_cue"], anim="wipe", dur=.45))
+    ball(380, 282, unit, cue["pair_cue"], anim="pop", delay=.3)
+    word(530, 282, f"→ {unit}", 48, AMB, cue["pair_cue"], anim="pop", delay=.6)
+
+    word(300, 560, "पहिला", 22, DIM, cue["unit_cue"], glow=False)
+    word(388, 560, "शेवटचा", 22, DIM, cue["unit_cue"], glow=False)
+    numbox(300, 505, 76, "", 40, MINT, cue["unit_cue"], "p")
+    numbox(388, 505, 76, str(unit), 52, AMB, cue["unit_cue"], anim="fly", fly=(540, 282), dur=.6)
+
+    numbox(250, 172, 100, str(rest), 54, AMB, cue["drop_cue"], "l", anim="pop")
+    def struck(d, y):
+        d.rounded_rectangle([345, y+132, 535, y+212], 16, fill=PANEL+(255,), outline=DIM+(255,), width=2)
+        text(d, 440, y+172, tail, 54, DIM, 170)
+        d.line([(362, y+200), (518, y+146)], fill=AMB+(255,), width=6)
+    out.append(Part(struck, cue["drop_cue"], slot=f"r{uid}", anim="now", z=4, glow=False))
+
+    x0, x1 = 170, 455
+    lo, hi = tens ** 3, (tens+1) ** 3
+    mx = x0 + (x1-x0) * max(.08, min(.92, (rest-lo) / (hi-lo)))
+    def line(d, y):
+        d.line([(x0, y+392), (x1, y+392)], fill=WHITE+(255,), width=4)
+        for x in (x0, x1): d.line([(x, y+378), (x, y+406)], fill=MINT+(255,), width=5)
+    word(95, 392, "Step 2", 24, DIM, cue["line_cue"], glow=False)
+    out.append(Part(line, cue["line_cue"], anim="wipe", dur=.5))
+    out.append(Part(lambda d, y: d.ellipse([mx-12, y+380, mx+12, y+404], fill=AMB+(255,)), cue["line_cue"],
+                    anim="fly", fly=(250, 172), dur=.7, delay=.3, z=2))
+    word(mx, 432, str(rest), 34, AMB, cue["line_cue"], delay=.95)
+    for x, v, k, c, color in ((x1, hi, tens+1, cue["high_cue"] or cue["low_cue"] or cue["tens_cue"], WHITE),
+                              (x0, lo, tens, cue["low_cue"] or cue["tens_cue"], AMB)):
+        word(x, 352, str(v), 38, color, c, anim="pop")
+        word(x, 434 if abs(x-mx) > 60 else 466, f"{k}³", 24, DIM, c, glow=False)
+    word(540, 392, f"→ {tens}", 48, AMB, cue["tens_cue"], anim="pop")
+    numbox(300, 505, 76, str(tens), 52, AMB, cue["tens_cue"], "p", anim="fly", fly=(540, 392), dur=.6, delay=.35)
+
+    word(360, 632, f"∛{n} = *{r}*", 62, WHITE, cue["answer_cue"], anim="pop")
+    out.append(swoosh(360, 520, 685, cue["answer_cue"], delay=.3))
+    return 690, out
+
 BUILDERS = {k: globals()["i_" + k] for k in REQUIRED if k != "tag"}
 
 # ---------- layout ----------
@@ -2340,7 +2461,7 @@ FID_PROMPT = """9. The first video above is the ORIGINAL (reference for teaching
    Count the points and examples the original teaches for each rule: fewer in the remake, or a weaker explanation of
    how a step works, is a "blocker" (name exactly what is missing). Colours and branding differ on purpose.
 """
-RICH = {"neargap", "area", "digits", "mapping", "numberline", "stopwatch", "crossed", "drawing", "bars", "grid", "table", "frac",
+RICH = {"cuberoot", "cubes", "neargap", "area", "digits", "mapping", "numberline", "stopwatch", "crossed", "drawing", "bars", "grid", "table", "frac",
         "tiles", "cancel", "decimal", "hand", "triangle", "ptable", "chips",
         "hexagon", "clock", "dice", "venn", "compass", "pie", "tree", "alligation", "series", "code_map", "track"}
 
