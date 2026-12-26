@@ -7,23 +7,15 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import shorts
 
 W, H, FPS = 720, 1280, 30
-# रंगसंगती: workflow मध्ये CLONE_THEME=royal | maroon | forest   (MINT = मुख्य रेषा रंग, AMB = highlight)
-THEMES = {
-    "royal":  {"bg": (52,26,104), "edge": (17,9,40), "ink": (26,15,56), "panel": (52,32,98), "main": (255,138,112),
-               "hi": (255,216,20), "text": (255,250,242), "dim": (176,164,208), "alt": (255,96,178),
-               "alt2": (150,140,255), "alt3": (86,196,255)},
-    "maroon": {"bg": (108,24,48), "edge": (38,8,20), "ink": (52,12,26), "panel": (94,26,46), "main": (255,196,150),
-               "hi": (255,222,60), "text": (255,249,240), "dim": (214,168,176), "alt": (110,220,255),
-               "alt2": (196,160,255), "alt3": (130,232,160)},
-    "forest": {"bg": (18,82,54), "edge": (6,30,22), "ink": (8,42,30), "panel": (18,72,50), "main": (186,240,120),
-               "hi": (255,190,40), "text": (250,255,244), "dim": (158,190,170), "alt": (255,122,140),
-               "alt2": (190,160,255), "alt3": (110,205,255)},
-}
-THEME = THEMES.get(os.environ.get("CLONE_THEME", ""), THEMES["royal"])
-INK, DIM, MINT, AMB, WHITE, PINK, PANEL, VIOLET, BLUE = (THEME[k] for k in
-    ("ink", "dim", "main", "hi", "text", "alt", "panel", "alt2", "alt3"))
+# Marathi Exam PYQ चा कायमचा (locked) brand theme. MINT = cyan रेषा, AMB = golden heading/highlight
+INK, PANEL, WHITE, DIM = (15, 23, 42), (16, 30, 46), (248, 250, 252), (148, 163, 184)
+MINT, AMB = (56, 224, 248), (255, 196, 61)
+CARD_EDGE, CTA = (56, 189, 248), (250, 204, 21)
+PINK, VIOLET, BLUE = (251, 113, 133), (167, 139, 250), (96, 165, 250)
+BG_TOP, BG_BOTTOM, GRID = (11, 19, 32), (6, 10, 18), (20, 38, 56)
 COL = {"white": WHITE, "mint": MINT, "amber": AMB, "pink": PINK, "dim": DIM}
 TAG, SLOT_IST = "source-videos", "12:30"
+SPECS = "data/specs/*.json"                  # हाताने तयार lesson: Gemini ने लिहिण्याची गरज नाही
 PENDING = "data/clone_pending.json"          # तयार spec: पुढच्या run मध्ये Gemini quota पुन्हा खर्च नको
 LOG, FAILED, STYLES, TOPICS = "data/clone_log.json", "data/clone_failed.json", "data/clone_styles.json", "data/clone_topics.json"
 BOOK = "data/book_mathreason.json"
@@ -823,7 +815,16 @@ def i_line(it, default=44):
     h = sz * (2.2 if tall else 1.5)
     return h, [Part(lambda d, y: text(d, 360, y+h/2, it["text"], sz, c), it.get("cue"))]
 
-def i_eq(it): return i_line(it, 66)
+def i_eq(it):
+    """formula: गडद गोल card आणि पातळ cyan कडा."""
+    sz = max(24, min(100, float(it.get("size") or 60)))
+    c = COL.get(it.get("color"), WHITE)
+    h = sz * (2.5 if "|" in str(it["text"]) else 1.8)
+    w = min(600, sum(tok_width(k, v, sz) for k, v, _ in tokens(str(it["text"]))) + 64)
+    def draw(d, y):
+        d.rounded_rectangle([360-w/2, y, 360+w/2, y+h], 22, fill=PANEL+(255,), outline=CARD_EDGE+(255,), width=2)
+        text(d, 360, y+h/2, it["text"], sz, c, w-40)
+    return h + 4, [Part(draw, it.get("cue"), glow=False)]
 
 def worker(d, x, y, c):
     c += (255,)
@@ -1269,8 +1270,8 @@ def i_answer(it):
 
 def i_comment(it):
     def draw(d, y):
-        d.rounded_rectangle([110, y, 610, y+104], 30, fill=AMB+(255,))
-        d.polygon([(200, y+103), (252, y+103), (192, y+140)], fill=AMB+(255,))
+        d.rounded_rectangle([110, y, 610, y+104], 30, fill=CTA+(255,))
+        d.polygon([(200, y+103), (252, y+103), (192, y+140)], fill=CTA+(255,))
         text(d, 360, y+52, it["text"], 44, INK, 470)
     return 156, [Part(draw, it.get("cue"), glow=False)]
 
@@ -1821,7 +1822,7 @@ def i_brandpill(it):
 
 def i_subscribe(it):
     def draw(d, y):
-        d.rounded_rectangle([170, y+8, 550, y+108], 50, fill=AMB+(255,))
+        d.rounded_rectangle([170, y+8, 550, y+108], 50, fill=CTA+(255,))
         text(d, 360, y+58, it.get("text") or "Subscribe", 52, INK, 340)
     return 124, [Part(draw, it.get("cue"), anim="pulse")]
 
@@ -1829,10 +1830,12 @@ BUILDERS = {k: globals()["i_" + k] for k in REQUIRED if k != "tag"}
 
 # ---------- layout ----------
 def background():
-    m = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(m).ellipse([-60, 140, 700, 960], fill=215)
-    return Image.composite(Image.new("RGB", (W, H), THEME["bg"]), Image.new("RGB", (W, H), THEME["edge"]),
-                           m.filter(ImageFilter.GaussianBlur(150))).convert("RGBA")
+    ramp = Image.linear_gradient("L").resize((W, H))                     # वर 0, खाली 255
+    im = Image.composite(Image.new("RGB", (W, H), BG_BOTTOM), Image.new("RGB", (W, H), BG_TOP), ramp)
+    d = ImageDraw.Draw(im)
+    for x in range(0, W, 48): d.line([(x, 0), (x, H)], fill=GRID, width=1)
+    for y in range(0, H, 48): d.line([(0, y), (W, y)], fill=GRID, width=1)
+    return im.convert("RGBA")
 
 def sprite(im, x, y, glow=True):
     """रिकामी जागा कापून (image, x, y); neon glow सह."""
@@ -1863,7 +1866,7 @@ def layers(scene):
     entries = []
     if head:
         entries.append({"role": "head", "cue": None,
-                        "spr": screen_layer(lambda d: text(d, CX, HEAD_Y, head, hsize, WHITE, 540))})
+                        "spr": screen_layer(lambda d: text(d, CX, HEAD_Y, head, hsize, AMB, 540))})
     built, y = [], 100.0
     for it in scene["items"]:
         if it["kind"] == "tag":
@@ -2357,6 +2360,16 @@ def pick_book(log, failed, styles):
 def next_lesson(log, failed):
     bg = background()
     done = {e["key"] for e in log} | {e.get("sha") for e in log}
+    for f in sorted(glob.glob(SPECS)):
+        spec = shorts.load(f, {})
+        k = spec.get("source_video") or "spec:" + os.path.basename(f)   # त्याच video चा पुन्हा clone नको
+        if k in done or failed.get(k, 0) >= 3: continue
+        print("Tayar spec:", f)
+        try:
+            validate(spec)
+            spec.setdefault("voice", {"energy": "energetic"})
+            return spec, {"source": "spec", "key": k, "topic": spec["topic"]}
+        except Exception as e: fail(failed, k, e)
     tried = 0
     for a in release_videos():
         if tried >= 2: raise Unavailable("2 videos fail; quota vachavnyasathi pudhchya run la")
