@@ -830,7 +830,7 @@
   {
     "id": "7ecbb5639aa1",
     "why": "sawal me English shabd",
-    "tries": 4,
+    "tries": 5,
     "q": "Q12. पूर्णांक (Integers) के समूह में निम्नलिखित में से कौन-कौन सी संख्याएं शामिल होती है?",
     "options": [
       "केवल धनात्मक संख्याएं",
@@ -842,7 +842,7 @@
   {
     "id": "46f2f19b516f",
     "why": "sawal Devanagari me nahi",
-    "tries": 4,
+    "tries": 5,
     "q": "Too, Tuff, Structure is written as 7, 8, 2. Tuff, Route, Casuse is written as 7, 6, 9. Structure, In, Recall is written as 8, 3, 10. What is the code for Tuff ?",
     "options": [
       "2",
@@ -854,7 +854,7 @@
   {
     "id": "96b5ab2b4978",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q1. यदि tan(90° - θ) = √3, तो cosθ क्या है?",
     "options": [
       "1/2",
@@ -866,7 +866,7 @@
   {
     "id": "97235edddeeb",
     "why": "sawal me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q8. यदि sinθ = 15/17 और θ ∈ (0, π/2), तो tanθ का मूल्य क्या है?",
     "options": [
       "9/16",
@@ -878,7 +878,7 @@
   {
     "id": "5d337e1835eb",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q13. एक 40 मीटर ऊँचा वृक्ष है। जब सूर्य का उन्नयन कोण 30° हो, तब उस वृक्ष की छाया की लंबाई क्या होगी?",
     "options": [
       "20 meters",
@@ -890,7 +890,7 @@
   {
     "id": "6022e0c860ba",
     "why": "ajeeb akshar",
-    "tries": 3,
+    "tries": 4,
     "q": "Q6. [x^(m(n-p)) . x^(n(p-m)) . x^(p(m-n))] [ ⁴√625 - √25 ] का मान होगा। The value of [x^(m(n-p)) . x^(n(p-m)) . x^(p(m-n))] [ ⁴√625 - √25 ] will be:",
     "options": [
       "0",
@@ -902,7 +902,7 @@
   {
     "id": "a7bfce181d67",
     "why": "options me English shabd",
-    "tries": 3,
+    "tries": 4,
     "q": "Q14. ₹4320 की धन राशि पर 16 2/3% वार्षिक ब्याज की दर से दो वर्ष के C.I और S.I का अन्तर ज्ञात करे Find the difference between C.I and S.I on a sum of ₹4320 at 16 2/3% per annum for two years",
     "options": [
       "140",
@@ -914,7 +914,7 @@
   {
     "id": "18850699768a",
     "why": "ajeeb akshar",
-    "tries": 2,
+    "tries": 3,
     "q": "If A = 0.312̅, B = 0.415̅ and C = 0.309̅, then what is the value of A + B + C?",
     "options": [
       "1211/1100",
@@ -926,7 +926,7 @@
   {
     "id": "2b2dc3795d01",
     "why": "ajeeb akshar",
-    "tries": 2,
+    "tries": 3,
     "q": "The simplification of 3.36̅ - 2.05̅ + 1.33̅ equals:",
     "options": [
       "2.60",
@@ -938,7 +938,7 @@
   {
     "id": "fb15870b4c6b",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "Which letter is the 4th letter to the left of the third vowel from the right? दाएँ से तीसरे स्वर के बाएँ चौथा अक्षर कौन-सा है?",
     "options": [
       "M",
@@ -950,7 +950,7 @@
   {
     "id": "70700b9505b4",
     "why": "numbers badle",
-    "tries": 2,
+    "tries": 3,
     "q": "If in the word 'COMPREHENSIVE' the first letter is interchanged with the last letter, the second letter with the second-last letter, and so on, which letter will be the 4th letter to the right of 'N' in the newly formed word? यदि शब्द 'COMPREHENSIVE' में पहले अक्षर को अंतिम अक्षर से, दूसरे अक्षर को अंत से दूसरे अक्षर से बदल दिया जाए और इसी प्रकार आगे भी, तो नए शब्द में 'N' के दाएँ चौथा अक्षर कौन-सा होगा?",
     "options": [
       "E",
@@ -962,7 +962,7 @@
   {
     "id": "e6291a64ff97",
     "why": "sawal me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "In the sentence given below, there is a word in which the letters are jumbled. Make the correct word by rearranging the letters of that word written in capital letters.\nThe athlete showed remarkable NCEARUDNE during the marathon.",
     "options": [
       "ENDURNACE",
@@ -974,37 +974,13 @@
   {
     "id": "ed1dc24945ca",
     "why": "options me English shabd",
-    "tries": 2,
+    "tries": 3,
     "q": "How many such pairs of letters are there in the word DIFFICULT (in both forward and backward directions) which have as many letters between them in the given word as they have between them in the English alphabetical order?\nशब्द DIFFICULT में (आगे और पीछे दोनों दिशाओं में) अक्षरों के ऐसे कितने युग्म हैं, जिनके बीच दिए गए शब्द में उतने ही अक्षर हैं, जितने कि अंग्रेजी वर्णमाला क्रम में उनके बीच होते हैं?",
     "options": [
       "1",
       "2",
       "None / कोई नहीं",
       "3"
-    ]
-  },
-  {
-    "id": "762dd0ba46cc",
-    "why": "arth: Option 3 contains Hindi word 'aur' instead of Marathi 'आणि'.",
-    "tries": 1,
-    "q": "Statements / कथन : Some cats are dogs. कुछ बिल्लियां, कुत्ते हैं। All dogs are cows. सभी कुत्ते, गायें हैं। No cow is a horse. कोई भी गाय, घोड़ा नहीं है। Some horses are goats. कुछ घोड़े, बकरियां हैं। Conclusions / निष्कर्ष : I. Some cats are not horses. कुछ बिल्लियां, घोड़े नहीं हैं। II. Some goats are not cows. कुछ बकरियां, गायें नहीं हैं। III. Some goats are not dogs. कुछ बकरियां, कुत्ते नहीं हैं। IV. Some cats are goats. कुछ बिल्लियां, बकरियां हैं।",
-    "options": [
-      "सभी चारों",
-      "केवल I, II और III",
-      "केवल I और II",
-      "केवल I और III"
-    ]
-  },
-  {
-    "id": "6a01e72af281",
-    "why": "arth: Option 3 contains Hindi word 'aur' instead of Marathi 'आणि'.",
-    "tries": 1,
-    "q": "Statements / कथन : All dogs are horses. सभी कुत्ते, घोड़े हैं। All cats are horses. सभी बिल्लियां, घोड़े हैं। Some goats are dogs. कुछ बकरियां, कुत्ते हैं। No cow is a horse. कोई भी गाय, घोड़ा नहीं है। Conclusions / निष्कर्ष : I. No cow is a cat. कोई भी गाय, बिल्ली नहीं है। II. Some goats are not cows. कुछ बकरियां, गायें नहीं हैं। III. Some dogs are cats. कुछ कुत्ते, बिल्लियां हैं। IV. Some dogs being cats is a possibility. कुछ कुत्तों के बिल्ली होने की संभावना है।",
-    "options": [
-      "केवल I, II और IV",
-      "केवल I और II",
-      "केवल I, II और III",
-      "सभी चारों"
     ]
   }
 ]
