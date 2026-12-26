@@ -264,71 +264,75 @@
     "why": "sawal Devanagari me nahi"
   },
   "0610cd055e7f": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal Devanagari me nahi"
   },
   "313cc5ff4122": {
-    "tries": 4,
+    "tries": 5,
     "why": "sawal me English shabd"
   },
   "c7c20f1c1ef7": {
-    "tries": 4,
+    "tries": 5,
     "why": "options me English shabd"
   },
   "7ecbb5639aa1": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal me English shabd"
   },
   "46f2f19b516f": {
-    "tries": 3,
+    "tries": 4,
     "why": "sawal Devanagari me nahi"
   },
   "96b5ab2b4978": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "97235edddeeb": {
-    "tries": 2,
+    "tries": 3,
     "why": "sawal me English shabd"
   },
   "5d337e1835eb": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
   "6022e0c860ba": {
-    "tries": 2,
+    "tries": 3,
     "why": "ajeeb akshar"
   },
   "a7bfce181d67": {
-    "tries": 2,
+    "tries": 3,
     "why": "options me English shabd"
   },
-  "740d7de0205e": {
-    "tries": 1,
-    "why": "sawal me English shabd"
-  },
   "18850699768a": {
-    "tries": 1,
+    "tries": 2,
     "why": "ajeeb akshar"
   },
   "2b2dc3795d01": {
-    "tries": 1,
+    "tries": 2,
     "why": "ajeeb akshar"
   },
   "fb15870b4c6b": {
-    "tries": 1,
-    "why": "sawal Hindi me hai"
+    "tries": 2,
+    "why": "numbers badle"
   },
   "70700b9505b4": {
-    "tries": 1,
+    "tries": 2,
     "why": "numbers badle"
   },
   "e6291a64ff97": {
-    "tries": 1,
+    "tries": 2,
     "why": "sawal me English shabd"
   },
   "ed1dc24945ca": {
-    "tries": 1,
+    "tries": 2,
     "why": "options me English shabd"
+  },
+  "762dd0ba46cc": {
+    "tries": 1,
+    "why": "arth: Option 3 contains Hindi word 'aur' instead of Marathi 'आणि'."
+  },
+  "6a01e72af281": {
+    "tries": 1,
+    "why": "arth: Option 3 contains Hindi word 'aur' instead of Marathi 'आणि'."
   }
 }

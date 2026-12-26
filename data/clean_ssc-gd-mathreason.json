@@ -16025,6 +16025,81 @@
     "topic": "Syllogism"
   },
   {
+    "id": "bcb127b473b6",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some doctors are nurses. कुछ डॉक्टर, नर्स हैं। All nurses are painters. सभी नर्स, चित्रकार हैं। No painter is a singer. कोई भी चित्रकार, गायक नहीं है। Conclusions / निष्कर्ष : I. Some doctors are painters. कुछ डॉक्टर, चित्रकार हैं। II. No doctor is a singer. कोई भी डॉक्टर, गायक नहीं है। III. Some painters are not singers. कुछ चित्रकार, गायक नहीं हैं। IV. Some doctors are not singers. कुछ डॉक्टर, गायक नहीं हैं।",
+    "options": [
+      "केवल III और IV",
+      "केवल I, III और IV",
+      "केवल I और III",
+      "सभी चारों"
+    ],
+    "answer": 2,
+    "explanation": "डॉक्टर और चित्रकार के बीच संबंध है, चित्रकार और गायक के बीच कोई संबंध नहीं है, इसलिए निष्कर्ष I, III और IV सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "762dd0ba46cc",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : Some cats are dogs. कुछ बिल्लियां, कुत्ते हैं। All dogs are cows. सभी कुत्ते, गायें हैं। No cow is a horse. कोई भी गाय, घोड़ा नहीं है। Some horses are goats. कुछ घोड़े, बकरियां हैं। Conclusions / निष्कर्ष : I. Some cats are not horses. कुछ बिल्लियां, घोड़े नहीं हैं। II. Some goats are not cows. कुछ बकरियां, गायें नहीं हैं। III. Some goats are not dogs. कुछ बकरियां, कुत्ते नहीं हैं। IV. Some cats are goats. कुछ बिल्लियां, बकरियां हैं।",
+    "options": [
+      "सभी चारों",
+      "केवल I, II और III",
+      "केवल I और II",
+      "केवल I और III"
+    ],
+    "answer": 2,
+    "explanation": "बिल्ली और घोड़ा के बीच संबंध है, बकरी और गाय के बीच संबंध है, और बकरी और कुत्ता के बीच संबंध है, इसलिए निष्कर्ष I, II और III सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "6a01e72af281",
+    "video": "j1KV_HtK2MU",
+    "book": "ssc-gd-mathreason",
+    "q": "Statements / कथन : All dogs are horses. सभी कुत्ते, घोड़े हैं। All cats are horses. सभी बिल्लियां, घोड़े हैं। Some goats are dogs. कुछ बकरियां, कुत्ते हैं। No cow is a horse. कोई भी गाय, घोड़ा नहीं है। Conclusions / निष्कर्ष : I. No cow is a cat. कोई भी गाय, बिल्ली नहीं है। II. Some goats are not cows. कुछ बकरियां, गायें नहीं हैं। III. Some dogs are cats. कुछ कुत्ते, बिल्लियां हैं। IV. Some dogs being cats is a possibility. कुछ कुत्तों के बिल्ली होने की संभावना है।",
+    "options": [
+      "केवल I, II और IV",
+      "केवल I और II",
+      "केवल I, II और III",
+      "सभी चारों"
+    ],
+    "answer": 1,
+    "explanation": "गाय और बिल्ली के बीच कोई संबंध नहीं है, बकरी और गाय के बीच संबंध है, और कुत्ता और बिल्ली के बीच संभावना है, इसलिए निष्कर्ष I, II और IV सही हैं।",
+    "topic": "Syllogism"
+  },
+  {
+    "id": "2b68b840faf9",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "Find the value of the following expression:\n√8 + √57 + √38 + √108 + √169 = ?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "इस प्रश्न को सबसे अंदर वाले वर्गमूल से हल करना शुरू करते हैं। अंत में √16 = 4 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
+    "id": "2f5b64db889c",
+    "video": "ToJT8Ef9ZZw",
+    "book": "ssc-gd-mathreason",
+    "q": "Solve the following:\n√(√(1024) - (61 - √(138 + √36)))",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "सबसे अंदर वाले वर्गमूल से हल करना शुरू करते हैं। अंत में √25 = 5 प्राप्त होता है।",
+    "topic": "Surds and Indices"
+  },
+  {
     "id": "25bbde1892a7",
     "video": "ToJT8Ef9ZZw",
     "book": "ssc-gd-mathreason",
