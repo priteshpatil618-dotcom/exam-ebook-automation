@@ -1,0 +1,308 @@
+{
+ "source_video": "Video-47381.mp4",
+ "maths": true,
+ "lesson_type": "trick",
+ "topic": "cube-root-trick",
+ "title": "Cube root काढा 3 seconds मध्ये",
+ "recap": "शेवटचा digit जोडी, बाकी संख्या cube मध्ये",
+ "voice": {
+  "energy": "energetic"
+ },
+ "checks": [
+  [
+   "cbrt(12167)",
+   23
+  ],
+  [
+   "cbrt(39304)",
+   34
+  ],
+  [
+   "cbrt(4913)",
+   17
+  ],
+  [
+   "20**3",
+   8000
+  ],
+  [
+   "30**3",
+   27000
+  ],
+  [
+   "2**3",
+   8
+  ],
+  [
+   "3**3",
+   27
+  ],
+  [
+   "4**3",
+   64
+  ]
+ ],
+ "scenes": [
+  {
+   "heading": "Cube root तोंडी?",
+   "style": "big",
+   "narration": "थांबा! 12167 चं cube root किती? Calculator नाही, आणि वेळ फक्त 3 seconds! SSC, Police भरती, सगळीकडे ही trick कामाची आहे. बघाच!",
+   "items": [
+    {
+     "kind": "eq",
+     "text": "∛12167 = ?",
+     "cue": "12167",
+     "color": "amber",
+     "size": 80
+    },
+    {
+     "kind": "stopwatch",
+     "text": "3 सेकंद",
+     "cue": "फक्त 3"
+    },
+    {
+     "kind": "crossed",
+     "text": "Calculator",
+     "cue": "Calculator",
+     "strike_cue": "नाही"
+    }
+   ]
+  },
+  {
+   "heading": "Cubes पाठ करा",
+   "style": "pill",
+   "narration": "सगळ्यात आधी 1 पासून 9 पर्यंतचे cubes पाठ करा. 1, 8, 27, 64, 125, 216, 343, 512 आणि 729. प्रत्येकाचा शेवटचा digit नीट बघा!",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "1 ते 9"
+    },
+    {
+     "kind": "cubes",
+     "cue": "1 पासून"
+    },
+    {
+     "kind": "badge",
+     "text": "फक्त पूर्ण cube साठी",
+     "cue": "शेवटचा digit"
+    }
+   ]
+  },
+  {
+   "heading": "फक्त 2 जोड्या उलटतात",
+   "style": "pill",
+   "narration": "आता खरी मजा. cube चा शेवटचा digit सांगतो, root चा शेवटचा digit काय असणार. बाकी सगळे digits तसेच राहतात. फक्त 2 जोड्या उलटतात, 2 आणि 8, 3 आणि 7. म्हणजे cube 2 वर संपला तर root 8 वर, आणि 3 वर संपला तर root 7 वर!",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "LAST DIGIT"
+    },
+    {
+     "kind": "mapping",
+     "top": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "bottom": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "top_label": "cube चा शेवटचा digit",
+     "bottom_label": "root चा शेवटचा digit",
+     "cue": "cube चा शेवटचा",
+     "links": [
+      {
+       "a": 0,
+       "b": 0,
+       "color": "mint",
+       "cue": "बाकी सगळे"
+      },
+      {
+       "a": 1,
+       "b": 1,
+       "color": "mint",
+       "cue": "बाकी सगळे"
+      },
+      {
+       "a": 4,
+       "b": 4,
+       "color": "mint",
+       "cue": "बाकी सगळे"
+      },
+      {
+       "a": 5,
+       "b": 5,
+       "color": "mint",
+       "cue": "बाकी सगळे"
+      },
+      {
+       "a": 6,
+       "b": 6,
+       "color": "mint",
+       "cue": "बाकी सगळे"
+      },
+      {
+       "a": 9,
+       "b": 9,
+       "color": "mint",
+       "cue": "बाकी सगळे"
+      },
+      {
+       "a": 2,
+       "b": 8,
+       "color": "amber",
+       "cue": "2 आणि 8"
+      },
+      {
+       "a": 8,
+       "b": 2,
+       "color": "amber",
+       "cue": "2 आणि 8"
+      },
+      {
+       "a": 3,
+       "b": 7,
+       "color": "amber",
+       "cue": "3 आणि 7"
+      },
+      {
+       "a": 7,
+       "b": 3,
+       "color": "amber",
+       "cue": "3 आणि 7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "",
+   "style": "pill",
+   "narration": "पहिलं example, 12167. शेवटचे 3 digits वेगळे करा, बाकी उरले 12. Step 1. शेवटचा digit आहे 7. 7 ची जोडी 3 सोबत, म्हणून root चा शेवटचा digit 3. Step 2. आता शेवटचे 3 digits विसरा. हे 12 दोन cubes च्या मध्ये ठेवा. पुढचा cube 27, तो मोठा झाला. मागचा cube 8, म्हणजे 2 चा cube. म्हणून पहिला digit 2. उत्तर 23!",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAMPLE 1"
+    },
+    {
+     "kind": "cuberoot",
+     "n": 12167,
+     "split_cue": "शेवटचे 3 digits वेगळे",
+     "last_cue": "शेवटचा digit आहे",
+     "pair_cue": "7 ची जोडी",
+     "unit_cue": "म्हणून root",
+     "drop_cue": "3 digits विसरा",
+     "line_cue": "हे 12",
+     "high_cue": "पुढचा cube",
+     "low_cue": "मागचा cube",
+     "tens_cue": "पहिला digit 2",
+     "answer_cue": "उत्तर 23"
+    }
+   ]
+  },
+  {
+   "heading": "23 च का?",
+   "style": "pill",
+   "narration": "हे 23 बरोबरच का? बघा. 20 चा cube 8000 आणि 30 चा cube 27000. आपला 12167 या दोघांच्या मध्ये आहे. म्हणून root 20 आणि 30 च्या मध्ये. म्हणजे सुरुवात 2, शेवट 3, झाले 23!",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "WHY IT WORKS"
+    },
+    {
+     "kind": "numberline",
+     "points": [
+      {
+       "v": 8000,
+       "label": "8000"
+      },
+      {
+       "v": 27000,
+       "label": "27000"
+      }
+     ],
+     "cue": "20 चा cube",
+     "marker": {
+      "v": 12167,
+      "label": "12167"
+     },
+     "marker_cue": "आपला 12167"
+    },
+    {
+     "kind": "eq",
+     "text": "20 < root < 30",
+     "cue": "म्हणून root"
+    },
+    {
+     "kind": "eq",
+     "text": "∛12167 = 23",
+     "cue": "झाले 23",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "heading": "",
+   "style": "pill",
+   "narration": "दुसरं example, आता fast. 39304. शेवटचे 3 digits वेगळे, उरले 39. शेवटचा digit 4, आणि 4 तसाच राहतो, म्हणून root चा शेवटचा digit 4. आता 3 digits विसरा. 39 कुठे बसतो? 64 मोठा आहे, 27 बरोबर, म्हणजे 3 चा cube. पहिला digit 3. उत्तर 34!",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAMPLE 2",
+     "color": "amber"
+    },
+    {
+     "kind": "cuberoot",
+     "n": 39304,
+     "split_cue": "3 digits वेगळे",
+     "last_cue": "शेवटचा digit 4",
+     "pair_cue": "4 तसाच",
+     "unit_cue": "म्हणून root",
+     "drop_cue": "3 digits विसरा",
+     "line_cue": "39 कुठे",
+     "high_cue": "64 मोठा",
+     "low_cue": "27 बरोबर",
+     "tens_cue": "पहिला digit 3",
+     "answer_cue": "उत्तर 34"
+    }
+   ]
+  },
+  {
+   "heading": "आता तुम्ही करा ?",
+   "style": "big",
+   "narration": "आता तुमची पाळी. 4913 चं cube root किती? Trick लावा आणि उत्तर कमेंटमध्ये टाका!",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "QUIZ"
+    },
+    {
+     "kind": "cuberoot",
+     "n": 4913,
+     "split_cue": "4913"
+    },
+    {
+     "kind": "comment",
+     "text": "उत्तर कमेंट करा",
+     "cue": "कमेंटमध्ये"
+    }
+   ]
+  }
+ ]
+}
