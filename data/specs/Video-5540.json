@@ -1,0 +1,266 @@
+{
+ "source_video": "Video-5540.mp4",
+ "maths": true,
+ "lesson_type": "trick",
+ "topic": "count-triangles",
+ "title": "Triangles मोजा काही seconds मध्ये",
+ "recap": "खालचे भाग जोडा × आडवे levels",
+ "voice": {
+  "energy": "energetic"
+ },
+ "checks": [
+  [
+   "1+2",
+   3
+  ],
+  [
+   "1+2+3+4",
+   10
+  ],
+  [
+   "1+2+3+4+5",
+   15
+  ],
+  [
+   "(1+2+3+4)*3",
+   30
+  ],
+  [
+   "(1+2+3+4+5)*4",
+   60
+  ]
+ ],
+ "scenes": [
+  {
+   "heading": "किती triangles ?",
+   "style": "big",
+   "narration": "थांबा! Exam मध्ये हा प्रश्न पाहून एक एक triangle मोजताय? वेळ संपून जाईल! आज अशी trick घ्या की उत्तर काही seconds मध्ये.",
+   "caption": "*Triangles* मोजा",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAM TRICK"
+    },
+    {
+     "kind": "triangle",
+     "figures": [
+      {
+       "cevians": 1
+      },
+      {
+       "cevians": 2
+      },
+      {
+       "cevians": 3
+      },
+      {
+       "horizontals": 1
+      },
+      {
+       "horizontals": 2
+      },
+      {
+       "cevians": 2,
+       "horizontals": 2
+      }
+     ],
+     "cue": "प्रश्न पाहून"
+    }
+   ]
+  },
+  {
+   "heading": "आधी basic समजा",
+   "style": "pill",
+   "narration": "सुरुवात सोपी. वरून एक रेघ. खालचे भाग मोजा, पहिला 1 आणि दुसरा 2. आता फक्त जोडा, 1 अधिक 2 म्हणजे 3 triangles. दोन छोटे आणि एक मोठा!",
+   "caption": "1 + 2 = *3*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "STEP 1"
+    },
+    {
+     "kind": "triangle",
+     "cevians": 1,
+     "horizontals": 0,
+     "cue": "वरून एक रेघ",
+     "base_cue": "पहिला 1"
+    },
+    {
+     "kind": "eq",
+     "text": "1 + 2 = 3",
+     "cue": "1 अधिक 2",
+     "color": "amber"
+    },
+    {
+     "kind": "line",
+     "text": "2 छोटे + 1 मोठा",
+     "cue": "दोन छोटे"
+    }
+   ]
+  },
+  {
+   "heading": "रेघा वाढल्या तर?",
+   "style": "pill",
+   "narration": "आता वरून 3 रेघा. घाबरायचं नाही. खालचे भाग झाले 4. त्यांना 1, 2, 3, 4 असे number द्या. सगळे जोडा, 1 अधिक 2 अधिक 3 अधिक 4. उत्तर 10!",
+   "caption": "उत्तर *10*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "STEP 2"
+    },
+    {
+     "kind": "triangle",
+     "cevians": 3,
+     "horizontals": 0,
+     "cue": "वरून 3 रेघा",
+     "base_cue": "number द्या"
+    },
+    {
+     "kind": "eq",
+     "text": "1 + 2 + 3 + 4 = 10",
+     "cue": "सगळे जोडा",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "heading": "अजून एक करा",
+   "style": "pill",
+   "narration": "एकदम fast. वरून 4 रेघा म्हणजे खाली 5 भाग. 1 पासून 5 पर्यंत जोडा. झाले 15 triangles! बघितलं, मोजायची गरजच नाही.",
+   "caption": "उत्तर *15*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "SPEED RUN"
+    },
+    {
+     "kind": "triangle",
+     "cevians": 4,
+     "horizontals": 0,
+     "cue": "वरून 4 रेघा",
+     "base_cue": "5 भाग"
+    },
+    {
+     "kind": "eq",
+     "text": "1 + 2 + 3 + 4 + 5 = 15",
+     "cue": "पर्यंत जोडा",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "heading": "आडव्या रेघा ?",
+   "style": "pill",
+   "narration": "आता रेघा आडव्या असतील तर? इथे जोडायचं नाही. फक्त levels मोजा. 3 आडव्या रेघा आणि खालचा base, म्हणजे 4 levels. म्हणून triangles पण 4!",
+   "caption": "Levels = *triangles*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "CASE 2"
+    },
+    {
+     "kind": "triangle",
+     "cevians": 0,
+     "horizontals": 3,
+     "cue": "रेघा आडव्या",
+     "side_cue": "levels मोजा"
+    },
+    {
+     "kind": "eq",
+     "text": "4 levels = 4 triangles",
+     "cue": "म्हणून triangles",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "heading": "दोन्ही एकत्र आले तर?",
+   "style": "pill",
+   "narration": "आणि दोन्ही एकत्र आले तर? आधी खालचे भाग जोडा. 1 अधिक 2 अधिक 3 अधिक 4 म्हणजे 10. मग levels मोजा, ते आहेत 3. आता multiply करा, 10 गुणिले 3, उत्तर 30!",
+   "caption": "10 × 3 = *30*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "MASTER TRICK"
+    },
+    {
+     "kind": "triangle",
+     "cevians": 3,
+     "horizontals": 2,
+     "cue": "दोन्ही एकत्र",
+     "base_cue": "भाग जोडा",
+     "side_cue": "levels मोजा"
+    },
+    {
+     "kind": "eq",
+     "text": "1 + 2 + 3 + 4 = 10",
+     "cue": "1 अधिक 2",
+     "size": 44
+    },
+    {
+     "kind": "eq",
+     "text": "10 × 3 = 30",
+     "cue": "10 गुणिले 3",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "heading": "चूक करू नका",
+   "style": "pill",
+   "narration": "इथे बरीच मुलं फसतात. खालच्या रेघा नाही, खालचे भाग मोजायचे. 3 रेघा म्हणजे 4 भाग. आणि आडव्या रेघांमध्ये base पण धरायचा!",
+   "caption": "*भाग* मोजा",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAM TRAP"
+    },
+    {
+     "kind": "line",
+     "text": "रेघा नाही, *भाग* मोजा",
+     "cue": "खालच्या रेघा"
+    },
+    {
+     "kind": "eq",
+     "text": "3 रेघा = 4 भाग",
+     "cue": "3 रेघा"
+    },
+    {
+     "kind": "eq",
+     "text": "2 आडव्या + base = 3",
+     "cue": "base पण",
+     "size": 48
+    }
+   ]
+  },
+  {
+   "heading": "आता तुम्ही सांगा ?",
+   "style": "big",
+   "narration": "आता तुमची पाळी. वरून 4 रेघा आणि आडव्या 3 रेघा. एकूण किती triangles? Trick लावा आणि उत्तर कमेंटमध्ये टाका!",
+   "caption": "*कमेंट* करा",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "QUIZ"
+    },
+    {
+     "kind": "triangle",
+     "cevians": 4,
+     "horizontals": 3,
+     "cue": "वरून 4 रेघा"
+    },
+    {
+     "kind": "eq",
+     "text": "triangles = ?",
+     "cue": "एकूण किती",
+     "size": 48
+    },
+    {
+     "kind": "comment",
+     "text": "उत्तर कमेंट करा",
+     "cue": "कमेंटमध्ये"
+    }
+   ]
+  }
+ ]
+}

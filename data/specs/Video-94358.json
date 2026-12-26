@@ -1,0 +1,328 @@
+{
+ "source_video": "Video-94358.mp4",
+ "maths": true,
+ "lesson_type": "trick",
+ "topic": "percentage-zero-trick",
+ "title": "Percentage काढा 3 seconds मध्ये",
+ "recap": "% म्हणजे 2 zero चा हिशोब",
+ "voice": {
+  "energy": "energetic"
+ },
+ "checks": [
+  [
+   "600*4/100",
+   24
+  ],
+  [
+   "40*70/100",
+   28
+  ],
+  [
+   "80*5/100",
+   4
+  ],
+  [
+   "320*3/100",
+   9.6
+  ],
+  [
+   "132*4/100",
+   5.28
+  ],
+  [
+   "450*4/100",
+   18
+  ]
+ ],
+ "scenes": [
+  {
+   "heading": "% म्हणजे 2 zero?",
+   "style": "big",
+   "narration": "थांबा! Percentage साठी अजून calculator काढताय? % चिन्ह नीट बघा. वरचा गोल एक zero, खालचा गोल दुसरा zero. म्हणजे 2 zero कापायचे!",
+   "caption": "*2 zero* कापा",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 360,
+     "shapes": [
+      {
+       "t": "circle",
+       "cx": 190,
+       "cy": 95,
+       "r": 62,
+       "color": "amber",
+       "cue": "वरचा गोल"
+      },
+      {
+       "t": "line",
+       "x1": 205,
+       "y1": 330,
+       "x2": 395,
+       "y2": 40,
+       "color": "white"
+      },
+      {
+       "t": "circle",
+       "cx": 410,
+       "cy": 275,
+       "r": 62,
+       "color": "amber",
+       "cue": "खालचा गोल"
+      },
+      {
+       "t": "text",
+       "x": 190,
+       "y": 95,
+       "text": "0",
+       "size": 60,
+       "color": "white",
+       "cue": "वरचा गोल"
+      },
+      {
+       "t": "text",
+       "x": 410,
+       "y": 275,
+       "text": "0",
+       "size": 60,
+       "color": "white",
+       "cue": "खालचा गोल"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "600 चे 4%",
+   "style": "pill",
+   "narration": "पहिलं example. 600 चे 4% किती? 600 चे शेवटचे 2 zero उडवा. उरले 6. आता 6 गुणिले 4, उत्तर 24! कारण दर 100 मागे 4, आणि इथे 100 आहेत 6 वेळा.",
+   "caption": "उत्तर *24*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAMPLE 1"
+    },
+    {
+     "kind": "cancel",
+     "parts": [
+      "6",
+      "00",
+      "  ×  ",
+      "4",
+      "%"
+     ],
+     "strikes": [
+      {
+       "part": 1,
+       "cue": "2 zero उडवा"
+      }
+     ],
+     "cue": "600 चे 4%"
+    },
+    {
+     "kind": "eq",
+     "text": "6 × 4 = 24",
+     "cue": "6 गुणिले 4",
+     "color": "amber"
+    },
+    {
+     "kind": "line",
+     "text": "दर 100 मागे *4*",
+     "cue": "दर 100 मागे"
+    },
+    {
+     "kind": "line",
+     "text": "100 आहेत *6* वेळा",
+     "cue": "इथे 100"
+    }
+   ]
+  },
+  {
+   "heading": "दोन्हीकडे zero?",
+   "style": "pill",
+   "narration": "आता zero दोन्हीकडे असतील तर? 40 चे 70%. एक zero 40 मधून काढा, दुसरा 70 मधून. उरले 4 आणि 7. 4 गुणिले 7, झाले 28!",
+   "caption": "उत्तर *28*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAMPLE 2"
+    },
+    {
+     "kind": "cancel",
+     "parts": [
+      "4",
+      "0",
+      "  ×  ",
+      "7",
+      "0",
+      "%"
+     ],
+     "strikes": [
+      {
+       "part": 1,
+       "cue": "40 मधून"
+      },
+      {
+       "part": 4,
+       "cue": "70 मधून"
+      }
+     ],
+     "cue": "40 चे 70%"
+    },
+    {
+     "kind": "eq",
+     "text": "4 × 7 = 28",
+     "cue": "4 गुणिले 7",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "heading": "एकच zero दिसतोय?",
+   "style": "pill",
+   "narration": "इथे खरी मजा आहे. 80 चे 5%. 80 चा एक zero काढा. 8 गुणिले 5 म्हणजे 40. अजून एक zero बाकी होता, तो आता 40 मधून काढा. उत्तर फक्त 4!",
+   "caption": "उत्तर *4*",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAMPLE 3"
+    },
+    {
+     "kind": "cancel",
+     "parts": [
+      "8",
+      "0",
+      "  ×  ",
+      "5",
+      "%"
+     ],
+     "strikes": [
+      {
+       "part": 1,
+       "cue": "एक zero काढा"
+      }
+     ],
+     "cue": "80 चे 5%"
+    },
+    {
+     "kind": "eq",
+     "text": "8 × 5 = 40",
+     "cue": "8 गुणिले 5"
+    },
+    {
+     "kind": "cancel",
+     "parts": [
+      "4",
+      "0"
+     ],
+     "strikes": [
+      {
+       "part": 1,
+       "cue": "40 मधून काढा"
+      }
+     ],
+     "cue": "अजून एक zero"
+    },
+    {
+     "kind": "eq",
+     "text": "= 4",
+     "cue": "फक्त 4",
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "heading": "दुसरा zero नसेल तर?",
+   "style": "pill",
+   "narration": "पण दुसरा zero मिळालाच नाही तर? 320 चे 3%. एक zero कापा. 32 गुणिले 3, आले 96. एक zero अजून बाकी आहे, म्हणून point 1 जागा डावीकडे. उत्तर 9.6!",
+   "caption": "Point *1 जागा* डावीकडे",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAMPLE 4"
+    },
+    {
+     "kind": "cancel",
+     "parts": [
+      "32",
+      "0",
+      "  ×  ",
+      "3",
+      "%"
+     ],
+     "strikes": [
+      {
+       "part": 1,
+       "cue": "एक zero कापा"
+      }
+     ],
+     "cue": "320 चे 3%"
+    },
+    {
+     "kind": "eq",
+     "text": "32 × 3 = 96",
+     "cue": "32 गुणिले 3"
+    },
+    {
+     "kind": "decimal",
+     "digits": "96",
+     "cue": "अजून बाकी",
+     "hop_cues": [
+      "point 1 जागा"
+     ],
+     "result": "9.6",
+     "result_cue": "उत्तर 9.6"
+    }
+   ]
+  },
+  {
+   "heading": "एकही zero नाही?",
+   "style": "pill",
+   "narration": "आणि एकही zero नसेल तर? घाबरू नका. 132 चे 4%. सरळ multiply करा, 528. आता 2 zero बाकी, म्हणून point 2 जागा डावीकडे. पहिली उडी 52.8, दुसरी उडी 5.28. झालं!",
+   "caption": "Point *2 जागा* डावीकडे",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "EXAMPLE 5"
+    },
+    {
+     "kind": "eq",
+     "text": "132 × 4 = 528",
+     "cue": "सरळ multiply"
+    },
+    {
+     "kind": "decimal",
+     "digits": "528",
+     "cue": "2 zero बाकी",
+     "hop_cues": [
+      "पहिली उडी",
+      "दुसरी उडी"
+     ],
+     "result": "5.28",
+     "result_cue": "दुसरी उडी"
+    }
+   ]
+  },
+  {
+   "heading": "आता तुमची पाळी ?",
+   "style": "big",
+   "narration": "चला, आता तुमची पाळी. 450 चे 4% किती? विचार करा, zero मोजा आणि उत्तर कमेंटमध्ये टाका!",
+   "caption": "*कमेंट* करा",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "QUIZ"
+    },
+    {
+     "kind": "eq",
+     "text": "450 चे 4% = ?",
+     "cue": "450 चे"
+    },
+    {
+     "kind": "comment",
+     "text": "उत्तर कमेंट करा",
+     "cue": "कमेंटमध्ये"
+    }
+   ]
+  }
+ ]
+}
