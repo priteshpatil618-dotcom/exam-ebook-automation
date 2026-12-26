@@ -261,6 +261,15 @@ it should appear. ITEM kinds (use the SPECIALISED kind whenever the original sho
  {"kind":"track","mode":"opposite|same|boat","a":{"label":"ट्रेन A","speed":60},"b":{"label":"ट्रेन B","speed":40},
    "unit":"किमी/ता","move_cue":"..","relative_cue":".."}  moving objects; relative speed is computed. For "boat":
    a = boat in still water, b = stream (a.speed > b.speed)
+ {"kind":"neargap","a":97,"b":96,"a_cue":"..","b_cue":"..","gap_a_cue":"..","gap_b_cue":"..","cross_cue":"..",
+   "sub_cue":"..","first_cue":"..","mul_cue":"..","last_cue":"..","carry_cue":"..","answer_cue":".."}
+   multiplying two numbers 80-99 by their gaps from 100. ONE animated board that does all 3 steps (numbers fly into
+   boxes, gaps, dashed cross arrow, both calculations, first/last digit slots, carry, answer). Use it for every such
+   worked example: ONE scene per example, never split the steps over scenes, add no eq/line/drawing beside it. All
+   numbers are computed. Cues must be phrases of this narration in this order.
+ {"kind":"area","a":97,"b":96,"square_cue":"..","cut_a_cue":"..","cut_b_cue":"..","corner_cue":"..","sum_cue":"..",
+   "total_cue":".."}   WHY that trick works: 100x100 tile square, two strips are cut off, the corner cut twice is added
+   back, equations build up. a, b 80-99. ONE scene, no other visual beside it.
  {"kind":"drawing","height":420,"shapes":[SHAPE,...]}  free diagram (geometry, circle parts, chips, lamps, machines).
    Canvas 600 wide x height (max 520), origin top-left, angles in degrees clockwise from 3 o'clock. SHAPE has "cue",
    optional "until" (phrase when it disappears) and "dim":true (faint, already explained). A shape with NO cue is
@@ -337,7 +346,8 @@ REQUIRED = {"eq": ["text"], "line": ["text"], "tiles": ["side"], "cancel": ["par
     "drawing": ["shapes"], "linkbtn": [], "savebtn": [], "brandpill": [], "subscribe": [],
     "hexagon": [], "clock": ["hour", "minute"], "dice": ["faces"], "venn": ["sets"], "compass": ["steps"],
     "pie": ["slices"], "tree": ["years"], "alligation": ["cheaper", "dearer", "mean"], "series": ["terms"],
-    "code_map": ["top", "bottom"], "track": ["a", "b"]}
+    "code_map": ["top", "bottom"], "track": ["a", "b"],
+    "neargap": ["a", "b"], "area": ["a", "b"]}
 SHAPES = {"circle","line","poly","arc","sector","segment","dot","node","pill","text"}
 
 HEX = ["tan", "sin", "cos", "cot", "cosec", "sec"]      # डावीकडून घड्याळाच्या दिशेने
@@ -397,7 +407,7 @@ ALIAS = {"sin": "साइन|साईन", "cos": "कॉस", "tan": "टॅ�
 TRIG = re.compile("sin|cos|tan|cot|sec")
 # हे builders स्वतःचा मजकूर / सूत्र लिहितात: त्याखाली तेच पुन्हा नको
 SELF_TEXT = {"hexagon", "alligation", "clock", "tree", "tiles", "track", "frac", "compass", "code_map", "series",
-             "venn", "pie", "decimal", "digits", "card", "bars", "table", "ptable", "steps"}
+             "venn", "pie", "decimal", "digits", "card", "bars", "table", "ptable", "steps", "neargap", "area"}
 TEXT_LOG = None      # list असेल तर text() काढलेला प्रत्येक मजकूर यात नोंदवतो
 
 def is_quiz(i, n, scene):
@@ -480,6 +490,11 @@ def fix_quiz(scene):
     for it in scene["items"]:
         k = it.get("kind")
         if k == "answer": continue
+        if k in ("neargap", "area"):                # पूर्ण सोडवणूक दाखवते: quiz मध्ये फक्त प्रश्न
+            if not asked:
+                items.append({"kind": "eq", "text": f"{it.get('a')} × {it.get('b')} = ?", "cue": it.get("a_cue")})
+                asked.append("")
+            continue
         if k == "hexagon":                         # फक्त स्वच्छ प्रश्न; नसेल तर highlight वरून बनवा
             hs = [h for h in it.get("highlights") or [] if h.get("vertex") in HEX and
                   (h.get("type") in ("reciprocal", "quotient", "product") or h.get("vertex") in HEX_SQUARE)]
@@ -626,6 +641,8 @@ def _check_new(k, it):
             assert num(it.get("principal", 0)) > 0 and num(it.get("rate", 0)) > 0, "tree ci: principal, rate"
     if k == "alligation":
         assert num(it["cheaper"]) < num(it["mean"]) < num(it["dearer"]), "alligation: cheaper < mean < dearer"
+    if k in ("neargap", "area"):
+        assert all(80 <= num(it[x]) <= 99 and num(it[x]) == int(num(it[x])) for x in "ab"), f"{k}: a, b 80-99 purnank"
     if k == "series":
         terms = [str(t) for t in it["terms"]]
         assert 3 <= len(terms) <= 8, "series: 3-8 terms"
@@ -707,6 +724,15 @@ def _validate(spec):
                 bad = sorted({str(sh.get("t")) for sh in it["shapes"]} - SHAPES)
                 assert not bad, f"ajnat shape {bad}; fakt {sorted(SHAPES)} vapra"
             _check_new(k, it)
+            if k in ("neargap", "area"):
+                cues, must = (NEAR_CUES, NEAR_MUST) if k == "neargap" else (AREA_CUES, AREA_MUST)
+                assert all(it.get(c) for c in must), f"{k}: {', '.join(must)} have"
+                at = []
+                for c in cues:
+                    if it.get(c):
+                        at.append(find_cue(narr, it[c]))
+                        assert at[-1] >= 0, f"{k}: {c} '{it[c]}' narration madhe nahi"
+                assert at == sorted(at), f"{k}: cues narration chya kramane dya ({', '.join(cues)})"
             for h in (it.get("highlights") or []) + (it.get("marks") or []) if k != "hand" else []:
                 if isinstance(h, dict) and h.get("cue"):
                     assert find_cue(narr, h["cue"]) >= 0, f"{k}: cue '{h['cue']}' narration madhe nahi"
@@ -824,7 +850,11 @@ def i_eq(it):
     def draw(d, y):
         d.rounded_rectangle([360-w/2, y, 360+w/2, y+h], 22, fill=PANEL+(255,), outline=CARD_EDGE+(255,), width=2)
         text(d, 360, y+h/2, it["text"], sz, c, w-40)
-    return h + 4, [Part(draw, it.get("cue"), glow=False)]
+    parts = [Part(draw, it.get("cue"), glow=False, anim="pop")]
+    if it.get("color") == "amber" and "?" not in str(it["text"]):        # अंतिम उत्तराखाली रेघ
+        parts.append(swoosh(360-w*.32, 360+w*.32, h+14, None, with_prev=True, delay=.35))
+        return h + 22, parts
+    return h + 4, parts
 
 def worker(d, x, y, c):
     c += (255,)
@@ -1266,20 +1296,20 @@ def i_grid(it):
 def i_answer(it):
     def draw(d, y):
         box(d, 90, y, 630, y+140, AMB, 30); text(d, 360, y+70, it["text"], 70, AMB, 500)
-    return 156, [Part(draw, it.get("cue"))]
+    return 156, [Part(draw, it.get("cue"), anim="pop")]
 
 def i_comment(it):
     def draw(d, y):
         d.rounded_rectangle([110, y, 610, y+104], 30, fill=CTA+(255,))
         d.polygon([(200, y+103), (252, y+103), (192, y+140)], fill=CTA+(255,))
         text(d, 360, y+52, it["text"], 44, INK, 470)
-    return 156, [Part(draw, it.get("cue"), glow=False)]
+    return 156, [Part(draw, it.get("cue"), glow=False, anim="pop")]
 
 def i_badge(it):
     w = min(600, font(38).getlength(str(it["text"])) + 70)
     def draw(d, y):
         box(d, 360-w/2, y, 360+w/2, y+74, MINT, 37); text(d, 360, y+37, it["text"], 38, MINT, w-36)
-    return 90, [Part(draw, it.get("cue"))]
+    return 90, [Part(draw, it.get("cue"), anim="pop")]
 
 def draw_shape(d, sh, y0):
     c = COL.get(sh.get("color"), MINT)
@@ -1317,7 +1347,7 @@ def i_drawing(it):
         cue = sh.get("cue")
         out.append(Part(lambda d, y, sh=sh: draw_shape(d, sh, y), cue, carry=not cue, until=sh.get("until"),
                         z=1 if sh["t"] in ("pill", "text", "node", "dot") else 0,
-                        anim="wipe" if sh["t"] == "line" else "fade"))
+                        anim="wipe" if sh["t"] == "line" else "pop" if sh["t"] in ("pill", "node", "dot") else "fade"))
     return float(it["height"]) + 20, out
 
 # ---------- विषयानुसार नवीन builders ----------
@@ -1807,7 +1837,7 @@ def i_linkbtn(it):
     def draw(d, y):
         box(d, 180, y, 540, y+74, MINT, 37)
         text(d, 360, y+37, it.get("text") or "Link in Bio", 36, MINT, 320)
-    return 90, [Part(draw, it.get("cue"))]
+    return 90, [Part(draw, it.get("cue"), anim="pop")]
 
 def i_savebtn(it):
     def draw(d, y):
@@ -1825,6 +1855,178 @@ def i_subscribe(it):
         d.rounded_rectangle([170, y+8, 550, y+108], 50, fill=CTA+(255,))
         text(d, 360, y+58, it.get("text") or "Subscribe", 52, INK, 340)
     return 124, [Part(draw, it.get("cue"), anim="pulse")]
+
+# ---------- 100 च्या जवळचे गुणाकार: एकाच पडद्यावर पायरी पायरीने ----------
+NEAR_CUES = ("a_cue", "b_cue", "gap_a_cue", "gap_b_cue", "cross_cue", "sub_cue", "first_cue", "mul_cue",
+             "last_cue", "carry_cue", "answer_cue")
+NEAR_MUST = ("a_cue", "gap_a_cue", "gap_b_cue", "sub_cue", "mul_cue", "answer_cue")
+AREA_CUES = ("square_cue", "cut_a_cue", "cut_b_cue", "sum_cue", "corner_cue", "total_cue")
+AREA_MUST = ("square_cue", "cut_a_cue", "cut_b_cue", "corner_cue", "total_cue")
+
+def swoosh(x0, x1, dy, cue, **kw):
+    """उत्तराखाली काढली जाणारी रेघ."""
+    def draw(d, y):
+        d.arc([x0, y+dy-22, x1, y+dy+8], 20, 160, fill=AMB+(255,), width=6)
+    return Part(draw, cue, anim="wipe", dur=.55, **kw)
+
+def i_neargap(it):
+    a, b = int(num(it["a"])), int(num(it["b"]))
+    ga, gb = 100 - a, 100 - b
+    first, prod = a - gb, ga * gb
+    carry, last = divmod(prod, 100)
+    uid, out = id(it), []
+    cue = {c: it.get(c) for c in NEAR_CUES}
+    cue["cross_cue"] = cue["cross_cue"] or cue["sub_cue"]
+
+    def word(x, dy, s, size, color, c, **kw):
+        out.append(Part(lambda d, y: text(d, x, y+dy, s, size, color, 560), c, **kw))
+
+    def numbox(x, dy, s, color, c, slot, anim="now", filled=40, ink=None, **kw):
+        def draw(d, y):
+            d.rounded_rectangle([x-76, y+dy-45, x+76, y+dy+45], 18, fill=PANEL+(255,))
+            box(d, x-76, y+dy-45, x+76, y+dy+45, color, 18, a=filled)
+            text(d, x, y+dy, s, 58, ink or (color if color == AMB else WHITE), 135)
+        out.append(Part(draw, c, slot=f"{slot}{uid}", anim=anim, glow=color == AMB, z=1, **kw))
+
+    def gappill(dy, g, n, color, c, anim="now", **kw):
+        def draw(d, y):
+            d.rounded_rectangle([420, y+dy-34, 550, y+dy+34], 34, fill=PANEL+(255,))
+            box(d, 420, y+dy-34, 550, y+dy+34, color, 34, a=45)
+            text(d, 485, y+dy, f"-{g}", 46, color, 110)
+        out.append(Part(draw, c, slot=f"g{n}{uid}", anim=anim, glow=color == AMB, z=1, **kw))
+        word(485, dy+52, f"100 - {a if n == 'a' else b}", 21, DIM, c, anim="fade", glow=False,
+             slot=f"s{n}{uid}")
+
+    word(360, 38, f"{a} × {b}", 66, WHITE, None, carry=True, slot=f"t{uid}")
+    word(360, 38, f"{a} × {b} = *{first*100 + prod}*", 66, WHITE, cue["answer_cue"], anim="pop", slot=f"t{uid}")
+    for label, c in (("STEP 1 · 100 पासून फरक", cue["a_cue"]), ("STEP 2 · तिरकी वजाबाकी", cue["cross_cue"]),
+                     ("STEP 3 · फरक गुणा", cue["mul_cue"])):
+        def draw(d, y, label=label):
+            box(d, 170, y+88, 550, y+136, MINT, 24); text(d, 360, y+112, label, 27, MINT, 350)
+        out.append(Part(draw, c, slot=f"p{uid}", anim="pop", glow=False))
+    word(235, 172, "संख्या", 27, DIM, cue["a_cue"], glow=False)
+    word(485, 172, "100 पासून फरक", 27, DIM, cue["gap_a_cue"], glow=False)
+
+    ya, yb = 245, 360
+    b_cue = cue["b_cue"] or cue["a_cue"]
+    numbox(235, ya, str(a), MINT, cue["a_cue"], "a", anim="fly", fly=(285, 38))
+    numbox(235, yb, str(b), MINT, b_cue, "b", anim="fly", fly=(435, 38),
+           **({} if cue["b_cue"] else {"delay": .25}))
+    numbox(235, ya, str(a), AMB, cue["gap_a_cue"], "a")
+    numbox(235, ya, str(a), MINT, cue["gap_b_cue"], "a")
+    numbox(235, yb, str(b), AMB, cue["gap_b_cue"], "b")
+    numbox(235, yb, str(b), DIM, cue["cross_cue"], "b", filled=10, ink=DIM)
+    numbox(235, ya, str(a), AMB, cue["cross_cue"], "a")
+    numbox(235, ya, str(a), MINT, cue["mul_cue"], "a")
+    numbox(235, yb, str(b), MINT, cue["mul_cue"], "b")
+    gappill(ya, ga, "a", AMB, cue["gap_a_cue"], anim="pop")
+    gappill(yb, gb, "b", AMB, cue["gap_b_cue"], anim="pop")
+    gappill(ya, ga, "a", DIM, cue["cross_cue"])
+    gappill(ya, ga, "a", AMB, cue["mul_cue"])
+
+    def arrow_draw(d, y):                       # तिरका तुटक बाण: a पासून दुसऱ्याच्या फरकाकडे
+        p0, p1 = (318, y+ya+20), (416, y+yb-18)
+        dotted(d, p0, p1, AMB, 7)
+        ang = math.atan2(p1[1]-p0[1], p1[0]-p0[0])
+        d.polygon([p1] + [(p1[0]-24*math.cos(ang+s), p1[1]-24*math.sin(ang+s)) for s in (.5, -.5)], fill=AMB+(255,))
+    out.append(Part(arrow_draw, cue["cross_cue"], anim="wipe", dur=.6, z=2))
+
+    def equation(cx, dy, terms, c, result, result_cue):
+        """terms: (मजकूर, कुठून उडत येईल | None). उत्तर नंतर उमटते."""
+        size = 42
+        ws = [font(size).getlength(t) for t, _ in terms] + [font(size).getlength(f"= {result}")]
+        x = cx - (sum(ws) + 12*(len(ws)-1)) / 2
+        for n, ((t, src), w) in enumerate(zip(terms, ws)):
+            kw = {"anim": "fly", "fly": src, "dur": .6} if src else {"anim": "pop"}
+            word(x + w/2, dy, t, size, AMB if src else WHITE, c, delay=.3*n, **kw)
+            x += w + 12
+        word(x + ws[-1]/2, dy, f"= *{result}*", size, WHITE, result_cue or c, anim="pop",
+             **({} if result_cue else {"delay": .3*len(terms) + .35}))
+
+    equation(205, 472, [(str(a), (235, ya)), ("−", None), (str(gb), (485, yb))], cue["sub_cue"], first, None)
+    equation(515, 472, [(str(ga), (485, ya)), ("×", None), (str(gb), (485, yb))], cue["mul_cue"], prod, None)
+
+    def divider(d, y):
+        dotted(d, (360, y+522), (360, y+622), DIM, 4)
+    out.append(Part(divider, cue["first_cue"] or cue["sub_cue"], glow=False,
+                    **({} if cue["first_cue"] else {"delay": 1.3})))
+    word(265, 537, "पहिले digits", 24, DIM, cue["first_cue"] or cue["sub_cue"], glow=False,
+         **({} if cue["first_cue"] else {"delay": 1.3}))
+    word(265, 593, str(first), 64, WHITE, cue["first_cue"] or cue["sub_cue"], anim="fly", fly=(270, 472), dur=.6,
+         slot=f"f{uid}", **({} if cue["first_cue"] else {"delay": 1.3}))
+    late = {} if cue["last_cue"] else {"delay": 1.6}
+    last_cue = cue["last_cue"] or cue["mul_cue"]
+    word(455, 537, "शेवटचे 2", 24, DIM, last_cue, glow=False, **late)
+    word(455, 593, f"{last:02d}", 64, AMB, last_cue, anim="fly", fly=(560, 472), dur=.6, **late)
+    if carry:
+        cc = cue["carry_cue"] or cue["answer_cue"]
+        def ball(x, s):
+            def draw(d, y): bubble(d, x, y+593, s, 33, AMB, True, 30)
+            return draw
+        out.append(Part(ball(552, str(carry)), last_cue, anim="pop", slot=f"c{uid}", **late))
+        out.append(Part(ball(150, f"+{carry}"), cc, anim="fly", fly=(552, 593), dur=.7, slot=f"c{uid}"))
+        word(265, 593, str(first + carry), 64, AMB, cc, anim="pop", slot=f"f{uid}", delay=.65)
+    out.append(swoosh(215, 505, 655, cue["answer_cue"], delay=.25))
+    return 660, out
+
+def i_area(it):
+    """100 × 100 चा tiles वाला square: दोन पट्ट्या कापा, दोनदा कापलेला कोपरा परत जोडा."""
+    a, b = int(num(it["a"])), int(num(it["b"]))
+    ga, gb = 100 - a, 100 - b
+    N, S, X0, Y0, GAP = 18, 20, 165, 48, 16
+    na, nb = min(7, max(2, ga)), min(7, max(2, gb))
+    cue = {c: it.get(c) for c in AREA_CUES}
+    uid, out = id(it), []
+
+    def tiles(cols, rows, color, dx=0, dy=0, alpha=105):
+        def draw(d, y):
+            for i in cols:
+                for j in rows:
+                    x0, y0 = X0 + i*S + dx, y + Y0 + j*S + dy
+                    d.rounded_rectangle([x0, y0, x0+S-4, y0+S-4], 4, fill=color+(alpha,), outline=color+(235,), width=2)
+        return draw
+
+    def word(x, dy, s, size, color, c, **kw):
+        out.append(Part(lambda d, y: text(d, x, y+dy, s, size, color, 560), c, **kw))
+
+    def chip(s, c, dx, dy, **kw):
+        def draw(d, y):
+            w = font(38).getlength(s) + 34
+            cx, cy = X0 + dx*S/2, y + Y0 + dy*S/2
+            d.rounded_rectangle([cx-w/2, cy-30, cx+w/2, cy+30], 16, fill=INK+(240,))
+            text(d, cx, cy, s, 38, WHITE, w-16)
+        out.append(Part(draw, c, slot=f"m{uid}", anim="pop", glow=False, z=3, **kw))
+
+    def rule(d, y):                                        # वरचे आणि डावे "100" चे माप
+        d.line([(X0, y+34), (X0+N*S-4, y+34)], fill=DIM+(255,), width=3)
+        d.line([(X0-16, y+Y0), (X0-16, y+Y0+N*S-4)], fill=DIM+(255,), width=3)
+    out.append(Part(rule, cue["square_cue"], glow=False, delay=.5))
+    word(X0+N*S/2, 14, "100", 30, DIM, cue["square_cue"], glow=False, delay=.5)
+    word(X0-52, Y0+N*S/2, "100", 30, DIM, cue["square_cue"], glow=False, delay=.5)
+    every = range(N)
+    out.append(Part(tiles(every, every, MINT), cue["square_cue"], slot=f"g{uid}", anim="wipe", dur=1.1, glow=False))
+    chip("10000", cue["square_cue"], N, N, delay=1.0)
+    out.append(Part(tiles(range(N-na), every, MINT), cue["cut_a_cue"], slot=f"g{uid}", anim="now", glow=False))
+    out.append(Part(tiles(range(N-na, N), every, PINK, GAP), cue["cut_a_cue"], anim="fly", slide=(-GAP, 0), dur=.6,
+                    glow=False, z=1))
+    word(612, Y0+90, f"-{100*ga}", 34, PINK, cue["cut_a_cue"], anim="pop", delay=.45)
+    word(X0+(N-na/2)*S+GAP, Y0+N*S+GAP+20, str(ga), 30, PINK, cue["cut_a_cue"], anim="pop", delay=.45)
+    out.append(Part(tiles(range(N-na), range(N-nb), MINT), cue["cut_b_cue"], slot=f"g{uid}", anim="now", glow=False))
+    out.append(Part(tiles(every, range(N-nb, N), VIOLET, 0, GAP), cue["cut_b_cue"], anim="fly", slide=(0, -GAP),
+                    dur=.6, glow=False, z=2))
+    word(X0+N*S*.36, Y0+N*S+GAP+20, f"-{100*gb}", 34, VIOLET, cue["cut_b_cue"], anim="pop", delay=.45)
+    word(X0-42, Y0+(N-nb/2)*S+GAP, str(gb), 30, VIOLET, cue["cut_b_cue"], anim="pop", delay=.45)
+    chip(f"{a} × {b}", cue["cut_b_cue"], N-na, N-nb, delay=.7)
+    out.append(Part(tiles(range(N-na, N), range(N-nb, N), AMB, GAP, GAP, 190), cue["corner_cue"], anim="pop", z=4))
+    word(612, Y0+(N-nb/2)*S+GAP, f"+{ga*gb}", 36, AMB, cue["corner_cue"], anim="pop", delay=.4)
+    word(605, Y0+N*S+GAP+22, "2 वेळा कापला", 22, AMB, cue["corner_cue"], delay=.4, glow=False)
+    rest = 10000 - 100*(ga+gb)
+    sum_cue = cue["sum_cue"] or cue["corner_cue"]
+    word(360, 478, f"10000 − {100*(ga+gb)} = {rest}", 34, DIM, sum_cue, anim="pop",
+         **({} if cue["sum_cue"] else {"delay": .8}))
+    word(360, 540, f"{rest} + {ga*gb} = *{a*b}*", 52, WHITE, cue["total_cue"], anim="pop")
+    out.append(swoosh(360, 540, 590, cue["total_cue"], delay=.3))
+    return 596, out
 
 BUILDERS = {k: globals()["i_" + k] for k in REQUIRED if k != "tag"}
 
@@ -1880,8 +2082,8 @@ def layers(scene):
     drawn = []
     for top, parts in built:
         for p in parts:
-            im = Image.new("RGBA", (W, canvas_h)); p["draw"](ImageDraw.Draw(im), top); drawn.append((p, im))
-    boxes = [im.getbbox() for _, im in drawn if im.getbbox()]
+            im = Image.new("RGBA", (W, canvas_h)); p["draw"](ImageDraw.Draw(im), top); drawn.append((p, im, top))
+    boxes = [im.getbbox() for _, im, _ in drawn if im.getbbox()]
     if boxes:
         x0, y0 = min(b[0] for b in boxes), min(b[1] for b in boxes)
         x1, y1 = max(b[2] for b in boxes), max(b[3] for b in boxes)
@@ -1891,7 +2093,7 @@ def layers(scene):
         scene["_k"] = k
         ox = CX - 360*k
         oy = BODY[1] + (bh - (y1 - y0)*k)*.3 - y0*k
-        for p, im in drawn:
+        for p, im, top in drawn:
             bb = im.getbbox()
             if not bb: continue
             crop = im.crop(bb).convert("RGBa")
@@ -1899,11 +2101,20 @@ def layers(scene):
             spr = sprite(crop, ox + bb[0]*k, oy + bb[1]*k, p.get("glow", True))
             entry = {**{a: b for a, b in p.items() if a != "draw"}, "role": "body", "spr": spr}
             if entry.get("shift"): entry["shift"] *= k
+            if entry.get("fly"):                              # कुठून उडत येणार -> पडद्यावरील अंतर
+                entry["fly"] = ((entry["fly"][0] - (bb[0]+bb[2])/2)*k, (top + entry["fly"][1] - (bb[1]+bb[3])/2)*k)
+            if entry.get("slide"):
+                entry["fly"] = (entry["slide"][0]*k, entry["slide"][1]*k)
             entries.append(entry)
     return [e for e in entries if e["spr"]]
 
 # ---------- वेळ ----------
 ANIM = .3
+ANIM_LEN = {"pop": .42, "fly": .55}
+
+def anim_len(e):
+    if e.get("shift"): return e.get("secs", 2.0)
+    return e.get("dur") or ANIM_LEN.get(e.get("anim"), ANIM)
 
 def speech_map(pcm, rate, narration):
     """narration मधील अक्षर-स्थान -> वेळ. आवाजातील pause (विरामचिन्हे) वरून जुळवतो."""
@@ -1977,8 +2188,9 @@ def timeline(scene, entries, dur, at_pos=None):
 
 def paint(im, e, t):
     spr, x, y = e["spr"]
-    p = min(1.0, max(0.0, (t - e["start"]) / ANIM))
     anim = e.get("anim", "fade")
+    p = min(1.0, max(0.0, (t - e["start"]) / (anim_len(e) if not e.get("shift") else ANIM)))
+    if anim == "now": p = 1.0
     if e.get("shift"):                                        # आडवी हालचाल (train / boat)
         q = min(1.0, max(0.0, (t - e["start"]) / e.get("secs", 2.0)))
         x += int(e["shift"]*q)
@@ -1986,7 +2198,19 @@ def paint(im, e, t):
         s = 1 + .045*math.sin(t*6.5)
         big = spr.resize((round(spr.width*s), round(spr.height*s)), Image.BILINEAR)
         x, y, spr = x - (big.width-spr.width)//2, y - (big.height-spr.height)//2, big
-    if p < 1:
+    if p < 1 and anim in ("pop", "fly"):
+        q = p - 1
+        if anim == "pop":                                     # लहानाचे मोठे, थोडे उसळून
+            s = .45 + .55*(1 + 2.9*q**3 + 1.9*q**2)
+            big = spr.resize((max(1, round(spr.width*s)), max(1, round(spr.height*s))), Image.BILINEAR)
+            x, y, spr = x - (big.width-spr.width)//2, y - (big.height-spr.height)//2, big
+            alpha = min(1.0, p*2.5)
+        else:                                                 # मूळ जागेवरून उडत येऊन बसते
+            dx, dy = e.get("fly") or (0, 40)
+            x, y = x + int(dx*-q**3), y + int(dy*-q**3)
+            alpha = min(1.0, .35 + p*1.6)
+        spr = spr.copy(); spr.putalpha(spr.getchannel("A").point(lambda a: int(a*alpha)))
+    elif p < 1:
         if anim == "wipe":                                    # अपारदर्शकच राहतो: खालचे काही दिसत नाही
             spr = spr.crop((0, 0, max(1, int(spr.width*p)), spr.height))
         else:
@@ -2116,7 +2340,7 @@ FID_PROMPT = """9. The first video above is the ORIGINAL (reference for teaching
    Count the points and examples the original teaches for each rule: fewer in the remake, or a weaker explanation of
    how a step works, is a "blocker" (name exactly what is missing). Colours and branding differ on purpose.
 """
-RICH = {"digits", "mapping", "numberline", "stopwatch", "crossed", "drawing", "bars", "grid", "table", "frac",
+RICH = {"neargap", "area", "digits", "mapping", "numberline", "stopwatch", "crossed", "drawing", "bars", "grid", "table", "frac",
         "tiles", "cancel", "decimal", "hand", "triangle", "ptable", "chips",
         "hexagon", "clock", "dice", "venn", "compass", "pie", "tree", "alligation", "series", "code_map", "track"}
 
@@ -2265,8 +2489,7 @@ def build(spec, cfg, out):
             t = i / FPS
             show = [e for e in es if visible(e, t)]
             cap = [c for st, c in caps if st <= t][-1]
-            moving = any(t < e["start"] + (e.get("secs", 2.0) if e.get("shift") else ANIM) or e.get("anim") == "pulse"
-                         for e in show)
+            moving = any(t < e["start"] + anim_len(e) + 1/FPS or e.get("anim") == "pulse" for e in show)
             lit = {id(e): math.sin(math.pi*(t - t0)/FLASH) for t0, e in glints if t0 <= t < t0 + FLASH}
             moving = moving or bool(lit)
             k = (tuple(id(e) for e in show), id(cap))
