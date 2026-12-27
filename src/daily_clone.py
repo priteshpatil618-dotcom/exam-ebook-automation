@@ -5,6 +5,7 @@ from fractions import Fraction
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import shorts
+from av_sync import speech_map      # आवाज-visual sync
 
 W, H, FPS = 720, 1280, 30
 # Marathi Exam PYQ चा कायमचा (locked) brand theme. MINT = cyan रेषा, AMB = golden heading/highlight
@@ -2237,36 +2238,6 @@ def anim_len(e):
     if e.get("shift"): return e.get("secs", 2.0)
     return e.get("dur") or ANIM_LEN.get(e.get("anim"), ANIM)
 
-def speech_map(pcm, rate, narration):
-    """narration मधील अक्षर-स्थान -> वेळ. आवाजातील pause (विरामचिन्हे) वरून जुळवतो."""
-    hop = rate // 50
-    env = [sum(abs(x) for x in pcm[i:i+hop:4]) / max(1, len(pcm[i:i+hop:4])) for i in range(0, len(pcm), hop)]
-    total = len(pcm) / rate
-    thr = .08 * sorted(env)[int(len(env)*.95)] if env else 0
-    voiced = [i for i, v in enumerate(env) if v > thr]
-    start, end = (voiced[0]*.02, (voiced[-1]+1)*.02) if voiced else (0.0, total)
-    gaps, run = [], 0
-    for i, v in enumerate(env):
-        if v <= thr: run += 1
-        else:
-            if run >= 7 and start < i*.02 < end: gaps.append(i*.02)          # pause संपल्याची वेळ
-            run = 0
-    n = max(1, len(narration))
-    anchors, used = [(0, start)], start
-    for m in re.finditer(r"[.?!।,:]\s+", narration):
-        pos = m.end()
-        p0, t0 = anchors[-1]
-        guess = t0 + (end - t0) * (pos - p0) / max(1, n - p0)
-        near = [g for g in gaps if g > used + .15 and abs(g - guess) < 1.1]
-        if near:
-            used = min(near, key=lambda g: abs(g - guess)); anchors.append((pos, used))
-    anchors.append((n, end))
-    def at(pos):
-        for (p0, t0), (p1, t1) in zip(anchors, anchors[1:]):
-            if pos <= p1: return t0 + (t1 - t0) * (pos - p0) / max(1, p1 - p0)
-        return end
-    return at
-
 def estimate_map(narration, dur):
     n = max(1, len(narration))
     return lambda pos: .1 + (dur - .9) * pos / n
@@ -2582,6 +2553,32 @@ def style_text(voice):
             "Marathi pronunciation and Marathi intonation, never Hindi. Do not add or change anything:\n\n")
 
 # ---------- video ----------
+def render_scene(out, bg, scene, narr, v, rate, frames):
+    """एका scene चे frames त्याच्या आवाजावर (v) जुळवून ffmpeg ला देतो."""
+    dur = frames / FPS
+    at_pos = speech_map(v, rate, narr)
+    es = timeline(scene, layers(scene), dur, at_pos)
+    caps = caption_track(scene, at_pos) if CAPTIONS else [(0.0, None)]
+    cache, cache_key = None, None
+    glints = nudges(es, dur)
+    for i in range(frames):
+        t = i / FPS
+        show = [e for e in es if visible(e, t)]
+        cap = [c for st, c in caps if st <= t][-1]
+        moving = any(t < e["start"] + anim_len(e) + 1/FPS or e.get("anim") == "pulse" for e in show)
+        lit = {id(e): math.sin(math.pi*(t - t0)/FLASH) for t0, e in glints if t0 <= t < t0 + FLASH}
+        moving = moving or bool(lit)
+        k = (tuple(id(e) for e in show), id(cap))
+        if moving or k != cache_key:
+            im = bg.copy()
+            for e in show:
+                paint(im, e, t)
+                if id(e) in lit: flash(im, e, .8*lit[id(e)])
+            if cap: im.alpha_composite(cap)
+            cache, cache_key = im.convert("RGB").tobytes(), None if moving else k
+        out.write(cache)
+    return dur
+
 def build(spec, cfg, out):
     scenes = spec["scenes"] + [outro(spec)]
     voice = spec.get("voice") or {}
@@ -2599,29 +2596,7 @@ def build(spec, cfg, out):
         v = array("h"); v.frombytes(vo)
         extra = 1.2 if n == len(scenes) - 1 else 0                    # शेवटी Subscribe थोडा वेळ दिसू दे
         frames = math.ceil((len(v)/rate + tail + extra) * FPS)
-        dur = frames / FPS
-        narr = shorts.tts_prep(scene["narration"])
-        at_pos = speech_map(v, rate, narr)
-        es = timeline(scene, layers(scene), dur, at_pos)
-        caps = caption_track(scene, at_pos) if CAPTIONS else [(0.0, None)]
-        cache, cache_key = None, None
-        glints = nudges(es, dur)
-        for i in range(frames):
-            t = i / FPS
-            show = [e for e in es if visible(e, t)]
-            cap = [c for st, c in caps if st <= t][-1]
-            moving = any(t < e["start"] + anim_len(e) + 1/FPS or e.get("anim") == "pulse" for e in show)
-            lit = {id(e): math.sin(math.pi*(t - t0)/FLASH) for t0, e in glints if t0 <= t < t0 + FLASH}
-            moving = moving or bool(lit)
-            k = (tuple(id(e) for e in show), id(cap))
-            if moving or k != cache_key:
-                im = bg.copy()
-                for e in show:
-                    paint(im, e, t)
-                    if id(e) in lit: flash(im, e, .8*lit[id(e)])
-                if cap: im.alpha_composite(cap)
-                cache, cache_key = im.convert("RGB").tobytes(), None if moving else k
-            p.stdin.write(cache)
+        dur = render_scene(p.stdin, bg, scene, shorts.tts_prep(scene["narration"]), v, rate, frames)
         pcm += v + array("h", [0]) * max(0, int(dur*rate) - len(v))
     p.stdin.close()
     assert p.wait() == 0
