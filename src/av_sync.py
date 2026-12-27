@@ -3,8 +3,11 @@
 1) daily_clone.py हे आपोआप वापरते (src/ मध्ये ठेवा), म्हणजे पुढचे सर्व video.
 2) आधीच बनलेला video दुरुस्त करायला (आवाज तोच राहतो, फक्त visuals नव्याने लागतात):
       python src/av_sync.py video.mp4 video-spec.json fixed.mp4
+3) अचूक sync (शिफारस): नवीन आवाज जो प्रत्येक शब्दाची वेळ देतो (pip install edge-tts)
+      python src/av_sync.py --voice video-spec.json fixed.mp4
+   रोजच्या run साठी workflow मध्ये env VOICE_ENGINE=edge द्या.
 """
-import difflib, functools, os, re, sys
+import asyncio, difflib, functools, os, re, subprocess, sys, time
 from array import array
 
 HOP = .02
@@ -186,9 +189,72 @@ def pause_map(pcm, rate, narration):
         return end
     return at
 
+# ---------- अचूक sync: आवाज स्वतःच प्रत्येक शब्दाची वेळ सांगतो (edge-tts) ----------
+def exact_map(marks, narration, total):
+    """marks = [(शब्द, सुरू, संपतो)] -> अक्षर-स्थान -> वेळ. अंदाज नाही: प्रत्येक शब्दाच्या सुरुवातीला त्याचीच वेळ."""
+    pts, cur, hit = [(0, 0.0)], 0, 0
+    for word, t0, t1 in marks:
+        word = word.strip(" .,?!।:")
+        i = narration.find(word, cur, cur + len(word) + 60) if word else -1
+        if i < 0: continue
+        if i == 0: pts[0] = (0, t0)
+        else: pts.append((i, t0))
+        pts.append((i + len(word), t1)); cur = i + len(word); hit += 1
+    words = len(narration.split())
+    assert hit >= .8 * words, f"edge-tts: {words} paiki fakt {hit} shabdanchi vel milali"
+    if len(narration) > pts[-1][0]: pts.append((len(narration), min(total, pts[-1][1])))
+
+    def at(p):
+        for (p0, t0), (p1, t1) in zip(pts, pts[1:]):
+            if p0 <= p < p1: return t0 + (t1 - t0) * (p - p0) / (p1 - p0)
+        return pts[-1][1]
+    return at
+
+async def _speak(text, voice, speed, pitch):
+    import edge_tts
+    try: com = edge_tts.Communicate(text, voice, rate=speed, pitch=pitch, boundary="WordBoundary")
+    except TypeError: com = edge_tts.Communicate(text, voice, rate=speed, pitch=pitch)   # जुनी आवृत्ती
+    audio, marks = bytearray(), []
+    async for c in com.stream():
+        if c["type"] == "audio": audio += c["data"]
+        elif c["type"] == "WordBoundary":                          # वेळ 100 nanosecond मध्ये
+            marks.append((c["text"], c["offset"] / 1e7, (c["offset"] + c["duration"]) / 1e7))
+    return bytes(audio), marks
+
+def edge_voice(narrations, rate):
+    """प्रत्येक scene चा आवाज -> (pcm bytes list, at_pos list)."""
+    voice = os.environ.get("EDGE_VOICE") or "mr-IN-ManoharNeural"     # स्त्री आवाज: mr-IN-AarohiNeural
+    speed, pitch = os.environ.get("EDGE_RATE") or "+12%", os.environ.get("EDGE_PITCH") or "+4Hz"
+    slices, maps = [], []
+    for n, text in enumerate(narrations):
+        for attempt in range(4):
+            try:
+                audio, marks = asyncio.run(_speak(text, voice, speed, pitch))
+                assert audio and marks, "rikama awaaz / shabdanchya vela nahit"
+                break
+            except ImportError: sys.exit("edge-tts install nahi: pip install edge-tts")
+            except Exception as e:
+                if attempt == 3: sys.exit(f"edge-tts chalale nahi (scene {n+1}): {str(e)[:200]}")
+                time.sleep(5 * (attempt + 1))
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
+                             input=audio, check=True, capture_output=True).stdout
+        keep = int((marks[-1][2] + .3) * rate) * 2                 # शेवटची लांब शांतता कापा
+        raw = raw[:keep]
+        slices.append(raw); maps.append(exact_map(marks, text, len(raw) / 2 / rate))
+    return slices, maps
+
+def revoice(spec_path, out):
+    """तयार spec पासून नवीन video: नवा आवाज + शब्दागणिक अचूक visuals."""
+    import json
+    os.environ["VOICE_ENGINE"] = "edge"
+    import daily_clone as dc
+    import shorts
+    os.makedirs("tmp", exist_ok=True)
+    dc.build(json.load(open(spec_path, encoding="utf-8")), shorts.load("site/shorts.json", {}), out)
+
 def retime(video, spec_path, out):
     """बनलेल्या video चा आवाज तसाच ठेवून visuals त्याच्याशी पुन्हा जुळवतो."""
-    import json, subprocess
+    import json
     import daily_clone as dc
     import shorts
     rate = shorts.RATE
@@ -240,5 +306,7 @@ def retime(video, spec_path, out):
     print("video:", out)
 
 if __name__ == "__main__":
+    if len(sys.argv) == 4 and sys.argv[1] == "--voice":
+        revoice(*sys.argv[2:]); sys.exit()
     if len(sys.argv) != 4: sys.exit(__doc__)
     retime(*sys.argv[1:])
