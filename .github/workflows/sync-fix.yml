@@ -1,4 +1,4 @@
-# .github/workflows/sync-fix.yml  — aadhich banlelya video che visuals, awaaz tashich theun punha julavne
+# .github/workflows/sync-fix.yml  — aadhich banlelya video, navin awaaz aani shabdaganik achuk sync sobat punha banavne
 name: Sync Fix
 on:
   workflow_dispatch:
@@ -22,7 +22,7 @@ jobs:
       - run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-freefont-ttf libfribidi0
-          pip install pillow requests faster-whisper
+          pip install pillow requests edge-tts
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Daily video artifact shodha
         env:
@@ -42,7 +42,7 @@ jobs:
             fi
           done < list.txt
           echo "::error::'$WANT' cha video + spec.json asnara artifact sapadla nahi"; exit 1
-      - run: python src/av_sync.py "${SPEC%-spec.json}.mp4" "$SPEC" fixed.mp4
+      - run: python src/av_sync.py --voice "$SPEC" fixed.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: synced-video
