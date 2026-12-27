@@ -1,0 +1,43 @@
+# .github/workflows/sync-fix.yml  — aadhich banlelya video che visuals, awaaz tashich theun punha julavne
+name: Sync Fix
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Daily One Video run cha number (run chya URL madhil /runs/ nantarcha)"
+        required: true
+      artifact:
+        description: "Tya run madhil artifact che nav"
+        required: true
+        default: "daily-video"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-freefont-ttf libfribidi0
+          pip install pillow requests faster-whisper
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.artifact }}
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: in
+      - run: |
+          spec=$(find in -name '*-spec.json' | head -1)
+          video="${spec%-spec.json}.mp4"
+          python src/av_sync.py "$video" "$spec" fixed.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synced-video
+          path: fixed.mp4
