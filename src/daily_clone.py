@@ -5,6 +5,7 @@ from fractions import Fraction
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import shorts
+import av_sync
 from av_sync import speech_map      # आवाज-visual sync
 
 W, H, FPS = 720, 1280, 30
@@ -2553,10 +2554,10 @@ def style_text(voice):
             "Marathi pronunciation and Marathi intonation, never Hindi. Do not add or change anything:\n\n")
 
 # ---------- video ----------
-def render_scene(out, bg, scene, narr, v, rate, frames):
+def render_scene(out, bg, scene, narr, v, rate, frames, at_pos=None):
     """एका scene चे frames त्याच्या आवाजावर (v) जुळवून ffmpeg ला देतो."""
     dur = frames / FPS
-    at_pos = speech_map(v, rate, narr)
+    at_pos = at_pos or speech_map(v, rate, narr)
     es = timeline(scene, layers(scene), dur, at_pos)
     caps = caption_track(scene, at_pos) if CAPTIONS else [(0.0, None)]
     cache, cache_key = None, None
@@ -2586,7 +2587,11 @@ def build(spec, cfg, out):
     tail = round(min(1.0, 0.45 + max(0.0, 0.64 - float(voice.get('voiced') or 0.64)) * 4), 2)
     print(f"  awaaz: tempo {shorts.GEMINI_TEMPO}, energy {voice.get('energy')}, rate {voice.get('rate')}, pause {tail}s")
     segs = [{"text": shorts.end_dot(shorts.tts_prep(s["narration"]))} for s in scenes]
-    slices, how = shorts.make_voice(segs, cfg, "tmp")
+    if os.environ.get("VOICE_ENGINE") == "edge":          # शब्दागणिक अचूक वेळ देणारा आवाज
+        slices, maps = av_sync.edge_voice([g["text"] for g in segs], shorts.RATE)
+        how, tail = "edge-tts (exact sync)", .35
+    else:
+        (slices, how), maps = shorts.make_voice(segs, cfg, "tmp"), [None] * len(segs)
     bg, pcm, rate = background(), array("h"), shorts.RATE
     bg.alpha_composite(brand_layer())
     p = subprocess.Popen(["ffmpeg","-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}",
@@ -2596,7 +2601,7 @@ def build(spec, cfg, out):
         v = array("h"); v.frombytes(vo)
         extra = 1.2 if n == len(scenes) - 1 else 0                    # शेवटी Subscribe थोडा वेळ दिसू दे
         frames = math.ceil((len(v)/rate + tail + extra) * FPS)
-        dur = render_scene(p.stdin, bg, scene, shorts.tts_prep(scene["narration"]), v, rate, frames)
+        dur = render_scene(p.stdin, bg, scene, shorts.tts_prep(scene["narration"]), v, rate, frames, maps[n])
         pcm += v + array("h", [0]) * max(0, int(dur*rate) - len(v))
     p.stdin.close()
     assert p.wait() == 0
