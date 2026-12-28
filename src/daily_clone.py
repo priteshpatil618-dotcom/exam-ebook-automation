@@ -2243,10 +2243,13 @@ def estimate_map(narration, dur):
     n = max(1, len(narration))
     return lambda pos: .1 + (dur - .9) * pos / n
 
+LEAD = .05          # शब्दाच्या एवढे आधी (~1.5 frame): उमटणे शब्दासोबत दिसते
+
 def timeline(scene, entries, dur, at_pos=None):
     """प्रत्येक layer कधी दिसावा / जावा: narration मधील cue शब्दांवरून."""
     narr = shorts.tts_prep(scene["narration"])
     at_pos = at_pos or estimate_map(narr, dur)
+    exact = getattr(at_pos, "exact", False)                             # CTC alignment: शब्दाच्या वेळेवर कुलूप
     def at(cue):
         if not cue: return None
         p = find_cue(narr, cue)
@@ -2257,12 +2260,12 @@ def timeline(scene, entries, dur, at_pos=None):
         if e["role"] == "head" or e.get("carry"): e["start"] = -1.0; continue
         c = at(e.get("cue"))
         if e.get("with_prev"): t = last
-        elif c is not None: t = max(0.0, c - .12)                      # शब्दाच्या किंचित आधी
+        elif c is not None: t = max(0.0, c - (LEAD if exact else .12))  # शब्दावर
         else: t = last + .4
         last = t
-        e["start"] = min(t + e.get("delay", 0), dur - .6)
+        e["start"] = min(t + e.get("delay", 0), dur - (.2 if exact else .6))
     body = [e for e in entries if e["role"] == "body"]
-    if body and min(e["start"] for e in body) > .7:                    # पडदा रिकामा ठेवू नका
+    if body and not exact and min(e["start"] for e in body) > .7:                    # पडदा रिकामा ठेवू नका
         first = min(e["start"] for e in body)
         for e in body:
             if e["start"] - first < .05: e["start"] = .25
@@ -2554,11 +2557,14 @@ def style_text(voice):
             "Marathi pronunciation and Marathi intonation, never Hindi. Do not add or change anything:\n\n")
 
 # ---------- video ----------
-def render_scene(out, bg, scene, narr, v, rate, frames, at_pos=None):
+def render_scene(out, bg, scene, narr, v, rate, frames, at_pos=None, offset=0.0):
     """एका scene चे frames त्याच्या आवाजावर (v) जुळवून ffmpeg ला देतो."""
     dur = frames / FPS
     at_pos = at_pos or speech_map(v, rate, narr)
     es = timeline(scene, layers(scene), dur, at_pos)
+    for key, value in [(k, v) for it in scene["items"] for k, v in it.items() if k == "cue" or k.endswith("_cue")]:
+        p = find_cue(narr, value) if isinstance(value, str) and value else -1   # पडताळणीसाठी: cue कधी बसला
+        if p >= 0: print(f"    cue {offset + at_pos(p):7.2f}s  {value}")
     caps = caption_track(scene, at_pos) if CAPTIONS else [(0.0, None)]
     cache, cache_key = None, None
     glints = nudges(es, dur)
@@ -2587,22 +2593,21 @@ def build(spec, cfg, out):
     tail = round(min(1.0, 0.45 + max(0.0, 0.64 - float(voice.get('voiced') or 0.64)) * 4), 2)
     print(f"  awaaz: tempo {shorts.GEMINI_TEMPO}, energy {voice.get('energy')}, rate {voice.get('rate')}, pause {tail}s")
     segs = [{"text": shorts.end_dot(shorts.tts_prep(s["narration"]))} for s in scenes]
-    if os.environ.get("VOICE_ENGINE") == "edge":          # शब्दागणिक अचूक वेळ देणारा आवाज
-        slices, maps = av_sync.edge_voice([g["text"] for g in segs], shorts.RATE)
-        how, tail = "edge-tts (exact sync)", .35
-    else:
-        (slices, how), maps = shorts.make_voice(segs, cfg, "tmp"), [None] * len(segs)
+    slices, how = shorts.make_voice(segs, cfg, "tmp")
     bg, pcm, rate = background(), array("h"), shorts.RATE
     bg.alpha_composite(brand_layer())
+    for n, vo in enumerate(slices):
+        v = array("h"); v.frombytes(vo)
+        extra = 1.2 if n == len(scenes) - 1 else 0                    # शेवटी Subscribe थोडा वेळ दिसू दे
+        pcm += v + array("h", [0]) * int((tail + extra) * rate)
+    narrs = [shorts.tts_prep(s["narration"]) for s in scenes]
+    timing = av_sync.plan(pcm, rate, narrs, FPS)                      # प्रत्येक शब्दाची खरी वेळ
+    pcm += array("h", [0]) * max(0, round(timing[-1][2] * rate) - len(pcm))
     p = subprocess.Popen(["ffmpeg","-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}",
         "-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","19","-tune","animation",
         "-pix_fmt","yuv420p","tmp/silent.mp4"], stdin=subprocess.PIPE)
-    for n, (scene, vo) in enumerate(zip(scenes, slices)):
-        v = array("h"); v.frombytes(vo)
-        extra = 1.2 if n == len(scenes) - 1 else 0                    # शेवटी Subscribe थोडा वेळ दिसू दे
-        frames = math.ceil((len(v)/rate + tail + extra) * FPS)
-        dur = render_scene(p.stdin, bg, scene, shorts.tts_prep(scene["narration"]), v, rate, frames, maps[n])
-        pcm += v + array("h", [0]) * max(0, int(dur*rate) - len(v))
+    for scene, narr, (at, t0, t1, frames) in zip(scenes, narrs, timing):
+        render_scene(p.stdin, bg, scene, narr, pcm[int(t0*rate):int(t1*rate)], rate, frames, at, t0)
     p.stdin.close()
     assert p.wait() == 0
     with wave.open("tmp/voice.wav", "wb") as w:
