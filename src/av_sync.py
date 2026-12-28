@@ -3,9 +3,9 @@
 1) daily_clone.py हे आपोआप वापरते (src/ मध्ये ठेवा), म्हणजे पुढचे सर्व video.
 2) आधीच बनलेला video दुरुस्त करायला (आवाज तोच राहतो, फक्त visuals नव्याने लागतात):
       python src/av_sync.py video.mp4 video-spec.json fixed.mp4
-3) अचूक sync (शिफारस): नवीन आवाज जो प्रत्येक शब्दाची वेळ देतो (pip install edge-tts)
+   अचूक sync साठी: pip install edge-tts numpy (आवाज Gemini चाच राहतो).
+3) पर्याय: edge-tts चाच आवाज वापरायचा असेल तर
       python src/av_sync.py --voice video-spec.json fixed.mp4
-   रोजच्या run साठी workflow मध्ये env VOICE_ENGINE=edge द्या.
 """
 import asyncio, difflib, functools, os, re, subprocess, sys, time
 from array import array
@@ -149,8 +149,97 @@ def word_map(words, narration, total, min_cover=.45):
         return clean[-1][1]
     return at, cover
 
+# ---------- Gemini चाच आवाज, अचूक वेळ: edge-tts चा "संदर्भ" आवाज (video मध्ये नसतो) + DTW ----------
+HOP_D = .02
+
+def features(x, rate):
+    """आवाजाची दर 20 ms ची ओळख (MFCC + बदल + आवाजाची ताकद); बोलणाऱ्याचा सूर बराचसा वजा होतो."""
+    import numpy as np
+    hop, win, nfft = int(rate*HOP_D), int(rate*.04), 2048
+    x = np.append(x[0], x[1:] - .97*x[:-1])
+    x = np.pad(x, (win//2, win))
+    n = max(1, (len(x) - win) // hop)
+    frames = np.stack([x[i*hop:i*hop+win] for i in range(n)]) * np.hanning(win)
+    power = np.abs(np.fft.rfft(frames, nfft))**2
+    mel = lambda f: 2595*np.log10(1 + f/700)
+    edges = 700*(10**(np.linspace(mel(80), mel(min(7600, rate/2)), 28)/2595) - 1)
+    f = np.fft.rfftfreq(nfft, 1/rate)
+    bank = np.stack([np.clip(np.minimum((f-a)/(b-a), (c-f)/(c-b)), 0, None)
+                     for a, b, c in zip(edges, edges[1:], edges[2:])])
+    logmel = np.log(power @ bank.T + 1e-8)
+    k = np.arange(26)
+    dct = np.cos(np.pi/26*(k + .5)[None, :]*np.arange(1, 14)[:, None])
+    c = logmel @ dct.T
+    c = (c - c.mean(0)) / (c.std(0) + 1e-6)
+    d = np.gradient(c, axis=0) * 2 if n > 1 else c*0
+    e = np.log((frames**2).sum(1) + 1e-8)
+    loud = (e > np.percentile(e, 95) - 3.5).astype(float)       # बोलणे / शांतता
+    feat = np.hstack([c, d])
+    feat /= np.linalg.norm(feat, axis=1, keepdims=True) + 1e-6
+    return feat, loud
+
+def dtw_path(a, b):
+    """दोन आवाजांचे frames क्रमाने जुळवते -> (path, सरासरी फरक)."""
+    import numpy as np
+    (fa, la), (fb, lb) = a, b
+    cost = (1 - fa @ fb.T) * np.minimum(la[:, None], lb[None, :]) + 1.5*np.abs(la[:, None] - lb[None, :]) + .05
+    n, m = cost.shape
+    acc = np.full((n+1, m+1), np.inf); acc[0, 0] = 0
+    for d in range(2, n+m+1):                                   # तिरप्या रेषेने: numpy ने झटपट
+        i = np.arange(max(1, d-m), min(n, d-1) + 1); j = d - i
+        best = np.minimum(np.minimum(acc[i-1, j-1], acc[i-1, j] + .1), acc[i, j-1] + .1)
+        acc[i, j] = cost[i-1, j-1] + best
+    path, i, j = [], n, m
+    while i > 0 and j > 0:
+        path.append((i-1, j-1))
+        step = int(np.argmin((acc[i-1, j-1], acc[i-1, j] + .1, acc[i, j-1] + .1)))
+        i, j = i - (step != 2), j - (step != 1)
+    return path[::-1], acc[n, m] / len(path)
+
+def warp(ref_pcm, pcm, rate):
+    """संदर्भ आवाजातील वेळ -> खऱ्या आवाजातील वेळ. -> (function, फरक)"""
+    import numpy as np
+    wave = lambda p: np.frombuffer(array("h", p).tobytes(), dtype=np.int16).astype(float) / 32768
+    path, score = dtw_path(features(wave(ref_pcm), rate), features(wave(pcm), rate))
+    where = {}
+    for i, j in path: where.setdefault(i, []).append(j)
+    xs = np.array(sorted(where)) * HOP_D
+    ys = np.array([max(where[i]) if len(where[i]) > 1 else where[i][0] for i in sorted(where)]) * HOP_D
+    start, end, gaps = pauses(pcm, rate, .2)
+
+    def to_real(t):
+        y = float(np.interp(t + HOP_D, xs, ys))                  # शब्दाची सुरुवात
+        for a, b in gaps:                                        # शांततेत पडले तर पुढचा शब्द सुरू होतो तिथे
+            if a - .06 <= y < b + .1: return b
+        return min(len(pcm)/rate, max(start, y))
+    return to_real, score
+
+def reference_map(pcm, rate, narration):
+    """edge-tts संदर्भ + DTW -> अक्षर-स्थान -> वेळ. जमले नाही तर None."""
+    try: import edge_tts, numpy                                  # noqa: F401
+    except ImportError:
+        print("  sync: edge-tts / numpy nahi (pip install edge-tts numpy)"); return None
+    try:
+        audio, marks = asyncio.run(_speak(narration, os.environ.get("EDGE_VOICE") or "mr-IN-ManoharNeural",
+                                          "+12%", "+0Hz"))
+        ref = array("h", decode(audio, rate))
+        at_ref = exact_map(marks, narration, len(ref)/rate)
+        to_real, score = warp(ref, pcm, rate)
+        assert score < .65, f"awaaz jamli nahi (farak {score:.2f})"
+    except Exception as e:
+        print("  sync: reference jamla nahi:", str(e)[:150]); return None
+    print(f"  sync: exact (reference alignment, farak {score:.2f})")
+    return lambda pos: to_real(at_ref(pos))
+
+def decode(audio, rate):
+    return subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
+                          input=audio, check=True, capture_output=True).stdout
+
 def speech_map(pcm, rate, narration):
-    """narration मधील अक्षर-स्थान -> आवाजातील वेळ (sec). आधी whisper, नाहीतर pauses."""
+    """narration मधील अक्षर-स्थान -> आवाजातील वेळ (sec): reference -> whisper -> pauses."""
+    if narration and len(pcm):
+        at = reference_map(pcm, rate, narration)
+        if at: return at
     if narration and len(pcm) and whisper_model():
         try:
             at, cover = word_map(heard_words(pcm, rate, narration), narration, len(pcm) / rate)
@@ -236,8 +325,7 @@ def edge_voice(narrations, rate):
             except Exception as e:
                 if attempt == 3: sys.exit(f"edge-tts chalale nahi (scene {n+1}): {str(e)[:200]}")
                 time.sleep(5 * (attempt + 1))
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
-                             input=audio, check=True, capture_output=True).stdout
+        raw = decode(audio, rate)
         keep = int((marks[-1][2] + .3) * rate) * 2                 # शेवटची लांब शांतता कापा
         raw = raw[:keep]
         slices.append(raw); maps.append(exact_map(marks, text, len(raw) / 2 / rate))
