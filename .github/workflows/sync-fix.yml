@@ -19,10 +19,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: mms-aligner-${{ runner.os }}-v1
       - run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-freefont-ttf libfribidi0
-          pip install pillow requests edge-tts numpy
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "transformers<5" uroman numpy pillow requests
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Daily video artifact shodha
         env:
@@ -42,7 +49,9 @@ jobs:
             fi
           done < list.txt
           echo "::error::'$WANT' cha video + spec.json asnara artifact sapadla nahi"; exit 1
-      - run: python src/av_sync.py "${SPEC%-spec.json}.mp4" "$SPEC" fixed.mp4
+      - name: Visuals julava (CTC forced alignment)
+        run: |
+          python src/av_sync.py "${SPEC%-spec.json}.mp4" "$SPEC" fixed.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: synced-video
