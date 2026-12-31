@@ -2,17 +2,17 @@
   "channel_name": "Marathi Exam PYQ",
   "allow_gtts": false,
   "q_char_budget": 460,
-  "fallback_book": "gkgs",
+  "fallback_book": "ssc-gd-gkgs",
   "slots": [
     {
       "name": "morning",
       "ist": "08:30",
-      "book": "gkgs"
+      "book": "ssc-gd-gkgs"
     },
     {
       "name": "evening",
       "ist": "17:30",
-      "book": "mathreason"
+      "book": "ssc-gd-gkgs"
     }
   ],
   "books": {
