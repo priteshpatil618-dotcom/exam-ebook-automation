@@ -1,0 +1,3185 @@
+{
+ "source_video": "Video-98996.mp4",
+ "maths": true,
+ "lesson_type": "trick",
+ "topic": "alphabet-position-ejoty",
+ "title": "अक्षरांचा क्रमांक लगेच",
+ "recap": "EJOTY = 5,10,15,20,25",
+ "voice": {
+  "energy": "energetic"
+ },
+ "checks": [
+  [
+   "10-2",
+   8
+  ],
+  [
+   "15-1",
+   14
+  ],
+  [
+   "20+2",
+   22
+  ],
+  [
+   "27-22",
+   5
+  ],
+  [
+   "20-1",
+   19
+  ]
+ ],
+ "scenes": [
+  {
+   "heading": "बोटांवर मोजताय?",
+   "style": "big",
+   "narration": "S चा क्रमांक किती? बोटांवर A, B, C मोजायला लागलात? थांबा! एक trick घ्या आणि क्रमांक लगेच सांगा.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 420,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 300,
+       "y": 60,
+       "text": "S = ?",
+       "size": 100,
+       "color": "white",
+       "cue": "S चा क्रमांक"
+      },
+      {
+       "t": "text",
+       "x": 120,
+       "y": 210,
+       "text": "A",
+       "size": 56,
+       "color": "white",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "text",
+       "x": 120,
+       "y": 265,
+       "text": "1",
+       "size": 32,
+       "color": "dim",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "text",
+       "x": 230,
+       "y": 210,
+       "text": "B",
+       "size": 56,
+       "color": "white",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "text",
+       "x": 230,
+       "y": 265,
+       "text": "2",
+       "size": 32,
+       "color": "dim",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "text",
+       "x": 340,
+       "y": 210,
+       "text": "C",
+       "size": 56,
+       "color": "white",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "text",
+       "x": 340,
+       "y": 265,
+       "text": "3",
+       "size": 32,
+       "color": "dim",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "text",
+       "x": 450,
+       "y": 210,
+       "text": "D",
+       "size": 56,
+       "color": "white",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "text",
+       "x": 450,
+       "y": 265,
+       "text": "4",
+       "size": 32,
+       "color": "dim",
+       "cue": "A, B, C"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 212,
+       "x2": 500,
+       "y2": 212,
+       "color": "pink",
+       "cue": "थांबा"
+      },
+      {
+       "t": "pill",
+       "x": 300,
+       "y": 370,
+       "text": "5 सेकंद trick",
+       "color": "amber",
+       "cue": "एक trick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "5 चे गट",
+   "style": "pill",
+   "narration": "अक्षरांचे 5-5 चे गट करा. पहिला गट A ते E. मग F ते J. तिसरा K ते O. चौथा P ते T. पाचवा U ते Y. आणि Z एकटा!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 500,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 70,
+       "y": 40,
+       "text": "A",
+       "size": 36,
+       "color": "dim",
+       "cue": "पहिला गट"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 108,
+       "text": "B",
+       "size": 36,
+       "color": "dim",
+       "cue": "पहिला गट"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 176,
+       "text": "C",
+       "size": 36,
+       "color": "dim",
+       "cue": "पहिला गट"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 244,
+       "text": "D",
+       "size": 36,
+       "color": "dim",
+       "cue": "पहिला गट"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 312,
+       "text": "E",
+       "size": 36,
+       "color": "white",
+       "cue": "पहिला गट"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 40,
+       "text": "F",
+       "size": 36,
+       "color": "dim",
+       "cue": "मग F"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 108,
+       "text": "G",
+       "size": 36,
+       "color": "dim",
+       "cue": "मग F"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 176,
+       "text": "H",
+       "size": 36,
+       "color": "dim",
+       "cue": "मग F"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 244,
+       "text": "I",
+       "size": 36,
+       "color": "dim",
+       "cue": "मग F"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 312,
+       "text": "J",
+       "size": 36,
+       "color": "white",
+       "cue": "मग F"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "K",
+       "size": 36,
+       "color": "dim",
+       "cue": "तिसरा K"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 108,
+       "text": "L",
+       "size": 36,
+       "color": "dim",
+       "cue": "तिसरा K"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 176,
+       "text": "M",
+       "size": 36,
+       "color": "dim",
+       "cue": "तिसरा K"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 244,
+       "text": "N",
+       "size": 36,
+       "color": "dim",
+       "cue": "तिसरा K"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 312,
+       "text": "O",
+       "size": 36,
+       "color": "white",
+       "cue": "तिसरा K"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 40,
+       "text": "P",
+       "size": 36,
+       "color": "dim",
+       "cue": "चौथा P"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 108,
+       "text": "Q",
+       "size": 36,
+       "color": "dim",
+       "cue": "चौथा P"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 176,
+       "text": "R",
+       "size": 36,
+       "color": "dim",
+       "cue": "चौथा P"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 244,
+       "text": "S",
+       "size": 36,
+       "color": "dim",
+       "cue": "चौथा P"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 312,
+       "text": "T",
+       "size": 36,
+       "color": "white",
+       "cue": "चौथा P"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 40,
+       "text": "U",
+       "size": 36,
+       "color": "dim",
+       "cue": "पाचवा U"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 108,
+       "text": "V",
+       "size": 36,
+       "color": "dim",
+       "cue": "पाचवा U"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 176,
+       "text": "W",
+       "size": 36,
+       "color": "dim",
+       "cue": "पाचवा U"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 244,
+       "text": "X",
+       "size": 36,
+       "color": "dim",
+       "cue": "पाचवा U"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 312,
+       "text": "Y",
+       "size": 36,
+       "color": "white",
+       "cue": "पाचवा U"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         505,
+         431
+        ],
+        [
+         565,
+         431
+        ],
+        [
+         565,
+         489
+        ],
+        [
+         505,
+         489
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "Z एकटा"
+      },
+      {
+       "t": "text",
+       "x": 535,
+       "y": 460,
+       "text": "Z",
+       "size": 32,
+       "color": "white",
+       "cue": "Z एकटा"
+      },
+      {
+       "t": "text",
+       "x": 465,
+       "y": 460,
+       "text": "26 →",
+       "size": 28,
+       "color": "dim",
+       "cue": "Z एकटा"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "EJOTY",
+   "style": "pill",
+   "narration": "आता फक्त शेवटची अक्षरं पाठ करा. E म्हणजे 5. J म्हणजे 10. O म्हणजे 15. T म्हणजे 20. आणि Y म्हणजे 25. हा आहे EJOTY फॉर्म्युला!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 500,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 70,
+       "y": 40,
+       "text": "A",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 108,
+       "text": "B",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 176,
+       "text": "C",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 244,
+       "text": "D",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 312,
+       "text": "E",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 40,
+       "text": "F",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 108,
+       "text": "G",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 176,
+       "text": "H",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 244,
+       "text": "I",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 312,
+       "text": "J",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "K",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 108,
+       "text": "L",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 176,
+       "text": "M",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 244,
+       "text": "N",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 312,
+       "text": "O",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 40,
+       "text": "P",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 108,
+       "text": "Q",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 176,
+       "text": "R",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 244,
+       "text": "S",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 312,
+       "text": "T",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 40,
+       "text": "U",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 108,
+       "text": "V",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 176,
+       "text": "W",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 244,
+       "text": "X",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 312,
+       "text": "Y",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         32,
+         283
+        ],
+        [
+         108,
+         283
+        ],
+        [
+         108,
+         341
+        ],
+        [
+         32,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true,
+       "cue": "E म्हणजे"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 385,
+       "text": "5",
+       "size": 32,
+       "color": "mint",
+       "cue": "E म्हणजे"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         147,
+         283
+        ],
+        [
+         223,
+         283
+        ],
+        [
+         223,
+         341
+        ],
+        [
+         147,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true,
+       "cue": "J म्हणजे"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 385,
+       "text": "10",
+       "size": 32,
+       "color": "mint",
+       "cue": "J म्हणजे"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         262,
+         283
+        ],
+        [
+         338,
+         283
+        ],
+        [
+         338,
+         341
+        ],
+        [
+         262,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true,
+       "cue": "O म्हणजे"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 385,
+       "text": "15",
+       "size": 32,
+       "color": "mint",
+       "cue": "O म्हणजे"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         377,
+         283
+        ],
+        [
+         453,
+         283
+        ],
+        [
+         453,
+         341
+        ],
+        [
+         377,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true,
+       "cue": "T म्हणजे"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 385,
+       "text": "20",
+       "size": 32,
+       "color": "mint",
+       "cue": "T म्हणजे"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         492,
+         283
+        ],
+        [
+         568,
+         283
+        ],
+        [
+         568,
+         341
+        ],
+        [
+         492,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true,
+       "cue": "Y म्हणजे"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 385,
+       "text": "25",
+       "size": 32,
+       "color": "mint",
+       "cue": "Y म्हणजे"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 460,
+       "text": "E J O T Y",
+       "size": 52,
+       "color": "amber",
+       "cue": "EJOTY फॉर्म्युला"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "H कितवा?",
+   "style": "pill",
+   "narration": "आता H शोधा. H च्या जवळचं पाठ अक्षर आहे J, म्हणजे 10. H दोन पावलं मागे. 10 वजा 2, उत्तर 8!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "उदाहरण 1"
+    },
+    {
+     "kind": "drawing",
+     "height": 500,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 70,
+       "y": 40,
+       "text": "A",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 108,
+       "text": "B",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 176,
+       "text": "C",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 244,
+       "text": "D",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 312,
+       "text": "E",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 40,
+       "text": "F",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 108,
+       "text": "G",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 176,
+       "text": "H",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 244,
+       "text": "I",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 312,
+       "text": "J",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "K",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 108,
+       "text": "L",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 176,
+       "text": "M",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 244,
+       "text": "N",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 312,
+       "text": "O",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 40,
+       "text": "P",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 108,
+       "text": "Q",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 176,
+       "text": "R",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 244,
+       "text": "S",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 312,
+       "text": "T",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 40,
+       "text": "U",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 108,
+       "text": "V",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 176,
+       "text": "W",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 244,
+       "text": "X",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 312,
+       "text": "Y",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         32,
+         283
+        ],
+        [
+         108,
+         283
+        ],
+        [
+         108,
+         341
+        ],
+        [
+         32,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 385,
+       "text": "5",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         147,
+         283
+        ],
+        [
+         223,
+         283
+        ],
+        [
+         223,
+         341
+        ],
+        [
+         147,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 385,
+       "text": "10",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         262,
+         283
+        ],
+        [
+         338,
+         283
+        ],
+        [
+         338,
+         341
+        ],
+        [
+         262,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 385,
+       "text": "15",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         377,
+         283
+        ],
+        [
+         453,
+         283
+        ],
+        [
+         453,
+         341
+        ],
+        [
+         377,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 385,
+       "text": "20",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         492,
+         283
+        ],
+        [
+         568,
+         283
+        ],
+        [
+         568,
+         341
+        ],
+        [
+         492,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 385,
+       "text": "25",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         147,
+         147
+        ],
+        [
+         223,
+         147
+        ],
+        [
+         223,
+         205
+        ],
+        [
+         147,
+         205
+        ]
+       ],
+       "color": "amber",
+       "fill": true,
+       "cue": "आता H"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         139,
+         277
+        ],
+        [
+         231,
+         277
+        ],
+        [
+         231,
+         347
+        ],
+        [
+         139,
+         347
+        ]
+       ],
+       "color": "amber",
+       "fill": false,
+       "cue": "पाठ अक्षर"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 176,
+       "text": "H",
+       "size": 36,
+       "color": "white",
+       "cue": "आता H"
+      },
+      {
+       "t": "text",
+       "x": 200,
+       "y": 460,
+       "text": "H = 10 − 2",
+       "size": 50,
+       "color": "white",
+       "cue": "10 वजा 2"
+      },
+      {
+       "t": "text",
+       "x": 420,
+       "y": 460,
+       "text": "= 8",
+       "size": 54,
+       "color": "amber",
+       "cue": "उत्तर 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "N कितवा?",
+   "style": "pill",
+   "narration": "पुढचं अक्षर N. ते O च्या अगदी आधी आहे. O म्हणजे 15. एक पाऊल मागे. 15 वजा 1, झाले 14!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "उदाहरण 2"
+    },
+    {
+     "kind": "drawing",
+     "height": 500,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 70,
+       "y": 40,
+       "text": "A",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 108,
+       "text": "B",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 176,
+       "text": "C",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 244,
+       "text": "D",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 312,
+       "text": "E",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 40,
+       "text": "F",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 108,
+       "text": "G",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 176,
+       "text": "H",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 244,
+       "text": "I",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 312,
+       "text": "J",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "K",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 108,
+       "text": "L",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 176,
+       "text": "M",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 244,
+       "text": "N",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 312,
+       "text": "O",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 40,
+       "text": "P",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 108,
+       "text": "Q",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 176,
+       "text": "R",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 244,
+       "text": "S",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 312,
+       "text": "T",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 40,
+       "text": "U",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 108,
+       "text": "V",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 176,
+       "text": "W",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 244,
+       "text": "X",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 312,
+       "text": "Y",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         32,
+         283
+        ],
+        [
+         108,
+         283
+        ],
+        [
+         108,
+         341
+        ],
+        [
+         32,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 385,
+       "text": "5",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         147,
+         283
+        ],
+        [
+         223,
+         283
+        ],
+        [
+         223,
+         341
+        ],
+        [
+         147,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 385,
+       "text": "10",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         262,
+         283
+        ],
+        [
+         338,
+         283
+        ],
+        [
+         338,
+         341
+        ],
+        [
+         262,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 385,
+       "text": "15",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         377,
+         283
+        ],
+        [
+         453,
+         283
+        ],
+        [
+         453,
+         341
+        ],
+        [
+         377,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 385,
+       "text": "20",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         492,
+         283
+        ],
+        [
+         568,
+         283
+        ],
+        [
+         568,
+         341
+        ],
+        [
+         492,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 385,
+       "text": "25",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         262,
+         215
+        ],
+        [
+         338,
+         215
+        ],
+        [
+         338,
+         273
+        ],
+        [
+         262,
+         273
+        ]
+       ],
+       "color": "amber",
+       "fill": true,
+       "cue": "पुढचं अक्षर"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         254,
+         277
+        ],
+        [
+         346,
+         277
+        ],
+        [
+         346,
+         347
+        ],
+        [
+         254,
+         347
+        ]
+       ],
+       "color": "amber",
+       "fill": false,
+       "cue": "O च्या"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 244,
+       "text": "N",
+       "size": 36,
+       "color": "white",
+       "cue": "पुढचं अक्षर"
+      },
+      {
+       "t": "text",
+       "x": 200,
+       "y": 460,
+       "text": "N = 15 − 1",
+       "size": 50,
+       "color": "white",
+       "cue": "15 वजा 1"
+      },
+      {
+       "t": "text",
+       "x": 420,
+       "y": 460,
+       "text": "= 14",
+       "size": 54,
+       "color": "amber",
+       "cue": "झाले 14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "V कितवा?",
+   "style": "pill",
+   "narration": "आता V बघा. इथे T पासून पुढे जायचं. T म्हणजे 20. दोन पावलं पुढे. 20 अधिक 2, उत्तर 22!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "उदाहरण 3"
+    },
+    {
+     "kind": "drawing",
+     "height": 500,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 70,
+       "y": 40,
+       "text": "A",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 108,
+       "text": "B",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 176,
+       "text": "C",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 244,
+       "text": "D",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 312,
+       "text": "E",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 40,
+       "text": "F",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 108,
+       "text": "G",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 176,
+       "text": "H",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 244,
+       "text": "I",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 312,
+       "text": "J",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "K",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 108,
+       "text": "L",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 176,
+       "text": "M",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 244,
+       "text": "N",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 312,
+       "text": "O",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 40,
+       "text": "P",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 108,
+       "text": "Q",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 176,
+       "text": "R",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 244,
+       "text": "S",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 312,
+       "text": "T",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 40,
+       "text": "U",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 108,
+       "text": "V",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 176,
+       "text": "W",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 244,
+       "text": "X",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 312,
+       "text": "Y",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         32,
+         283
+        ],
+        [
+         108,
+         283
+        ],
+        [
+         108,
+         341
+        ],
+        [
+         32,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 385,
+       "text": "5",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         147,
+         283
+        ],
+        [
+         223,
+         283
+        ],
+        [
+         223,
+         341
+        ],
+        [
+         147,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 385,
+       "text": "10",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         262,
+         283
+        ],
+        [
+         338,
+         283
+        ],
+        [
+         338,
+         341
+        ],
+        [
+         262,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 385,
+       "text": "15",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         377,
+         283
+        ],
+        [
+         453,
+         283
+        ],
+        [
+         453,
+         341
+        ],
+        [
+         377,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 385,
+       "text": "20",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         492,
+         283
+        ],
+        [
+         568,
+         283
+        ],
+        [
+         568,
+         341
+        ],
+        [
+         492,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 385,
+       "text": "25",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         492,
+         79
+        ],
+        [
+         568,
+         79
+        ],
+        [
+         568,
+         137
+        ],
+        [
+         492,
+         137
+        ]
+       ],
+       "color": "amber",
+       "fill": true,
+       "cue": "आता V"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         369,
+         277
+        ],
+        [
+         461,
+         277
+        ],
+        [
+         461,
+         347
+        ],
+        [
+         369,
+         347
+        ]
+       ],
+       "color": "amber",
+       "fill": false,
+       "cue": "T पासून"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 108,
+       "text": "V",
+       "size": 36,
+       "color": "white",
+       "cue": "आता V"
+      },
+      {
+       "t": "text",
+       "x": 200,
+       "y": 460,
+       "text": "V = 20 + 2",
+       "size": 50,
+       "color": "white",
+       "cue": "20 अधिक 2"
+      },
+      {
+       "t": "text",
+       "x": 420,
+       "y": 460,
+       "text": "= 22",
+       "size": 54,
+       "color": "amber",
+       "cue": "उत्तर 22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "विरुद्ध अक्षर",
+   "style": "pill",
+   "narration": "Bonus trick! A च्या विरुद्ध Z, B च्या विरुद्ध Y. प्रत्येक जोडीची बेरीज 27. म्हणून 27 मधून क्रमांक वजा करा. V चं विरुद्ध काय? 27 वजा 22, आले 5. म्हणजे E!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "BONUS"
+    },
+    {
+     "kind": "drawing",
+     "height": 480,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "विरुद्ध = 27 − क्रमांक",
+       "size": 42,
+       "color": "amber",
+       "cue": "27 मधून"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         36,
+         106
+        ],
+        [
+         104,
+         106
+        ],
+        [
+         104,
+         164
+        ],
+        [
+         36,
+         164
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "Bonus trick"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         36,
+         256
+        ],
+        [
+         104,
+         256
+        ],
+        [
+         104,
+         314
+        ],
+        [
+         36,
+         314
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "Bonus trick"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 135,
+       "text": "A",
+       "size": 40,
+       "color": "white",
+       "cue": "Bonus trick"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 285,
+       "text": "Z",
+       "size": 40,
+       "color": "white",
+       "cue": "Bonus trick"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 82,
+       "text": "1",
+       "size": 26,
+       "color": "dim",
+       "cue": "Bonus trick"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 338,
+       "text": "26",
+       "size": 26,
+       "color": "dim",
+       "cue": "Bonus trick"
+      },
+      {
+       "t": "line",
+       "x1": 70,
+       "y1": 170,
+       "x2": 70,
+       "y2": 250,
+       "color": "mint",
+       "cue": "बेरीज 27"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         141,
+         106
+        ],
+        [
+         209,
+         106
+        ],
+        [
+         209,
+         164
+        ],
+        [
+         141,
+         164
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         141,
+         256
+        ],
+        [
+         209,
+         256
+        ],
+        [
+         209,
+         314
+        ],
+        [
+         141,
+         314
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 175,
+       "y": 135,
+       "text": "B",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 175,
+       "y": 285,
+       "text": "Y",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 175,
+       "y": 82,
+       "text": "2",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 175,
+       "y": 338,
+       "text": "25",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "line",
+       "x1": 175,
+       "y1": 170,
+       "x2": 175,
+       "y2": 250,
+       "color": "mint",
+       "cue": "बेरीज 27"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         246,
+         106
+        ],
+        [
+         314,
+         106
+        ],
+        [
+         314,
+         164
+        ],
+        [
+         246,
+         164
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         246,
+         256
+        ],
+        [
+         314,
+         256
+        ],
+        [
+         314,
+         314
+        ],
+        [
+         246,
+         314
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 280,
+       "y": 135,
+       "text": "C",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 280,
+       "y": 285,
+       "text": "X",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 280,
+       "y": 82,
+       "text": "3",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 280,
+       "y": 338,
+       "text": "24",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "line",
+       "x1": 280,
+       "y1": 170,
+       "x2": 280,
+       "y2": 250,
+       "color": "mint",
+       "cue": "बेरीज 27"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         351,
+         106
+        ],
+        [
+         419,
+         106
+        ],
+        [
+         419,
+         164
+        ],
+        [
+         351,
+         164
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         351,
+         256
+        ],
+        [
+         419,
+         256
+        ],
+        [
+         419,
+         314
+        ],
+        [
+         351,
+         314
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 385,
+       "y": 135,
+       "text": "D",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 385,
+       "y": 285,
+       "text": "W",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 385,
+       "y": 82,
+       "text": "4",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 385,
+       "y": 338,
+       "text": "23",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "line",
+       "x1": 385,
+       "y1": 170,
+       "x2": 385,
+       "y2": 250,
+       "color": "mint",
+       "cue": "बेरीज 27"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         456,
+         106
+        ],
+        [
+         524,
+         106
+        ],
+        [
+         524,
+         164
+        ],
+        [
+         456,
+         164
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         456,
+         256
+        ],
+        [
+         524,
+         256
+        ],
+        [
+         524,
+         314
+        ],
+        [
+         456,
+         314
+        ]
+       ],
+       "color": "mint",
+       "fill": false,
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 490,
+       "y": 135,
+       "text": "E",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 490,
+       "y": 285,
+       "text": "V",
+       "size": 40,
+       "color": "white",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 490,
+       "y": 82,
+       "text": "5",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "text",
+       "x": 490,
+       "y": 338,
+       "text": "22",
+       "size": 26,
+       "color": "dim",
+       "cue": "B च्या विरुद्ध"
+      },
+      {
+       "t": "line",
+       "x1": 490,
+       "y1": 170,
+       "x2": 490,
+       "y2": 250,
+       "color": "mint",
+       "cue": "बेरीज 27"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         454,
+         254
+        ],
+        [
+         526,
+         254
+        ],
+        [
+         526,
+         316
+        ],
+        [
+         454,
+         316
+        ]
+       ],
+       "color": "amber",
+       "fill": true,
+       "cue": "V चं विरुद्ध"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         454,
+         104
+        ],
+        [
+         526,
+         104
+        ],
+        [
+         526,
+         166
+        ],
+        [
+         454,
+         166
+        ]
+       ],
+       "color": "amber",
+       "fill": true,
+       "cue": "म्हणजे E"
+      },
+      {
+       "t": "text",
+       "x": 200,
+       "y": 430,
+       "text": "27 − 22 = 5",
+       "size": 46,
+       "color": "white",
+       "cue": "27 वजा 22"
+      },
+      {
+       "t": "text",
+       "x": 430,
+       "y": 430,
+       "text": "→ E",
+       "size": 54,
+       "color": "amber",
+       "cue": "म्हणजे E"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "आता S सांगा",
+   "style": "pill",
+   "narration": "आता सुरुवातीचा प्रश्न. S हे T च्या फक्त एक पाऊल मागे. 20 वजा 1. म्हणजे S आहे 19. न मोजता!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "tag",
+     "text": "पहिला प्रश्न"
+    },
+    {
+     "kind": "drawing",
+     "height": 500,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 70,
+       "y": 40,
+       "text": "A",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 108,
+       "text": "B",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 176,
+       "text": "C",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 244,
+       "text": "D",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 312,
+       "text": "E",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 40,
+       "text": "F",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 108,
+       "text": "G",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 176,
+       "text": "H",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 244,
+       "text": "I",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 312,
+       "text": "J",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "K",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 108,
+       "text": "L",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 176,
+       "text": "M",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 244,
+       "text": "N",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 312,
+       "text": "O",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 40,
+       "text": "P",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 108,
+       "text": "Q",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 176,
+       "text": "R",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 244,
+       "text": "S",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 312,
+       "text": "T",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 40,
+       "text": "U",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 108,
+       "text": "V",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 176,
+       "text": "W",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 244,
+       "text": "X",
+       "size": 36,
+       "color": "dim"
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 312,
+       "text": "Y",
+       "size": 36,
+       "color": "white"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         32,
+         283
+        ],
+        [
+         108,
+         283
+        ],
+        [
+         108,
+         341
+        ],
+        [
+         32,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 70,
+       "y": 385,
+       "text": "5",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         147,
+         283
+        ],
+        [
+         223,
+         283
+        ],
+        [
+         223,
+         341
+        ],
+        [
+         147,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 185,
+       "y": 385,
+       "text": "10",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         262,
+         283
+        ],
+        [
+         338,
+         283
+        ],
+        [
+         338,
+         341
+        ],
+        [
+         262,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 385,
+       "text": "15",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         377,
+         283
+        ],
+        [
+         453,
+         283
+        ],
+        [
+         453,
+         341
+        ],
+        [
+         377,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 385,
+       "text": "20",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         492,
+         283
+        ],
+        [
+         568,
+         283
+        ],
+        [
+         568,
+         341
+        ],
+        [
+         492,
+         341
+        ]
+       ],
+       "color": "mint",
+       "fill": true
+      },
+      {
+       "t": "text",
+       "x": 530,
+       "y": 385,
+       "text": "25",
+       "size": 32,
+       "color": "mint"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         377,
+         215
+        ],
+        [
+         453,
+         215
+        ],
+        [
+         453,
+         273
+        ],
+        [
+         377,
+         273
+        ]
+       ],
+       "color": "amber",
+       "fill": true,
+       "cue": "सुरुवातीचा प्रश्न"
+      },
+      {
+       "t": "poly",
+       "points": [
+        [
+         369,
+         277
+        ],
+        [
+         461,
+         277
+        ],
+        [
+         461,
+         347
+        ],
+        [
+         369,
+         347
+        ]
+       ],
+       "color": "amber",
+       "fill": false,
+       "cue": "T च्या"
+      },
+      {
+       "t": "text",
+       "x": 415,
+       "y": 244,
+       "text": "S",
+       "size": 36,
+       "color": "white",
+       "cue": "सुरुवातीचा प्रश्न"
+      },
+      {
+       "t": "text",
+       "x": 200,
+       "y": 460,
+       "text": "S = 20 − 1",
+       "size": 50,
+       "color": "white",
+       "cue": "20 वजा 1"
+      },
+      {
+       "t": "text",
+       "x": 420,
+       "y": 460,
+       "text": "= 19",
+       "size": 54,
+       "color": "amber",
+       "cue": "आहे 19"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "तुमची पाळी",
+   "style": "big",
+   "narration": "आता तुमची पाळी! K कितवा आणि त्याचं विरुद्ध अक्षर कोणतं? दोन्ही उत्तरं कमेंटमध्ये लिहा.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "eq",
+     "text": "K = ?  विरुद्ध = ?",
+     "size": 72,
+     "cue": "K कितवा"
+    },
+    {
+     "kind": "comment",
+     "text": "उत्तर कमेंट करा",
+     "cue": "कमेंटमध्ये"
+    }
+   ]
+  }
+ ]
+}
