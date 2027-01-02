@@ -1,0 +1,431 @@
+{
+ "source_video": "Video-47272.mp4",
+ "maths": true,
+ "lesson_type": "concept",
+ "topic": "venn-relations",
+ "title": "Venn आकृती 3 नियम | MPSC Reasoning",
+ "recap": "सगळे आत, काही छेद, नाही वेगळे",
+ "voice": {
+  "energy": "energetic"
+ },
+ "checks": [],
+ "scenes": [
+  {
+   "heading": "कोणती आकृती ?",
+   "style": "big",
+   "narration": "वडील, पुरुष आणि शिक्षक. यांची आकृती कशी असेल? अंदाज नको, प्रत्येक जोडीला एक प्रश्न विचारा!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "eq",
+     "text": "वडील, पुरुष, शिक्षक",
+     "size": 56,
+     "cue": "वडील, पुरुष"
+    },
+    {
+     "kind": "badge",
+     "text": "आकृती ?",
+     "cue": "आकृती कशी"
+    },
+    {
+     "kind": "line",
+     "text": "एक प्रश्न = उत्तर",
+     "size": 44,
+     "color": "amber",
+     "cue": "एक प्रश्न"
+    }
+   ]
+  },
+  {
+   "heading": "फक्त 3 नियम",
+   "style": "pill",
+   "narration": "सगळे असतील, तर गोल आत. काही असतील, तर गोल छेदणारे. आणि एकही नसेल, तर गोल वेगळे.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 480,
+     "shapes": [
+      {
+       "t": "circle",
+       "cx": 90,
+       "cy": 80,
+       "r": 60,
+       "color": "mint",
+       "cue": "सगळे असतील"
+      },
+      {
+       "t": "circle",
+       "cx": 90,
+       "cy": 95,
+       "r": 30,
+       "color": "amber",
+       "cue": "सगळे असतील"
+      },
+      {
+       "t": "text",
+       "x": 390,
+       "y": 80,
+       "text": "सगळे → आत",
+       "size": 44,
+       "color": "white",
+       "cue": "सगळे असतील"
+      },
+      {
+       "t": "circle",
+       "cx": 65,
+       "cy": 240,
+       "r": 48,
+       "color": "mint",
+       "cue": "काही असतील"
+      },
+      {
+       "t": "circle",
+       "cx": 115,
+       "cy": 240,
+       "r": 48,
+       "color": "amber",
+       "cue": "काही असतील"
+      },
+      {
+       "t": "text",
+       "x": 390,
+       "y": 240,
+       "text": "काही → छेदणारे",
+       "size": 44,
+       "color": "white",
+       "cue": "काही असतील"
+      },
+      {
+       "t": "circle",
+       "cx": 48,
+       "cy": 400,
+       "r": 40,
+       "color": "mint",
+       "cue": "एकही नसेल"
+      },
+      {
+       "t": "circle",
+       "cx": 140,
+       "cy": 400,
+       "r": 40,
+       "color": "amber",
+       "cue": "एकही नसेल"
+      },
+      {
+       "t": "text",
+       "x": 390,
+       "y": 400,
+       "text": "नाही → वेगळे",
+       "size": 44,
+       "color": "white",
+       "cue": "एकही नसेल"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "आता सोडवा",
+   "style": "pill",
+   "narration": "पुरुष मोठं गोल. सगळे वडील पुरुष, म्हणून वडील आत. काही पुरुष आणि काही वडील शिक्षक असतात, म्हणून शिक्षक दोघांनाही छेदतो.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 470,
+     "shapes": [
+      {
+       "t": "circle",
+       "cx": 250,
+       "cy": 240,
+       "r": 210,
+       "color": "mint",
+       "cue": "पुरुष मोठं"
+      },
+      {
+       "t": "text",
+       "x": 250,
+       "y": 70,
+       "text": "पुरुष",
+       "size": 38,
+       "color": "mint",
+       "cue": "पुरुष मोठं"
+      },
+      {
+       "t": "circle",
+       "cx": 195,
+       "cy": 285,
+       "r": 105,
+       "color": "amber",
+       "cue": "वडील आत"
+      },
+      {
+       "t": "text",
+       "x": 165,
+       "y": 285,
+       "text": "वडील",
+       "size": 36,
+       "color": "amber",
+       "cue": "वडील आत"
+      },
+      {
+       "t": "circle",
+       "cx": 400,
+       "cy": 285,
+       "r": 140,
+       "color": "pink",
+       "cue": "शिक्षक दोघांनाही"
+      },
+      {
+       "t": "text",
+       "x": 470,
+       "y": 285,
+       "text": "शिक्षक",
+       "size": 36,
+       "color": "pink",
+       "cue": "शिक्षक दोघांनाही"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "इथे सापळा !",
+   "style": "pill",
+   "narration": "आता सापळा! आई, बहीण आणि स्त्री. दोघीही स्त्रीच्या आत. पण एकच स्त्री या दोन्ही असू शकते. म्हणून आतच छेदणारे काढा.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 540,
+     "shapes": [
+      {
+       "t": "circle",
+       "cx": 300,
+       "cy": 250,
+       "r": 230,
+       "color": "mint",
+       "cue": "आई, बहीण"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 60,
+       "text": "स्त्री",
+       "size": 40,
+       "color": "mint",
+       "cue": "आई, बहीण"
+      },
+      {
+       "t": "circle",
+       "cx": 220,
+       "cy": 270,
+       "r": 105,
+       "color": "amber",
+       "cue": "दोघीही"
+      },
+      {
+       "t": "circle",
+       "cx": 380,
+       "cy": 270,
+       "r": 105,
+       "color": "pink",
+       "cue": "दोघीही"
+      },
+      {
+       "t": "text",
+       "x": 180,
+       "y": 270,
+       "text": "आई",
+       "size": 40,
+       "color": "amber",
+       "cue": "दोघीही"
+      },
+      {
+       "t": "text",
+       "x": 425,
+       "y": 270,
+       "text": "बहीण",
+       "size": 38,
+       "color": "pink",
+       "cue": "दोघीही"
+      },
+      {
+       "t": "pill",
+       "x": 300,
+       "y": 270,
+       "text": "दोन्ही",
+       "color": "white",
+       "cue": "एकच स्त्री"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 510,
+       "text": "आत पण, छेद पण !",
+       "size": 40,
+       "color": "amber",
+       "cue": "छेदणारे काढा"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "तुम्ही सांगा ?",
+   "style": "pill",
+   "narration": "आता तुमची पाळी! पक्षी, पोपट आणि टेबल. यांची आकृती A, B, C की D? कमेंटमध्ये लिहा.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 430,
+     "shapes": [
+      {
+       "t": "text",
+       "x": 300,
+       "y": 40,
+       "text": "पक्षी, पोपट, टेबल",
+       "size": 46,
+       "color": "white",
+       "cue": "पक्षी, पोपट"
+      },
+      {
+       "t": "text",
+       "x": 55,
+       "y": 160,
+       "text": "A",
+       "size": 40,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 115,
+       "cy": 160,
+       "r": 30,
+       "color": "mint",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 185,
+       "cy": 160,
+       "r": 30,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 255,
+       "cy": 160,
+       "r": 30,
+       "color": "pink",
+       "cue": "A, B"
+      },
+      {
+       "t": "text",
+       "x": 335,
+       "y": 160,
+       "text": "B",
+       "size": 40,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 425,
+       "cy": 160,
+       "r": 45,
+       "color": "mint",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 475,
+       "cy": 160,
+       "r": 45,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 545,
+       "cy": 160,
+       "r": 24,
+       "color": "pink",
+       "cue": "A, B"
+      },
+      {
+       "t": "text",
+       "x": 55,
+       "y": 340,
+       "text": "C",
+       "size": 40,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 150,
+       "cy": 340,
+       "r": 60,
+       "color": "mint",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 150,
+       "cy": 350,
+       "r": 28,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 245,
+       "cy": 340,
+       "r": 30,
+       "color": "pink",
+       "cue": "A, B"
+      },
+      {
+       "t": "text",
+       "x": 335,
+       "y": 340,
+       "text": "D",
+       "size": 40,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 450,
+       "cy": 340,
+       "r": 70,
+       "color": "mint",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 450,
+       "cy": 350,
+       "r": 46,
+       "color": "amber",
+       "cue": "A, B"
+      },
+      {
+       "t": "circle",
+       "cx": 450,
+       "cy": 360,
+       "r": 24,
+       "color": "pink",
+       "cue": "A, B"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
