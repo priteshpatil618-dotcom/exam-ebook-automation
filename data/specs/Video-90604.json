@@ -1,0 +1,669 @@
+{
+ "source_video": "Video-90604.mp4",
+ "maths": true,
+ "lesson_type": "trick",
+ "topic": "triangles-two-vertices",
+ "title": "किती Triangles ? MPSC Reasoning",
+ "recap": "a × b × (a+b) ÷ 2",
+ "voice": {
+  "energy": "energetic"
+ },
+ "checks": [
+  [
+   "3*4*7/2",
+   42
+  ],
+  [
+   "3*2*5/2",
+   15
+  ]
+ ],
+ "scenes": [
+  {
+   "heading": "किती triangles ?",
+   "style": "big",
+   "narration": "एक एक मोजू नका! या आकृतीत किती triangles आहेत? एक सोपा formula, आणि उत्तर लगेच.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 530,
+     "shapes": [
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 300,
+       "y2": 20,
+       "color": "white",
+       "cue": "एक एक"
+      },
+      {
+       "t": "line",
+       "x1": 300,
+       "y1": 20,
+       "x2": 520,
+       "y2": 330,
+       "color": "white",
+       "cue": "एक एक"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 520,
+       "y2": 330,
+       "color": "white",
+       "cue": "एक एक"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 153,
+       "y2": 227,
+       "color": "mint",
+       "cue": "एक एक"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 227,
+       "y2": 123,
+       "color": "mint",
+       "cue": "एक एक"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 465,
+       "y2": 252,
+       "color": "pink",
+       "cue": "एक एक"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 410,
+       "y2": 175,
+       "color": "pink",
+       "cue": "एक एक"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 355,
+       "y2": 98,
+       "color": "pink",
+       "cue": "एक एक"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 420,
+       "text": "5 सेकंद !",
+       "size": 64,
+       "color": "amber",
+       "cue": "किती triangles"
+      },
+      {
+       "t": "pill",
+       "x": 300,
+       "y": 495,
+       "text": "1 formula",
+       "color": "mint",
+       "cue": "सोपा formula"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "तुकडे मोजा",
+   "style": "pill",
+   "narration": "डाव्या बाजूचे तुकडे मोजा, एक, दोन, तीन. म्हणजे a आहे 3. उजव्या बाजूचे तुकडे चार. म्हणजे b आहे 4.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 530,
+     "shapes": [
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 300,
+       "y2": 20,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 300,
+       "y1": 20,
+       "x2": 520,
+       "y2": 330,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 520,
+       "y2": 330,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 153,
+       "y2": 227,
+       "color": "mint"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 227,
+       "y2": 123,
+       "color": "mint"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 465,
+       "y2": 252,
+       "color": "pink"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 410,
+       "y2": 175,
+       "color": "pink"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 355,
+       "y2": 98,
+       "color": "pink"
+      },
+      {
+       "t": "text",
+       "x": 93,
+       "y": 278,
+       "text": "1",
+       "size": 30,
+       "color": "mint",
+       "cue": "डाव्या बाजूचे"
+      },
+      {
+       "t": "text",
+       "x": 166,
+       "y": 175,
+       "text": "2",
+       "size": 30,
+       "color": "mint",
+       "cue": "डाव्या बाजूचे"
+      },
+      {
+       "t": "text",
+       "x": 239,
+       "y": 72,
+       "text": "3",
+       "size": 30,
+       "color": "mint",
+       "cue": "डाव्या बाजूचे"
+      },
+      {
+       "t": "pill",
+       "x": 80,
+       "y": 120,
+       "text": "a = 3",
+       "color": "mint",
+       "cue": "म्हणजे a"
+      },
+      {
+       "t": "text",
+       "x": 516,
+       "y": 291,
+       "text": "1",
+       "size": 30,
+       "color": "pink",
+       "cue": "उजव्या बाजूचे"
+      },
+      {
+       "t": "text",
+       "x": 462,
+       "y": 214,
+       "text": "2",
+       "size": 30,
+       "color": "pink",
+       "cue": "उजव्या बाजूचे"
+      },
+      {
+       "t": "text",
+       "x": 406,
+       "y": 136,
+       "text": "3",
+       "size": 30,
+       "color": "pink",
+       "cue": "उजव्या बाजूचे"
+      },
+      {
+       "t": "text",
+       "x": 352,
+       "y": 59,
+       "text": "4",
+       "size": 30,
+       "color": "pink",
+       "cue": "उजव्या बाजूचे"
+      },
+      {
+       "t": "pill",
+       "x": 520,
+       "y": 120,
+       "text": "b = 4",
+       "color": "pink",
+       "cue": "म्हणजे b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Formula लावा",
+   "style": "pill",
+   "narration": "आता a गुणिले b गुणिले त्यांची बेरीज, भागिले 2. इथे 3 गुणिले 4 गुणिले 7, भागिले 2. उत्तर 42 triangles!",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 530,
+     "shapes": [
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 300,
+       "y2": 20,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 300,
+       "y1": 20,
+       "x2": 520,
+       "y2": 330,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 520,
+       "y2": 330,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 153,
+       "y2": 227,
+       "color": "mint"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 227,
+       "y2": 123,
+       "color": "mint"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 465,
+       "y2": 252,
+       "color": "pink"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 410,
+       "y2": 175,
+       "color": "pink"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 355,
+       "y2": 98,
+       "color": "pink"
+      },
+      {
+       "t": "text",
+       "x": 93,
+       "y": 278,
+       "text": "1",
+       "size": 30,
+       "color": "mint"
+      },
+      {
+       "t": "text",
+       "x": 166,
+       "y": 175,
+       "text": "2",
+       "size": 30,
+       "color": "mint"
+      },
+      {
+       "t": "text",
+       "x": 239,
+       "y": 72,
+       "text": "3",
+       "size": 30,
+       "color": "mint"
+      },
+      {
+       "t": "pill",
+       "x": 80,
+       "y": 120,
+       "text": "a = 3",
+       "color": "mint"
+      },
+      {
+       "t": "text",
+       "x": 516,
+       "y": 291,
+       "text": "1",
+       "size": 30,
+       "color": "pink"
+      },
+      {
+       "t": "text",
+       "x": 462,
+       "y": 214,
+       "text": "2",
+       "size": 30,
+       "color": "pink"
+      },
+      {
+       "t": "text",
+       "x": 406,
+       "y": 136,
+       "text": "3",
+       "size": 30,
+       "color": "pink"
+      },
+      {
+       "t": "text",
+       "x": 352,
+       "y": 59,
+       "text": "4",
+       "size": 30,
+       "color": "pink"
+      },
+      {
+       "t": "pill",
+       "x": 520,
+       "y": 120,
+       "text": "b = 4",
+       "color": "pink"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 400,
+       "text": "a × b × (a+b) ÷ 2",
+       "size": 44,
+       "color": "white",
+       "cue": "आता a"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 455,
+       "text": "3 × 4 × 7 ÷ 2",
+       "size": 44,
+       "color": "mint",
+       "cue": "इथे 3"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 505,
+       "text": "= 42",
+       "size": 56,
+       "color": "amber",
+       "cue": "उत्तर 42"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "कधी चालतो ?",
+   "style": "pill",
+   "narration": "लक्षात ठेवा, रेघा फक्त खालच्या दोन कोनांतून निघाल्या असतील, तरच हा formula वापरा.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 530,
+     "shapes": [
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 300,
+       "y2": 20,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 300,
+       "y1": 20,
+       "x2": 520,
+       "y2": 330,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 520,
+       "y2": 330,
+       "color": "white"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 153,
+       "y2": 227,
+       "color": "mint"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 227,
+       "y2": 123,
+       "color": "mint"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 465,
+       "y2": 252,
+       "color": "pink"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 410,
+       "y2": 175,
+       "color": "pink"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 355,
+       "y2": 98,
+       "color": "pink"
+      },
+      {
+       "t": "circle",
+       "cx": 80,
+       "cy": 330,
+       "r": 34,
+       "color": "amber",
+       "cue": "खालच्या दोन"
+      },
+      {
+       "t": "circle",
+       "cx": 520,
+       "cy": 330,
+       "r": 34,
+       "color": "amber",
+       "cue": "खालच्या दोन"
+      },
+      {
+       "t": "pill",
+       "x": 300,
+       "y": 420,
+       "text": "फक्त 2 कोनांतून",
+       "color": "amber",
+       "cue": "निघाल्या"
+      },
+      {
+       "t": "text",
+       "x": 300,
+       "y": 490,
+       "text": "a × b × (a+b) ÷ 2",
+       "size": 40,
+       "color": "white",
+       "cue": "हा formula"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "तुम्ही सांगा ?",
+   "style": "pill",
+   "narration": "आता तुमची पाळी! या आकृतीत किती triangles? A, B, C की D? उत्तर कमेंटमध्ये लिहा.",
+   "caption": "",
+   "items": [
+    {
+     "kind": "drawing",
+     "height": 530,
+     "shapes": [
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 300,
+       "y2": 20,
+       "color": "white",
+       "cue": "या आकृतीत"
+      },
+      {
+       "t": "line",
+       "x1": 300,
+       "y1": 20,
+       "x2": 520,
+       "y2": 330,
+       "color": "white",
+       "cue": "या आकृतीत"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 520,
+       "y2": 330,
+       "color": "white",
+       "cue": "या आकृतीत"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 153,
+       "y2": 227,
+       "color": "mint",
+       "cue": "या आकृतीत"
+      },
+      {
+       "t": "line",
+       "x1": 520,
+       "y1": 330,
+       "x2": 227,
+       "y2": 123,
+       "color": "mint",
+       "cue": "या आकृतीत"
+      },
+      {
+       "t": "line",
+       "x1": 80,
+       "y1": 330,
+       "x2": 410,
+       "y2": 175,
+       "color": "pink",
+       "cue": "या आकृतीत"
+      },
+      {
+       "t": "pill",
+       "x": 150,
+       "y": 410,
+       "text": "A) 12",
+       "color": "mint",
+       "cue": "A, B"
+      },
+      {
+       "t": "pill",
+       "x": 450,
+       "y": 410,
+       "text": "B) 15",
+       "color": "mint",
+       "cue": "A, B"
+      },
+      {
+       "t": "pill",
+       "x": 150,
+       "y": 485,
+       "text": "C) 30",
+       "color": "mint",
+       "cue": "की D"
+      },
+      {
+       "t": "pill",
+       "x": 450,
+       "y": 485,
+       "text": "D) 5",
+       "color": "mint",
+       "cue": "की D"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
